@@ -1,0 +1,1314 @@
+{
+ "15000 AP-018 as it is": {
+  "cargo": [
+   858,
+   1238,
+   765
+  ],
+  "change": [
+   0,
+   0,
+   0
+  ],
+  "kw": 1387,
+  "empty_kg": 10020,
+  "drag_m2": 3.25,
+  "leaves_island_kg": [
+   12298,
+   12086,
+   12391
+  ],
+  "arrive_kg": [
+   13156,
+   13324,
+   13156
+  ],
+  "cruise_kt": [
+   150,
+   145,
+   150
+  ],
+  "fails": [
+   "25.1001 go-around soon after takeoff, %",
+   "leaves island water within limit, kg"
+  ]
+ },
+ "15000 Nacelles and stern edge grown to size": {
+  "cargo": [
+   792,
+   1179,
+   696
+  ],
+  "change": [
+   -66,
+   -59,
+   -69
+  ],
+  "kw": 1395,
+  "empty_kg": 10032,
+  "drag_m2": 3.35,
+  "leaves_island_kg": [
+   12332,
+   12126,
+   12437
+  ],
+  "arrive_kg": [
+   13124,
+   13305,
+   13134
+  ],
+  "cruise_kt": [
+   145,
+   145,
+   150
+  ],
+  "fails": [
+   "25.1001 go-around soon after takeoff, %",
+   "leaves island water within limit, kg"
+  ]
+ },
+ "15000 Ice protection at 6,000 m": {
+  "cargo": [
+   719,
+   1099,
+   625
+  ],
+  "change": [
+   -139,
+   -139,
+   -140
+  ],
+  "kw": 1387,
+  "empty_kg": 10149,
+  "drag_m2": 3.25,
+  "leaves_island_kg": [
+   12437,
+   12225,
+   12531
+  ],
+  "arrive_kg": [
+   13156,
+   13324,
+   13156
+  ],
+  "cruise_kt": [
+   150,
+   145,
+   150
+  ],
+  "fails": [
+   "25.1001 go-around soon after takeoff, %",
+   "leaves island water within limit, kg"
+  ]
+ },
+ "15000 Trapped fuel and oil": {
+  "cargo": [
+   793,
+   1173,
+   699
+  ],
+  "change": [
+   -65,
+   -65,
+   -66
+  ],
+  "kw": 1387,
+  "empty_kg": 10081,
+  "drag_m2": 3.25,
+  "leaves_island_kg": [
+   12363,
+   12151,
+   12457
+  ],
+  "arrive_kg": [
+   13156,
+   13324,
+   13156
+  ],
+  "cruise_kt": [
+   150,
+   145,
+   150
+  ],
+  "fails": [
+   "25.1001 go-around soon after takeoff, %",
+   "leaves island water within limit, kg"
+  ]
+ },
+ "15000 No cruise below 1.4 stall speeds": {
+  "cargo": [
+   828,
+   1198,
+   740
+  ],
+  "change": [
+   -30,
+   -40,
+   -25
+  ],
+  "kw": 1387,
+  "empty_kg": 10020,
+  "drag_m2": 3.25,
+  "leaves_island_kg": [
+   12334,
+   12132,
+   12421
+  ],
+  "arrive_kg": [
+   13161,
+   13330,
+   13161
+  ],
+  "cruise_kt": [
+   160,
+   160,
+   160
+  ],
+  "fails": [
+   "25.1001 go-around soon after takeoff, %",
+   "leaves island water within limit, kg"
+  ]
+ },
+ "15000 Climb rule matched to four real twins": {
+  "cargo": [
+   1391,
+   1760,
+   1298
+  ],
+  "change": [
+   533,
+   522,
+   533
+  ],
+  "kw": 1298,
+  "empty_kg": 9604,
+  "drag_m2": 3.26,
+  "leaves_island_kg": [
+   11789,
+   11594,
+   11891
+  ],
+  "arrive_kg": [
+   13180,
+   13355,
+   13189
+  ],
+  "cruise_kt": [
+   145,
+   145,
+   150
+  ],
+  "fails": [
+   "25.1001 go-around soon after takeoff, %"
+  ]
+ },
+ "15000 Fuel use 10% higher": {
+  "cargo": [
+   498,
+   916,
+   395
+  ],
+  "change": [
+   -360,
+   -322,
+   -370
+  ],
+  "kw": 1387,
+  "empty_kg": 10020,
+  "drag_m2": 3.25,
+  "leaves_island_kg": [
+   12499,
+   12265,
+   12603
+  ],
+  "arrive_kg": [
+   12997,
+   13181,
+   12997
+  ],
+  "cruise_kt": [
+   150,
+   145,
+   150
+  ],
+  "fails": [
+   "25.1001 go-around soon after takeoff, %",
+   "leaves island water within limit, kg"
+  ]
+ },
+ "15000 Fuel use 10% lower": {
+  "cargo": [
+   1218,
+   1559,
+   1135
+  ],
+  "change": [
+   360,
+   321,
+   370
+  ],
+  "kw": 1387,
+  "empty_kg": 10020,
+  "drag_m2": 3.25,
+  "leaves_island_kg": [
+   12098,
+   11908,
+   12182
+  ],
+  "arrive_kg": [
+   13316,
+   13468,
+   13316
+  ],
+  "cruise_kt": [
+   150,
+   145,
+   150
+  ],
+  "fails": [
+   "25.1001 go-around soon after takeoff, %"
+  ]
+ },
+ "15000 Drag 15% higher": {
+  "cargo": [
+   542,
+   954,
+   437
+  ],
+  "change": [
+   -316,
+   -284,
+   -328
+  ],
+  "kw": 1429,
+  "empty_kg": 10078,
+  "drag_m2": 3.74,
+  "leaves_island_kg": [
+   12498,
+   12269,
+   12603
+  ],
+  "arrive_kg": [
+   13040,
+   13223,
+   13040
+  ],
+  "cruise_kt": [
+   145,
+   140,
+   145
+  ],
+  "fails": [
+   "25.1001 go-around soon after takeoff, %",
+   "leaves island water within limit, kg"
+  ]
+ },
+ "15000 Drag 10% lower": {
+  "cargo": [
+   1076,
+   1434,
+   991
+  ],
+  "change": [
+   218,
+   196,
+   226
+  ],
+  "kw": 1358,
+  "empty_kg": 9982,
+  "drag_m2": 2.93,
+  "leaves_island_kg": [
+   12154,
+   11963,
+   12248
+  ],
+  "arrive_kg": [
+   13230,
+   13397,
+   13239
+  ],
+  "cruise_kt": [
+   150,
+   150,
+   155
+  ],
+  "fails": [
+   "25.1001 go-around soon after takeoff, %"
+  ]
+ },
+ "15000 Cruise at 4,500 m, below the ice": {
+  "cargo": [
+   503,
+   928,
+   393
+  ],
+  "change": [
+   -355,
+   -310,
+   -372
+  ],
+  "kw": 1387,
+  "empty_kg": 10020,
+  "drag_m2": 3.25,
+  "leaves_island_kg": [
+   12499,
+   12273,
+   12618
+  ],
+  "arrive_kg": [
+   13001,
+   13200,
+   13010
+  ],
+  "cruise_kt": [
+   140,
+   140,
+   145
+  ],
+  "fails": [
+   "25.1001 go-around soon after takeoff, %",
+   "leaves island water within limit, kg"
+  ]
+ },
+ "15000 Cargo must also land on the water": {
+  "cargo": [
+   -288,
+   -83,
+   -387
+  ],
+  "change": [
+   -1146,
+   -1321,
+   -1152
+  ],
+  "kw": 1387,
+  "empty_kg": 10020,
+  "drag_m2": 3.25,
+  "leaves_island_kg": [
+   12288,
+   12083,
+   12387
+  ],
+  "arrive_kg": [
+   12000,
+   12000,
+   12000
+  ],
+  "cruise_kt": [
+   140,
+   140,
+   145
+  ],
+  "fails": [
+   "25.1001 go-around soon after takeoff, %",
+   "leaves island water within limit, kg"
+  ]
+ },
+ "15000 Empty weight 5% of takeoff weight higher": {
+  "cargo": [
+   46,
+   428,
+   -51
+  ],
+  "change": [
+   -812,
+   -810,
+   -816
+  ],
+  "kw": 1387,
+  "empty_kg": 10770,
+  "drag_m2": 3.25,
+  "leaves_island_kg": [
+   13111,
+   12896,
+   13207
+  ],
+  "arrive_kg": [
+   13156,
+   13324,
+   13156
+  ],
+  "cruise_kt": [
+   150,
+   145,
+   150
+  ],
+  "fails": [
+   "25.1001 go-around soon after takeoff, %",
+   "leaves island water within limit, kg"
+  ]
+ },
+ "15000 Empty weight 5% of takeoff weight lower": {
+  "cargo": [
+   1669,
+   2045,
+   1577
+  ],
+  "change": [
+   811,
+   807,
+   812
+  ],
+  "kw": 1387,
+  "empty_kg": 9270,
+  "drag_m2": 3.25,
+  "leaves_island_kg": [
+   11477,
+   11280,
+   11580
+  ],
+  "arrive_kg": [
+   13145,
+   13324,
+   13156
+  ],
+  "cruise_kt": [
+   145,
+   145,
+   150
+  ],
+  "fails": [
+   "25.1001 go-around soon after takeoff, %"
+  ]
+ },
+ "15000 All fixes together": {
+  "cargo": [
+   764,
+   1133,
+   677
+  ],
+  "change": [
+   -94,
+   -105,
+   -88
+  ],
+  "kw": 1305,
+  "empty_kg": 10099,
+  "drag_m2": 3.35,
+  "leaves_island_kg": [
+   12406,
+   12205,
+   12493
+  ],
+  "arrive_kg": [
+   13170,
+   13338,
+   13170
+  ],
+  "cruise_kt": [
+   160,
+   160,
+   160
+  ],
+  "fails": [
+   "25.1001 go-around soon after takeoff, %",
+   "leaves island water within limit, kg"
+  ]
+ },
+ "15000 All fixes, low end": {
+  "cargo": [
+   -274,
+   141,
+   -374
+  ],
+  "change": [
+   -1132,
+   -1097,
+   -1139
+  ],
+  "kw": 1398,
+  "empty_kg": 10675,
+  "drag_m2": 3.62,
+  "leaves_island_kg": [
+   13267,
+   13037,
+   13366
+  ],
+  "arrive_kg": [
+   12992,
+   13178,
+   12992
+  ],
+  "cruise_kt": [
+   160,
+   160,
+   160
+  ],
+  "fails": [
+   "25.1001 go-around soon after takeoff, %",
+   "leaves island water within limit, kg"
+  ]
+ },
+ "15000 All fixes, high end": {
+  "cargo": [
+   1925,
+   2255,
+   1849
+  ],
+  "change": [
+   1067,
+   1017,
+   1084
+  ],
+  "kw": 1283,
+  "empty_kg": 9326,
+  "drag_m2": 3.08,
+  "leaves_island_kg": [
+   11389,
+   11212,
+   11465
+  ],
+  "arrive_kg": [
+   13314,
+   13467,
+   13314
+  ],
+  "cruise_kt": [
+   160,
+   160,
+   160
+  ],
+  "fails": [
+   "25.1001 go-around soon after takeoff, %"
+  ]
+ },
+ "17000 AP-018 as it is": {
+  "cargo": [
+   1196,
+   1619,
+   1092
+  ],
+  "change": [
+   0,
+   0,
+   0
+  ],
+  "kw": 1564,
+  "empty_kg": 11218,
+  "drag_m2": 3.6,
+  "leaves_island_kg": [
+   13733,
+   13498,
+   13837
+  ],
+  "arrive_kg": [
+   14929,
+   15117,
+   14929
+  ],
+  "cruise_kt": [
+   150,
+   145,
+   150
+  ],
+  "fails": [
+   "25.1001 go-around soon after takeoff, %"
+  ]
+ },
+ "17000 Nacelles and stern edge grown to size": {
+  "cargo": [
+   1112,
+   1545,
+   1006
+  ],
+  "change": [
+   -84,
+   -74,
+   -86
+  ],
+  "kw": 1575,
+  "empty_kg": 11233,
+  "drag_m2": 3.73,
+  "leaves_island_kg": [
+   13789,
+   13548,
+   13895
+  ],
+  "arrive_kg": [
+   14901,
+   15092,
+   14901
+  ],
+  "cruise_kt": [
+   150,
+   145,
+   150
+  ],
+  "fails": [
+   "25.1001 go-around soon after takeoff, %"
+  ]
+ },
+ "17000 Ice protection at 6,000 m": {
+  "cargo": [
+   1043,
+   1466,
+   938
+  ],
+  "change": [
+   -153,
+   -153,
+   -154
+  ],
+  "kw": 1564,
+  "empty_kg": 11360,
+  "drag_m2": 3.6,
+  "leaves_island_kg": [
+   13886,
+   13651,
+   13991
+  ],
+  "arrive_kg": [
+   14929,
+   15117,
+   14929
+  ],
+  "cruise_kt": [
+   150,
+   145,
+   150
+  ],
+  "fails": [
+   "25.1001 go-around soon after takeoff, %",
+   "leaves island water within limit, kg"
+  ]
+ },
+ "17000 Trapped fuel and oil": {
+  "cargo": [
+   1125,
+   1548,
+   1021
+  ],
+  "change": [
+   -71,
+   -71,
+   -71
+  ],
+  "kw": 1564,
+  "empty_kg": 11284,
+  "drag_m2": 3.6,
+  "leaves_island_kg": [
+   13804,
+   13569,
+   13909
+  ],
+  "arrive_kg": [
+   14929,
+   15117,
+   14929
+  ],
+  "cruise_kt": [
+   150,
+   145,
+   150
+  ],
+  "fails": [
+   "25.1001 go-around soon after takeoff, %"
+  ]
+ },
+ "17000 No cruise below 1.4 stall speeds": {
+  "cargo": [
+   1165,
+   1578,
+   1068
+  ],
+  "change": [
+   -31,
+   -41,
+   -24
+  ],
+  "kw": 1564,
+  "empty_kg": 11218,
+  "drag_m2": 3.6,
+  "leaves_island_kg": [
+   13772,
+   13547,
+   13870
+  ],
+  "arrive_kg": [
+   14937,
+   15126,
+   14937
+  ],
+  "cruise_kt": [
+   160,
+   160,
+   160
+  ],
+  "fails": [
+   "25.1001 go-around soon after takeoff, %"
+  ]
+ },
+ "17000 Climb rule matched to four real twins": {
+  "cargo": [
+   1434,
+   1850,
+   1333
+  ],
+  "change": [
+   238,
+   231,
+   241
+  ],
+  "kw": 1464,
+  "empty_kg": 11082,
+  "drag_m2": 3.61,
+  "leaves_island_kg": [
+   13533,
+   13302,
+   13634
+  ],
+  "arrive_kg": [
+   14967,
+   15152,
+   14967
+  ],
+  "cruise_kt": [
+   150,
+   145,
+   150
+  ],
+  "fails": [
+   "25.1001 go-around soon after takeoff, %"
+  ]
+ },
+ "17000 Fuel use 10% higher": {
+  "cargo": [
+   794,
+   1259,
+   679
+  ],
+  "change": [
+   -402,
+   -360,
+   -413
+  ],
+  "kw": 1564,
+  "empty_kg": 11218,
+  "drag_m2": 3.6,
+  "leaves_island_kg": [
+   13957,
+   13697,
+   14072
+  ],
+  "arrive_kg": [
+   14751,
+   14956,
+   14751
+  ],
+  "cruise_kt": [
+   150,
+   145,
+   150
+  ],
+  "fails": [
+   "25.1001 go-around soon after takeoff, %",
+   "leaves island water within limit, kg"
+  ]
+ },
+ "17000 Fuel use 10% lower": {
+  "cargo": [
+   1598,
+   1978,
+   1505
+  ],
+  "change": [
+   402,
+   359,
+   413
+  ],
+  "kw": 1564,
+  "empty_kg": 11218,
+  "drag_m2": 3.6,
+  "leaves_island_kg": [
+   13510,
+   13300,
+   13604
+  ],
+  "arrive_kg": [
+   15109,
+   15278,
+   15109
+  ],
+  "cruise_kt": [
+   150,
+   145,
+   150
+  ],
+  "fails": [
+   "25.1001 go-around soon after takeoff, %"
+  ]
+ },
+ "17000 Drag 15% higher": {
+  "cargo": [
+   844,
+   1303,
+   727
+  ],
+  "change": [
+   -352,
+   -316,
+   -365
+  ],
+  "kw": 1611,
+  "empty_kg": 11282,
+  "drag_m2": 4.14,
+  "leaves_island_kg": [
+   13955,
+   13701,
+   14072
+  ],
+  "arrive_kg": [
+   14799,
+   15004,
+   14799
+  ],
+  "cruise_kt": [
+   145,
+   140,
+   145
+  ],
+  "fails": [
+   "25.1001 go-around soon after takeoff, %",
+   "leaves island water within limit, kg"
+  ]
+ },
+ "17000 Drag 10% lower": {
+  "cargo": [
+   1439,
+   1838,
+   1344
+  ],
+  "change": [
+   243,
+   219,
+   252
+  ],
+  "kw": 1533,
+  "empty_kg": 11175,
+  "drag_m2": 3.25,
+  "leaves_island_kg": [
+   13583,
+   13360,
+   13678
+  ],
+  "arrive_kg": [
+   15022,
+   15198,
+   15022
+  ],
+  "cruise_kt": [
+   155,
+   150,
+   155
+  ],
+  "fails": [
+   "25.1001 go-around soon after takeoff, %"
+  ]
+ },
+ "17000 Cruise at 4,500 m, below the ice": {
+  "cargo": [
+   796,
+   1271,
+   675
+  ],
+  "change": [
+   -400,
+   -348,
+   -417
+  ],
+  "kw": 1564,
+  "empty_kg": 11218,
+  "drag_m2": 3.6,
+  "leaves_island_kg": [
+   13960,
+   13707,
+   14091
+  ],
+  "arrive_kg": [
+   14755,
+   14978,
+   14766
+  ],
+  "cruise_kt": [
+   140,
+   140,
+   145
+  ],
+  "fails": [
+   "25.1001 go-around soon after takeoff, %",
+   "leaves island water within limit, kg"
+  ]
+ },
+ "17000 Cargo must also land on the water": {
+  "cargo": [
+   -122,
+   106,
+   -232
+  ],
+  "change": [
+   -1318,
+   -1513,
+   -1324
+  ],
+  "kw": 1564,
+  "empty_kg": 11218,
+  "drag_m2": 3.6,
+  "leaves_island_kg": [
+   13722,
+   13494,
+   13832
+  ],
+  "arrive_kg": [
+   13600,
+   13600,
+   13600
+  ],
+  "cruise_kt": [
+   140,
+   140,
+   145
+  ],
+  "fails": [
+   "25.1001 go-around soon after takeoff, %"
+  ]
+ },
+ "17000 Empty weight 5% of takeoff weight higher": {
+  "cargo": [
+   276,
+   703,
+   169
+  ],
+  "change": [
+   -920,
+   -916,
+   -923
+  ],
+  "kw": 1564,
+  "empty_kg": 12068,
+  "drag_m2": 3.6,
+  "leaves_island_kg": [
+   14653,
+   14422,
+   14761
+  ],
+  "arrive_kg": [
+   14929,
+   15125,
+   14929
+  ],
+  "cruise_kt": [
+   150,
+   150,
+   150
+  ],
+  "fails": [
+   "25.1001 go-around soon after takeoff, %",
+   "leaves island water within limit, kg"
+  ]
+ },
+ "17000 Empty weight 5% of takeoff weight lower": {
+  "cargo": [
+   2113,
+   2532,
+   2011
+  ],
+  "change": [
+   917,
+   913,
+   919
+  ],
+  "kw": 1564,
+  "empty_kg": 10368,
+  "drag_m2": 3.6,
+  "leaves_island_kg": [
+   12817,
+   12584,
+   12918
+  ],
+  "arrive_kg": [
+   14929,
+   15117,
+   14929
+  ],
+  "cruise_kt": [
+   150,
+   145,
+   150
+  ],
+  "fails": [
+   "25.1001 go-around soon after takeoff, %"
+  ]
+ },
+ "17000 All fixes together": {
+  "cargo": [
+   1091,
+   1503,
+   994
+  ],
+  "change": [
+   -105,
+   -116,
+   -98
+  ],
+  "kw": 1473,
+  "empty_kg": 11302,
+  "drag_m2": 3.72,
+  "leaves_island_kg": [
+   13853,
+   13629,
+   13950
+  ],
+  "arrive_kg": [
+   14944,
+   15132,
+   14944
+  ],
+  "cruise_kt": [
+   160,
+   160,
+   160
+  ],
+  "fails": [
+   "25.1001 go-around soon after takeoff, %",
+   "leaves island water within limit, kg"
+  ]
+ },
+ "17000 All fixes, low end": {
+  "cargo": [
+   -78,
+   386,
+   -190
+  ],
+  "change": [
+   -1274,
+   -1233,
+   -1282
+  ],
+  "kw": 1578,
+  "empty_kg": 11954,
+  "drag_m2": 4.03,
+  "leaves_island_kg": [
+   14823,
+   14566,
+   14934
+  ],
+  "arrive_kg": [
+   14744,
+   14953,
+   14744
+  ],
+  "cruise_kt": [
+   160,
+   160,
+   160
+  ],
+  "fails": [
+   "25.1001 go-around soon after takeoff, %",
+   "leaves island water within limit, kg"
+  ]
+ },
+ "17000 All fixes, high end": {
+  "cargo": [
+   2045,
+   2416,
+   1959
+  ],
+  "change": [
+   849,
+   797,
+   867
+  ],
+  "kw": 1448,
+  "empty_kg": 10758,
+  "drag_m2": 3.42,
+  "leaves_island_kg": [
+   13059,
+   12860,
+   13146
+  ],
+  "arrive_kg": [
+   15105,
+   15276,
+   15105
+  ],
+  "cruise_kt": [
+   160,
+   160,
+   160
+  ],
+  "fails": [
+   "25.1001 go-around soon after takeoff, %"
+  ]
+ },
+ "15000 wide hull": {
+  "cargo": [
+   -1864,
+   -1425,
+   -1972
+  ],
+  "kinder": [
+   -608,
+   -204,
+   -705
+  ],
+  "extra_empty_kg": 1917,
+  "drag_m2": [
+   3.35,
+   4.28
+  ]
+ },
+ "17000 wide hull": {
+  "cargo": [
+   -1612,
+   -1126,
+   -1730
+  ],
+  "kinder": [
+   -318,
+   131,
+   -426
+  ],
+  "extra_empty_kg": 1972,
+  "drag_m2": [
+   3.72,
+   4.68
+  ]
+ },
+ "20000 wide hull": {
+  "cargo": [
+   -1208,
+   -655,
+   -1342
+  ],
+  "kinder": [
+   128,
+   643,
+   4
+  ],
+  "extra_empty_kg": 2038,
+  "drag_m2": [
+   4.29,
+   5.28
+  ]
+ },
+ "Albatross AP-018 rules air 0.905 empty 9079 drag 2.5": [
+  249,
+  691,
+  136
+ ],
+ "Albatross AP-018 rules air 0.905 empty 9079 drag 2.97": [
+  -39,
+  444,
+  -169
+ ],
+ "Albatross AP-018 rules air 0.905 empty 9079 drag 4.09": [
+  -636,
+  -70,
+  -803
+ ],
+ "Albatross AP-018 rules air 0.905 empty 9379 drag 2.5": [
+  -72,
+  371,
+  -186
+ ],
+ "Albatross AP-018 rules air 0.905 empty 9379 drag 2.97": [
+  -362,
+  122,
+  -492
+ ],
+ "Albatross AP-018 rules air 0.905 empty 9379 drag 4.09": [
+  -964,
+  -395,
+  -1132
+ ],
+ "Albatross AP-018 rules air 0.66 empty 9079 drag 2.5": [
+  1148,
+  1464,
+  1072
+ ],
+ "Albatross AP-018 rules air 0.66 empty 9079 drag 2.97": [
+  924,
+  1270,
+  839
+ ],
+ "Albatross AP-018 rules air 0.66 empty 9079 drag 4.09": [
+  458,
+  868,
+  347
+ ],
+ "Albatross AP-018 rules air 0.66 empty 9379 drag 2.5": [
+  825,
+  1143,
+  748
+ ],
+ "Albatross AP-018 rules air 0.66 empty 9379 drag 2.97": [
+  600,
+  947,
+  513
+ ],
+ "Albatross AP-018 rules air 0.66 empty 9379 drag 4.09": [
+  128,
+  541,
+  18
+ ],
+ "Albatross with fixes air 0.905 empty 9079 drag 2.5": [
+  249,
+  691,
+  136
+ ],
+ "Albatross with fixes air 0.905 empty 9079 drag 2.97": [
+  -39,
+  444,
+  -169
+ ],
+ "Albatross with fixes air 0.905 empty 9079 drag 4.09": [
+  -636,
+  -70,
+  -803
+ ],
+ "Albatross with fixes air 0.905 empty 9379 drag 2.5": [
+  -72,
+  371,
+  -186
+ ],
+ "Albatross with fixes air 0.905 empty 9379 drag 2.97": [
+  -362,
+  122,
+  -492
+ ],
+ "Albatross with fixes air 0.905 empty 9379 drag 4.09": [
+  -964,
+  -395,
+  -1132
+ ],
+ "Albatross with fixes air 0.66 empty 9079 drag 2.5": [
+  1148,
+  1464,
+  1072
+ ],
+ "Albatross with fixes air 0.66 empty 9079 drag 2.97": [
+  924,
+  1268,
+  839
+ ],
+ "Albatross with fixes air 0.66 empty 9079 drag 4.09": [
+  404,
+  802,
+  304
+ ],
+ "Albatross with fixes air 0.66 empty 9379 drag 2.5": [
+  825,
+  1143,
+  748
+ ],
+ "Albatross with fixes air 0.66 empty 9379 drag 2.97": [
+  600,
+  946,
+  513
+ ],
+ "Albatross with fixes air 0.66 empty 9379 drag 4.09": [
+  79,
+  480,
+  -22
+ ]
+}

@@ -1,0 +1,530 @@
+{
+ "ATR 42-300": {
+  "drag_m2": 1.2,
+  "cd0": 0.0221,
+  "climb": {
+   "takeoff_flap_pct": 1.83,
+   "flaps_up_pct": 1.53,
+   "flaps_up_best_ft_min": 194.89
+  },
+  "climb_prop_074": {
+   "takeoff_flap_pct": 1.08,
+   "flaps_up_pct": 0.9,
+   "flaps_up_best_ft_min": 114.18
+  },
+  "range_nm": {
+   "4000 kg, no_reserve, fast": [
+    1162,
+    261
+   ],
+   "4000 kg, no_reserve, best": [
+    1201,
+    225
+   ],
+   "4000 kg, min45, fast": [
+    966,
+    261
+   ],
+   "4000 kg, min45, best": [
+    1034,
+    215
+   ],
+   "4000 kg, min45_and_100nm, fast": [
+    865,
+    261
+   ],
+   "4000 kg, min45_and_100nm, best": [
+    934,
+    215
+   ],
+   "4560 kg, no_reserve, fast": [
+    859,
+    261
+   ],
+   "4560 kg, no_reserve, best": [
+    885,
+    230
+   ],
+   "4560 kg, min45, fast": [
+    663,
+    261
+   ],
+   "4560 kg, min45, best": [
+    718,
+    215
+   ],
+   "4560 kg, min45_and_100nm, fast": [
+    562,
+    261
+   ],
+   "4560 kg, min45_and_100nm, best": [
+    618,
+    215
+   ],
+   "5000 kg, no_reserve, fast": [
+    624,
+    261
+   ],
+   "5000 kg, no_reserve, best": [
+    641,
+    230
+   ],
+   "5000 kg, min45, fast": [
+    428,
+    261
+   ],
+   "5000 kg, min45, best": [
+    476,
+    210
+   ],
+   "5000 kg, min45_and_100nm, fast": [
+    328,
+    261
+   ],
+   "5000 kg, min45_and_100nm, best": [
+    376,
+    210
+   ]
+  }
+ },
+ "Dash 8-100": {
+  "drag_m2": 1.21,
+  "cd0": 0.0222,
+  "climb": {
+   "takeoff_flap_pct": 3.56,
+   "flaps_up_pct": 2.87,
+   "flaps_up_best_ft_min": 352.6
+  },
+  "climb_prop_074": {
+   "takeoff_flap_pct": 2.74,
+   "flaps_up_pct": 2.17,
+   "flaps_up_best_ft_min": 267.38
+  },
+  "range_nm": {
+   "3000 kg, no_reserve, fast": [
+    1037,
+    270
+   ],
+   "3000 kg, no_reserve, best": [
+    1117,
+    215
+   ],
+   "3000 kg, min45, fast": [
+    834,
+    270
+   ],
+   "3000 kg, min45, best": [
+    958,
+    205
+   ],
+   "3000 kg, min45_and_100nm, fast": [
+    734,
+    270
+   ],
+   "3000 kg, min45_and_100nm, best": [
+    857,
+    205
+   ],
+   "3500 kg, no_reserve, fast": [
+    762,
+    270
+   ],
+   "3500 kg, no_reserve, best": [
+    818,
+    220
+   ],
+   "3500 kg, min45, fast": [
+    559,
+    270
+   ],
+   "3500 kg, min45, best": [
+    659,
+    205
+   ],
+   "3500 kg, min45_and_100nm, fast": [
+    459,
+    270
+   ],
+   "3500 kg, min45_and_100nm, best": [
+    559,
+    205
+   ],
+   "4047 kg, no_reserve, fast": [
+    466,
+    270
+   ],
+   "4047 kg, no_reserve, best": [
+    498,
+    220
+   ],
+   "4047 kg, min45, fast": [
+    263,
+    270
+   ],
+   "4047 kg, min45, best": [
+    341,
+    200
+   ],
+   "4047 kg, min45_and_100nm, fast": [
+    163,
+    270
+   ],
+   "4047 kg, min45_and_100nm, best": [
+    240,
+    200
+   ]
+  }
+ },
+ "CASA C-212-400": {
+  "drag_m2": 1.77,
+  "cd0": 0.0432,
+  "climb": {
+   "takeoff_flap_pct": 2.03,
+   "flaps_up_pct": 2.2,
+   "flaps_up_best_ft_min": 219.09
+  },
+  "climb_prop_074": {
+   "takeoff_flap_pct": 1.19,
+   "flaps_up_pct": 1.43,
+   "flaps_up_best_ft_min": 141.95
+  },
+  "range_nm": {
+   "1192 kg, no_reserve, fast": [
+    905,
+    191
+   ],
+   "1192 kg, no_reserve, best": [
+    1097,
+    130
+   ],
+   "1192 kg, min45, fast": [
+    761,
+    191
+   ],
+   "1192 kg, min45, best": [
+    1000,
+    125
+   ],
+   "1192 kg, min45_and_100nm, fast": [
+    661,
+    191
+   ],
+   "1192 kg, min45_and_100nm, best": [
+    899,
+    125
+   ],
+   "1700 kg, no_reserve, fast": [
+    890,
+    191
+   ],
+   "1700 kg, no_reserve, best": [
+    1060,
+    135
+   ],
+   "1700 kg, min45, fast": [
+    747,
+    191
+   ],
+   "1700 kg, min45, best": [
+    961,
+    130
+   ],
+   "1700 kg, min45_and_100nm, fast": [
+    646,
+    191
+   ],
+   "1700 kg, min45_and_100nm, best": [
+    860,
+    130
+   ],
+   "2700 kg, no_reserve, fast": [
+    647,
+    191
+   ],
+   "2700 kg, no_reserve, best": [
+    749,
+    140
+   ],
+   "2700 kg, min45, fast": [
+    504,
+    191
+   ],
+   "2700 kg, min45, best": [
+    647,
+    130
+   ],
+   "2700 kg, min45_and_100nm, fast": [
+    404,
+    191
+   ],
+   "2700 kg, min45_and_100nm, best": [
+    547,
+    130
+   ]
+  }
+ },
+ "Do 228 NG": {
+  "drag_m2": 0.96,
+  "cd0": 0.0299,
+  "climb": {
+   "takeoff_flap_pct": 1.56,
+   "flaps_up_pct": 2.49,
+   "flaps_up_best_ft_min": 259.45
+  },
+  "climb_prop_074": {
+   "takeoff_flap_pct": 0.75,
+   "flaps_up_pct": 1.73,
+   "flaps_up_best_ft_min": 180.05
+  },
+  "range_nm": {
+   "547 kg, no_reserve, fast": [
+    1441,
+    223
+   ],
+   "547 kg, no_reserve, best": [
+    1707,
+    155
+   ],
+   "547 kg, min45, fast": [
+    1273,
+    223
+   ],
+   "547 kg, min45, best": [
+    1589,
+    155
+   ],
+   "547 kg, min45_and_100nm, fast": [
+    1173,
+    223
+   ],
+   "547 kg, min45_and_100nm, best": [
+    1488,
+    155
+   ],
+   "1800 kg, no_reserve, fast": [
+    616,
+    223
+   ],
+   "1800 kg, no_reserve, best": [
+    707,
+    165
+   ],
+   "1800 kg, min45, fast": [
+    448,
+    223
+   ],
+   "1800 kg, min45, best": [
+    587,
+    155
+   ],
+   "1800 kg, min45_and_100nm, fast": [
+    348,
+    223
+   ],
+   "1800 kg, min45_and_100nm, best": [
+    487,
+    155
+   ],
+   "1960 kg, no_reserve, fast": [
+    490,
+    223
+   ],
+   "1960 kg, no_reserve, best": [
+    560,
+    165
+   ],
+   "1960 kg, min45, fast": [
+    322,
+    223
+   ],
+   "1960 kg, min45, best": [
+    441,
+    155
+   ],
+   "1960 kg, min45_and_100nm, fast": [
+    222,
+    223
+   ],
+   "1960 kg, min45_and_100nm, best": [
+    341,
+    155
+   ]
+  }
+ },
+ "SkyCourier 408": {
+  "drag_m2": 1.7,
+  "cd0": 0.0415,
+  "climb": {
+   "takeoff_flap_pct": 3.35,
+   "flaps_up_pct": 3.56,
+   "flaps_up_best_ft_min": 375.3
+  },
+  "climb_prop_074": {
+   "takeoff_flap_pct": 2.5,
+   "flaps_up_pct": 2.75,
+   "flaps_up_best_ft_min": 290.31
+  },
+  "range_nm": {
+   "0 kg, no_reserve, fast": [
+    1107,
+    210
+   ],
+   "0 kg, no_reserve, best": [
+    1396,
+    135
+   ],
+   "0 kg, min45, fast": [
+    949,
+    210
+   ],
+   "0 kg, min45, best": [
+    1294,
+    135
+   ],
+   "0 kg, min45_and_100nm, fast": [
+    849,
+    210
+   ],
+   "0 kg, min45_and_100nm, best": [
+    1194,
+    135
+   ],
+   "2268 kg, no_reserve, fast": [
+    532,
+    210
+   ],
+   "2268 kg, no_reserve, best": [
+    637,
+    145
+   ],
+   "2268 kg, min45, fast": [
+    375,
+    210
+   ],
+   "2268 kg, min45, best": [
+    530,
+    140
+   ],
+   "2268 kg, min45_and_100nm, fast": [
+    275,
+    210
+   ],
+   "2268 kg, min45_and_100nm, best": [
+    430,
+    140
+   ],
+   "2722 kg, no_reserve, fast": [
+    298,
+    210
+   ],
+   "2722 kg, no_reserve, best": [
+    354,
+    150
+   ],
+   "2722 kg, min45, fast": [
+    141,
+    210
+   ],
+   "2722 kg, min45, best": [
+    249,
+    135
+   ],
+   "2722 kg, min45_and_100nm, fast": [
+    40,
+    210
+   ],
+   "2722 kg, min45_and_100nm, best": [
+    149,
+    135
+   ]
+  }
+ },
+ "CL-415": {
+  "drag_m2": 4.3,
+  "cd0": 0.043,
+  "climb": {
+   "takeoff_flap_pct": -0.02,
+   "flaps_up_pct": 0.93,
+   "flaps_up_best_ft_min": 95.05
+  },
+  "climb_prop_074": {
+   "takeoff_flap_pct": -0.81,
+   "flaps_up_pct": 0.18,
+   "flaps_up_best_ft_min": 18.24
+  },
+  "range_nm": {
+   "0 kg, no_reserve, fast": [
+    1012,
+    194
+   ],
+   "0 kg, no_reserve, best": [
+    1168,
+    140
+   ],
+   "0 kg, min45, fast": [
+    866,
+    194
+   ],
+   "0 kg, min45, best": [
+    1063,
+    135
+   ],
+   "0 kg, min45_and_100nm, fast": [
+    765,
+    194
+   ],
+   "0 kg, min45_and_100nm, best": [
+    962,
+    135
+   ],
+   "500 kg, no_reserve, fast": [
+    1004,
+    194
+   ],
+   "500 kg, no_reserve, best": [
+    1151,
+    140
+   ],
+   "500 kg, min45, fast": [
+    858,
+    194
+   ],
+   "500 kg, min45, best": [
+    1046,
+    140
+   ],
+   "500 kg, min45_and_100nm, fast": [
+    758,
+    194
+   ],
+   "500 kg, min45_and_100nm, best": [
+    945,
+    140
+   ],
+   "1000 kg, no_reserve, fast": [
+    997,
+    194
+   ],
+   "1000 kg, no_reserve, best": [
+    1135,
+    145
+   ],
+   "1000 kg, min45, fast": [
+    851,
+    194
+   ],
+   "1000 kg, min45, best": [
+    1029,
+    140
+   ],
+   "1000 kg, min45_and_100nm, fast": [
+    750,
+    194
+   ],
+   "1000 kg, min45_and_100nm, best": [
+    928,
+    140
+   ]
+  }
+ }
+}

@@ -1,0 +1,245 @@
+{
+ "climb": [
+  {
+   "case": "Do 228 NG: 400 ft/min published, 258 predicted; slope at 103 kt",
+   "predicted": 2.478,
+   "published": 3.84,
+   "unit": "%",
+   "how": "frozen",
+   "passed": false
+  },
+  {
+   "case": "Twin Otter 400: 340 ft/min published, 232 predicted; slope at 87 kt",
+   "predicted": 2.643,
+   "published": 3.88,
+   "unit": "%",
+   "how": "formula only; drag from NASA TM-83564",
+   "passed": false
+  },
+  {
+   "case": "ATR 42-320, low drag: certified at 16,700 kg, so at least 2.4% at 15 C",
+   "predicted": 2.37,
+   "published": ">=2.4",
+   "unit": "%",
+   "how": "formula only",
+   "passed": true
+  },
+  {
+   "case": "ATR 42-320, high drag: certified at 16,700 kg, so at least 2.4% at 15 C",
+   "predicted": 1.636,
+   "published": ">=2.4",
+   "unit": "%",
+   "how": "formula only",
+   "passed": true
+  },
+  {
+   "case": "Dash 8-100: certified at 15,600 kg, so at least 2.4% at 15 C",
+   "predicted": 3.558,
+   "published": ">=2.4",
+   "unit": "%",
+   "how": "frozen",
+   "passed": true
+  },
+  {
+   "case": "CASA C-212-400: certified at 7,700 kg, so at least 2.4% at 15 C",
+   "predicted": 2.034,
+   "published": ">=2.4",
+   "unit": "%",
+   "how": "frozen; rule basis recalled",
+   "passed": true
+  },
+  {
+   "case": "DHC-515 utility (CL-415 airframe): certified at 18,597 kg, so at least 2.4% at 15 C",
+   "predicted": 1.024,
+   "published": ">=2.4",
+   "unit": "%",
+   "how": "formula only; drag from US Army CL-215 tests",
+   "passed": false
+  },
+  {
+   "case": "ATR 42-320 one-engine net ceiling 10,940 ft, power ~ density^1.0",
+   "predicted": -1.532,
+   "published": 1.1,
+   "unit": "%",
+   "how": "formula only; 25.123 net = gross - 1.1",
+   "passed": false
+  },
+  {
+   "case": "ATR 42-320 one-engine net ceiling 10,940 ft, power ~ density^0.7",
+   "predicted": -0.875,
+   "published": 1.1,
+   "unit": "%",
+   "how": "formula only; 25.123 net = gross - 1.1",
+   "passed": false
+  }
+ ],
+ "fuel": [
+  {
+   "case": "ATR 42-320 cruise flow, FL170, all cruise power (-4%)",
+   "predicted": 561.632,
+   "published": 584,
+   "unit": "kg/h",
+   "how": "formula only",
+   "passed": true
+  },
+  {
+   "case": "ATR 42-320 block fuel 200 nm, 250 kt, low drag (+20%)",
+   "predicted": 603.524,
+   "published": 504,
+   "unit": "kg",
+   "how": "formula only",
+   "passed": false
+  },
+  {
+   "case": "ATR 42-320 block fuel 200 nm, 250 kt, high drag (+40%)",
+   "predicted": 704.243,
+   "published": 504,
+   "unit": "kg",
+   "how": "formula only",
+   "passed": false
+  },
+  {
+   "case": "ATR 42-320 block fuel 300 nm, 250 kt, low drag (+17%)",
+   "predicted": 800.511,
+   "published": 682,
+   "unit": "kg",
+   "how": "formula only",
+   "passed": false
+  },
+  {
+   "case": "ATR 42-320 block fuel 300 nm, 250 kt, high drag (+40%)",
+   "predicted": 952.025,
+   "published": 682,
+   "unit": "kg",
+   "how": "formula only",
+   "passed": false
+  },
+  {
+   "case": "Twin Otter 400 flow at 182 kt, 10,000 ft (-3%)",
+   "predicted": 263.797,
+   "published": 272.154,
+   "unit": "kg/h",
+   "how": "formula only; NASA drag",
+   "passed": true
+  },
+  {
+   "case": "Twin Otter 400 loiter flow at 94 kt indicated, 10,000 ft (-22%)",
+   "predicted": 127.126,
+   "published": 163.2924,
+   "unit": "kg/h",
+   "how": "formula only; NASA drag",
+   "passed": false
+  },
+  {
+   "case": "Twin Otter 400 fuel for 250 nm and 45 min with 1476 kg (-3%)",
+   "predicted": 614.276,
+   "published": 636,
+   "unit": "kg",
+   "how": "formula only; empty 7,845 lb",
+   "passed": true
+  },
+  {
+   "case": "Do 228 NG flow at top speed, all power, sea level (-0%)",
+   "predicted": 389.545,
+   "published": 390.28499999999997,
+   "unit": "kg/h",
+   "how": "formula only; height assumed",
+   "passed": true
+  },
+  {
+   "case": "CL-415 ferry with 500 kg, no reserve (+14% fuel per nm)",
+   "predicted": 1151,
+   "published": 1310,
+   "unit": "nm",
+   "how": "frozen",
+   "passed": false
+  },
+  {
+   "case": "CL-415 ferry, no payload, against DHC-515 (+8% fuel per nm)",
+   "predicted": 1168,
+   "published": 1260,
+   "unit": "nm",
+   "how": "frozen",
+   "passed": true
+  },
+  {
+   "case": "SkyCourier 408, no payload, 45 min and 100 nm (-23% fuel per nm)",
+   "predicted": 1194,
+   "published": 920,
+   "unit": "nm",
+   "how": "frozen; sheet's cruise speed not given",
+   "passed": false
+  },
+  {
+   "case": "Do 228 NG, 547 kg, 45 min (+0% fuel per nm)",
+   "predicted": 1273,
+   "published": 1276,
+   "unit": "nm",
+   "how": "frozen; reserve not stated",
+   "passed": true
+  },
+  {
+   "case": "CASA C-212, 2,700 kg, 45 min (-11% fuel per nm)",
+   "predicted": 504,
+   "published": 451,
+   "unit": "nm",
+   "how": "frozen, but answer seen in our own table before",
+   "passed": false
+  },
+  {
+   "case": "CL-415 flow at long-range 140 kt, against DHC-515 (-12%)",
+   "predicted": 527.735,
+   "published": 597,
+   "unit": "kg/h",
+   "how": "formula only; US Army drag",
+   "passed": false
+  }
+ ],
+ "drag": [
+  {
+   "case": "Grumman G-111 flying boat (+29%)",
+   "predicted": 3.214,
+   "published": 2.5,
+   "unit": "m2",
+   "how": "not blind; shape est",
+   "passed": false
+  },
+  {
+   "case": "CL-215 flying boat (-10%)",
+   "predicted": 3.927,
+   "published": 4.37,
+   "unit": "m2",
+   "how": "AP-007 frozen; US Army climb tests",
+   "passed": true
+  },
+  {
+   "case": "PBY-5A flying boat (-4%)",
+   "predicted": 3.855,
+   "published": 4.02,
+   "unit": "m2",
+   "how": "AP-007; answer seen before",
+   "passed": true
+  },
+  {
+   "case": "Twin Otter (+1%)",
+   "predicted": 1.777,
+   "published": 1.75,
+   "unit": "m2",
+   "how": "AP-007 frozen; NASA flight test",
+   "passed": true
+  },
+  {
+   "case": "CASA C-212 box twin, power at height by generator (+11%)",
+   "predicted": 1.973,
+   "published": 1.77,
+   "unit": "m2",
+   "how": "AP-007 frozen; 191 kt at 10,000 ft",
+   "passed": true
+  }
+ ],
+ "g111_drag_m2": [
+  2.1447626829426407,
+  2.9583256874191175,
+  2.396406768038603
+ ]
+}

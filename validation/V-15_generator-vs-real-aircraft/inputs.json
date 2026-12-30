@@ -1,0 +1,17 @@
+{
+ "about": "Published weight, wing, power and top cruise speed only. Read on 2026-12-29 through a page reader told to leave out range and climb, so that the answers stayed closed. est = our estimate; recalled = from memory, not opened. oei_kw is the takeoff power available after an engine failure.",
+ "aircraft": {
+  "ATR 42-300": {"mtow_kg": 16700, "empty_kg": 10285, "fuel_kg": 4500, "span_m": 24.57, "area_m2": 54.5, "cont_kw": 1342, "oei_kw": 1491, "prop_m": 3.96, "cl_takeoff": 2.0, "cl_clean": 1.5, "cruise_kt": 261, "cruise_ft": 17000, "trip_ft": 20000, "payloads_kg": [4000, 4560, 5000],
+   "source": "en.wikipedia.org/wiki/ATR_42: span, area, empty, fuel, cruise, 2,000 shp. recalled: takeoff limit 16,700 kg, normal rating 1,800 shp, propeller 13 ft. est: lift coefficients, heights"},
+  "Dash 8-100": {"mtow_kg": 15600, "empty_kg": 10477, "fuel_kg": 2530, "span_m": 25.89, "area_m2": 54.4, "cont_kw": 1342, "oei_kw": 1491, "prop_m": 3.96, "cl_takeoff": 2.1, "cl_clean": 1.5, "cruise_kt": 270, "cruise_ft": 15000, "trip_ft": 20000, "payloads_kg": [3000, 3500, 4047],
+   "source": "en.wikipedia.org/wiki/De_Havilland_Canada_Dash_8. recalled: 2,000 shp after an engine failure, propeller 13 ft. est: lift coefficients, heights, fuel 0.8 kg/L"},
+  "CASA C-212-400": {"mtow_kg": 7700, "empty_kg": 3780, "fuel_kg": 1600, "span_m": 20.28, "area_m2": 41.0, "cont_kw": 671, "oei_kw": 690, "prop_m": 2.74, "cl_takeoff": 2.0, "cl_clean": 1.5, "gear_m2": 0, "cruise_kt": 191, "cruise_ft": 10000, "trip_ft": 10000, "payloads_kg": [1192, 1700, 2700],
+   "source": "en.wikipedia.org/wiki/CASA_C-212_Aviocar. Fixed wheels are inside the drag worked out from speed. recalled: 925 hp with automatic reserve. est: lift coefficients"},
+  "Do 228 NG": {"mtow_kg": 6575, "empty_kg": 3900, "fuel_kg": 1885, "span_m": 16.97, "area_m2": 32.0, "cont_kw": 579, "oei_kw": 579, "prop_m": 2.5, "cl_takeoff": 1.9, "cl_clean": 1.5, "cruise_kt": 223, "cruise_ft": 10000, "trip_ft": 10000, "payloads_kg": [547, 1800, 1960],
+   "source": "en.wikipedia.org/wiki/Dornier_228. est: height, lift coefficients"},
+  "SkyCourier 408": {"mtow_kg": 8618, "empty_kg": 5200, "fuel_kg": 2189, "span_m": 22.02, "area_m2": 40.97, "cont_kw": 828, "oei_kw": 828, "prop_m": 2.79, "cl_takeoff": 2.0, "cl_clean": 1.5, "cruise_kt": 210, "cruise_ft": 10000, "trip_ft": 10000, "payloads_kg": [0, 2268, 2722],
+   "source": "en.wikipedia.org/wiki/Cessna_408_SkyCourier. recalled: propeller 110 in. est: height, 200 kg of crew and kit on a 5,000 kg freighter"},
+  "CL-415": {"mtow_kg": 19890, "empty_kg": 13608, "fuel_kg": 4650, "span_m": 28.6, "area_m2": 100.0, "cont_kw": 1775, "oei_kw": 1775, "prop_m": 3.97, "cl_takeoff": 2.0, "cl_clean": 1.5, "cruise_kt": 194, "cruise_ft": 10000, "trip_ft": 10000, "payloads_kg": [0, 500, 1000],
+   "source": "en.wikipedia.org/wiki/Canadair_CL-415. est: height, lift coefficients"}
+ }
+}

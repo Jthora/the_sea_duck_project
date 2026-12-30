@@ -1,7 +1,9 @@
 # AP-018: one generator for a whole family of Sea Ducks
 
-**Class:** A explore &nbsp; **Status:** draft. An independent check of this code is running
+**Class:** A explore &nbsp; **Status:** draft. A second AI agent checked it and [found errors](../../validation/V-15_generator-vs-real-aircraft/README.md)
 **Date:** 2026-12-29, about 22:10 to 22:32 CST &nbsp; **Prepared by:** AI agent (see [ai-use.md](ai-use.md)) &nbsp; **Checked by:** nobody yet
+
+> **Read this first.** The [check against real aircraft](../../validation/V-15_generator-vs-real-aircraft/README.md) missed its pass mark. The sums are right, but some rules are too kind and others too harsh. Together, the proposed fixes bring 17 tonnes down to about **1,000 to 1,500 kg** of cargo. The true figure could lie anywhere from none to 2,400 kg. The tables below are the first version, and they will be replaced once the other checks are in.
 
 **The trip:** 650 nautical miles (nm) from Ecuador to the Galápagos with cargo, unload, and 650 back without refuelling.
 
@@ -63,7 +65,7 @@ Each change is tried alone at 17 tonnes, with the engine and wing chosen again e
 | At its military weight of 17.0 t | 2,050 to 2,930 kg | **-1.4 to -0.6%. It cannot climb** |
 | At its civil weight of 13.9 t | None to 440 kg | 1.5 to 2.3% |
 
-**The rival's 2.2 tonnes needs its military weight.** The [civil version](../../data/comparable-aircraft.csv) was approved at 13,882 kg on land. By our sums, a 17-tonne Sea Duck with the package beats a civil Albatross clearly. A new approval at a higher weight could change that. The turboprop weights and drag are our estimates.
+**The rival's 2.2 tonnes needs its military weight.** The [civil version](../../data/comparable-aircraft.csv) was approved at 13,882 kg on land. **That comparison was unfair.** We gave our aircraft better engines and a higher cruise, and the Albatross neither. With the same help and Grumman's own range figures, a civil Albatross carries [about 750 to 1,460 kg](../../validation/V-15_generator-vs-real-aircraft/README.md), roughly level with ours. The turboprop weights and drag are our estimates.
 
 ## Checks at 17 tonnes with the package
 

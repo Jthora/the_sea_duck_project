@@ -19,8 +19,8 @@ Each folder here answers one question in a way that another person can repeat. A
 | [AP-014](AP-014_cargo-first/README.md) | If cargo comes first, is watching the waves enough, and which wing and engine carry the most? | Enough in sheltered water, not in open channels. The best engine depends on a propeller figure we have only guessed |
 | [AP-015](AP-015_motor-boost/README.md) | How good must an electric motor be to help the first aircraft? | About 60 kW per side could win back most hot-day cargo. The battery matters more than the motor |
 | [AP-016](AP-016_galapagos-benchmark/README.md) | Can it fly cargo from Ecuador to the Galápagos and back? | About 400 kg if it refuels on the islands. Without refuelling, it needs to be about 12 to 15 tonnes |
-| [AP-017](AP-017_what-limits-us/README.md) | Which limits stop the round trip, and what does each cost? | Our own 19,000 lb limit costs the most. At about 15 tonnes a Sea Duck could match an Albatross with turboprops |
-| [AP-018](AP-018_aircraft-generator/README.md) | What does each size from 8.6 to 20 tonnes deliver, once it can climb on one engine? | At 17 tonnes, about 1,600 kg out and back with near-term improvements. Almost nothing with today's technology |
+| [AP-017](AP-017_what-limits-us/README.md) | Which limits stop the round trip, and what does each cost? | Our own 19,000 lb limit costs the most. Its figures for larger aircraft were too hopeful: see AP-018 |
+| [AP-018](AP-018_aircraft-generator/README.md) | What does each size from 8.6 to 20 tonnes deliver, once it can climb on one engine? | At 17 tonnes, about 1,000 to 1,500 kg out and back with near-term improvements, after [a check against real aircraft](../validation/V-15_generator-vs-real-aircraft/README.md). Almost nothing with today's technology |
 
 To start one, copy `_template/` to a name such as `AP-001_empty-weight/`. Add the folders you need: `inputs/`, `model/`, `environment/`, `verification/`, `validation/`, `results/` and `review/`.
 
