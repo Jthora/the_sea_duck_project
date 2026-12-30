@@ -3,6 +3,7 @@
 | Folder | What is inside | Made with |
 |---|---|---|
 | [concept/](concept/) | The aircraft shown in the README, plus the scripts for its pictures | build123d and Blender |
+| [slim/](slim/) | The slimmer aircraft with wheels down, wing struts, inner door, rear deck and lifting cover | build123d and Blender |
 | [layout/](layout/) | Hold, ramp, doors, engines, wheels, people and tanks placed inside the concept, with 25 fit checks | build123d |
 | [systems/](systems/README.md) | Electrical loads, wiring diagrams, hazards and a simulated cockpit | Python |
 | [energy/](energy/README.md) | Solar and energy calculations | Python |
@@ -20,6 +21,8 @@ blender -b -P models/concept/render.py -- hero picture.png 900 16
 The first command writes `concept.step` for CAD programs, an `stl` folder for Blender, and `checks.json` with the main measurements. In the second, 900 is the picture width and 16 is the quality. The picture always fits the frame, whatever the wingspan. Replace `hero` with `sections` for the pulled-apart view or `studio` for a plain background.
 
 To look around the aircraft in Blender, use `studio aircraft.blend` and open the file it saves.
+
+For the slimmer aircraft, `python models/slim/slim.py --open 55` writes `output/slim/` with the rear cover raised. It has a fixed size for now. [AP-011](../analysis/AP-011_slim-aircraft/README.md) explains its choices.
 
 On a Mac, use `/Applications/Blender.app/Contents/MacOS/Blender` in place of `blender`.
 

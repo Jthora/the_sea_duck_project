@@ -1,0 +1,134 @@
+{
+ "status": "estimate, not approved for any use",
+ "concept": {
+  "space 6 + tail": {
+   "tail_space_m3": 11.0,
+   "sealed_share_needed": 0.05,
+   "sealed_m3": 0.5,
+   "floats_at_deg": 20.3
+  },
+  "hold + tail": {
+   "tail_space_m3": 11.0,
+   "sealed_share_needed": 0.2,
+   "sealed_m3": 2.2,
+   "floats_at_deg": 18.7
+  }
+ },
+ "slim, whole hull open to the sea": {
+  "hull_volume_m3": 56.4,
+  "water_to_push_aside_m3": 8.62,
+  "already_pushed_aside_by_the_materials_m3": 3.2,
+  "still_needed_m3": 5.4,
+  "space_inside_the_wing_m3": 15.2
+ },
+ "sources": [
+  {
+   "what": "Liquid hydrogen, 42 kg, Shuttle-class tank",
+   "outside_m3": 1.0,
+   "weight_kg": 145,
+   "lift_afloat_kg": 853,
+   "share_of_need": 0.18,
+   "note": "0.08 m of insulation and shell (est); 103 kg empty for 42 kg"
+  },
+  {
+   "what": "Hydrogen gas, 100 kg at 350 bar",
+   "outside_m3": 5.0,
+   "weight_kg": 1730,
+   "lift_afloat_kg": 3270,
+   "share_of_need": 0.92,
+   "note": "24 kg/m3 at 350 bar; walls add 20% (est); 1,630 kg of cylinders installed"
+  },
+  {
+   "what": "Sealed foam blocks",
+   "outside_m3": 5.42,
+   "weight_kg": 163,
+   "lift_afloat_kg": 5260,
+   "share_of_need": 1.0,
+   "note": "30 kg/m3 closed-cell foam (est)"
+  },
+  {
+   "what": "Sealed dry bays in the wing",
+   "outside_m3": 5.42,
+   "weight_kg": 4,
+   "lift_afloat_kg": 5418,
+   "share_of_need": 1.0,
+   "note": "0.8 kg/m3 for sealing (est). The wing must leak nowhere"
+  },
+  {
+   "what": "Gas bags that inflate when wet",
+   "outside_m3": 5.42,
+   "weight_kg": 38,
+   "lift_afloat_kg": 5384,
+   "share_of_need": 1.0,
+   "note": "7 kg/m3 with bottle (est)"
+  }
+ ],
+ "hydrogen_gas_lift_in_air_kg_per_kg": 13.4,
+ "slim, two spaces flooded, 8,618 kg": {
+  "walls_x_m": [
+   0,
+   0.93,
+   3.62,
+   5.43,
+   7.24,
+   8.02,
+   10.01,
+   11.42,
+   13.3,
+   13.35
+  ],
+  "pairs": 16,
+  "pairs_that_float": 16,
+  "angle_by_pair_deg": {
+   "space 1 + space 2": 3.0,
+   "space 2 + space 3": -4.4,
+   "space 3 + space 4": 1.1,
+   "space 4 + space 5": 3.3,
+   "space 5 + space 6": 5.2,
+   "space 6 + space 7": 7.5,
+   "space 7 + space 8": 22.7,
+   "space 8 + space 9": 7.6,
+   "hold + space 2": 3.0,
+   "hold + space 3": 2.4,
+   "hold + space 4": 3.3,
+   "hold + space 5": 4.2,
+   "hold + space 6": 5.1,
+   "hold + space 7": 5.4,
+   "hold + space 8": 7.4,
+   "hold + space 9": 4.2
+  },
+  "worst_pair": "space 7 + space 8",
+  "worst_pair_with_sealed_volume": [
+   {
+    "sealed_share": 0,
+    "sealed_m3": 0.0,
+    "foam_kg": 0,
+    "rest_deg": 22.7
+   },
+   {
+    "sealed_share": 0.2,
+    "sealed_m3": 1.8,
+    "foam_kg": 54,
+    "rest_deg": 9.8
+   },
+   {
+    "sealed_share": 0.4,
+    "sealed_m3": 3.6,
+    "foam_kg": 107,
+    "rest_deg": 6.9
+   },
+   {
+    "sealed_share": 0.6,
+    "sealed_m3": 5.4,
+    "foam_kg": 161,
+    "rest_deg": 5.6
+   },
+   {
+    "sealed_share": 0.8,
+    "sealed_m3": 7.1,
+    "foam_kg": 214,
+    "rest_deg": 4.8
+   }
+  ]
+ }
+}

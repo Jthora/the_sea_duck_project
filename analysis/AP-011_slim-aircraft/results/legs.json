@@ -1,0 +1,112 @@
+{
+ "status": "estimate, not approved for any use",
+ "loads_kN": {
+  "level landing": [
+   105.7,
+   0.0,
+   26.4
+  ],
+  "side load inward": [
+   56.2,
+   -42.3,
+   0.0
+  ],
+  "side load outward": [
+   56.2,
+   27.9,
+   0.0
+  ],
+  "braking": [
+   56.2,
+   0.0,
+   45.0
+  ]
+ },
+ "A_arms_on_hull": {
+  "arm_m": 1.077789330489351,
+  "lower_pivot": [
+   0.95,
+   1.045
+  ],
+  "upper_pivot": [
+   0.805,
+   1.308
+  ],
+  "swing_deg": 130.4327316395386,
+  "worst_kN": {
+   "lower": [
+    319,
+    -248
+   ],
+   "upper": [
+    203,
+    -203
+   ],
+   "shock": [
+    0,
+    -213
+   ]
+  },
+  "tubes_kg": {
+   "lower": 7.890845079998487,
+   "upper": 7.173495527271351,
+   "shock": 7.66299923287668,
+   "upright": 7.760416424859036
+  },
+  "side_kg": {
+   "arms, shock absorber, upright": 45.7,
+   "wheel, tyre, brake": 48,
+   "door in the hull side, seals": 14,
+   "folding jack and locks": 9,
+   "stronger hull frames at the pivots": 20
+  },
+  "both_kg": 273.4632687950167,
+  "track_m": 3.64,
+  "tip_over_deg": 61.6159115821433
+ },
+ "B_legs_under_booms": {
+  "leg_m": 3.341,
+  "leg_diameter_m": 0.26,
+  "sway_if_only_strong_enough_m": 0.19,
+  "brace_joint_z": 2.85,
+  "thickest_wall_mm": 4.8,
+  "side_bending_kNm": 152,
+  "brace_kN": 356,
+  "tubes_kg": {
+   "leg": 53.556151536420955,
+   "brace": 4.767777063032233,
+   "pivot_tube": 5.005251349441339,
+   "leg made stiff enough": 48.46522448598644
+  },
+  "side_kg": {
+   "leg, brace, pivot": 167.7,
+   "wheel, tyre, brake": 48,
+   "doors in the boom": 9,
+   "folding jack and locks": 12,
+   "boom made good around a 3.7 m opening": 18
+  },
+  "both_kg": 509.38321330464294,
+  "track_m": 7.1,
+  "tip_over_deg": 46.91308784453974,
+  "fit": {
+   "wheel_middle_x": 11.69,
+   "boom_radius_m": 0.416,
+   "needed_radius_m": 0.394,
+   "spare_m": -0.018
+  }
+ },
+ "C_stub_floats": {
+  "side_kg": {
+   "leg, brace, pivot": 17.2,
+   "wheel, tyre, brake": 48,
+   "beam through the stub float": 17.5,
+   "doors and seals": 10,
+   "folding jack and locks": 7,
+   "stronger hull frames": 15
+  },
+  "both_kg": 229.45270309577998,
+  "track_m": 3.64,
+  "note": "The stub floats are taken to weigh the same as the wing-tip floats they replace, and add about 0.09 m2 of drag area (airframe think tank, estimates)",
+  "tip_over_deg": 61.6159115821433
+ }
+}

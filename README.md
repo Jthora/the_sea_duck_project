@@ -18,7 +18,7 @@ Updated 29 December 2026.
 
 | Ready to use | Being worked on | Still ahead |
 |---|---|---|
-| Resizable concept model, with an inside layout | A lighter, slicker airframe | Working doors, ramp and folding wheels |
+| Resizable concept model, with an inside layout | [A slimmer aircraft](#the-slimmer-aircraft), now drawn in 3D | Its wheel bays, joints and inner structure |
 | Sizing and range calculator | Better drag and weight estimates | A design that passes every check |
 | First weight, floating, stability and takeoff checks | A virtual test lab that replays real 1930s and 1940s tank tests | Scale models, test parts, prototype |
 | [566 technology cards](docs/technology-cards.pdf) | Open designs that work around patents | A qualified engineer's review |
@@ -57,6 +57,14 @@ Want to resize the aircraft itself? The [getting-started guide](docs/getting-sta
 These are planning figures. The biggest problem is empty weight: every extra kilogram of aircraft is a kilogram less of cargo or fuel. The [problem list](docs/problems.md) shows the hard parts, a proposed fix for each, and the test that would settle it.
 
 Every shape in the pictures comes from one [short script](models/concept/concept.py). Change the wingspan and the whole aircraft follows.
+
+## The slimmer aircraft
+
+![The slimmer aircraft on its wheels, seen from the front: a narrow white and teal boat hull, a high wing on struts, two propellers and wing-tip floats.](docs/images/slim-front.jpg)
+
+![The same aircraft from behind. The rear cover is raised above a low cargo deck, and an orange door closes the hold.](docs/images/slim-rear.jpg)
+
+This is where the design is heading. The hull is 2.1 m wide instead of 3.4 m, which should save about a tonne and a lot of drag. On paper it balances, floats with its rear deck above the water, and stays afloat with any two neighbouring spaces flooded. Its weight and drag are still estimates, and nobody outside the project has checked them. [See what works and what doesn't](analysis/AP-011_slim-aircraft/README.md).
 
 ## Built in sections
 
