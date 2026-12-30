@@ -1,0 +1,395 @@
+{
+ "status": "estimate, not approved for any use",
+ "worth_in_kg_of_cargo": {
+  "200 nm": {
+   "100 kg less empty weight": 100.0,
+   "10% less fuel burned by the engines": 79.3,
+   "0.1 m2 less drag area": 13.1,
+   "1% better propeller": 4.7,
+   "1 m more span, weight not counted": 10.4
+  },
+  "300 nm": {
+   "100 kg less empty weight": 100.0,
+   "10% less fuel burned by the engines": 99.7,
+   "0.1 m2 less drag area": 16.5,
+   "1% better propeller": 5.9,
+   "1 m more span, weight not counted": 12.8
+  },
+  "600 nm": {
+   "100 kg less empty weight": 100.0,
+   "10% less fuel burned by the engines": 159.0,
+   "0.1 m2 less drag area": 26.7,
+   "1% better propeller": 9.4,
+   "1 m more span, weight not counted": 19.0
+  },
+  "1000 nm": {
+   "100 kg less empty weight": 100.0,
+   "10% less fuel burned by the engines": 234.1,
+   "0.1 m2 less drag area": 40.0,
+   "1% better propeller": 13.6,
+   "1 m more span, weight not counted": 25.4
+  }
+ },
+ "best_combinations": {
+  "cautious, 300 nm, normal day": [
+   {
+    "cargo_kg": 1293,
+    "options": [
+     "Lighter structure",
+     "Closer backup landing places",
+     "One pilot, computer as backup"
+    ]
+   },
+   {
+    "cargo_kg": 1284,
+    "options": [
+     "Better propeller blades",
+     "Lighter structure",
+     "Closer backup landing places",
+     "One pilot, computer as backup"
+    ]
+   },
+   {
+    "cargo_kg": 1273,
+    "options": [
+     "Smoother skin, faired step, smooth flow on the wing",
+     "Lighter structure",
+     "Closer backup landing places",
+     "One pilot, computer as backup"
+    ]
+   }
+  ],
+  "cautious, 300 nm, 30 C day": [
+   {
+    "cargo_kg": 1208,
+    "options": [
+     "Sister engines (PT6A-65B)",
+     "Lighter structure",
+     "Closer backup landing places",
+     "One pilot, computer as backup"
+    ]
+   },
+   {
+    "cargo_kg": 1199,
+    "options": [
+     "Sister engines (PT6A-65B)",
+     "Better propeller blades",
+     "Lighter structure",
+     "Closer backup landing places",
+     "One pilot, computer as backup"
+    ]
+   },
+   {
+    "cargo_kg": 1188,
+    "options": [
+     "Sister engines (PT6A-65B)",
+     "Smoother skin, faired step, smooth flow on the wing",
+     "Lighter structure",
+     "Closer backup landing places",
+     "One pilot, computer as backup"
+    ]
+   }
+  ],
+  "cautious, 600 nm, normal day": [
+   {
+    "cargo_kg": 669,
+    "options": [
+     "Lighter structure",
+     "Closer backup landing places",
+     "One pilot, computer as backup"
+    ]
+   },
+   {
+    "cargo_kg": 664,
+    "options": [
+     "Better propeller blades",
+     "Lighter structure",
+     "Closer backup landing places",
+     "One pilot, computer as backup"
+    ]
+   },
+   {
+    "cargo_kg": 655,
+    "options": [
+     "Smoother skin, faired step, smooth flow on the wing",
+     "Lighter structure",
+     "Closer backup landing places",
+     "One pilot, computer as backup"
+    ]
+   }
+  ],
+  "cautious, 600 nm, 30 C day": [
+   {
+    "cargo_kg": 583,
+    "options": [
+     "Wing 4 m longer, tips give way in gusts",
+     "Lighter structure",
+     "Closer backup landing places",
+     "One pilot, computer as backup"
+    ]
+   },
+   {
+    "cargo_kg": 577,
+    "options": [
+     "Better propeller blades",
+     "Wing 4 m longer, tips give way in gusts",
+     "Lighter structure",
+     "Closer backup landing places",
+     "One pilot, computer as backup"
+    ]
+   },
+   {
+    "cargo_kg": 569,
+    "options": [
+     "Smoother skin, faired step, smooth flow on the wing",
+     "Wing 4 m longer, tips give way in gusts",
+     "Lighter structure",
+     "Closer backup landing places",
+     "One pilot, computer as backup"
+    ]
+   }
+  ],
+  "likely, 300 nm, normal day": [
+   {
+    "cargo_kg": 1544,
+    "options": [
+     "Small turbine run by exhaust heat",
+     "Better propeller blades",
+     "Lighter structure",
+     "Closer backup landing places",
+     "One pilot, computer as backup"
+    ]
+   },
+   {
+    "cargo_kg": 1539,
+    "options": [
+     "Small turbine run by exhaust heat",
+     "Better propeller blades",
+     "Smoother skin, faired step, smooth flow on the wing",
+     "Lighter structure",
+     "Closer backup landing places",
+     "One pilot, computer as backup"
+    ]
+   },
+   {
+    "cargo_kg": 1539,
+    "options": [
+     "Better propeller blades",
+     "Lighter structure",
+     "Closer backup landing places",
+     "One pilot, computer as backup"
+    ]
+   }
+  ],
+  "likely, 300 nm, 30 C day": [
+   {
+    "cargo_kg": 1500,
+    "options": [
+     "GE Catalyst engines",
+     "Small turbine run by exhaust heat",
+     "Better propeller blades",
+     "Lighter structure",
+     "Closer backup landing places",
+     "One pilot, computer as backup"
+    ]
+   },
+   {
+    "cargo_kg": 1497,
+    "options": [
+     "GE Catalyst engines",
+     "Better propeller blades",
+     "Lighter structure",
+     "Closer backup landing places",
+     "One pilot, computer as backup"
+    ]
+   },
+   {
+    "cargo_kg": 1494,
+    "options": [
+     "GE Catalyst engines",
+     "Small turbine run by exhaust heat",
+     "Better propeller blades",
+     "Smoother skin, faired step, smooth flow on the wing",
+     "Lighter structure",
+     "Closer backup landing places",
+     "One pilot, computer as backup"
+    ]
+   }
+  ],
+  "likely, 600 nm, normal day": [
+   {
+    "cargo_kg": 1033,
+    "options": [
+     "Rest one engine, shaft joins both propellers",
+     "Small turbine run by exhaust heat",
+     "Better propeller blades",
+     "Smoother skin, faired step, smooth flow on the wing",
+     "Lighter structure",
+     "Closer backup landing places",
+     "One pilot, computer as backup"
+    ]
+   },
+   {
+    "cargo_kg": 1023,
+    "options": [
+     "Rest one engine, shaft joins both propellers",
+     "Small turbine run by exhaust heat",
+     "Better propeller blades",
+     "Lighter structure",
+     "Closer backup landing places",
+     "One pilot, computer as backup"
+    ]
+   },
+   {
+    "cargo_kg": 1018,
+    "options": [
+     "Rest one engine, shaft joins both propellers",
+     "Small turbine run by exhaust heat",
+     "Smoother skin, faired step, smooth flow on the wing",
+     "Lighter structure",
+     "Closer backup landing places",
+     "One pilot, computer as backup"
+    ]
+   }
+  ],
+  "likely, 600 nm, 30 C day": [
+   {
+    "cargo_kg": 993,
+    "options": [
+     "Rest one engine, shaft joins both propellers",
+     "Small turbine run by exhaust heat",
+     "Better propeller blades",
+     "Smoother skin, faired step, smooth flow on the wing",
+     "Wing 4 m longer, tips give way in gusts",
+     "Lighter structure",
+     "Closer backup landing places",
+     "One pilot, computer as backup"
+    ]
+   },
+   {
+    "cargo_kg": 983,
+    "options": [
+     "Rest one engine, shaft joins both propellers",
+     "Small turbine run by exhaust heat",
+     "Better propeller blades",
+     "Wing 4 m longer, tips give way in gusts",
+     "Lighter structure",
+     "Closer backup landing places",
+     "One pilot, computer as backup"
+    ]
+   },
+   {
+    "cargo_kg": 979,
+    "options": [
+     "Rest one engine, shaft joins both propellers",
+     "Small turbine run by exhaust heat",
+     "Smoother skin, faired step, smooth flow on the wing",
+     "Wing 4 m longer, tips give way in gusts",
+     "Lighter structure",
+     "Closer backup landing places",
+     "One pilot, computer as backup"
+    ]
+   }
+  ],
+  "likely without lighter structure, 300 nm, normal day": [
+   {
+    "cargo_kg": 1224,
+    "options": [
+     "Small turbine run by exhaust heat",
+     "Better propeller blades",
+     "Closer backup landing places"
+    ]
+   },
+   {
+    "cargo_kg": 1219,
+    "options": [
+     "Small turbine run by exhaust heat",
+     "Better propeller blades",
+     "Smoother skin, faired step, smooth flow on the wing",
+     "Closer backup landing places"
+    ]
+   },
+   {
+    "cargo_kg": 1219,
+    "options": [
+     "Better propeller blades",
+     "Closer backup landing places"
+    ]
+   }
+  ],
+  "likely without lighter structure, 300 nm, 30 C day": [
+   {
+    "cargo_kg": 1180,
+    "options": [
+     "GE Catalyst engines",
+     "Small turbine run by exhaust heat",
+     "Better propeller blades",
+     "Closer backup landing places"
+    ]
+   },
+   {
+    "cargo_kg": 1177,
+    "options": [
+     "GE Catalyst engines",
+     "Better propeller blades",
+     "Closer backup landing places"
+    ]
+   },
+   {
+    "cargo_kg": 1174,
+    "options": [
+     "GE Catalyst engines",
+     "Small turbine run by exhaust heat",
+     "Better propeller blades",
+     "Smoother skin, faired step, smooth flow on the wing",
+     "Closer backup landing places"
+    ]
+   }
+  ],
+  "likely without lighter structure, 600 nm, normal day": [
+   {
+    "cargo_kg": 713,
+    "options": [
+     "Rest one engine, shaft joins both propellers",
+     "Small turbine run by exhaust heat",
+     "Better propeller blades",
+     "Smoother skin, faired step, smooth flow on the wing",
+     "Closer backup landing places"
+    ]
+   },
+   {
+    "cargo_kg": 703,
+    "options": [
+     "Rest one engine, shaft joins both propellers",
+     "Small turbine run by exhaust heat",
+     "Better propeller blades",
+     "Closer backup landing places"
+    ]
+   },
+   {
+    "cargo_kg": 698,
+    "options": [
+     "Rest one engine, shaft joins both propellers",
+     "Small turbine run by exhaust heat",
+     "Smoother skin, faired step, smooth flow on the wing",
+     "Closer backup landing places"
+    ]
+   }
+  ]
+ },
+ "jobs": {
+  "out and back with no fuel at the far end, nm each way": {
+   "300 kg left there": 348,
+   "500 kg left there": 299,
+   "1000 kg left there": 175
+  },
+  "water or other load for work within 50 nm of base, kg": 1647,
+  "hot day, same, kg": 1251
+ },
+ "hot_day_cargo_if_the_engine_still_gives_kw": {
+  "744": 729,
+  "760": 840,
+  "783": 999,
+  "800": 1115
+ }
+}

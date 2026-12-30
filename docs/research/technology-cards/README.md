@@ -2,7 +2,7 @@
 
 *Research report. Started 2026-12-29 16:25 CST, finished 2026-12-29 17:13 CST. Later corrections are in [decisions](../../decisions.md).*
 
-AI agents collected 566 cards about technologies and other people's projects. Together, the fuel-saving ideas might cut trip fuel by **about 7% on a cautious estimate and 28% on an optimistic one**. None has been tested on our shape. The best first steps are a towed hull model and a part-by-part weight study.
+AI agents collected 566 cards about technologies and other people's projects. Together, the fuel-saving ideas might cut trip fuel by **about 7% on a cautious estimate and 28% on an optimistic one**. None has been tested on our shape. **These figures are for the first, wide aircraft on a 600 nm trip.** For the slim aircraft over 300 nm, most of these gadgets weigh more than they save: see [AP-013](../../../analysis/AP-013_card-gains/README.md). The best first steps are a towed hull model and a part-by-part weight study.
 
 The [cards](../../../data/technologies/cards/) hold the sources, rights and suggested tests; the [guide](../../../data/technologies/README.md) explains them.
 

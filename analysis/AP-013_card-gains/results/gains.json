@@ -1,0 +1,1443 @@
+{
+ "status": "estimate, not approved for any use",
+ "check_fuel_kg": [
+  1096.9146067778893,
+  1097.311467757616
+ ],
+ "now": {
+  "cargo_300_nm_kg": 1115,
+  "cargo_300_nm_hot_day_kg": 728,
+  "cargo_600_nm_kg": 492,
+  "range_1000_kg_nm": 355,
+  "range_500_kg_nm": 596,
+  "fuel_300_nm_500_kg": 642,
+  "climb_hot_pct": 1.3,
+  "hot_day_takeoff_limit_kg": 8210,
+  "water_run_m": 764,
+  "least_spare_thrust_pct": 35,
+  "landing_stall_kt": 62.3,
+  "landing_energy_vs_now": 1.0
+ },
+ "options": {
+  "Bigger ordinary engines (PT6A-67D)": {
+   "group": "Engine",
+   "cards": "no card",
+   "why": "certified; 12.5 kg more each plus stronger mounts (est)",
+   "inputs": {
+    "kg": [
+     70,
+     40,
+     25
+    ],
+    "power": [
+     954,
+     954,
+     954
+    ],
+    "size": [
+     906,
+     906,
+     906
+    ]
+   },
+   "significant": [
+    "hot-day cargo"
+   ],
+   "significant_even_if_cautious": [
+    "hot-day cargo"
+   ],
+   "cautious": {
+    "cargo_300_nm_kg": 983,
+    "cargo_300_nm_hot_day_kg": 983,
+    "cargo_600_nm_kg": 321,
+    "range_1000_kg_nm": 292,
+    "range_500_kg_nm": 518,
+    "fuel_300_nm_500_kg": 682,
+    "climb_hot_pct": 3.4,
+    "hot_day_takeoff_limit_kg": 8618,
+    "water_run_m": 506,
+    "least_spare_thrust_pct": 58,
+    "landing_stall_kt": 62.3,
+    "landing_energy_vs_now": 1.0
+   },
+   "likely": {
+    "cargo_300_nm_kg": 1013,
+    "cargo_300_nm_hot_day_kg": 1013,
+    "cargo_600_nm_kg": 351,
+    "range_1000_kg_nm": 306,
+    "range_500_kg_nm": 532,
+    "fuel_300_nm_500_kg": 681,
+    "climb_hot_pct": 3.4,
+    "hot_day_takeoff_limit_kg": 8618,
+    "water_run_m": 506,
+    "least_spare_thrust_pct": 58,
+    "landing_stall_kt": 62.3,
+    "landing_energy_vs_now": 1.0
+   },
+   "hopeful": {
+    "cargo_300_nm_kg": 1028,
+    "cargo_300_nm_hot_day_kg": 1028,
+    "cargo_600_nm_kg": 366,
+    "range_1000_kg_nm": 312,
+    "range_500_kg_nm": 539,
+    "fuel_300_nm_500_kg": 680,
+    "climb_hot_pct": 3.4,
+    "hot_day_takeoff_limit_kg": 8618,
+    "water_run_m": 506,
+    "least_spare_thrust_pct": 58,
+    "landing_stall_kt": 62.3,
+    "landing_energy_vs_now": 1.0
+   }
+  },
+  "Sister engines (PT6A-65B)": {
+   "group": "Engine",
+   "cards": "no card",
+   "why": "EASA IM.E.078: 225 kg against 221, 875 kW against 783, full power up to 43 C against 25",
+   "inputs": {
+    "kg": [
+     40,
+     20,
+     8
+    ],
+    "power": [
+     875,
+     875,
+     875
+    ],
+    "size": [
+     875,
+     875,
+     875
+    ],
+    "hot": [
+     1,
+     1,
+     1
+    ]
+   },
+   "significant": [
+    "hot-day cargo"
+   ],
+   "significant_even_if_cautious": [
+    "hot-day cargo"
+   ],
+   "cautious": {
+    "cargo_300_nm_kg": 1028,
+    "cargo_300_nm_hot_day_kg": 1028,
+    "cargo_600_nm_kg": 377,
+    "range_1000_kg_nm": 313,
+    "range_500_kg_nm": 543,
+    "fuel_300_nm_500_kg": 672,
+    "climb_hot_pct": 3.0,
+    "hot_day_takeoff_limit_kg": 8618,
+    "water_run_m": 597,
+    "least_spare_thrust_pct": 48,
+    "landing_stall_kt": 62.3,
+    "landing_energy_vs_now": 1.0
+   },
+   "likely": {
+    "cargo_300_nm_kg": 1048,
+    "cargo_300_nm_hot_day_kg": 1048,
+    "cargo_600_nm_kg": 397,
+    "range_1000_kg_nm": 322,
+    "range_500_kg_nm": 552,
+    "fuel_300_nm_500_kg": 671,
+    "climb_hot_pct": 3.0,
+    "hot_day_takeoff_limit_kg": 8618,
+    "water_run_m": 597,
+    "least_spare_thrust_pct": 48,
+    "landing_stall_kt": 62.3,
+    "landing_energy_vs_now": 1.0
+   },
+   "hopeful": {
+    "cargo_300_nm_kg": 1060,
+    "cargo_300_nm_hot_day_kg": 1060,
+    "cargo_600_nm_kg": 409,
+    "range_1000_kg_nm": 327,
+    "range_500_kg_nm": 558,
+    "fuel_300_nm_500_kg": 670,
+    "climb_hot_pct": 3.0,
+    "hot_day_takeoff_limit_kg": 8618,
+    "water_run_m": 597,
+    "least_spare_thrust_pct": 48,
+    "landing_stall_kt": 62.3,
+    "landing_energy_vs_now": 1.0
+   }
+  },
+  "GE Catalyst engines": {
+   "group": "Engine",
+   "cards": "ENG-026",
+   "why": "maker claims up to 18% less fuel; weight not found, so est",
+   "inputs": {
+    "kg": [
+     140,
+     80,
+     40
+    ],
+    "power": [
+     970,
+     970,
+     970
+    ],
+    "size": [
+     906,
+     906,
+     906
+    ],
+    "sfc": [
+     0.95,
+     0.9,
+     0.82
+    ]
+   },
+   "significant": [
+    "hot-day cargo"
+   ],
+   "significant_even_if_cautious": [
+    "hot-day cargo"
+   ],
+   "cautious": {
+    "cargo_300_nm_kg": 965,
+    "cargo_300_nm_hot_day_kg": 965,
+    "cargo_600_nm_kg": 336,
+    "range_1000_kg_nm": 284,
+    "range_500_kg_nm": 521,
+    "fuel_300_nm_500_kg": 653,
+    "climb_hot_pct": 3.5,
+    "hot_day_takeoff_limit_kg": 8618,
+    "water_run_m": 491,
+    "least_spare_thrust_pct": 60,
+    "landing_stall_kt": 62.3,
+    "landing_energy_vs_now": 1.0
+   },
+   "likely": {
+    "cargo_300_nm_kg": 1078,
+    "cargo_300_nm_hot_day_kg": 1078,
+    "cargo_600_nm_kg": 480,
+    "range_1000_kg_nm": 339,
+    "range_500_kg_nm": 590,
+    "fuel_300_nm_500_kg": 621,
+    "climb_hot_pct": 3.5,
+    "hot_day_takeoff_limit_kg": 8618,
+    "water_run_m": 491,
+    "least_spare_thrust_pct": 60,
+    "landing_stall_kt": 62.3,
+    "landing_energy_vs_now": 1.0
+   },
+   "hopeful": {
+    "cargo_300_nm_kg": 1203,
+    "cargo_300_nm_hot_day_kg": 1203,
+    "cargo_600_nm_kg": 656,
+    "range_1000_kg_nm": 411,
+    "range_500_kg_nm": 687,
+    "fuel_300_nm_500_kg": 570,
+    "climb_hot_pct": 3.5,
+    "hot_day_takeoff_limit_kg": 8618,
+    "water_run_m": 491,
+    "least_spare_thrust_pct": 60,
+    "landing_stall_kt": 62.3,
+    "landing_energy_vs_now": 1.0
+   }
+  },
+  "Rest one engine, shaft joins both propellers": {
+   "group": "Engine",
+   "cards": "ENG-031, WLD-005",
+   "why": "removes the fuel one turbine burns just to keep turning; shaft weight from the propulsion think tank",
+   "inputs": {
+    "kg": [
+     180,
+     120,
+     100
+    ],
+    "rest": [
+     0.4,
+     0.65,
+     1
+    ]
+   },
+   "significant": [],
+   "significant_even_if_cautious": [],
+   "cautious": {
+    "cargo_300_nm_kg": 1014,
+    "cargo_300_nm_hot_day_kg": 627,
+    "cargo_600_nm_kg": 440,
+    "range_1000_kg_nm": 307,
+    "range_500_kg_nm": 568,
+    "fuel_300_nm_500_kg": 601,
+    "climb_hot_pct": 1.3,
+    "hot_day_takeoff_limit_kg": 8210,
+    "water_run_m": 764,
+    "least_spare_thrust_pct": 35,
+    "landing_stall_kt": 62.3,
+    "landing_energy_vs_now": 1.0
+   },
+   "likely": {
+    "cargo_300_nm_kg": 1124,
+    "cargo_300_nm_hot_day_kg": 736,
+    "cargo_600_nm_kg": 580,
+    "range_1000_kg_nm": 367,
+    "range_500_kg_nm": 645,
+    "fuel_300_nm_500_kg": 569,
+    "climb_hot_pct": 1.3,
+    "hot_day_takeoff_limit_kg": 8210,
+    "water_run_m": 764,
+    "least_spare_thrust_pct": 35,
+    "landing_stall_kt": 62.3,
+    "landing_energy_vs_now": 1.0
+   },
+   "hopeful": {
+    "cargo_300_nm_kg": 1213,
+    "cargo_300_nm_hot_day_kg": 826,
+    "cargo_600_nm_kg": 712,
+    "range_1000_kg_nm": 426,
+    "range_500_kg_nm": 729,
+    "fuel_300_nm_500_kg": 526,
+    "climb_hot_pct": 1.3,
+    "hot_day_takeoff_limit_kg": 8210,
+    "water_run_m": 764,
+    "least_spare_thrust_pct": 35,
+    "landing_stall_kt": 62.3,
+    "landing_energy_vs_now": 1.0
+   }
+  },
+  "Exhaust heat fed back into the engine": {
+   "group": "Engine",
+   "cards": "ENG-013, ENG-014",
+   "why": "study: 22% less fuel, engine 50 to 60% heavier",
+   "inputs": {
+    "kg": [
+     330,
+     265,
+     220
+    ],
+    "sfc": [
+     0.9,
+     0.84,
+     0.78
+    ]
+   },
+   "significant": [],
+   "significant_even_if_cautious": [],
+   "cautious": {
+    "cargo_300_nm_kg": 885,
+    "cargo_300_nm_hot_day_kg": 496,
+    "cargo_600_nm_kg": 321,
+    "range_1000_kg_nm": 239,
+    "range_500_kg_nm": 504,
+    "fuel_300_nm_500_kg": 595,
+    "climb_hot_pct": 1.3,
+    "hot_day_takeoff_limit_kg": 8210,
+    "water_run_m": 764,
+    "least_spare_thrust_pct": 35,
+    "landing_stall_kt": 62.3,
+    "landing_energy_vs_now": 1.0
+   },
+   "likely": {
+    "cargo_300_nm_kg": 1010,
+    "cargo_300_nm_hot_day_kg": 620,
+    "cargo_600_nm_kg": 482,
+    "range_1000_kg_nm": 305,
+    "range_500_kg_nm": 590,
+    "fuel_300_nm_500_kg": 558,
+    "climb_hot_pct": 1.3,
+    "hot_day_takeoff_limit_kg": 8210,
+    "water_run_m": 764,
+    "least_spare_thrust_pct": 35,
+    "landing_stall_kt": 62.3,
+    "landing_energy_vs_now": 1.0
+   },
+   "hopeful": {
+    "cargo_300_nm_kg": 1115,
+    "cargo_300_nm_hot_day_kg": 724,
+    "cargo_600_nm_kg": 623,
+    "range_1000_kg_nm": 369,
+    "range_500_kg_nm": 676,
+    "fuel_300_nm_500_kg": 521,
+    "climb_hot_pct": 1.3,
+    "hot_day_takeoff_limit_kg": 8210,
+    "water_run_m": 764,
+    "least_spare_thrust_pct": 35,
+    "landing_stall_kt": 62.3,
+    "landing_energy_vs_now": 1.0
+   }
+  },
+  "Small turbine run by exhaust heat": {
+   "group": "Engine",
+   "cards": "ENG-015",
+   "why": "one study, ideal parts",
+   "inputs": {
+    "kg": [
+     80,
+     40,
+     15
+    ],
+    "sfc": [
+     0.98,
+     0.95,
+     0.91
+    ]
+   },
+   "significant": [],
+   "significant_even_if_cautious": [],
+   "cautious": {
+    "cargo_300_nm_kg": 1055,
+    "cargo_300_nm_hot_day_kg": 667,
+    "cargo_600_nm_kg": 444,
+    "range_1000_kg_nm": 327,
+    "range_500_kg_nm": 572,
+    "fuel_300_nm_500_kg": 633,
+    "climb_hot_pct": 1.3,
+    "hot_day_takeoff_limit_kg": 8210,
+    "water_run_m": 764,
+    "least_spare_thrust_pct": 35,
+    "landing_stall_kt": 62.3,
+    "landing_energy_vs_now": 1.0
+   },
+   "likely": {
+    "cargo_300_nm_kg": 1125,
+    "cargo_300_nm_hot_day_kg": 737,
+    "cargo_600_nm_kg": 531,
+    "range_1000_kg_nm": 362,
+    "range_500_kg_nm": 616,
+    "fuel_300_nm_500_kg": 615,
+    "climb_hot_pct": 1.3,
+    "hot_day_takeoff_limit_kg": 8210,
+    "water_run_m": 764,
+    "least_spare_thrust_pct": 35,
+    "landing_stall_kt": 62.3,
+    "landing_energy_vs_now": 1.0
+   },
+   "hopeful": {
+    "cargo_300_nm_kg": 1190,
+    "cargo_300_nm_hot_day_kg": 801,
+    "cargo_600_nm_kg": 620,
+    "range_1000_kg_nm": 399,
+    "range_500_kg_nm": 664,
+    "fuel_300_nm_500_kg": 591,
+    "climb_hot_pct": 1.3,
+    "hot_day_takeoff_limit_kg": 8210,
+    "water_run_m": 764,
+    "least_spare_thrust_pct": 35,
+    "landing_stall_kt": 62.3,
+    "landing_energy_vs_now": 1.0
+   }
+  },
+  "Diesel engines, four RED A03": {
+   "group": "Engine",
+   "cards": "ENG-035",
+   "why": "363 kg each before radiators; two would be too weak",
+   "inputs": {
+    "kg": [
+     1450,
+     1250,
+     1100
+    ],
+    "power": [
+     740,
+     740,
+     740
+    ],
+    "size": [
+     1,
+     1,
+     1
+    ],
+    "kg_per_kwh": [
+     0.23,
+     0.215,
+     0.21
+    ],
+    "drag": [
+     0.35,
+     0.2,
+     0.1
+    ]
+   },
+   "significant": [],
+   "significant_even_if_cautious": [],
+   "cautious": {
+    "cargo_300_nm_kg": 21,
+    "cargo_300_nm_hot_day_kg": -866,
+    "cargo_600_nm_kg": -384,
+    "range_1000_kg_nm": 0,
+    "range_500_kg_nm": 0,
+    "fuel_300_nm_500_kg": 478,
+    "climb_hot_pct": 0.3,
+    "hot_day_takeoff_limit_kg": 7685,
+    "water_run_m": 915,
+    "least_spare_thrust_pct": 27,
+    "landing_stall_kt": 62.3,
+    "landing_energy_vs_now": 1.0
+   },
+   "likely": {
+    "cargo_300_nm_kg": 285,
+    "cargo_300_nm_hot_day_kg": -515,
+    "cargo_600_nm_kg": -81,
+    "range_1000_kg_nm": 0,
+    "range_500_kg_nm": 128,
+    "fuel_300_nm_500_kg": 432,
+    "climb_hot_pct": 0.5,
+    "hot_day_takeoff_limit_kg": 7778,
+    "water_run_m": 902,
+    "least_spare_thrust_pct": 28,
+    "landing_stall_kt": 62.3,
+    "landing_energy_vs_now": 1.0
+   },
+   "hopeful": {
+    "cargo_300_nm_kg": 464,
+    "cargo_300_nm_hot_day_kg": -276,
+    "cargo_600_nm_kg": 115,
+    "range_1000_kg_nm": 0,
+    "range_500_kg_nm": 269,
+    "fuel_300_nm_500_kg": 410,
+    "climb_hot_pct": 0.6,
+    "hot_day_takeoff_limit_kg": 7842,
+    "water_run_m": 893,
+    "least_spare_thrust_pct": 28,
+    "landing_stall_kt": 62.3,
+    "landing_energy_vs_now": 1.0
+   }
+  },
+  "Water injection for takeoff": {
+   "group": "Engine",
+   "cards": "ENG-010",
+   "why": "J33 jet gained 17% thrust; gain on a flat-rated turboprop is est",
+   "inputs": {
+    "kg": [
+     45,
+     30,
+     20
+    ],
+    "power": [
+     822,
+     861,
+     900
+    ],
+    "water": [
+     80,
+     60,
+     50
+    ]
+   },
+   "significant": [
+    "hot-day cargo"
+   ],
+   "significant_even_if_cautious": [
+    "hot-day cargo"
+   ],
+   "cautious": {
+    "cargo_300_nm_kg": 1070,
+    "cargo_300_nm_hot_day_kg": 863,
+    "cargo_600_nm_kg": 447,
+    "range_1000_kg_nm": 333,
+    "range_500_kg_nm": 574,
+    "fuel_300_nm_500_kg": 644,
+    "climb_hot_pct": 1.8,
+    "hot_day_takeoff_limit_kg": 8480,
+    "water_run_m": 682,
+    "least_spare_thrust_pct": 40,
+    "landing_stall_kt": 62.3,
+    "landing_energy_vs_now": 1.0
+   },
+   "likely": {
+    "cargo_300_nm_kg": 1085,
+    "cargo_300_nm_hot_day_kg": 1028,
+    "cargo_600_nm_kg": 462,
+    "range_1000_kg_nm": 340,
+    "range_500_kg_nm": 581,
+    "fuel_300_nm_500_kg": 643,
+    "climb_hot_pct": 2.2,
+    "hot_day_takeoff_limit_kg": 8618,
+    "water_run_m": 617,
+    "least_spare_thrust_pct": 46,
+    "landing_stall_kt": 62.3,
+    "landing_energy_vs_now": 1.0
+   },
+   "hopeful": {
+    "cargo_300_nm_kg": 1095,
+    "cargo_300_nm_hot_day_kg": 1047,
+    "cargo_600_nm_kg": 472,
+    "range_1000_kg_nm": 345,
+    "range_500_kg_nm": 586,
+    "fuel_300_nm_500_kg": 643,
+    "climb_hot_pct": 2.7,
+    "hot_day_takeoff_limit_kg": 8618,
+    "water_run_m": 564,
+    "least_spare_thrust_pct": 51,
+    "landing_stall_kt": 62.3,
+    "landing_energy_vs_now": 1.0
+   }
+  },
+  "Better propeller blades": {
+   "group": "Propeller",
+   "cards": "PRP-039, PRP-011",
+   "why": "2.0 to 3.3% calculated by NASA",
+   "inputs": {
+    "kg": [
+     15,
+     5,
+     0
+    ],
+    "eta": [
+     1.01,
+     1.025,
+     1.05
+    ]
+   },
+   "significant": [],
+   "significant_even_if_cautious": [],
+   "cautious": {
+    "cargo_300_nm_kg": 1106,
+    "cargo_300_nm_hot_day_kg": 718,
+    "cargo_600_nm_kg": 486,
+    "range_1000_kg_nm": 351,
+    "range_500_kg_nm": 593,
+    "fuel_300_nm_500_kg": 639,
+    "climb_hot_pct": 1.3,
+    "hot_day_takeoff_limit_kg": 8210,
+    "water_run_m": 764,
+    "least_spare_thrust_pct": 35,
+    "landing_stall_kt": 62.3,
+    "landing_energy_vs_now": 1.0
+   },
+   "likely": {
+    "cargo_300_nm_kg": 1124,
+    "cargo_300_nm_hot_day_kg": 737,
+    "cargo_600_nm_kg": 510,
+    "range_1000_kg_nm": 360,
+    "range_500_kg_nm": 605,
+    "fuel_300_nm_500_kg": 634,
+    "climb_hot_pct": 1.3,
+    "hot_day_takeoff_limit_kg": 8210,
+    "water_run_m": 764,
+    "least_spare_thrust_pct": 35,
+    "landing_stall_kt": 62.3,
+    "landing_energy_vs_now": 1.0
+   },
+   "hopeful": {
+    "cargo_300_nm_kg": 1143,
+    "cargo_300_nm_hot_day_kg": 755,
+    "cargo_600_nm_kg": 537,
+    "range_1000_kg_nm": 370,
+    "range_500_kg_nm": 619,
+    "fuel_300_nm_500_kg": 626,
+    "climb_hot_pct": 1.3,
+    "hot_day_takeoff_limit_kg": 8210,
+    "water_run_m": 764,
+    "least_spare_thrust_pct": 35,
+    "landing_stall_kt": 62.3,
+    "landing_energy_vs_now": 1.0
+   }
+  },
+  "Smoother skin, faired step, smooth flow on the wing": {
+   "group": "Drag",
+   "cards": "AIR-010, AIR-020, AIR-021",
+   "why": "AP-007: 0.077 + 0.078 + 0.066 m2; salt and insects spoil part of it",
+   "inputs": {
+    "kg": [
+     30,
+     25,
+     25
+    ],
+    "drag": [
+     -0.06,
+     -0.15,
+     -0.22
+    ]
+   },
+   "significant": [],
+   "significant_even_if_cautious": [],
+   "cautious": {
+    "cargo_300_nm_kg": 1095,
+    "cargo_300_nm_hot_day_kg": 746,
+    "cargo_600_nm_kg": 478,
+    "range_1000_kg_nm": 346,
+    "range_500_kg_nm": 589,
+    "fuel_300_nm_500_kg": 637,
+    "climb_hot_pct": 1.3,
+    "hot_day_takeoff_limit_kg": 8251,
+    "water_run_m": 760,
+    "least_spare_thrust_pct": 35,
+    "landing_stall_kt": 62.3,
+    "landing_energy_vs_now": 1.0
+   },
+   "likely": {
+    "cargo_300_nm_kg": 1115,
+    "cargo_300_nm_hot_day_kg": 825,
+    "cargo_600_nm_kg": 507,
+    "range_1000_kg_nm": 356,
+    "range_500_kg_nm": 604,
+    "fuel_300_nm_500_kg": 628,
+    "climb_hot_pct": 1.5,
+    "hot_day_takeoff_limit_kg": 8313,
+    "water_run_m": 755,
+    "least_spare_thrust_pct": 36,
+    "landing_stall_kt": 62.3,
+    "landing_energy_vs_now": 1.0
+   },
+   "hopeful": {
+    "cargo_300_nm_kg": 1126,
+    "cargo_300_nm_hot_day_kg": 883,
+    "cargo_600_nm_kg": 526,
+    "range_1000_kg_nm": 362,
+    "range_500_kg_nm": 613,
+    "fuel_300_nm_500_kg": 621,
+    "climb_hot_pct": 1.5,
+    "hot_day_takeoff_limit_kg": 8362,
+    "water_run_m": 751,
+    "least_spare_thrust_pct": 36,
+    "landing_stall_kt": 62.3,
+    "landing_energy_vs_now": 1.0
+   }
+  },
+  "Winglets": {
+   "group": "Drag",
+   "cards": "AIR-011, AIR-014",
+   "why": "AP-007 used 0.79",
+   "inputs": {
+    "kg": [
+     50,
+     40,
+     30
+    ],
+    "e": [
+     0.765,
+     0.78,
+     0.8
+    ]
+   },
+   "significant": [],
+   "significant_even_if_cautious": [],
+   "cautious": {
+    "cargo_300_nm_kg": 1068,
+    "cargo_300_nm_hot_day_kg": 681,
+    "cargo_600_nm_kg": 447,
+    "range_1000_kg_nm": 333,
+    "range_500_kg_nm": 574,
+    "fuel_300_nm_500_kg": 642,
+    "climb_hot_pct": 1.3,
+    "hot_day_takeoff_limit_kg": 8210,
+    "water_run_m": 764,
+    "least_spare_thrust_pct": 35,
+    "landing_stall_kt": 62.3,
+    "landing_energy_vs_now": 1.0
+   },
+   "likely": {
+    "cargo_300_nm_kg": 1081,
+    "cargo_300_nm_hot_day_kg": 693,
+    "cargo_600_nm_kg": 462,
+    "range_1000_kg_nm": 339,
+    "range_500_kg_nm": 581,
+    "fuel_300_nm_500_kg": 640,
+    "climb_hot_pct": 1.3,
+    "hot_day_takeoff_limit_kg": 8210,
+    "water_run_m": 764,
+    "least_spare_thrust_pct": 35,
+    "landing_stall_kt": 62.3,
+    "landing_energy_vs_now": 1.0
+   },
+   "hopeful": {
+    "cargo_300_nm_kg": 1095,
+    "cargo_300_nm_hot_day_kg": 707,
+    "cargo_600_nm_kg": 478,
+    "range_1000_kg_nm": 346,
+    "range_500_kg_nm": 589,
+    "fuel_300_nm_500_kg": 638,
+    "climb_hot_pct": 1.3,
+    "hot_day_takeoff_limit_kg": 8210,
+    "water_run_m": 764,
+    "least_spare_thrust_pct": 35,
+    "landing_stall_kt": 62.3,
+    "landing_energy_vs_now": 1.0
+   }
+  },
+  "Wing 4 m longer, tips give way in gusts": {
+   "group": "Drag",
+   "cards": "AIR-015, AIR-012, AIR-017",
+   "why": "plain longer wing +149 kg by AP-010's weights; gust relief takes some back (est)",
+   "inputs": {
+    "kg": [
+     150,
+     100,
+     60
+    ],
+    "span": [
+     29,
+     29,
+     29
+    ]
+   },
+   "significant": [
+    "hot-day cargo"
+   ],
+   "significant_even_if_cautious": [
+    "hot-day cargo"
+   ],
+   "cautious": {
+    "cargo_300_nm_kg": 1009,
+    "cargo_300_nm_hot_day_kg": 1009,
+    "cargo_600_nm_kg": 407,
+    "range_1000_kg_nm": 304,
+    "range_500_kg_nm": 553,
+    "fuel_300_nm_500_kg": 625,
+    "climb_hot_pct": 2.7,
+    "hot_day_takeoff_limit_kg": 8618,
+    "water_run_m": 701,
+    "least_spare_thrust_pct": 42,
+    "landing_stall_kt": 62.3,
+    "landing_energy_vs_now": 1.0
+   },
+   "likely": {
+    "cargo_300_nm_kg": 1059,
+    "cargo_300_nm_hot_day_kg": 1059,
+    "cargo_600_nm_kg": 457,
+    "range_1000_kg_nm": 329,
+    "range_500_kg_nm": 578,
+    "fuel_300_nm_500_kg": 624,
+    "climb_hot_pct": 2.7,
+    "hot_day_takeoff_limit_kg": 8618,
+    "water_run_m": 701,
+    "least_spare_thrust_pct": 42,
+    "landing_stall_kt": 62.3,
+    "landing_energy_vs_now": 1.0
+   },
+   "hopeful": {
+    "cargo_300_nm_kg": 1099,
+    "cargo_300_nm_hot_day_kg": 1099,
+    "cargo_600_nm_kg": 497,
+    "range_1000_kg_nm": 349,
+    "range_500_kg_nm": 599,
+    "fuel_300_nm_500_kg": 623,
+    "climb_hot_pct": 2.7,
+    "hot_day_takeoff_limit_kg": 8618,
+    "water_run_m": 701,
+    "least_spare_thrust_pct": 42,
+    "landing_stall_kt": 62.3,
+    "landing_energy_vs_now": 1.0
+   }
+  },
+  "Strong lift at low speed (spinning-cylinder or blown flaps)": {
+   "group": "Lift",
+   "cards": "WLD-001, PRP-021, AIR-028",
+   "why": "NASA flew lift coefficient 4.5 on a twin-boom YOV-10A",
+   "inputs": {
+    "kg": [
+     280,
+     180,
+     120
+    ],
+    "cl": [
+     2.2,
+     2.6,
+     3.0
+    ],
+    "cl_land": [
+     2.7,
+     3.2,
+     3.8
+    ],
+    "drag": [
+     0.05,
+     0.02,
+     0
+    ]
+   },
+   "significant": [
+    "slow landing"
+   ],
+   "significant_even_if_cautious": [],
+   "cautious": {
+    "cargo_300_nm_kg": 827,
+    "cargo_300_nm_hot_day_kg": 541,
+    "cargo_600_nm_kg": 199,
+    "range_1000_kg_nm": 219,
+    "range_500_kg_nm": 455,
+    "fuel_300_nm_500_kg": 657,
+    "climb_hot_pct": 1.5,
+    "hot_day_takeoff_limit_kg": 8317,
+    "water_run_m": 589,
+    "least_spare_thrust_pct": 41,
+    "landing_stall_kt": 56.3,
+    "landing_energy_vs_now": 0.81
+   },
+   "likely": {
+    "cargo_300_nm_kg": 932,
+    "cargo_300_nm_hot_day_kg": 662,
+    "cargo_600_nm_kg": 307,
+    "range_1000_kg_nm": 268,
+    "range_500_kg_nm": 506,
+    "fuel_300_nm_500_kg": 650,
+    "climb_hot_pct": 1.5,
+    "hot_day_takeoff_limit_kg": 8334,
+    "water_run_m": 448,
+    "least_spare_thrust_pct": 50,
+    "landing_stall_kt": 51.7,
+    "landing_energy_vs_now": 0.69
+   },
+   "hopeful": {
+    "cargo_300_nm_kg": 995,
+    "cargo_300_nm_hot_day_kg": 737,
+    "cargo_600_nm_kg": 372,
+    "range_1000_kg_nm": 298,
+    "range_500_kg_nm": 538,
+    "fuel_300_nm_500_kg": 646,
+    "climb_hot_pct": 1.5,
+    "hot_day_takeoff_limit_kg": 8346,
+    "water_run_m": 359,
+    "least_spare_thrust_pct": 56,
+    "landing_stall_kt": 47.4,
+    "landing_energy_vs_now": 0.58
+   }
+  },
+  "Trim blades under the hull": {
+   "group": "Water",
+   "cards": "WAT-017",
+   "why": "12 to 21% less drag on a boat",
+   "inputs": {
+    "kg": [
+     30,
+     20,
+     15
+    ],
+    "hull": [
+     0.98,
+     0.93,
+     0.88
+    ]
+   },
+   "significant": [],
+   "significant_even_if_cautious": [],
+   "cautious": {
+    "cargo_300_nm_kg": 1085,
+    "cargo_300_nm_hot_day_kg": 698,
+    "cargo_600_nm_kg": 462,
+    "range_1000_kg_nm": 340,
+    "range_500_kg_nm": 581,
+    "fuel_300_nm_500_kg": 643,
+    "climb_hot_pct": 1.3,
+    "hot_day_takeoff_limit_kg": 8210,
+    "water_run_m": 742,
+    "least_spare_thrust_pct": 37,
+    "landing_stall_kt": 62.3,
+    "landing_energy_vs_now": 1.0
+   },
+   "likely": {
+    "cargo_300_nm_kg": 1095,
+    "cargo_300_nm_hot_day_kg": 708,
+    "cargo_600_nm_kg": 472,
+    "range_1000_kg_nm": 345,
+    "range_500_kg_nm": 586,
+    "fuel_300_nm_500_kg": 643,
+    "climb_hot_pct": 1.3,
+    "hot_day_takeoff_limit_kg": 8210,
+    "water_run_m": 693,
+    "least_spare_thrust_pct": 41,
+    "landing_stall_kt": 62.3,
+    "landing_energy_vs_now": 1.0
+   },
+   "hopeful": {
+    "cargo_300_nm_kg": 1100,
+    "cargo_300_nm_hot_day_kg": 713,
+    "cargo_600_nm_kg": 477,
+    "range_1000_kg_nm": 348,
+    "range_500_kg_nm": 589,
+    "fuel_300_nm_500_kg": 643,
+    "climb_hot_pct": 1.3,
+    "hot_day_takeoff_limit_kg": 8210,
+    "water_run_m": 650,
+    "least_spare_thrust_pct": 46,
+    "landing_stall_kt": 62.3,
+    "landing_energy_vs_now": 1.0
+   }
+  },
+  "Water ski that takes the first hit": {
+   "group": "Water",
+   "cards": "WAT-008",
+   "why": "50 to 80% lower peak loads in waves; no weight taken off the hull until proven",
+   "inputs": {
+    "kg": [
+     150,
+     90,
+     30
+    ]
+   },
+   "significant": [],
+   "significant_even_if_cautious": [],
+   "cautious": {
+    "cargo_300_nm_kg": 965,
+    "cargo_300_nm_hot_day_kg": 578,
+    "cargo_600_nm_kg": 342,
+    "range_1000_kg_nm": 283,
+    "range_500_kg_nm": 523,
+    "fuel_300_nm_500_kg": 647,
+    "climb_hot_pct": 1.3,
+    "hot_day_takeoff_limit_kg": 8210,
+    "water_run_m": 764,
+    "least_spare_thrust_pct": 35,
+    "landing_stall_kt": 62.3,
+    "landing_energy_vs_now": 1.0
+   },
+   "likely": {
+    "cargo_300_nm_kg": 1025,
+    "cargo_300_nm_hot_day_kg": 638,
+    "cargo_600_nm_kg": 402,
+    "range_1000_kg_nm": 312,
+    "range_500_kg_nm": 552,
+    "fuel_300_nm_500_kg": 645,
+    "climb_hot_pct": 1.3,
+    "hot_day_takeoff_limit_kg": 8210,
+    "water_run_m": 764,
+    "least_spare_thrust_pct": 35,
+    "landing_stall_kt": 62.3,
+    "landing_energy_vs_now": 1.0
+   },
+   "hopeful": {
+    "cargo_300_nm_kg": 1085,
+    "cargo_300_nm_hot_day_kg": 698,
+    "cargo_600_nm_kg": 462,
+    "range_1000_kg_nm": 340,
+    "range_500_kg_nm": 581,
+    "fuel_300_nm_500_kg": 643,
+    "climb_hot_pct": 1.3,
+    "hot_day_takeoff_limit_kg": 8210,
+    "water_run_m": 764,
+    "least_spare_thrust_pct": 35,
+    "landing_stall_kt": 62.3,
+    "landing_energy_vs_now": 1.0
+   }
+  },
+  "Lighter structure": {
+   "group": "Structure",
+   "cards": "STR-007, STR-020, STR-005",
+   "why": "AP-010 IMPROVED is 370 kg lighter; 70% delivered is likely",
+   "inputs": {
+    "kg": [
+     -100,
+     -260,
+     -370
+    ]
+   },
+   "significant": [
+    "cargo",
+    "hot-day cargo",
+    "range"
+   ],
+   "significant_even_if_cautious": [
+    "cargo",
+    "hot-day cargo",
+    "range"
+   ],
+   "cautious": {
+    "cargo_300_nm_kg": 1215,
+    "cargo_300_nm_hot_day_kg": 828,
+    "cargo_600_nm_kg": 592,
+    "range_1000_kg_nm": 403,
+    "range_500_kg_nm": 645,
+    "fuel_300_nm_500_kg": 639,
+    "climb_hot_pct": 1.3,
+    "hot_day_takeoff_limit_kg": 8210,
+    "water_run_m": 764,
+    "least_spare_thrust_pct": 35,
+    "landing_stall_kt": 62.3,
+    "landing_energy_vs_now": 1.0
+   },
+   "likely": {
+    "cargo_300_nm_kg": 1375,
+    "cargo_300_nm_hot_day_kg": 988,
+    "cargo_600_nm_kg": 752,
+    "range_1000_kg_nm": 480,
+    "range_500_kg_nm": 724,
+    "fuel_300_nm_500_kg": 634,
+    "climb_hot_pct": 1.3,
+    "hot_day_takeoff_limit_kg": 8210,
+    "water_run_m": 764,
+    "least_spare_thrust_pct": 35,
+    "landing_stall_kt": 62.3,
+    "landing_energy_vs_now": 1.0
+   },
+   "hopeful": {
+    "cargo_300_nm_kg": 1485,
+    "cargo_300_nm_hot_day_kg": 1098,
+    "cargo_600_nm_kg": 862,
+    "range_1000_kg_nm": 533,
+    "range_500_kg_nm": 778,
+    "fuel_300_nm_500_kg": 630,
+    "climb_hot_pct": 1.3,
+    "hot_day_takeoff_limit_kg": 8210,
+    "water_run_m": 764,
+    "least_spare_thrust_pct": 35,
+    "landing_stall_kt": 62.3,
+    "landing_energy_vs_now": 1.0
+   }
+  },
+  "One pilot, computer as backup": {
+   "group": "Operations",
+   "cards": "AVI-016, AVI-017",
+   "why": "one person fewer",
+   "inputs": {
+    "kg": [
+     60,
+     40,
+     25
+    ],
+    "crew": [
+     -100,
+     -100,
+     -100
+    ]
+   },
+   "significant": [],
+   "significant_even_if_cautious": [],
+   "cautious": {
+    "cargo_300_nm_kg": 1155,
+    "cargo_300_nm_hot_day_kg": 768,
+    "cargo_600_nm_kg": 532,
+    "range_1000_kg_nm": 374,
+    "range_500_kg_nm": 616,
+    "fuel_300_nm_500_kg": 641,
+    "climb_hot_pct": 1.3,
+    "hot_day_takeoff_limit_kg": 8210,
+    "water_run_m": 764,
+    "least_spare_thrust_pct": 35,
+    "landing_stall_kt": 62.3,
+    "landing_energy_vs_now": 1.0
+   },
+   "likely": {
+    "cargo_300_nm_kg": 1175,
+    "cargo_300_nm_hot_day_kg": 788,
+    "cargo_600_nm_kg": 552,
+    "range_1000_kg_nm": 383,
+    "range_500_kg_nm": 625,
+    "fuel_300_nm_500_kg": 640,
+    "climb_hot_pct": 1.3,
+    "hot_day_takeoff_limit_kg": 8210,
+    "water_run_m": 764,
+    "least_spare_thrust_pct": 35,
+    "landing_stall_kt": 62.3,
+    "landing_energy_vs_now": 1.0
+   },
+   "hopeful": {
+    "cargo_300_nm_kg": 1190,
+    "cargo_300_nm_hot_day_kg": 803,
+    "cargo_600_nm_kg": 567,
+    "range_1000_kg_nm": 391,
+    "range_500_kg_nm": 633,
+    "fuel_300_nm_500_kg": 640,
+    "climb_hot_pct": 1.3,
+    "hot_day_takeoff_limit_kg": 8210,
+    "water_run_m": 764,
+    "least_spare_thrust_pct": 35,
+    "landing_stall_kt": 62.3,
+    "landing_energy_vs_now": 1.0
+   }
+  },
+  "Closer backup landing places": {
+   "group": "Operations",
+   "cards": "WAT-036, AVI-020, AVI-045",
+   "why": "wave buoys and reports show sheltered water nearby; needs the authority's agreement",
+   "inputs": {
+    "alt": [
+     80,
+     50,
+     30
+    ]
+   },
+   "significant": [
+    "range"
+   ],
+   "significant_even_if_cautious": [],
+   "cautious": {
+    "cargo_300_nm_kg": 1153,
+    "cargo_300_nm_hot_day_kg": 765,
+    "cargo_600_nm_kg": 529,
+    "range_1000_kg_nm": 373,
+    "range_500_kg_nm": 614,
+    "fuel_300_nm_500_kg": 642,
+    "climb_hot_pct": 1.3,
+    "hot_day_takeoff_limit_kg": 8210,
+    "water_run_m": 764,
+    "least_spare_thrust_pct": 35,
+    "landing_stall_kt": 62.3,
+    "landing_energy_vs_now": 1.0
+   },
+   "likely": {
+    "cargo_300_nm_kg": 1211,
+    "cargo_300_nm_hot_day_kg": 822,
+    "cargo_600_nm_kg": 586,
+    "range_1000_kg_nm": 400,
+    "range_500_kg_nm": 642,
+    "fuel_300_nm_500_kg": 642,
+    "climb_hot_pct": 1.3,
+    "hot_day_takeoff_limit_kg": 8210,
+    "water_run_m": 764,
+    "least_spare_thrust_pct": 35,
+    "landing_stall_kt": 62.3,
+    "landing_energy_vs_now": 1.0
+   },
+   "hopeful": {
+    "cargo_300_nm_kg": 1249,
+    "cargo_300_nm_hot_day_kg": 860,
+    "cargo_600_nm_kg": 623,
+    "range_1000_kg_nm": 418,
+    "range_500_kg_nm": 660,
+    "fuel_300_nm_500_kg": 642,
+    "climb_hot_pct": 1.3,
+    "hot_day_takeoff_limit_kg": 8210,
+    "water_run_m": 764,
+    "least_spare_thrust_pct": 35,
+    "landing_stall_kt": 62.3,
+    "landing_energy_vs_now": 1.0
+   }
+  },
+  "Fly in a partner's wake": {
+   "group": "Operations",
+   "cards": "AIR-032",
+   "why": "only the second aircraft gains",
+   "inputs": {
+    "wake": [
+     0.97,
+     0.95,
+     0.9
+    ]
+   },
+   "significant": [],
+   "significant_even_if_cautious": [],
+   "cautious": {
+    "cargo_300_nm_kg": 1134,
+    "cargo_300_nm_hot_day_kg": 746,
+    "cargo_600_nm_kg": 529,
+    "range_1000_kg_nm": 366,
+    "range_500_kg_nm": 615,
+    "fuel_300_nm_500_kg": 625,
+    "climb_hot_pct": 1.3,
+    "hot_day_takeoff_limit_kg": 8210,
+    "water_run_m": 764,
+    "least_spare_thrust_pct": 35,
+    "landing_stall_kt": 62.3,
+    "landing_energy_vs_now": 1.0
+   },
+   "likely": {
+    "cargo_300_nm_kg": 1146,
+    "cargo_300_nm_hot_day_kg": 759,
+    "cargo_600_nm_kg": 554,
+    "range_1000_kg_nm": 373,
+    "range_500_kg_nm": 627,
+    "fuel_300_nm_500_kg": 613,
+    "climb_hot_pct": 1.3,
+    "hot_day_takeoff_limit_kg": 8210,
+    "water_run_m": 764,
+    "least_spare_thrust_pct": 35,
+    "landing_stall_kt": 62.3,
+    "landing_energy_vs_now": 1.0
+   },
+   "hopeful": {
+    "cargo_300_nm_kg": 1178,
+    "cargo_300_nm_hot_day_kg": 790,
+    "cargo_600_nm_kg": 615,
+    "range_1000_kg_nm": 394,
+    "range_500_kg_nm": 662,
+    "fuel_300_nm_500_kg": 584,
+    "climb_hot_pct": 1.3,
+    "hot_day_takeoff_limit_kg": 8210,
+    "water_run_m": 764,
+    "least_spare_thrust_pct": 35,
+    "landing_stall_kt": 62.3,
+    "landing_energy_vs_now": 1.0
+   }
+  }
+ },
+ "packs": {
+  "A. Order today": {
+   "options": [
+    "Sister engines (PT6A-65B)",
+    "Smoother skin, faired step, smooth flow on the wing",
+    "Closer backup landing places"
+   ],
+   "likely": {
+    "cargo_300_nm_kg": 1146,
+    "cargo_300_nm_hot_day_kg": 1146,
+    "cargo_600_nm_kg": 507,
+    "range_1000_kg_nm": 368,
+    "range_500_kg_nm": 604,
+    "fuel_300_nm_500_kg": 657,
+    "climb_hot_pct": 3.2,
+    "hot_day_takeoff_limit_kg": 8618,
+    "water_run_m": 592,
+    "least_spare_thrust_pct": 49,
+    "landing_stall_kt": 62.3,
+    "landing_energy_vs_now": 1.0
+   },
+   "cautious": {
+    "cargo_300_nm_kg": 1048,
+    "cargo_300_nm_hot_day_kg": 1048,
+    "cargo_600_nm_kg": 402,
+    "range_1000_kg_nm": 322,
+    "range_500_kg_nm": 554,
+    "fuel_300_nm_500_kg": 667,
+    "climb_hot_pct": 3.0,
+    "hot_day_takeoff_limit_kg": 8618,
+    "water_run_m": 595,
+    "least_spare_thrust_pct": 48,
+    "landing_stall_kt": 62.3,
+    "landing_energy_vs_now": 1.0
+   },
+   "cargo_300_nm_10_50_90": [
+    684,
+    1078,
+    1502
+   ],
+   "range_1000_kg_10_50_90": [
+    155,
+    336,
+    534
+   ]
+  },
+  "B. After ground and model tests": {
+   "options": [
+    "GE Catalyst engines",
+    "Rest one engine, shaft joins both propellers",
+    "Smoother skin, faired step, smooth flow on the wing",
+    "Better propeller blades",
+    "Closer backup landing places",
+    "Lighter structure"
+   ],
+   "likely": {
+    "cargo_300_nm_kg": 1403,
+    "cargo_300_nm_hot_day_kg": 1403,
+    "cargo_600_nm_kg": 887,
+    "range_1000_kg_nm": 534,
+    "range_500_kg_nm": 829,
+    "fuel_300_nm_500_kg": 536,
+    "climb_hot_pct": 3.7,
+    "hot_day_takeoff_limit_kg": 8618,
+    "water_run_m": 488,
+    "least_spare_thrust_pct": 61,
+    "landing_stall_kt": 62.3,
+    "landing_energy_vs_now": 1.0
+   },
+   "cautious": {
+    "cargo_300_nm_kg": 957,
+    "cargo_300_nm_hot_day_kg": 957,
+    "cargo_600_nm_kg": 375,
+    "range_1000_kg_nm": 278,
+    "range_500_kg_nm": 535,
+    "fuel_300_nm_500_kg": 609,
+    "climb_hot_pct": 3.6,
+    "hot_day_takeoff_limit_kg": 8618,
+    "water_run_m": 489,
+    "least_spare_thrust_pct": 61,
+    "landing_stall_kt": 62.3,
+    "landing_energy_vs_now": 1.0
+   },
+   "cargo_300_nm_10_50_90": [
+    920,
+    1371,
+    1808
+   ],
+   "range_1000_kg_10_50_90": [
+    254,
+    521,
+    781
+   ]
+  },
+  "C. B, plus rough-water landing": {
+   "options": [
+    "GE Catalyst engines",
+    "Rest one engine, shaft joins both propellers",
+    "Smoother skin, faired step, smooth flow on the wing",
+    "Better propeller blades",
+    "Closer backup landing places",
+    "Lighter structure",
+    "Strong lift at low speed (spinning-cylinder or blown flaps)",
+    "Water ski that takes the first hit"
+   ],
+   "likely": {
+    "cargo_300_nm_kg": 1131,
+    "cargo_300_nm_hot_day_kg": 1131,
+    "cargo_600_nm_kg": 612,
+    "range_1000_kg_nm": 375,
+    "range_500_kg_nm": 666,
+    "fuel_300_nm_500_kg": 546,
+    "climb_hot_pct": 4.0,
+    "hot_day_takeoff_limit_kg": 8618,
+    "water_run_m": 308,
+    "least_spare_thrust_pct": 78,
+    "landing_stall_kt": 51.7,
+    "landing_energy_vs_now": 0.69
+   },
+   "cautious": {
+    "cargo_300_nm_kg": 519,
+    "cargo_300_nm_hot_day_kg": 519,
+    "cargo_600_nm_kg": -67,
+    "range_1000_kg_nm": 59,
+    "range_500_kg_nm": 310,
+    "fuel_300_nm_500_kg": 628,
+    "climb_hot_pct": 3.8,
+    "hot_day_takeoff_limit_kg": 8618,
+    "water_run_m": 392,
+    "least_spare_thrust_pct": 68,
+    "landing_stall_kt": 56.3,
+    "landing_energy_vs_now": 0.81
+   },
+   "cargo_300_nm_10_50_90": [
+    581,
+    1095,
+    1479
+   ],
+   "range_1000_kg_10_50_90": [
+    59,
+    356,
+    572
+   ]
+  },
+  "D. B, plus long wing": {
+   "options": [
+    "GE Catalyst engines",
+    "Rest one engine, shaft joins both propellers",
+    "Smoother skin, faired step, smooth flow on the wing",
+    "Better propeller blades",
+    "Closer backup landing places",
+    "Lighter structure",
+    "Wing 4 m longer, tips give way in gusts"
+   ],
+   "likely": {
+    "cargo_300_nm_kg": 1339,
+    "cargo_300_nm_hot_day_kg": 1339,
+    "cargo_600_nm_kg": 843,
+    "range_1000_kg_nm": 505,
+    "range_500_kg_nm": 811,
+    "fuel_300_nm_500_kg": 521,
+    "climb_hot_pct": 5.1,
+    "hot_day_takeoff_limit_kg": 8618,
+    "water_run_m": 463,
+    "least_spare_thrust_pct": 69,
+    "landing_stall_kt": 62.3,
+    "landing_energy_vs_now": 1.0
+   },
+   "cautious": {
+    "cargo_300_nm_kg": 847,
+    "cargo_300_nm_hot_day_kg": 847,
+    "cargo_600_nm_kg": 286,
+    "range_1000_kg_nm": 219,
+    "range_500_kg_nm": 485,
+    "fuel_300_nm_500_kg": 592,
+    "climb_hot_pct": 5.0,
+    "hot_day_takeoff_limit_kg": 8618,
+    "water_run_m": 465,
+    "least_spare_thrust_pct": 68,
+    "landing_stall_kt": 62.3,
+    "landing_energy_vs_now": 1.0
+   },
+   "cargo_300_nm_10_50_90": [
+    870,
+    1267,
+    1734
+   ],
+   "range_1000_kg_10_50_90": [
+    224,
+    462,
+    765
+   ]
+  }
+ }
+}

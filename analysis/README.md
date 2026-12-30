@@ -15,6 +15,7 @@ Each folder here answers one question in a way that another person can repeat. A
 | [AP-010](AP-010_light-airframe/README.md) | What do all the savings add up to? | About 6,200 kg empty, after the skeptic's corrections |
 | [AP-011](AP-011_slim-aircraft/README.md) | Does the slimmer aircraft balance, stand on its wheels and stay afloat with two spaces flooded? | Yes on paper, with the wing 0.10 m further forward and wheel legs in the hull sides |
 | [AP-012](AP-012_hydrogen-flotation/README.md) | Can hydrogen tanks also keep the aircraft upright and afloat? | Partly. Side sponsons survive damage best but cost cargo and range, so the tanks stay above the wing |
+| [AP-013](AP-013_card-gains/README.md) | Which technology cards would really improve the aircraft? | Lighter structure and more hot-day power. Most fuel-saving gadgets weigh more than they save on short trips |
 
 To start one, copy `_template/` to a name such as `AP-001_empty-weight/`. Add the folders you need: `inputs/`, `model/`, `environment/`, `verification/`, `validation/`, `results/` and `review/`.
 
