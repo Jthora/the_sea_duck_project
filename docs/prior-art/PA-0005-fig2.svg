@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 470" role="img" aria-label="Figure 2. A blended lot inherits every parent batch" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#111">
+<title>Figure 2. A blended lot inherits every parent batch</title><desc>Four powder lots with the share of each parent batch. K1 and K3 conflict because both contain more than 5 percent of batch X.</desc>
+<defs><pattern id="h1" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="9" height="9" fill="#e9eef3"/><line x1="0" y1="0" x2="0" y2="9" stroke="#8796a5" stroke-width="1.2"/></pattern><pattern id="h2" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><rect width="9" height="9" fill="#f6efe2"/><line x1="0" y1="0" x2="0" y2="9" stroke="#a8987a" stroke-width="1.2"/></pattern><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#111"/></marker></defs>
+<rect width="980" height="470" fill="#fff"/>
+<text x="20.0" y="28.0" font-size="18" text-anchor="start" font-weight="bold">Figure 2. A blended lot inherits every parent batch</text>
+<text x="40.0" y="70.0" font-size="14" text-anchor="start" font-weight="bold">Powder lot</text>
+<text x="180.0" y="70.0" font-size="14" text-anchor="start" font-weight="bold">Share of each original batch, % by mass</text>
+<text x="700.0" y="70.0" font-size="14" text-anchor="start" font-weight="bold">May it back up a part from K1?</text>
+<text x="60.0" y="123.0" font-size="18" text-anchor="start" font-weight="bold">K1</text>
+<rect x="180.0" y="95.0" width="480.0" height="40.0" fill="#7fb2da" stroke="#111" stroke-width="1.6" rx="0"/>
+<text x="420.0" y="121.0" font-size="14" text-anchor="middle" font-weight="normal">X 100</text>
+<text x="700.0" y="113.0" font-size="15" text-anchor="start" font-weight="normal">No: same lot</text>
+<text x="60.0" y="185.0" font-size="18" text-anchor="start" font-weight="bold">K2</text>
+<rect x="180.0" y="157.0" width="480.0" height="40.0" fill="#f7dfc0" stroke="#111" stroke-width="1.6" rx="0"/>
+<text x="420.0" y="183.0" font-size="14" text-anchor="middle" font-weight="normal">Y 100</text>
+<text x="700.0" y="175.0" font-size="15" text-anchor="start" font-weight="normal">Yes: nothing shared</text>
+<text x="60.0" y="247.0" font-size="18" text-anchor="start" font-weight="bold">K3</text>
+<rect x="180.0" y="219.0" width="57.6" height="40.0" fill="#7fb2da" stroke="#111" stroke-width="1.6" rx="0"/>
+<text x="208.8" y="245.0" font-size="14" text-anchor="middle" font-weight="normal">X 12</text>
+<rect x="237.6" y="219.0" width="422.4" height="40.0" fill="#d8ead0" stroke="#111" stroke-width="1.6" rx="0"/>
+<text x="448.8" y="245.0" font-size="14" text-anchor="middle" font-weight="normal">Z 88</text>
+<text x="700.0" y="237.0" font-size="15" text-anchor="start" font-weight="normal">No: X is above 5% in both</text>
+<text x="60.0" y="309.0" font-size="18" text-anchor="start" font-weight="bold">K4</text>
+<rect x="180.0" y="281.0" width="14.4" height="40.0" fill="#7fb2da" stroke="#111" stroke-width="1.6" rx="0"/>
+<text x="180.0" y="337.0" font-size="13" text-anchor="start" font-weight="normal">X 3</text>
+<rect x="194.4" y="281.0" width="465.6" height="40.0" fill="#e6dcf0" stroke="#111" stroke-width="1.6" rx="0"/>
+<text x="427.2" y="307.0" font-size="14" text-anchor="middle" font-weight="normal">W 97</text>
+<text x="700.0" y="299.0" font-size="15" text-anchor="start" font-weight="normal">Yes: X is 3%, not above 5%</text>
+<text x="40.0" y="375.0" font-size="15" text-anchor="start" font-weight="bold">Then check the handling chain</text>
+<rect x="40.0" y="392.0" width="165.0" height="36.0" fill="#f3f3f3" stroke="#111" stroke-width="1.6" rx="5"/>
+<text x="122.0" y="415.0" font-size="14" text-anchor="middle" font-weight="normal">sieve</text>
+<line x1="205.0" y1="410.0" x2="223.0" y2="410.0" stroke="#111" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="224.0" y="392.0" width="165.0" height="36.0" fill="#f3f3f3" stroke="#111" stroke-width="1.6" rx="5"/>
+<text x="306.0" y="415.0" font-size="14" text-anchor="middle" font-weight="normal">hopper</text>
+<line x1="389.0" y1="410.0" x2="407.0" y2="410.0" stroke="#111" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="408.0" y="392.0" width="165.0" height="36.0" fill="#f3f3f3" stroke="#111" stroke-width="1.6" rx="5"/>
+<text x="490.0" y="415.0" font-size="14" text-anchor="middle" font-weight="normal">printer</text>
+<line x1="573.0" y1="410.0" x2="591.0" y2="410.0" stroke="#111" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="592.0" y="392.0" width="165.0" height="36.0" fill="#f3f3f3" stroke="#111" stroke-width="1.6" rx="5"/>
+<text x="674.0" y="415.0" font-size="14" text-anchor="middle" font-weight="normal">heat-treatment load</text>
+<line x1="757.0" y1="410.0" x2="775.0" y2="410.0" stroke="#111" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="776.0" y="392.0" width="165.0" height="36.0" fill="#f3f3f3" stroke="#111" stroke-width="1.6" rx="5"/>
+<text x="858.0" y="415.0" font-size="14" text-anchor="middle" font-weight="normal">inspection device</text>
+<text x="40.0" y="455.0" font-size="14" text-anchor="start" font-weight="normal">A shared sieve counts as a shared lot unless it was cleaned and the cleaning was recorded.</text>
+</svg>

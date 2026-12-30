@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 520" role="img" aria-label="Figure 2. Section through one hull joint" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#111">
+<title>Figure 2. Section through one hull joint</title><desc>Two section frames meet. An outer seal, an open groove and an inner seal run around the joint. A port leads from the groove to the air line.</desc>
+<defs><pattern id="h1" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="9" height="9" fill="#e9eef3"/><line x1="0" y1="0" x2="0" y2="9" stroke="#8796a5" stroke-width="1.2"/></pattern><pattern id="h2" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><rect width="9" height="9" fill="#f6efe2"/><line x1="0" y1="0" x2="0" y2="9" stroke="#a8987a" stroke-width="1.2"/></pattern><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#111"/></marker></defs>
+<rect width="980" height="520" fill="#fff"/>
+<text x="20.0" y="28.0" font-size="18" text-anchor="start" font-weight="bold">Figure 2. Section through one hull joint</text>
+<rect x="130.0" y="400.0" width="330.0" height="22.0" fill="url(#h1)" stroke="#111" stroke-width="1.6" rx="0"/>
+<rect x="460.0" y="400.0" width="330.0" height="22.0" fill="url(#h2)" stroke="#111" stroke-width="1.6" rx="0"/>
+<rect x="400.0" y="130.0" width="60.0" height="270.0" fill="url(#h1)" stroke="#111" stroke-width="1.6" rx="0"/>
+<rect x="460.0" y="130.0" width="60.0" height="270.0" fill="url(#h2)" stroke="#111" stroke-width="1.6" rx="0"/>
+<rect x="452.0" y="348.0" width="16.0" height="30.0" fill="#333" stroke="#111" stroke-width="1.6" rx="7"/>
+<rect x="452.0" y="240.0" width="16.0" height="30.0" fill="#333" stroke="#111" stroke-width="1.6" rx="7"/>
+<rect x="460.0" y="290.0" width="24.0" height="34.0" fill="#bfe0f5" stroke="#111" stroke-width="1.6" rx="0"/>
+<line x1="484.0" y1="307.0" x2="600.0" y2="307.0" stroke="#2b6ea6" stroke-width="7"/>
+<line x1="484.0" y1="307.0" x2="600.0" y2="307.0" stroke="#bfe0f5" stroke-width="3"/>
+<circle cx="612.0" cy="307.0" r="11.0" fill="#dfeaf4" stroke="#111" stroke-width="1.6"/>
+<rect x="345.0" y="170.0" width="230.0" height="26.0" fill="#d0d0d0" stroke="#111" stroke-width="1.6" rx="0"/>
+<rect x="325.0" y="160.0" width="22.0" height="46.0" fill="#bdbdbd" stroke="#111" stroke-width="1.6" rx="0"/>
+<rect x="573.0" y="160.0" width="22.0" height="46.0" fill="#bdbdbd" stroke="#111" stroke-width="1.6" rx="0"/>
+<text x="150.0" y="460.0" font-size="15" text-anchor="start" font-weight="normal">WATER SIDE</text>
+<text x="150.0" y="110.0" font-size="15" text-anchor="start" font-weight="normal">HOLD SIDE</text>
+<line x1="250.0" y1="340.0" x2="460.0" y2="364.0" stroke="#111" stroke-width="1"/>
+<circle cx="460.0" cy="364.0" r="2.5" fill="#111" stroke="#111" stroke-width="0"/>
+<circle cx="236.0" cy="340.0" r="14.0" fill="#fff" stroke="#111" stroke-width="1.6"/>
+<text x="236.0" y="345.0" font-size="14" text-anchor="middle" font-weight="bold">20</text>
+<text x="216.0" y="345.0" font-size="15" text-anchor="end" font-weight="normal">outer seal</text>
+<line x1="250.0" y1="250.0" x2="460.0" y2="255.0" stroke="#111" stroke-width="1"/>
+<circle cx="460.0" cy="255.0" r="2.5" fill="#111" stroke="#111" stroke-width="0"/>
+<circle cx="236.0" cy="250.0" r="14.0" fill="#fff" stroke="#111" stroke-width="1.6"/>
+<text x="236.0" y="255.0" font-size="14" text-anchor="middle" font-weight="bold">21</text>
+<text x="216.0" y="255.0" font-size="15" text-anchor="end" font-weight="normal">inner seal</text>
+<line x1="250.0" y1="295.0" x2="470.0" y2="300.0" stroke="#111" stroke-width="1"/>
+<circle cx="470.0" cy="300.0" r="2.5" fill="#111" stroke="#111" stroke-width="0"/>
+<circle cx="236.0" cy="295.0" r="14.0" fill="#fff" stroke="#111" stroke-width="1.6"/>
+<text x="236.0" y="300.0" font-size="14" text-anchor="middle" font-weight="bold">22</text>
+<text x="216.0" y="300.0" font-size="15" text-anchor="end" font-weight="normal">open groove, 4 x 2.5 mm</text>
+<line x1="690.0" y1="290.0" x2="612.0" y2="300.0" stroke="#111" stroke-width="1"/>
+<circle cx="612.0" cy="300.0" r="2.5" fill="#111" stroke="#111" stroke-width="0"/>
+<circle cx="704.0" cy="290.0" r="14.0" fill="#fff" stroke="#111" stroke-width="1.6"/>
+<text x="704.0" y="295.0" font-size="14" text-anchor="middle" font-weight="bold">26</text>
+<text x="724.0" y="295.0" font-size="15" text-anchor="start" font-weight="normal">port, thread and filter</text>
+<line x1="690.0" y1="180.0" x2="560.0" y2="183.0" stroke="#111" stroke-width="1"/>
+<circle cx="560.0" cy="183.0" r="2.5" fill="#111" stroke="#111" stroke-width="0"/>
+<circle cx="704.0" cy="180.0" r="14.0" fill="#fff" stroke="#111" stroke-width="1.6"/>
+<text x="704.0" y="185.0" font-size="14" text-anchor="middle" font-weight="bold">27</text>
+<text x="724.0" y="185.0" font-size="15" text-anchor="start" font-weight="normal">bolt, on the dry side of the inner seal</text>
+<line x1="300.0" y1="80.0" x2="430.0" y2="140.0" stroke="#111" stroke-width="1"/>
+<circle cx="430.0" cy="140.0" r="2.5" fill="#111" stroke="#111" stroke-width="0"/>
+<circle cx="314.0" cy="80.0" r="14.0" fill="#fff" stroke="#111" stroke-width="1.6"/>
+<text x="314.0" y="85.0" font-size="14" text-anchor="middle" font-weight="bold">28</text>
+<text x="334.0" y="85.0" font-size="15" text-anchor="start" font-weight="normal">flange of section 1</text>
+<line x1="600.0" y1="80.0" x2="490.0" y2="140.0" stroke="#111" stroke-width="1"/>
+<circle cx="490.0" cy="140.0" r="2.5" fill="#111" stroke="#111" stroke-width="0"/>
+<circle cx="614.0" cy="80.0" r="14.0" fill="#fff" stroke="#111" stroke-width="1.6"/>
+<text x="614.0" y="85.0" font-size="14" text-anchor="middle" font-weight="bold">29</text>
+<text x="634.0" y="85.0" font-size="15" text-anchor="start" font-weight="normal">flange of section 2</text>
+<line x1="760.0" y1="470.0" x2="700.0" y2="411.0" stroke="#111" stroke-width="1"/>
+<circle cx="700.0" cy="411.0" r="2.5" fill="#111" stroke="#111" stroke-width="0"/>
+<circle cx="774.0" cy="470.0" r="14.0" fill="#fff" stroke="#111" stroke-width="1.6"/>
+<text x="774.0" y="475.0" font-size="14" text-anchor="middle" font-weight="bold">30</text>
+<text x="794.0" y="475.0" font-size="15" text-anchor="start" font-weight="normal">hull skin</text>
+<text x="20.0" y="505.0" font-size="13" text-anchor="start" font-weight="normal">Not to scale. Port at the top of the loop, drain and outlet port at the bottom.</text>
+</svg>

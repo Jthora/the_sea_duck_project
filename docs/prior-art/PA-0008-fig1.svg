@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 690" role="img" aria-label="Figure 1. Skin panel seen from inside, with its repair cells" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#111">
+<title>Figure 1. Skin panel seen from inside, with its repair cells</title><desc>Two rows of three cells separated by thicker lands. Damage in cell A2 lies inside the cell, so only cell A2 is removed.</desc>
+<defs><pattern id="h1" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="9" height="9" fill="#e9eef3"/><line x1="0" y1="0" x2="0" y2="9" stroke="#8796a5" stroke-width="1.2"/></pattern><pattern id="h2" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><rect width="9" height="9" fill="#f6efe2"/><line x1="0" y1="0" x2="0" y2="9" stroke="#a8987a" stroke-width="1.2"/></pattern><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#111"/></marker></defs>
+<rect width="1000" height="690" fill="#fff"/>
+<text x="20.0" y="28.0" font-size="18" text-anchor="start" font-weight="bold">Figure 1. Skin panel seen from inside, with its repair cells</text>
+<rect x="44.0" y="89.0" width="812.0" height="500.0" fill="#eef1f4" stroke="#111" stroke-width="1.6" rx="0"/>
+<rect x="44.4" y="89.0" width="31.2" height="500.0" fill="#c9d6e2" stroke="#6b7b8a" stroke-width="1" rx="0"/>
+<rect x="304.4" y="89.0" width="31.2" height="500.0" fill="#c9d6e2" stroke="#6b7b8a" stroke-width="1" rx="0"/>
+<rect x="564.4" y="89.0" width="31.2" height="500.0" fill="#c9d6e2" stroke="#6b7b8a" stroke-width="1" rx="0"/>
+<rect x="824.4" y="89.0" width="31.2" height="500.0" fill="#c9d6e2" stroke="#6b7b8a" stroke-width="1" rx="0"/>
+<rect x="44.0" y="89.4" width="812.0" height="31.2" fill="#c9d6e2" stroke="#6b7b8a" stroke-width="1" rx="0"/>
+<rect x="44.0" y="323.4" width="812.0" height="31.2" fill="#c9d6e2" stroke="#6b7b8a" stroke-width="1" rx="0"/>
+<rect x="44.0" y="557.4" width="812.0" height="31.2" fill="#c9d6e2" stroke="#6b7b8a" stroke-width="1" rx="0"/>
+<line x1="60.0" y1="89.0" x2="60.0" y2="589.0" stroke="#111" stroke-width="1.4" stroke-dasharray="8 5"/>
+<line x1="320.0" y1="89.0" x2="320.0" y2="589.0" stroke="#111" stroke-width="1.4" stroke-dasharray="8 5"/>
+<line x1="580.0" y1="89.0" x2="580.0" y2="589.0" stroke="#111" stroke-width="1.4" stroke-dasharray="8 5"/>
+<line x1="840.0" y1="89.0" x2="840.0" y2="589.0" stroke="#111" stroke-width="1.4" stroke-dasharray="8 5"/>
+<line x1="44.0" y1="105.0" x2="856.0" y2="105.0" stroke="#111" stroke-width="1.4" stroke-dasharray="8 5"/>
+<line x1="44.0" y1="339.0" x2="856.0" y2="339.0" stroke="#111" stroke-width="1.4" stroke-dasharray="8 5"/>
+<line x1="44.0" y1="573.0" x2="856.0" y2="573.0" stroke="#111" stroke-width="1.4" stroke-dasharray="8 5"/>
+<text x="88.0" y="147.0" font-size="20" text-anchor="start" font-weight="bold">A1</text>
+<line x1="76.0" y1="183.0" x2="304.0" y2="183.0" stroke="#111" stroke-width="1" stroke-dasharray="2 4"/>
+<line x1="76.0" y1="261.0" x2="304.0" y2="261.0" stroke="#111" stroke-width="1" stroke-dasharray="2 4"/>
+<text x="348.0" y="147.0" font-size="20" text-anchor="start" font-weight="bold">A2</text>
+<line x1="336.0" y1="183.0" x2="564.0" y2="183.0" stroke="#111" stroke-width="1" stroke-dasharray="2 4"/>
+<line x1="336.0" y1="261.0" x2="564.0" y2="261.0" stroke="#111" stroke-width="1" stroke-dasharray="2 4"/>
+<text x="608.0" y="147.0" font-size="20" text-anchor="start" font-weight="bold">A3</text>
+<line x1="596.0" y1="183.0" x2="824.0" y2="183.0" stroke="#111" stroke-width="1" stroke-dasharray="2 4"/>
+<line x1="596.0" y1="261.0" x2="824.0" y2="261.0" stroke="#111" stroke-width="1" stroke-dasharray="2 4"/>
+<text x="88.0" y="381.0" font-size="20" text-anchor="start" font-weight="bold">B1</text>
+<line x1="76.0" y1="417.0" x2="304.0" y2="417.0" stroke="#111" stroke-width="1" stroke-dasharray="2 4"/>
+<line x1="76.0" y1="495.0" x2="304.0" y2="495.0" stroke="#111" stroke-width="1" stroke-dasharray="2 4"/>
+<text x="348.0" y="381.0" font-size="20" text-anchor="start" font-weight="bold">B2</text>
+<line x1="336.0" y1="417.0" x2="564.0" y2="417.0" stroke="#111" stroke-width="1" stroke-dasharray="2 4"/>
+<line x1="336.0" y1="495.0" x2="564.0" y2="495.0" stroke="#111" stroke-width="1" stroke-dasharray="2 4"/>
+<text x="608.0" y="381.0" font-size="20" text-anchor="start" font-weight="bold">B3</text>
+<line x1="596.0" y1="417.0" x2="824.0" y2="417.0" stroke="#111" stroke-width="1" stroke-dasharray="2 4"/>
+<line x1="596.0" y1="495.0" x2="824.0" y2="495.0" stroke="#111" stroke-width="1" stroke-dasharray="2 4"/>
+<path d="M335.6 105H564.4A15.600000000000001 15.600000000000001 0 0 1 580.0 120.6V323.4A15.600000000000001 15.600000000000001 0 0 1 564.4 339.0H335.6A15.600000000000001 15.600000000000001 0 0 1 320.0 323.4V120.6A15.600000000000001 15.600000000000001 0 0 1 335.6 105Z" fill="none" stroke="#b3261e" stroke-width="4"/>
+<path d="M533.2 175.4L542.2 167.4L555.2 176.4L564.2 171.4L561.2 191.4L564.2 205.4L547.2 208.4L537.2 200.4Z" fill="#444" stroke="#111" stroke-width="1.6"/>
+<rect x="520.2" y="154.4" width="57.2" height="67.6" fill="none" stroke="#b3261e" stroke-width="1.4" rx="0" stroke-dasharray="5 3"/>
+<line x1="560.0" y1="62.0" x2="450.0" y2="105.0" stroke="#111" stroke-width="1"/>
+<circle cx="450.0" cy="105.0" r="2.5" fill="#111" stroke="#111" stroke-width="0"/>
+<circle cx="574.0" cy="62.0" r="14.0" fill="#fff" stroke="#111" stroke-width="1.6"/>
+<text x="574.0" y="67.0" font-size="14" text-anchor="middle" font-weight="bold">44</text>
+<text x="594.0" y="67.0" font-size="15" text-anchor="start" font-weight="normal">cut line for this repair (solid)</text>
+<line x1="120.0" y1="621.0" x2="190.0" y2="345.0" stroke="#111" stroke-width="1"/>
+<circle cx="190.0" cy="345.0" r="2.5" fill="#111" stroke="#111" stroke-width="0"/>
+<circle cx="134.0" cy="621.0" r="14.0" fill="#fff" stroke="#111" stroke-width="1.6"/>
+<text x="134.0" y="626.0" font-size="14" text-anchor="middle" font-weight="bold">41</text>
+<text x="154.0" y="626.0" font-size="15" text-anchor="start" font-weight="normal">land, 60 mm wide, 1.2 mm thick</text>
+<line x1="430.0" y1="621.0" x2="385.0" y2="479.4" stroke="#111" stroke-width="1"/>
+<circle cx="385.0" cy="479.4" r="2.5" fill="#111" stroke="#111" stroke-width="0"/>
+<circle cx="444.0" cy="621.0" r="14.0" fill="#fff" stroke="#111" stroke-width="1.6"/>
+<text x="444.0" y="626.0" font-size="14" text-anchor="middle" font-weight="bold">40</text>
+<text x="464.0" y="626.0" font-size="15" text-anchor="start" font-weight="normal">cell skin, 0.8 mm</text>
+<line x1="640.0" y1="621.0" x2="580.0" y2="514.5" stroke="#111" stroke-width="1"/>
+<circle cx="580.0" cy="514.5" r="2.5" fill="#111" stroke="#111" stroke-width="0"/>
+<circle cx="654.0" cy="621.0" r="14.0" fill="#fff" stroke="#111" stroke-width="1.6"/>
+<text x="654.0" y="626.0" font-size="14" text-anchor="middle" font-weight="bold">42</text>
+<text x="674.0" y="626.0" font-size="15" text-anchor="start" font-weight="normal">printed cut line</text>
+<line x1="870.0" y1="160.0" x2="548.2" y2="187.4" stroke="#111" stroke-width="1"/>
+<circle cx="548.2" cy="187.4" r="2.5" fill="#111" stroke="#111" stroke-width="0"/>
+<circle cx="884.0" cy="160.0" r="14.0" fill="#fff" stroke="#111" stroke-width="1.6"/>
+<text x="884.0" y="165.0" font-size="14" text-anchor="middle" font-weight="bold">43</text>
+<text x="904.0" y="165.0" font-size="15" text-anchor="start" font-weight="normal">damage</text>
+<line x1="870.0" y1="215.0" x2="577.2" y2="217.4" stroke="#111" stroke-width="1"/>
+<circle cx="577.2" cy="217.4" r="2.5" fill="#111" stroke="#111" stroke-width="0"/>
+<circle cx="884.0" cy="215.0" r="14.0" fill="#fff" stroke="#111" stroke-width="1.6"/>
+<text x="884.0" y="220.0" font-size="14" text-anchor="middle" font-weight="bold">45</text>
+<text x="904.0" y="220.0" font-size="15" text-anchor="start" font-weight="normal">25 mm</text>
+<text x="904.0" y="238.0" font-size="15" text-anchor="start" font-weight="normal">margin</text>
+<text x="870.0" y="295.0" font-size="14" text-anchor="start" font-weight="normal">Dotted:</text>
+<text x="870.0" y="314.0" font-size="14" text-anchor="start" font-weight="normal">stringers</text>
+<text x="60.0" y="675.0" font-size="13" text-anchor="start" font-weight="normal">Cell size 500 x 450 mm. Solid red shows the cut; dashed black shows the other permitted lines.</text>
+</svg>

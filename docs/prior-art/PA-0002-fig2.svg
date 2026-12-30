@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 430" width="860" height="430" role="img" aria-labelledby="t d" font-family="Helvetica,Arial,sans-serif" font-size="13" fill="none" stroke="#111" stroke-width="1.6" stroke-linejoin="round">
+<title id="t">Detail of hinge, seal and roadway</title><desc id="d">Enlarged section at the bottom of the inner door, closed at left and open at right. Dimensions in millimetres.</desc>
+<defs><pattern id="h" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="7" stroke="#666" stroke-width="1"/></pattern><pattern id="dots" width="8" height="8" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#777" stroke="none"/></pattern><marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L8,4 L0,8 z" fill="#111" stroke="none"/></marker></defs>
+<rect width="860" height="430" fill="#fff" stroke="none"/>
+<text x="20" y="24" fill="#111" stroke="none" text-anchor="start" font-size="14" font-weight="700">(a) Closed</text>
+<polygon points="96.0,211.8 96.0,116.8 210.0,116.8 210.0,302.0 153.0,302.0 153.0,211.8" fill="url(#h)" stroke-width="1.6"/>
+<polyline points="20.0,211.8 96.0,211.8" fill="none" stroke-width="3"/>
+<polygon points="20.0,140.5 96.0,116.8 96.0,211.8 20.0,211.8" fill="#eee" stroke-width="1"/>
+<polygon points="219.5,173.8 276.5,173.8 276.5,36.0 219.5,36.0" fill="#ddd" stroke-width="1.6"/>
+<polygon points="115.0,107.2 219.5,107.2 219.5,36.0 115.0,36.0" fill="#fff" stroke-width="1.6"/>
+<polygon points="210.0,150.0 219.5,146.2 219.5,134.8 210.0,131.0" fill="#111" stroke-width="1.6"/>
+<polygon points="219.5,173.8 219.5,197.5 230.9,197.5 230.9,173.8" fill="#ddd" stroke-width="1.2"/>
+<polygon points="210.0,210.8 230.9,210.8 230.9,189.9 210.0,189.9" fill="none" stroke-width="1"/>
+<circle cx="210.0" cy="197.5" r="6" fill="#fff" stroke-width="1.6"/>
+<polyline points="103.6,113.9 24.8,136.7" fill="none" stroke-width="4"/>
+<line x1="48.5" y1="129.1" x2="43.8" y2="90.0" stroke-width="0.9"/><circle cx="48.5" cy="129.1" r="1.8" fill="#111" stroke="none"/><circle cx="42.5" cy="79.1" r="11" fill="#fff" stroke-width="1"/>
+<text x="42.5" y="83.3" fill="#111" stroke="none" text-anchor="middle" font-size="11.5">19</text>
+<line x1="217.6" y1="140.5" x2="301.7" y2="149.3" stroke-width="0.9"/><circle cx="217.6" cy="140.5" r="1.8" fill="#111" stroke="none"/><circle cx="312.6" cy="150.5" r="11" fill="#fff" stroke-width="1"/>
+<text x="312.6" y="154.7" fill="#111" stroke="none" text-anchor="middle" font-size="11.5">16</text>
+<line x1="124.5" y1="83.5" x2="74.3" y2="58.4" stroke-width="0.9"/><circle cx="124.5" cy="83.5" r="1.8" fill="#111" stroke="none"/><circle cx="64.5" cy="53.5" r="11" fill="#fff" stroke-width="1"/>
+<text x="64.5" y="57.7" fill="#111" stroke="none" text-anchor="middle" font-size="11.5">12</text>
+<line x1="153.0" y1="169.0" x2="107.9" y2="259.2" stroke-width="0.9"/><circle cx="153.0" cy="169.0" r="1.8" fill="#111" stroke="none"/><circle cx="103.0" cy="269.0" r="11" fill="#fff" stroke-width="1"/>
+<text x="103.0" y="273.2" fill="#111" stroke="none" text-anchor="middle" font-size="11.5">11</text>
+<polyline points="305.0,197.5 305.0,140.5" fill="none" stroke-width="1" marker-end="url(#a)" marker-start="url(#a)"/>
+<polyline points="221.4,197.5 316.4,197.5" fill="none" stroke-width="0.7" stroke-dasharray="3 3"/>
+<polyline points="221.4,140.5 316.4,140.5" fill="none" stroke-width="0.7" stroke-dasharray="3 3"/>
+<text x="312.8" y="176.6" fill="#111" stroke="none" text-anchor="start" font-size="13">60 (40 to 100)</text>
+<polyline points="115.0,55.0 219.5,55.0" fill="none" stroke-width="1" marker-end="url(#a)" marker-start="url(#a)"/>
+<text x="167.2" y="49.3" fill="#111" stroke="none" text-anchor="middle" font-size="13">110</text>
+<text x="167.2" y="30.3" fill="#111" stroke="none" text-anchor="middle" font-size="11">door continues upward</text>
+<text x="290.8" y="64.5" fill="#111" stroke="none" text-anchor="start" font-size="13">water side</text>
+<text x="21.9" y="254.5" fill="#111" stroke="none" text-anchor="start" font-size="13">dry hold</text>
+<line x1="210.0" y1="197.5" x2="184.3" y2="257.4" stroke-width="0.9"/><circle cx="210.0" cy="197.5" r="1.8" fill="#111" stroke="none"/><circle cx="180.0" cy="267.5" r="11" fill="#fff" stroke-width="1"/>
+<text x="180.0" y="271.7" fill="#111" stroke="none" text-anchor="middle" font-size="11.5">21</text>
+<text x="440" y="24" fill="#111" stroke="none" text-anchor="start" font-size="14" font-weight="700">(b) Open</text>
+<polygon points="516.0,211.8 516.0,116.8 630.0,116.8 630.0,302.0 573.0,302.0 573.0,211.8" fill="url(#h)" stroke-width="1.6"/>
+<polyline points="440.0,211.8 516.0,211.8" fill="none" stroke-width="3"/>
+<polygon points="440.0,140.5 516.0,116.8 516.0,211.8 440.0,211.8" fill="#eee" stroke-width="1"/>
+<polygon points="653.8,207.0 653.8,264.0 834.2,264.0 834.2,207.0" fill="#ddd" stroke-width="1.6"/>
+<polygon points="720.2,102.5 720.2,207.0 834.2,207.0 834.2,102.5" fill="#fff" stroke-width="1.6"/>
+<polygon points="630.0,150.0 643.3,146.2 643.3,134.8 630.0,131.0" fill="#111" stroke-width="1.6"/>
+<polygon points="653.8,207.0 630.0,207.0 630.0,218.4 653.8,218.4" fill="#ddd" stroke-width="1.2"/>
+<polygon points="630.0,210.8 650.9,210.8 650.9,189.9 630.0,189.9" fill="none" stroke-width="1"/>
+<circle cx="630.0" cy="197.5" r="6" fill="#fff" stroke-width="1.6"/>
+<polygon points="525.5,114.9 729.8,98.7 729.8,93.0 525.5,107.2" fill="#999" stroke-width="1"/>
+<line x1="687.0" y1="101.6" x2="702.3" y2="69.5" stroke-width="0.9"/><circle cx="687.0" cy="101.6" r="1.8" fill="#111" stroke="none"/><circle cx="707.0" cy="59.6" r="11" fill="#fff" stroke-width="1"/>
+<text x="707.0" y="63.8" fill="#111" stroke="none" text-anchor="middle" font-size="11.5">19</text>
+<line x1="637.6" y1="140.5" x2="688.7" y2="203.9" stroke-width="0.9"/><circle cx="637.6" cy="140.5" r="1.8" fill="#111" stroke="none"/><circle cx="695.6" cy="212.5" r="11" fill="#fff" stroke-width="1"/>
+<text x="695.6" y="216.7" fill="#111" stroke="none" text-anchor="middle" font-size="11.5">16</text>
+<line x1="791.5" y1="159.5" x2="808.5" y2="100.1" stroke-width="0.9"/><circle cx="791.5" cy="159.5" r="1.8" fill="#111" stroke="none"/><circle cx="811.5" cy="89.5" r="11" fill="#fff" stroke-width="1"/>
+<text x="811.5" y="93.7" fill="#111" stroke="none" text-anchor="middle" font-size="11.5">12</text>
+<line x1="573.0" y1="169.0" x2="527.9" y2="259.2" stroke-width="0.9"/><circle cx="573.0" cy="169.0" r="1.8" fill="#111" stroke="none"/><circle cx="523.0" cy="269.0" r="11" fill="#fff" stroke-width="1"/>
+<text x="523.0" y="273.2" fill="#111" stroke="none" text-anchor="middle" font-size="11.5">11</text>
+<line x1="630.0" y1="197.5" x2="682.8" y2="259.1" stroke-width="0.9"/><circle cx="630.0" cy="197.5" r="1.8" fill="#111" stroke="none"/><circle cx="690.0" cy="267.5" r="11" fill="#fff" stroke-width="1"/>
+<text x="690.0" y="271.7" fill="#111" stroke="none" text-anchor="middle" font-size="11.5">21</text>
+<text x="20" y="404" fill="#111" stroke="none" text-anchor="start" font-size="12">Dimensions in mm. The hinge axis (21) lies in the plane of the seal face, below the seal (16).</text>
+<text x="20" y="422" fill="#111" stroke="none" text-anchor="start" font-size="12">When the door (12) is open, the cover plate (19) hides the seal and closes the gap in the roadway.</text>
+</svg>

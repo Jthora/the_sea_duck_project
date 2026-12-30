@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 560" role="img" aria-label="Figure 1. One boom joint: which parts back each other up" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#111">
+<title>Figure 1. One boom joint: which parts back each other up</title><desc>Ring of four flange arcs and four outer straps. Lines join parts that back each other up. Each part shows its printer and powder family.</desc>
+<defs><pattern id="h1" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="9" height="9" fill="#e9eef3"/><line x1="0" y1="0" x2="0" y2="9" stroke="#8796a5" stroke-width="1.2"/></pattern><pattern id="h2" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><rect width="9" height="9" fill="#f6efe2"/><line x1="0" y1="0" x2="0" y2="9" stroke="#a8987a" stroke-width="1.2"/></pattern><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#111"/></marker></defs>
+<rect width="980" height="560" fill="#fff"/>
+<text x="20.0" y="28.0" font-size="18" text-anchor="start" font-weight="bold">Figure 1. One boom joint: which parts back each other up</text>
+<line x1="374.9" y1="215.1" x2="374.9" y2="384.9" stroke="#111" stroke-width="2.4"/>
+<line x1="505.0" y1="300.0" x2="374.9" y2="215.1" stroke="#111" stroke-width="2.4"/>
+<line x1="505.0" y1="300.0" x2="374.9" y2="384.9" stroke="#111" stroke-width="2.4"/>
+<line x1="374.9" y1="384.9" x2="205.1" y2="384.9" stroke="#111" stroke-width="2.4"/>
+<line x1="290.0" y1="515.0" x2="374.9" y2="384.9" stroke="#111" stroke-width="2.4"/>
+<line x1="290.0" y1="515.0" x2="205.1" y2="384.9" stroke="#111" stroke-width="2.4"/>
+<line x1="205.1" y1="384.9" x2="205.1" y2="215.1" stroke="#111" stroke-width="2.4"/>
+<line x1="75.0" y1="300.0" x2="205.1" y2="384.9" stroke="#111" stroke-width="2.4"/>
+<line x1="75.0" y1="300.0" x2="205.1" y2="215.1" stroke="#111" stroke-width="2.4"/>
+<line x1="205.1" y1="215.1" x2="374.9" y2="215.1" stroke="#111" stroke-width="2.4"/>
+<line x1="290.0" y1="85.0" x2="205.1" y2="215.1" stroke="#111" stroke-width="2.4"/>
+<line x1="290.0" y1="85.0" x2="374.9" y2="215.1" stroke="#111" stroke-width="2.4"/>
+<rect x="339.9" y="189.1" width="70.0" height="52.0" fill="#cfe3f3" stroke="#111" stroke-width="1.6" rx="24"/>
+<text x="374.9" y="211.1" font-size="17" text-anchor="middle" font-weight="bold">F1</text>
+<text x="374.9" y="230.1" font-size="13" text-anchor="middle" font-weight="normal">P1, K1</text>
+<rect x="470.0" y="274.0" width="70.0" height="52.0" fill="#d8ead0" stroke="#111" stroke-width="1.6" rx="6"/>
+<text x="505.0" y="296.0" font-size="17" text-anchor="middle" font-weight="bold">S1</text>
+<text x="505.0" y="315.0" font-size="13" text-anchor="middle" font-weight="normal">P3, K4</text>
+<rect x="339.9" y="358.9" width="70.0" height="52.0" fill="#f7dfc0" stroke="#111" stroke-width="1.6" rx="24"/>
+<text x="374.9" y="380.9" font-size="17" text-anchor="middle" font-weight="bold">F2</text>
+<text x="374.9" y="399.9" font-size="13" text-anchor="middle" font-weight="normal">P2, K2</text>
+<rect x="255.0" y="489.0" width="70.0" height="52.0" fill="#d8ead0" stroke="#111" stroke-width="1.6" rx="6"/>
+<text x="290.0" y="511.0" font-size="17" text-anchor="middle" font-weight="bold">S2</text>
+<text x="290.0" y="530.0" font-size="13" text-anchor="middle" font-weight="normal">P3, K4</text>
+<rect x="170.1" y="358.9" width="70.0" height="52.0" fill="#cfe3f3" stroke="#111" stroke-width="1.6" rx="24"/>
+<text x="205.1" y="380.9" font-size="17" text-anchor="middle" font-weight="bold">F3</text>
+<text x="205.1" y="399.9" font-size="13" text-anchor="middle" font-weight="normal">P1, K1</text>
+<rect x="40.0" y="274.0" width="70.0" height="52.0" fill="#d8ead0" stroke="#111" stroke-width="1.6" rx="6"/>
+<text x="75.0" y="296.0" font-size="17" text-anchor="middle" font-weight="bold">S3</text>
+<text x="75.0" y="315.0" font-size="13" text-anchor="middle" font-weight="normal">P3, K4</text>
+<rect x="170.1" y="189.1" width="70.0" height="52.0" fill="#f7dfc0" stroke="#111" stroke-width="1.6" rx="24"/>
+<text x="205.1" y="211.1" font-size="17" text-anchor="middle" font-weight="bold">F4</text>
+<text x="205.1" y="230.1" font-size="13" text-anchor="middle" font-weight="normal">P2, K2</text>
+<rect x="255.0" y="59.0" width="70.0" height="52.0" fill="#d8ead0" stroke="#111" stroke-width="1.6" rx="6"/>
+<text x="290.0" y="81.0" font-size="17" text-anchor="middle" font-weight="bold">S4</text>
+<text x="290.0" y="100.0" font-size="13" text-anchor="middle" font-weight="normal">P3, K4</text>
+<text x="560.0" y="100.0" font-size="15" text-anchor="start" font-weight="normal">F1 to F4: quarter arcs of the joint flange</text>
+<text x="560.0" y="124.0" font-size="15" text-anchor="start" font-weight="normal">S1 to S4: straps across the gaps between arcs</text>
+<text x="560.0" y="148.0" font-size="15" text-anchor="start" font-weight="normal">P: printer.   K: powder lot</text>
+<text x="560.0" y="190.0" font-size="15" text-anchor="start" font-weight="normal">Each line is a back-up pair. There are 12.</text>
+<text x="560.0" y="214.0" font-size="15" text-anchor="start" font-weight="normal">The two ends of a line must differ in printer</text>
+<text x="560.0" y="238.0" font-size="15" text-anchor="start" font-weight="normal">and must not share powder.</text>
+<text x="560.0" y="285.0" font-size="14" text-anchor="start" font-weight="bold">Label</text>
+<text x="650.0" y="285.0" font-size="14" text-anchor="start" font-weight="bold">Parts</text>
+<text x="790.0" y="285.0" font-size="14" text-anchor="start" font-weight="bold">Why it is allowed</text>
+<line x1="560.0" y1="293.0" x2="950.0" y2="293.0" stroke="#111" stroke-width="1.6"/>
+<rect x="560.0" y="303.0" width="76.0" height="26.0" fill="#cfe3f3" stroke="#111" stroke-width="1.6" rx="6"/>
+<text x="598.0" y="321.0" font-size="14" text-anchor="middle" font-weight="normal">P1, K1</text>
+<text x="650.0" y="321.0" font-size="14" text-anchor="start" font-weight="normal">F1, F3</text>
+<text x="790.0" y="321.0" font-size="14" text-anchor="start" font-weight="normal">opposite arcs, no line</text>
+<rect x="560.0" y="339.0" width="76.0" height="26.0" fill="#f7dfc0" stroke="#111" stroke-width="1.6" rx="6"/>
+<text x="598.0" y="357.0" font-size="14" text-anchor="middle" font-weight="normal">P2, K2</text>
+<text x="650.0" y="357.0" font-size="14" text-anchor="start" font-weight="normal">F2, F4</text>
+<text x="790.0" y="357.0" font-size="14" text-anchor="start" font-weight="normal">opposite arcs, no line</text>
+<rect x="560.0" y="375.0" width="76.0" height="26.0" fill="#d8ead0" stroke="#111" stroke-width="1.6" rx="6"/>
+<text x="598.0" y="393.0" font-size="14" text-anchor="middle" font-weight="normal">P3, K4</text>
+<text x="650.0" y="393.0" font-size="14" text-anchor="start" font-weight="normal">S1 to S4</text>
+<text x="790.0" y="393.0" font-size="14" text-anchor="start" font-weight="normal">straps have no line</text>
+<text x="560.0" y="440.0" font-size="14" text-anchor="start" font-weight="normal">Lot K3 was refused for the straps because it</text>
+<text x="560.0" y="460.0" font-size="14" text-anchor="start" font-weight="normal">contains 12% of a batch also used in K1 (Figure 2).</text>
+</svg>

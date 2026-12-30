@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 770" width="800" height="770" role="img" aria-labelledby="t d" font-family="Helvetica,Arial,sans-serif" font-size="13" fill="none" stroke="#111" stroke-width="1.6" stroke-linejoin="round">
+<title id="t">Inner door as roadway: closed and open</title><desc id="d">Side sections through the stern of a flying boat, with the inner door upright and then lying across the wet bay on the raised outer ramp.</desc>
+<defs><pattern id="h" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="7" stroke="#666" stroke-width="1"/></pattern><pattern id="dots" width="8" height="8" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#777" stroke="none"/></pattern><marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L8,4 L0,8 z" fill="#111" stroke="none"/></marker></defs>
+<rect width="800" height="770" fill="#fff" stroke="none"/>
+<text x="20" y="22" fill="#111" stroke="none" text-anchor="start" font-size="14" font-weight="700">(a) Afloat, both doors closed</text>
+<polyline points="60.0,39.5 244.8,39.5 350.8,51.1 511.5,68.9 511.5,110.9" fill="none" stroke-width="2.4"/>
+<polyline points="60.0,351.4 186.0,337.7 223.8,323.0 244.8,292.6 307.8,241.1" fill="none" stroke-width="2.4"/>
+<polygon points="223.8,320.9 244.8,292.6 303.6,243.2 223.8,243.2" fill="url(#dots)" stroke-width="0.8"/>
+<polyline points="223.8,241.1 307.8,241.1" fill="none" stroke-width="2.4"/>
+<polyline points="60.0,228.5 217.5,228.5" fill="none" stroke-width="2.4"/>
+<polygon points="213.3,327.2 223.8,323.0 223.8,218.0 213.3,218.0" fill="url(#h)" stroke-width="1.4"/>
+<polygon points="213.3,39.5 223.8,39.5 223.8,60.5 213.3,60.5" fill="#444" stroke-width="1.2"/>
+<polygon points="223.8,223.8 230.1,223.8 230.1,37.9 223.8,37.9" fill="#ddd" stroke-width="1.6"/>
+<polygon points="213.3,217.0 223.8,217.0 223.8,48.4 213.3,48.4" fill="#fff" stroke-width="1.6"/>
+<polygon points="307.8,241.1 510.1,111.1 515.2,119.1 312.9,249.1" fill="#bbb" stroke-width="1.6"/>
+<circle cx="307.8" cy="241.1" r="4" fill="#fff" stroke-width="1.6"/>
+<circle cx="223.8" cy="226.9" r="4" fill="#fff" stroke-width="1.6"/>
+<polyline points="296.2,253.8 700.5,213.6" fill="none" stroke-width="1.2" stroke-dasharray="9 5"/>
+<text x="637.5" y="239.8" fill="#111" stroke="none" text-anchor="start" font-size="13">water</text>
+<line x1="102.0" y1="346.6" x2="94.3" y2="311.4" stroke-width="0.9"/><circle cx="102.0" cy="346.6" r="1.8" fill="#111" stroke="none"/><circle cx="92.0" cy="300.6" r="11" fill="#fff" stroke-width="1"/>
+<text x="92.0" y="304.8" fill="#111" stroke="none" text-anchor="middle" font-size="11.5">10</text>
+<line x1="218.5" y1="270.5" x2="169.0" y2="287.0" stroke-width="0.9"/><circle cx="218.5" cy="270.5" r="1.8" fill="#111" stroke="none"/><circle cx="158.5" cy="290.5" r="11" fill="#fff" stroke-width="1"/>
+<text x="158.5" y="294.7" fill="#111" stroke="none" text-anchor="middle" font-size="11.5">11</text>
+<line x1="264.7" y1="241.1" x2="261.6" y2="282.1" stroke-width="0.9"/><circle cx="264.7" cy="241.1" r="1.8" fill="#111" stroke="none"/><circle cx="260.7" cy="293.1" r="11" fill="#fff" stroke-width="1"/>
+<text x="260.7" y="297.3" fill="#111" stroke="none" text-anchor="middle" font-size="11.5">13</text>
+<line x1="280.5" y1="260.0" x2="332.2" y2="304.8" stroke-width="0.9"/><circle cx="280.5" cy="260.0" r="1.8" fill="#111" stroke="none"/><circle cx="340.5" cy="312.0" r="11" fill="#fff" stroke-width="1"/>
+<text x="340.5" y="316.2" fill="#111" stroke="none" text-anchor="middle" font-size="11.5">14</text>
+<line x1="91.5" y1="228.5" x2="84.6" y2="205.1" stroke-width="0.9"/><circle cx="91.5" cy="228.5" r="1.8" fill="#111" stroke="none"/><circle cx="81.5" cy="194.5" r="11" fill="#fff" stroke-width="1"/>
+<text x="81.5" y="198.7" fill="#111" stroke="none" text-anchor="middle" font-size="11.5">20</text>
+<line x1="228.0" y1="113.0" x2="277.6" y2="96.5" stroke-width="0.9"/><circle cx="228.0" cy="113.0" r="1.8" fill="#111" stroke="none"/><circle cx="288.0" cy="93.0" r="11" fill="#fff" stroke-width="1"/>
+<text x="288.0" y="97.2" fill="#111" stroke="none" text-anchor="middle" font-size="11.5">12</text>
+<line x1="417.0" y1="176.0" x2="448.2" y2="199.4" stroke-width="0.9"/><circle cx="417.0" cy="176.0" r="1.8" fill="#111" stroke="none"/><circle cx="457.0" cy="206.0" r="11" fill="#fff" stroke-width="1"/>
+<text x="457.0" y="210.2" fill="#111" stroke="none" text-anchor="middle" font-size="11.5">15</text>
+<line x1="299.4" y1="246.3" x2="294.1" y2="330.4" stroke-width="0.9"/><circle cx="299.4" cy="246.3" r="1.8" fill="#111" stroke="none"/><circle cx="293.4" cy="341.4" r="11" fill="#fff" stroke-width="1"/>
+<text x="293.4" y="345.6" fill="#111" stroke="none" text-anchor="middle" font-size="11.5">17</text>
+<circle cx="299.4" cy="243.2" r="3" fill="#111" stroke-width="1.6"/>
+<polyline points="223.8,205.4 223.8,205.4" fill="none" stroke-width="1.6"/>
+<text x="254.2" y="181.2" fill="#111" stroke="none" text-anchor="start" font-size="13">wet bay</text>
+<polyline points="180.8,265.3 180.8,218.0" fill="none" stroke-width="1" marker-end="url(#a)" marker-start="url(#a)"/>
+<polyline points="170.2,218.0 213.3,218.0" fill="none" stroke-width="0.8" stroke-dasharray="3 3"/>
+<polyline points="144.0,268.9 213.3,262.0" fill="none" stroke-width="0.8" stroke-dasharray="9 5"/>
+<text x="130.8" y="252.5" fill="#111" stroke="none" text-anchor="start" font-size="13">0.41 m</text>
+<text x="20" y="402" fill="#111" stroke="none" text-anchor="start" font-size="14" font-weight="700">(b) Loading over a pontoon: outer ramp up 8 degrees, inner door across the bay</text>
+<polyline points="60.0,419.5 244.8,419.5 350.8,431.1 511.5,448.9 511.5,490.9" fill="none" stroke-width="2.4"/>
+<polyline points="60.0,731.4 186.0,717.7 223.8,703.0 244.8,672.5 307.8,621.1" fill="none" stroke-width="2.4"/>
+<polygon points="223.8,700.9 244.8,672.5 303.6,623.2 223.8,623.2" fill="url(#dots)" stroke-width="0.8"/>
+<polyline points="223.8,621.1 307.8,621.1" fill="none" stroke-width="2.4"/>
+<polyline points="60.0,608.5 217.5,608.5" fill="none" stroke-width="2.4"/>
+<polygon points="213.3,707.2 223.8,703.0 223.8,598.0 213.3,598.0" fill="url(#h)" stroke-width="1.4"/>
+<polygon points="213.3,419.5 223.8,419.5 223.8,440.5 213.3,440.5" fill="#444" stroke-width="1.2"/>
+<polygon points="226.9,606.8 227.3,613.1 412.9,603.3 412.5,597.0" fill="#ddd" stroke-width="1.6"/>
+<polygon points="233.2,595.9 233.8,606.4 402.1,597.6 401.5,587.1" fill="#fff" stroke-width="1.6"/>
+<polygon points="307.8,621.1 545.9,587.6 547.2,597.0 309.1,630.5" fill="#bbb" stroke-width="1.6"/>
+<circle cx="307.8" cy="621.1" r="4" fill="#fff" stroke-width="1.6"/>
+<circle cx="223.8" cy="606.9" r="4" fill="#fff" stroke-width="1.6"/>
+<polyline points="293.1,634.1 700.5,593.6" fill="none" stroke-width="1.2" stroke-dasharray="9 5"/>
+<text x="637.5" y="619.8" fill="#111" stroke="none" text-anchor="start" font-size="13">water</text>
+<line x1="102.0" y1="726.6" x2="94.3" y2="691.4" stroke-width="0.9"/><circle cx="102.0" cy="726.6" r="1.8" fill="#111" stroke="none"/><circle cx="92.0" cy="680.6" r="11" fill="#fff" stroke-width="1"/>
+<text x="92.0" y="684.8" fill="#111" stroke="none" text-anchor="middle" font-size="11.5">10</text>
+<line x1="218.5" y1="650.5" x2="169.0" y2="667.0" stroke-width="0.9"/><circle cx="218.5" cy="650.5" r="1.8" fill="#111" stroke="none"/><circle cx="158.5" cy="670.5" r="11" fill="#fff" stroke-width="1"/>
+<text x="158.5" y="674.7" fill="#111" stroke="none" text-anchor="middle" font-size="11.5">11</text>
+<line x1="264.7" y1="621.1" x2="261.6" y2="662.1" stroke-width="0.9"/><circle cx="264.7" cy="621.1" r="1.8" fill="#111" stroke="none"/><circle cx="260.7" cy="673.1" r="11" fill="#fff" stroke-width="1"/>
+<text x="260.7" y="677.3" fill="#111" stroke="none" text-anchor="middle" font-size="11.5">13</text>
+<line x1="280.5" y1="640.0" x2="332.2" y2="684.8" stroke-width="0.9"/><circle cx="280.5" cy="640.0" r="1.8" fill="#111" stroke="none"/><circle cx="340.5" cy="692.0" r="11" fill="#fff" stroke-width="1"/>
+<text x="340.5" y="696.2" fill="#111" stroke="none" text-anchor="middle" font-size="11.5">14</text>
+<line x1="91.5" y1="608.5" x2="84.6" y2="585.1" stroke-width="0.9"/><circle cx="91.5" cy="608.5" r="1.8" fill="#111" stroke="none"/><circle cx="81.5" cy="574.5" r="11" fill="#fff" stroke-width="1"/>
+<text x="81.5" y="578.7" fill="#111" stroke="none" text-anchor="middle" font-size="11.5">20</text>
+<line x1="328.1" y1="590.9" x2="336.3" y2="541.8" stroke-width="0.9"/><circle cx="328.1" cy="590.9" r="1.8" fill="#111" stroke="none"/><circle cx="338.1" cy="530.9" r="11" fill="#fff" stroke-width="1"/>
+<text x="338.1" y="535.1" fill="#111" stroke="none" text-anchor="middle" font-size="11.5">12</text>
+<line x1="480.0" y1="601.1" x2="495.6" y2="637.0" stroke-width="0.9"/><circle cx="480.0" cy="601.1" r="1.8" fill="#111" stroke="none"/><circle cx="500.0" cy="647.1" r="11" fill="#fff" stroke-width="1"/>
+<text x="500.0" y="651.3" fill="#111" stroke="none" text-anchor="middle" font-size="11.5">15</text>
+<polygon points="527.2,598.0 690.0,582.2 690.0,624.2 527.2,637.9" fill="url(#h)" stroke-width="1.2"/>
+<line x1="627.0" y1="595.9" x2="642.9" y2="556.1" stroke-width="0.9"/><circle cx="627.0" cy="595.9" r="1.8" fill="#111" stroke="none"/><circle cx="647.0" cy="545.9" r="11" fill="#fff" stroke-width="1"/>
+<text x="647.0" y="550.1" fill="#111" stroke="none" text-anchor="middle" font-size="11.5">22</text>
+<circle cx="411.4" cy="605.0" r="4" fill="#fff" stroke-width="1.6"/>
+<line x1="411.4" y1="605.0" x2="439.2" y2="564.1" stroke-width="0.9"/><circle cx="411.4" cy="605.0" r="1.8" fill="#111" stroke="none"/><circle cx="445.4" cy="555.0" r="11" fill="#fff" stroke-width="1"/>
+<text x="445.4" y="559.2" fill="#111" stroke="none" text-anchor="middle" font-size="11.5">18</text>
+<polyline points="107.2,556.0 180.8,556.0" fill="none" stroke-width="1.6" marker-end="url(#a)" marker-start="url(#a)"/>
+<text x="117.7" y="548.0" fill="#111" stroke="none" text-anchor="start" font-size="13">cargo</text>
+<polyline points="240.8,445.1 252.1,446.6 263.2,449.0 274.1,452.1 284.8,456.0 295.1,460.6 305.2,466.0 314.8,472.0 324.0,478.7 332.7,486.0 340.9,493.9 348.5,502.3 355.5,511.3 361.8,520.7 367.5,530.5 372.5,540.7 376.7,551.3 380.2,562.1 383.0,573.1" fill="none" stroke-width="1" stroke-dasharray="4 4" marker-end="url(#a)"/>
+<text x="240.6" y="519.2" fill="#111" stroke="none" text-anchor="start" font-size="13">door swings</text>
+<text x="240.6" y="536.2" fill="#111" stroke="none" text-anchor="start" font-size="13">aft and down</text>
+</svg>

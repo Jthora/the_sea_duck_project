@@ -1,0 +1,33 @@
+Licences of the Sea Duck project
+================================
+
+Chosen by the project owner on 2026-12-30. The full texts are in LICENSES/.
+
+Software: GPL-3.0-or-later (LICENSES/GPL-3.0-or-later.txt)
+  Code and scripts of any kind, for example in tools/, compute/ and the
+  .py and .sh files in analysis/, models/ and validation/.
+
+Hardware designs: CERN-OHL-S-2.0 (LICENSES/CERN-OHL-S-2.0.txt)
+  3D models, drawings, shapes, layouts, part lists and design data that
+  describe physical parts, and the designs that scripts produce. Parts
+  bought from others count as "Available Components" in that licence.
+
+Documents and data: CC-BY-SA-4.0 (LICENSES/CC-BY-SA-4.0.txt)
+  Reports, guides, disclosures, figures, tables, results and other text.
+
+All three are share-alike: anyone who distributes a changed version must
+share it on the same terms. The software and hardware licences also grant
+a patent licence and end it for anyone who sues over patents in the work.
+
+The project files no patents, and publishes its designs as prior art. See
+docs/prior-art/README.md.
+
+Not covered:
+  - Material from others keeps its owners' terms. data/source-log.csv lists
+    it, including these three licence texts.
+  - TaleSpin and the Sea Duck belong to Disney, which does not license them
+    here. This project is not connected with or endorsed by Disney.
+  - The physforge folder is a separate repository with its own licence.
+
+Nothing here is an approved aircraft design or has been shown to be
+airworthy.

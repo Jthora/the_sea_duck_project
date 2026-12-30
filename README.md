@@ -130,6 +130,6 @@ AI agents should read [CLAUDE.md](CLAUDE.md) first. AI agents wrote the research
 
 We file no patents. Every design here is published, dated and detailed enough to build from, so that nobody can patent it later. Anyone may build on the ideas, and the best engineering should win. See [keeping our ideas free](docs/prior-art/README.md).
 
-No licence has been chosen yet. You can read everything and discuss it, but you do not yet have permission to reuse it. The [open decisions](docs/decisions.md) include our suggested licences.
+Code is under GPL-3.0-or-later, designs under CERN-OHL-S v2, and documents and data under CC BY-SA 4.0. All three let you copy, change and sell the work, as long as you share your changes on the same terms. See [LICENSE](LICENSE).
 
 *TaleSpin* and the Sea Duck belong to Disney. This project is not connected with or endorsed by Disney, and our shape and colours are our own work.

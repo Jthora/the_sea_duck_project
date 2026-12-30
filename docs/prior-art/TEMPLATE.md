@@ -7,11 +7,11 @@
 | Disclosure number and version | [PA-0000, version 1.0] |
 | Authors | [Names, or "Sea Duck project contributors"] |
 | Written | [YYYY-MM-DD] |
-| First made public | [Leave empty until the push: date, time, time zone and address] |
+| First made public | The date of the Git commit that added this file to docs/prior-art. Archive copies are listed in archive-log.csv |
 | Technical field | [For example: flying boats, cargo doors] |
 | Classification codes | [One to four CPC codes, such as B64C 35/00. Find them on Espacenet] |
 | Search words | [Every ordinary name for the thing: ramp, cargo door, loading door, tail gate] |
-| Licence | [The project's licence once chosen] |
+| Licence | Text and drawings CC BY-SA 4.0. The design described, CERN-OHL-S v2 |
 
 ## 1. Summary
 

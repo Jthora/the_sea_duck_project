@@ -27,7 +27,7 @@ A patent must be new and not obvious on the day it is filed. Anything made publi
 
 ## How we do it
 
-1. **Write** each design or idea from [TEMPLATE.md](TEMPLATE.md) as `PA-0001-short-name.md` in this folder.
+1. **Write** each design or idea from [TEMPLATE.md](TEMPLATE.md) as `PA-0000-short-name.md` in this folder, with the next free number. The [index](index.md) lists those already published.
 2. **Act as a rival.** Someone else, a person or an AI agent, asks: "Which narrow version could I still patent?" Add text that closes each gap, with values and a way to build it.
 3. **Check** it with `python3 tools/prior_art.py`. This finds unfilled template text and missing sections, and updates the [index](index.md) and the file fingerprints in `manifest.json`.
 4. **Push** it. The push makes it public.
@@ -61,4 +61,4 @@ We watch new applications in our field. When one claims something we published, 
 
 - Prior art works only if an examiner finds it or someone raises it, which is why copies go to places examiners search.
 - In aviation, an approved design and the test data behind it are often a stronger hold on a market than any patent. Our published analyses and tests make that step cheaper for everyone.
-- Prior art works under any licence. A licence decides whether people may copy and change our files. That choice is still [open](../decisions.md#open-needs-the-project-owner).
+- Prior art works under any licence. Our [licences](../../LICENSE) decide how people may copy and change the files. Anyone who sells a changed design must publish the change on the same terms, and the hardware licence then gives everyone a patent licence for it.
