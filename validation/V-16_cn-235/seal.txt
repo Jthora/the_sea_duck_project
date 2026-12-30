@@ -1,0 +1,8 @@
+2026-12-29 23:13:16 CST
+02a78740dadf0819c182f6bd4bc5b682e6e35ea98f8de27795a5c3725cd2f470  prediction.json
+738ded87d5953001c9aaa86b80d91d388899b135c0e110ae01b6eb7d2be42eab  predict.py
+b78ba98f4f711b9cc4ed436d90b83355df7ea5cd3197ae8cb7c9b9e2f60a02d3  pass-mark.md
+5adf3c86298fef12dc28015877338d042050e3e4dcc22928b80ec62f9337798e  inputs/aircraft.json
+7ee8ace4d24485bc9fbe03f355663d6386f12ffa05e6dde46d333afbe30b0286  ../../analysis/AP-022_generator-2/generate2.py
+f2695c79cb675d66ef20fa88c4bebc2b42db89457ab798320e1cbc1922334bc5  ../../analysis/AP-021_engine-and-altitude/engine.py
+e244742b3f0772e385009bee0fcc819f991d75c1a772cfd497daac66d537387e  ../../analysis/AP-021_engine-and-altitude/trips.py

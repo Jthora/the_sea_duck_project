@@ -57,7 +57,7 @@ At 17 tonnes, on an expected day. "As designed" is 1,148 kg.
 
 **Weight decides whether this aircraft works.** No other question comes close.
 
-We left out the kinder climb rule because it was fitted after its author had seen the answers. It must first predict an aircraft it has not met.
+We left out the kinder climb rule because it was fitted after its author had seen the answers. It must first predict an aircraft it has not met. On the [CN-235](../../validation/V-16_cn-235/README.md) it beat our rule, but still missed.
 
 ## The Albatross, by the same rules
 
@@ -77,7 +77,7 @@ Our 17-tonne design matches the best of these cases, but weighs 3 tonnes more at
 | Problem | Solution | Free test |
 |---|---|---|
 | Our weight sums decide everything and are not good enough | Weigh the drawn 3D parts one by one, starting with the folding wheels, wing and hull | Predict the Catalina's published part weights before looking |
-| The climb and fuel rules missed on real aircraft | Use this version's engine and propeller | Predict the CN-235's published range, fuel and one-engine climb before looking. It flies on two CT7-9C engines at nearly this weight |
+| The climb and fuel rules missed on real aircraft | Use this version's engine and propeller | The [CN-235 test](../../validation/V-16_cn-235/README.md) is done, and missed. Next, predict a second aircraft that has a published one-engine table |
 | The climb after an early go-around is 1.93%, and [25.1001](https://www.ecfr.gov/current/title-14/section-25.1001) needs 2.1% | A fuel dump system, or about 300 kg less at takeoff (estimate) | Repeat the sum with either choice |
 | At full weight on one engine, the aircraft holds only about 1,000 m | Plan to drift down and stay over the sea | Step through a failure at every point of the route |
 | The CT7-9C may no longer be made | A mounting that also takes the PW120A. It carries about 720 kg | Ask the maker, once a maintainer approves |
@@ -92,7 +92,7 @@ Our 17-tonne design matches the best of these cases, but weighs 3 tonnes more at
 6. **Inputs.** Those of AP-018 and AP-021, the propeller tables of V-13, and the water limits of AP-020. New: 94 kg for hull frames and 136 kg for foam at 17 tonnes. Engine housings grow with power to the 0.7 (estimate).
 7. **Assumptions.** The 80% propeller efficiency in the climb to cruise height. No stern or step changes from AP-019 yet.
 8. **Verification.** With the changes switched off, it repeats AP-021's 854, 1,286 and 752 kg exactly.
-9. **Validation.** None as a whole. Its parts carry the results of V-13 (passed), V-14 and V-15 (both missed).
+9. **Validation.** None as a whole. Its parts carry the results of V-13 (passed), V-14 and V-15 (both missed). As a whole it [missed on the CN-235](../../validation/V-16_cn-235/README.md): range came out 19% too short on average over three aircraft, so its cargo figures may be too low.
 10. **Result.** [family.json](results/family.json).
 11. **Sensitivity.** The table above.
 12. **Limits.** Not for building or flying. The longer 35.2 m wing has not been checked for strength, flutter or balance: AP-019 drew the 32.5 m one. Its flooding result does not cover this wing either.

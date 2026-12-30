@@ -1,0 +1,26 @@
+{
+ "status": "collected before any answer was opened, 2026-12-29 23:05 to 23:20 CST; 'est' marks our own estimate",
+ "recalled_answers": "The AI remembered these from training before sealing, unchecked: CN-235-100 climbs about 1,780 ft/min on two engines; CN-235M flies about 2,400 nm with 3,550 kg and 810 nm with full load; Saab 340B climbs about 2,000 ft/min and flies about 930 nm; Dash 8-300 climbs about 1,800 ft/min and flies about 840 nm. It had no firm memory of any one-engine figure. No setting below was chosen to reach them.",
+ "aircraft": {
+  "CN-235-100": {"mtow_kg": 15100, "empty_kg": 9800, "fuel_kg": 4150, "max_payload_kg": 5000, "span_m": 25.81, "area_m2": 59.1, "prop_m": 3.35, "engine": "CT7-9C", "top_kt": 248, "top_m": 4575,
+    "source": "weight and engine: UK CAA copy of EASA noise sheet A.186 issue 1, record B1081; empty, wing, top speed 248 kt at 4,575 m: Wikipedia CN-235; propeller 3.35 m (14RF-21): airforce-technology.com; fuel: archived Airbus Military page; payload est from takeoff weight"},
+  "CN-235-300": {"mtow_kg": 16500, "empty_kg": 9800, "fuel_kg": 4150, "max_payload_kg": 5950, "span_m": 25.81, "area_m2": 59.1, "prop_m": 3.35, "engine": "CT7-9C3", "top_kt": 245, "top_m": 4575,
+    "source": "weights, fuel, payload, engine, 245 kt: archived Airbus Military page (height of the top speed taken from Wikipedia); empty: Wikipedia; propeller 3.35 m: airforce-technology.com, although the CAA sheet names a newer type, 14RF-37, whose size we could not source"},
+  "Saab 340B": {"mtow_kg": 13155, "empty_kg": 8620, "fuel_kg": 2580, "max_payload_kg": 3400, "span_m": 21.44, "area_m2": 41.81, "prop_m": 3.35, "engine": "CT7-9B", "top_kt": 283, "top_m": 4575,
+    "source": "weights, fuel, payload, 283 kt: Saab Aircraft Leasing data sheet 340B (JAR), archived; wing and propeller: Wikipedia; height of the top speed est"},
+  "Dash 8-300": {"mtow_kg": 19505, "empty_kg": 11793, "fuel_kg": 2540, "max_payload_kg": 6124, "span_m": 27.4, "area_m2": 56.2, "prop_m": 3.96, "engine": "PW123", "top_kt": 287, "top_m": 4575,
+    "source": "weights, payload, 287 kt: Bombardier Q300 sheet, archived; wing and fuel 3,160 L at 0.804 kg/L: Wikipedia; propeller: the value AP-021 used for the Dash 8-100; height of the top speed est"}
+ },
+ "engines": {
+  "CT7-9C": [1394, 35, 1305, 41, 365.1, 0.461, "T700"], "CT7-9C3": [1305, 38.5, 1305, 41, 366.0, 0.461, "T700"], "CT7-9B": [1394, 34, 1305, 33, 365.1, 0.461, "T700"], "PW123": [1775, 35, 1604, 45, 450.0, 0.470, "PW"]
+ },
+ "engine_source": "analysis/AP-021_engine-and-altitude/inputs/engines.csv (kW at takeoff, full to C, continuous kW, full to C, kg, lb per hp-hour, share of fuel used to keep turning)",
+ "cn235_shape": {
+  "name": "CASA CN-235", "source": "span, area, length: Wikipedia. Everything else est, from the hold size on the archived Airbus page (2.70 m wide, 1.90 m high) and ordinary proportions",
+  "condition": {"kt": 210, "alt_m": 4575, "kg": 15000}, "span_m": 25.81, "wing_area_m2": 59.1,
+  "surfaces": [{"name": "wing", "exposed_m2": 52.0, "chord_m": 2.29, "tc": 0.17, "skin": "flush", "wash": 0.25}, {"name": "tail", "exposed_m2": 31.0, "chord_m": 2.0, "tc": 0.12, "q": 1.05, "skin": "flush"}],
+  "bodies": [{"name": "body", "wet_m2": 156, "length_m": 21.4, "frontal_m2": 6.6, "box": 1.0, "skin": "flush", "rise_m": 1.3, "aft_m": 7.5, "windscreen_m2": 1.0, "windscreen_cd": 0.12}, {"name": "wheel housings", "n": 2, "wet_m2": 9.0, "length_m": 5.0, "frontal_m2": 0.55, "skin": "flush"}, {"name": "nacelles", "n": 2, "wet_m2": 13.0, "length_m": 4.3, "frontal_m2": 0.95, "nacelle": true, "q": 1.3, "skin": "flush", "wash": 1}],
+  "bluff": [{"name": "open wheel wells", "n": 4, "frontal_m2": 0.12, "cd": 0.3}],
+  "engines": {"n": 2, "kw": 1305, "type": "turboprop", "prop_m": 3.35}
+ }
+}

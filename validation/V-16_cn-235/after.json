@@ -1,0 +1,134 @@
+{
+ "status": "worked out after the answers were known; not a blind test",
+ "drag area that fits, fuel x1.0": [
+  1.48,
+  1.69,
+  1.49,
+  1.72
+ ],
+ "drag area that fits, fuel x0.95": [
+  1.64,
+  1.81,
+  1.67,
+  1.85
+ ],
+ "drag area that fits, fuel x0.9": [
+  1.81,
+  1.94,
+  1.85,
+  1.98
+ ],
+ "drag area from top speed with 1,010 kW": 1.76,
+ "as designed": {
+  "strict": 696,
+  "expected": 1148,
+  "bad_day": 587,
+  "cruise_kt_eas": 115,
+  "climb_limited_kg": 16836,
+  "drag_m2": 3.82
+ },
+ "kinder climb rule": {
+  "strict": 850,
+  "expected": 1303,
+  "bad_day": 741,
+  "cruise_kt_eas": 115,
+  "climb_limited_kg": 17000,
+  "drag_m2": 3.82
+ },
+ "fuel x0.95": {
+  "strict": 911,
+  "expected": 1340,
+  "bad_day": 807,
+  "cruise_kt_eas": 115,
+  "climb_limited_kg": 16836,
+  "drag_m2": 3.82
+ },
+ "fuel x0.9": {
+  "strict": 1125,
+  "expected": 1531,
+  "bad_day": 1028,
+  "cruise_kt_eas": 115,
+  "climb_limited_kg": 16836,
+  "drag_m2": 3.82
+ },
+ "fuel x0.85": {
+  "strict": 1340,
+  "expected": 1723,
+  "bad_day": 1248,
+  "cruise_kt_eas": 115,
+  "climb_limited_kg": 16836,
+  "drag_m2": 3.82
+ },
+ "drag -10%": {
+  "strict": 1062,
+  "expected": 1493,
+  "bad_day": 959,
+  "cruise_kt_eas": 115,
+  "climb_limited_kg": 17000,
+  "drag_m2": 3.43
+ },
+ "drag -15%": {
+  "strict": 1164,
+  "expected": 1584,
+  "bad_day": 1064,
+  "cruise_kt_eas": 115,
+  "climb_limited_kg": 17000,
+  "drag_m2": 3.24
+ },
+ "drag -20%": {
+  "strict": 1266,
+  "expected": 1676,
+  "bad_day": 1168,
+  "cruise_kt_eas": 115,
+  "climb_limited_kg": 17000,
+  "drag_m2": 3.05
+ },
+ "fuel x0.9 and kinder climb": {
+  "strict": 1280,
+  "expected": 1687,
+  "bad_day": 1183,
+  "cruise_kt_eas": 115,
+  "climb_limited_kg": 17000,
+  "drag_m2": 3.82
+ },
+ "drag -10% and fuel x0.95": {
+  "strict": 1267,
+  "expected": 1675,
+  "bad_day": 1169,
+  "cruise_kt_eas": 115,
+  "climb_limited_kg": 17000,
+  "drag_m2": 3.43
+ },
+ "cruise power at height 12% lower": {
+  "strict": 696,
+  "expected": 1148,
+  "bad_day": 587,
+  "cruise_kt_eas": 115,
+  "climb_limited_kg": 16836,
+  "drag_m2": 3.82
+ },
+ "propeller table carried past 150 knots": {
+  "strict": 715,
+  "expected": 1165,
+  "bad_day": 606,
+  "cruise_kt_eas": 115,
+  "climb_limited_kg": 16836,
+  "drag_m2": 3.82
+ },
+ "the same, and kinder climb": {
+  "strict": 869,
+  "expected": 1321,
+  "bad_day": 760,
+  "cruise_kt_eas": 115,
+  "climb_limited_kg": 17000,
+  "drag_m2": 3.82
+ },
+ "the same, and drag -10%": {
+  "strict": 1080,
+  "expected": 1510,
+  "bad_day": 978,
+  "cruise_kt_eas": 115,
+  "climb_limited_kg": 17000,
+  "drag_m2": 3.43
+ }
+}
