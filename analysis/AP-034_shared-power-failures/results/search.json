@@ -1,0 +1,450 @@
+{
+ "status": "estimate, not approved for any use",
+ "need": {
+  "one_stopped": 1394,
+  "both_turning": 1179
+ },
+ "layouts": {
+  "two halves, shared software, outlet and coolant": {
+   "installed_kw": 2308,
+   "sections": [
+    "left",
+    "right"
+   ],
+   "parts": 45,
+   "fails_after_one_part": {
+    "tank": {
+     "margin_kw": -1394,
+     "shaft_kw_left": 0
+    },
+    "outlet A": {
+     "margin_kw": -1394,
+     "shaft_kw_left": 0
+    },
+    "tank pressure control A": {
+     "margin_kw": -1394,
+     "shaft_kw_left": 0
+    },
+    "shared controller software": {
+     "margin_kw": -1394,
+     "shaft_kw_left": 0
+    },
+    "shared coolant loop": {
+     "margin_kw": -1394,
+     "shaft_kw_left": 0
+    },
+    "feed valve 1": {
+     "margin_kw": -116,
+     "shaft_kw_left": 1063
+    },
+    "feed line 1": {
+     "margin_kw": -116,
+     "shaft_kw_left": 1063
+    },
+    "air supply 1": {
+     "margin_kw": -116,
+     "shaft_kw_left": 1063
+    },
+    "cooling 1": {
+     "margin_kw": -116,
+     "shaft_kw_left": 1063
+    },
+    "controller 1": {
+     "margin_kw": -116,
+     "shaft_kw_left": 1063
+    },
+    "stack 1": {
+     "margin_kw": -116,
+     "shaft_kw_left": 1063
+    },
+    "converter 1": {
+     "margin_kw": -116,
+     "shaft_kw_left": 1063
+    },
+    "bus 1": {
+     "margin_kw": -116,
+     "shaft_kw_left": 1063
+    },
+    "feed valve 2": {
+     "margin_kw": -116,
+     "shaft_kw_left": 1063
+    },
+    "feed line 2": {
+     "margin_kw": -116,
+     "shaft_kw_left": 1063
+    },
+    "air supply 2": {
+     "margin_kw": -116,
+     "shaft_kw_left": 1063
+    },
+    "cooling 2": {
+     "margin_kw": -116,
+     "shaft_kw_left": 1063
+    },
+    "controller 2": {
+     "margin_kw": -116,
+     "shaft_kw_left": 1063
+    },
+    "stack 2": {
+     "margin_kw": -116,
+     "shaft_kw_left": 1063
+    },
+    "converter 2": {
+     "margin_kw": -116,
+     "shaft_kw_left": 1063
+    },
+    "bus 2": {
+     "margin_kw": -116,
+     "shaft_kw_left": 1063
+    }
+   },
+   "fails_after_losing_a_place": {
+    "everything in: left": {
+     "margin_kw": -1394,
+     "shaft_kw_left": 0
+    },
+    "everything in: pod": {
+     "margin_kw": -1394,
+     "shaft_kw_left": 0
+    },
+    "everything in: right": {
+     "margin_kw": -331,
+     "shaft_kw_left": 1063
+    }
+   },
+   "fails_with_one_hidden_fault": {
+    "converter 1 shorts while converter switch 1 is stuck": {
+     "margin_kw": -116,
+     "shaft_kw_left": 1063
+    },
+    "converter 2 shorts while converter switch 2 is stuck": {
+     "margin_kw": -116,
+     "shaft_kw_left": 1063
+    },
+    "diode left1-1 shorts while fuse left1-1 is stuck": {
+     "margin_kw": -116,
+     "shaft_kw_left": 1063
+    },
+    "diode left1-2 shorts while fuse left1-2 is stuck": {
+     "margin_kw": -116,
+     "shaft_kw_left": 1063
+    },
+    "diode left2-1 shorts while fuse left2-1 is stuck": {
+     "margin_kw": -116,
+     "shaft_kw_left": 1063
+    },
+    "diode left2-2 shorts while fuse left2-2 is stuck": {
+     "margin_kw": -116,
+     "shaft_kw_left": 1063
+    },
+    "diode right1-1 shorts while fuse right1-1 is stuck": {
+     "margin_kw": -116,
+     "shaft_kw_left": 1063
+    },
+    "diode right1-2 shorts while fuse right1-2 is stuck": {
+     "margin_kw": -116,
+     "shaft_kw_left": 1063
+    },
+    "diode right2-1 shorts while fuse right2-1 is stuck": {
+     "margin_kw": -116,
+     "shaft_kw_left": 1063
+    },
+    "diode right2-2 shorts while fuse right2-2 is stuck": {
+     "margin_kw": -116,
+     "shaft_kw_left": 1063
+    }
+   },
+   "pairs_that_fail": 5,
+   "pairs_with_no_thrust": 1,
+   "pairs_tried": 595,
+   "worst_other_than_tank": {
+    "what": "outlet A",
+    "margin_kw": -1394,
+    "shaft_kw_left": 0
+   },
+   "least_installed_kw": 3024
+  },
+  "two halves, nothing shared but the tank": {
+   "installed_kw": 2308,
+   "sections": [
+    "left",
+    "right"
+   ],
+   "parts": 45,
+   "fails_after_one_part": {
+    "tank": {
+     "margin_kw": -1394,
+     "shaft_kw_left": 0
+    },
+    "feed valve 1": {
+     "margin_kw": -116,
+     "shaft_kw_left": 1063
+    },
+    "feed line 1": {
+     "margin_kw": -116,
+     "shaft_kw_left": 1063
+    },
+    "air supply 1": {
+     "margin_kw": -116,
+     "shaft_kw_left": 1063
+    },
+    "cooling 1": {
+     "margin_kw": -116,
+     "shaft_kw_left": 1063
+    },
+    "controller 1": {
+     "margin_kw": -116,
+     "shaft_kw_left": 1063
+    },
+    "stack 1": {
+     "margin_kw": -116,
+     "shaft_kw_left": 1063
+    },
+    "converter 1": {
+     "margin_kw": -116,
+     "shaft_kw_left": 1063
+    },
+    "bus 1": {
+     "margin_kw": -116,
+     "shaft_kw_left": 1063
+    },
+    "feed valve 2": {
+     "margin_kw": -116,
+     "shaft_kw_left": 1063
+    },
+    "feed line 2": {
+     "margin_kw": -116,
+     "shaft_kw_left": 1063
+    },
+    "air supply 2": {
+     "margin_kw": -116,
+     "shaft_kw_left": 1063
+    },
+    "cooling 2": {
+     "margin_kw": -116,
+     "shaft_kw_left": 1063
+    },
+    "controller 2": {
+     "margin_kw": -116,
+     "shaft_kw_left": 1063
+    },
+    "stack 2": {
+     "margin_kw": -116,
+     "shaft_kw_left": 1063
+    },
+    "converter 2": {
+     "margin_kw": -116,
+     "shaft_kw_left": 1063
+    },
+    "bus 2": {
+     "margin_kw": -116,
+     "shaft_kw_left": 1063
+    }
+   },
+   "fails_after_losing_a_place": {
+    "everything in: left": {
+     "margin_kw": -331,
+     "shaft_kw_left": 1063
+    },
+    "everything in: pod": {
+     "margin_kw": -1394,
+     "shaft_kw_left": 0
+    },
+    "everything in: right": {
+     "margin_kw": -331,
+     "shaft_kw_left": 1063
+    }
+   },
+   "fails_with_one_hidden_fault": {
+    "converter 1 shorts while converter switch 1 is stuck": {
+     "margin_kw": -116,
+     "shaft_kw_left": 1063
+    },
+    "converter 2 shorts while converter switch 2 is stuck": {
+     "margin_kw": -116,
+     "shaft_kw_left": 1063
+    },
+    "diode left1-1 shorts while fuse left1-1 is stuck": {
+     "margin_kw": -116,
+     "shaft_kw_left": 1063
+    },
+    "diode left1-2 shorts while fuse left1-2 is stuck": {
+     "margin_kw": -116,
+     "shaft_kw_left": 1063
+    },
+    "diode left2-1 shorts while fuse left2-1 is stuck": {
+     "margin_kw": -116,
+     "shaft_kw_left": 1063
+    },
+    "diode left2-2 shorts while fuse left2-2 is stuck": {
+     "margin_kw": -116,
+     "shaft_kw_left": 1063
+    },
+    "diode right1-1 shorts while fuse right1-1 is stuck": {
+     "margin_kw": -116,
+     "shaft_kw_left": 1063
+    },
+    "diode right1-2 shorts while fuse right1-2 is stuck": {
+     "margin_kw": -116,
+     "shaft_kw_left": 1063
+    },
+    "diode right2-1 shorts while fuse right2-1 is stuck": {
+     "margin_kw": -116,
+     "shaft_kw_left": 1063
+    },
+    "diode right2-2 shorts while fuse right2-2 is stuck": {
+     "margin_kw": -116,
+     "shaft_kw_left": 1063
+    }
+   },
+   "pairs_that_fail": 7,
+   "pairs_with_no_thrust": 3,
+   "pairs_tried": 595,
+   "worst_other_than_tank": {
+    "what": "everything in: left",
+    "margin_kw": -331,
+    "shaft_kw_left": 1063
+   },
+   "least_installed_kw": 3024
+  },
+  "three sections, one in the hull": {
+   "installed_kw": 2308,
+   "sections": [
+    "left",
+    "right",
+    "hull"
+   ],
+   "parts": 62,
+   "fails_after_one_part": {
+    "tank": {
+     "margin_kw": -1394,
+     "shaft_kw_left": 0
+    }
+   },
+   "fails_after_losing_a_place": {
+    "everything in: pod": {
+     "margin_kw": -1394,
+     "shaft_kw_left": 0
+    }
+   },
+   "fails_with_one_hidden_fault": {},
+   "pairs_that_fail": 199,
+   "pairs_with_no_thrust": 3,
+   "pairs_tried": 1081,
+   "worst_other_than_tank": {
+    "what": "motor left",
+    "margin_kw": 0,
+    "shaft_kw_left": 1394
+   },
+   "least_installed_kw": 2268
+  },
+  "four sections, two in each nacelle": {
+   "installed_kw": 2308,
+   "sections": [
+    "left",
+    "right",
+    "left",
+    "right"
+   ],
+   "parts": 79,
+   "fails_after_one_part": {
+    "tank": {
+     "margin_kw": -1394,
+     "shaft_kw_left": 0
+    }
+   },
+   "fails_after_losing_a_place": {
+    "everything in: left": {
+     "margin_kw": -331,
+     "shaft_kw_left": 1063
+    },
+    "everything in: pod": {
+     "margin_kw": -1394,
+     "shaft_kw_left": 0
+    },
+    "everything in: right": {
+     "margin_kw": -331,
+     "shaft_kw_left": 1063
+    }
+   },
+   "fails_with_one_hidden_fault": {},
+   "pairs_that_fail": 391,
+   "pairs_with_no_thrust": 3,
+   "pairs_tried": 1711,
+   "worst_other_than_tank": {
+    "what": "everything in: left",
+    "margin_kw": -331,
+    "shaft_kw_left": 1063
+   },
+   "least_installed_kw": 3024
+  },
+  "four sections, two in separate hull bays": {
+   "installed_kw": 2308,
+   "sections": [
+    "left",
+    "right",
+    "hull front",
+    "hull rear"
+   ],
+   "parts": 79,
+   "fails_after_one_part": {
+    "tank": {
+     "margin_kw": -1394,
+     "shaft_kw_left": 0
+    }
+   },
+   "fails_after_losing_a_place": {
+    "everything in: pod": {
+     "margin_kw": -1394,
+     "shaft_kw_left": 0
+    }
+   },
+   "fails_with_one_hidden_fault": {},
+   "pairs_that_fail": 391,
+   "pairs_with_no_thrust": 3,
+   "pairs_tried": 1711,
+   "worst_other_than_tank": {
+    "what": "motor left",
+    "margin_kw": 0,
+    "shaft_kw_left": 1394
+   },
+   "least_installed_kw": 2016
+  },
+  "four sections, all in one hull bay": {
+   "installed_kw": 2308,
+   "sections": [
+    "hull",
+    "hull",
+    "hull",
+    "hull"
+   ],
+   "parts": 79,
+   "fails_after_one_part": {
+    "tank": {
+     "margin_kw": -1394,
+     "shaft_kw_left": 0
+    }
+   },
+   "fails_after_losing_a_place": {
+    "everything in: hull": {
+     "margin_kw": -1394,
+     "shaft_kw_left": 0
+    },
+    "everything in: pod": {
+     "margin_kw": -1394,
+     "shaft_kw_left": 0
+    }
+   },
+   "fails_with_one_hidden_fault": {},
+   "pairs_that_fail": 391,
+   "pairs_with_no_thrust": 3,
+   "pairs_tried": 1711,
+   "worst_other_than_tank": {
+    "what": "everything in: hull",
+    "margin_kw": -1394,
+    "shaft_kw_left": 0
+   },
+   "least_installed_kw": 6000
+  }
+ }
+}

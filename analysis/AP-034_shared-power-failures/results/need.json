@@ -1,0 +1,27 @@
+{
+ "status": "estimate, not approved for any use",
+ "takeoff_kg": 16585,
+ "shaft_kw_needed": {
+  "wheels down, 0%": {
+   "one propeller": 1170,
+   "both propellers": 988
+  },
+  "after takeoff, 2.4%": {
+   "one propeller": 1394,
+   "both propellers": 1179
+  },
+  "wheels and flaps up, 1.2%": {
+   "one propeller": 1147,
+   "both propellers": 973
+  },
+  "go-around, 2.1%": {
+   "one propeller": 1349,
+   "both propellers": 1142
+  }
+ },
+ "one": 1394,
+ "both": 1179,
+ "motor_kw": 1394,
+ "installed_electric_kw": 2308,
+ "electric_to_shaft": 0.9215
+}
