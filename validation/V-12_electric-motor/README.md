@@ -1,6 +1,6 @@
 # V-12: can we predict a real electric motor before looking?
 
-*2026-12-29, 21:13 to 21:36 CST. Prepared by an AI agent. No person has checked it.*
+*2026-12-29, 21:13 to 21:32 CST. Prepared by an AI agent. No person has checked it.*
 
 **Not well enough yet.** Our own field solver got the shape of the torque curve and the efficiency right. It predicted 13% too much voltage and 21 to 34% too much torque. **Do not design a motor with it until the cause is found.**
 

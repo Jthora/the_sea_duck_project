@@ -1,6 +1,6 @@
 # Could we design our own open engine?
 
-*Research note. Started 2026-12-29 20:58 CST, finished 2026-12-29 21:08 CST. Plan and first test added at 21:40 CST. Not legal advice.*
+*Research note. Started 2026-12-29 20:58 CST, finished 2026-12-29 21:08 CST. Plan and first test added at 21:32 CST. Not legal advice.*
 
 **An open engine is possible, but the first Sea Duck should not wait for it.** We can start on the design for free. Proving that it is safe and long-lasting takes real engines and thousands of running hours, and AI cannot replace that.
 

@@ -5,7 +5,7 @@
 
 **The first Sea Duck puts cargo first. It waits for calm water instead of carrying extra equipment for rough water.** This works well where the landing place is sheltered. It fails in open channels, where a calm enough day may not come for weeks.
 
-**Update, 2026-12-29 21:35 CST: do not choose an engine yet.** One guessed propeller number decides which is best. [See below](#one-number-could-change-the-answer).
+**Update, 2026-12-29 21:32 CST: do not choose an engine yet.** One guessed propeller number decides which is best. [See below](#one-number-could-change-the-answer).
 
 Two changes each lift hot-day cargo over 300 nm (nautical miles) from about 730 kg to more than 1,000 kg: stronger engines, or a wing 2 m longer. We suggest the engines, because they leave more margin.
 

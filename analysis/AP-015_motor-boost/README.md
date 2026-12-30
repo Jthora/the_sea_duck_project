@@ -1,7 +1,7 @@
 # AP-015: how good must an electric motor be to help the first Sea Duck?
 
 **Class:** A explore &nbsp; **Status:** draft, not checked by a person
-**Date:** 2026-12-29, 21:15 to 21:36 CST &nbsp; **Prepared by:** AI agent (see [ai-use.md](ai-use.md)) &nbsp; **Checked by:** nobody yet
+**Date:** 2026-12-29, 21:15 to 21:32 CST &nbsp; **Prepared by:** AI agent (see [ai-use.md](ai-use.md)) &nbsp; **Checked by:** nobody yet
 
 **A small electric boost of about 60 kW per side could win back most of the cargo lost on a hot day. It would be a kit, left ashore on cool days.** Even so, a perfect motor would beat today's by only about 40 to 55 kg of cargo, because the battery weighs more than the motor.
 
