@@ -1,0 +1,108 @@
+{
+ "pass_mark": "fuel per unit of power: average size of error 4% or less, none over 8%. Saving against the reference engine at cruise: within 3 percentage points on average, unseen levels only (3, 5, final)",
+ "saved_before_opening": true,
+ "points": {
+  "reference, takeoff": {
+   "sfc_kg_kwh": 0.2804,
+   "sfc_lb_hp_h": 0.4609,
+   "hp_per_lb_s": 166.9,
+   "report_hp_per_lb_s": 166.8
+  },
+  "reference, takeoff installed": {
+   "sfc_kg_kwh": 0.2961,
+   "sfc_lb_hp_h": 0.4868,
+   "hp_per_lb_s": 155.5,
+   "report_hp_per_lb_s": 154.3
+  },
+  "reference, cruise installed": {
+   "sfc_kg_kwh": 0.2833,
+   "sfc_lb_hp_h": 0.4657,
+   "hp_per_lb_s": 150.5,
+   "report_hp_per_lb_s": 150.6
+  },
+  "level 1 today's parts, 70%": {
+   "sfc_kg_kwh": 0.2434,
+   "sfc_lb_hp_h": 0.4001,
+   "hp_per_lb_s": 141.0,
+   "report_hp_per_lb_s": 141
+  },
+  "level 1 today's parts, 80%": {
+   "sfc_kg_kwh": 0.2285,
+   "sfc_lb_hp_h": 0.3756,
+   "hp_per_lb_s": 137.7,
+   "report_hp_per_lb_s": 138
+  },
+  "level 1 today's parts, 90%": {
+   "sfc_kg_kwh": 0.2102,
+   "sfc_lb_hp_h": 0.3455,
+   "hp_per_lb_s": 131.0,
+   "report_hp_per_lb_s": 131
+  },
+  "level 2 better airflow, 70%": {
+   "sfc_kg_kwh": 0.2313,
+   "sfc_lb_hp_h": 0.3803,
+   "hp_per_lb_s": 151.6,
+   "report_hp_per_lb_s": 159
+  },
+  "level 2 better airflow, 80%": {
+   "sfc_kg_kwh": 0.2185,
+   "sfc_lb_hp_h": 0.3592,
+   "hp_per_lb_s": 147.7,
+   "report_hp_per_lb_s": 155
+  },
+  "level 2 better airflow, 90%": {
+   "sfc_kg_kwh": 0.2023,
+   "sfc_lb_hp_h": 0.3326,
+   "hp_per_lb_s": 141.4,
+   "report_hp_per_lb_s": 148
+  },
+  "level 3 better cooling, hotter, 70%": {
+   "sfc_kg_kwh": 0.2162,
+   "sfc_lb_hp_h": 0.3555,
+   "hp_per_lb_s": 199.0,
+   "report_hp_per_lb_s": 204
+  },
+  "level 3 better cooling, hotter, 80%": {
+   "sfc_kg_kwh": 0.2055,
+   "sfc_lb_hp_h": 0.3379,
+   "hp_per_lb_s": 194.8,
+   "report_hp_per_lb_s": 201
+  },
+  "level 3 better cooling, hotter, 90%": {
+   "sfc_kg_kwh": 0.1922,
+   "sfc_lb_hp_h": 0.316,
+   "hp_per_lb_s": 185.7,
+   "report_hp_per_lb_s": 192
+  },
+  "level 5 or uncooled ceramic, 70%": {
+   "sfc_kg_kwh": 0.2031,
+   "sfc_lb_hp_h": 0.3339,
+   "hp_per_lb_s": 219.5,
+   "report_hp_per_lb_s": 225
+  },
+  "level 5 or uncooled ceramic, 80%": {
+   "sfc_kg_kwh": 0.1907,
+   "sfc_lb_hp_h": 0.3136,
+   "hp_per_lb_s": 212.4,
+   "report_hp_per_lb_s": 219
+  },
+  "level 5 or uncooled ceramic, 90%": {
+   "sfc_kg_kwh": 0.1742,
+   "sfc_lb_hp_h": 0.2863,
+   "hp_per_lb_s": 198.2,
+   "report_hp_per_lb_s": 203
+  },
+  "final engine, takeoff": {
+   "sfc_kg_kwh": 0.1785,
+   "sfc_lb_hp_h": 0.2934,
+   "hp_per_lb_s": 262.1,
+   "report_hp_per_lb_s": 252.4
+  },
+  "final engine, cruise installed": {
+   "sfc_kg_kwh": 0.1812,
+   "sfc_lb_hp_h": 0.2979,
+   "hp_per_lb_s": 228.4,
+   "report_hp_per_lb_s": 225.6
+  }
+ }
+}
