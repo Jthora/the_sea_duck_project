@@ -1,0 +1,222 @@
+{
+ "status": "estimate, not approved for any use",
+ "span_m": 32.5,
+ "groups": {
+  "Wing with struts": {
+   "ap022": 1890,
+   "low": 1281.3024581361674,
+   "likely": 1529.483091692902,
+   "high": 2310.962842824528,
+   "why": "loads; half the carbon saving counted; high allows for the F-28 miss"
+  },
+  "Hull shell": {
+   "ap022": 1799,
+   "low": 1740.1790942989394,
+   "likely": 1910.685284904956,
+   "high": 2308.533062985661,
+   "why": "AP-020's water loads; low removes the PBY-5A miss"
+  },
+  "Cargo floor, rear deck, cover, inner door": {
+   "ap022": 430,
+   "low": 430,
+   "likely": 616.4,
+   "high": 905.0,
+   "why": "est: areas from AP-019; low is AP-022's figure"
+  },
+  "Tail": {
+   "ap022": 456,
+   "low": 596.5459952089655,
+   "likely": 649.6899624066515,
+   "high": 808.2590190449881,
+   "why": "loads x 1.65"
+  },
+  "Booms": {
+   "ap022": 460,
+   "low": 266.2841233163739,
+   "likely": 333.244009382368,
+   "high": 460.2344797656164,
+   "why": "loads and stiffness; never tested"
+  },
+  "Folding wheels, all of it": {
+   "ap022": 1156,
+   "low": 1024.5502818472032,
+   "likely": 1232.2735843014368,
+   "high": 1947.8648727698157,
+   "why": "low: tubes from loads; likely: PBY-5A arms; high: PBM-5A"
+  },
+  "Wing-tip floats": {
+   "ap022": 248,
+   "low": 141,
+   "likely": 186,
+   "high": 248,
+   "why": "PBY-5A floats and bracing at 1.1 m3 each, without and with folding; high is AP-022"
+  },
+  "Engine housings and mounts": {
+   "ap022": 222,
+   "low": 236.98000000000002,
+   "likely": 334.56,
+   "high": 407.048,
+   "why": "kg per kW of PBY-5A without its oil tank, Metro II, CV-600"
+  },
+  "Engines": {
+   "ap022": 730,
+   "low": 730,
+   "likely": 730,
+   "high": 730,
+   "why": "data sheet, AP-021"
+  },
+  "Propellers": {
+   "ap022": 466,
+   "low": 273.224,
+   "likely": 386.7484929078014,
+   "high": 466,
+   "why": "kg per kW: Metro II, CV-600; high is AP-022"
+  },
+  "Propulsion systems": {
+   "ap022": 261,
+   "low": 231.40400000000002,
+   "likely": 278.8,
+   "high": 376.38000000000005,
+   "why": "kg per kW: Metro II, CV-600, PBY-5A"
+  },
+  "Fuel system": {
+   "ap022": 69,
+   "low": 70.15785200895719,
+   "likely": 87.69731501119648,
+   "high": 109.62164376399559,
+   "why": "Metro II and CV-600, read at 17 t"
+  },
+  "Flight controls": {
+   "ap022": 193,
+   "low": 172.05491510231656,
+   "likely": 215.06864387789568,
+   "high": 268.8358048473696,
+   "why": "Metro II and CV-600, read at 17 t"
+  },
+  "Instruments": {
+   "ap022": 57,
+   "low": 49.925652508288735,
+   "likely": 62.407065635360915,
+   "high": 78.00883204420114,
+   "why": "Metro II and CV-600, read at 17 t"
+  },
+  "Hydraulics": {
+   "ap022": 113,
+   "low": 102.64921599548741,
+   "likely": 128.31151999435926,
+   "high": 160.38939999294908,
+   "why": "Metro II and CV-600, read at 17 t"
+  },
+  "Electrical": {
+   "ap022": 458,
+   "low": 400.15278315637937,
+   "likely": 500.19097894547417,
+   "high": 625.2387236818427,
+   "why": "Metro II and CV-600, read at 17 t"
+  },
+  "Avionics": {
+   "ap022": 229,
+   "low": 114.04510026433097,
+   "likely": 228.09020052866194,
+   "high": 285.11275066082743,
+   "why": "Metro II and CV-600, read at 17 t"
+  },
+  "Ice protection, bare cabin": {
+   "ap022": 231,
+   "low": 150,
+   "likely": 238,
+   "high": 391.3562786506011,
+   "why": "AP-022; high is a heated, pressurized airliner"
+  },
+  "Seats and trim, bare": {
+   "ap022": 188,
+   "low": 150,
+   "likely": 188,
+   "high": 300,
+   "why": "AP-022's design choice"
+  },
+  "Anchor and salt protection": {
+   "ap022": 73,
+   "low": 73,
+   "likely": 100,
+   "high": 146,
+   "why": "PBY-5A anchor gear 55 kg; AP-022"
+  },
+  "Trapped fuel and oil": {
+   "ap022": 66,
+   "low": 50,
+   "likely": 66,
+   "high": 90,
+   "why": "AP-022"
+  },
+  "Stern foam": {
+   "ap022": 136,
+   "low": 30,
+   "likely": 136,
+   "high": 182,
+   "why": "AP-019; low is gas bags"
+  },
+  "Crew oxygen, smoother skin": {
+   "ap022": 65,
+   "low": 52.0,
+   "likely": 65,
+   "high": 81.25,
+   "why": "AP-021"
+  },
+  "Transport rules, damage, birds": {
+   "ap022": 362,
+   "low": 0,
+   "likely": 187.5,
+   "high": 375,
+   "why": "est: half, because the CV-600 was already an airliner"
+  },
+  "Small parts left out": {
+   "ap022": 472,
+   "low": 0,
+   "likely": 0,
+   "high": 0,
+   "why": "wells, frames and cover are now counted above"
+  },
+  "Growth": {
+   "ap022": 516,
+   "low": 0,
+   "likely": 0,
+   "high": 703.0547855516198,
+   "why": "our own later changes; high only"
+  }
+ },
+ "column_sums": {
+  "ap022": 11346,
+  "low": 8365.455471843412,
+  "likely": 10390.150149589066,
+  "high": 14764.150496584016
+ },
+ "likely_kg": 10390.150149589066,
+ "range_kg": [
+  9645.061394760582,
+  12708.723849386246
+ ],
+ "wheels": {
+  "arm_m": 1.2769447399568636,
+  "parts": {
+   "tyres_wheels_brakes": 187.0,
+   "main_arms": 466.7233024542336,
+   "nose_leg": 161.5,
+   "jacks_locks_lines": 113.9,
+   "wells_and_nose_door": 198.23517394924573,
+   "main_doors": 42.0,
+   "stronger_frames": 62.91510789795761
+  },
+  "low": 1024.5502818472032,
+  "likely": 1232.2735843014368,
+  "high": 1947.8648727698157
+ },
+ "materials": {
+  "wing_carbon": 1281.3024581361674,
+  "wing_metal": 1777.6637252496366,
+  "booms_carbon": 266.2841233163739,
+  "booms_metal": 400.2038954483621,
+  "tail_carbon": 596.5459952089655,
+  "tail_metal": 702.8339296043375
+ }
+}

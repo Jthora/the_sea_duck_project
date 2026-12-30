@@ -1,0 +1,12 @@
+aircraft,group,lb,source
+C-130A,wing,10593,NASA CR-151970 table 5.2 (PDF page 157)
+C-130A,tail,3190,NASA CR-151970 table 5.2 (PDF page 157)
+C-130A,body,14045,NASA CR-151970 table 5.2 (PDF page 157)
+C-130E,wing,11647,NASA CR-151970 table 5.2 (PDF page 157)
+C-130E,tail,3409,NASA CR-151970 table 5.2 (PDF page 157)
+C-130E,body,14241,NASA CR-151970 table 5.2 (PDF page 157)
+C-130E,gear,5077,NASA CR-151970 alighting gear table for military aircraft (PDF page 170)
+F-28,wing,7526,NASA CR-151970 table 5.1 (PDF page 154)
+F-28,tail,1477,NASA CR-151970 table 5.1 (PDF page 154)
+F-28,body,6909,NASA CR-151970 table 5.1 (PDF page 154)
+F-28,gear,2564,NASA CR-151970 alighting gear table for commercial aircraft (PDF page 168)

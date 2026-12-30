@@ -1,0 +1,49 @@
+{
+ "pass_mark": "wing, body and gear each within 15%, the four groups together within 8%",
+ "blind": {
+  "C-130A": {
+   "wing": 5367,
+   "tail": 1573,
+   "body": 5467,
+   "gear": 1815,
+   "structure": 14222
+  },
+  "C-130E": {
+   "wing": 5484,
+   "tail": 1573,
+   "body": 5666,
+   "gear": 2605,
+   "structure": 15328
+  },
+  "F-28": {
+   "wing": 2354,
+   "tail": 560,
+   "body": 2379,
+   "gear": 935,
+   "structure": 6228
+  }
+ },
+ "not_blind": {
+  "PBY-5A": {
+   "wing": 2041,
+   "tail": 241,
+   "body": 1349,
+   "gear": 890,
+   "structure": 4521
+  },
+  "CV-600": {
+   "wing": 1947,
+   "tail": 533,
+   "body": 1767,
+   "gear": 768,
+   "structure": 5015
+  },
+  "Metro II": {
+   "wing": 350,
+   "tail": 154,
+   "body": 734,
+   "gear": 181,
+   "structure": 1419
+  }
+ }
+}

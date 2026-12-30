@@ -25,6 +25,7 @@ Each folder here answers one question in a way that another person can repeat. A
 | [AP-020](AP-020_large-hull-water/README.md) | What does the water ask of a 15 to 17 tonne Sea Duck? | A 14-tonne limit for leaving from water works if the cargo arrives by runway. Short waves limit it more than we thought, and the propellers sit too close to the spray |
 | [AP-021](AP-021_engine-and-altitude/README.md) | Which real engine fits, and does flying high save fuel? | The GE CT7-9C fits best. Cruising at 5,400 m instead of 3,000 adds 500 to 720 kg of cargo. Our older fuel sums were 14 to 20% too low |
 | [AP-022](AP-022_generator-2/README.md) | What does each size carry, with every correction so far? | **At 17 tonnes, about 1,150 kg on an expected day and 590 on a bad one.** Weight is so uncertain that it could be nothing or 2,850 kg |
+| [AP-023](AP-023_part-by-part-weight/README.md) | What does the drawn 17-tonne aircraft weigh, part by part? | Most likely about 10,400 kg empty, nearly 1,000 kg less than the formulas say. Believable from 9,600 to 12,700 kg. The folding wheels are the largest risk |
 
 To start one, copy `_template/` to a name such as `AP-001_empty-weight/`. Add the folders you need: `inputs/`, `model/`, `environment/`, `verification/`, `validation/`, `results/` and `review/`.
 

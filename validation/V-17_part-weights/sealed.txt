@@ -1,0 +1,5 @@
+Sealed Tue Dec 29 23:12:37 CST 2026, before the part weights were opened
+f4eb476097409548e390a0e85481c9e60aa5ddafc3fd73d681a0bba58102764b  validation/V-17_part-weights/prediction.json
+251fad98789dfdf9e3d532bfae72ccf00561d7d5e075f9db25eac1995fafcd25  analysis/AP-023_part-by-part-weight/method.py
+ac8cfb14d8b2696f682b05c07e4dfcced31b066af6252445e0e94623703b1620  validation/V-17_part-weights/aircraft.py
+adfc5ced32461c4824a7d056475986707e987170c940ec8cb69e785a0759b4cd  analysis/AP-008_structure-weight/sizing.py
