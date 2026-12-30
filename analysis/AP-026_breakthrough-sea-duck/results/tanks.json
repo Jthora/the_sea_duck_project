@@ -1,0 +1,155 @@
+{
+ "status": "estimate, not approved for any use",
+ "checks": {
+  "Phantom Eye tank, 2.44 m sphere, foam, no vacuum": {
+   "measured_kg": 279.5,
+   "predicted_kg": 208,
+   "miss_pct": -26,
+   "measured_heat_w": 620,
+   "predicted_heat_w": 630,
+   "miss_heat_pct": 2
+  },
+  "Space Shuttle hydrogen tank, 42 kg, vacuum": {
+   "measured_kg": 100,
+   "predicted_kg": 78,
+   "miss_pct": -22
+  }
+ },
+ "designs": {
+  "Pod above the wing, foam (our design)": {
+   "h2_kg": 900,
+   "inside_d_m": 1.8,
+   "straight_m": 4.45,
+   "parts_kg": {
+    "inner_vessel": 192,
+    "foam": 114,
+    "sealed_skin": 24,
+    "valves_pumps_sensors": 102,
+    "mounts": 41,
+    "pod_skin": 85,
+    "pylon": 25
+   },
+   "system_kg": 582,
+   "share": 0.607,
+   "heat_leak_w": 1964,
+   "boil_kg_h": 15.9,
+   "pod_length_m": 8.24,
+   "pod_diameter_m": 2.06,
+   "pod_wet_m2": 42.66,
+   "drag_m2": 0.301,
+   "drag_per_210kg_m2": 0.114
+  },
+  "Pod above the wing, vacuum": {
+   "h2_kg": 900,
+   "inside_d_m": 1.8,
+   "straight_m": 4.45,
+   "parts_kg": {
+    "inner_vessel": 192,
+    "blanket": 42,
+    "outer_shell": 224,
+    "valves_pumps_sensors": 102,
+    "mounts": 45,
+    "pod_skin": 81,
+    "pylon": 25
+   },
+   "system_kg": 711,
+   "share": 0.558,
+   "heat_leak_w": 35,
+   "boil_kg_h": 0.3,
+   "pod_length_m": 8.05,
+   "pod_diameter_m": 2.0,
+   "pod_wet_m2": 40.49,
+   "drag_m2": 0.284,
+   "drag_per_210kg_m2": 0.108
+  },
+  "Two pods side by side, foam": {
+   "h2_kg": 450.0,
+   "inside_d_m": 1.3,
+   "straight_m": 4.55,
+   "parts_kg": {
+    "inner_vessel": 130,
+    "foam": 78,
+    "sealed_skin": 17,
+    "valves_pumps_sensors": 88,
+    "mounts": 23,
+    "pod_skin": 58,
+    "pylon": 25
+   },
+   "system_kg": 419,
+   "share": 0.518,
+   "heat_leak_w": 1351,
+   "boil_kg_h": 10.9,
+   "pod_length_m": 7.36,
+   "pod_diameter_m": 1.56,
+   "pod_wet_m2": 28.86,
+   "drag_m2": 0.338,
+   "drag_per_210kg_m2": 0.128
+  },
+  "Inside the top of the hull, foam": {
+   "h2_kg": 900,
+   "inside_d_m": 1.5,
+   "straight_m": 7.14,
+   "parts_kg": {
+    "inner_vessel": 221,
+    "foam": 132,
+    "sealed_skin": 28,
+    "valves_pumps_sensors": 102,
+    "mounts": 43,
+    "sealed_bay_and_vents": 109
+   },
+   "system_kg": 634,
+   "share": 0.587,
+   "heat_leak_w": 2273,
+   "boil_kg_h": 18.3,
+   "bay_length_m": 8.9,
+   "bay_diameter_m": 1.76
+  },
+  "Lightest we can justify: 1.0 mm wall, 5 cm foam": {
+   "h2_kg": 900,
+   "inside_d_m": 1.8,
+   "straight_m": 4.45,
+   "parts_kg": {
+    "inner_vessel": 120,
+    "foam": 70,
+    "sealed_skin": 23,
+    "valves_pumps_sensors": 102,
+    "mounts": 38,
+    "pod_skin": 81,
+    "pylon": 25
+   },
+   "system_kg": 458,
+   "share": 0.663,
+   "heat_leak_w": 3078,
+   "boil_kg_h": 24.8,
+   "pod_length_m": 8.05,
+   "pod_diameter_m": 2.0,
+   "pod_wet_m2": 40.49,
+   "drag_m2": 0.284,
+   "drag_per_210kg_m2": 0.108
+  },
+  "Pod above the wing, foam (our design), vessel as heavy as the checks suggest": {
+   "h2_kg": 900,
+   "inside_d_m": 1.8,
+   "straight_m": 4.45,
+   "parts_kg": {
+    "inner_vessel": 192,
+    "foam": 114,
+    "sealed_skin": 24,
+    "valves_pumps_sensors": 102,
+    "mounts": 41,
+    "pod_skin": 85,
+    "pylon": 25
+   },
+   "system_kg": 698,
+   "share": 0.563,
+   "heat_leak_w": 1964,
+   "boil_kg_h": 15.9,
+   "pod_length_m": 8.24,
+   "pod_diameter_m": 2.06,
+   "pod_wet_m2": 42.66,
+   "drag_m2": 0.301,
+   "drag_per_210kg_m2": 0.114,
+   "note": "vessel and foam +35%"
+  }
+ }
+}

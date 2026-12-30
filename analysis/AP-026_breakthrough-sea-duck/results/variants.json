@@ -1,0 +1,474 @@
+{
+ "status": "estimate, not approved for any use",
+ "tank": {
+  "tank": 0.563,
+  "pod_drag": 0.114
+ },
+ "variants": {
+  "K1": {
+   "name": "Kerosene, today's engines",
+   "system": "kerosene",
+   "technology": "today",
+   "over": {},
+   "likely": {
+    "cargo_kg": {
+     "strict": 1764,
+     "expected": 2210,
+     "adverse": 1658
+    },
+    "takeoff_kg": 16817,
+    "climb_limited_kg": 16817,
+    "island_departure_kg": 12831,
+    "empty_without_tank_kg": 10563,
+    "drag_m2": 3.84,
+    "fuel_cell_kw": 0,
+    "parts_kg": {},
+    "kerosene_kg": 3844,
+    "energy_gj": 166.1,
+    "co2_in_flight_kg": 12147,
+    "balance_change_pct_mac": [
+     0.0,
+     0.0
+    ]
+   },
+   "planning": {
+    "cargo_kg": {
+     "strict": 621,
+     "expected": 1075,
+     "adverse": 512
+    },
+    "takeoff_kg": 16817,
+    "climb_limited_kg": 16817,
+    "island_departure_kg": 13966,
+    "empty_without_tank_kg": 11640,
+    "drag_m2": 3.84,
+    "fuel_cell_kw": 0,
+    "parts_kg": {},
+    "kerosene_kg": 3902,
+    "energy_gj": 168.6,
+    "co2_in_flight_kg": 12330,
+    "balance_change_pct_mac": [
+     0.0,
+     0.0
+    ]
+   },
+   "water_on_island_kg": 2210,
+   "range_kg": {
+    "300": 3971,
+    "450": 3216,
+    "650": 2210,
+    "800": 1456,
+    "1000": 448
+   }
+  },
+  "K2": {
+   "name": "Kerosene, future turboprops",
+   "system": "kerosene",
+   "technology": "breakthrough",
+   "over": {},
+   "likely": {
+    "cargo_kg": {
+     "strict": 2188,
+     "expected": 2589,
+     "adverse": 2093
+    },
+    "takeoff_kg": 16817,
+    "climb_limited_kg": 16817,
+    "island_departure_kg": 12622,
+    "empty_without_tank_kg": 10563,
+    "drag_m2": 3.84,
+    "fuel_cell_kw": 0,
+    "parts_kg": {},
+    "kerosene_kg": 3465,
+    "energy_gj": 149.7,
+    "co2_in_flight_kg": 10949,
+    "balance_change_pct_mac": [
+     0.0,
+     0.0
+    ]
+   },
+   "planning": {
+    "cargo_kg": {
+     "strict": 1052,
+     "expected": 1460,
+     "adverse": 954
+    },
+    "takeoff_kg": 16817,
+    "climb_limited_kg": 16817,
+    "island_departure_kg": 13751,
+    "empty_without_tank_kg": 11640,
+    "drag_m2": 3.84,
+    "fuel_cell_kw": 0,
+    "parts_kg": {},
+    "kerosene_kg": 3518,
+    "energy_gj": 152.0,
+    "co2_in_flight_kg": 11117,
+    "balance_change_pct_mac": [
+     0.0,
+     0.0
+    ]
+   },
+   "water_on_island_kg": 2477,
+   "range_kg": {
+    "300": 4172,
+    "450": 3494,
+    "650": 2589,
+    "800": 1911,
+    "1000": 1005
+   }
+  },
+  "H1": {
+   "name": "Hydrogen turboprops, our tank",
+   "system": "h2_turbine",
+   "technology": "breakthrough",
+   "over": {
+    "tank": 0.563,
+    "pod_drag": 0.114
+   },
+   "likely": {
+    "cargo_kg": {
+     "strict": 2744,
+     "expected": 3028,
+     "adverse": 2677
+    },
+    "takeoff_kg": 16481,
+    "climb_limited_kg": 16481,
+    "island_departure_kg": 12812,
+    "empty_without_tank_kg": 10711,
+    "drag_m2": 4.25,
+    "fuel_cell_kw": 0,
+    "parts_kg": {
+     "wing_without_fuel_relief": 100,
+     "hydrogen_burners": 37,
+     "hydrogen_pumps_pipes": 80,
+     "kerosene_system_removed": -69
+    },
+    "hydrogen_kg": 1431,
+    "kerosene_reserve_kg": 0,
+    "tank_kg": 1111,
+    "hydrogen_m3": 22.9,
+    "energy_gj": 171.7,
+    "co2_in_flight_kg": 0,
+    "heat_at_full_power_kw": null,
+    "balance_change_pct_mac": [
+     8.2,
+     4.2
+    ]
+   },
+   "planning": {
+    "cargo_kg": {
+     "strict": 1620,
+     "expected": 1908,
+     "adverse": 1551
+    },
+    "takeoff_kg": 16481,
+    "climb_limited_kg": 16481,
+    "island_departure_kg": 13931,
+    "empty_without_tank_kg": 11788,
+    "drag_m2": 4.25,
+    "fuel_cell_kw": 0,
+    "parts_kg": {
+     "wing_without_fuel_relief": 100,
+     "hydrogen_burners": 37,
+     "hydrogen_pumps_pipes": 80,
+     "kerosene_system_removed": -69
+    },
+    "hydrogen_kg": 1455,
+    "kerosene_reserve_kg": 0,
+    "tank_kg": 1130,
+    "hydrogen_m3": 23.3,
+    "energy_gj": 174.6,
+    "co2_in_flight_kg": 0,
+    "heat_at_full_power_kw": null,
+    "balance_change_pct_mac": [
+     8.3,
+     4.3
+    ]
+   },
+   "water_on_island_kg": 2302,
+   "range_kg": {
+    "300": 4177,
+    "450": 3750,
+    "650": 3028,
+    "800": 2478,
+    "1000": 1732
+   },
+   "one_change": {
+    "tank at the assumed 50%": 2694,
+    "turboprop no better than today": 2728
+   }
+  },
+  "F1": {
+   "name": "Fuel cells at 2032 targets, our tank",
+   "system": "fc_shared",
+   "technology": "target_2032",
+   "over": {
+    "tank": 0.563,
+    "pod_drag": 0.114
+   },
+   "likely": {
+    "cargo_kg": {
+     "strict": 2920,
+     "expected": 3082,
+     "adverse": 2881
+    },
+    "takeoff_kg": 16569,
+    "climb_limited_kg": 16573,
+    "island_departure_kg": 13067,
+    "empty_without_tank_kg": 11702,
+    "drag_m2": 4.14,
+    "fuel_cell_kw": 2382,
+    "parts_kg": {
+     "wing_without_fuel_relief": 100,
+     "turboprops_removed": -730,
+     "engine_systems_removed": -131,
+     "kerosene_system_removed": -69,
+     "fuel_cells": 1191,
+     "motors_and_inverters": 348,
+     "cables_and_switches": 119,
+     "radiators": 250,
+     "hydrogen_pipes": 60
+    },
+    "hydrogen_kg": 892,
+    "kerosene_reserve_kg": 0,
+    "tank_kg": 693,
+    "hydrogen_m3": 14.3,
+    "energy_gj": 107.0,
+    "co2_in_flight_kg": 0,
+    "heat_at_full_power_kw": 2144,
+    "balance_change_pct_mac": [
+     2.7,
+     0.1
+    ]
+   },
+   "planning": {
+    "cargo_kg": {
+     "strict": 1791,
+     "expected": 1961,
+     "adverse": 1750
+    },
+    "takeoff_kg": 16568,
+    "climb_limited_kg": 16568,
+    "island_departure_kg": 14187,
+    "empty_without_tank_kg": 12779,
+    "drag_m2": 4.14,
+    "fuel_cell_kw": 2382,
+    "parts_kg": {
+     "wing_without_fuel_relief": 100,
+     "turboprops_removed": -730,
+     "engine_systems_removed": -131,
+     "kerosene_system_removed": -69,
+     "fuel_cells": 1191,
+     "motors_and_inverters": 348,
+     "cables_and_switches": 119,
+     "radiators": 250,
+     "hydrogen_pipes": 60
+    },
+    "hydrogen_kg": 917,
+    "kerosene_reserve_kg": 0,
+    "tank_kg": 712,
+    "hydrogen_m3": 14.7,
+    "energy_gj": 110.0,
+    "co2_in_flight_kg": 0,
+    "heat_at_full_power_kw": 2144,
+    "balance_change_pct_mac": [
+     2.9,
+     0.1
+    ]
+   },
+   "water_on_island_kg": 2053,
+   "range_kg": {
+    "300": 3596,
+    "450": 3380,
+    "650": 3082,
+    "800": 2738,
+    "1000": 2273
+   }
+  },
+  "F2": {
+   "name": "Breakthrough fuel cells, our tank",
+   "system": "fc_shared",
+   "technology": "breakthrough",
+   "over": {
+    "tank": 0.563,
+    "pod_drag": 0.114
+   },
+   "likely": {
+    "cargo_kg": {
+     "strict": 3774,
+     "expected": 3886,
+     "adverse": 3739
+    },
+    "takeoff_kg": 16544,
+    "climb_limited_kg": 16585,
+    "island_departure_kg": 12264,
+    "empty_without_tank_kg": 10999,
+    "drag_m2": 4.12,
+    "fuel_cell_kw": 2308,
+    "parts_kg": {
+     "wing_without_fuel_relief": 100,
+     "turboprops_removed": -730,
+     "engine_systems_removed": -131,
+     "kerosene_system_removed": -69,
+     "fuel_cells": 769,
+     "motors_and_inverters": 232,
+     "cables_and_switches": 115,
+     "radiators": 89,
+     "hydrogen_pipes": 60
+    },
+    "hydrogen_kg": 821,
+    "kerosene_reserve_kg": 0,
+    "tank_kg": 637,
+    "hydrogen_m3": 13.1,
+    "energy_gj": 98.5,
+    "co2_in_flight_kg": 0,
+    "heat_at_full_power_kw": 1917,
+    "balance_change_pct_mac": [
+     4.7,
+     2.3
+    ]
+   },
+   "planning": {
+    "cargo_kg": {
+     "strict": 2651,
+     "expected": 2770,
+     "adverse": 2614
+    },
+    "takeoff_kg": 16544,
+    "climb_limited_kg": 16581,
+    "island_departure_kg": 13380,
+    "empty_without_tank_kg": 12076,
+    "drag_m2": 4.13,
+    "fuel_cell_kw": 2308,
+    "parts_kg": {
+     "wing_without_fuel_relief": 100,
+     "turboprops_removed": -730,
+     "engine_systems_removed": -131,
+     "kerosene_system_removed": -69,
+     "fuel_cells": 769,
+     "motors_and_inverters": 232,
+     "cables_and_switches": 115,
+     "radiators": 89,
+     "hydrogen_pipes": 60
+    },
+    "hydrogen_kg": 843,
+    "kerosene_reserve_kg": 0,
+    "tank_kg": 654,
+    "hydrogen_m3": 13.5,
+    "energy_gj": 101.2,
+    "co2_in_flight_kg": 0,
+    "heat_at_full_power_kw": 1917,
+    "balance_change_pct_mac": [
+     4.8,
+     2.4
+    ]
+   },
+   "water_on_island_kg": 2854,
+   "range_kg": {
+    "300": 4351,
+    "450": 4155,
+    "650": 3886,
+    "800": 3610,
+    "1000": 3184
+   },
+   "one_change": {
+    "without fc": 3488,
+    "without fc_eff_full": 3839,
+    "without fc_temp_c": 3779,
+    "without motor": 3766,
+    "without chain": 3864,
+    "without cooling": 3842,
+    "without radiator": 3870,
+    "tank at the assumed 50%": 3695,
+    "pod drag as in AP-012": 3594
+   }
+  },
+  "F3": {
+   "name": "F2 with superconducting motors",
+   "system": "fc_cold",
+   "technology": "breakthrough",
+   "over": {
+    "tank": 0.563,
+    "pod_drag": 0.114
+   },
+   "likely": {
+    "cargo_kg": {
+     "strict": 3872,
+     "expected": 3978,
+     "adverse": 3838
+    },
+    "takeoff_kg": 16531,
+    "climb_limited_kg": 16589,
+    "island_departure_kg": 12171,
+    "empty_without_tank_kg": 10941,
+    "drag_m2": 4.12,
+    "fuel_cell_kw": 2308,
+    "parts_kg": {
+     "wing_without_fuel_relief": 100,
+     "turboprops_removed": -730,
+     "engine_systems_removed": -131,
+     "kerosene_system_removed": -69,
+     "fuel_cells": 769,
+     "motors_and_inverters": 174,
+     "cables_and_switches": 115,
+     "radiators": 89,
+     "hydrogen_pipes": 60
+    },
+    "hydrogen_kg": 795,
+    "kerosene_reserve_kg": 0,
+    "tank_kg": 617,
+    "hydrogen_m3": 12.7,
+    "energy_gj": 95.4,
+    "co2_in_flight_kg": 0,
+    "heat_at_full_power_kw": 1917,
+    "balance_change_pct_mac": [
+     4.8,
+     2.6
+    ]
+   },
+   "planning": {
+    "cargo_kg": {
+     "strict": 2754,
+     "expected": 2865,
+     "adverse": 2719
+    },
+    "takeoff_kg": 16532,
+    "climb_limited_kg": 16585,
+    "island_departure_kg": 13285,
+    "empty_without_tank_kg": 12018,
+    "drag_m2": 4.12,
+    "fuel_cell_kw": 2308,
+    "parts_kg": {
+     "wing_without_fuel_relief": 100,
+     "turboprops_removed": -730,
+     "engine_systems_removed": -131,
+     "kerosene_system_removed": -69,
+     "fuel_cells": 769,
+     "motors_and_inverters": 174,
+     "cables_and_switches": 115,
+     "radiators": 89,
+     "hydrogen_pipes": 60
+    },
+    "hydrogen_kg": 816,
+    "kerosene_reserve_kg": 0,
+    "tank_kg": 633,
+    "hydrogen_m3": 13.0,
+    "energy_gj": 97.9,
+    "co2_in_flight_kg": 0,
+    "heat_at_full_power_kw": 1917,
+    "balance_change_pct_mac": [
+     5.0,
+     2.6
+    ]
+   },
+   "water_on_island_kg": 2947,
+   "range_kg": {
+    "300": 4427,
+    "450": 4238,
+    "650": 3978,
+    "800": 3729,
+    "1000": 3322
+   }
+  }
+ }
+}

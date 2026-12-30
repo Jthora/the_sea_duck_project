@@ -112,18 +112,18 @@ def aircraft(arch, t, run=17000, eng=None, weight="planning", h2=None, over=None
 SIZES = dict(fc_shared=(1, 1.1, 1.2, 1.3), fc_cold=(1, 1.1, 1.2, 1.3), fc_battery=(.7, .8, .9, .95))      # total fuel cell power / power needed on water
 
 
-def solve(arch, t, run=17000, eng=None, weight="planning", days=("strict", "expected", "adverse"), where="runway", refuel=False, over=None):
+def solve(arch, t, run=17000, eng=None, weight="planning", days=("strict", "expected", "adverse"), where="runway", refuel=False, over=None, nm=650):
     """where: 'runway' or 'water' on the island. The pod's size follows the hydrogen, so repeat until it settles."""
-    if arch in SIZES and not (over or {}).get("fc_size"): return max((solve(arch, t, run, eng, weight, days, where, refuel, {**(over or {}), "fc_size": x}) for x in SIZES[arch]), key=lambda r: r["trips"]["expected"]["cargo_kg"])      # try several fuel cell sizes, keep the best
+    if arch in SIZES and not (over or {}).get("fc_size"): return max((solve(arch, t, run, eng, weight, days, where, refuel, {**(over or {}), "fc_size": x}, nm) for x in SIZES[arch]), key=lambda r: r["trips"]["expected"]["cargo_kg"])      # try several fuel cell sizes, keep the best
     h2 = (1300 if arch.startswith("h2") else 950) * run / 17000 * (.55 if refuel else 1); out = {}
     for _ in range(1 if arch == "kerosene" else 3):
         P, limit, parts, f = aircraft(arch, t, run, eng, weight, h2, over); lim = dict(water=P.d["water_kg"], water_land=A.WATER_LANDING * run) if where == "water" else {}
-        r = P.trip(X.MISSIONS["expected"], A.HEIGHT, limit, refuel=refuel, **lim)
+        r = P.trip(X.MISSIONS["expected"], A.HEIGHT, limit, nm=nm, refuel=refuel, **lim)
         if r["cargo_kg"] <= -9999: break
         if abs(r["h2_kg"] - h2) < 15: break
         h2 = r["h2_kg"]
-    for n in days: out[n] = r if n == "expected" else P.trip(X.MISSIONS[n], A.HEIGHT, limit, refuel=refuel, **lim)
-    return dict(system=arch, technology=t, fc_kw=round(getattr(P.e, "total", 0)), run_kg=run, weight=weight, where=where, refuel=refuel, climb_limited_kg=round(limit), empty_without_tank_kg=round(P.empty), drag_m2=round(f, 2), parts_kg={k: round(v) for k, v in parts.items()}, trips=out)
+    for n in days: out[n] = r if n == "expected" else P.trip(X.MISSIONS[n], A.HEIGHT, limit, nm=nm, refuel=refuel, **lim)
+    return dict(system=arch, technology=t, over=over, nm=nm, fc_kw=round(getattr(P.e, "total", 0)), run_kg=run, weight=weight, where=where, refuel=refuel, climb_limited_kg=round(limit), empty_without_tank_kg=round(P.empty), drag_m2=round(f, 2), parts_kg={k: round(v) for k, v in parts.items()}, trips=out)
 
 
 def job(a): start(); return solve(*a[:2], **a[2])

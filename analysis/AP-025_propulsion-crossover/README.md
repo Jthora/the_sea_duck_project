@@ -3,6 +3,8 @@
 **Class:** A explore &nbsp; **Status:** draft
 **Date:** 2026-12-29 &nbsp; **Prepared by:** AI &nbsp; **Checked by:** nobody yet
 
+[AP-026](../AP-026_breakthrough-sea-duck/README.md) designs a lighter tank and pod than this study assumes, which changes the answer.
+
 On the trip from Ecuador to the Galápagos and back, hydrogen does not work with today's hardware. If the main targets for 2032 are all met, fuel cells carry about 1,600 kg, and a kerosene version of the same date carries about 2,400 kg. Fuel cells win only when both the tank and the fuel cells do better than those targets. The tank matters most.
 
 ![Chart of the tank and fuel cell quality needed to carry 1,000 kg, and to match kerosene](results/crossover.png)
