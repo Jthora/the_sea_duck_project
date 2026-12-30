@@ -109,6 +109,7 @@ So retraction is not enough. We should also avoid wheels in side shoes or floats
 | **A. Wheels fold into closed hull-side wells** | Fixed gear; deflector; shoes | Clean in air and water | Weight, seals, and water landings with wheels down; fit a warning | [Loening, 1930](https://patents.google.com/patent/US1759652A/en) shows wheels beside a central float and allows a boat body |
 | B. Fixed wheel in a central hull pocket, behind a rigid housing | Moving deflector; side shoes | No retraction to fail; cheap | Drag, and heavy load on one point | [Loening, 1927](https://patents.google.com/patent/US1617816A/en) |
 | C. Bolt-on beaching wheels | Wheels in flight | Lightest; suits a water-only prototype | No runway landings | [Catalina](https://en.wikipedia.org/wiki/Consolidated_PBY_Catalina) |
+| D. Wheels fold into the top of side sponsons, behind a flush closed door | Deflector; fixed gear | Sponsons replace the wing-tip floats and hold sealed cells. [Studied here](../../analysis/AP-012_hydrogen-flotation/README.md) | About 0.36 m² of drag. Calling the sponson a "shoe" is a real risk | [Expired 1987 patent](https://patents.google.com/patent/US4691881A/en): sponsons that hold wheels and fuel |
 
 *Digital test:* weight, drag and well flooding. *Physical test:* cycle a printed quarter-scale well in salt water.
 

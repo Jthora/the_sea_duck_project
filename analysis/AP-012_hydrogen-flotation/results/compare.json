@@ -1,0 +1,355 @@
+{
+ "status": "estimate, not approved for any use",
+ "facts": {
+  "sponson_each_m3": 8.68,
+  "sponson_weight_both_kg": 344,
+  "sponson_skin_kg_per_m2": 11.8,
+  "sponson_wetted_both_m2": 43.8,
+  "sponson_drag_m2": 0.356,
+  "hydrogen_per_side_kg": 100,
+  "tank_middle": [
+   8.12,
+   1.65,
+   1.17
+  ],
+  "tank_outside_volume_per_side_m3": 2.38,
+  "float_volume_needed_HF04_m3": 3.09,
+  "tank_side_y": 1.6500000000000001,
+  "hydrogen_that_fits_under_the_floor": {
+   "kg_one_tank_per_space": 90,
+   "kg_if_one_long_tank_replaces_the_walls": 136
+  },
+  "one_tank_loses_its_vacuum": {
+   "as measured": {
+    "kg_per_s": 0.011,
+    "minutes_to_empty": 64
+   },
+   "by the standard": {
+    "kg_per_s": 0.039,
+    "minutes_to_empty": 18
+   }
+  }
+ },
+ "layouts": {
+  "HF-01 above the wing": {
+   "extra_empty_kg": 878,
+   "cargo_limit_kg": 651,
+   "reserve_kerosene_kg": 479,
+   "hydrogen_range_nm": 221,
+   "kerosene_aircraft_same_cargo_nm": 522,
+   "drag_added_m2": 0.23,
+   "note": "five round tanks in a pod",
+   "balance_pct": [
+    24.8,
+    32.4
+   ],
+   "balance_height_m": {
+    "full": 2.64,
+    "empty": 2.62
+   },
+   "roll_stiffness_m": {
+    "full": 3.73,
+    "hydrogen used": 3.73,
+    "empty": 1.62
+   },
+   "lean_in_25_kt_side_wind_deg": {
+    "full": 1.7,
+    "hydrogen used": 1.7,
+    "empty": 2.0
+   },
+   "righting_kNm_at_lean": {
+    "2": 11.0,
+    "4": 61.2,
+    "6": 93.5,
+    "8": 89.3,
+    "10": 85.1,
+    "15": 73.9,
+    "20": 61.6
+   },
+   "edge_above_water_loaded_m": 0.33
+  },
+  "HF-02 under the hold floor": {
+   "extra_empty_kg": 853,
+   "cargo_limit_kg": 690,
+   "reserve_kerosene_kg": 465,
+   "hydrogen_range_nm": 229,
+   "kerosene_aircraft_same_cargo_nm": 503,
+   "drag_added_m2": 0,
+   "note": "no pod shell; gas-tight liner, fans and longer vents +65 kg (est)",
+   "balance_pct": [
+    16.5,
+    24.3
+   ],
+   "balance_height_m": {
+    "full": 2.2,
+    "empty": 2.19
+   },
+   "roll_stiffness_m": {
+    "full": 4.28,
+    "hydrogen used": 3.89,
+    "empty": 2.06
+   },
+   "lean_in_25_kt_side_wind_deg": {
+    "full": 1.7,
+    "hydrogen used": 1.7,
+    "empty": 2.0
+   },
+   "righting_kNm_at_lean": {
+    "2": 12.6,
+    "4": 63.5,
+    "6": 97.4,
+    "8": 94.5,
+    "10": 91.5,
+    "15": 83.4,
+    "20": 74.2
+   },
+   "edge_above_water_loaded_m": 0.4
+  },
+  "HF-03 in two sponsons": {
+   "extra_empty_kg": 962,
+   "cargo_limit_kg": 559,
+   "reserve_kerosene_kg": 487,
+   "hydrogen_range_nm": 217,
+   "kerosene_aircraft_same_cargo_nm": 567,
+   "drag_added_m2": 0.356,
+   "note": "no tip floats, no pod; wheels in the sponsons save 44 kg (AP-011)",
+   "balance_pct": [
+    26.8,
+    35.1
+   ],
+   "balance_height_m": {
+    "full": 2.23,
+    "empty": 2.21
+   },
+   "roll_stiffness_m": {
+    "full": 2.46,
+    "hydrogen used": 2.44,
+    "empty": 2.46
+   },
+   "lean_in_25_kt_side_wind_deg": {
+    "full": 3.6,
+    "hydrogen used": 3.7,
+    "empty": 4.2
+   },
+   "righting_kNm_at_lean": {
+    "2": 7.2,
+    "4": 13.3,
+    "6": 17.9,
+    "8": 21.3,
+    "10": 24.2,
+    "15": 28.2,
+    "20": 29.1
+   },
+   "edge_above_water_loaded_m": 0.63,
+   "one_side_empty_lean_deg": -0.5
+  },
+  "HF-04 in the wing floats": {
+   "extra_empty_kg": 951,
+   "cargo_limit_kg": 561,
+   "reserve_kerosene_kg": 495,
+   "hydrogen_range_nm": 213,
+   "kerosene_aircraft_same_cargo_nm": 566,
+   "drag_added_m2": 0.484,
+   "note": "fixed, larger floats; +40 kg of long cold pipes, +60 kg of stronger wing (est)",
+   "balance_pct": [
+    26.3,
+    34.3
+   ],
+   "balance_height_m": {
+    "full": 2.29,
+    "empty": 2.27
+   },
+   "roll_stiffness_m": {
+    "full": 4.2,
+    "hydrogen used": 4.02,
+    "empty": 1.94
+   },
+   "lean_in_25_kt_side_wind_deg": {
+    "full": 1.7,
+    "hydrogen used": 1.7,
+    "empty": 2.0
+   },
+   "righting_kNm_at_lean": {
+    "2": 12.4,
+    "4": 63.3,
+    "6": 96.7,
+    "8": 93.6,
+    "10": 90.3,
+    "15": 81.7,
+    "20": 71.9
+   },
+   "edge_above_water_loaded_m": 0.33,
+   "one_side_empty_lean_deg": -1.6
+  },
+  "HF-05 many small tanks in the hull": {
+   "extra_empty_kg": 1097,
+   "cargo_limit_kg": 446,
+   "reserve_kerosene_kg": 465,
+   "hydrogen_range_nm": 229,
+   "kerosene_aircraft_same_cargo_nm": 622,
+   "drag_added_m2": 0,
+   "note": "ten tanks of 21 kg; more shell per kg of fuel; liners +100 kg (est); 54 kg of foam under the rear deck",
+   "balance_pct": [
+    20.3,
+    28.0
+   ],
+   "balance_height_m": {
+    "full": 2.27,
+    "empty": 2.24
+   },
+   "roll_stiffness_m": {
+    "full": 4.12,
+    "hydrogen used": 3.94,
+    "empty": 2.13
+   },
+   "lean_in_25_kt_side_wind_deg": {
+    "full": 1.7,
+    "hydrogen used": 1.7,
+    "empty": 1.9
+   },
+   "righting_kNm_at_lean": {
+    "2": 12.2,
+    "4": 63.4,
+    "6": 96.8,
+    "8": 93.7,
+    "10": 90.4,
+    "15": 81.9,
+    "20": 72.1
+   },
+   "edge_above_water_loaded_m": 0.36
+  },
+  "HF-06 three above, two below": {
+   "extra_empty_kg": 981,
+   "cargo_limit_kg": 552,
+   "reserve_kerosene_kg": 475,
+   "hydrogen_range_nm": 223,
+   "kerosene_aircraft_same_cargo_nm": 570,
+   "drag_added_m2": 0.164,
+   "note": "two sets of fittings",
+   "balance_pct": [
+    20.8,
+    28.3
+   ],
+   "balance_height_m": {
+    "full": 2.46,
+    "empty": 2.43
+   },
+   "roll_stiffness_m": {
+    "full": 3.95,
+    "hydrogen used": 3.78,
+    "empty": 1.76
+   },
+   "lean_in_25_kt_side_wind_deg": {
+    "full": 1.7,
+    "hydrogen used": 1.7,
+    "empty": 2.0
+   },
+   "righting_kNm_at_lean": {
+    "2": 11.6,
+    "4": 62.3,
+    "6": 95.1,
+    "8": 91.4,
+    "10": 87.6,
+    "15": 77.7,
+    "20": 66.5
+   },
+   "edge_above_water_loaded_m": 0.36
+  },
+  "Kerosene only": {
+   "extra_empty_kg": 0,
+   "cargo_limit_kg": null,
+   "reserve_kerosene_kg": null,
+   "hydrogen_range_nm": null,
+   "range_with_1000_kg_nm": 354,
+   "drag_added_m2": 0,
+   "note": "the slim aircraft of AP-011",
+   "balance_pct": [
+    26.0,
+    33.4
+   ],
+   "balance_height_m": {
+    "full": 2.45,
+    "empty": 2.36
+   },
+   "roll_stiffness_m": {
+    "full": 4.03,
+    "hydrogen used": 4.03,
+    "empty": 1.14
+   },
+   "lean_in_25_kt_side_wind_deg": {
+    "full": 1.7,
+    "hydrogen used": 1.7,
+    "empty": 2.2
+   },
+   "righting_kNm_at_lean": {
+    "2": 11.9,
+    "4": 62.3,
+    "6": 95.2,
+    "8": 91.6,
+    "10": 87.9,
+    "15": 78.0,
+    "20": 67.1
+   },
+   "edge_above_water_loaded_m": 0.33
+  }
+ },
+ "check against AP-010's floating code": {
+  "tail_down_deg": [
+   3.54,
+   3.53
+  ],
+  "level_m": [
+   0.796,
+   0.794
+  ],
+  "roll_stiffness_m": [
+   -1.01,
+   -1.01
+  ],
+  "hull_volume_m3": [
+   56.5,
+   56.4
+  ]
+ },
+ "one_side_damaged_rest_lean_deg": {
+  "sponsons, one middle cell flooded": 0.7,
+  "sponsons, one side fully flooded, tanks hold": null,
+  "sponsons, one side fully lost, tanks fail": null,
+  "sponsons, cells 1 and 2 on one side lost, tanks fail": 1.9,
+  "sponsons, cells 2 and 3 on one side lost, tanks fail": 2.4,
+  "sponsons, cells 3 and 4 on one side lost, tanks fail": 2.9,
+  "sponsons, cells 4 and 5 on one side lost, tanks fail": 3.9,
+  "sponsons, one side fully lost, tanks fail, wing bays dry": 11.6,
+  "sponsons, one side half filled with foam, tanks fail": 4.5,
+  "tip floats, right one lost, every resting lean": [
+   -1.0
+  ],
+  "tip floats, right one lost, every resting lean, wing bays dry": [
+   -1.0,
+   11.4
+  ]
+ },
+ "two_hull_spaces_flooded": {
+  "tip floats, kerosene": {
+   "pairs": 16,
+   "float_": 16,
+   "also_upright": 16,
+   "worst": "hull 7 + hull 8",
+   "worst_tail_down_deg": 18.3
+  },
+  "sponsons, tanks counted": {
+   "pairs": 16,
+   "float_": 16,
+   "also_upright": 16,
+   "worst": "hull 7 + hull 8",
+   "worst_tail_down_deg": 4.0
+  },
+  "sponsons, tanks also failed on both sides and foam only": {
+   "pairs": 16,
+   "float_": 16,
+   "also_upright": 16,
+   "worst": "hull 7 + hull 8",
+   "worst_tail_down_deg": 7.1
+  }
+ }
+}
