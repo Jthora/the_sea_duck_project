@@ -2,11 +2,12 @@
 
 This folder takes a copy of the project to a Linux computer, sets up free software, and simulates water flowing past a hull. **None of it is required.** Every job is optional, can be paused, and starts with a short trial that tells you how long the rest will take.
 
-> **Tested so far:** a Mac with Apple silicon, 29 December 2026. The dam break passed. The coarse ship hull came within 7% of the tank but had not fully settled, so it is not a pass yet. [Full record](../docs/research/computing-check.md).
+> **Tested so far:** a Mac with Apple silicon, 29 December 2026. The dam break passed. The coarse ship hull came within 7% of the tank but had not fully settled, so it is not a pass yet. The coarse flying-boat hull missed: its drag was close, and its lift was 25% too low. The grid looks too coarse at the edge of the hull's step. [Full record](../docs/research/computing-check.md).
 > **Not tested yet:** Linux, ARM Linux, containers and the graphics-card run. The Linux steps are based on the makers' own packages, which we unpacked and checked. The first person to run them should [report what happened](#8-share-the-result).
 
 | File | What it does |
 |---|---|
+| `first_run.py` | Tests everything that is installed, in one go, and saves a result to share |
 | `check_computer.py` | Shows what your computer can run. Changes nothing |
 | `install_linux.sh` | Installs OpenFOAM or the graphics test, and asks before using administrator rights |
 | `flow.py` | Builds, times, runs, pauses and reports a simulation |
@@ -16,6 +17,23 @@ This folder takes a copy of the project to a Linux computer, sets up free softwa
 | `cases.py` | Builds the simulation files. `flow.py` uses it |
 
 **OpenFOAM** is free software that divides the space around a hull into small boxes, called **cells**, and works out the flow in each one. Smaller cells give better answers and take longer.
+
+## Short version for a Linux computer
+
+Do this once by hand, because the second line asks before it uses administrator rights:
+
+```bash
+git clone --recurse-submodules https://github.com/Jthora/the_sea_duck_project.git && cd the_sea_duck_project
+bash compute/install_linux.sh openfoam
+bash compute/install_linux.sh gpu          # only with an NVIDIA card and Ubuntu 22.04 or newer
+python3 compute/first_run.py
+```
+
+The last line takes about five minutes. It tests the memory, the graphics card and OpenFOAM, skips whatever is missing, and saves one small file in `compute/results/` to share. It uses a quarter of the cores. After that, [a scheduler can carry on by itself](#let-the-computer-choose-its-own-moments).
+
+**Which part uses the graphics card?** Only the memory test and the graphics flow test. The OpenFOAM hull runs use the ordinary processor cores.
+
+The steps below explain each part.
 
 ## 1. What you need
 
@@ -117,11 +135,11 @@ To make it give way at once, send the process a normal stop signal (`kill`, not 
 | `dtc-coarse` | 114,199 | 11 min on 4 cores, 0.6 GB | Container-ship model, towing tank, 31.83 N |
 | `dtc-medium` | about 300,000 | not run | Same |
 | `dtc-full` | about 850,000 | not run | Same |
-| `s40-hump-coarse` | 265,510 | about 45 min on 4 cores (estimate from a trial), 0.9 GB | Flying-boat hull, 1933 tank test |
+| `s40-hump-coarse` | 265,510 | 34 min on 4 cores, 0.9 GB | Flying-boat hull, 1933 tank test |
 | `s40-hump-medium`, `-full` | about 0.6 and 1.6 million, estimated | not run | Same |
 | `s40-fast-coarse`, `-medium`, `-full` | as above | not run | Same hull near takeoff speed |
 
-Do the ship first. OpenFOAM's makers supply that case, so a bad answer there points to the set-up. The S-40 is the hull that matters to us. **Its set-up is new and has not passed yet.**
+Do the ship first. OpenFOAM's makers supply that case, so a bad answer there points to the set-up. The S-40 is the hull that matters to us. **Its set-up is new, and its first run missed the lift.**
 
 ## 6. Test the graphics card (optional)
 

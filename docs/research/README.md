@@ -23,7 +23,8 @@ New here? Read the two marked "Start here", then follow what interests you.
 | [Evidence packages](toolchain/1-evidence-packages.md) | What to hand over at each step so that someone else can check it | 2026-12-29 14:48 |
 | [Design and manufacturing](toolchain/2-design-and-manufacturing.md) | Keep the design as scripts and release frozen files for building | 2026-12-29 14:47 |
 | [Air and water simulation](toolchain/3-air-and-water-simulation.md) | Which simulation answers which question, and the test that checks it | 2026-12-29 14:51 |
-| [Do we need a big computer?](computing-check.md) | No. A coarse hull run took 11 minutes on a laptop and came within 7% of a towing tank | 2026-12-29 18:40 |
+| [Do we need a big computer?](computing-check.md) | Not for the work planned now. A coarse ship hull came within 7% of a towing tank in 11 minutes on a laptop. Our flying-boat hull got the drag right and the lift 25% too low | 2026-12-29 19:06 |
+| [OpenFOAM on graphics cards](https://github.com/Jthora/PhysForge/blob/main/docs/openfoam-source-map.md) (in PhysForge) | Most parts are ready. The water-surface step and the time-step smoothing are missing | 2026-12-29 19:20 |
 | [Strength and flutter](toolchain/4-structures-and-flutter.md) | Free tools can do most of the analysis; a printed airframe will also need many physical tests | 2026-12-29 14:57 |
 | [Systems and autonomy](toolchain/5-systems-propulsion-autonomy.md) | How requirements, hazards, models and tests join into one record | 2026-12-29 14:51 |
 

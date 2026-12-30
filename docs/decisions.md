@@ -6,6 +6,7 @@ What has been settled, what is still open, and what earlier reports got wrong. N
 
 | Date | Decision |
 |---|---|
+| 2026-12-29 | PhysForge may change simulation software, including OpenFOAM itself, not only use it. It runs three programs side by side: faster OpenFOAM on any computer, OpenFOAM on graphics cards, and our own solver. A failed attempt leads to a review of what is missing. [Roadmap](https://github.com/Jthora/PhysForge/blob/main/docs/roadmap.md) |
 | 2026-12-29 | General work on faster simulation lives in its own repository, [PhysForge](https://github.com/Jthora/PhysForge), linked here as a submodule. The hull runs keep working without it, on the processor |
 | 2026-12-29 | All files stay in plain Git, not Git LFS, because LFS has a storage budget that can block a push. Files over 5 MB are rebuilt from scripts instead |
 | 2026-12-29 | **Find the least detail that answers the question.** We must show that an ordinary computer cannot reach it before asking for a larger one. Flow simulations run from [compute](../compute/README.md), in short sessions |
@@ -56,6 +57,7 @@ Older reports keep their original text. Where they disagree with this table, use
 
 | Date | What was said | Correction |
 |---|---|---|
+| 2026-12-29 | OpenFOAM v2612 has nothing for ARM computers with a graphics card | Its release notes say nothing, but its source has build settings for large ARM servers with an NVIDIA card. See PhysForge's [source map](https://github.com/Jthora/PhysForge/blob/main/docs/openfoam-source-map.md) |
 | 2026-12-29 | `flow.py` time estimates | They used processor time. They now use elapsed time, which is what a person waits for. The difference grows when a graphics card does the work |
 | 2026-12-29 | The concept's drag area is 2.1 m² | Plan with 3.2 m². Our method guessed four real aircraft too low, by 20% on average. Energy studies that used 2.1 show ranges about 15% too long for the concept. Solar panels still add almost no range. See the [drag report](research/airframe-think-tank/2-drag.md) |
 | 2026-12-29 | Airframe integration report: the redesign weighs 5,897 kg empty | Use 6,200 kg. The first figure left out about 300 kg of parts, such as wheel legs and the rear cover. See the [skeptic's report](research/airframe-think-tank/8-skeptic.md) |
