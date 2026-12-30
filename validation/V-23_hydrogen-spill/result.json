@@ -1,0 +1,181 @@
+{
+ "distance_test": {
+  "rows": {
+   "1": {
+    "predicted_m": 26.7,
+    "measured_m": "under 30",
+    "ratio": null,
+    "passed": true,
+    "fire_test": false
+   },
+   "2": {
+    "predicted_m": 42.7,
+    "measured_m": 31.1,
+    "ratio": 1.37,
+    "passed": true,
+    "fire_test": false
+   },
+   "3": {
+    "predicted_m": 56.2,
+    "measured_m": 43.0,
+    "ratio": 1.31,
+    "passed": true,
+    "fire_test": false
+   },
+   "4": {
+    "predicted_m": 61.3,
+    "measured_m": 60.4,
+    "ratio": 1.01,
+    "passed": true,
+    "fire_test": false
+   },
+   "5": {
+    "predicted_m": 54.6,
+    "measured_m": 39.6,
+    "ratio": 1.38,
+    "passed": true,
+    "fire_test": true
+   },
+   "6": {
+    "predicted_m": 39.9,
+    "measured_m": 42.4,
+    "ratio": 0.94,
+    "passed": true,
+    "fire_test": true
+   },
+   "7": {
+    "predicted_m": 29.3,
+    "measured_m": "under 30",
+    "ratio": null,
+    "passed": true,
+    "fire_test": false
+   }
+  },
+  "passed": "5 of 5",
+  "met": true
+ },
+ "mark_was_loose": "A constant guess of 42 m for every test would also have passed all five.",
+ "gas_share_check": {
+  "readings": 15,
+  "typical_factor": 1.6,
+  "worst_factor": 3.04,
+  "within_factor_2": 12,
+  "typical_factor_of_a_constant_guess": 2.4,
+  "rows": [
+   {
+    "test": "1",
+    "at_m": 30,
+    "predicted": 3.4,
+    "measured": 1.8
+   },
+   {
+    "test": "1",
+    "at_m": 50,
+    "predicted": 1.6,
+    "measured": 0.6
+   },
+   {
+    "test": "1",
+    "at_m": 100,
+    "predicted": 0.6,
+    "measured": 0.5
+   },
+   {
+    "test": "2",
+    "at_m": 30,
+    "predicted": 7.3,
+    "measured": 4.2
+   },
+   {
+    "test": "3",
+    "at_m": 30,
+    "predicted": 12.4,
+    "measured": 6.3
+   },
+   {
+    "test": "3",
+    "at_m": 50,
+    "predicted": 5.0,
+    "measured": 3.3
+   },
+   {
+    "test": "3",
+    "at_m": 100,
+    "predicted": 1.4,
+    "measured": 1.4
+   },
+   {
+    "test": "4",
+    "at_m": 30,
+    "predicted": 15.6,
+    "measured": 17.2
+   },
+   {
+    "test": "4",
+    "at_m": 50,
+    "predicted": 5.9,
+    "measured": 6.5
+   },
+   {
+    "test": "4",
+    "at_m": 100,
+    "predicted": 1.6,
+    "measured": 1.1
+   },
+   {
+    "test": "5",
+    "at_m": 30,
+    "predicted": 11.3,
+    "measured": 7.7
+   },
+   {
+    "test": "5",
+    "at_m": 50,
+    "predicted": 4.7,
+    "measured": 2.3
+   },
+   {
+    "test": "6",
+    "at_m": 30,
+    "predicted": 6.9,
+    "measured": 21.0
+   },
+   {
+    "test": "6",
+    "at_m": 50,
+    "predicted": 2.8,
+    "measured": 1.8
+   },
+   {
+    "test": "7",
+    "at_m": 30,
+    "predicted": 3.9,
+    "measured": 2.7
+   }
+  ]
+ },
+ "duration_test": {
+  "predicted_s": 27.7,
+  "measured": "22% hydrogen near the ground at 6 s, and the graph ends at about 6.5 s. The report never says when the cloud became safe.",
+  "met": false
+ },
+ "not_counted": {
+  "top_of_3_litre_cloud_m": {
+   "predicted": 15.1,
+   "measured": "at least 4.1; the highest sensor hung at about 4.0 m"
+  },
+  "pool_radius_on_water_m": {
+   "predicted": 1.02,
+   "measured": [
+    0.4,
+    0.6
+   ]
+  },
+  "nasa_boil_off_s": {
+   "predicted": 90.0,
+   "measured": 43
+  }
+ },
+ "passed": false,
+ "why": "The sealed mark needs both tests. The distance test was met. The duration test could not be, because the chosen report does not give the end of the cloud."
+}
