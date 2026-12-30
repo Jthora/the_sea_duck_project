@@ -23,7 +23,7 @@ Updated 29 December 2026.
 | First weight, floating, stability and takeoff checks | A virtual test lab that replays real 1930s and 1940s tank tests | Scale models, test parts, prototype |
 | [566 technology cards](docs/technology-cards.pdf) | Open designs that work around patents | A qualified engineer's review |
 
-**The honest result so far: the first concept is too heavy.** On paper it weighs about 7,220 kg empty and cannot meet its cargo goal. It also floats tail-down. On paper, a [slimmer version](analysis/AP-016_galapagos-benchmark/README.md) carries about 400 kg from Ecuador to the Galápagos if it refuels there, and cannot return without refuelling. [Our own weight limit is the main cause](analysis/AP-017_what-limits-us/README.md), so a larger design is proposed. Fixing this is the main job now, and the [full check](analysis/AP-005_closure/README.md) can be run by anyone with the engineering tools.
+**The honest result so far: the first concept is too heavy.** On paper it weighs about 7,220 kg empty and cannot meet its cargo goal. It also floats tail-down. On paper, a [slimmer version](analysis/AP-016_galapagos-benchmark/README.md) carries about 400 kg from Ecuador to the Galápagos if it refuels there, and cannot return without refuelling. [Our own weight limit is the main cause](analysis/AP-017_what-limits-us/README.md), so the main design is now a [larger Sea Duck of 15 to 17 tonnes](analysis/AP-018_aircraft-generator/README.md). It could deliver about 1,600 kg on paper, but isn't drawn yet. Fixing this is the main job now, and the [full check](analysis/AP-005_closure/README.md) can be run by anyone with the engineering tools.
 
 This is an early concept. No part of it is approved for building or flying.
 
@@ -50,9 +50,9 @@ Want to resize the aircraft itself? The [getting-started guide](docs/getting-sta
 | Wingspan | 22.9 m | 75 ft |
 | Length | 19.9 m | 65 ft |
 | Wing area | 61 m² | 657 sq ft |
-| Weight limit at takeoff | 8,618 kg | 19,000 lb |
+| Weight limit at takeoff | 8,618 kg. The next design is 15 to 17 tonnes | 19,000 lb. Next: 33,000 to 37,000 lb |
 | Benchmark trip, not met yet | Ecuador to the Galápagos with cargo and back, about 1,200 km each way | About 650 nautical miles each way |
-| Cargo target | 1,000 kg | 2,200 lb |
+| Cargo for that trip | At least 1,000 kg, with a target of 2,000 kg | 2,200 to 4,400 lb |
 | First engines | Two turboprops that are already certified; model not chosen | |
 
 These are planning figures. The biggest problem is empty weight: every extra kilogram of aircraft is a kilogram less of cargo or fuel. The [problem list](docs/problems.md) shows the hard parts, a proposed fix for each, and the test that would settle it.

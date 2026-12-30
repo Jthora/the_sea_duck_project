@@ -16,7 +16,7 @@ This stage ends with a digital aircraft that balances, floats and meets its miss
 | 8. Published structure tests | Strength calculations compared with old panel and beam tests | Predictions saved first; misses published | Open. A printed joint trial can follow if it becomes affordable |
 | 9. Virtual test laboratory | Old towing-tank and wind-tunnel tests rebuilt as calculations that run with one command | At least two hull tests and two others, with safe ranges stated | Running |
 
-**The mission is a benchmark trip:** cargo from Ecuador to the Galápagos, about 1,200 km, and back. [On paper](../analysis/AP-016_galapagos-benchmark/README.md), the slimmer aircraft carries about 400 kg there if it can refuel, and cannot return without refuelling. [The main reason is our own weight limit](../analysis/AP-017_what-limits-us/README.md). We suggest a larger design of about 15 tonnes.
+**The mission is a benchmark trip:** cargo from Ecuador to the Galápagos, about 1,200 km, and back. [On paper](../analysis/AP-016_galapagos-benchmark/README.md), the slimmer aircraft carries about 400 kg there if it can refuel, and cannot return without refuelling. [The main reason is our own weight limit](../analysis/AP-017_what-limits-us/README.md). The main design is now [15 to 17 tonnes](../analysis/AP-018_aircraft-generator/README.md). On paper, 17 tonnes delivers about 1,600 kg with near-term improvements.
 
 No design we have tried does the full mission. The [airframe summary](research/airframe-think-tank/README.md) proposes the next shape and a smaller first mission. The [credibility summary](research/credibility-think-tank/README.md) gives a 12-step path to a design that an outside engineer could confirm.
 

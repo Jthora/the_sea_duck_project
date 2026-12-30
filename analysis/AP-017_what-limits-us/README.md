@@ -3,6 +3,8 @@
 **Class:** A explore &nbsp; **Status:** draft, not checked by a person
 **Date:** 2026-12-29, about 21:45 to 21:55 CST &nbsp; **Prepared by:** AI agent (see [ai-use.md](ai-use.md)) &nbsp; **Checked by:** nobody yet
 
+> **Partly replaced.** The price of each limit still helps for the 8.6-tonne aircraft. The larger aircraft here are too hopeful, because they keep the small hull and skip the climb check. Use [AP-018](../AP-018_aircraft-generator/README.md) for those.
+
 **The trip:** 650 nautical miles (nm) from Ecuador to the Galápagos with cargo, unload, and 650 back without refuelling.
 
 **The main limit is one we chose: staying under 19,000 lb (8,618 kg).** We picked it because small aircraft get simpler rules. It makes this trip almost impossible for an aircraft shaped like the Sea Duck. No law stops us building a larger one.

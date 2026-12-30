@@ -17,9 +17,9 @@ Part 23 has 68 sections and about 9,900 words. Part 25 has 405 sections and abou
 | Metal fatigue and damage | A programme of inspections that prevents failures ([23.2240](https://www.ecfr.gov/current/title-14/section-23.2240)) | Show that the structure survives cracks and damage, backed by a **fatigue test of a full-size airframe** ([25.571](https://www.ecfr.gov/current/title-14/section-25.571)) | **Yes.** This is probably the largest single cost |
 | Birds | No figure set for level 1 | Finish the flight after a 4 lb bird hits anywhere, and an 8 lb bird hits the tail ([25.571](https://www.ecfr.gov/current/title-14/section-25.571), [25.631](https://www.ecfr.gov/current/title-14/section-25.631)) | **Yes.** It adds weight, above all in our twin tail |
 | System failures | Catastrophic failures must be extremely improbable ([23.2510](https://www.ecfr.gov/current/title-14/section-23.2510)) | The same, and **no single failure** may cause one ([25.1309](https://www.ecfr.gov/current/title-14/section-25.1309)) | **Yes.** More duplicate systems and much more paperwork |
-| Climb with one engine stopped | At most a 1.5% slope at 5,000 ft | 2.4% just after takeoff ([25.121](https://www.ecfr.gov/current/title-14/section-25.121)) | **A little.** We already design for 2% |
+| Climb with one engine stopped | At most a 1.5% slope at 5,000 ft, in cruise setting | 2.4% after takeoff, 1.2% later and 2.1% on a go-around, each at set speeds ([25.121](https://www.ecfr.gov/current/title-14/section-25.121)) | **Yes.** It sets the engine size. See [AP-018](../../analysis/AP-018_aircraft-generator/README.md) |
 | Fuel tanks | General fire protection | Show that no single failure can ignite the vapour ([25.981](https://www.ecfr.gov/current/title-14/section-25.981)) | Yes, in the details |
-| Engines and propellers | May be approved as part of the aircraft ([23.2400](https://www.ecfr.gov/current/title-14/section-23.2400)) | Each needs its own approval ([25.903](https://www.ecfr.gov/current/title-14/section-25.903), [25.905](https://www.ecfr.gov/current/title-14/section-25.905)) | Not if we buy approved ones. **It closes the door on our own engine** in this aircraft |
+| Engines and propellers | May be approved as part of the aircraft ([23.2400](https://www.ecfr.gov/current/title-14/section-23.2400)) | Each needs its own approval ([25.903](https://www.ecfr.gov/current/title-14/section-25.903), [25.905](https://www.ecfr.gov/current/title-14/section-25.905)) | Not if we buy approved ones. Our own engine would need its own certificate first |
 | Reliability flights | None at level 1 | At least 150 hours, or 300 with a new engine type ([21.35](https://www.ecfr.gov/current/title-14/section-21.35)) | No |
 
 **What stays the same**
@@ -32,9 +32,11 @@ Part 23 has 68 sections and about 9,900 words. Part 25 has 405 sections and abou
 
 We found no published comparison for one aircraft built both ways. For scale, the Cessna SkyCourier, designed to exactly 19,000 lb by an experienced maker with a proven engine, took over four years and more than 2,100 test hours ([certification report](certification-path.md)).
 
-**Our guess, not a quotation:** two to four times the certification cost of the small version. Either one is far beyond a volunteer budget and needs partners.
+We have no honest figure for the larger one yet. Either is far beyond a volunteer budget and needs partners.
 
-## A second line: 7,500 lb of payload
+## Two more lines: 6,000 and 7,500 lb of payload
+
+**At 6,000 lb (2,722 kg)** of payload capacity, Part 125 can add operating rules even for cargo that is not offered to the public ([125.1](https://www.ecfr.gov/current/title-14/section-125.1)).
 
 For cargo carried for hire, US rules also look at **payload capacity**. Up to 7,500 lb (3,402 kg), on-demand cargo flights use Part 135. Above it, they use the airline rules, Part 121 ([110.2](https://www.ecfr.gov/current/title-14/section-110.2)).
 
@@ -69,6 +71,8 @@ The show weights are estimates. The likely one starts from the fan-reported four
 **So the outside size is already close. We got under 19,000 lb by making the hull almost half as wide and keeping the weight down, not by making a small aircraft.**
 
 ### Would a show-sized one make the trip?
+
+**These figures are too hopeful.** [AP-018](../../analysis/AP-018_aircraft-generator/README.md) replaces them.
 
 Load is cargo plus 200 kg of people, 650 nautical miles out and back without refuelling, with the average measured wind. These rows use a slim hull. A hull as wide as the show's costs several hundred kilograms more.
 

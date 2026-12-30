@@ -6,6 +6,8 @@ What has been settled, what is still open, and what earlier reports got wrong. N
 
 | Date | Decision |
 |---|---|
+| 2026-12-29 | **The 19,000 lb (8,618 kg) limit is lifted.** The main design is now a Sea Duck of 15 to 17 tonnes, planned under the transport rules, 14 CFR Part 25. The 8.6-tonne aircraft stays as a reference. The final size comes from calculation, not from the show. [One generator](../analysis/AP-018_aircraft-generator/README.md) produces every size |
+| 2026-12-29 | **Three missions**, each 650 nm out and 650 back without refuelling, not counting the crew: at least 1,000 kg of cargo, a target of 2,000 kg, and a stretch of 3,000 kg. Every result is shown for expected, strict and bad-day conditions |
 | 2026-12-29 | **The benchmark trip:** carry cargo from an airport in mainland Ecuador to the Galápagos, about 1,200 km (650 nm), drop it off and fly back. Ideally the aircraft returns without refuelling. An aircraft that cannot make this trip does not meet the goal. [First check](../analysis/AP-016_galapagos-benchmark/README.md) |
 | 2026-12-29 | **Cargo comes first** for the first Sea Duck. Pilots check the waves before takeoff and wait for calm water, so the aircraft carries no extra equipment for rough water. It works in sheltered water, [not in open channels](../analysis/AP-014_cargo-first/README.md) |
 | 2026-12-29 | Whoever looks after an NVIDIA computer can now run and develop the simulation work from written instructions, the [handoff guide](https://github.com/Jthora/PhysForge/blob/main/docs/handoff.md). A processor result never counts as a graphics-card result, and first-session reports are private unless someone chooses to share them |
@@ -33,7 +35,6 @@ What has been settled, what is still open, and what earlier reports got wrong. N
 
 | Question | Suggested answer | Why it matters |
 |---|---|---|
-| May the Sea Duck go above 19,000 lb (8,618 kg), to about 15 tonnes? | Yes. Aim for the benchmark trip without refuelling, with at least 2,200 kg of cargo and people. Keep the two booms, the rear door and the wheels | It is [the limit that costs us the most](../analysis/AP-017_what-limits-us/README.md). Above it, [the transport rules](research/above-19000-lb.md) apply, which ask for far more proof. The fallback is a small aircraft that refuels on the islands, where [fuel is uncertain](../analysis/AP-016_galapagos-benchmark/README.md) |
 | Do we give up the wide military pallet, the heated hold and flight in ice? | Yes, for the first aircraft | The pallet alone costs about 370 kg of cargo over 200 nm |
 | Do we also draw a rival with one body and a side door? | Yes, as a fair comparison | It might carry 450 kg more, but looks less like the Sea Duck |
 | Do we adopt three products: the aircraft, the engineering tools, and the workshop and laboratory? | Yes, with the aircraft leading | It changes what we build first. See the [engineering capability plan](research/engineering-capability-plan.md) |
@@ -48,7 +49,7 @@ What has been settled, what is still open, and what earlier reports got wrong. N
 | Topic | Value | Source |
 |---|---|---|
 | Size | Span 22.9 m (75 ft), length 19.9 m (65 ft), wing area 61 m² | [Dimensions](research/sea-duck-dimensions.md) |
-| Weight | 8,618 kg (19,000 lb) limit; 7,938 kg (17,500 lb) target. **Under review:** this limit is our choice, and about 15 tonnes is proposed | [Certification](research/certification-path.md), [AP-017](../analysis/AP-017_what-limits-us/README.md) |
+| Weight | 15 to 17 tonnes at takeoff from a runway, and less from water. The reference aircraft stays at 8,618 kg | [AP-018](../analysis/AP-018_aircraft-generator/README.md) |
 | Cargo | Goal of 1,000 kg over about 600 nm. **No design meets it yet;** the best trial carries about 500 kg over 200 nm | [Closure check](../analysis/AP-005_closure/README.md) |
 | Empty weight | 7,220 kg for the concept. A slimmer redesign might reach 6,200 kg (5,550 to 6,850), not yet drawn | [Airframe summary](research/airframe-think-tank/README.md) |
 | Drag area | 3.2 m² for the concept and 2.6 m² for the slimmer redesign. Calculated, not measured | [Drag report](research/airframe-think-tank/2-drag.md) |
@@ -61,6 +62,10 @@ Older reports keep their original text. Where they disagree with this table, use
 
 | Date | What was said | Correction |
 |---|---|---|
+| 2026-12-29 | AP-017: a 15-tonne Sea Duck carries 1,600 to 3,200 kg | **Too hopeful.** It kept the small hull and did not check the climb on one engine. [AP-018](../analysis/AP-018_aircraft-generator/README.md) gives none to 2,100 kg of cargo at 15 tonnes, and 150 to 2,600 kg at 17 |
+| 2026-12-29 | An Albatross with turboprops carries 2,200 kg on the benchmark trip | Only at its military weight of 17 tonnes, where it could not climb on one engine on a hot day. At its civil weight, our sums give at most about 440 kg |
+| 2026-12-29 | Above 19,000 lb we can no longer use our own engine | Wrong. The engine needs its own type certificate, and anyone may apply for one |
+| 2026-12-29 | Certifying the larger aircraft costs two to four times as much | That was a guess with no basis. Do not use it. A count of the work is being prepared |
 | 2026-12-29 | The slim aircraft loses about 390 kg of cargo on a 30 °C day | **Uncertain.** It rests on a guessed propeller factor of 0.74. A NASA method gives 0.81 to 0.85 for ordinary blades, which would remove the loss. [Check the propeller first](../analysis/AP-014_cargo-first/README.md#one-number-could-change-the-answer) |
 | 2026-12-29 | Wheels and legs have a 460 kg budget | The 6,200 kg aircraft holds about 645 kg for them. Count no saving until a published drop test is predicted well. [Skeptic's report](research/make-or-buy/8-skeptic.md) |
 | 2026-12-29 | Technology card AVI-023: leaving out the ultrasound sensor avoids US 9,586,694 | It does not. The main claims need two light or radio wavelengths, so use one. For card AVI-039, Boeing's US 7,967,244 is shown as lapsed in 2023. Both need a patent lawyer's check |

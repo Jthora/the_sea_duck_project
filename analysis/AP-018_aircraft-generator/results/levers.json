@@ -1,0 +1,9218 @@
+{
+ "status": "estimate, not approved for any use",
+ "rows": [
+  {
+   "name": "Today",
+   "inputs": {
+    "run_kg": 15000,
+    "prop_q": 0.8,
+    "aspect": 13.5,
+    "wing_loading": 180,
+    "kw": 1306.7953857421876
+   },
+   "run_kg": 15000,
+   "water_kg": 13800,
+   "land_kg": 14250,
+   "span_m": 33.5,
+   "area_m2": 83.3,
+   "length_m": 22.0,
+   "hull_m": [
+    15.6,
+    2.44,
+    3.68
+   ],
+   "kw": 1307,
+   "prop_m": 3.48,
+   "empty_kg": 9825,
+   "empty_share": 0.655,
+   "drag_m2": 3.56,
+   "trips": {
+    "strict": {
+     "cargo_kg": 2,
+     "cruise_kt": 130,
+     "start_kg": 15000,
+     "arrive_kg": 12707,
+     "leave_island_kg": 12705,
+     "fuel_kg": 4973,
+     "zero_fuel_kg": 10027
+    },
+    "expected": {
+     "cargo_kg": 531,
+     "cruise_kt": 125,
+     "start_kg": 15000,
+     "arrive_kg": 12949,
+     "leave_island_kg": 12419,
+     "fuel_kg": 4444,
+     "zero_fuel_kg": 10556
+    },
+    "adverse": {
+     "cargo_kg": -146,
+     "cruise_kt": 130,
+     "start_kg": 15000,
+     "arrive_kg": 12707,
+     "leave_island_kg": 12854,
+     "fuel_kg": 5121,
+     "zero_fuel_kg": 9879
+    }
+   },
+   "checks": {
+    "25.121a wheels down, %": [
+     1.59,
+     0,
+     true
+    ],
+    "25.121b after takeoff, %": [
+     2.42,
+     2.4,
+     true
+    ],
+    "25.121c wheels and flaps up, %": [
+     2.42,
+     1.2,
+     true
+    ],
+    "25.121d go-around on approach, %": [
+     2.16,
+     2.1,
+     true
+    ],
+    "25.1001 go-around soon after takeoff, %": [
+     1.63,
+     2.1,
+     false
+    ],
+    "25.149 rudder strength, ratio": [
+     2.46,
+     1,
+     true
+    ],
+    "water takeoff, hot day, spare thrust %": [
+     -99.0,
+     25,
+     false
+    ],
+    "25.755 floats with any two spaces flooded, share of pairs": [
+     1.0,
+     1,
+     true
+    ],
+    "25.755 worst lean nose or tail, deg": [
+     -16.61,
+     -99,
+     true
+    ],
+    "spare buoyancy, %": [
+     554.93,
+     80,
+     true
+    ],
+    "25.925 propeller to hull, m": [
+     1.2,
+     0.15,
+     true
+    ],
+    "25.925 propeller above still water, m": [
+     1.57,
+     0.457,
+     true
+    ],
+    "fuel fits in the wing, kg": [
+     3605.84,
+     0,
+     true
+    ],
+    "lands within limit": [
+     1301.0,
+     -1,
+     true
+    ],
+    "leaves island water within limit, kg": [
+     1381.0,
+     0,
+     true
+    ]
+   },
+   "fails": [
+    "25.1001 go-around soon after takeoff, %",
+    "water takeoff, hot day, spare thrust %"
+   ],
+   "groups_kg": {
+    "wing": 1802,
+    "tail": 375,
+    "engines": 534,
+    "propellers": 432,
+    "propulsion_systems": 191,
+    "fuel_system": 64,
+    "controls": 177,
+    "instruments": 52,
+    "electrical": 421,
+    "avionics": 210,
+    "hydraulics": 104,
+    "furnishings": 180,
+    "air_and_ice": 86,
+    "body": 1602,
+    "cargo_body": 405,
+    "gear": 979,
+    "nacelles": 163,
+    "floats": 219,
+    "mooring": 16,
+    "booms": 449,
+    "salt_protection": 55,
+    "legs_kneeling_ramps": 72,
+    "small_parts_left_out": 434,
+    "transport_rules_allowance": 335,
+    "growth": 468
+   }
+  },
+  {
+   "name": "Propeller factor 0.74, not 0.80",
+   "inputs": {
+    "run_kg": 15000,
+    "prop_q": 0.74,
+    "aspect": 13.5,
+    "wing_loading": 180,
+    "kw": 1399.52197265625
+   },
+   "run_kg": 15000,
+   "water_kg": 13800,
+   "land_kg": 14250,
+   "span_m": 33.5,
+   "area_m2": 83.3,
+   "length_m": 22.0,
+   "hull_m": [
+    15.6,
+    2.44,
+    3.68
+   ],
+   "kw": 1400,
+   "prop_m": 3.6,
+   "empty_kg": 9930,
+   "empty_share": 0.662,
+   "drag_m2": 3.56,
+   "trips": {
+    "strict": {
+     "cargo_kg": -258,
+     "cruise_kt": 130,
+     "start_kg": 15000,
+     "arrive_kg": 12644,
+     "leave_island_kg": 12902,
+     "fuel_kg": 5128,
+     "zero_fuel_kg": 9872
+    },
+    "expected": {
+     "cargo_kg": 284,
+     "cruise_kt": 130,
+     "start_kg": 15000,
+     "arrive_kg": 12900,
+     "leave_island_kg": 12616,
+     "fuel_kg": 4587,
+     "zero_fuel_kg": 10413
+    },
+    "adverse": {
+     "cargo_kg": -412,
+     "cruise_kt": 130,
+     "start_kg": 15000,
+     "arrive_kg": 12644,
+     "leave_island_kg": 13056,
+     "fuel_kg": 5282,
+     "zero_fuel_kg": 9718
+    }
+   },
+   "checks": {
+    "25.121a wheels down, %": [
+     1.6,
+     0,
+     true
+    ],
+    "25.121b after takeoff, %": [
+     2.42,
+     2.4,
+     true
+    ],
+    "25.121c wheels and flaps up, %": [
+     2.38,
+     1.2,
+     true
+    ],
+    "25.121d go-around on approach, %": [
+     2.15,
+     2.1,
+     true
+    ],
+    "25.1001 go-around soon after takeoff, %": [
+     1.61,
+     2.1,
+     false
+    ],
+    "25.149 rudder strength, ratio": [
+     2.45,
+     1,
+     true
+    ],
+    "water takeoff, hot day, spare thrust %": [
+     -99.0,
+     25,
+     false
+    ],
+    "25.755 floats with any two spaces flooded, share of pairs": [
+     1.0,
+     1,
+     true
+    ],
+    "25.755 worst lean nose or tail, deg": [
+     -16.61,
+     -99,
+     true
+    ],
+    "spare buoyancy, %": [
+     554.93,
+     80,
+     true
+    ],
+    "25.925 propeller to hull, m": [
+     1.14,
+     0.15,
+     true
+    ],
+    "25.925 propeller above still water, m": [
+     1.51,
+     0.457,
+     true
+    ],
+    "fuel fits in the wing, kg": [
+     3462.84,
+     0,
+     true
+    ],
+    "lands within limit": [
+     1350.0,
+     -1,
+     true
+    ],
+    "leaves island water within limit, kg": [
+     1184.0,
+     0,
+     true
+    ]
+   },
+   "fails": [
+    "25.1001 go-around soon after takeoff, %",
+    "water takeoff, hot day, spare thrust %"
+   ],
+   "groups_kg": {
+    "wing": 1802,
+    "tail": 375,
+    "engines": 572,
+    "propellers": 469,
+    "propulsion_systems": 205,
+    "fuel_system": 64,
+    "controls": 177,
+    "instruments": 52,
+    "electrical": 421,
+    "avionics": 210,
+    "hydraulics": 104,
+    "furnishings": 180,
+    "air_and_ice": 86,
+    "body": 1602,
+    "cargo_body": 405,
+    "gear": 979,
+    "nacelles": 174,
+    "floats": 219,
+    "mooring": 16,
+    "booms": 449,
+    "salt_protection": 55,
+    "legs_kneeling_ramps": 72,
+    "small_parts_left_out": 434,
+    "transport_rules_allowance": 335,
+    "growth": 473
+   }
+  },
+  {
+   "name": "Propeller factor 0.85",
+   "inputs": {
+    "run_kg": 15000,
+    "prop_q": 0.85,
+    "aspect": 13.5,
+    "wing_loading": 180,
+    "kw": 1239.53466796875
+   },
+   "run_kg": 15000,
+   "water_kg": 13800,
+   "land_kg": 14250,
+   "span_m": 33.5,
+   "area_m2": 83.3,
+   "length_m": 22.0,
+   "hull_m": [
+    15.6,
+    2.44,
+    3.68
+   ],
+   "kw": 1240,
+   "prop_m": 3.38,
+   "empty_kg": 9762,
+   "empty_share": 0.651,
+   "drag_m2": 3.57,
+   "trips": {
+    "strict": {
+     "cargo_kg": 176,
+     "cruise_kt": 130,
+     "start_kg": 15000,
+     "arrive_kg": 12753,
+     "leave_island_kg": 12576,
+     "fuel_kg": 4861,
+     "zero_fuel_kg": 10139
+    },
+    "expected": {
+     "cargo_kg": 697,
+     "cruise_kt": 125,
+     "start_kg": 15000,
+     "arrive_kg": 12991,
+     "leave_island_kg": 12294,
+     "fuel_kg": 4341,
+     "zero_fuel_kg": 10659
+    },
+    "adverse": {
+     "cargo_kg": 32,
+     "cruise_kt": 130,
+     "start_kg": 15000,
+     "arrive_kg": 12753,
+     "leave_island_kg": 12721,
+     "fuel_kg": 5006,
+     "zero_fuel_kg": 9994
+    }
+   },
+   "checks": {
+    "25.121a wheels down, %": [
+     1.59,
+     0,
+     true
+    ],
+    "25.121b after takeoff, %": [
+     2.42,
+     2.4,
+     true
+    ],
+    "25.121c wheels and flaps up, %": [
+     2.45,
+     1.2,
+     true
+    ],
+    "25.121d go-around on approach, %": [
+     2.17,
+     2.1,
+     true
+    ],
+    "25.1001 go-around soon after takeoff, %": [
+     1.64,
+     2.1,
+     false
+    ],
+    "25.149 rudder strength, ratio": [
+     2.47,
+     1,
+     true
+    ],
+    "water takeoff, hot day, spare thrust %": [
+     -99.0,
+     25,
+     false
+    ],
+    "25.755 floats with any two spaces flooded, share of pairs": [
+     1.0,
+     1,
+     true
+    ],
+    "25.755 worst lean nose or tail, deg": [
+     -16.61,
+     -99,
+     true
+    ],
+    "spare buoyancy, %": [
+     554.93,
+     80,
+     true
+    ],
+    "25.925 propeller to hull, m": [
+     1.24,
+     0.15,
+     true
+    ],
+    "25.925 propeller above still water, m": [
+     1.62,
+     0.457,
+     true
+    ],
+    "fuel fits in the wing, kg": [
+     3708.84,
+     0,
+     true
+    ],
+    "lands within limit": [
+     1259.0,
+     -1,
+     true
+    ],
+    "leaves island water within limit, kg": [
+     1506.0,
+     0,
+     true
+    ]
+   },
+   "fails": [
+    "25.1001 go-around soon after takeoff, %",
+    "water takeoff, hot day, spare thrust %"
+   ],
+   "groups_kg": {
+    "wing": 1802,
+    "tail": 375,
+    "engines": 514,
+    "propellers": 406,
+    "propulsion_systems": 184,
+    "fuel_system": 64,
+    "controls": 177,
+    "instruments": 52,
+    "electrical": 421,
+    "avionics": 210,
+    "hydraulics": 104,
+    "furnishings": 180,
+    "air_and_ice": 86,
+    "body": 1602,
+    "cargo_body": 405,
+    "gear": 979,
+    "nacelles": 157,
+    "floats": 219,
+    "mooring": 16,
+    "booms": 449,
+    "salt_protection": 55,
+    "legs_kneeling_ramps": 72,
+    "small_parts_left_out": 434,
+    "transport_rules_allowance": 335,
+    "growth": 465
+   }
+  },
+  {
+   "name": "Engine burns 10% less, 40 kg heavier each",
+   "inputs": {
+    "run_kg": 15000,
+    "prop_q": 0.8,
+    "sfc": 0.9,
+    "kg": 115.75679661279246,
+    "aspect": 13.5,
+    "wing_loading": 180,
+    "kw": 1306.7953857421876
+   },
+   "run_kg": 15000,
+   "water_kg": 13800,
+   "land_kg": 14250,
+   "span_m": 33.5,
+   "area_m2": 83.3,
+   "length_m": 22.0,
+   "hull_m": [
+    15.6,
+    2.44,
+    3.68
+   ],
+   "kw": 1307,
+   "prop_m": 3.48,
+   "empty_kg": 9941,
+   "empty_share": 0.663,
+   "drag_m2": 3.56,
+   "trips": {
+    "strict": {
+     "cargo_kg": 352,
+     "cruise_kt": 130,
+     "start_kg": 15000,
+     "arrive_kg": 12916,
+     "leave_island_kg": 12564,
+     "fuel_kg": 4507,
+     "zero_fuel_kg": 10493
+    },
+    "expected": {
+     "cargo_kg": 828,
+     "cruise_kt": 125,
+     "start_kg": 15000,
+     "arrive_kg": 13135,
+     "leave_island_kg": 12307,
+     "fuel_kg": 4031,
+     "zero_fuel_kg": 10969
+    },
+    "adverse": {
+     "cargo_kg": 219,
+     "cruise_kt": 130,
+     "start_kg": 15000,
+     "arrive_kg": 12916,
+     "leave_island_kg": 12697,
+     "fuel_kg": 4640,
+     "zero_fuel_kg": 10360
+    }
+   },
+   "checks": {
+    "25.121a wheels down, %": [
+     1.59,
+     0,
+     true
+    ],
+    "25.121b after takeoff, %": [
+     2.42,
+     2.4,
+     true
+    ],
+    "25.121c wheels and flaps up, %": [
+     2.42,
+     1.2,
+     true
+    ],
+    "25.121d go-around on approach, %": [
+     2.16,
+     2.1,
+     true
+    ],
+    "25.1001 go-around soon after takeoff, %": [
+     1.63,
+     2.1,
+     false
+    ],
+    "25.149 rudder strength, ratio": [
+     2.46,
+     1,
+     true
+    ],
+    "water takeoff, hot day, spare thrust %": [
+     -99.0,
+     25,
+     false
+    ],
+    "25.755 floats with any two spaces flooded, share of pairs": [
+     1.0,
+     1,
+     true
+    ],
+    "25.755 worst lean nose or tail, deg": [
+     -16.61,
+     -99,
+     true
+    ],
+    "spare buoyancy, %": [
+     554.93,
+     80,
+     true
+    ],
+    "25.925 propeller to hull, m": [
+     1.2,
+     0.15,
+     true
+    ],
+    "25.925 propeller above still water, m": [
+     1.57,
+     0.457,
+     true
+    ],
+    "fuel fits in the wing, kg": [
+     4018.84,
+     0,
+     true
+    ],
+    "lands within limit": [
+     1115.0,
+     -1,
+     true
+    ],
+    "leaves island water within limit, kg": [
+     1493.0,
+     0,
+     true
+    ]
+   },
+   "fails": [
+    "25.1001 go-around soon after takeoff, %",
+    "water takeoff, hot day, spare thrust %"
+   ],
+   "groups_kg": {
+    "wing": 1802,
+    "tail": 375,
+    "engines": 534,
+    "propellers": 432,
+    "propulsion_systems": 191,
+    "fuel_system": 64,
+    "controls": 177,
+    "instruments": 52,
+    "electrical": 421,
+    "avionics": 210,
+    "hydraulics": 104,
+    "furnishings": 180,
+    "air_and_ice": 86,
+    "body": 1602,
+    "cargo_body": 405,
+    "gear": 979,
+    "nacelles": 163,
+    "floats": 219,
+    "mooring": 16,
+    "booms": 449,
+    "salt_protection": 55,
+    "legs_kneeling_ramps": 72,
+    "small_parts_left_out": 434,
+    "transport_rules_allowance": 335,
+    "growth": 468
+   }
+  },
+  {
+   "name": "2032 materials",
+   "inputs": {
+    "run_kg": 15000,
+    "prop_q": 0.8,
+    "material": "IMPROVED",
+    "aspect": 13.5,
+    "wing_loading": 180,
+    "kw": 1306.7953857421876
+   },
+   "run_kg": 15000,
+   "water_kg": 13800,
+   "land_kg": 14250,
+   "span_m": 33.5,
+   "area_m2": 83.3,
+   "length_m": 22.0,
+   "hull_m": [
+    15.6,
+    2.44,
+    3.68
+   ],
+   "kw": 1307,
+   "prop_m": 3.48,
+   "empty_kg": 8972,
+   "empty_share": 0.598,
+   "drag_m2": 3.56,
+   "trips": {
+    "strict": {
+     "cargo_kg": 914,
+     "cruise_kt": 130,
+     "start_kg": 15000,
+     "arrive_kg": 12707,
+     "leave_island_kg": 11793,
+     "fuel_kg": 4914,
+     "zero_fuel_kg": 10086
+    },
+    "expected": {
+     "cargo_kg": 1440,
+     "cruise_kt": 125,
+     "start_kg": 15000,
+     "arrive_kg": 12949,
+     "leave_island_kg": 11509,
+     "fuel_kg": 4388,
+     "zero_fuel_kg": 10612
+    },
+    "adverse": {
+     "cargo_kg": 769,
+     "cruise_kt": 130,
+     "start_kg": 15000,
+     "arrive_kg": 12707,
+     "leave_island_kg": 11938,
+     "fuel_kg": 5059,
+     "zero_fuel_kg": 9941
+    }
+   },
+   "checks": {
+    "25.121a wheels down, %": [
+     1.59,
+     0,
+     true
+    ],
+    "25.121b after takeoff, %": [
+     2.42,
+     2.4,
+     true
+    ],
+    "25.121c wheels and flaps up, %": [
+     2.42,
+     1.2,
+     true
+    ],
+    "25.121d go-around on approach, %": [
+     2.16,
+     2.1,
+     true
+    ],
+    "25.1001 go-around soon after takeoff, %": [
+     1.63,
+     2.1,
+     false
+    ],
+    "25.149 rudder strength, ratio": [
+     2.46,
+     1,
+     true
+    ],
+    "water takeoff, hot day, spare thrust %": [
+     -99.0,
+     25,
+     false
+    ],
+    "25.755 floats with any two spaces flooded, share of pairs": [
+     1.0,
+     1,
+     true
+    ],
+    "25.755 worst lean nose or tail, deg": [
+     -16.61,
+     -99,
+     true
+    ],
+    "spare buoyancy, %": [
+     554.93,
+     80,
+     true
+    ],
+    "25.925 propeller to hull, m": [
+     1.2,
+     0.15,
+     true
+    ],
+    "25.925 propeller above still water, m": [
+     1.57,
+     0.457,
+     true
+    ],
+    "fuel fits in the wing, kg": [
+     3661.84,
+     0,
+     true
+    ],
+    "lands within limit": [
+     1301.0,
+     -1,
+     true
+    ],
+    "leaves island water within limit, kg": [
+     2291.0,
+     0,
+     true
+    ]
+   },
+   "fails": [
+    "25.1001 go-around soon after takeoff, %",
+    "water takeoff, hot day, spare thrust %"
+   ],
+   "groups_kg": {
+    "wing": 1575,
+    "tail": 328,
+    "engines": 534,
+    "propellers": 432,
+    "propulsion_systems": 191,
+    "fuel_system": 64,
+    "controls": 177,
+    "instruments": 52,
+    "electrical": 421,
+    "avionics": 210,
+    "hydraulics": 104,
+    "furnishings": 180,
+    "air_and_ice": 86,
+    "body": 1235,
+    "cargo_body": 363,
+    "gear": 979,
+    "nacelles": 144,
+    "floats": 193,
+    "mooring": 16,
+    "booms": 396,
+    "salt_protection": 55,
+    "legs_kneeling_ramps": 72,
+    "small_parts_left_out": 434,
+    "transport_rules_allowance": 302,
+    "growth": 427
+   }
+  },
+  {
+   "name": "Smoother skin",
+   "inputs": {
+    "run_kg": 15000,
+    "prop_q": 0.8,
+    "skin_m2": 0.21704399364898586,
+    "kg": 36.17399894149764,
+    "aspect": 13.5,
+    "wing_loading": 180,
+    "kw": 1285.6594482421874
+   },
+   "run_kg": 15000,
+   "water_kg": 13800,
+   "land_kg": 14250,
+   "span_m": 33.5,
+   "area_m2": 83.3,
+   "length_m": 22.0,
+   "hull_m": [
+    15.6,
+    2.44,
+    3.68
+   ],
+   "kw": 1286,
+   "prop_m": 3.45,
+   "empty_kg": 9838,
+   "empty_share": 0.656,
+   "drag_m2": 3.35,
+   "trips": {
+    "strict": {
+     "cargo_kg": 137,
+     "cruise_kt": 130,
+     "start_kg": 15000,
+     "arrive_kg": 12770,
+     "leave_island_kg": 12633,
+     "fuel_kg": 4825,
+     "zero_fuel_kg": 10175
+    },
+    "expected": {
+     "cargo_kg": 645,
+     "cruise_kt": 130,
+     "start_kg": 15000,
+     "arrive_kg": 13011,
+     "leave_island_kg": 12366,
+     "fuel_kg": 4317,
+     "zero_fuel_kg": 10683
+    },
+    "adverse": {
+     "cargo_kg": -6,
+     "cruise_kt": 130,
+     "start_kg": 15000,
+     "arrive_kg": 12770,
+     "leave_island_kg": 12776,
+     "fuel_kg": 4968,
+     "zero_fuel_kg": 10032
+    }
+   },
+   "checks": {
+    "25.121a wheels down, %": [
+     1.58,
+     0,
+     true
+    ],
+    "25.121b after takeoff, %": [
+     2.42,
+     2.4,
+     true
+    ],
+    "25.121c wheels and flaps up, %": [
+     2.51,
+     1.2,
+     true
+    ],
+    "25.121d go-around on approach, %": [
+     2.19,
+     2.1,
+     true
+    ],
+    "25.1001 go-around soon after takeoff, %": [
+     1.67,
+     2.1,
+     false
+    ],
+    "25.149 rudder strength, ratio": [
+     2.5,
+     1,
+     true
+    ],
+    "water takeoff, hot day, spare thrust %": [
+     -99.0,
+     25,
+     false
+    ],
+    "25.755 floats with any two spaces flooded, share of pairs": [
+     1.0,
+     1,
+     true
+    ],
+    "25.755 worst lean nose or tail, deg": [
+     -16.61,
+     -99,
+     true
+    ],
+    "spare buoyancy, %": [
+     554.93,
+     80,
+     true
+    ],
+    "25.925 propeller to hull, m": [
+     1.21,
+     0.15,
+     true
+    ],
+    "25.925 propeller above still water, m": [
+     1.59,
+     0.457,
+     true
+    ],
+    "fuel fits in the wing, kg": [
+     3732.84,
+     0,
+     true
+    ],
+    "lands within limit": [
+     1239.0,
+     -1,
+     true
+    ],
+    "leaves island water within limit, kg": [
+     1434.0,
+     0,
+     true
+    ]
+   },
+   "fails": [
+    "25.1001 go-around soon after takeoff, %",
+    "water takeoff, hot day, spare thrust %"
+   ],
+   "groups_kg": {
+    "wing": 1802,
+    "tail": 375,
+    "engines": 526,
+    "propellers": 424,
+    "propulsion_systems": 188,
+    "fuel_system": 64,
+    "controls": 177,
+    "instruments": 52,
+    "electrical": 421,
+    "avionics": 210,
+    "hydraulics": 104,
+    "furnishings": 180,
+    "air_and_ice": 86,
+    "body": 1602,
+    "cargo_body": 405,
+    "gear": 979,
+    "nacelles": 160,
+    "floats": 219,
+    "mooring": 16,
+    "booms": 449,
+    "salt_protection": 55,
+    "legs_kneeling_ramps": 72,
+    "small_parts_left_out": 434,
+    "transport_rules_allowance": 335,
+    "growth": 467
+   }
+  },
+  {
+   "name": "Cruise at 6,000 m with oxygen",
+   "inputs": {
+    "run_kg": 15000,
+    "prop_q": 0.8,
+    "air": 0.66,
+    "kg": 15,
+    "aspect": 13.5,
+    "wing_loading": 180,
+    "kw": 1306.7953857421876
+   },
+   "run_kg": 15000,
+   "water_kg": 13800,
+   "land_kg": 14250,
+   "span_m": 33.5,
+   "area_m2": 83.3,
+   "length_m": 22.0,
+   "hull_m": [
+    15.6,
+    2.44,
+    3.68
+   ],
+   "kw": 1307,
+   "prop_m": 3.48,
+   "empty_kg": 9840,
+   "empty_share": 0.656,
+   "drag_m2": 3.56,
+   "trips": {
+    "strict": {
+     "cargo_kg": 759,
+     "cruise_kt": 140,
+     "start_kg": 15000,
+     "arrive_kg": 13020,
+     "leave_island_kg": 12261,
+     "fuel_kg": 4201,
+     "zero_fuel_kg": 10799
+    },
+    "expected": {
+     "cargo_kg": 1176,
+     "cruise_kt": 140,
+     "start_kg": 15000,
+     "arrive_kg": 13217,
+     "leave_island_kg": 12040,
+     "fuel_kg": 3783,
+     "zero_fuel_kg": 11217
+    },
+    "adverse": {
+     "cargo_kg": 649,
+     "cruise_kt": 140,
+     "start_kg": 15000,
+     "arrive_kg": 13020,
+     "leave_island_kg": 12371,
+     "fuel_kg": 4310,
+     "zero_fuel_kg": 10690
+    }
+   },
+   "checks": {
+    "25.121a wheels down, %": [
+     1.59,
+     0,
+     true
+    ],
+    "25.121b after takeoff, %": [
+     2.42,
+     2.4,
+     true
+    ],
+    "25.121c wheels and flaps up, %": [
+     2.42,
+     1.2,
+     true
+    ],
+    "25.121d go-around on approach, %": [
+     2.16,
+     2.1,
+     true
+    ],
+    "25.1001 go-around soon after takeoff, %": [
+     1.63,
+     2.1,
+     false
+    ],
+    "25.149 rudder strength, ratio": [
+     2.46,
+     1,
+     true
+    ],
+    "water takeoff, hot day, spare thrust %": [
+     -99.0,
+     25,
+     false
+    ],
+    "25.755 floats with any two spaces flooded, share of pairs": [
+     1.0,
+     1,
+     true
+    ],
+    "25.755 worst lean nose or tail, deg": [
+     -16.61,
+     -99,
+     true
+    ],
+    "spare buoyancy, %": [
+     554.93,
+     80,
+     true
+    ],
+    "25.925 propeller to hull, m": [
+     1.2,
+     0.15,
+     true
+    ],
+    "25.925 propeller above still water, m": [
+     1.57,
+     0.457,
+     true
+    ],
+    "fuel fits in the wing, kg": [
+     4266.84,
+     0,
+     true
+    ],
+    "lands within limit": [
+     1033.0,
+     -1,
+     true
+    ],
+    "leaves island water within limit, kg": [
+     1760.0,
+     0,
+     true
+    ]
+   },
+   "fails": [
+    "25.1001 go-around soon after takeoff, %",
+    "water takeoff, hot day, spare thrust %"
+   ],
+   "groups_kg": {
+    "wing": 1802,
+    "tail": 375,
+    "engines": 534,
+    "propellers": 432,
+    "propulsion_systems": 191,
+    "fuel_system": 64,
+    "controls": 177,
+    "instruments": 52,
+    "electrical": 421,
+    "avionics": 210,
+    "hydraulics": 104,
+    "furnishings": 180,
+    "air_and_ice": 86,
+    "body": 1602,
+    "cargo_body": 405,
+    "gear": 979,
+    "nacelles": 163,
+    "floats": 219,
+    "mooring": 16,
+    "booms": 449,
+    "salt_protection": 55,
+    "legs_kneeling_ramps": 72,
+    "small_parts_left_out": 434,
+    "transport_rules_allowance": 335,
+    "growth": 468
+   }
+  },
+  {
+   "name": "One engine rests in cruise",
+   "inputs": {
+    "run_kg": 15000,
+    "prop_q": 0.8,
+    "rest": 1,
+    "aspect": 13.5,
+    "wing_loading": 180,
+    "kw": 1306.7953857421876
+   },
+   "run_kg": 15000,
+   "water_kg": 13800,
+   "land_kg": 14250,
+   "span_m": 33.5,
+   "area_m2": 83.3,
+   "length_m": 22.0,
+   "hull_m": [
+    15.6,
+    2.44,
+    3.68
+   ],
+   "kw": 1307,
+   "prop_m": 3.48,
+   "empty_kg": 9825,
+   "empty_share": 0.655,
+   "drag_m2": 3.56,
+   "trips": {
+    "strict": {
+     "cargo_kg": 994,
+     "cruise_kt": 120,
+     "start_kg": 15000,
+     "arrive_kg": 13101,
+     "leave_island_kg": 12107,
+     "fuel_kg": 3981,
+     "zero_fuel_kg": 11019
+    },
+    "expected": {
+     "cargo_kg": 1423,
+     "cruise_kt": 120,
+     "start_kg": 15000,
+     "arrive_kg": 13312,
+     "leave_island_kg": 11889,
+     "fuel_kg": 3552,
+     "zero_fuel_kg": 11448
+    },
+    "adverse": {
+     "cargo_kg": 867,
+     "cruise_kt": 120,
+     "start_kg": 15000,
+     "arrive_kg": 13101,
+     "leave_island_kg": 12234,
+     "fuel_kg": 4107,
+     "zero_fuel_kg": 10893
+    }
+   },
+   "checks": {
+    "25.121a wheels down, %": [
+     1.59,
+     0,
+     true
+    ],
+    "25.121b after takeoff, %": [
+     2.42,
+     2.4,
+     true
+    ],
+    "25.121c wheels and flaps up, %": [
+     2.42,
+     1.2,
+     true
+    ],
+    "25.121d go-around on approach, %": [
+     2.16,
+     2.1,
+     true
+    ],
+    "25.1001 go-around soon after takeoff, %": [
+     1.63,
+     2.1,
+     false
+    ],
+    "25.149 rudder strength, ratio": [
+     2.46,
+     1,
+     true
+    ],
+    "water takeoff, hot day, spare thrust %": [
+     -99.0,
+     25,
+     false
+    ],
+    "25.755 floats with any two spaces flooded, share of pairs": [
+     1.0,
+     1,
+     true
+    ],
+    "25.755 worst lean nose or tail, deg": [
+     -16.61,
+     -99,
+     true
+    ],
+    "spare buoyancy, %": [
+     554.93,
+     80,
+     true
+    ],
+    "25.925 propeller to hull, m": [
+     1.2,
+     0.15,
+     true
+    ],
+    "25.925 propeller above still water, m": [
+     1.57,
+     0.457,
+     true
+    ],
+    "fuel fits in the wing, kg": [
+     4497.84,
+     0,
+     true
+    ],
+    "lands within limit": [
+     938.0,
+     -1,
+     true
+    ],
+    "leaves island water within limit, kg": [
+     1911.0,
+     0,
+     true
+    ]
+   },
+   "fails": [
+    "25.1001 go-around soon after takeoff, %",
+    "water takeoff, hot day, spare thrust %"
+   ],
+   "groups_kg": {
+    "wing": 1802,
+    "tail": 375,
+    "engines": 534,
+    "propellers": 432,
+    "propulsion_systems": 191,
+    "fuel_system": 64,
+    "controls": 177,
+    "instruments": 52,
+    "electrical": 421,
+    "avionics": 210,
+    "hydraulics": 104,
+    "furnishings": 180,
+    "air_and_ice": 86,
+    "body": 1602,
+    "cargo_body": 405,
+    "gear": 979,
+    "nacelles": 163,
+    "floats": 219,
+    "mooring": 16,
+    "booms": 449,
+    "salt_protection": 55,
+    "legs_kneeling_ramps": 72,
+    "small_parts_left_out": 434,
+    "transport_rules_allowance": 335,
+    "growth": 468
+   }
+  },
+  {
+   "name": "Water limit 80% of runway limit",
+   "inputs": {
+    "run_kg": 15000,
+    "prop_q": 0.8,
+    "water": 0.8,
+    "aspect": 13.5,
+    "wing_loading": 180,
+    "kw": 1292.154345703125
+   },
+   "run_kg": 15000,
+   "water_kg": 12000,
+   "land_kg": 14250,
+   "span_m": 33.5,
+   "area_m2": 83.3,
+   "length_m": 21.2,
+   "hull_m": [
+    14.9,
+    2.32,
+    3.52
+   ],
+   "kw": 1292,
+   "prop_m": 3.46,
+   "empty_kg": 9619,
+   "empty_share": 0.641,
+   "drag_m2": 3.41,
+   "trips": {
+    "strict": {
+     "cargo_kg": 326,
+     "cruise_kt": 130,
+     "start_kg": 15000,
+     "arrive_kg": 12751,
+     "leave_island_kg": 12425,
+     "fuel_kg": 4855,
+     "zero_fuel_kg": 10145
+    },
+    "expected": {
+     "cargo_kg": 838,
+     "cruise_kt": 125,
+     "start_kg": 15000,
+     "arrive_kg": 12986,
+     "leave_island_kg": 12149,
+     "fuel_kg": 4343,
+     "zero_fuel_kg": 10657
+    },
+    "adverse": {
+     "cargo_kg": 182,
+     "cruise_kt": 130,
+     "start_kg": 15000,
+     "arrive_kg": 12751,
+     "leave_island_kg": 12569,
+     "fuel_kg": 4999,
+     "zero_fuel_kg": 10001
+    }
+   },
+   "checks": {
+    "25.121a wheels down, %": [
+     1.67,
+     0,
+     true
+    ],
+    "25.121b after takeoff, %": [
+     2.42,
+     2.4,
+     true
+    ],
+    "25.121c wheels and flaps up, %": [
+     2.48,
+     1.2,
+     true
+    ],
+    "25.121d go-around on approach, %": [
+     2.18,
+     2.1,
+     true
+    ],
+    "25.1001 go-around soon after takeoff, %": [
+     1.65,
+     2.1,
+     false
+    ],
+    "25.149 rudder strength, ratio": [
+     2.61,
+     1,
+     true
+    ],
+    "water takeoff, hot day, spare thrust %": [
+     71.0,
+     25,
+     true
+    ],
+    "25.755 floats with any two spaces flooded, share of pairs": [
+     1.0,
+     1,
+     true
+    ],
+    "25.755 worst lean nose or tail, deg": [
+     -16.61,
+     -99,
+     true
+    ],
+    "spare buoyancy, %": [
+     554.93,
+     80,
+     true
+    ],
+    "25.925 propeller to hull, m": [
+     1.07,
+     0.15,
+     true
+    ],
+    "25.925 propeller above still water, m": [
+     1.43,
+     0.457,
+     true
+    ],
+    "fuel fits in the wing, kg": [
+     3706.84,
+     0,
+     true
+    ],
+    "lands within limit": [
+     1264.0,
+     -1,
+     true
+    ],
+    "leaves island water within limit, kg": [
+     -149.0,
+     0,
+     false
+    ]
+   },
+   "fails": [
+    "25.1001 go-around soon after takeoff, %",
+    "leaves island water within limit, kg"
+   ],
+   "groups_kg": {
+    "wing": 1802,
+    "tail": 393,
+    "engines": 528,
+    "propellers": 427,
+    "propulsion_systems": 189,
+    "fuel_system": 64,
+    "controls": 177,
+    "instruments": 52,
+    "electrical": 421,
+    "avionics": 210,
+    "hydraulics": 104,
+    "furnishings": 180,
+    "air_and_ice": 86,
+    "body": 1474,
+    "cargo_body": 383,
+    "gear": 979,
+    "nacelles": 161,
+    "floats": 219,
+    "mooring": 16,
+    "booms": 409,
+    "salt_protection": 50,
+    "legs_kneeling_ramps": 72,
+    "small_parts_left_out": 434,
+    "transport_rules_allowance": 331,
+    "growth": 458
+   }
+  },
+  {
+   "name": "One body, side door (looks unlike a Sea Duck)",
+   "inputs": {
+    "run_kg": 15000,
+    "prop_q": 0.8,
+    "kg": -665.6015805235567,
+    "aspect": 13.5,
+    "wing_loading": 180,
+    "kw": 1306.7953857421876
+   },
+   "run_kg": 15000,
+   "water_kg": 13800,
+   "land_kg": 14250,
+   "span_m": 33.5,
+   "area_m2": 83.3,
+   "length_m": 22.0,
+   "hull_m": [
+    15.6,
+    2.44,
+    3.68
+   ],
+   "kw": 1307,
+   "prop_m": 3.48,
+   "empty_kg": 9160,
+   "empty_share": 0.611,
+   "drag_m2": 3.56,
+   "trips": {
+    "strict": {
+     "cargo_kg": 713,
+     "cruise_kt": 130,
+     "start_kg": 15000,
+     "arrive_kg": 12707,
+     "leave_island_kg": 11994,
+     "fuel_kg": 4927,
+     "zero_fuel_kg": 10073
+    },
+    "expected": {
+     "cargo_kg": 1240,
+     "cruise_kt": 125,
+     "start_kg": 15000,
+     "arrive_kg": 12949,
+     "leave_island_kg": 11709,
+     "fuel_kg": 4400,
+     "zero_fuel_kg": 10600
+    },
+    "adverse": {
+     "cargo_kg": 568,
+     "cruise_kt": 130,
+     "start_kg": 15000,
+     "arrive_kg": 12707,
+     "leave_island_kg": 12140,
+     "fuel_kg": 5073,
+     "zero_fuel_kg": 9927
+    }
+   },
+   "checks": {
+    "25.121a wheels down, %": [
+     1.59,
+     0,
+     true
+    ],
+    "25.121b after takeoff, %": [
+     2.42,
+     2.4,
+     true
+    ],
+    "25.121c wheels and flaps up, %": [
+     2.42,
+     1.2,
+     true
+    ],
+    "25.121d go-around on approach, %": [
+     2.16,
+     2.1,
+     true
+    ],
+    "25.1001 go-around soon after takeoff, %": [
+     1.63,
+     2.1,
+     false
+    ],
+    "25.149 rudder strength, ratio": [
+     2.46,
+     1,
+     true
+    ],
+    "water takeoff, hot day, spare thrust %": [
+     -99.0,
+     25,
+     false
+    ],
+    "25.755 floats with any two spaces flooded, share of pairs": [
+     1.0,
+     1,
+     true
+    ],
+    "25.755 worst lean nose or tail, deg": [
+     -16.61,
+     -99,
+     true
+    ],
+    "spare buoyancy, %": [
+     554.93,
+     80,
+     true
+    ],
+    "25.925 propeller to hull, m": [
+     1.2,
+     0.15,
+     true
+    ],
+    "25.925 propeller above still water, m": [
+     1.57,
+     0.457,
+     true
+    ],
+    "fuel fits in the wing, kg": [
+     3649.84,
+     0,
+     true
+    ],
+    "lands within limit": [
+     1301.0,
+     -1,
+     true
+    ],
+    "leaves island water within limit, kg": [
+     2091.0,
+     0,
+     true
+    ]
+   },
+   "fails": [
+    "25.1001 go-around soon after takeoff, %",
+    "water takeoff, hot day, spare thrust %"
+   ],
+   "groups_kg": {
+    "wing": 1802,
+    "tail": 375,
+    "engines": 534,
+    "propellers": 432,
+    "propulsion_systems": 191,
+    "fuel_system": 64,
+    "controls": 177,
+    "instruments": 52,
+    "electrical": 421,
+    "avionics": 210,
+    "hydraulics": 104,
+    "furnishings": 180,
+    "air_and_ice": 86,
+    "body": 1602,
+    "cargo_body": 405,
+    "gear": 979,
+    "nacelles": 163,
+    "floats": 219,
+    "mooring": 16,
+    "booms": 449,
+    "salt_protection": 55,
+    "legs_kneeling_ramps": 72,
+    "small_parts_left_out": 434,
+    "transport_rules_allowance": 335,
+    "growth": 468
+   }
+  },
+  {
+   "name": "No allowance for transport rules",
+   "inputs": {
+    "run_kg": 15000,
+    "prop_q": 0.8,
+    "part25": false,
+    "aspect": 13.5,
+    "wing_loading": 180,
+    "kw": 1306.7953857421876
+   },
+   "run_kg": 15000,
+   "water_kg": 13800,
+   "land_kg": 14250,
+   "span_m": 33.5,
+   "area_m2": 83.3,
+   "length_m": 22.0,
+   "hull_m": [
+    15.6,
+    2.44,
+    3.68
+   ],
+   "kw": 1307,
+   "prop_m": 3.48,
+   "empty_kg": 9474,
+   "empty_share": 0.632,
+   "drag_m2": 3.56,
+   "trips": {
+    "strict": {
+     "cargo_kg": 378,
+     "cruise_kt": 130,
+     "start_kg": 15000,
+     "arrive_kg": 12707,
+     "leave_island_kg": 12330,
+     "fuel_kg": 4948,
+     "zero_fuel_kg": 10052
+    },
+    "expected": {
+     "cargo_kg": 905,
+     "cruise_kt": 125,
+     "start_kg": 15000,
+     "arrive_kg": 12949,
+     "leave_island_kg": 12044,
+     "fuel_kg": 4420,
+     "zero_fuel_kg": 10580
+    },
+    "adverse": {
+     "cargo_kg": 231,
+     "cruise_kt": 130,
+     "start_kg": 15000,
+     "arrive_kg": 12707,
+     "leave_island_kg": 12476,
+     "fuel_kg": 5095,
+     "zero_fuel_kg": 9905
+    }
+   },
+   "checks": {
+    "25.121a wheels down, %": [
+     1.59,
+     0,
+     true
+    ],
+    "25.121b after takeoff, %": [
+     2.42,
+     2.4,
+     true
+    ],
+    "25.121c wheels and flaps up, %": [
+     2.42,
+     1.2,
+     true
+    ],
+    "25.121d go-around on approach, %": [
+     2.16,
+     2.1,
+     true
+    ],
+    "25.1001 go-around soon after takeoff, %": [
+     1.63,
+     2.1,
+     false
+    ],
+    "25.149 rudder strength, ratio": [
+     2.46,
+     1,
+     true
+    ],
+    "water takeoff, hot day, spare thrust %": [
+     -99.0,
+     25,
+     false
+    ],
+    "25.755 floats with any two spaces flooded, share of pairs": [
+     1.0,
+     1,
+     true
+    ],
+    "25.755 worst lean nose or tail, deg": [
+     -16.61,
+     -99,
+     true
+    ],
+    "spare buoyancy, %": [
+     554.93,
+     80,
+     true
+    ],
+    "25.925 propeller to hull, m": [
+     1.2,
+     0.15,
+     true
+    ],
+    "25.925 propeller above still water, m": [
+     1.57,
+     0.457,
+     true
+    ],
+    "fuel fits in the wing, kg": [
+     3629.84,
+     0,
+     true
+    ],
+    "lands within limit": [
+     1301.0,
+     -1,
+     true
+    ],
+    "leaves island water within limit, kg": [
+     1756.0,
+     0,
+     true
+    ]
+   },
+   "fails": [
+    "25.1001 go-around soon after takeoff, %",
+    "water takeoff, hot day, spare thrust %"
+   ],
+   "groups_kg": {
+    "wing": 1802,
+    "tail": 375,
+    "engines": 534,
+    "propellers": 432,
+    "propulsion_systems": 191,
+    "fuel_system": 64,
+    "controls": 177,
+    "instruments": 52,
+    "electrical": 421,
+    "avionics": 210,
+    "hydraulics": 104,
+    "furnishings": 180,
+    "air_and_ice": 86,
+    "body": 1602,
+    "cargo_body": 405,
+    "gear": 979,
+    "nacelles": 163,
+    "floats": 219,
+    "mooring": 16,
+    "booms": 449,
+    "salt_protection": 55,
+    "legs_kneeling_ramps": 72,
+    "small_parts_left_out": 434,
+    "growth": 451
+   }
+  },
+  {
+   "name": "Hull as wide as the show's",
+   "inputs": {
+    "run_kg": 15000,
+    "prop_q": 0.8,
+    "aspect": 10.25,
+    "wing_loading": 180,
+    "width_m": 4.909989816690051,
+    "kw": 1568.242529296875
+   },
+   "run_kg": 15000,
+   "water_kg": 13800,
+   "land_kg": 14250,
+   "span_m": 29.2,
+   "area_m2": 83.3,
+   "length_m": 21.9,
+   "hull_m": [
+    15.6,
+    4.91,
+    3.68
+   ],
+   "kw": 1568,
+   "prop_m": 3.81,
+   "empty_kg": 11517,
+   "empty_share": 0.768,
+   "drag_m2": 4.45,
+   "trips": {
+    "strict": {
+     "cargo_kg": -2980,
+     "cruise_kt": 130,
+     "start_kg": 15000,
+     "arrive_kg": 12214,
+     "leave_island_kg": 15193,
+     "fuel_kg": 6263,
+     "zero_fuel_kg": 8737
+    },
+    "expected": {
+     "cargo_kg": -2312,
+     "cruise_kt": 130,
+     "start_kg": 15000,
+     "arrive_kg": 12517,
+     "leave_island_kg": 14828,
+     "fuel_kg": 5595,
+     "zero_fuel_kg": 9405
+    },
+    "adverse": {
+     "cargo_kg": -3174,
+     "cruise_kt": 135,
+     "start_kg": 15000,
+     "arrive_kg": 12217,
+     "leave_island_kg": 15391,
+     "fuel_kg": 6457,
+     "zero_fuel_kg": 8543
+    }
+   },
+   "checks": {
+    "25.121a wheels down, %": [
+     1.59,
+     0,
+     true
+    ],
+    "25.121b after takeoff, %": [
+     2.43,
+     2.4,
+     true
+    ],
+    "25.121c wheels and flaps up, %": [
+     2.31,
+     1.2,
+     true
+    ],
+    "25.121d go-around on approach, %": [
+     2.29,
+     2.1,
+     true
+    ],
+    "25.1001 go-around soon after takeoff, %": [
+     1.65,
+     2.1,
+     false
+    ],
+    "25.149 rudder strength, ratio": [
+     1.79,
+     1,
+     true
+    ],
+    "water takeoff, hot day, spare thrust %": [
+     -99.0,
+     25,
+     false
+    ],
+    "25.755 floats with any two spaces flooded, share of pairs": [
+     1.0,
+     1,
+     true
+    ],
+    "25.755 worst lean nose or tail, deg": [
+     -9.69,
+     -99,
+     true
+    ],
+    "spare buoyancy, %": [
+     1220.19,
+     80,
+     true
+    ],
+    "25.925 propeller to hull, m": [
+     -0.21,
+     0.15,
+     false
+    ],
+    "25.925 propeller above still water, m": [
+     1.67,
+     0.457,
+     true
+    ],
+    "fuel fits in the wing, kg": [
+     3643.31,
+     0,
+     true
+    ],
+    "lands within limit": [
+     1733.0,
+     -1,
+     true
+    ],
+    "leaves island water within limit, kg": [
+     -1028.0,
+     0,
+     false
+    ]
+   },
+   "fails": [
+    "25.1001 go-around soon after takeoff, %",
+    "water takeoff, hot day, spare thrust %",
+    "25.925 propeller to hull, m",
+    "leaves island water within limit, kg"
+   ],
+   "groups_kg": {
+    "wing": 1527,
+    "tail": 331,
+    "engines": 641,
+    "propellers": 535,
+    "propulsion_systems": 229,
+    "fuel_system": 64,
+    "controls": 177,
+    "instruments": 52,
+    "electrical": 421,
+    "avionics": 210,
+    "hydraulics": 104,
+    "furnishings": 180,
+    "air_and_ice": 86,
+    "body": 2774,
+    "cargo_body": 852,
+    "gear": 979,
+    "nacelles": 195,
+    "floats": 219,
+    "mooring": 16,
+    "booms": 449,
+    "salt_protection": 55,
+    "legs_kneeling_ramps": 72,
+    "small_parts_left_out": 434,
+    "transport_rules_allowance": 364,
+    "growth": 548
+   }
+  },
+  {
+   "name": "Hull 25% wider",
+   "inputs": {
+    "run_kg": 15000,
+    "prop_q": 0.8,
+    "width": 1.25,
+    "aspect": 13.5,
+    "wing_loading": 180,
+    "kw": 1329.0321533203125
+   },
+   "run_kg": 15000,
+   "water_kg": 13800,
+   "land_kg": 14250,
+   "span_m": 33.5,
+   "area_m2": 83.3,
+   "length_m": 22.0,
+   "hull_m": [
+    15.6,
+    3.04,
+    3.68
+   ],
+   "kw": 1329,
+   "prop_m": 3.5,
+   "empty_kg": 10260,
+   "empty_share": 0.684,
+   "drag_m2": 3.79,
+   "trips": {
+    "strict": {
+     "cargo_kg": -621,
+     "cruise_kt": 130,
+     "start_kg": 15000,
+     "arrive_kg": 12641,
+     "leave_island_kg": 13262,
+     "fuel_kg": 5161,
+     "zero_fuel_kg": 9839
+    },
+    "expected": {
+     "cargo_kg": -67,
+     "cruise_kt": 125,
+     "start_kg": 15000,
+     "arrive_kg": 12894,
+     "leave_island_kg": 12960,
+     "fuel_kg": 4607,
+     "zero_fuel_kg": 10393
+    },
+    "adverse": {
+     "cargo_kg": -776,
+     "cruise_kt": 130,
+     "start_kg": 15000,
+     "arrive_kg": 12641,
+     "leave_island_kg": 13417,
+     "fuel_kg": 5316,
+     "zero_fuel_kg": 9684
+    }
+   },
+   "checks": {
+    "25.121a wheels down, %": [
+     1.61,
+     0,
+     true
+    ],
+    "25.121b after takeoff, %": [
+     2.42,
+     2.4,
+     true
+    ],
+    "25.121c wheels and flaps up, %": [
+     2.33,
+     1.2,
+     true
+    ],
+    "25.121d go-around on approach, %": [
+     2.13,
+     2.1,
+     true
+    ],
+    "25.1001 go-around soon after takeoff, %": [
+     1.59,
+     2.1,
+     false
+    ],
+    "25.149 rudder strength, ratio": [
+     2.42,
+     1,
+     true
+    ],
+    "water takeoff, hot day, spare thrust %": [
+     36.68,
+     25,
+     true
+    ],
+    "25.755 floats with any two spaces flooded, share of pairs": [
+     1.0,
+     1,
+     true
+    ],
+    "25.755 worst lean nose or tail, deg": [
+     -13.74,
+     -99,
+     true
+    ],
+    "spare buoyancy, %": [
+     718.66,
+     80,
+     true
+    ],
+    "25.925 propeller to hull, m": [
+     0.88,
+     0.15,
+     true
+    ],
+    "25.925 propeller above still water, m": [
+     1.66,
+     0.457,
+     true
+    ],
+    "fuel fits in the wing, kg": [
+     3442.84,
+     0,
+     true
+    ],
+    "lands within limit": [
+     1356.0,
+     -1,
+     true
+    ],
+    "leaves island water within limit, kg": [
+     840.0,
+     0,
+     true
+    ]
+   },
+   "fails": [
+    "25.1001 go-around soon after takeoff, %"
+   ],
+   "groups_kg": {
+    "wing": 1802,
+    "tail": 375,
+    "engines": 544,
+    "propellers": 441,
+    "propulsion_systems": 194,
+    "fuel_system": 64,
+    "controls": 177,
+    "instruments": 52,
+    "electrical": 421,
+    "avionics": 210,
+    "hydraulics": 104,
+    "furnishings": 180,
+    "air_and_ice": 86,
+    "body": 1892,
+    "cargo_body": 493,
+    "gear": 979,
+    "nacelles": 166,
+    "floats": 219,
+    "mooring": 16,
+    "booms": 449,
+    "salt_protection": 55,
+    "legs_kneeling_ramps": 72,
+    "small_parts_left_out": 434,
+    "transport_rules_allowance": 346,
+    "growth": 489
+   }
+  },
+  {
+   "name": "Today",
+   "inputs": {
+    "run_kg": 17000,
+    "prop_q": 0.8,
+    "aspect": 13.5,
+    "wing_loading": 180,
+    "kw": 1471.8024755859376
+   },
+   "run_kg": 17000,
+   "water_kg": 15640,
+   "land_kg": 16150,
+   "span_m": 35.7,
+   "area_m2": 94.4,
+   "length_m": 23.0,
+   "hull_m": [
+    16.3,
+    2.54,
+    3.84
+   ],
+   "kw": 1472,
+   "prop_m": 3.69,
+   "empty_kg": 11004,
+   "empty_share": 0.647,
+   "drag_m2": 3.94,
+   "trips": {
+    "strict": {
+     "cargo_kg": 236,
+     "cruise_kt": 130,
+     "start_kg": 17000,
+     "arrive_kg": 14429,
+     "leave_island_kg": 14193,
+     "fuel_kg": 5560,
+     "zero_fuel_kg": 11440
+    },
+    "expected": {
+     "cargo_kg": 825,
+     "cruise_kt": 125,
+     "start_kg": 17000,
+     "arrive_kg": 14699,
+     "leave_island_kg": 13874,
+     "fuel_kg": 4971,
+     "zero_fuel_kg": 12029
+    },
+    "adverse": {
+     "cargo_kg": 71,
+     "cruise_kt": 130,
+     "start_kg": 17000,
+     "arrive_kg": 14429,
+     "leave_island_kg": 14358,
+     "fuel_kg": 5725,
+     "zero_fuel_kg": 11275
+    }
+   },
+   "checks": {
+    "25.121a wheels down, %": [
+     1.63,
+     0,
+     true
+    ],
+    "25.121b after takeoff, %": [
+     2.42,
+     2.4,
+     true
+    ],
+    "25.121c wheels and flaps up, %": [
+     2.45,
+     1.2,
+     true
+    ],
+    "25.121d go-around on approach, %": [
+     2.17,
+     2.1,
+     true
+    ],
+    "25.1001 go-around soon after takeoff, %": [
+     1.64,
+     2.1,
+     false
+    ],
+    "25.149 rudder strength, ratio": [
+     2.53,
+     1,
+     true
+    ],
+    "water takeoff, hot day, spare thrust %": [
+     42.22,
+     25,
+     true
+    ],
+    "25.755 floats with any two spaces flooded, share of pairs": [
+     1.0,
+     1,
+     true
+    ],
+    "25.755 worst lean nose or tail, deg": [
+     -16.61,
+     -99,
+     true
+    ],
+    "spare buoyancy, %": [
+     554.93,
+     80,
+     true
+    ],
+    "25.925 propeller to hull, m": [
+     1.22,
+     0.15,
+     true
+    ],
+    "25.925 propeller above still water, m": [
+     1.61,
+     0.457,
+     true
+    ],
+    "fuel fits in the wing, kg": [
+     4741.34,
+     0,
+     true
+    ],
+    "lands within limit": [
+     1451.0,
+     -1,
+     true
+    ],
+    "leaves island water within limit, kg": [
+     1766.0,
+     0,
+     true
+    ]
+   },
+   "fails": [
+    "25.1001 go-around soon after takeoff, %"
+   ],
+   "groups_kg": {
+    "wing": 2087,
+    "tail": 445,
+    "engines": 602,
+    "propellers": 497,
+    "propulsion_systems": 215,
+    "fuel_system": 69,
+    "controls": 193,
+    "instruments": 57,
+    "electrical": 458,
+    "avionics": 229,
+    "hydraulics": 113,
+    "furnishings": 188,
+    "air_and_ice": 86,
+    "body": 1798,
+    "cargo_body": 447,
+    "gear": 1077,
+    "nacelles": 183,
+    "floats": 248,
+    "mooring": 17,
+    "booms": 488,
+    "salt_protection": 60,
+    "legs_kneeling_ramps": 79,
+    "small_parts_left_out": 472,
+    "transport_rules_allowance": 373,
+    "growth": 524
+   }
+  },
+  {
+   "name": "Propeller factor 0.74, not 0.80",
+   "inputs": {
+    "run_kg": 17000,
+    "prop_q": 0.74,
+    "aspect": 13.5,
+    "wing_loading": 180,
+    "kw": 1576.2688037109374
+   },
+   "run_kg": 17000,
+   "water_kg": 15640,
+   "land_kg": 16150,
+   "span_m": 35.7,
+   "area_m2": 94.4,
+   "length_m": 23.0,
+   "hull_m": [
+    16.3,
+    2.54,
+    3.84
+   ],
+   "kw": 1576,
+   "prop_m": 3.82,
+   "empty_kg": 11123,
+   "empty_share": 0.654,
+   "drag_m2": 3.94,
+   "trips": {
+    "strict": {
+     "cargo_kg": -58,
+     "cruise_kt": 130,
+     "start_kg": 17000,
+     "arrive_kg": 14358,
+     "leave_island_kg": 14416,
+     "fuel_kg": 5735,
+     "zero_fuel_kg": 11265
+    },
+    "expected": {
+     "cargo_kg": 548,
+     "cruise_kt": 130,
+     "start_kg": 17000,
+     "arrive_kg": 14644,
+     "leave_island_kg": 14097,
+     "fuel_kg": 5130,
+     "zero_fuel_kg": 11870
+    },
+    "adverse": {
+     "cargo_kg": -228,
+     "cruise_kt": 135,
+     "start_kg": 17000,
+     "arrive_kg": 14367,
+     "leave_island_kg": 14595,
+     "fuel_kg": 5905,
+     "zero_fuel_kg": 11095
+    }
+   },
+   "checks": {
+    "25.121a wheels down, %": [
+     1.63,
+     0,
+     true
+    ],
+    "25.121b after takeoff, %": [
+     2.42,
+     2.4,
+     true
+    ],
+    "25.121c wheels and flaps up, %": [
+     2.41,
+     1.2,
+     true
+    ],
+    "25.121d go-around on approach, %": [
+     2.16,
+     2.1,
+     true
+    ],
+    "25.1001 go-around soon after takeoff, %": [
+     1.62,
+     2.1,
+     false
+    ],
+    "25.149 rudder strength, ratio": [
+     2.52,
+     1,
+     true
+    ],
+    "water takeoff, hot day, spare thrust %": [
+     42.52,
+     25,
+     true
+    ],
+    "25.755 floats with any two spaces flooded, share of pairs": [
+     1.0,
+     1,
+     true
+    ],
+    "25.755 worst lean nose or tail, deg": [
+     -16.61,
+     -99,
+     true
+    ],
+    "spare buoyancy, %": [
+     554.93,
+     80,
+     true
+    ],
+    "25.925 propeller to hull, m": [
+     1.15,
+     0.15,
+     true
+    ],
+    "25.925 propeller above still water, m": [
+     1.54,
+     0.457,
+     true
+    ],
+    "fuel fits in the wing, kg": [
+     4582.34,
+     0,
+     true
+    ],
+    "lands within limit": [
+     1506.0,
+     -1,
+     true
+    ],
+    "leaves island water within limit, kg": [
+     1543.0,
+     0,
+     true
+    ]
+   },
+   "fails": [
+    "25.1001 go-around soon after takeoff, %"
+   ],
+   "groups_kg": {
+    "wing": 2087,
+    "tail": 445,
+    "engines": 645,
+    "propellers": 539,
+    "propulsion_systems": 231,
+    "fuel_system": 69,
+    "controls": 193,
+    "instruments": 57,
+    "electrical": 458,
+    "avionics": 229,
+    "hydraulics": 113,
+    "furnishings": 188,
+    "air_and_ice": 86,
+    "body": 1798,
+    "cargo_body": 447,
+    "gear": 1077,
+    "nacelles": 196,
+    "floats": 248,
+    "mooring": 17,
+    "booms": 488,
+    "salt_protection": 60,
+    "legs_kneeling_ramps": 79,
+    "small_parts_left_out": 472,
+    "transport_rules_allowance": 373,
+    "growth": 530
+   }
+  },
+  {
+   "name": "Propeller factor 0.85",
+   "inputs": {
+    "run_kg": 17000,
+    "prop_q": 0.85,
+    "aspect": 13.5,
+    "wing_loading": 180,
+    "kw": 1395.98953125
+   },
+   "run_kg": 17000,
+   "water_kg": 15640,
+   "land_kg": 16150,
+   "span_m": 35.7,
+   "area_m2": 94.4,
+   "length_m": 23.0,
+   "hull_m": [
+    16.3,
+    2.54,
+    3.84
+   ],
+   "kw": 1396,
+   "prop_m": 3.59,
+   "empty_kg": 10919,
+   "empty_share": 0.642,
+   "drag_m2": 3.95,
+   "trips": {
+    "strict": {
+     "cargo_kg": 448,
+     "cruise_kt": 130,
+     "start_kg": 17000,
+     "arrive_kg": 14480,
+     "leave_island_kg": 14032,
+     "fuel_kg": 5433,
+     "zero_fuel_kg": 11567
+    },
+    "expected": {
+     "cargo_kg": 1028,
+     "cruise_kt": 125,
+     "start_kg": 17000,
+     "arrive_kg": 14746,
+     "leave_island_kg": 13719,
+     "fuel_kg": 4853,
+     "zero_fuel_kg": 12147
+    },
+    "adverse": {
+     "cargo_kg": 287,
+     "cruise_kt": 130,
+     "start_kg": 17000,
+     "arrive_kg": 14480,
+     "leave_island_kg": 14193,
+     "fuel_kg": 5594,
+     "zero_fuel_kg": 11406
+    }
+   },
+   "checks": {
+    "25.121a wheels down, %": [
+     1.62,
+     0,
+     true
+    ],
+    "25.121b after takeoff, %": [
+     2.42,
+     2.4,
+     true
+    ],
+    "25.121c wheels and flaps up, %": [
+     2.48,
+     1.2,
+     true
+    ],
+    "25.121d go-around on approach, %": [
+     2.18,
+     2.1,
+     true
+    ],
+    "25.1001 go-around soon after takeoff, %": [
+     1.66,
+     2.1,
+     false
+    ],
+    "25.149 rudder strength, ratio": [
+     2.53,
+     1,
+     true
+    ],
+    "water takeoff, hot day, spare thrust %": [
+     41.99,
+     25,
+     true
+    ],
+    "25.755 floats with any two spaces flooded, share of pairs": [
+     1.0,
+     1,
+     true
+    ],
+    "25.755 worst lean nose or tail, deg": [
+     -16.61,
+     -99,
+     true
+    ],
+    "spare buoyancy, %": [
+     554.93,
+     80,
+     true
+    ],
+    "25.925 propeller to hull, m": [
+     1.26,
+     0.15,
+     true
+    ],
+    "25.925 propeller above still water, m": [
+     1.66,
+     0.457,
+     true
+    ],
+    "fuel fits in the wing, kg": [
+     4859.34,
+     0,
+     true
+    ],
+    "lands within limit": [
+     1404.0,
+     -1,
+     true
+    ],
+    "leaves island water within limit, kg": [
+     1921.0,
+     0,
+     true
+    ]
+   },
+   "fails": [
+    "25.1001 go-around soon after takeoff, %"
+   ],
+   "groups_kg": {
+    "wing": 2087,
+    "tail": 445,
+    "engines": 571,
+    "propellers": 467,
+    "propulsion_systems": 204,
+    "fuel_system": 69,
+    "controls": 193,
+    "instruments": 57,
+    "electrical": 458,
+    "avionics": 229,
+    "hydraulics": 113,
+    "furnishings": 188,
+    "air_and_ice": 86,
+    "body": 1798,
+    "cargo_body": 447,
+    "gear": 1077,
+    "nacelles": 174,
+    "floats": 248,
+    "mooring": 17,
+    "booms": 488,
+    "salt_protection": 60,
+    "legs_kneeling_ramps": 79,
+    "small_parts_left_out": 472,
+    "transport_rules_allowance": 373,
+    "growth": 520
+   }
+  },
+  {
+   "name": "Engine burns 10% less, 40 kg heavier each",
+   "inputs": {
+    "run_kg": 17000,
+    "prop_q": 0.8,
+    "sfc": 0.9,
+    "kg": 125.83021579591522,
+    "aspect": 13.5,
+    "wing_loading": 180,
+    "kw": 1471.8024755859376
+   },
+   "run_kg": 17000,
+   "water_kg": 15640,
+   "land_kg": 16150,
+   "span_m": 35.7,
+   "area_m2": 94.4,
+   "length_m": 23.0,
+   "hull_m": [
+    16.3,
+    2.54,
+    3.84
+   ],
+   "kw": 1472,
+   "prop_m": 3.69,
+   "empty_kg": 11130,
+   "empty_share": 0.655,
+   "drag_m2": 3.94,
+   "trips": {
+    "strict": {
+     "cargo_kg": 631,
+     "cruise_kt": 130,
+     "start_kg": 17000,
+     "arrive_kg": 14663,
+     "leave_island_kg": 14032,
+     "fuel_kg": 5039,
+     "zero_fuel_kg": 11961
+    },
+    "expected": {
+     "cargo_kg": 1161,
+     "cruise_kt": 125,
+     "start_kg": 17000,
+     "arrive_kg": 14907,
+     "leave_island_kg": 13746,
+     "fuel_kg": 4509,
+     "zero_fuel_kg": 12491
+    },
+    "adverse": {
+     "cargo_kg": 483,
+     "cruise_kt": 130,
+     "start_kg": 17000,
+     "arrive_kg": 14663,
+     "leave_island_kg": 14180,
+     "fuel_kg": 5187,
+     "zero_fuel_kg": 11813
+    }
+   },
+   "checks": {
+    "25.121a wheels down, %": [
+     1.63,
+     0,
+     true
+    ],
+    "25.121b after takeoff, %": [
+     2.42,
+     2.4,
+     true
+    ],
+    "25.121c wheels and flaps up, %": [
+     2.45,
+     1.2,
+     true
+    ],
+    "25.121d go-around on approach, %": [
+     2.17,
+     2.1,
+     true
+    ],
+    "25.1001 go-around soon after takeoff, %": [
+     1.64,
+     2.1,
+     false
+    ],
+    "25.149 rudder strength, ratio": [
+     2.53,
+     1,
+     true
+    ],
+    "water takeoff, hot day, spare thrust %": [
+     42.22,
+     25,
+     true
+    ],
+    "25.755 floats with any two spaces flooded, share of pairs": [
+     1.0,
+     1,
+     true
+    ],
+    "25.755 worst lean nose or tail, deg": [
+     -16.61,
+     -99,
+     true
+    ],
+    "spare buoyancy, %": [
+     554.93,
+     80,
+     true
+    ],
+    "25.925 propeller to hull, m": [
+     1.22,
+     0.15,
+     true
+    ],
+    "25.925 propeller above still water, m": [
+     1.61,
+     0.457,
+     true
+    ],
+    "fuel fits in the wing, kg": [
+     5203.34,
+     0,
+     true
+    ],
+    "lands within limit": [
+     1243.0,
+     -1,
+     true
+    ],
+    "leaves island water within limit, kg": [
+     1894.0,
+     0,
+     true
+    ]
+   },
+   "fails": [
+    "25.1001 go-around soon after takeoff, %"
+   ],
+   "groups_kg": {
+    "wing": 2087,
+    "tail": 445,
+    "engines": 602,
+    "propellers": 497,
+    "propulsion_systems": 215,
+    "fuel_system": 69,
+    "controls": 193,
+    "instruments": 57,
+    "electrical": 458,
+    "avionics": 229,
+    "hydraulics": 113,
+    "furnishings": 188,
+    "air_and_ice": 86,
+    "body": 1798,
+    "cargo_body": 447,
+    "gear": 1077,
+    "nacelles": 183,
+    "floats": 248,
+    "mooring": 17,
+    "booms": 488,
+    "salt_protection": 60,
+    "legs_kneeling_ramps": 79,
+    "small_parts_left_out": 472,
+    "transport_rules_allowance": 373,
+    "growth": 524
+   }
+  },
+  {
+   "name": "2032 materials",
+   "inputs": {
+    "run_kg": 17000,
+    "prop_q": 0.8,
+    "material": "IMPROVED",
+    "aspect": 13.5,
+    "wing_loading": 180,
+    "kw": 1471.8024755859376
+   },
+   "run_kg": 17000,
+   "water_kg": 15640,
+   "land_kg": 16150,
+   "span_m": 35.7,
+   "area_m2": 94.4,
+   "length_m": 23.0,
+   "hull_m": [
+    16.3,
+    2.54,
+    3.84
+   ],
+   "kw": 1472,
+   "prop_m": 3.69,
+   "empty_kg": 10036,
+   "empty_share": 0.59,
+   "drag_m2": 3.94,
+   "trips": {
+    "strict": {
+     "cargo_kg": 1270,
+     "cruise_kt": 130,
+     "start_kg": 17000,
+     "arrive_kg": 14429,
+     "leave_island_kg": 13159,
+     "fuel_kg": 5494,
+     "zero_fuel_kg": 11506
+    },
+    "expected": {
+     "cargo_kg": 1856,
+     "cruise_kt": 125,
+     "start_kg": 17000,
+     "arrive_kg": 14699,
+     "leave_island_kg": 12843,
+     "fuel_kg": 4908,
+     "zero_fuel_kg": 12092
+    },
+    "adverse": {
+     "cargo_kg": 1108,
+     "cruise_kt": 130,
+     "start_kg": 17000,
+     "arrive_kg": 14429,
+     "leave_island_kg": 13321,
+     "fuel_kg": 5656,
+     "zero_fuel_kg": 11344
+    }
+   },
+   "checks": {
+    "25.121a wheels down, %": [
+     1.63,
+     0,
+     true
+    ],
+    "25.121b after takeoff, %": [
+     2.42,
+     2.4,
+     true
+    ],
+    "25.121c wheels and flaps up, %": [
+     2.45,
+     1.2,
+     true
+    ],
+    "25.121d go-around on approach, %": [
+     2.17,
+     2.1,
+     true
+    ],
+    "25.1001 go-around soon after takeoff, %": [
+     1.64,
+     2.1,
+     false
+    ],
+    "25.149 rudder strength, ratio": [
+     2.53,
+     1,
+     true
+    ],
+    "water takeoff, hot day, spare thrust %": [
+     42.22,
+     25,
+     true
+    ],
+    "25.755 floats with any two spaces flooded, share of pairs": [
+     1.0,
+     1,
+     true
+    ],
+    "25.755 worst lean nose or tail, deg": [
+     -16.61,
+     -99,
+     true
+    ],
+    "spare buoyancy, %": [
+     554.93,
+     80,
+     true
+    ],
+    "25.925 propeller to hull, m": [
+     1.22,
+     0.15,
+     true
+    ],
+    "25.925 propeller above still water, m": [
+     1.61,
+     0.457,
+     true
+    ],
+    "fuel fits in the wing, kg": [
+     4804.34,
+     0,
+     true
+    ],
+    "lands within limit": [
+     1451.0,
+     -1,
+     true
+    ],
+    "leaves island water within limit, kg": [
+     2797.0,
+     0,
+     true
+    ]
+   },
+   "fails": [
+    "25.1001 go-around soon after takeoff, %"
+   ],
+   "groups_kg": {
+    "wing": 1824,
+    "tail": 389,
+    "engines": 602,
+    "propellers": 497,
+    "propulsion_systems": 215,
+    "fuel_system": 69,
+    "controls": 193,
+    "instruments": 57,
+    "electrical": 458,
+    "avionics": 229,
+    "hydraulics": 113,
+    "furnishings": 188,
+    "air_and_ice": 86,
+    "body": 1387,
+    "cargo_body": 401,
+    "gear": 1077,
+    "nacelles": 162,
+    "floats": 219,
+    "mooring": 17,
+    "booms": 431,
+    "salt_protection": 60,
+    "legs_kneeling_ramps": 79,
+    "small_parts_left_out": 472,
+    "transport_rules_allowance": 336,
+    "growth": 478
+   }
+  },
+  {
+   "name": "Smoother skin",
+   "inputs": {
+    "run_kg": 17000,
+    "prop_q": 0.8,
+    "skin_m2": 0.23593165461734103,
+    "kg": 39.32194243622351,
+    "aspect": 13.5,
+    "wing_loading": 180,
+    "kw": 1448.804912109375
+   },
+   "run_kg": 17000,
+   "water_kg": 15640,
+   "land_kg": 16150,
+   "span_m": 35.7,
+   "area_m2": 94.4,
+   "length_m": 23.0,
+   "hull_m": [
+    16.3,
+    2.54,
+    3.84
+   ],
+   "kw": 1449,
+   "prop_m": 3.66,
+   "empty_kg": 11018,
+   "empty_share": 0.648,
+   "drag_m2": 3.71,
+   "trips": {
+    "strict": {
+     "cargo_kg": 384,
+     "cruise_kt": 130,
+     "start_kg": 17000,
+     "arrive_kg": 14498,
+     "leave_island_kg": 14114,
+     "fuel_kg": 5399,
+     "zero_fuel_kg": 11601
+    },
+    "expected": {
+     "cargo_kg": 952,
+     "cruise_kt": 130,
+     "start_kg": 17000,
+     "arrive_kg": 14768,
+     "leave_island_kg": 13816,
+     "fuel_kg": 4830,
+     "zero_fuel_kg": 12170
+    },
+    "adverse": {
+     "cargo_kg": 226,
+     "cruise_kt": 135,
+     "start_kg": 17000,
+     "arrive_kg": 14507,
+     "leave_island_kg": 14282,
+     "fuel_kg": 5557,
+     "zero_fuel_kg": 11443
+    }
+   },
+   "checks": {
+    "25.121a wheels down, %": [
+     1.62,
+     0,
+     true
+    ],
+    "25.121b after takeoff, %": [
+     2.42,
+     2.4,
+     true
+    ],
+    "25.121c wheels and flaps up, %": [
+     2.54,
+     1.2,
+     true
+    ],
+    "25.121d go-around on approach, %": [
+     2.2,
+     2.1,
+     true
+    ],
+    "25.1001 go-around soon after takeoff, %": [
+     1.68,
+     2.1,
+     false
+    ],
+    "25.149 rudder strength, ratio": [
+     2.57,
+     1,
+     true
+    ],
+    "water takeoff, hot day, spare thrust %": [
+     40.83,
+     25,
+     true
+    ],
+    "25.755 floats with any two spaces flooded, share of pairs": [
+     1.0,
+     1,
+     true
+    ],
+    "25.755 worst lean nose or tail, deg": [
+     -16.61,
+     -99,
+     true
+    ],
+    "spare buoyancy, %": [
+     554.93,
+     80,
+     true
+    ],
+    "25.925 propeller to hull, m": [
+     1.23,
+     0.15,
+     true
+    ],
+    "25.925 propeller above still water, m": [
+     1.62,
+     0.457,
+     true
+    ],
+    "fuel fits in the wing, kg": [
+     4882.34,
+     0,
+     true
+    ],
+    "lands within limit": [
+     1382.0,
+     -1,
+     true
+    ],
+    "leaves island water within limit, kg": [
+     1824.0,
+     0,
+     true
+    ]
+   },
+   "fails": [
+    "25.1001 go-around soon after takeoff, %"
+   ],
+   "groups_kg": {
+    "wing": 2087,
+    "tail": 445,
+    "engines": 593,
+    "propellers": 488,
+    "propulsion_systems": 212,
+    "fuel_system": 69,
+    "controls": 193,
+    "instruments": 57,
+    "electrical": 458,
+    "avionics": 229,
+    "hydraulics": 113,
+    "furnishings": 188,
+    "air_and_ice": 86,
+    "body": 1798,
+    "cargo_body": 447,
+    "gear": 1077,
+    "nacelles": 181,
+    "floats": 248,
+    "mooring": 17,
+    "booms": 488,
+    "salt_protection": 60,
+    "legs_kneeling_ramps": 79,
+    "small_parts_left_out": 472,
+    "transport_rules_allowance": 373,
+    "growth": 523
+   }
+  },
+  {
+   "name": "Cruise at 6,000 m with oxygen",
+   "inputs": {
+    "run_kg": 17000,
+    "prop_q": 0.8,
+    "air": 0.66,
+    "kg": 15,
+    "aspect": 13.5,
+    "wing_loading": 180,
+    "kw": 1471.8024755859376
+   },
+   "run_kg": 17000,
+   "water_kg": 15640,
+   "land_kg": 16150,
+   "span_m": 35.7,
+   "area_m2": 94.4,
+   "length_m": 23.0,
+   "hull_m": [
+    16.3,
+    2.54,
+    3.84
+   ],
+   "kw": 1472,
+   "prop_m": 3.69,
+   "empty_kg": 11019,
+   "empty_share": 0.648,
+   "drag_m2": 3.94,
+   "trips": {
+    "strict": {
+     "cargo_kg": 1086,
+     "cruise_kt": 140,
+     "start_kg": 17000,
+     "arrive_kg": 14778,
+     "leave_island_kg": 13692,
+     "fuel_kg": 4695,
+     "zero_fuel_kg": 12305
+    },
+    "expected": {
+     "cargo_kg": 1552,
+     "cruise_kt": 140,
+     "start_kg": 17000,
+     "arrive_kg": 14999,
+     "leave_island_kg": 13446,
+     "fuel_kg": 4229,
+     "zero_fuel_kg": 12771
+    },
+    "adverse": {
+     "cargo_kg": 964,
+     "cruise_kt": 140,
+     "start_kg": 17000,
+     "arrive_kg": 14778,
+     "leave_island_kg": 13815,
+     "fuel_kg": 4817,
+     "zero_fuel_kg": 12183
+    }
+   },
+   "checks": {
+    "25.121a wheels down, %": [
+     1.63,
+     0,
+     true
+    ],
+    "25.121b after takeoff, %": [
+     2.42,
+     2.4,
+     true
+    ],
+    "25.121c wheels and flaps up, %": [
+     2.45,
+     1.2,
+     true
+    ],
+    "25.121d go-around on approach, %": [
+     2.17,
+     2.1,
+     true
+    ],
+    "25.1001 go-around soon after takeoff, %": [
+     1.64,
+     2.1,
+     false
+    ],
+    "25.149 rudder strength, ratio": [
+     2.53,
+     1,
+     true
+    ],
+    "water takeoff, hot day, spare thrust %": [
+     42.22,
+     25,
+     true
+    ],
+    "25.755 floats with any two spaces flooded, share of pairs": [
+     1.0,
+     1,
+     true
+    ],
+    "25.755 worst lean nose or tail, deg": [
+     -16.61,
+     -99,
+     true
+    ],
+    "spare buoyancy, %": [
+     554.93,
+     80,
+     true
+    ],
+    "25.925 propeller to hull, m": [
+     1.22,
+     0.15,
+     true
+    ],
+    "25.925 propeller above still water, m": [
+     1.61,
+     0.457,
+     true
+    ],
+    "fuel fits in the wing, kg": [
+     5483.34,
+     0,
+     true
+    ],
+    "lands within limit": [
+     1151.0,
+     -1,
+     true
+    ],
+    "leaves island water within limit, kg": [
+     2194.0,
+     0,
+     true
+    ]
+   },
+   "fails": [
+    "25.1001 go-around soon after takeoff, %"
+   ],
+   "groups_kg": {
+    "wing": 2087,
+    "tail": 445,
+    "engines": 602,
+    "propellers": 497,
+    "propulsion_systems": 215,
+    "fuel_system": 69,
+    "controls": 193,
+    "instruments": 57,
+    "electrical": 458,
+    "avionics": 229,
+    "hydraulics": 113,
+    "furnishings": 188,
+    "air_and_ice": 86,
+    "body": 1798,
+    "cargo_body": 447,
+    "gear": 1077,
+    "nacelles": 183,
+    "floats": 248,
+    "mooring": 17,
+    "booms": 488,
+    "salt_protection": 60,
+    "legs_kneeling_ramps": 79,
+    "small_parts_left_out": 472,
+    "transport_rules_allowance": 373,
+    "growth": 524
+   }
+  },
+  {
+   "name": "One engine rests in cruise",
+   "inputs": {
+    "run_kg": 17000,
+    "prop_q": 0.8,
+    "rest": 1,
+    "aspect": 13.5,
+    "wing_loading": 180,
+    "kw": 1471.8024755859376
+   },
+   "run_kg": 17000,
+   "water_kg": 15640,
+   "land_kg": 16150,
+   "span_m": 35.7,
+   "area_m2": 94.4,
+   "length_m": 23.0,
+   "hull_m": [
+    16.3,
+    2.54,
+    3.84
+   ],
+   "kw": 1472,
+   "prop_m": 3.69,
+   "empty_kg": 11004,
+   "empty_share": 0.647,
+   "drag_m2": 3.94,
+   "trips": {
+    "strict": {
+     "cargo_kg": 1350,
+     "cruise_kt": 120,
+     "start_kg": 17000,
+     "arrive_kg": 14870,
+     "leave_island_kg": 13519,
+     "fuel_kg": 4445,
+     "zero_fuel_kg": 12555
+    },
+    "expected": {
+     "cargo_kg": 1829,
+     "cruise_kt": 120,
+     "start_kg": 17000,
+     "arrive_kg": 15107,
+     "leave_island_kg": 13278,
+     "fuel_kg": 3967,
+     "zero_fuel_kg": 13033
+    },
+    "adverse": {
+     "cargo_kg": 1210,
+     "cruise_kt": 120,
+     "start_kg": 17000,
+     "arrive_kg": 14870,
+     "leave_island_kg": 13660,
+     "fuel_kg": 4586,
+     "zero_fuel_kg": 12414
+    }
+   },
+   "checks": {
+    "25.121a wheels down, %": [
+     1.63,
+     0,
+     true
+    ],
+    "25.121b after takeoff, %": [
+     2.42,
+     2.4,
+     true
+    ],
+    "25.121c wheels and flaps up, %": [
+     2.45,
+     1.2,
+     true
+    ],
+    "25.121d go-around on approach, %": [
+     2.17,
+     2.1,
+     true
+    ],
+    "25.1001 go-around soon after takeoff, %": [
+     1.64,
+     2.1,
+     false
+    ],
+    "25.149 rudder strength, ratio": [
+     2.53,
+     1,
+     true
+    ],
+    "water takeoff, hot day, spare thrust %": [
+     42.22,
+     25,
+     true
+    ],
+    "25.755 floats with any two spaces flooded, share of pairs": [
+     1.0,
+     1,
+     true
+    ],
+    "25.755 worst lean nose or tail, deg": [
+     -16.61,
+     -99,
+     true
+    ],
+    "spare buoyancy, %": [
+     554.93,
+     80,
+     true
+    ],
+    "25.925 propeller to hull, m": [
+     1.22,
+     0.15,
+     true
+    ],
+    "25.925 propeller above still water, m": [
+     1.61,
+     0.457,
+     true
+    ],
+    "fuel fits in the wing, kg": [
+     5745.34,
+     0,
+     true
+    ],
+    "lands within limit": [
+     1043.0,
+     -1,
+     true
+    ],
+    "leaves island water within limit, kg": [
+     2362.0,
+     0,
+     true
+    ]
+   },
+   "fails": [
+    "25.1001 go-around soon after takeoff, %"
+   ],
+   "groups_kg": {
+    "wing": 2087,
+    "tail": 445,
+    "engines": 602,
+    "propellers": 497,
+    "propulsion_systems": 215,
+    "fuel_system": 69,
+    "controls": 193,
+    "instruments": 57,
+    "electrical": 458,
+    "avionics": 229,
+    "hydraulics": 113,
+    "furnishings": 188,
+    "air_and_ice": 86,
+    "body": 1798,
+    "cargo_body": 447,
+    "gear": 1077,
+    "nacelles": 183,
+    "floats": 248,
+    "mooring": 17,
+    "booms": 488,
+    "salt_protection": 60,
+    "legs_kneeling_ramps": 79,
+    "small_parts_left_out": 472,
+    "transport_rules_allowance": 373,
+    "growth": 524
+   }
+  },
+  {
+   "name": "Water limit 80% of runway limit",
+   "inputs": {
+    "run_kg": 17000,
+    "prop_q": 0.8,
+    "water": 0.8,
+    "aspect": 13.5,
+    "wing_loading": 180,
+    "kw": 1455.37564453125
+   },
+   "run_kg": 17000,
+   "water_kg": 13600,
+   "land_kg": 16150,
+   "span_m": 35.7,
+   "area_m2": 94.4,
+   "length_m": 22.1,
+   "hull_m": [
+    15.5,
+    2.42,
+    3.67
+   ],
+   "kw": 1455,
+   "prop_m": 3.67,
+   "empty_kg": 10776,
+   "empty_share": 0.634,
+   "drag_m2": 3.78,
+   "trips": {
+    "strict": {
+     "cargo_kg": 596,
+     "cruise_kt": 130,
+     "start_kg": 17000,
+     "arrive_kg": 14478,
+     "leave_island_kg": 13883,
+     "fuel_kg": 5428,
+     "zero_fuel_kg": 11572
+    },
+    "expected": {
+     "cargo_kg": 1167,
+     "cruise_kt": 130,
+     "start_kg": 17000,
+     "arrive_kg": 14750,
+     "leave_island_kg": 13583,
+     "fuel_kg": 4856,
+     "zero_fuel_kg": 12144
+    },
+    "adverse": {
+     "cargo_kg": 435,
+     "cruise_kt": 130,
+     "start_kg": 17000,
+     "arrive_kg": 14478,
+     "leave_island_kg": 14043,
+     "fuel_kg": 5589,
+     "zero_fuel_kg": 11411
+    }
+   },
+   "checks": {
+    "25.121a wheels down, %": [
+     1.7,
+     0,
+     true
+    ],
+    "25.121b after takeoff, %": [
+     2.42,
+     2.4,
+     true
+    ],
+    "25.121c wheels and flaps up, %": [
+     2.51,
+     1.2,
+     true
+    ],
+    "25.121d go-around on approach, %": [
+     2.19,
+     2.1,
+     true
+    ],
+    "25.1001 go-around soon after takeoff, %": [
+     1.67,
+     2.1,
+     false
+    ],
+    "25.149 rudder strength, ratio": [
+     2.68,
+     1,
+     true
+    ],
+    "water takeoff, hot day, spare thrust %": [
+     73.36,
+     25,
+     true
+    ],
+    "25.755 floats with any two spaces flooded, share of pairs": [
+     1.0,
+     1,
+     true
+    ],
+    "25.755 worst lean nose or tail, deg": [
+     -16.61,
+     -99,
+     true
+    ],
+    "spare buoyancy, %": [
+     554.93,
+     80,
+     true
+    ],
+    "25.925 propeller to hull, m": [
+     1.09,
+     0.15,
+     true
+    ],
+    "25.925 propeller above still water, m": [
+     1.46,
+     0.457,
+     true
+    ],
+    "fuel fits in the wing, kg": [
+     4856.34,
+     0,
+     true
+    ],
+    "lands within limit": [
+     1400.0,
+     -1,
+     true
+    ],
+    "leaves island water within limit, kg": [
+     17.0,
+     0,
+     true
+    ]
+   },
+   "fails": [
+    "25.1001 go-around soon after takeoff, %"
+   ],
+   "groups_kg": {
+    "wing": 2087,
+    "tail": 466,
+    "engines": 595,
+    "propellers": 491,
+    "propulsion_systems": 213,
+    "fuel_system": 69,
+    "controls": 193,
+    "instruments": 57,
+    "electrical": 458,
+    "avionics": 229,
+    "hydraulics": 113,
+    "furnishings": 188,
+    "air_and_ice": 86,
+    "body": 1655,
+    "cargo_body": 422,
+    "gear": 1077,
+    "nacelles": 181,
+    "floats": 248,
+    "mooring": 17,
+    "booms": 444,
+    "salt_protection": 54,
+    "legs_kneeling_ramps": 79,
+    "small_parts_left_out": 472,
+    "transport_rules_allowance": 369,
+    "growth": 513
+   }
+  },
+  {
+   "name": "One body, side door (looks unlike a Sea Duck)",
+   "inputs": {
+    "run_kg": 17000,
+    "prop_q": 0.8,
+    "kg": -723.5237408265125,
+    "aspect": 13.5,
+    "wing_loading": 180,
+    "kw": 1471.8024755859376
+   },
+   "run_kg": 17000,
+   "water_kg": 15640,
+   "land_kg": 16150,
+   "span_m": 35.7,
+   "area_m2": 94.4,
+   "length_m": 23.0,
+   "hull_m": [
+    16.3,
+    2.54,
+    3.84
+   ],
+   "kw": 1472,
+   "prop_m": 3.69,
+   "empty_kg": 10281,
+   "empty_share": 0.605,
+   "drag_m2": 3.94,
+   "trips": {
+    "strict": {
+     "cargo_kg": 1009,
+     "cruise_kt": 130,
+     "start_kg": 17000,
+     "arrive_kg": 14429,
+     "leave_island_kg": 13420,
+     "fuel_kg": 5510,
+     "zero_fuel_kg": 11490
+    },
+    "expected": {
+     "cargo_kg": 1596,
+     "cruise_kt": 125,
+     "start_kg": 17000,
+     "arrive_kg": 14699,
+     "leave_island_kg": 13104,
+     "fuel_kg": 4924,
+     "zero_fuel_kg": 12076
+    },
+    "adverse": {
+     "cargo_kg": 846,
+     "cruise_kt": 130,
+     "start_kg": 17000,
+     "arrive_kg": 14429,
+     "leave_island_kg": 13583,
+     "fuel_kg": 5673,
+     "zero_fuel_kg": 11327
+    }
+   },
+   "checks": {
+    "25.121a wheels down, %": [
+     1.63,
+     0,
+     true
+    ],
+    "25.121b after takeoff, %": [
+     2.42,
+     2.4,
+     true
+    ],
+    "25.121c wheels and flaps up, %": [
+     2.45,
+     1.2,
+     true
+    ],
+    "25.121d go-around on approach, %": [
+     2.17,
+     2.1,
+     true
+    ],
+    "25.1001 go-around soon after takeoff, %": [
+     1.64,
+     2.1,
+     false
+    ],
+    "25.149 rudder strength, ratio": [
+     2.53,
+     1,
+     true
+    ],
+    "water takeoff, hot day, spare thrust %": [
+     42.22,
+     25,
+     true
+    ],
+    "25.755 floats with any two spaces flooded, share of pairs": [
+     1.0,
+     1,
+     true
+    ],
+    "25.755 worst lean nose or tail, deg": [
+     -16.61,
+     -99,
+     true
+    ],
+    "spare buoyancy, %": [
+     554.93,
+     80,
+     true
+    ],
+    "25.925 propeller to hull, m": [
+     1.22,
+     0.15,
+     true
+    ],
+    "25.925 propeller above still water, m": [
+     1.61,
+     0.457,
+     true
+    ],
+    "fuel fits in the wing, kg": [
+     4788.34,
+     0,
+     true
+    ],
+    "lands within limit": [
+     1451.0,
+     -1,
+     true
+    ],
+    "leaves island water within limit, kg": [
+     2536.0,
+     0,
+     true
+    ]
+   },
+   "fails": [
+    "25.1001 go-around soon after takeoff, %"
+   ],
+   "groups_kg": {
+    "wing": 2087,
+    "tail": 445,
+    "engines": 602,
+    "propellers": 497,
+    "propulsion_systems": 215,
+    "fuel_system": 69,
+    "controls": 193,
+    "instruments": 57,
+    "electrical": 458,
+    "avionics": 229,
+    "hydraulics": 113,
+    "furnishings": 188,
+    "air_and_ice": 86,
+    "body": 1798,
+    "cargo_body": 447,
+    "gear": 1077,
+    "nacelles": 183,
+    "floats": 248,
+    "mooring": 17,
+    "booms": 488,
+    "salt_protection": 60,
+    "legs_kneeling_ramps": 79,
+    "small_parts_left_out": 472,
+    "transport_rules_allowance": 373,
+    "growth": 524
+   }
+  },
+  {
+   "name": "No allowance for transport rules",
+   "inputs": {
+    "run_kg": 17000,
+    "prop_q": 0.8,
+    "part25": false,
+    "aspect": 13.5,
+    "wing_loading": 180,
+    "kw": 1471.8024755859376
+   },
+   "run_kg": 17000,
+   "water_kg": 15640,
+   "land_kg": 16150,
+   "span_m": 35.7,
+   "area_m2": 94.4,
+   "length_m": 23.0,
+   "hull_m": [
+    16.3,
+    2.54,
+    3.84
+   ],
+   "kw": 1472,
+   "prop_m": 3.69,
+   "empty_kg": 10612,
+   "empty_share": 0.624,
+   "drag_m2": 3.94,
+   "trips": {
+    "strict": {
+     "cargo_kg": 655,
+     "cruise_kt": 130,
+     "start_kg": 17000,
+     "arrive_kg": 14429,
+     "leave_island_kg": 13774,
+     "fuel_kg": 5533,
+     "zero_fuel_kg": 11467
+    },
+    "expected": {
+     "cargo_kg": 1243,
+     "cruise_kt": 125,
+     "start_kg": 17000,
+     "arrive_kg": 14699,
+     "leave_island_kg": 13457,
+     "fuel_kg": 4945,
+     "zero_fuel_kg": 12055
+    },
+    "adverse": {
+     "cargo_kg": 491,
+     "cruise_kt": 130,
+     "start_kg": 17000,
+     "arrive_kg": 14429,
+     "leave_island_kg": 13938,
+     "fuel_kg": 5696,
+     "zero_fuel_kg": 11304
+    }
+   },
+   "checks": {
+    "25.121a wheels down, %": [
+     1.63,
+     0,
+     true
+    ],
+    "25.121b after takeoff, %": [
+     2.42,
+     2.4,
+     true
+    ],
+    "25.121c wheels and flaps up, %": [
+     2.45,
+     1.2,
+     true
+    ],
+    "25.121d go-around on approach, %": [
+     2.17,
+     2.1,
+     true
+    ],
+    "25.1001 go-around soon after takeoff, %": [
+     1.64,
+     2.1,
+     false
+    ],
+    "25.149 rudder strength, ratio": [
+     2.53,
+     1,
+     true
+    ],
+    "water takeoff, hot day, spare thrust %": [
+     42.22,
+     25,
+     true
+    ],
+    "25.755 floats with any two spaces flooded, share of pairs": [
+     1.0,
+     1,
+     true
+    ],
+    "25.755 worst lean nose or tail, deg": [
+     -16.61,
+     -99,
+     true
+    ],
+    "spare buoyancy, %": [
+     554.93,
+     80,
+     true
+    ],
+    "25.925 propeller to hull, m": [
+     1.22,
+     0.15,
+     true
+    ],
+    "25.925 propeller above still water, m": [
+     1.61,
+     0.457,
+     true
+    ],
+    "fuel fits in the wing, kg": [
+     4767.34,
+     0,
+     true
+    ],
+    "lands within limit": [
+     1451.0,
+     -1,
+     true
+    ],
+    "leaves island water within limit, kg": [
+     2183.0,
+     0,
+     true
+    ]
+   },
+   "fails": [
+    "25.1001 go-around soon after takeoff, %"
+   ],
+   "groups_kg": {
+    "wing": 2087,
+    "tail": 445,
+    "engines": 602,
+    "propellers": 497,
+    "propulsion_systems": 215,
+    "fuel_system": 69,
+    "controls": 193,
+    "instruments": 57,
+    "electrical": 458,
+    "avionics": 229,
+    "hydraulics": 113,
+    "furnishings": 188,
+    "air_and_ice": 86,
+    "body": 1798,
+    "cargo_body": 447,
+    "gear": 1077,
+    "nacelles": 183,
+    "floats": 248,
+    "mooring": 17,
+    "booms": 488,
+    "salt_protection": 60,
+    "legs_kneeling_ramps": 79,
+    "small_parts_left_out": 472,
+    "growth": 505
+   }
+  },
+  {
+   "name": "Hull as wide as the show's",
+   "inputs": {
+    "run_kg": 17000,
+    "prop_q": 0.8,
+    "aspect": 10.25,
+    "wing_loading": 180,
+    "width_m": 5.227083316726452,
+    "kw": 1772.3095166015626
+   },
+   "run_kg": 17000,
+   "water_kg": 15640,
+   "land_kg": 16150,
+   "span_m": 31.1,
+   "area_m2": 94.4,
+   "length_m": 22.9,
+   "hull_m": [
+    16.3,
+    5.23,
+    3.84
+   ],
+   "kw": 1772,
+   "prop_m": 4.05,
+   "empty_kg": 12988,
+   "empty_share": 0.764,
+   "drag_m2": 4.99,
+   "trips": {
+    "strict": {
+     "cargo_kg": -3241,
+     "cruise_kt": 130,
+     "start_kg": 17000,
+     "arrive_kg": 13857,
+     "leave_island_kg": 17098,
+     "fuel_kg": 7053,
+     "zero_fuel_kg": 9947
+    },
+    "expected": {
+     "cargo_kg": -2488,
+     "cruise_kt": 130,
+     "start_kg": 17000,
+     "arrive_kg": 14199,
+     "leave_island_kg": 16687,
+     "fuel_kg": 6301,
+     "zero_fuel_kg": 10699
+    },
+    "adverse": {
+     "cargo_kg": -3457,
+     "cruise_kt": 135,
+     "start_kg": 17000,
+     "arrive_kg": 13862,
+     "leave_island_kg": 17319,
+     "fuel_kg": 7270,
+     "zero_fuel_kg": 9730
+    }
+   },
+   "checks": {
+    "25.121a wheels down, %": [
+     1.63,
+     0,
+     true
+    ],
+    "25.121b after takeoff, %": [
+     2.43,
+     2.4,
+     true
+    ],
+    "25.121c wheels and flaps up, %": [
+     2.33,
+     1.2,
+     true
+    ],
+    "25.121d go-around on approach, %": [
+     2.3,
+     2.1,
+     true
+    ],
+    "25.1001 go-around soon after takeoff, %": [
+     1.66,
+     2.1,
+     false
+    ],
+    "25.149 rudder strength, ratio": [
+     1.83,
+     1,
+     true
+    ],
+    "water takeoff, hot day, spare thrust %": [
+     -99.0,
+     25,
+     false
+    ],
+    "25.755 floats with any two spaces flooded, share of pairs": [
+     1.0,
+     1,
+     true
+    ],
+    "25.755 worst lean nose or tail, deg": [
+     -9.56,
+     -99,
+     true
+    ],
+    "spare buoyancy, %": [
+     1248.02,
+     80,
+     true
+    ],
+    "25.925 propeller to hull, m": [
+     -0.31,
+     0.15,
+     false
+    ],
+    "25.925 propeller above still water, m": [
+     1.71,
+     0.457,
+     true
+    ],
+    "fuel fits in the wing, kg": [
+     4845.25,
+     0,
+     true
+    ],
+    "lands within limit": [
+     1951.0,
+     -1,
+     true
+    ],
+    "leaves island water within limit, kg": [
+     -1047.0,
+     0,
+     false
+    ]
+   },
+   "fails": [
+    "25.1001 go-around soon after takeoff, %",
+    "water takeoff, hot day, spare thrust %",
+    "25.925 propeller to hull, m",
+    "leaves island water within limit, kg"
+   ],
+   "groups_kg": {
+    "wing": 1769,
+    "tail": 393,
+    "engines": 725,
+    "propellers": 618,
+    "propulsion_systems": 259,
+    "fuel_system": 69,
+    "controls": 193,
+    "instruments": 57,
+    "electrical": 458,
+    "avionics": 229,
+    "hydraulics": 113,
+    "furnishings": 188,
+    "air_and_ice": 86,
+    "body": 3169,
+    "cargo_body": 976,
+    "gear": 1077,
+    "nacelles": 221,
+    "floats": 248,
+    "mooring": 17,
+    "booms": 488,
+    "salt_protection": 60,
+    "legs_kneeling_ramps": 79,
+    "small_parts_left_out": 472,
+    "transport_rules_allowance": 408,
+    "growth": 618
+   }
+  },
+  {
+   "name": "Hull 25% wider",
+   "inputs": {
+    "run_kg": 17000,
+    "prop_q": 0.8,
+    "width": 1.25,
+    "aspect": 13.5,
+    "wing_loading": 180,
+    "kw": 1496.96255859375
+   },
+   "run_kg": 17000,
+   "water_kg": 15640,
+   "land_kg": 16150,
+   "span_m": 35.7,
+   "area_m2": 94.4,
+   "length_m": 23.0,
+   "hull_m": [
+    16.3,
+    3.17,
+    3.84
+   ],
+   "kw": 1497,
+   "prop_m": 3.72,
+   "empty_kg": 11492,
+   "empty_share": 0.676,
+   "drag_m2": 4.2,
+   "trips": {
+    "strict": {
+     "cargo_kg": -464,
+     "cruise_kt": 130,
+     "start_kg": 17000,
+     "arrive_kg": 14354,
+     "leave_island_kg": 14818,
+     "fuel_kg": 5772,
+     "zero_fuel_kg": 11228
+    },
+    "expected": {
+     "cargo_kg": 153,
+     "cruise_kt": 125,
+     "start_kg": 17000,
+     "arrive_kg": 14636,
+     "leave_island_kg": 14483,
+     "fuel_kg": 5154,
+     "zero_fuel_kg": 11846
+    },
+    "adverse": {
+     "cargo_kg": -637,
+     "cruise_kt": 130,
+     "start_kg": 17000,
+     "arrive_kg": 14354,
+     "leave_island_kg": 14991,
+     "fuel_kg": 5945,
+     "zero_fuel_kg": 11055
+    }
+   },
+   "checks": {
+    "25.121a wheels down, %": [
+     1.64,
+     0,
+     true
+    ],
+    "25.121b after takeoff, %": [
+     2.42,
+     2.4,
+     true
+    ],
+    "25.121c wheels and flaps up, %": [
+     2.36,
+     1.2,
+     true
+    ],
+    "25.121d go-around on approach, %": [
+     2.14,
+     2.1,
+     true
+    ],
+    "25.1001 go-around soon after takeoff, %": [
+     1.6,
+     2.1,
+     false
+    ],
+    "25.149 rudder strength, ratio": [
+     2.49,
+     1,
+     true
+    ],
+    "water takeoff, hot day, spare thrust %": [
+     38.47,
+     25,
+     true
+    ],
+    "25.755 floats with any two spaces flooded, share of pairs": [
+     1.0,
+     1,
+     true
+    ],
+    "25.755 worst lean nose or tail, deg": [
+     -13.74,
+     -99,
+     true
+    ],
+    "spare buoyancy, %": [
+     718.66,
+     80,
+     true
+    ],
+    "25.925 propeller to hull, m": [
+     0.88,
+     0.15,
+     true
+    ],
+    "25.925 propeller above still water, m": [
+     1.69,
+     0.457,
+     true
+    ],
+    "fuel fits in the wing, kg": [
+     4558.34,
+     0,
+     true
+    ],
+    "lands within limit": [
+     1514.0,
+     -1,
+     true
+    ],
+    "leaves island water within limit, kg": [
+     1157.0,
+     0,
+     true
+    ]
+   },
+   "fails": [
+    "25.1001 go-around soon after takeoff, %"
+   ],
+   "groups_kg": {
+    "wing": 2087,
+    "tail": 445,
+    "engines": 612,
+    "propellers": 507,
+    "propulsion_systems": 219,
+    "fuel_system": 69,
+    "controls": 193,
+    "instruments": 57,
+    "electrical": 458,
+    "avionics": 229,
+    "hydraulics": 113,
+    "furnishings": 188,
+    "air_and_ice": 86,
+    "body": 2124,
+    "cargo_body": 545,
+    "gear": 1077,
+    "nacelles": 187,
+    "floats": 248,
+    "mooring": 17,
+    "booms": 488,
+    "salt_protection": 60,
+    "legs_kneeling_ramps": 79,
+    "small_parts_left_out": 472,
+    "transport_rules_allowance": 386,
+    "growth": 547
+   }
+  },
+  {
+   "name": "Today",
+   "inputs": {
+    "run_kg": 8618,
+    "prop_q": 0.8,
+    "aspect": 13.5,
+    "wing_loading": 180,
+    "kw": 781.5984850195315
+   },
+   "run_kg": 8618,
+   "water_kg": 7929,
+   "land_kg": 8187,
+   "span_m": 25.4,
+   "area_m2": 47.9,
+   "length_m": 18.1,
+   "hull_m": [
+    13.0,
+    2.02,
+    3.06
+   ],
+   "kw": 782,
+   "prop_m": 2.69,
+   "empty_kg": 6250,
+   "empty_share": 0.725,
+   "drag_m2": 2.34,
+   "trips": {
+    "strict": {
+     "cargo_kg": -944,
+     "cruise_kt": 125,
+     "start_kg": 8618,
+     "arrive_kg": 7210,
+     "leave_island_kg": 8154,
+     "fuel_kg": 3112,
+     "zero_fuel_kg": 5506
+    },
+    "expected": {
+     "cargo_kg": -609,
+     "cruise_kt": 125,
+     "start_kg": 8618,
+     "arrive_kg": 7366,
+     "leave_island_kg": 7976,
+     "fuel_kg": 2777,
+     "zero_fuel_kg": 5841
+    },
+    "adverse": {
+     "cargo_kg": -1042,
+     "cruise_kt": 130,
+     "start_kg": 8618,
+     "arrive_kg": 7213,
+     "leave_island_kg": 8255,
+     "fuel_kg": 3210,
+     "zero_fuel_kg": 5408
+    }
+   },
+   "checks": {
+    "25.121a wheels down, %": [
+     1.46,
+     0,
+     true
+    ],
+    "25.121b after takeoff, %": [
+     2.45,
+     2.4,
+     true
+    ],
+    "25.121c wheels and flaps up, %": [
+     2.24,
+     1.2,
+     true
+    ],
+    "25.121d go-around on approach, %": [
+     2.12,
+     2.1,
+     true
+    ],
+    "25.1001 go-around soon after takeoff, %": [
+     1.57,
+     2.1,
+     false
+    ],
+    "25.149 rudder strength, ratio": [
+     2.16,
+     1,
+     true
+    ],
+    "water takeoff, hot day, spare thrust %": [
+     -99.0,
+     25,
+     false
+    ],
+    "25.755 floats with any two spaces flooded, share of pairs": [
+     1.0,
+     1,
+     true
+    ],
+    "25.755 worst lean nose or tail, deg": [
+     -16.61,
+     -99,
+     true
+    ],
+    "spare buoyancy, %": [
+     554.93,
+     80,
+     true
+    ],
+    "25.925 propeller to hull, m": [
+     1.1,
+     0.15,
+     true
+    ],
+    "25.925 propeller above still water, m": [
+     1.41,
+     0.457,
+     true
+    ],
+    "fuel fits in the wing, kg": [
+     728.58,
+     0,
+     true
+    ],
+    "lands within limit": [
+     821.1,
+     -1,
+     true
+    ],
+    "leaves island water within limit, kg": [
+     -47.44,
+     0,
+     false
+    ]
+   },
+   "fails": [
+    "25.1001 go-around soon after takeoff, %",
+    "water takeoff, hot day, spare thrust %",
+    "leaves island water within limit, kg"
+   ],
+   "groups_kg": {
+    "wing": 944,
+    "tail": 176,
+    "engines": 441,
+    "propellers": 237,
+    "propulsion_systems": 158,
+    "fuel_system": 46,
+    "controls": 123,
+    "instruments": 36,
+    "electrical": 291,
+    "avionics": 145,
+    "hydraulics": 72,
+    "furnishings": 150,
+    "air_and_ice": 86,
+    "body": 961,
+    "cargo_body": 264,
+    "gear": 639,
+    "nacelles": 134,
+    "floats": 126,
+    "mooring": 11,
+    "booms": 310,
+    "salt_protection": 38,
+    "legs_kneeling_ramps": 50,
+    "small_parts_left_out": 300,
+    "transport_rules_allowance": 213,
+    "growth": 298
+   }
+  },
+  {
+   "name": "Today",
+   "inputs": {
+    "run_kg": 10500,
+    "prop_q": 0.8,
+    "aspect": 13.5,
+    "wing_loading": 180,
+    "kw": 935.3569702148437
+   },
+   "run_kg": 10500,
+   "water_kg": 9660,
+   "land_kg": 9975,
+   "span_m": 28.1,
+   "area_m2": 58.3,
+   "length_m": 19.4,
+   "hull_m": [
+    13.9,
+    2.16,
+    3.27
+   ],
+   "kw": 935,
+   "prop_m": 2.94,
+   "empty_kg": 7304,
+   "empty_share": 0.696,
+   "drag_m2": 2.7,
+   "trips": {
+    "strict": {
+     "cargo_kg": -665,
+     "cruise_kt": 125,
+     "start_kg": 10500,
+     "arrive_kg": 8827,
+     "leave_island_kg": 9492,
+     "fuel_kg": 3661,
+     "zero_fuel_kg": 6839
+    },
+    "expected": {
+     "cargo_kg": -271,
+     "cruise_kt": 125,
+     "start_kg": 10500,
+     "arrive_kg": 9013,
+     "leave_island_kg": 9284,
+     "fuel_kg": 3267,
+     "zero_fuel_kg": 7233
+    },
+    "adverse": {
+     "cargo_kg": -776,
+     "cruise_kt": 130,
+     "start_kg": 10500,
+     "arrive_kg": 8834,
+     "leave_island_kg": 9609,
+     "fuel_kg": 3772,
+     "zero_fuel_kg": 6728
+    }
+   },
+   "checks": {
+    "25.121a wheels down, %": [
+     1.49,
+     0,
+     true
+    ],
+    "25.121b after takeoff, %": [
+     2.42,
+     2.4,
+     true
+    ],
+    "25.121c wheels and flaps up, %": [
+     2.3,
+     1.2,
+     true
+    ],
+    "25.121d go-around on approach, %": [
+     2.12,
+     2.1,
+     true
+    ],
+    "25.1001 go-around soon after takeoff, %": [
+     1.58,
+     2.1,
+     false
+    ],
+    "25.149 rudder strength, ratio": [
+     2.27,
+     1,
+     true
+    ],
+    "water takeoff, hot day, spare thrust %": [
+     -99.0,
+     25,
+     false
+    ],
+    "25.755 floats with any two spaces flooded, share of pairs": [
+     1.0,
+     1,
+     true
+    ],
+    "25.755 worst lean nose or tail, deg": [
+     -16.61,
+     -99,
+     true
+    ],
+    "spare buoyancy, %": [
+     554.93,
+     80,
+     true
+    ],
+    "25.925 propeller to hull, m": [
+     1.14,
+     0.15,
+     true
+    ],
+    "25.925 propeller above still water, m": [
+     1.47,
+     0.457,
+     true
+    ],
+    "fuel fits in the wing, kg": [
+     1447.49,
+     0,
+     true
+    ],
+    "lands within limit": [
+     962.0,
+     -1,
+     true
+    ],
+    "leaves island water within limit, kg": [
+     376.0,
+     0,
+     true
+    ]
+   },
+   "fails": [
+    "25.1001 go-around soon after takeoff, %",
+    "water takeoff, hot day, spare thrust %"
+   ],
+   "groups_kg": {
+    "wing": 1188,
+    "tail": 230,
+    "engines": 464,
+    "propellers": 292,
+    "propulsion_systems": 166,
+    "fuel_system": 52,
+    "controls": 140,
+    "instruments": 41,
+    "electrical": 332,
+    "avionics": 166,
+    "hydraulics": 82,
+    "furnishings": 160,
+    "air_and_ice": 86,
+    "body": 1153,
+    "cargo_body": 307,
+    "gear": 744,
+    "nacelles": 141,
+    "floats": 153,
+    "mooring": 13,
+    "booms": 354,
+    "salt_protection": 43,
+    "legs_kneeling_ramps": 57,
+    "small_parts_left_out": 342,
+    "transport_rules_allowance": 249,
+    "growth": 348
+   }
+  },
+  {
+   "name": "Today",
+   "inputs": {
+    "run_kg": 12000,
+    "prop_q": 0.8,
+    "aspect": 13.5,
+    "wing_loading": 180,
+    "kw": 1059.23337890625
+   },
+   "run_kg": 12000,
+   "water_kg": 11040,
+   "land_kg": 11400,
+   "span_m": 30.0,
+   "area_m2": 66.7,
+   "length_m": 20.4,
+   "hull_m": [
+    14.5,
+    2.26,
+    3.42
+   ],
+   "kw": 1059,
+   "prop_m": 3.13,
+   "empty_kg": 8141,
+   "empty_share": 0.678,
+   "drag_m2": 2.99,
+   "trips": {
+    "strict": {
+     "cargo_kg": -440,
+     "cruise_kt": 130,
+     "start_kg": 12000,
+     "arrive_kg": 10125,
+     "leave_island_kg": 10564,
+     "fuel_kg": 4098,
+     "zero_fuel_kg": 7902
+    },
+    "expected": {
+     "cargo_kg": -1,
+     "cruise_kt": 125,
+     "start_kg": 12000,
+     "arrive_kg": 10325,
+     "leave_island_kg": 10326,
+     "fuel_kg": 3659,
+     "zero_fuel_kg": 8341
+    },
+    "adverse": {
+     "cargo_kg": -563,
+     "cruise_kt": 130,
+     "start_kg": 12000,
+     "arrive_kg": 10125,
+     "leave_island_kg": 10688,
+     "fuel_kg": 4222,
+     "zero_fuel_kg": 7778
+    }
+   },
+   "checks": {
+    "25.121a wheels down, %": [
+     1.53,
+     0,
+     true
+    ],
+    "25.121b after takeoff, %": [
+     2.42,
+     2.4,
+     true
+    ],
+    "25.121c wheels and flaps up, %": [
+     2.35,
+     1.2,
+     true
+    ],
+    "25.121d go-around on approach, %": [
+     2.14,
+     2.1,
+     true
+    ],
+    "25.1001 go-around soon after takeoff, %": [
+     1.6,
+     2.1,
+     false
+    ],
+    "25.149 rudder strength, ratio": [
+     2.34,
+     1,
+     true
+    ],
+    "water takeoff, hot day, spare thrust %": [
+     -99.0,
+     25,
+     false
+    ],
+    "25.755 floats with any two spaces flooded, share of pairs": [
+     1.0,
+     1,
+     true
+    ],
+    "25.755 worst lean nose or tail, deg": [
+     -16.61,
+     -99,
+     true
+    ],
+    "spare buoyancy, %": [
+     554.93,
+     80,
+     true
+    ],
+    "25.925 propeller to hull, m": [
+     1.16,
+     0.15,
+     true
+    ],
+    "25.925 propeller above still water, m": [
+     1.51,
+     0.457,
+     true
+    ],
+    "fuel fits in the wing, kg": [
+     2101.0,
+     0,
+     true
+    ],
+    "lands within limit": [
+     1075.0,
+     -1,
+     true
+    ],
+    "leaves island water within limit, kg": [
+     714.0,
+     0,
+     true
+    ]
+   },
+   "fails": [
+    "25.1001 go-around soon after takeoff, %",
+    "water takeoff, hot day, spare thrust %"
+   ],
+   "groups_kg": {
+    "wing": 1388,
+    "tail": 276,
+    "engines": 484,
+    "propellers": 338,
+    "propulsion_systems": 173,
+    "fuel_system": 56,
+    "controls": 153,
+    "instruments": 45,
+    "electrical": 363,
+    "avionics": 181,
+    "hydraulics": 90,
+    "furnishings": 168,
+    "air_and_ice": 86,
+    "body": 1304,
+    "cargo_body": 341,
+    "gear": 825,
+    "nacelles": 148,
+    "floats": 175,
+    "mooring": 14,
+    "booms": 387,
+    "salt_protection": 47,
+    "legs_kneeling_ramps": 62,
+    "small_parts_left_out": 374,
+    "transport_rules_allowance": 277,
+    "growth": 388
+   }
+  },
+  {
+   "name": "Today",
+   "inputs": {
+    "run_kg": 13500,
+    "prop_q": 0.8,
+    "aspect": 13.5,
+    "wing_loading": 180,
+    "kw": 1183.0180517578126
+   },
+   "run_kg": 13500,
+   "water_kg": 12420,
+   "land_kg": 12825,
+   "span_m": 31.8,
+   "area_m2": 75.0,
+   "length_m": 21.2,
+   "hull_m": [
+    15.1,
+    2.35,
+    3.56
+   ],
+   "kw": 1183,
+   "prop_m": 3.31,
+   "empty_kg": 8976,
+   "empty_share": 0.665,
+   "drag_m2": 3.28,
+   "trips": {
+    "strict": {
+     "cargo_kg": -211,
+     "cruise_kt": 130,
+     "start_kg": 13500,
+     "arrive_kg": 11416,
+     "leave_island_kg": 11627,
+     "fuel_kg": 4535,
+     "zero_fuel_kg": 8965
+    },
+    "expected": {
+     "cargo_kg": 273,
+     "cruise_kt": 125,
+     "start_kg": 13500,
+     "arrive_kg": 11637,
+     "leave_island_kg": 11365,
+     "fuel_kg": 4051,
+     "zero_fuel_kg": 9449
+    },
+    "adverse": {
+     "cargo_kg": -347,
+     "cruise_kt": 130,
+     "start_kg": 13500,
+     "arrive_kg": 11416,
+     "leave_island_kg": 11763,
+     "fuel_kg": 4671,
+     "zero_fuel_kg": 8829
+    }
+   },
+   "checks": {
+    "25.121a wheels down, %": [
+     1.56,
+     0,
+     true
+    ],
+    "25.121b after takeoff, %": [
+     2.42,
+     2.4,
+     true
+    ],
+    "25.121c wheels and flaps up, %": [
+     2.39,
+     1.2,
+     true
+    ],
+    "25.121d go-around on approach, %": [
+     2.15,
+     2.1,
+     true
+    ],
+    "25.1001 go-around soon after takeoff, %": [
+     1.61,
+     2.1,
+     false
+    ],
+    "25.149 rudder strength, ratio": [
+     2.4,
+     1,
+     true
+    ],
+    "water takeoff, hot day, spare thrust %": [
+     -99.0,
+     25,
+     false
+    ],
+    "25.755 floats with any two spaces flooded, share of pairs": [
+     1.0,
+     1,
+     true
+    ],
+    "25.755 worst lean nose or tail, deg": [
+     -16.61,
+     -99,
+     true
+    ],
+    "spare buoyancy, %": [
+     554.93,
+     80,
+     true
+    ],
+    "25.925 propeller to hull, m": [
+     1.18,
+     0.15,
+     true
+    ],
+    "25.925 propeller above still water, m": [
+     1.54,
+     0.457,
+     true
+    ],
+    "fuel fits in the wing, kg": [
+     2822.08,
+     0,
+     true
+    ],
+    "lands within limit": [
+     1188.0,
+     -1,
+     true
+    ],
+    "leaves island water within limit, kg": [
+     1055.0,
+     0,
+     true
+    ]
+   },
+   "fails": [
+    "25.1001 go-around soon after takeoff, %",
+    "water takeoff, hot day, spare thrust %"
+   ],
+   "groups_kg": {
+    "wing": 1593,
+    "tail": 325,
+    "engines": 505,
+    "propellers": 385,
+    "propulsion_systems": 180,
+    "fuel_system": 60,
+    "controls": 165,
+    "instruments": 49,
+    "electrical": 392,
+    "avionics": 196,
+    "hydraulics": 97,
+    "furnishings": 174,
+    "air_and_ice": 86,
+    "body": 1453,
+    "cargo_body": 373,
+    "gear": 903,
+    "nacelles": 154,
+    "floats": 197,
+    "mooring": 15,
+    "booms": 418,
+    "salt_protection": 51,
+    "legs_kneeling_ramps": 67,
+    "small_parts_left_out": 405,
+    "transport_rules_allowance": 306,
+    "growth": 427
+   }
+  },
+  {
+   "name": "Today",
+   "inputs": {
+    "run_kg": 20000,
+    "prop_q": 0.8,
+    "aspect": 13.5,
+    "wing_loading": 180,
+    "kw": 1719.39873046875
+   },
+   "run_kg": 20000,
+   "water_kg": 18400,
+   "land_kg": 19000,
+   "span_m": 38.7,
+   "area_m2": 111.1,
+   "length_m": 24.4,
+   "hull_m": [
+    17.2,
+    2.68,
+    4.05
+   ],
+   "kw": 1719,
+   "prop_m": 3.99,
+   "empty_kg": 12772,
+   "empty_share": 0.639,
+   "drag_m2": 4.52,
+   "trips": {
+    "strict": {
+     "cargo_kg": 588,
+     "cruise_kt": 130,
+     "start_kg": 20000,
+     "arrive_kg": 17012,
+     "leave_island_kg": 16424,
+     "fuel_kg": 6441,
+     "zero_fuel_kg": 13559
+    },
+    "expected": {
+     "cargo_kg": 1266,
+     "cruise_kt": 130,
+     "start_kg": 20000,
+     "arrive_kg": 17335,
+     "leave_island_kg": 16068,
+     "fuel_kg": 5762,
+     "zero_fuel_kg": 14238
+    },
+    "adverse": {
+     "cargo_kg": 397,
+     "cruise_kt": 130,
+     "start_kg": 20000,
+     "arrive_kg": 17012,
+     "leave_island_kg": 16615,
+     "fuel_kg": 6631,
+     "zero_fuel_kg": 13369
+    }
+   },
+   "checks": {
+    "25.121a wheels down, %": [
+     1.67,
+     0,
+     true
+    ],
+    "25.121b after takeoff, %": [
+     2.42,
+     2.4,
+     true
+    ],
+    "25.121c wheels and flaps up, %": [
+     2.49,
+     1.2,
+     true
+    ],
+    "25.121d go-around on approach, %": [
+     2.19,
+     2.1,
+     true
+    ],
+    "25.1001 go-around soon after takeoff, %": [
+     1.66,
+     2.1,
+     false
+    ],
+    "25.149 rudder strength, ratio": [
+     2.62,
+     1,
+     true
+    ],
+    "water takeoff, hot day, spare thrust %": [
+     44.39,
+     25,
+     true
+    ],
+    "25.755 floats with any two spaces flooded, share of pairs": [
+     1.0,
+     1,
+     true
+    ],
+    "25.755 worst lean nose or tail, deg": [
+     -16.61,
+     -99,
+     true
+    ],
+    "spare buoyancy, %": [
+     554.93,
+     80,
+     true
+    ],
+    "25.925 propeller to hull, m": [
+     1.24,
+     0.15,
+     true
+    ],
+    "25.925 propeller above still water, m": [
+     1.65,
+     0.457,
+     true
+    ],
+    "fuel fits in the wing, kg": [
+     6631.55,
+     0,
+     true
+    ],
+    "lands within limit": [
+     1665.0,
+     -1,
+     true
+    ],
+    "leaves island water within limit, kg": [
+     2332.0,
+     0,
+     true
+    ]
+   },
+   "fails": [
+    "25.1001 go-around soon after takeoff, %"
+   ],
+   "groups_kg": {
+    "wing": 2528,
+    "tail": 557,
+    "engines": 703,
+    "propellers": 596,
+    "propulsion_systems": 252,
+    "fuel_system": 76,
+    "controls": 215,
+    "instruments": 63,
+    "electrical": 510,
+    "avionics": 255,
+    "hydraulics": 126,
+    "furnishings": 199,
+    "air_and_ice": 86,
+    "body": 2090,
+    "cargo_body": 507,
+    "gear": 1221,
+    "nacelles": 214,
+    "floats": 292,
+    "mooring": 19,
+    "booms": 544,
+    "salt_protection": 66,
+    "legs_kneeling_ramps": 88,
+    "small_parts_left_out": 526,
+    "transport_rules_allowance": 432,
+    "growth": 608
+   }
+  },
+  {
+   "name": "Better engine",
+   "inputs": {
+    "run_kg": 12000,
+    "prop_q": 0.8,
+    "sfc": 0.9,
+    "kg": 99.75618329182612,
+    "aspect": 13.5,
+    "wing_loading": 180,
+    "kw": 1059.23337890625
+   },
+   "run_kg": 12000,
+   "water_kg": 11040,
+   "land_kg": 11400,
+   "span_m": 30.0,
+   "area_m2": 66.7,
+   "length_m": 20.4,
+   "hull_m": [
+    14.5,
+    2.26,
+    3.42
+   ],
+   "kw": 1059,
+   "prop_m": 3.13,
+   "empty_kg": 8241,
+   "empty_share": 0.687,
+   "drag_m2": 2.99,
+   "trips": {
+    "strict": {
+     "cargo_kg": -156,
+     "cruise_kt": 130,
+     "start_kg": 12000,
+     "arrive_kg": 10295,
+     "leave_island_kg": 10451,
+     "fuel_kg": 3715,
+     "zero_fuel_kg": 8285
+    },
+    "expected": {
+     "cargo_kg": 239,
+     "cruise_kt": 125,
+     "start_kg": 12000,
+     "arrive_kg": 10477,
+     "leave_island_kg": 10237,
+     "fuel_kg": 3320,
+     "zero_fuel_kg": 8680
+    },
+    "adverse": {
+     "cargo_kg": -266,
+     "cruise_kt": 130,
+     "start_kg": 12000,
+     "arrive_kg": 10295,
+     "leave_island_kg": 10562,
+     "fuel_kg": 3825,
+     "zero_fuel_kg": 8175
+    }
+   },
+   "checks": {
+    "25.121a wheels down, %": [
+     1.53,
+     0,
+     true
+    ],
+    "25.121b after takeoff, %": [
+     2.42,
+     2.4,
+     true
+    ],
+    "25.121c wheels and flaps up, %": [
+     2.35,
+     1.2,
+     true
+    ],
+    "25.121d go-around on approach, %": [
+     2.14,
+     2.1,
+     true
+    ],
+    "25.1001 go-around soon after takeoff, %": [
+     1.6,
+     2.1,
+     false
+    ],
+    "25.149 rudder strength, ratio": [
+     2.34,
+     1,
+     true
+    ],
+    "water takeoff, hot day, spare thrust %": [
+     -99.0,
+     25,
+     false
+    ],
+    "25.755 floats with any two spaces flooded, share of pairs": [
+     1.0,
+     1,
+     true
+    ],
+    "25.755 worst lean nose or tail, deg": [
+     -16.61,
+     -99,
+     true
+    ],
+    "spare buoyancy, %": [
+     554.93,
+     80,
+     true
+    ],
+    "25.925 propeller to hull, m": [
+     1.16,
+     0.15,
+     true
+    ],
+    "25.925 propeller above still water, m": [
+     1.51,
+     0.457,
+     true
+    ],
+    "fuel fits in the wing, kg": [
+     2440.0,
+     0,
+     true
+    ],
+    "lands within limit": [
+     923.0,
+     -1,
+     true
+    ],
+    "leaves island water within limit, kg": [
+     803.0,
+     0,
+     true
+    ]
+   },
+   "fails": [
+    "25.1001 go-around soon after takeoff, %",
+    "water takeoff, hot day, spare thrust %"
+   ],
+   "groups_kg": {
+    "wing": 1388,
+    "tail": 276,
+    "engines": 484,
+    "propellers": 338,
+    "propulsion_systems": 173,
+    "fuel_system": 56,
+    "controls": 153,
+    "instruments": 45,
+    "electrical": 363,
+    "avionics": 181,
+    "hydraulics": 90,
+    "furnishings": 168,
+    "air_and_ice": 86,
+    "body": 1304,
+    "cargo_body": 341,
+    "gear": 825,
+    "nacelles": 148,
+    "floats": 175,
+    "mooring": 14,
+    "booms": 387,
+    "salt_protection": 47,
+    "legs_kneeling_ramps": 62,
+    "small_parts_left_out": 374,
+    "transport_rules_allowance": 277,
+    "growth": 388
+   }
+  },
+  {
+   "name": "+ smoother skin",
+   "inputs": {
+    "run_kg": 12000,
+    "prop_q": 0.8,
+    "sfc": 0.9,
+    "kg": 130.9299905705218,
+    "skin_m2": 0.18704284367217397,
+    "aspect": 13.5,
+    "wing_loading": 180,
+    "kw": 1041.03298828125
+   },
+   "run_kg": 12000,
+   "water_kg": 11040,
+   "land_kg": 11400,
+   "span_m": 30.0,
+   "area_m2": 66.7,
+   "length_m": 20.4,
+   "hull_m": [
+    14.5,
+    2.26,
+    3.42
+   ],
+   "kw": 1041,
+   "prop_m": 3.1,
+   "empty_kg": 8260,
+   "empty_share": 0.688,
+   "drag_m2": 2.81,
+   "trips": {
+    "strict": {
+     "cargo_kg": -60,
+     "cruise_kt": 130,
+     "start_kg": 12000,
+     "arrive_kg": 10345,
+     "leave_island_kg": 10405,
+     "fuel_kg": 3600,
+     "zero_fuel_kg": 8400
+    },
+    "expected": {
+     "cargo_kg": 317,
+     "cruise_kt": 125,
+     "start_kg": 12000,
+     "arrive_kg": 10518,
+     "leave_island_kg": 10201,
+     "fuel_kg": 3223,
+     "zero_fuel_kg": 8777
+    },
+    "adverse": {
+     "cargo_kg": -167,
+     "cruise_kt": 130,
+     "start_kg": 12000,
+     "arrive_kg": 10345,
+     "leave_island_kg": 10512,
+     "fuel_kg": 3707,
+     "zero_fuel_kg": 8293
+    }
+   },
+   "checks": {
+    "25.121a wheels down, %": [
+     1.52,
+     0,
+     true
+    ],
+    "25.121b after takeoff, %": [
+     2.42,
+     2.4,
+     true
+    ],
+    "25.121c wheels and flaps up, %": [
+     2.44,
+     1.2,
+     true
+    ],
+    "25.121d go-around on approach, %": [
+     2.17,
+     2.1,
+     true
+    ],
+    "25.1001 go-around soon after takeoff, %": [
+     1.64,
+     2.1,
+     false
+    ],
+    "25.149 rudder strength, ratio": [
+     2.38,
+     1,
+     true
+    ],
+    "water takeoff, hot day, spare thrust %": [
+     -99.0,
+     25,
+     false
+    ],
+    "25.755 floats with any two spaces flooded, share of pairs": [
+     1.0,
+     1,
+     true
+    ],
+    "25.755 worst lean nose or tail, deg": [
+     -16.61,
+     -99,
+     true
+    ],
+    "spare buoyancy, %": [
+     554.93,
+     80,
+     true
+    ],
+    "25.925 propeller to hull, m": [
+     1.17,
+     0.15,
+     true
+    ],
+    "25.925 propeller above still water, m": [
+     1.52,
+     0.457,
+     true
+    ],
+    "fuel fits in the wing, kg": [
+     2537.0,
+     0,
+     true
+    ],
+    "lands within limit": [
+     882.0,
+     -1,
+     true
+    ],
+    "leaves island water within limit, kg": [
+     839.0,
+     0,
+     true
+    ]
+   },
+   "fails": [
+    "25.1001 go-around soon after takeoff, %",
+    "water takeoff, hot day, spare thrust %"
+   ],
+   "groups_kg": {
+    "wing": 1388,
+    "tail": 276,
+    "engines": 481,
+    "propellers": 331,
+    "propulsion_systems": 172,
+    "fuel_system": 56,
+    "controls": 153,
+    "instruments": 45,
+    "electrical": 363,
+    "avionics": 181,
+    "hydraulics": 90,
+    "furnishings": 168,
+    "air_and_ice": 86,
+    "body": 1304,
+    "cargo_body": 341,
+    "gear": 825,
+    "nacelles": 147,
+    "floats": 175,
+    "mooring": 14,
+    "booms": 387,
+    "salt_protection": 47,
+    "legs_kneeling_ramps": 62,
+    "small_parts_left_out": 374,
+    "transport_rules_allowance": 277,
+    "growth": 387
+   }
+  },
+  {
+   "name": "+ 6,000 m",
+   "inputs": {
+    "run_kg": 12000,
+    "prop_q": 0.8,
+    "sfc": 0.9,
+    "kg": 145.9299905705218,
+    "skin_m2": 0.18704284367217397,
+    "air": 0.66,
+    "aspect": 13.5,
+    "wing_loading": 180,
+    "kw": 1041.03298828125
+   },
+   "run_kg": 12000,
+   "water_kg": 11040,
+   "land_kg": 11400,
+   "span_m": 30.0,
+   "area_m2": 66.7,
+   "length_m": 20.4,
+   "hull_m": [
+    14.5,
+    2.26,
+    3.42
+   ],
+   "kw": 1041,
+   "prop_m": 3.1,
+   "empty_kg": 8275,
+   "empty_share": 0.69,
+   "drag_m2": 2.81,
+   "trips": {
+    "strict": {
+     "cargo_kg": 463,
+     "cruise_kt": 140,
+     "start_kg": 12000,
+     "arrive_kg": 10564,
+     "leave_island_kg": 10101,
+     "fuel_kg": 3062,
+     "zero_fuel_kg": 8938
+    },
+    "expected": {
+     "cargo_kg": 764,
+     "cruise_kt": 140,
+     "start_kg": 12000,
+     "arrive_kg": 10705,
+     "leave_island_kg": 9941,
+     "fuel_kg": 2761,
+     "zero_fuel_kg": 9239
+    },
+    "adverse": {
+     "cargo_kg": 384,
+     "cruise_kt": 145,
+     "start_kg": 12000,
+     "arrive_kg": 10570,
+     "leave_island_kg": 10186,
+     "fuel_kg": 3141,
+     "zero_fuel_kg": 8859
+    }
+   },
+   "checks": {
+    "25.121a wheels down, %": [
+     1.52,
+     0,
+     true
+    ],
+    "25.121b after takeoff, %": [
+     2.42,
+     2.4,
+     true
+    ],
+    "25.121c wheels and flaps up, %": [
+     2.44,
+     1.2,
+     true
+    ],
+    "25.121d go-around on approach, %": [
+     2.17,
+     2.1,
+     true
+    ],
+    "25.1001 go-around soon after takeoff, %": [
+     1.64,
+     2.1,
+     false
+    ],
+    "25.149 rudder strength, ratio": [
+     2.38,
+     1,
+     true
+    ],
+    "water takeoff, hot day, spare thrust %": [
+     -99.0,
+     25,
+     false
+    ],
+    "25.755 floats with any two spaces flooded, share of pairs": [
+     1.0,
+     1,
+     true
+    ],
+    "25.755 worst lean nose or tail, deg": [
+     -16.61,
+     -99,
+     true
+    ],
+    "spare buoyancy, %": [
+     554.93,
+     80,
+     true
+    ],
+    "25.925 propeller to hull, m": [
+     1.17,
+     0.15,
+     true
+    ],
+    "25.925 propeller above still water, m": [
+     1.52,
+     0.457,
+     true
+    ],
+    "fuel fits in the wing, kg": [
+     2999.0,
+     0,
+     true
+    ],
+    "lands within limit": [
+     695.0,
+     -1,
+     true
+    ],
+    "leaves island water within limit, kg": [
+     1099.0,
+     0,
+     true
+    ]
+   },
+   "fails": [
+    "25.1001 go-around soon after takeoff, %",
+    "water takeoff, hot day, spare thrust %"
+   ],
+   "groups_kg": {
+    "wing": 1388,
+    "tail": 276,
+    "engines": 481,
+    "propellers": 331,
+    "propulsion_systems": 172,
+    "fuel_system": 56,
+    "controls": 153,
+    "instruments": 45,
+    "electrical": 363,
+    "avionics": 181,
+    "hydraulics": 90,
+    "furnishings": 168,
+    "air_and_ice": 86,
+    "body": 1304,
+    "cargo_body": 341,
+    "gear": 825,
+    "nacelles": 147,
+    "floats": 175,
+    "mooring": 14,
+    "booms": 387,
+    "salt_protection": 47,
+    "legs_kneeling_ramps": 62,
+    "small_parts_left_out": 374,
+    "transport_rules_allowance": 277,
+    "growth": 387
+   }
+  },
+  {
+   "name": "+ lighter water limit",
+   "inputs": {
+    "run_kg": 12000,
+    "prop_q": 0.8,
+    "sfc": 0.9,
+    "kg": 145.9299905705218,
+    "skin_m2": 0.18704284367217397,
+    "air": 0.66,
+    "water": 0.8,
+    "aspect": 13.5,
+    "wing_loading": 180,
+    "kw": 1029.0266015625
+   },
+   "run_kg": 12000,
+   "water_kg": 9600,
+   "land_kg": 11400,
+   "span_m": 30.0,
+   "area_m2": 66.7,
+   "length_m": 19.5,
+   "hull_m": [
+    13.8,
+    2.16,
+    3.26
+   ],
+   "kw": 1029,
+   "prop_m": 3.08,
+   "empty_kg": 8108,
+   "empty_share": 0.676,
+   "drag_m2": 2.68,
+   "trips": {
+    "strict": {
+     "cargo_kg": 704,
+     "cruise_kt": 140,
+     "start_kg": 12000,
+     "arrive_kg": 10590,
+     "leave_island_kg": 9885,
+     "fuel_kg": 2987,
+     "zero_fuel_kg": 9013
+    },
+    "expected": {
+     "cargo_kg": 998,
+     "cruise_kt": 140,
+     "start_kg": 12000,
+     "arrive_kg": 10728,
+     "leave_island_kg": 9731,
+     "fuel_kg": 2694,
+     "zero_fuel_kg": 9306
+    },
+    "adverse": {
+     "cargo_kg": 630,
+     "cruise_kt": 145,
+     "start_kg": 12000,
+     "arrive_kg": 10597,
+     "leave_island_kg": 9967,
+     "fuel_kg": 3062,
+     "zero_fuel_kg": 8938
+    }
+   },
+   "checks": {
+    "25.121a wheels down, %": [
+     1.6,
+     0,
+     true
+    ],
+    "25.121b after takeoff, %": [
+     2.42,
+     2.4,
+     true
+    ],
+    "25.121c wheels and flaps up, %": [
+     2.5,
+     1.2,
+     true
+    ],
+    "25.121d go-around on approach, %": [
+     2.19,
+     2.1,
+     true
+    ],
+    "25.1001 go-around soon after takeoff, %": [
+     1.66,
+     2.1,
+     false
+    ],
+    "25.149 rudder strength, ratio": [
+     2.52,
+     1,
+     true
+    ],
+    "water takeoff, hot day, spare thrust %": [
+     65.9,
+     25,
+     true
+    ],
+    "25.755 floats with any two spaces flooded, share of pairs": [
+     1.0,
+     1,
+     true
+    ],
+    "25.755 worst lean nose or tail, deg": [
+     -16.61,
+     -99,
+     true
+    ],
+    "spare buoyancy, %": [
+     554.93,
+     80,
+     true
+    ],
+    "25.925 propeller to hull, m": [
+     1.06,
+     0.15,
+     true
+    ],
+    "25.925 propeller above still water, m": [
+     1.39,
+     0.457,
+     true
+    ],
+    "fuel fits in the wing, kg": [
+     3066.0,
+     0,
+     true
+    ],
+    "lands within limit": [
+     672.0,
+     -1,
+     true
+    ],
+    "leaves island water within limit, kg": [
+     -131.0,
+     0,
+     false
+    ]
+   },
+   "fails": [
+    "25.1001 go-around soon after takeoff, %",
+    "leaves island water within limit, kg"
+   ],
+   "groups_kg": {
+    "wing": 1388,
+    "tail": 289,
+    "engines": 479,
+    "propellers": 327,
+    "propulsion_systems": 171,
+    "fuel_system": 56,
+    "controls": 153,
+    "instruments": 45,
+    "electrical": 363,
+    "avionics": 181,
+    "hydraulics": 90,
+    "furnishings": 168,
+    "air_and_ice": 86,
+    "body": 1200,
+    "cargo_body": 323,
+    "gear": 825,
+    "nacelles": 146,
+    "floats": 175,
+    "mooring": 14,
+    "booms": 352,
+    "salt_protection": 43,
+    "legs_kneeling_ramps": 62,
+    "small_parts_left_out": 374,
+    "transport_rules_allowance": 274,
+    "growth": 379
+   }
+  },
+  {
+   "name": "+ 2032 materials",
+   "inputs": {
+    "run_kg": 12000,
+    "prop_q": 0.8,
+    "sfc": 0.9,
+    "kg": 145.9299905705218,
+    "skin_m2": 0.18704284367217397,
+    "air": 0.66,
+    "water": 0.8,
+    "material": "IMPROVED",
+    "aspect": 13.5,
+    "wing_loading": 180,
+    "kw": 1029.0266015625
+   },
+   "run_kg": 12000,
+   "water_kg": 9600,
+   "land_kg": 11400,
+   "span_m": 30.0,
+   "area_m2": 66.7,
+   "length_m": 19.5,
+   "hull_m": [
+    13.8,
+    2.16,
+    3.26
+   ],
+   "kw": 1029,
+   "prop_m": 3.08,
+   "empty_kg": 7454,
+   "empty_share": 0.621,
+   "drag_m2": 2.68,
+   "trips": {
+    "strict": {
+     "cargo_kg": 1409,
+     "cruise_kt": 140,
+     "start_kg": 12000,
+     "arrive_kg": 10590,
+     "leave_island_kg": 9181,
+     "fuel_kg": 2938,
+     "zero_fuel_kg": 9062
+    },
+    "expected": {
+     "cargo_kg": 1697,
+     "cruise_kt": 140,
+     "start_kg": 12000,
+     "arrive_kg": 10728,
+     "leave_island_kg": 9031,
+     "fuel_kg": 2649,
+     "zero_fuel_kg": 9351
+    },
+    "adverse": {
+     "cargo_kg": 1334,
+     "cruise_kt": 140,
+     "start_kg": 12000,
+     "arrive_kg": 10590,
+     "leave_island_kg": 9256,
+     "fuel_kg": 3012,
+     "zero_fuel_kg": 8988
+    }
+   },
+   "checks": {
+    "25.121a wheels down, %": [
+     1.6,
+     0,
+     true
+    ],
+    "25.121b after takeoff, %": [
+     2.42,
+     2.4,
+     true
+    ],
+    "25.121c wheels and flaps up, %": [
+     2.5,
+     1.2,
+     true
+    ],
+    "25.121d go-around on approach, %": [
+     2.19,
+     2.1,
+     true
+    ],
+    "25.1001 go-around soon after takeoff, %": [
+     1.66,
+     2.1,
+     false
+    ],
+    "25.149 rudder strength, ratio": [
+     2.52,
+     1,
+     true
+    ],
+    "water takeoff, hot day, spare thrust %": [
+     65.9,
+     25,
+     true
+    ],
+    "25.755 floats with any two spaces flooded, share of pairs": [
+     1.0,
+     1,
+     true
+    ],
+    "25.755 worst lean nose or tail, deg": [
+     -16.61,
+     -99,
+     true
+    ],
+    "spare buoyancy, %": [
+     554.93,
+     80,
+     true
+    ],
+    "25.925 propeller to hull, m": [
+     1.06,
+     0.15,
+     true
+    ],
+    "25.925 propeller above still water, m": [
+     1.39,
+     0.457,
+     true
+    ],
+    "fuel fits in the wing, kg": [
+     3111.0,
+     0,
+     true
+    ],
+    "lands within limit": [
+     672.0,
+     -1,
+     true
+    ],
+    "leaves island water within limit, kg": [
+     569.0,
+     0,
+     true
+    ]
+   },
+   "fails": [
+    "25.1001 go-around soon after takeoff, %"
+   ],
+   "groups_kg": {
+    "wing": 1213,
+    "tail": 253,
+    "engines": 479,
+    "propellers": 327,
+    "propulsion_systems": 171,
+    "fuel_system": 56,
+    "controls": 153,
+    "instruments": 45,
+    "electrical": 363,
+    "avionics": 181,
+    "hydraulics": 90,
+    "furnishings": 168,
+    "air_and_ice": 86,
+    "body": 925,
+    "cargo_body": 289,
+    "gear": 825,
+    "nacelles": 129,
+    "floats": 154,
+    "mooring": 14,
+    "booms": 311,
+    "salt_protection": 43,
+    "legs_kneeling_ramps": 62,
+    "small_parts_left_out": 374,
+    "transport_rules_allowance": 249,
+    "growth": 348
+   }
+  },
+  {
+   "name": "+ one engine rests, back at 3,000 m",
+   "inputs": {
+    "run_kg": 12000,
+    "prop_q": 0.8,
+    "sfc": 0.9,
+    "kg": 145.9299905705218,
+    "skin_m2": 0.18704284367217397,
+    "water": 0.8,
+    "material": "IMPROVED",
+    "rest": 1,
+    "aspect": 13.5,
+    "wing_loading": 180,
+    "kw": 1029.0266015625
+   },
+   "run_kg": 12000,
+   "water_kg": 9600,
+   "land_kg": 11400,
+   "span_m": 30.0,
+   "area_m2": 66.7,
+   "length_m": 19.5,
+   "hull_m": [
+    13.8,
+    2.16,
+    3.26
+   ],
+   "kw": 1029,
+   "prop_m": 3.08,
+   "empty_kg": 7454,
+   "empty_share": 0.621,
+   "drag_m2": 2.68,
+   "trips": {
+    "strict": {
+     "cargo_kg": 1572,
+     "cruise_kt": 120,
+     "start_kg": 12000,
+     "arrive_kg": 10652,
+     "leave_island_kg": 9079,
+     "fuel_kg": 2774,
+     "zero_fuel_kg": 9226
+    },
+    "expected": {
+     "cargo_kg": 1869,
+     "cruise_kt": 120,
+     "start_kg": 12000,
+     "arrive_kg": 10801,
+     "leave_island_kg": 8932,
+     "fuel_kg": 2478,
+     "zero_fuel_kg": 9522
+    },
+    "adverse": {
+     "cargo_kg": 1487,
+     "cruise_kt": 120,
+     "start_kg": 12000,
+     "arrive_kg": 10652,
+     "leave_island_kg": 9165,
+     "fuel_kg": 2860,
+     "zero_fuel_kg": 9140
+    }
+   },
+   "checks": {
+    "25.121a wheels down, %": [
+     1.6,
+     0,
+     true
+    ],
+    "25.121b after takeoff, %": [
+     2.42,
+     2.4,
+     true
+    ],
+    "25.121c wheels and flaps up, %": [
+     2.5,
+     1.2,
+     true
+    ],
+    "25.121d go-around on approach, %": [
+     2.19,
+     2.1,
+     true
+    ],
+    "25.1001 go-around soon after takeoff, %": [
+     1.66,
+     2.1,
+     false
+    ],
+    "25.149 rudder strength, ratio": [
+     2.52,
+     1,
+     true
+    ],
+    "water takeoff, hot day, spare thrust %": [
+     65.9,
+     25,
+     true
+    ],
+    "25.755 floats with any two spaces flooded, share of pairs": [
+     1.0,
+     1,
+     true
+    ],
+    "25.755 worst lean nose or tail, deg": [
+     -16.61,
+     -99,
+     true
+    ],
+    "spare buoyancy, %": [
+     554.93,
+     80,
+     true
+    ],
+    "25.925 propeller to hull, m": [
+     1.06,
+     0.15,
+     true
+    ],
+    "25.925 propeller above still water, m": [
+     1.39,
+     0.457,
+     true
+    ],
+    "fuel fits in the wing, kg": [
+     3282.0,
+     0,
+     true
+    ],
+    "lands within limit": [
+     599.0,
+     -1,
+     true
+    ],
+    "leaves island water within limit, kg": [
+     668.0,
+     0,
+     true
+    ]
+   },
+   "fails": [
+    "25.1001 go-around soon after takeoff, %"
+   ],
+   "groups_kg": {
+    "wing": 1213,
+    "tail": 253,
+    "engines": 479,
+    "propellers": 327,
+    "propulsion_systems": 171,
+    "fuel_system": 56,
+    "controls": 153,
+    "instruments": 45,
+    "electrical": 363,
+    "avionics": 181,
+    "hydraulics": 90,
+    "furnishings": 168,
+    "air_and_ice": 86,
+    "body": 925,
+    "cargo_body": 289,
+    "gear": 825,
+    "nacelles": 129,
+    "floats": 154,
+    "mooring": 14,
+    "booms": 311,
+    "salt_protection": 43,
+    "legs_kneeling_ramps": 62,
+    "small_parts_left_out": 374,
+    "transport_rules_allowance": 249,
+    "growth": 348
+   }
+  },
+  {
+   "name": "Better engine",
+   "inputs": {
+    "run_kg": 15000,
+    "prop_q": 0.8,
+    "sfc": 0.9,
+    "kg": 115.75679661279246,
+    "aspect": 13.5,
+    "wing_loading": 180,
+    "kw": 1306.7953857421876
+   },
+   "run_kg": 15000,
+   "water_kg": 13800,
+   "land_kg": 14250,
+   "span_m": 33.5,
+   "area_m2": 83.3,
+   "length_m": 22.0,
+   "hull_m": [
+    15.6,
+    2.44,
+    3.68
+   ],
+   "kw": 1307,
+   "prop_m": 3.48,
+   "empty_kg": 9941,
+   "empty_share": 0.663,
+   "drag_m2": 3.56,
+   "trips": {
+    "strict": {
+     "cargo_kg": 352,
+     "cruise_kt": 130,
+     "start_kg": 15000,
+     "arrive_kg": 12916,
+     "leave_island_kg": 12564,
+     "fuel_kg": 4507,
+     "zero_fuel_kg": 10493
+    },
+    "expected": {
+     "cargo_kg": 828,
+     "cruise_kt": 125,
+     "start_kg": 15000,
+     "arrive_kg": 13135,
+     "leave_island_kg": 12307,
+     "fuel_kg": 4031,
+     "zero_fuel_kg": 10969
+    },
+    "adverse": {
+     "cargo_kg": 219,
+     "cruise_kt": 130,
+     "start_kg": 15000,
+     "arrive_kg": 12916,
+     "leave_island_kg": 12697,
+     "fuel_kg": 4640,
+     "zero_fuel_kg": 10360
+    }
+   },
+   "checks": {
+    "25.121a wheels down, %": [
+     1.59,
+     0,
+     true
+    ],
+    "25.121b after takeoff, %": [
+     2.42,
+     2.4,
+     true
+    ],
+    "25.121c wheels and flaps up, %": [
+     2.42,
+     1.2,
+     true
+    ],
+    "25.121d go-around on approach, %": [
+     2.16,
+     2.1,
+     true
+    ],
+    "25.1001 go-around soon after takeoff, %": [
+     1.63,
+     2.1,
+     false
+    ],
+    "25.149 rudder strength, ratio": [
+     2.46,
+     1,
+     true
+    ],
+    "water takeoff, hot day, spare thrust %": [
+     -99.0,
+     25,
+     false
+    ],
+    "25.755 floats with any two spaces flooded, share of pairs": [
+     1.0,
+     1,
+     true
+    ],
+    "25.755 worst lean nose or tail, deg": [
+     -16.61,
+     -99,
+     true
+    ],
+    "spare buoyancy, %": [
+     554.93,
+     80,
+     true
+    ],
+    "25.925 propeller to hull, m": [
+     1.2,
+     0.15,
+     true
+    ],
+    "25.925 propeller above still water, m": [
+     1.57,
+     0.457,
+     true
+    ],
+    "fuel fits in the wing, kg": [
+     4018.84,
+     0,
+     true
+    ],
+    "lands within limit": [
+     1115.0,
+     -1,
+     true
+    ],
+    "leaves island water within limit, kg": [
+     1493.0,
+     0,
+     true
+    ]
+   },
+   "fails": [
+    "25.1001 go-around soon after takeoff, %",
+    "water takeoff, hot day, spare thrust %"
+   ],
+   "groups_kg": {
+    "wing": 1802,
+    "tail": 375,
+    "engines": 534,
+    "propellers": 432,
+    "propulsion_systems": 191,
+    "fuel_system": 64,
+    "controls": 177,
+    "instruments": 52,
+    "electrical": 421,
+    "avionics": 210,
+    "hydraulics": 104,
+    "furnishings": 180,
+    "air_and_ice": 86,
+    "body": 1602,
+    "cargo_body": 405,
+    "gear": 979,
+    "nacelles": 163,
+    "floats": 219,
+    "mooring": 16,
+    "booms": 449,
+    "salt_protection": 55,
+    "legs_kneeling_ramps": 72,
+    "small_parts_left_out": 434,
+    "transport_rules_allowance": 335,
+    "growth": 468
+   }
+  },
+  {
+   "name": "+ smoother skin",
+   "inputs": {
+    "run_kg": 15000,
+    "prop_q": 0.8,
+    "sfc": 0.9,
+    "kg": 151.9307955542901,
+    "skin_m2": 0.21704399364898586,
+    "aspect": 13.5,
+    "wing_loading": 180,
+    "kw": 1285.6594482421874
+   },
+   "run_kg": 15000,
+   "water_kg": 13800,
+   "land_kg": 14250,
+   "span_m": 33.5,
+   "area_m2": 83.3,
+   "length_m": 22.0,
+   "hull_m": [
+    15.6,
+    2.44,
+    3.68
+   ],
+   "kw": 1286,
+   "prop_m": 3.45,
+   "empty_kg": 9954,
+   "empty_share": 0.664,
+   "drag_m2": 3.35,
+   "trips": {
+    "strict": {
+     "cargo_kg": 472,
+     "cruise_kt": 130,
+     "start_kg": 15000,
+     "arrive_kg": 12973,
+     "leave_island_kg": 12500,
+     "fuel_kg": 4374,
+     "zero_fuel_kg": 10626
+    },
+    "expected": {
+     "cargo_kg": 930,
+     "cruise_kt": 130,
+     "start_kg": 15000,
+     "arrive_kg": 13191,
+     "leave_island_kg": 12261,
+     "fuel_kg": 3916,
+     "zero_fuel_kg": 11084
+    },
+    "adverse": {
+     "cargo_kg": 344,
+     "cruise_kt": 130,
+     "start_kg": 15000,
+     "arrive_kg": 12973,
+     "leave_island_kg": 12629,
+     "fuel_kg": 4503,
+     "zero_fuel_kg": 10497
+    }
+   },
+   "checks": {
+    "25.121a wheels down, %": [
+     1.58,
+     0,
+     true
+    ],
+    "25.121b after takeoff, %": [
+     2.42,
+     2.4,
+     true
+    ],
+    "25.121c wheels and flaps up, %": [
+     2.51,
+     1.2,
+     true
+    ],
+    "25.121d go-around on approach, %": [
+     2.19,
+     2.1,
+     true
+    ],
+    "25.1001 go-around soon after takeoff, %": [
+     1.67,
+     2.1,
+     false
+    ],
+    "25.149 rudder strength, ratio": [
+     2.5,
+     1,
+     true
+    ],
+    "water takeoff, hot day, spare thrust %": [
+     -99.0,
+     25,
+     false
+    ],
+    "25.755 floats with any two spaces flooded, share of pairs": [
+     1.0,
+     1,
+     true
+    ],
+    "25.755 worst lean nose or tail, deg": [
+     -16.61,
+     -99,
+     true
+    ],
+    "spare buoyancy, %": [
+     554.93,
+     80,
+     true
+    ],
+    "25.925 propeller to hull, m": [
+     1.21,
+     0.15,
+     true
+    ],
+    "25.925 propeller above still water, m": [
+     1.59,
+     0.457,
+     true
+    ],
+    "fuel fits in the wing, kg": [
+     4133.84,
+     0,
+     true
+    ],
+    "lands within limit": [
+     1059.0,
+     -1,
+     true
+    ],
+    "leaves island water within limit, kg": [
+     1539.0,
+     0,
+     true
+    ]
+   },
+   "fails": [
+    "25.1001 go-around soon after takeoff, %",
+    "water takeoff, hot day, spare thrust %"
+   ],
+   "groups_kg": {
+    "wing": 1802,
+    "tail": 375,
+    "engines": 526,
+    "propellers": 424,
+    "propulsion_systems": 188,
+    "fuel_system": 64,
+    "controls": 177,
+    "instruments": 52,
+    "electrical": 421,
+    "avionics": 210,
+    "hydraulics": 104,
+    "furnishings": 180,
+    "air_and_ice": 86,
+    "body": 1602,
+    "cargo_body": 405,
+    "gear": 979,
+    "nacelles": 160,
+    "floats": 219,
+    "mooring": 16,
+    "booms": 449,
+    "salt_protection": 55,
+    "legs_kneeling_ramps": 72,
+    "small_parts_left_out": 434,
+    "transport_rules_allowance": 335,
+    "growth": 467
+   }
+  },
+  {
+   "name": "+ 6,000 m",
+   "inputs": {
+    "run_kg": 15000,
+    "prop_q": 0.8,
+    "sfc": 0.9,
+    "kg": 166.9307955542901,
+    "skin_m2": 0.21704399364898586,
+    "air": 0.66,
+    "aspect": 13.5,
+    "wing_loading": 180,
+    "kw": 1285.6594482421874
+   },
+   "run_kg": 15000,
+   "water_kg": 13800,
+   "land_kg": 14250,
+   "span_m": 33.5,
+   "area_m2": 83.3,
+   "length_m": 22.0,
+   "hull_m": [
+    15.6,
+    2.44,
+    3.68
+   ],
+   "kw": 1286,
+   "prop_m": 3.45,
+   "empty_kg": 9969,
+   "empty_share": 0.665,
+   "drag_m2": 3.35,
+   "trips": {
+    "strict": {
+     "cargo_kg": 1117,
+     "cruise_kt": 140,
+     "start_kg": 15000,
+     "arrive_kg": 13239,
+     "leave_island_kg": 12122,
+     "fuel_kg": 3714,
+     "zero_fuel_kg": 11286
+    },
+    "expected": {
+     "cargo_kg": 1482,
+     "cruise_kt": 140,
+     "start_kg": 15000,
+     "arrive_kg": 13412,
+     "leave_island_kg": 11930,
+     "fuel_kg": 3350,
+     "zero_fuel_kg": 11650
+    },
+    "adverse": {
+     "cargo_kg": 1024,
+     "cruise_kt": 145,
+     "start_kg": 15000,
+     "arrive_kg": 13247,
+     "leave_island_kg": 12224,
+     "fuel_kg": 3807,
+     "zero_fuel_kg": 11193
+    }
+   },
+   "checks": {
+    "25.121a wheels down, %": [
+     1.58,
+     0,
+     true
+    ],
+    "25.121b after takeoff, %": [
+     2.42,
+     2.4,
+     true
+    ],
+    "25.121c wheels and flaps up, %": [
+     2.51,
+     1.2,
+     true
+    ],
+    "25.121d go-around on approach, %": [
+     2.19,
+     2.1,
+     true
+    ],
+    "25.1001 go-around soon after takeoff, %": [
+     1.67,
+     2.1,
+     false
+    ],
+    "25.149 rudder strength, ratio": [
+     2.5,
+     1,
+     true
+    ],
+    "water takeoff, hot day, spare thrust %": [
+     -99.0,
+     25,
+     false
+    ],
+    "25.755 floats with any two spaces flooded, share of pairs": [
+     1.0,
+     1,
+     true
+    ],
+    "25.755 worst lean nose or tail, deg": [
+     -16.61,
+     -99,
+     true
+    ],
+    "spare buoyancy, %": [
+     554.93,
+     80,
+     true
+    ],
+    "25.925 propeller to hull, m": [
+     1.21,
+     0.15,
+     true
+    ],
+    "25.925 propeller above still water, m": [
+     1.59,
+     0.457,
+     true
+    ],
+    "fuel fits in the wing, kg": [
+     4699.84,
+     0,
+     true
+    ],
+    "lands within limit": [
+     838.0,
+     -1,
+     true
+    ],
+    "leaves island water within limit, kg": [
+     1870.0,
+     0,
+     true
+    ]
+   },
+   "fails": [
+    "25.1001 go-around soon after takeoff, %",
+    "water takeoff, hot day, spare thrust %"
+   ],
+   "groups_kg": {
+    "wing": 1802,
+    "tail": 375,
+    "engines": 526,
+    "propellers": 424,
+    "propulsion_systems": 188,
+    "fuel_system": 64,
+    "controls": 177,
+    "instruments": 52,
+    "electrical": 421,
+    "avionics": 210,
+    "hydraulics": 104,
+    "furnishings": 180,
+    "air_and_ice": 86,
+    "body": 1602,
+    "cargo_body": 405,
+    "gear": 979,
+    "nacelles": 160,
+    "floats": 219,
+    "mooring": 16,
+    "booms": 449,
+    "salt_protection": 55,
+    "legs_kneeling_ramps": 72,
+    "small_parts_left_out": 434,
+    "transport_rules_allowance": 335,
+    "growth": 467
+   }
+  },
+  {
+   "name": "+ lighter water limit",
+   "inputs": {
+    "run_kg": 15000,
+    "prop_q": 0.8,
+    "sfc": 0.9,
+    "kg": 166.9307955542901,
+    "skin_m2": 0.21704399364898586,
+    "air": 0.66,
+    "water": 0.8,
+    "aspect": 13.5,
+    "wing_loading": 180,
+    "kw": 1271.018408203125
+   },
+   "run_kg": 15000,
+   "water_kg": 12000,
+   "land_kg": 14250,
+   "span_m": 33.5,
+   "area_m2": 83.3,
+   "length_m": 21.2,
+   "hull_m": [
+    14.9,
+    2.32,
+    3.52
+   ],
+   "kw": 1271,
+   "prop_m": 3.43,
+   "empty_kg": 9763,
+   "empty_share": 0.651,
+   "drag_m2": 3.2,
+   "trips": {
+    "strict": {
+     "cargo_kg": 1415,
+     "cruise_kt": 145,
+     "start_kg": 15000,
+     "arrive_kg": 13281,
+     "leave_island_kg": 11865,
+     "fuel_kg": 3622,
+     "zero_fuel_kg": 11378
+    },
+    "expected": {
+     "cargo_kg": 1769,
+     "cruise_kt": 140,
+     "start_kg": 15000,
+     "arrive_kg": 13440,
+     "leave_island_kg": 11671,
+     "fuel_kg": 3268,
+     "zero_fuel_kg": 11732
+    },
+    "adverse": {
+     "cargo_kg": 1327,
+     "cruise_kt": 145,
+     "start_kg": 15000,
+     "arrive_kg": 13281,
+     "leave_island_kg": 11954,
+     "fuel_kg": 3711,
+     "zero_fuel_kg": 11289
+    }
+   },
+   "checks": {
+    "25.121a wheels down, %": [
+     1.66,
+     0,
+     true
+    ],
+    "25.121b after takeoff, %": [
+     2.42,
+     2.4,
+     true
+    ],
+    "25.121c wheels and flaps up, %": [
+     2.57,
+     1.2,
+     true
+    ],
+    "25.121d go-around on approach, %": [
+     2.21,
+     2.1,
+     true
+    ],
+    "25.1001 go-around soon after takeoff, %": [
+     1.69,
+     2.1,
+     false
+    ],
+    "25.149 rudder strength, ratio": [
+     2.65,
+     1,
+     true
+    ],
+    "water takeoff, hot day, spare thrust %": [
+     69.34,
+     25,
+     true
+    ],
+    "25.755 floats with any two spaces flooded, share of pairs": [
+     1.0,
+     1,
+     true
+    ],
+    "25.755 worst lean nose or tail, deg": [
+     -16.61,
+     -99,
+     true
+    ],
+    "spare buoyancy, %": [
+     554.93,
+     80,
+     true
+    ],
+    "25.925 propeller to hull, m": [
+     1.09,
+     0.15,
+     true
+    ],
+    "25.925 propeller above still water, m": [
+     1.45,
+     0.457,
+     true
+    ],
+    "fuel fits in the wing, kg": [
+     4781.84,
+     0,
+     true
+    ],
+    "lands within limit": [
+     810.0,
+     -1,
+     true
+    ],
+    "leaves island water within limit, kg": [
+     329.0,
+     0,
+     true
+    ]
+   },
+   "fails": [
+    "25.1001 go-around soon after takeoff, %"
+   ],
+   "groups_kg": {
+    "wing": 1802,
+    "tail": 393,
+    "engines": 520,
+    "propellers": 418,
+    "propulsion_systems": 186,
+    "fuel_system": 64,
+    "controls": 177,
+    "instruments": 52,
+    "electrical": 421,
+    "avionics": 210,
+    "hydraulics": 104,
+    "furnishings": 180,
+    "air_and_ice": 86,
+    "body": 1474,
+    "cargo_body": 383,
+    "gear": 979,
+    "nacelles": 158,
+    "floats": 219,
+    "mooring": 16,
+    "booms": 409,
+    "salt_protection": 50,
+    "legs_kneeling_ramps": 72,
+    "small_parts_left_out": 434,
+    "transport_rules_allowance": 331,
+    "growth": 457
+   }
+  },
+  {
+   "name": "+ 2032 materials",
+   "inputs": {
+    "run_kg": 15000,
+    "prop_q": 0.8,
+    "sfc": 0.9,
+    "kg": 166.9307955542901,
+    "skin_m2": 0.21704399364898586,
+    "air": 0.66,
+    "water": 0.8,
+    "material": "IMPROVED",
+    "aspect": 13.5,
+    "wing_loading": 180,
+    "kw": 1271.018408203125
+   },
+   "run_kg": 15000,
+   "water_kg": 12000,
+   "land_kg": 14250,
+   "span_m": 33.5,
+   "area_m2": 83.3,
+   "length_m": 21.2,
+   "hull_m": [
+    14.9,
+    2.32,
+    3.52
+   ],
+   "kw": 1271,
+   "prop_m": 3.43,
+   "empty_kg": 8946,
+   "empty_share": 0.596,
+   "drag_m2": 3.2,
+   "trips": {
+    "strict": {
+     "cargo_kg": 2290,
+     "cruise_kt": 140,
+     "start_kg": 15000,
+     "arrive_kg": 13270,
+     "leave_island_kg": 10980,
+     "fuel_kg": 3564,
+     "zero_fuel_kg": 11436
+    },
+    "expected": {
+     "cargo_kg": 2640,
+     "cruise_kt": 140,
+     "start_kg": 15000,
+     "arrive_kg": 13440,
+     "leave_island_kg": 10800,
+     "fuel_kg": 3214,
+     "zero_fuel_kg": 11786
+    },
+    "adverse": {
+     "cargo_kg": 2202,
+     "cruise_kt": 145,
+     "start_kg": 15000,
+     "arrive_kg": 13281,
+     "leave_island_kg": 11079,
+     "fuel_kg": 3652,
+     "zero_fuel_kg": 11348
+    }
+   },
+   "checks": {
+    "25.121a wheels down, %": [
+     1.66,
+     0,
+     true
+    ],
+    "25.121b after takeoff, %": [
+     2.42,
+     2.4,
+     true
+    ],
+    "25.121c wheels and flaps up, %": [
+     2.57,
+     1.2,
+     true
+    ],
+    "25.121d go-around on approach, %": [
+     2.21,
+     2.1,
+     true
+    ],
+    "25.1001 go-around soon after takeoff, %": [
+     1.69,
+     2.1,
+     false
+    ],
+    "25.149 rudder strength, ratio": [
+     2.65,
+     1,
+     true
+    ],
+    "water takeoff, hot day, spare thrust %": [
+     69.34,
+     25,
+     true
+    ],
+    "25.755 floats with any two spaces flooded, share of pairs": [
+     1.0,
+     1,
+     true
+    ],
+    "25.755 worst lean nose or tail, deg": [
+     -16.61,
+     -99,
+     true
+    ],
+    "spare buoyancy, %": [
+     554.93,
+     80,
+     true
+    ],
+    "25.925 propeller to hull, m": [
+     1.09,
+     0.15,
+     true
+    ],
+    "25.925 propeller above still water, m": [
+     1.45,
+     0.457,
+     true
+    ],
+    "fuel fits in the wing, kg": [
+     4835.84,
+     0,
+     true
+    ],
+    "lands within limit": [
+     810.0,
+     -1,
+     true
+    ],
+    "leaves island water within limit, kg": [
+     1200.0,
+     0,
+     true
+    ]
+   },
+   "fails": [
+    "25.1001 go-around soon after takeoff, %"
+   ],
+   "groups_kg": {
+    "wing": 1575,
+    "tail": 344,
+    "engines": 520,
+    "propellers": 418,
+    "propulsion_systems": 186,
+    "fuel_system": 64,
+    "controls": 177,
+    "instruments": 52,
+    "electrical": 421,
+    "avionics": 210,
+    "hydraulics": 104,
+    "furnishings": 180,
+    "air_and_ice": 86,
+    "body": 1137,
+    "cargo_body": 343,
+    "gear": 979,
+    "nacelles": 140,
+    "floats": 193,
+    "mooring": 16,
+    "booms": 361,
+    "salt_protection": 50,
+    "legs_kneeling_ramps": 72,
+    "small_parts_left_out": 434,
+    "transport_rules_allowance": 299,
+    "growth": 418
+   }
+  },
+  {
+   "name": "+ one engine rests, back at 3,000 m",
+   "inputs": {
+    "run_kg": 15000,
+    "prop_q": 0.8,
+    "sfc": 0.9,
+    "kg": 166.9307955542901,
+    "skin_m2": 0.21704399364898586,
+    "water": 0.8,
+    "material": "IMPROVED",
+    "rest": 1,
+    "aspect": 13.5,
+    "wing_loading": 180,
+    "kw": 1271.018408203125
+   },
+   "run_kg": 15000,
+   "water_kg": 12000,
+   "land_kg": 14250,
+   "span_m": 33.5,
+   "area_m2": 83.3,
+   "length_m": 21.2,
+   "hull_m": [
+    14.9,
+    2.32,
+    3.52
+   ],
+   "kw": 1271,
+   "prop_m": 3.43,
+   "empty_kg": 8946,
+   "empty_share": 0.596,
+   "drag_m2": 3.2,
+   "trips": {
+    "strict": {
+     "cargo_kg": 2495,
+     "cruise_kt": 120,
+     "start_kg": 15000,
+     "arrive_kg": 13348,
+     "leave_island_kg": 10853,
+     "fuel_kg": 3359,
+     "zero_fuel_kg": 11641
+    },
+    "expected": {
+     "cargo_kg": 2854,
+     "cruise_kt": 120,
+     "start_kg": 15000,
+     "arrive_kg": 13530,
+     "leave_island_kg": 10677,
+     "fuel_kg": 3000,
+     "zero_fuel_kg": 12000
+    },
+    "adverse": {
+     "cargo_kg": 2393,
+     "cruise_kt": 120,
+     "start_kg": 15000,
+     "arrive_kg": 13348,
+     "leave_island_kg": 10956,
+     "fuel_kg": 3461,
+     "zero_fuel_kg": 11539
+    }
+   },
+   "checks": {
+    "25.121a wheels down, %": [
+     1.66,
+     0,
+     true
+    ],
+    "25.121b after takeoff, %": [
+     2.42,
+     2.4,
+     true
+    ],
+    "25.121c wheels and flaps up, %": [
+     2.57,
+     1.2,
+     true
+    ],
+    "25.121d go-around on approach, %": [
+     2.21,
+     2.1,
+     true
+    ],
+    "25.1001 go-around soon after takeoff, %": [
+     1.69,
+     2.1,
+     false
+    ],
+    "25.149 rudder strength, ratio": [
+     2.65,
+     1,
+     true
+    ],
+    "water takeoff, hot day, spare thrust %": [
+     69.34,
+     25,
+     true
+    ],
+    "25.755 floats with any two spaces flooded, share of pairs": [
+     1.0,
+     1,
+     true
+    ],
+    "25.755 worst lean nose or tail, deg": [
+     -16.61,
+     -99,
+     true
+    ],
+    "spare buoyancy, %": [
+     554.93,
+     80,
+     true
+    ],
+    "25.925 propeller to hull, m": [
+     1.09,
+     0.15,
+     true
+    ],
+    "25.925 propeller above still water, m": [
+     1.45,
+     0.457,
+     true
+    ],
+    "fuel fits in the wing, kg": [
+     5049.84,
+     0,
+     true
+    ],
+    "lands within limit": [
+     720.0,
+     -1,
+     true
+    ],
+    "leaves island water within limit, kg": [
+     1323.0,
+     0,
+     true
+    ]
+   },
+   "fails": [
+    "25.1001 go-around soon after takeoff, %"
+   ],
+   "groups_kg": {
+    "wing": 1575,
+    "tail": 344,
+    "engines": 520,
+    "propellers": 418,
+    "propulsion_systems": 186,
+    "fuel_system": 64,
+    "controls": 177,
+    "instruments": 52,
+    "electrical": 421,
+    "avionics": 210,
+    "hydraulics": 104,
+    "furnishings": 180,
+    "air_and_ice": 86,
+    "body": 1137,
+    "cargo_body": 343,
+    "gear": 979,
+    "nacelles": 140,
+    "floats": 193,
+    "mooring": 16,
+    "booms": 361,
+    "salt_protection": 50,
+    "legs_kneeling_ramps": 72,
+    "small_parts_left_out": 434,
+    "transport_rules_allowance": 299,
+    "growth": 418
+   }
+  },
+  {
+   "name": "Better engine",
+   "inputs": {
+    "run_kg": 17000,
+    "prop_q": 0.8,
+    "sfc": 0.9,
+    "kg": 125.83021579591522,
+    "aspect": 13.5,
+    "wing_loading": 180,
+    "kw": 1471.8024755859376
+   },
+   "run_kg": 17000,
+   "water_kg": 15640,
+   "land_kg": 16150,
+   "span_m": 35.7,
+   "area_m2": 94.4,
+   "length_m": 23.0,
+   "hull_m": [
+    16.3,
+    2.54,
+    3.84
+   ],
+   "kw": 1472,
+   "prop_m": 3.69,
+   "empty_kg": 11130,
+   "empty_share": 0.655,
+   "drag_m2": 3.94,
+   "trips": {
+    "strict": {
+     "cargo_kg": 631,
+     "cruise_kt": 130,
+     "start_kg": 17000,
+     "arrive_kg": 14663,
+     "leave_island_kg": 14032,
+     "fuel_kg": 5039,
+     "zero_fuel_kg": 11961
+    },
+    "expected": {
+     "cargo_kg": 1161,
+     "cruise_kt": 125,
+     "start_kg": 17000,
+     "arrive_kg": 14907,
+     "leave_island_kg": 13746,
+     "fuel_kg": 4509,
+     "zero_fuel_kg": 12491
+    },
+    "adverse": {
+     "cargo_kg": 483,
+     "cruise_kt": 130,
+     "start_kg": 17000,
+     "arrive_kg": 14663,
+     "leave_island_kg": 14180,
+     "fuel_kg": 5187,
+     "zero_fuel_kg": 11813
+    }
+   },
+   "checks": {
+    "25.121a wheels down, %": [
+     1.63,
+     0,
+     true
+    ],
+    "25.121b after takeoff, %": [
+     2.42,
+     2.4,
+     true
+    ],
+    "25.121c wheels and flaps up, %": [
+     2.45,
+     1.2,
+     true
+    ],
+    "25.121d go-around on approach, %": [
+     2.17,
+     2.1,
+     true
+    ],
+    "25.1001 go-around soon after takeoff, %": [
+     1.64,
+     2.1,
+     false
+    ],
+    "25.149 rudder strength, ratio": [
+     2.53,
+     1,
+     true
+    ],
+    "water takeoff, hot day, spare thrust %": [
+     42.22,
+     25,
+     true
+    ],
+    "25.755 floats with any two spaces flooded, share of pairs": [
+     1.0,
+     1,
+     true
+    ],
+    "25.755 worst lean nose or tail, deg": [
+     -16.61,
+     -99,
+     true
+    ],
+    "spare buoyancy, %": [
+     554.93,
+     80,
+     true
+    ],
+    "25.925 propeller to hull, m": [
+     1.22,
+     0.15,
+     true
+    ],
+    "25.925 propeller above still water, m": [
+     1.61,
+     0.457,
+     true
+    ],
+    "fuel fits in the wing, kg": [
+     5203.34,
+     0,
+     true
+    ],
+    "lands within limit": [
+     1243.0,
+     -1,
+     true
+    ],
+    "leaves island water within limit, kg": [
+     1894.0,
+     0,
+     true
+    ]
+   },
+   "fails": [
+    "25.1001 go-around soon after takeoff, %"
+   ],
+   "groups_kg": {
+    "wing": 2087,
+    "tail": 445,
+    "engines": 602,
+    "propellers": 497,
+    "propulsion_systems": 215,
+    "fuel_system": 69,
+    "controls": 193,
+    "instruments": 57,
+    "electrical": 458,
+    "avionics": 229,
+    "hydraulics": 113,
+    "furnishings": 188,
+    "air_and_ice": 86,
+    "body": 1798,
+    "cargo_body": 447,
+    "gear": 1077,
+    "nacelles": 183,
+    "floats": 248,
+    "mooring": 17,
+    "booms": 488,
+    "salt_protection": 60,
+    "legs_kneeling_ramps": 79,
+    "small_parts_left_out": 472,
+    "transport_rules_allowance": 373,
+    "growth": 524
+   }
+  },
+  {
+   "name": "+ smoother skin",
+   "inputs": {
+    "run_kg": 17000,
+    "prop_q": 0.8,
+    "sfc": 0.9,
+    "kg": 165.15215823213873,
+    "skin_m2": 0.23593165461734103,
+    "aspect": 13.5,
+    "wing_loading": 180,
+    "kw": 1448.804912109375
+   },
+   "run_kg": 17000,
+   "water_kg": 15640,
+   "land_kg": 16150,
+   "span_m": 35.7,
+   "area_m2": 94.4,
+   "length_m": 23.0,
+   "hull_m": [
+    16.3,
+    2.54,
+    3.84
+   ],
+   "kw": 1449,
+   "prop_m": 3.66,
+   "empty_kg": 11143,
+   "empty_share": 0.655,
+   "drag_m2": 3.71,
+   "trips": {
+    "strict": {
+     "cargo_kg": 762,
+     "cruise_kt": 130,
+     "start_kg": 17000,
+     "arrive_kg": 14725,
+     "leave_island_kg": 13963,
+     "fuel_kg": 4894,
+     "zero_fuel_kg": 12106
+    },
+    "expected": {
+     "cargo_kg": 1274,
+     "cruise_kt": 130,
+     "start_kg": 17000,
+     "arrive_kg": 14969,
+     "leave_island_kg": 13695,
+     "fuel_kg": 4382,
+     "zero_fuel_kg": 12618
+    },
+    "adverse": {
+     "cargo_kg": 621,
+     "cruise_kt": 135,
+     "start_kg": 17000,
+     "arrive_kg": 14734,
+     "leave_island_kg": 14113,
+     "fuel_kg": 5036,
+     "zero_fuel_kg": 11964
+    }
+   },
+   "checks": {
+    "25.121a wheels down, %": [
+     1.62,
+     0,
+     true
+    ],
+    "25.121b after takeoff, %": [
+     2.42,
+     2.4,
+     true
+    ],
+    "25.121c wheels and flaps up, %": [
+     2.54,
+     1.2,
+     true
+    ],
+    "25.121d go-around on approach, %": [
+     2.2,
+     2.1,
+     true
+    ],
+    "25.1001 go-around soon after takeoff, %": [
+     1.68,
+     2.1,
+     false
+    ],
+    "25.149 rudder strength, ratio": [
+     2.57,
+     1,
+     true
+    ],
+    "water takeoff, hot day, spare thrust %": [
+     40.83,
+     25,
+     true
+    ],
+    "25.755 floats with any two spaces flooded, share of pairs": [
+     1.0,
+     1,
+     true
+    ],
+    "25.755 worst lean nose or tail, deg": [
+     -16.61,
+     -99,
+     true
+    ],
+    "spare buoyancy, %": [
+     554.93,
+     80,
+     true
+    ],
+    "25.925 propeller to hull, m": [
+     1.23,
+     0.15,
+     true
+    ],
+    "25.925 propeller above still water, m": [
+     1.62,
+     0.457,
+     true
+    ],
+    "fuel fits in the wing, kg": [
+     5330.34,
+     0,
+     true
+    ],
+    "lands within limit": [
+     1181.0,
+     -1,
+     true
+    ],
+    "leaves island water within limit, kg": [
+     1945.0,
+     0,
+     true
+    ]
+   },
+   "fails": [
+    "25.1001 go-around soon after takeoff, %"
+   ],
+   "groups_kg": {
+    "wing": 2087,
+    "tail": 445,
+    "engines": 593,
+    "propellers": 488,
+    "propulsion_systems": 212,
+    "fuel_system": 69,
+    "controls": 193,
+    "instruments": 57,
+    "electrical": 458,
+    "avionics": 229,
+    "hydraulics": 113,
+    "furnishings": 188,
+    "air_and_ice": 86,
+    "body": 1798,
+    "cargo_body": 447,
+    "gear": 1077,
+    "nacelles": 181,
+    "floats": 248,
+    "mooring": 17,
+    "booms": 488,
+    "salt_protection": 60,
+    "legs_kneeling_ramps": 79,
+    "small_parts_left_out": 472,
+    "transport_rules_allowance": 373,
+    "growth": 523
+   }
+  },
+  {
+   "name": "+ 6,000 m",
+   "inputs": {
+    "run_kg": 17000,
+    "prop_q": 0.8,
+    "sfc": 0.9,
+    "kg": 180.15215823213873,
+    "skin_m2": 0.23593165461734103,
+    "air": 0.66,
+    "aspect": 13.5,
+    "wing_loading": 180,
+    "kw": 1448.804912109375
+   },
+   "run_kg": 17000,
+   "water_kg": 15640,
+   "land_kg": 16150,
+   "span_m": 35.7,
+   "area_m2": 94.4,
+   "length_m": 23.0,
+   "hull_m": [
+    16.3,
+    2.54,
+    3.84
+   ],
+   "kw": 1449,
+   "prop_m": 3.66,
+   "empty_kg": 11158,
+   "empty_share": 0.656,
+   "drag_m2": 3.71,
+   "trips": {
+    "strict": {
+     "cargo_kg": 1487,
+     "cruise_kt": 140,
+     "start_kg": 17000,
+     "arrive_kg": 15022,
+     "leave_island_kg": 13535,
+     "fuel_kg": 4155,
+     "zero_fuel_kg": 12845
+    },
+    "expected": {
+     "cargo_kg": 1895,
+     "cruise_kt": 140,
+     "start_kg": 17000,
+     "arrive_kg": 15216,
+     "leave_island_kg": 13321,
+     "fuel_kg": 3747,
+     "zero_fuel_kg": 13253
+    },
+    "adverse": {
+     "cargo_kg": 1385,
+     "cruise_kt": 145,
+     "start_kg": 17000,
+     "arrive_kg": 15033,
+     "leave_island_kg": 13648,
+     "fuel_kg": 4257,
+     "zero_fuel_kg": 12743
+    }
+   },
+   "checks": {
+    "25.121a wheels down, %": [
+     1.62,
+     0,
+     true
+    ],
+    "25.121b after takeoff, %": [
+     2.42,
+     2.4,
+     true
+    ],
+    "25.121c wheels and flaps up, %": [
+     2.54,
+     1.2,
+     true
+    ],
+    "25.121d go-around on approach, %": [
+     2.2,
+     2.1,
+     true
+    ],
+    "25.1001 go-around soon after takeoff, %": [
+     1.68,
+     2.1,
+     false
+    ],
+    "25.149 rudder strength, ratio": [
+     2.57,
+     1,
+     true
+    ],
+    "water takeoff, hot day, spare thrust %": [
+     40.83,
+     25,
+     true
+    ],
+    "25.755 floats with any two spaces flooded, share of pairs": [
+     1.0,
+     1,
+     true
+    ],
+    "25.755 worst lean nose or tail, deg": [
+     -16.61,
+     -99,
+     true
+    ],
+    "spare buoyancy, %": [
+     554.93,
+     80,
+     true
+    ],
+    "25.925 propeller to hull, m": [
+     1.23,
+     0.15,
+     true
+    ],
+    "25.925 propeller above still water, m": [
+     1.62,
+     0.457,
+     true
+    ],
+    "fuel fits in the wing, kg": [
+     5965.34,
+     0,
+     true
+    ],
+    "lands within limit": [
+     934.0,
+     -1,
+     true
+    ],
+    "leaves island water within limit, kg": [
+     2319.0,
+     0,
+     true
+    ]
+   },
+   "fails": [
+    "25.1001 go-around soon after takeoff, %"
+   ],
+   "groups_kg": {
+    "wing": 2087,
+    "tail": 445,
+    "engines": 593,
+    "propellers": 488,
+    "propulsion_systems": 212,
+    "fuel_system": 69,
+    "controls": 193,
+    "instruments": 57,
+    "electrical": 458,
+    "avionics": 229,
+    "hydraulics": 113,
+    "furnishings": 188,
+    "air_and_ice": 86,
+    "body": 1798,
+    "cargo_body": 447,
+    "gear": 1077,
+    "nacelles": 181,
+    "floats": 248,
+    "mooring": 17,
+    "booms": 488,
+    "salt_protection": 60,
+    "legs_kneeling_ramps": 79,
+    "small_parts_left_out": 472,
+    "transport_rules_allowance": 373,
+    "growth": 523
+   }
+  },
+  {
+   "name": "+ lighter water limit",
+   "inputs": {
+    "run_kg": 17000,
+    "prop_q": 0.8,
+    "sfc": 0.9,
+    "kg": 180.15215823213873,
+    "skin_m2": 0.23593165461734103,
+    "air": 0.66,
+    "water": 0.8,
+    "aspect": 13.5,
+    "wing_loading": 180,
+    "kw": 1432.3780810546875
+   },
+   "run_kg": 17000,
+   "water_kg": 13600,
+   "land_kg": 16150,
+   "span_m": 35.7,
+   "area_m2": 94.4,
+   "length_m": 22.1,
+   "hull_m": [
+    15.5,
+    2.42,
+    3.67
+   ],
+   "kw": 1432,
+   "prop_m": 3.64,
+   "empty_kg": 10930,
+   "empty_share": 0.643,
+   "drag_m2": 3.54,
+   "trips": {
+    "strict": {
+     "cargo_kg": 1819,
+     "cruise_kt": 145,
+     "start_kg": 17000,
+     "arrive_kg": 15070,
+     "leave_island_kg": 13250,
+     "fuel_kg": 4050,
+     "zero_fuel_kg": 12950
+    },
+    "expected": {
+     "cargo_kg": 2213,
+     "cruise_kt": 140,
+     "start_kg": 17000,
+     "arrive_kg": 15247,
+     "leave_island_kg": 13034,
+     "fuel_kg": 3656,
+     "zero_fuel_kg": 13344
+    },
+    "adverse": {
+     "cargo_kg": 1721,
+     "cruise_kt": 145,
+     "start_kg": 17000,
+     "arrive_kg": 15070,
+     "leave_island_kg": 13349,
+     "fuel_kg": 4149,
+     "zero_fuel_kg": 12851
+    }
+   },
+   "checks": {
+    "25.121a wheels down, %": [
+     1.69,
+     0,
+     true
+    ],
+    "25.121b after takeoff, %": [
+     2.42,
+     2.4,
+     true
+    ],
+    "25.121c wheels and flaps up, %": [
+     2.6,
+     1.2,
+     true
+    ],
+    "25.121d go-around on approach, %": [
+     2.22,
+     2.1,
+     true
+    ],
+    "25.1001 go-around soon after takeoff, %": [
+     1.7,
+     2.1,
+     false
+    ],
+    "25.149 rudder strength, ratio": [
+     2.72,
+     1,
+     true
+    ],
+    "water takeoff, hot day, spare thrust %": [
+     71.8,
+     25,
+     true
+    ],
+    "25.755 floats with any two spaces flooded, share of pairs": [
+     1.0,
+     1,
+     true
+    ],
+    "25.755 worst lean nose or tail, deg": [
+     -16.61,
+     -99,
+     true
+    ],
+    "spare buoyancy, %": [
+     554.93,
+     80,
+     true
+    ],
+    "25.925 propeller to hull, m": [
+     1.1,
+     0.15,
+     true
+    ],
+    "25.925 propeller above still water, m": [
+     1.47,
+     0.457,
+     true
+    ],
+    "fuel fits in the wing, kg": [
+     6056.34,
+     0,
+     true
+    ],
+    "lands within limit": [
+     903.0,
+     -1,
+     true
+    ],
+    "leaves island water within limit, kg": [
+     566.0,
+     0,
+     true
+    ]
+   },
+   "fails": [
+    "25.1001 go-around soon after takeoff, %"
+   ],
+   "groups_kg": {
+    "wing": 2087,
+    "tail": 466,
+    "engines": 586,
+    "propellers": 481,
+    "propulsion_systems": 210,
+    "fuel_system": 69,
+    "controls": 193,
+    "instruments": 57,
+    "electrical": 458,
+    "avionics": 229,
+    "hydraulics": 113,
+    "furnishings": 188,
+    "air_and_ice": 86,
+    "body": 1655,
+    "cargo_body": 422,
+    "gear": 1077,
+    "nacelles": 178,
+    "floats": 248,
+    "mooring": 17,
+    "booms": 444,
+    "salt_protection": 54,
+    "legs_kneeling_ramps": 79,
+    "small_parts_left_out": 472,
+    "transport_rules_allowance": 369,
+    "growth": 512
+   }
+  },
+  {
+   "name": "+ 2032 materials",
+   "inputs": {
+    "run_kg": 17000,
+    "prop_q": 0.8,
+    "sfc": 0.9,
+    "kg": 180.15215823213873,
+    "skin_m2": 0.23593165461734103,
+    "air": 0.66,
+    "water": 0.8,
+    "material": "IMPROVED",
+    "aspect": 13.5,
+    "wing_loading": 180,
+    "kw": 1432.3780810546875
+   },
+   "run_kg": 17000,
+   "water_kg": 13600,
+   "land_kg": 16150,
+   "span_m": 35.7,
+   "area_m2": 94.4,
+   "length_m": 22.1,
+   "hull_m": [
+    15.5,
+    2.42,
+    3.67
+   ],
+   "kw": 1432,
+   "prop_m": 3.64,
+   "empty_kg": 10003,
+   "empty_share": 0.588,
+   "drag_m2": 3.54,
+   "trips": {
+    "strict": {
+     "cargo_kg": 2810,
+     "cruise_kt": 140,
+     "start_kg": 17000,
+     "arrive_kg": 15057,
+     "leave_island_kg": 12247,
+     "fuel_kg": 3986,
+     "zero_fuel_kg": 13014
+    },
+    "expected": {
+     "cargo_kg": 3201,
+     "cruise_kt": 140,
+     "start_kg": 17000,
+     "arrive_kg": 15247,
+     "leave_island_kg": 12046,
+     "fuel_kg": 3596,
+     "zero_fuel_kg": 13404
+    },
+    "adverse": {
+     "cargo_kg": 2714,
+     "cruise_kt": 145,
+     "start_kg": 17000,
+     "arrive_kg": 15070,
+     "leave_island_kg": 12356,
+     "fuel_kg": 4083,
+     "zero_fuel_kg": 12917
+    }
+   },
+   "checks": {
+    "25.121a wheels down, %": [
+     1.69,
+     0,
+     true
+    ],
+    "25.121b after takeoff, %": [
+     2.42,
+     2.4,
+     true
+    ],
+    "25.121c wheels and flaps up, %": [
+     2.6,
+     1.2,
+     true
+    ],
+    "25.121d go-around on approach, %": [
+     2.22,
+     2.1,
+     true
+    ],
+    "25.1001 go-around soon after takeoff, %": [
+     1.7,
+     2.1,
+     false
+    ],
+    "25.149 rudder strength, ratio": [
+     2.72,
+     1,
+     true
+    ],
+    "water takeoff, hot day, spare thrust %": [
+     71.8,
+     25,
+     true
+    ],
+    "25.755 floats with any two spaces flooded, share of pairs": [
+     1.0,
+     1,
+     true
+    ],
+    "25.755 worst lean nose or tail, deg": [
+     -16.61,
+     -99,
+     true
+    ],
+    "spare buoyancy, %": [
+     554.93,
+     80,
+     true
+    ],
+    "25.925 propeller to hull, m": [
+     1.1,
+     0.15,
+     true
+    ],
+    "25.925 propeller above still water, m": [
+     1.47,
+     0.457,
+     true
+    ],
+    "fuel fits in the wing, kg": [
+     6116.34,
+     0,
+     true
+    ],
+    "lands within limit": [
+     903.0,
+     -1,
+     true
+    ],
+    "leaves island water within limit, kg": [
+     1554.0,
+     0,
+     true
+    ]
+   },
+   "fails": [
+    "25.1001 go-around soon after takeoff, %"
+   ],
+   "groups_kg": {
+    "wing": 1824,
+    "tail": 408,
+    "engines": 586,
+    "propellers": 481,
+    "propulsion_systems": 210,
+    "fuel_system": 69,
+    "controls": 193,
+    "instruments": 57,
+    "electrical": 458,
+    "avionics": 229,
+    "hydraulics": 113,
+    "furnishings": 188,
+    "air_and_ice": 86,
+    "body": 1276,
+    "cargo_body": 378,
+    "gear": 1077,
+    "nacelles": 157,
+    "floats": 219,
+    "mooring": 17,
+    "booms": 393,
+    "salt_protection": 54,
+    "legs_kneeling_ramps": 79,
+    "small_parts_left_out": 472,
+    "transport_rules_allowance": 333,
+    "growth": 468
+   }
+  },
+  {
+   "name": "+ one engine rests, back at 3,000 m",
+   "inputs": {
+    "run_kg": 17000,
+    "prop_q": 0.8,
+    "sfc": 0.9,
+    "kg": 180.15215823213873,
+    "skin_m2": 0.23593165461734103,
+    "water": 0.8,
+    "material": "IMPROVED",
+    "rest": 1,
+    "aspect": 13.5,
+    "wing_loading": 180,
+    "kw": 1432.3780810546875
+   },
+   "run_kg": 17000,
+   "water_kg": 13600,
+   "land_kg": 16150,
+   "span_m": 35.7,
+   "area_m2": 94.4,
+   "length_m": 22.1,
+   "hull_m": [
+    15.5,
+    2.42,
+    3.67
+   ],
+   "kw": 1432,
+   "prop_m": 3.64,
+   "empty_kg": 10003,
+   "empty_share": 0.588,
+   "drag_m2": 3.54,
+   "trips": {
+    "strict": {
+     "cargo_kg": 3043,
+     "cruise_kt": 120,
+     "start_kg": 17000,
+     "arrive_kg": 15146,
+     "leave_island_kg": 12103,
+     "fuel_kg": 3754,
+     "zero_fuel_kg": 13246
+    },
+    "expected": {
+     "cargo_kg": 3443,
+     "cruise_kt": 120,
+     "start_kg": 17000,
+     "arrive_kg": 15350,
+     "leave_island_kg": 11907,
+     "fuel_kg": 3353,
+     "zero_fuel_kg": 13647
+    },
+    "adverse": {
+     "cargo_kg": 2929,
+     "cruise_kt": 120,
+     "start_kg": 17000,
+     "arrive_kg": 15146,
+     "leave_island_kg": 12217,
+     "fuel_kg": 3868,
+     "zero_fuel_kg": 13132
+    }
+   },
+   "checks": {
+    "25.121a wheels down, %": [
+     1.69,
+     0,
+     true
+    ],
+    "25.121b after takeoff, %": [
+     2.42,
+     2.4,
+     true
+    ],
+    "25.121c wheels and flaps up, %": [
+     2.6,
+     1.2,
+     true
+    ],
+    "25.121d go-around on approach, %": [
+     2.22,
+     2.1,
+     true
+    ],
+    "25.1001 go-around soon after takeoff, %": [
+     1.7,
+     2.1,
+     false
+    ],
+    "25.149 rudder strength, ratio": [
+     2.72,
+     1,
+     true
+    ],
+    "water takeoff, hot day, spare thrust %": [
+     71.8,
+     25,
+     true
+    ],
+    "25.755 floats with any two spaces flooded, share of pairs": [
+     1.0,
+     1,
+     true
+    ],
+    "25.755 worst lean nose or tail, deg": [
+     -16.61,
+     -99,
+     true
+    ],
+    "spare buoyancy, %": [
+     554.93,
+     80,
+     true
+    ],
+    "25.925 propeller to hull, m": [
+     1.1,
+     0.15,
+     true
+    ],
+    "25.925 propeller above still water, m": [
+     1.47,
+     0.457,
+     true
+    ],
+    "fuel fits in the wing, kg": [
+     6359.34,
+     0,
+     true
+    ],
+    "lands within limit": [
+     800.0,
+     -1,
+     true
+    ],
+    "leaves island water within limit, kg": [
+     1693.0,
+     0,
+     true
+    ]
+   },
+   "fails": [
+    "25.1001 go-around soon after takeoff, %"
+   ],
+   "groups_kg": {
+    "wing": 1824,
+    "tail": 408,
+    "engines": 586,
+    "propellers": 481,
+    "propulsion_systems": 210,
+    "fuel_system": 69,
+    "controls": 193,
+    "instruments": 57,
+    "electrical": 458,
+    "avionics": 229,
+    "hydraulics": 113,
+    "furnishings": 188,
+    "air_and_ice": 86,
+    "body": 1276,
+    "cargo_body": 378,
+    "gear": 1077,
+    "nacelles": 157,
+    "floats": 219,
+    "mooring": 17,
+    "booms": 393,
+    "salt_protection": 54,
+    "legs_kneeling_ramps": 79,
+    "small_parts_left_out": 472,
+    "transport_rules_allowance": 333,
+    "growth": 468
+   }
+  },
+  {
+   "name": "Better engine",
+   "inputs": {
+    "run_kg": 20000,
+    "prop_q": 0.8,
+    "sfc": 0.9,
+    "kg": 140.22937259025787,
+    "aspect": 13.5,
+    "wing_loading": 180,
+    "kw": 1719.39873046875
+   },
+   "run_kg": 20000,
+   "water_kg": 18400,
+   "land_kg": 19000,
+   "span_m": 38.7,
+   "area_m2": 111.1,
+   "length_m": 24.4,
+   "hull_m": [
+    17.2,
+    2.68,
+    4.05
+   ],
+   "kw": 1719,
+   "prop_m": 3.99,
+   "empty_kg": 12912,
+   "empty_share": 0.646,
+   "drag_m2": 4.52,
+   "trips": {
+    "strict": {
+     "cargo_kg": 1050,
+     "cruise_kt": 130,
+     "start_kg": 20000,
+     "arrive_kg": 17283,
+     "leave_island_kg": 16233,
+     "fuel_kg": 5838,
+     "zero_fuel_kg": 14162
+    },
+    "expected": {
+     "cargo_kg": 1662,
+     "cruise_kt": 130,
+     "start_kg": 20000,
+     "arrive_kg": 17575,
+     "leave_island_kg": 15913,
+     "fuel_kg": 5226,
+     "zero_fuel_kg": 14774
+    },
+    "adverse": {
+     "cargo_kg": 879,
+     "cruise_kt": 130,
+     "start_kg": 20000,
+     "arrive_kg": 17283,
+     "leave_island_kg": 16404,
+     "fuel_kg": 6009,
+     "zero_fuel_kg": 13991
+    }
+   },
+   "checks": {
+    "25.121a wheels down, %": [
+     1.67,
+     0,
+     true
+    ],
+    "25.121b after takeoff, %": [
+     2.42,
+     2.4,
+     true
+    ],
+    "25.121c wheels and flaps up, %": [
+     2.49,
+     1.2,
+     true
+    ],
+    "25.121d go-around on approach, %": [
+     2.19,
+     2.1,
+     true
+    ],
+    "25.1001 go-around soon after takeoff, %": [
+     1.66,
+     2.1,
+     false
+    ],
+    "25.149 rudder strength, ratio": [
+     2.62,
+     1,
+     true
+    ],
+    "water takeoff, hot day, spare thrust %": [
+     44.39,
+     25,
+     true
+    ],
+    "25.755 floats with any two spaces flooded, share of pairs": [
+     1.0,
+     1,
+     true
+    ],
+    "25.755 worst lean nose or tail, deg": [
+     -16.61,
+     -99,
+     true
+    ],
+    "spare buoyancy, %": [
+     554.93,
+     80,
+     true
+    ],
+    "25.925 propeller to hull, m": [
+     1.24,
+     0.15,
+     true
+    ],
+    "25.925 propeller above still water, m": [
+     1.65,
+     0.457,
+     true
+    ],
+    "fuel fits in the wing, kg": [
+     7167.55,
+     0,
+     true
+    ],
+    "lands within limit": [
+     1425.0,
+     -1,
+     true
+    ],
+    "leaves island water within limit, kg": [
+     2487.0,
+     0,
+     true
+    ]
+   },
+   "fails": [
+    "25.1001 go-around soon after takeoff, %"
+   ],
+   "groups_kg": {
+    "wing": 2528,
+    "tail": 557,
+    "engines": 703,
+    "propellers": 596,
+    "propulsion_systems": 252,
+    "fuel_system": 76,
+    "controls": 215,
+    "instruments": 63,
+    "electrical": 510,
+    "avionics": 255,
+    "hydraulics": 126,
+    "furnishings": 199,
+    "air_and_ice": 86,
+    "body": 2090,
+    "cargo_body": 507,
+    "gear": 1221,
+    "nacelles": 214,
+    "floats": 292,
+    "mooring": 19,
+    "booms": 544,
+    "salt_protection": 66,
+    "legs_kneeling_ramps": 88,
+    "small_parts_left_out": 526,
+    "transport_rules_allowance": 432,
+    "growth": 608
+   }
+  },
+  {
+   "name": "+ smoother skin",
+   "inputs": {
+    "run_kg": 20000,
+    "prop_q": 0.8,
+    "sfc": 0.9,
+    "kg": 184.05105152471344,
+    "skin_m2": 0.26293007360673354,
+    "aspect": 13.5,
+    "wing_loading": 180,
+    "kw": 1693.76162109375
+   },
+   "run_kg": 20000,
+   "water_kg": 18400,
+   "land_kg": 19000,
+   "span_m": 38.7,
+   "area_m2": 111.1,
+   "length_m": 24.4,
+   "hull_m": [
+    17.2,
+    2.68,
+    4.05
+   ],
+   "kw": 1694,
+   "prop_m": 3.96,
+   "empty_kg": 12927,
+   "empty_share": 0.646,
+   "drag_m2": 4.25,
+   "trips": {
+    "strict": {
+     "cargo_kg": 1197,
+     "cruise_kt": 130,
+     "start_kg": 20000,
+     "arrive_kg": 17352,
+     "leave_island_kg": 16155,
+     "fuel_kg": 5676,
+     "zero_fuel_kg": 14324
+    },
+    "expected": {
+     "cargo_kg": 1791,
+     "cruise_kt": 130,
+     "start_kg": 20000,
+     "arrive_kg": 17636,
+     "leave_island_kg": 15846,
+     "fuel_kg": 5083,
+     "zero_fuel_kg": 14917
+    },
+    "adverse": {
+     "cargo_kg": 1037,
+     "cruise_kt": 135,
+     "start_kg": 20000,
+     "arrive_kg": 17364,
+     "leave_island_kg": 16328,
+     "fuel_kg": 5837,
+     "zero_fuel_kg": 14163
+    }
+   },
+   "checks": {
+    "25.121a wheels down, %": [
+     1.66,
+     0,
+     true
+    ],
+    "25.121b after takeoff, %": [
+     2.42,
+     2.4,
+     true
+    ],
+    "25.121c wheels and flaps up, %": [
+     2.57,
+     1.2,
+     true
+    ],
+    "25.121d go-around on approach, %": [
+     2.21,
+     2.1,
+     true
+    ],
+    "25.1001 go-around soon after takeoff, %": [
+     1.69,
+     2.1,
+     false
+    ],
+    "25.149 rudder strength, ratio": [
+     2.66,
+     1,
+     true
+    ],
+    "water takeoff, hot day, spare thrust %": [
+     43.11,
+     25,
+     true
+    ],
+    "25.755 floats with any two spaces flooded, share of pairs": [
+     1.0,
+     1,
+     true
+    ],
+    "25.755 worst lean nose or tail, deg": [
+     -16.61,
+     -99,
+     true
+    ],
+    "spare buoyancy, %": [
+     554.93,
+     80,
+     true
+    ],
+    "25.925 propeller to hull, m": [
+     1.25,
+     0.15,
+     true
+    ],
+    "25.925 propeller above still water, m": [
+     1.67,
+     0.457,
+     true
+    ],
+    "fuel fits in the wing, kg": [
+     7310.55,
+     0,
+     true
+    ],
+    "lands within limit": [
+     1364.0,
+     -1,
+     true
+    ],
+    "leaves island water within limit, kg": [
+     2554.0,
+     0,
+     true
+    ]
+   },
+   "fails": [
+    "25.1001 go-around soon after takeoff, %"
+   ],
+   "groups_kg": {
+    "wing": 2528,
+    "tail": 557,
+    "engines": 693,
+    "propellers": 586,
+    "propulsion_systems": 248,
+    "fuel_system": 76,
+    "controls": 215,
+    "instruments": 63,
+    "electrical": 510,
+    "avionics": 255,
+    "hydraulics": 126,
+    "furnishings": 199,
+    "air_and_ice": 86,
+    "body": 2090,
+    "cargo_body": 507,
+    "gear": 1221,
+    "nacelles": 211,
+    "floats": 292,
+    "mooring": 19,
+    "booms": 544,
+    "salt_protection": 66,
+    "legs_kneeling_ramps": 88,
+    "small_parts_left_out": 526,
+    "transport_rules_allowance": 432,
+    "growth": 607
+   }
+  },
+  {
+   "name": "+ 6,000 m",
+   "inputs": {
+    "run_kg": 20000,
+    "prop_q": 0.8,
+    "sfc": 0.9,
+    "kg": 199.05105152471344,
+    "skin_m2": 0.26293007360673354,
+    "air": 0.66,
+    "aspect": 13.5,
+    "wing_loading": 180,
+    "kw": 1693.76162109375
+   },
+   "run_kg": 20000,
+   "water_kg": 18400,
+   "land_kg": 19000,
+   "span_m": 38.7,
+   "area_m2": 111.1,
+   "length_m": 24.4,
+   "hull_m": [
+    17.2,
+    2.68,
+    4.05
+   ],
+   "kw": 1694,
+   "prop_m": 3.96,
+   "empty_kg": 12942,
+   "empty_share": 0.647,
+   "drag_m2": 4.25,
+   "trips": {
+    "strict": {
+     "cargo_kg": 2044,
+     "cruise_kt": 145,
+     "start_kg": 20000,
+     "arrive_kg": 17710,
+     "leave_island_kg": 15666,
+     "fuel_kg": 4814,
+     "zero_fuel_kg": 15186
+    },
+    "expected": {
+     "cargo_kg": 2514,
+     "cruise_kt": 140,
+     "start_kg": 20000,
+     "arrive_kg": 17921,
+     "leave_island_kg": 15407,
+     "fuel_kg": 4344,
+     "zero_fuel_kg": 15656
+    },
+    "adverse": {
+     "cargo_kg": 1926,
+     "cruise_kt": 145,
+     "start_kg": 20000,
+     "arrive_kg": 17710,
+     "leave_island_kg": 15783,
+     "fuel_kg": 4932,
+     "zero_fuel_kg": 15068
+    }
+   },
+   "checks": {
+    "25.121a wheels down, %": [
+     1.66,
+     0,
+     true
+    ],
+    "25.121b after takeoff, %": [
+     2.42,
+     2.4,
+     true
+    ],
+    "25.121c wheels and flaps up, %": [
+     2.57,
+     1.2,
+     true
+    ],
+    "25.121d go-around on approach, %": [
+     2.21,
+     2.1,
+     true
+    ],
+    "25.1001 go-around soon after takeoff, %": [
+     1.69,
+     2.1,
+     false
+    ],
+    "25.149 rudder strength, ratio": [
+     2.66,
+     1,
+     true
+    ],
+    "water takeoff, hot day, spare thrust %": [
+     43.11,
+     25,
+     true
+    ],
+    "25.755 floats with any two spaces flooded, share of pairs": [
+     1.0,
+     1,
+     true
+    ],
+    "25.755 worst lean nose or tail, deg": [
+     -16.61,
+     -99,
+     true
+    ],
+    "spare buoyancy, %": [
+     554.93,
+     80,
+     true
+    ],
+    "25.925 propeller to hull, m": [
+     1.25,
+     0.15,
+     true
+    ],
+    "25.925 propeller above still water, m": [
+     1.67,
+     0.457,
+     true
+    ],
+    "fuel fits in the wing, kg": [
+     8049.55,
+     0,
+     true
+    ],
+    "lands within limit": [
+     1079.0,
+     -1,
+     true
+    ],
+    "leaves island water within limit, kg": [
+     2993.0,
+     0,
+     true
+    ]
+   },
+   "fails": [
+    "25.1001 go-around soon after takeoff, %"
+   ],
+   "groups_kg": {
+    "wing": 2528,
+    "tail": 557,
+    "engines": 693,
+    "propellers": 586,
+    "propulsion_systems": 248,
+    "fuel_system": 76,
+    "controls": 215,
+    "instruments": 63,
+    "electrical": 510,
+    "avionics": 255,
+    "hydraulics": 126,
+    "furnishings": 199,
+    "air_and_ice": 86,
+    "body": 2090,
+    "cargo_body": 507,
+    "gear": 1221,
+    "nacelles": 211,
+    "floats": 292,
+    "mooring": 19,
+    "booms": 544,
+    "salt_protection": 66,
+    "legs_kneeling_ramps": 88,
+    "small_parts_left_out": 526,
+    "transport_rules_allowance": 432,
+    "growth": 607
+   }
+  },
+  {
+   "name": "+ lighter water limit",
+   "inputs": {
+    "run_kg": 20000,
+    "prop_q": 0.8,
+    "sfc": 0.9,
+    "kg": 199.05105152471344,
+    "skin_m2": 0.26293007360673354,
+    "air": 0.66,
+    "water": 0.8,
+    "aspect": 13.5,
+    "wing_loading": 180,
+    "kw": 1674.631640625
+   },
+   "run_kg": 20000,
+   "water_kg": 16000,
+   "land_kg": 19000,
+   "span_m": 38.7,
+   "area_m2": 111.1,
+   "length_m": 23.5,
+   "hull_m": [
+    16.4,
+    2.56,
+    3.87
+   ],
+   "kw": 1675,
+   "prop_m": 3.93,
+   "empty_kg": 12681,
+   "empty_share": 0.634,
+   "drag_m2": 4.06,
+   "trips": {
+    "strict": {
+     "cargo_kg": 2425,
+     "cruise_kt": 145,
+     "start_kg": 20000,
+     "arrive_kg": 17753,
+     "leave_island_kg": 15328,
+     "fuel_kg": 4693,
+     "zero_fuel_kg": 15307
+    },
+    "expected": {
+     "cargo_kg": 2879,
+     "cruise_kt": 140,
+     "start_kg": 20000,
+     "arrive_kg": 17958,
+     "leave_island_kg": 15078,
+     "fuel_kg": 4239,
+     "zero_fuel_kg": 15761
+    },
+    "adverse": {
+     "cargo_kg": 2311,
+     "cruise_kt": 145,
+     "start_kg": 20000,
+     "arrive_kg": 17753,
+     "leave_island_kg": 15442,
+     "fuel_kg": 4807,
+     "zero_fuel_kg": 15193
+    }
+   },
+   "checks": {
+    "25.121a wheels down, %": [
+     1.73,
+     0,
+     true
+    ],
+    "25.121b after takeoff, %": [
+     2.42,
+     2.4,
+     true
+    ],
+    "25.121c wheels and flaps up, %": [
+     2.63,
+     1.2,
+     true
+    ],
+    "25.121d go-around on approach, %": [
+     2.23,
+     2.1,
+     true
+    ],
+    "25.1001 go-around soon after takeoff, %": [
+     1.72,
+     2.1,
+     false
+    ],
+    "25.149 rudder strength, ratio": [
+     2.81,
+     1,
+     true
+    ],
+    "water takeoff, hot day, spare thrust %": [
+     75.74,
+     25,
+     true
+    ],
+    "25.755 floats with any two spaces flooded, share of pairs": [
+     1.0,
+     1,
+     true
+    ],
+    "25.755 worst lean nose or tail, deg": [
+     -16.61,
+     -99,
+     true
+    ],
+    "spare buoyancy, %": [
+     554.93,
+     80,
+     true
+    ],
+    "25.925 propeller to hull, m": [
+     1.12,
+     0.15,
+     true
+    ],
+    "25.925 propeller above still water, m": [
+     1.51,
+     0.457,
+     true
+    ],
+    "fuel fits in the wing, kg": [
+     8154.55,
+     0,
+     true
+    ],
+    "lands within limit": [
+     1042.0,
+     -1,
+     true
+    ],
+    "leaves island water within limit, kg": [
+     922.0,
+     0,
+     true
+    ]
+   },
+   "fails": [
+    "25.1001 go-around soon after takeoff, %"
+   ],
+   "groups_kg": {
+    "wing": 2528,
+    "tail": 584,
+    "engines": 685,
+    "propellers": 578,
+    "propulsion_systems": 245,
+    "fuel_system": 76,
+    "controls": 215,
+    "instruments": 63,
+    "electrical": 510,
+    "avionics": 255,
+    "hydraulics": 126,
+    "furnishings": 199,
+    "air_and_ice": 86,
+    "body": 1924,
+    "cargo_body": 478,
+    "gear": 1221,
+    "nacelles": 209,
+    "floats": 292,
+    "mooring": 19,
+    "booms": 495,
+    "salt_protection": 60,
+    "legs_kneeling_ramps": 88,
+    "small_parts_left_out": 526,
+    "transport_rules_allowance": 428,
+    "growth": 594
+   }
+  },
+  {
+   "name": "+ 2032 materials",
+   "inputs": {
+    "run_kg": 20000,
+    "prop_q": 0.8,
+    "sfc": 0.9,
+    "kg": 199.05105152471344,
+    "skin_m2": 0.26293007360673354,
+    "air": 0.66,
+    "water": 0.8,
+    "material": "IMPROVED",
+    "aspect": 13.5,
+    "wing_loading": 180,
+    "kw": 1674.631640625
+   },
+   "run_kg": 20000,
+   "water_kg": 16000,
+   "land_kg": 19000,
+   "span_m": 38.7,
+   "area_m2": 111.1,
+   "length_m": 23.5,
+   "hull_m": [
+    16.4,
+    2.56,
+    3.87
+   ],
+   "kw": 1675,
+   "prop_m": 3.93,
+   "empty_kg": 11587,
+   "empty_share": 0.579,
+   "drag_m2": 4.06,
+   "trips": {
+    "strict": {
+     "cargo_kg": 3593,
+     "cruise_kt": 145,
+     "start_kg": 20000,
+     "arrive_kg": 17753,
+     "leave_island_kg": 14160,
+     "fuel_kg": 4620,
+     "zero_fuel_kg": 15380
+    },
+    "expected": {
+     "cargo_kg": 4045,
+     "cruise_kt": 140,
+     "start_kg": 20000,
+     "arrive_kg": 17958,
+     "leave_island_kg": 13913,
+     "fuel_kg": 4168,
+     "zero_fuel_kg": 15832
+    },
+    "adverse": {
+     "cargo_kg": 3483,
+     "cruise_kt": 145,
+     "start_kg": 20000,
+     "arrive_kg": 17753,
+     "leave_island_kg": 14270,
+     "fuel_kg": 4730,
+     "zero_fuel_kg": 15270
+    }
+   },
+   "checks": {
+    "25.121a wheels down, %": [
+     1.73,
+     0,
+     true
+    ],
+    "25.121b after takeoff, %": [
+     2.42,
+     2.4,
+     true
+    ],
+    "25.121c wheels and flaps up, %": [
+     2.63,
+     1.2,
+     true
+    ],
+    "25.121d go-around on approach, %": [
+     2.23,
+     2.1,
+     true
+    ],
+    "25.1001 go-around soon after takeoff, %": [
+     1.72,
+     2.1,
+     false
+    ],
+    "25.149 rudder strength, ratio": [
+     2.81,
+     1,
+     true
+    ],
+    "water takeoff, hot day, spare thrust %": [
+     75.74,
+     25,
+     true
+    ],
+    "25.755 floats with any two spaces flooded, share of pairs": [
+     1.0,
+     1,
+     true
+    ],
+    "25.755 worst lean nose or tail, deg": [
+     -16.61,
+     -99,
+     true
+    ],
+    "spare buoyancy, %": [
+     554.93,
+     80,
+     true
+    ],
+    "25.925 propeller to hull, m": [
+     1.12,
+     0.15,
+     true
+    ],
+    "25.925 propeller above still water, m": [
+     1.51,
+     0.457,
+     true
+    ],
+    "fuel fits in the wing, kg": [
+     8225.55,
+     0,
+     true
+    ],
+    "lands within limit": [
+     1042.0,
+     -1,
+     true
+    ],
+    "leaves island water within limit, kg": [
+     2087.0,
+     0,
+     true
+    ]
+   },
+   "fails": [
+    "25.1001 go-around soon after takeoff, %"
+   ],
+   "groups_kg": {
+    "wing": 2209,
+    "tail": 511,
+    "engines": 685,
+    "propellers": 578,
+    "propulsion_systems": 245,
+    "fuel_system": 76,
+    "controls": 215,
+    "instruments": 63,
+    "electrical": 510,
+    "avionics": 255,
+    "hydraulics": 126,
+    "furnishings": 199,
+    "air_and_ice": 86,
+    "body": 1484,
+    "cargo_body": 429,
+    "gear": 1221,
+    "nacelles": 184,
+    "floats": 257,
+    "mooring": 19,
+    "booms": 437,
+    "salt_protection": 60,
+    "legs_kneeling_ramps": 88,
+    "small_parts_left_out": 526,
+    "transport_rules_allowance": 384,
+    "growth": 542
+   }
+  },
+  {
+   "name": "+ one engine rests, back at 3,000 m",
+   "inputs": {
+    "run_kg": 20000,
+    "prop_q": 0.8,
+    "sfc": 0.9,
+    "kg": 199.05105152471344,
+    "skin_m2": 0.26293007360673354,
+    "water": 0.8,
+    "material": "IMPROVED",
+    "rest": 1,
+    "aspect": 13.5,
+    "wing_loading": 180,
+    "kw": 1674.631640625
+   },
+   "run_kg": 20000,
+   "water_kg": 16000,
+   "land_kg": 19000,
+   "span_m": 38.7,
+   "area_m2": 111.1,
+   "length_m": 23.5,
+   "hull_m": [
+    16.4,
+    2.56,
+    3.87
+   ],
+   "kw": 1675,
+   "prop_m": 3.93,
+   "empty_kg": 11587,
+   "empty_share": 0.579,
+   "drag_m2": 4.06,
+   "trips": {
+    "strict": {
+     "cargo_kg": 3866,
+     "cruise_kt": 120,
+     "start_kg": 20000,
+     "arrive_kg": 17842,
+     "leave_island_kg": 13976,
+     "fuel_kg": 4347,
+     "zero_fuel_kg": 15653
+    },
+    "expected": {
+     "cargo_kg": 4330,
+     "cruise_kt": 120,
+     "start_kg": 20000,
+     "arrive_kg": 18079,
+     "leave_island_kg": 13750,
+     "fuel_kg": 3884,
+     "zero_fuel_kg": 16116
+    },
+    "adverse": {
+     "cargo_kg": 3735,
+     "cruise_kt": 120,
+     "start_kg": 20000,
+     "arrive_kg": 17842,
+     "leave_island_kg": 14107,
+     "fuel_kg": 4478,
+     "zero_fuel_kg": 15522
+    }
+   },
+   "checks": {
+    "25.121a wheels down, %": [
+     1.73,
+     0,
+     true
+    ],
+    "25.121b after takeoff, %": [
+     2.42,
+     2.4,
+     true
+    ],
+    "25.121c wheels and flaps up, %": [
+     2.63,
+     1.2,
+     true
+    ],
+    "25.121d go-around on approach, %": [
+     2.23,
+     2.1,
+     true
+    ],
+    "25.1001 go-around soon after takeoff, %": [
+     1.72,
+     2.1,
+     false
+    ],
+    "25.149 rudder strength, ratio": [
+     2.81,
+     1,
+     true
+    ],
+    "water takeoff, hot day, spare thrust %": [
+     75.74,
+     25,
+     true
+    ],
+    "25.755 floats with any two spaces flooded, share of pairs": [
+     1.0,
+     1,
+     true
+    ],
+    "25.755 worst lean nose or tail, deg": [
+     -16.61,
+     -99,
+     true
+    ],
+    "spare buoyancy, %": [
+     554.93,
+     80,
+     true
+    ],
+    "25.925 propeller to hull, m": [
+     1.12,
+     0.15,
+     true
+    ],
+    "25.925 propeller above still water, m": [
+     1.51,
+     0.457,
+     true
+    ],
+    "fuel fits in the wing, kg": [
+     8509.55,
+     0,
+     true
+    ],
+    "lands within limit": [
+     921.0,
+     -1,
+     true
+    ],
+    "leaves island water within limit, kg": [
+     2250.0,
+     0,
+     true
+    ]
+   },
+   "fails": [
+    "25.1001 go-around soon after takeoff, %"
+   ],
+   "groups_kg": {
+    "wing": 2209,
+    "tail": 511,
+    "engines": 685,
+    "propellers": 578,
+    "propulsion_systems": 245,
+    "fuel_system": 76,
+    "controls": 215,
+    "instruments": 63,
+    "electrical": 510,
+    "avionics": 255,
+    "hydraulics": 126,
+    "furnishings": 199,
+    "air_and_ice": 86,
+    "body": 1484,
+    "cargo_body": 429,
+    "gear": 1221,
+    "nacelles": 184,
+    "floats": 257,
+    "mooring": 19,
+    "booms": 437,
+    "salt_protection": 60,
+    "legs_kneeling_ramps": 88,
+    "small_parts_left_out": 526,
+    "transport_rules_allowance": 384,
+    "growth": 542
+   }
+  }
+ ],
+ "albatross": [
+  {
+   "takeoff_kg": 17010,
+   "empty_kg": 9480,
+   "drag_m2": 2.97,
+   "kw": 1268,
+   "climb_after_takeoff_pct": -0.62,
+   "trips": {
+    "strict": {
+     "cargo_kg": 2430,
+     "cruise_kt": 140,
+     "start_kg": 17010,
+     "arrive_kg": 14652,
+     "leave_island_kg": 12222,
+     "fuel_kg": 4900,
+     "zero_fuel_kg": 12110
+    },
+    "expected": {
+     "cargo_kg": 2928,
+     "cruise_kt": 140,
+     "start_kg": 17010,
+     "arrive_kg": 14892,
+     "leave_island_kg": 11964,
+     "fuel_kg": 4402,
+     "zero_fuel_kg": 12608
+    },
+    "adverse": {
+     "cargo_kg": 2302,
+     "cruise_kt": 145,
+     "start_kg": 17010,
+     "arrive_kg": 14666,
+     "leave_island_kg": 12364,
+     "fuel_kg": 5028,
+     "zero_fuel_kg": 11982
+    }
+   }
+  },
+  {
+   "takeoff_kg": 17010,
+   "empty_kg": 9780,
+   "drag_m2": 4.09,
+   "kw": 1268,
+   "climb_after_takeoff_pct": -1.43,
+   "trips": {
+    "strict": {
+     "cargo_kg": 1464,
+     "cruise_kt": 130,
+     "start_kg": 17010,
+     "arrive_kg": 14348,
+     "leave_island_kg": 12884,
+     "fuel_kg": 5566,
+     "zero_fuel_kg": 11444
+    },
+    "expected": {
+     "cargo_kg": 2053,
+     "cruise_kt": 125,
+     "start_kg": 17010,
+     "arrive_kg": 14618,
+     "leave_island_kg": 12566,
+     "fuel_kg": 4977,
+     "zero_fuel_kg": 12033
+    },
+    "adverse": {
+     "cargo_kg": 1302,
+     "cruise_kt": 130,
+     "start_kg": 17010,
+     "arrive_kg": 14348,
+     "leave_island_kg": 13046,
+     "fuel_kg": 5728,
+     "zero_fuel_kg": 11282
+    }
+   }
+  },
+  {
+   "takeoff_kg": 13882,
+   "empty_kg": 9079,
+   "drag_m2": 2.97,
+   "kw": 1268,
+   "climb_after_takeoff_pct": 2.26,
+   "trips": {
+    "strict": {
+     "cargo_kg": -39,
+     "cruise_kt": 135,
+     "start_kg": 13882,
+     "arrive_kg": 11741,
+     "leave_island_kg": 11779,
+     "fuel_kg": 4642,
+     "zero_fuel_kg": 9240
+    },
+    "expected": {
+     "cargo_kg": 444,
+     "cruise_kt": 135,
+     "start_kg": 13882,
+     "arrive_kg": 11967,
+     "leave_island_kg": 11523,
+     "fuel_kg": 4159,
+     "zero_fuel_kg": 9723
+    },
+    "adverse": {
+     "cargo_kg": -169,
+     "cruise_kt": 140,
+     "start_kg": 13882,
+     "arrive_kg": 11749,
+     "leave_island_kg": 11918,
+     "fuel_kg": 4772,
+     "zero_fuel_kg": 9110
+    }
+   }
+  },
+  {
+   "takeoff_kg": 13882,
+   "empty_kg": 9379,
+   "drag_m2": 4.09,
+   "kw": 1268,
+   "climb_after_takeoff_pct": 1.45,
+   "trips": {
+    "strict": {
+     "cargo_kg": -964,
+     "cruise_kt": 125,
+     "start_kg": 13882,
+     "arrive_kg": 11468,
+     "leave_island_kg": 12432,
+     "fuel_kg": 5267,
+     "zero_fuel_kg": 8615
+    },
+    "expected": {
+     "cargo_kg": -395,
+     "cruise_kt": 125,
+     "start_kg": 13882,
+     "arrive_kg": 11736,
+     "leave_island_kg": 12131,
+     "fuel_kg": 4698,
+     "zero_fuel_kg": 9184
+    },
+    "adverse": {
+     "cargo_kg": -1132,
+     "cruise_kt": 125,
+     "start_kg": 13882,
+     "arrive_kg": 11468,
+     "leave_island_kg": 12600,
+     "fuel_kg": 5435,
+     "zero_fuel_kg": 8447
+    }
+   }
+  }
+ ]
+}

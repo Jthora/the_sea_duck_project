@@ -96,18 +96,18 @@ Amphibious use is central to the design and to humanitarian missions.
 UID: GOAL-4
 STATUS: Proposed
 BASIS: >>>
-Owner decision, 2026-12-29 (docs/decisions.md). Cargo amounts are our suggestion.
+Owner decision, 2026-12-29 (docs/decisions.md), including the cargo amounts.
 <<<
 VERIFICATION: >>>
-Mission packages AP-016 and AP-017, then flight test.
+Mission packages AP-016 to AP-018, then flight test.
 <<<
 OWNER: Not assigned
 TITLE: Mainland Ecuador to the Galapagos with cargo
 STATEMENT: >>>
-The aircraft shall carry cargo from an airport in mainland Ecuador to the Galapagos, 1,200 km (650 nm), with full reserves, unload it, and fly back. Suggested target: return without refuelling, carrying at least 2,200 kg of cargo and people. Fallback: 500 kg of cargo, refuelling on the islands.
+The aircraft shall carry cargo from an airport in mainland Ecuador to the Galapagos, 1,200 km (650 nm), with full reserves, unload it, and fly back. It shall return without refuelling. Minimum: 1,000 kg of cargo. Target: 2,000 kg. Stretch: 3,000 kg. The crew is not counted as cargo.
 <<<
 RATIONALE: >>>
-The owner's benchmark: an aircraft that cannot make this trip cannot do its job. AP-016 shows about 400 kg today with refuelling, and no cargo without it.
+The owner's benchmark: an aircraft that cannot make this trip cannot do its job. AP-018 gives about 1,600 kg at 17 tonnes with near-term improvements, and almost none with today's technology.
 <<<
 
 [REQUIREMENT]
