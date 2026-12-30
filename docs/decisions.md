@@ -50,8 +50,9 @@ What has been settled, what is still open, and what earlier reports got wrong. N
 | Topic | Value | Source |
 |---|---|---|
 | Size | Span 22.9 m (75 ft), length 19.9 m (65 ft), wing area 61 m² | [Dimensions](research/sea-duck-dimensions.md) |
-| Weight | 15 to 17 tonnes at takeoff from a runway. From water, plan on 14.3 tonnes for the 17-tonne version, with hull frames strong enough to land at 15.1. The reference aircraft stays at 8,618 kg | [AP-022](../analysis/AP-022_generator-2/README.md), [AP-020](../analysis/AP-020_large-hull-water/README.md) |
+| Weight | 15 to 17 tonnes at takeoff from a runway. From water, plan on 14.4 tonnes for the 17-tonne version, with hull frames strong enough to land at 15.1. The reference aircraft stays at 8,618 kg | [AP-022](../analysis/AP-022_generator-2/README.md), [AP-020](../analysis/AP-020_large-hull-water/README.md) |
 | Engine and cruise | Two GE CT7-9C, 1,394 kW each, cruising at 5,400 m with oxygen for the crew. We have not confirmed that this engine is still made, so the mounting should also take a PW120A | [AP-021](../analysis/AP-021_engine-and-altitude/README.md) |
+| Wing | 35.2 m span, 103 m², with struts. The wing must keep at least 90% of its calculated twist stiffness, or it could flutter | [AP-024](../analysis/AP-024_long-wing/README.md) |
 | Cargo | Goal of 1,000 kg over about 600 nm. **No design meets it yet;** the best trial carries about 500 kg over 200 nm | [Closure check](../analysis/AP-005_closure/README.md) |
 | Empty weight | 7,220 kg for the concept. A slimmer redesign might reach 6,200 kg (5,550 to 6,850), not yet drawn | [Airframe summary](research/airframe-think-tank/README.md) |
 | Drag area | 3.2 m² for the concept and 2.6 m² for the slimmer redesign. Calculated, not measured | [Drag report](research/airframe-think-tank/2-drag.md) |

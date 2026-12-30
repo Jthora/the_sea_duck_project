@@ -1,0 +1,232 @@
+{
+ "status": "estimate, not approved for any use",
+ "cases": {
+  "Generator's own wing weights": {
+   "long": {
+    "expected": 1148,
+    "strict": 696,
+    "bad_day": 587,
+    "takeoff_kg": 16836,
+    "empty_kg": 11598
+   },
+   "short": {
+    "expected": 408,
+    "strict": -53,
+    "bad_day": -169,
+    "takeoff_kg": 15832,
+    "empty_kg": 11345
+   },
+   "longer_wing_brings_kg": {
+    "expected": 740,
+    "strict": 749,
+    "bad_day": 756
+   }
+  },
+  "Difference from loads, carbon": {
+   "long": {
+    "expected": 1202,
+    "strict": 750,
+    "bad_day": 641,
+    "takeoff_kg": 16836,
+    "empty_kg": 11548
+   },
+   "short": {
+    "expected": 408,
+    "strict": -53,
+    "bad_day": -169,
+    "takeoff_kg": 15832,
+    "empty_kg": 11345
+   },
+   "longer_wing_brings_kg": {
+    "expected": 794,
+    "strict": 803,
+    "bad_day": 810
+   }
+  },
+  "Difference from loads, metal": {
+   "long": {
+    "expected": 1071,
+    "strict": 619,
+    "bad_day": 509,
+    "takeoff_kg": 16836,
+    "empty_kg": 11671
+   },
+   "short": {
+    "expected": 408,
+    "strict": -53,
+    "bad_day": -169,
+    "takeoff_kg": 15832,
+    "empty_kg": 11345
+   },
+   "longer_wing_brings_kg": {
+    "expected": 663,
+    "strict": 672,
+    "bad_day": 678
+   }
+  },
+  "Both wings from loads, carbon": {
+   "long": {
+    "expected": 1665,
+    "strict": 1216,
+    "bad_day": 1108,
+    "takeoff_kg": 16836,
+    "empty_kg": 11109
+   },
+   "short": {
+    "expected": 876,
+    "strict": 418,
+    "bad_day": 304,
+    "takeoff_kg": 15832,
+    "empty_kg": 10906
+   },
+   "longer_wing_brings_kg": {
+    "expected": 789,
+    "strict": 798,
+    "bad_day": 804
+   }
+  },
+  "Both wings from loads, metal": {
+   "long": {
+    "expected": 759,
+    "strict": 305,
+    "bad_day": 194,
+    "takeoff_kg": 16836,
+    "empty_kg": 11966
+   },
+   "short": {
+    "expected": 94,
+    "strict": -371,
+    "bad_day": -488,
+    "takeoff_kg": 15832,
+    "empty_kg": 11640
+   },
+   "longer_wing_brings_kg": {
+    "expected": 665,
+    "strict": 676,
+    "bad_day": 682
+   }
+  },
+  "Difference from loads, metal, half as much again": {
+   "long": {
+    "expected": 925,
+    "strict": 471,
+    "bad_day": 361,
+    "takeoff_kg": 16836,
+    "empty_kg": 11810
+   },
+   "short": {
+    "expected": 408,
+    "strict": -53,
+    "bad_day": -169,
+    "takeoff_kg": 15832,
+    "empty_kg": 11345
+   },
+   "longer_wing_brings_kg": {
+    "expected": 517,
+    "strict": 524,
+    "bad_day": 530
+   }
+  },
+  "Metal difference, with spray strips": {
+   "long": {
+    "expected": 1030,
+    "strict": 576,
+    "bad_day": 467,
+    "takeoff_kg": 16824,
+    "empty_kg": 11692
+   },
+   "short": {
+    "expected": 370,
+    "strict": -93,
+    "bad_day": -209,
+    "takeoff_kg": 15821,
+    "empty_kg": 11366
+   },
+   "longer_wing_brings_kg": {
+    "expected": 660,
+    "strict": 669,
+    "bad_day": 676
+   }
+  },
+  "Generator's weights, with spray strips": {
+   "long": {
+    "expected": 1107,
+    "strict": 654,
+    "bad_day": 545,
+    "takeoff_kg": 16824,
+    "empty_kg": 11619
+   },
+   "short": {
+    "expected": 370,
+    "strict": -93,
+    "bad_day": -209,
+    "takeoff_kg": 15821,
+    "empty_kg": 11366
+   },
+   "longer_wing_brings_kg": {
+    "expected": 737,
+    "strict": 747,
+    "bad_day": 754
+   }
+  },
+  "Kinder climb rule of V-15": {
+   "long": {
+    "expected": 1303,
+    "strict": 850,
+    "bad_day": 741,
+    "takeoff_kg": 17000,
+    "empty_kg": 11598
+   },
+   "short": {
+    "expected": 532,
+    "strict": 75,
+    "bad_day": -36,
+    "takeoff_kg": 15998,
+    "empty_kg": 11345
+   },
+   "longer_wing_brings_kg": {
+    "expected": 771,
+    "strict": 775,
+    "bad_day": 777
+   }
+  }
+ },
+ "break_even_kg": {
+  "expected": 820,
+  "strict": 828,
+  "bad_day": 828
+ },
+ "other_lengths_generator_weights": {
+  "11": {
+   "span_m": 33.7,
+   "expected": 730,
+   "strict": 275,
+   "bad_day": 165,
+   "takeoff_kg": 16286,
+   "empty_kg": 11456
+  },
+  "13": {
+   "span_m": 36.6,
+   "expected": 1200,
+   "strict": 751,
+   "bad_day": 643,
+   "takeoff_kg": 17000,
+   "empty_kg": 11736
+  },
+  "14": {
+   "span_m": 38.0,
+   "expected": 1095,
+   "strict": 649,
+   "bad_day": 542,
+   "takeoff_kg": 17000,
+   "empty_kg": 11869
+  }
+ },
+ "short_wing_with_PW119C": {
+  "expected": 657,
+  "strict": 125,
+  "bad_day": -3,
+  "takeoff_kg": 17000,
+  "empty_kg": 11603
+ }
+}

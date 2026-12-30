@@ -1,0 +1,384 @@
+{
+ "status": "estimate, not approved for any use",
+ "taken": "2026-12-29 23:07 CST",
+ "source": "analysis/AP-022_generator-2/generate2.py",
+ "sha256": "7ee8ace4d24485bc9fbe03f355663d6386f12ffa05e6dde46d333afbe30b0286",
+ "rows": {
+  "long": {
+   "run_kg": 17000,
+   "climb_limited_kg": 16836,
+   "water_kg": 14300.0,
+   "water_landing_kg": 15100.0,
+   "land_kg": 16150.0,
+   "aspect": 12,
+   "length_scale": 1.1838859028995954,
+   "hull_width_m": 2.4648504498369572,
+   "span_m": 35.161962919661306,
+   "wing_m2": 103.03030303030303,
+   "root_m": 3.3724766397342445,
+   "tip_m": 2.2099941616440315,
+   "wing_x_m": 8.931235251474547,
+   "wing_z_m": 3.8546022013586096,
+   "boom_y_m": 4.202203012342113,
+   "engine_z_m": 4.107824243783627,
+   "prop_x_m": 6.084581597952471,
+   "prop_m": 3.5892423701703833,
+   "engine": "CT7-9C",
+   "kw": 1394,
+   "continuous_kw": 1305,
+   "engine_kg": 365.1,
+   "tail_x_m": 20.38651524793103,
+   "tail_chord_m": 1.7986581809205893,
+   "tail_m2": 23.99159224781186,
+   "fins_m2": 21.308065412733544,
+   "fin_rows": [
+    [
+     3.320022334016904,
+     20.257627082244948,
+     1.8302135876034067
+    ],
+    [
+     4.107824243783627,
+     19.4096310511774,
+     3.092429854916101
+    ],
+    [
+     7.03394562291717,
+     20.31229352673565,
+     2.2088784677972155
+    ],
+    [
+     7.540389707767207,
+     20.73629154226942,
+     1.5777703341408678
+    ]
+   ],
+   "float_y_m": 13.71316553866791,
+   "drag_m2": 3.8154453557469146,
+   "empty_kg": 11598,
+   "kit_kg": 64.32194243622351,
+   "home_kg": 12203,
+   "trip": {
+    "cargo_kg": 1148,
+    "cruise_kt": 115,
+    "start_kg": 16836,
+    "arrive_kg": 15064,
+    "leave_island_kg": 13916,
+    "fuel_kg": 3890,
+    "zero_fuel_kg": 12946
+   },
+   "all_trips": {
+    "strict": {
+     "cargo_kg": 696,
+     "speed_kt_eas": 115,
+     "fuel_kg": 4342,
+     "island_arrival_kg": 14867,
+     "island_departure_kg": 14171
+    },
+    "expected": {
+     "cargo_kg": 1148,
+     "speed_kt_eas": 115,
+     "fuel_kg": 3890,
+     "island_arrival_kg": 15064,
+     "island_departure_kg": 13916
+    },
+    "adverse": {
+     "cargo_kg": 587,
+     "speed_kt_eas": 115,
+     "fuel_kg": 4451,
+     "island_arrival_kg": 14867,
+     "island_departure_kg": 14281
+    }
+   },
+   "strict_fuel_kg": 4342,
+   "groups_kg": {
+    "wing": 2077,
+    "tail": 490,
+    "engines": 730,
+    "propellers": 466,
+    "propulsion_systems": 261,
+    "fuel_system": 69,
+    "controls": 193,
+    "instruments": 57,
+    "electrical": 458,
+    "avionics": 229,
+    "hydraulics": 113,
+    "furnishings": 188,
+    "air_and_ice": 238,
+    "body": 1705,
+    "cargo_body": 430,
+    "gear": 1077,
+    "nacelles": 222,
+    "floats": 248,
+    "mooring": 17,
+    "booms": 460,
+    "salt_protection": 56,
+    "legs_kneeling_ramps": 79,
+    "small_parts_left_out": 472,
+    "transport_rules_allowance": 375,
+    "growth": 528,
+    "trapped_fuel_and_oil": 66,
+    "stronger_hull_frames": 94,
+    "stern_foam": 136
+   },
+   "checks": {
+    "25.121a wheels down, %": [
+     1.62,
+     0,
+     true
+    ],
+    "25.121b after takeoff, %": [
+     2.4,
+     2.4,
+     true
+    ],
+    "25.121c wheels and flaps up, %": [
+     2.41,
+     1.2,
+     true
+    ],
+    "25.121d go-around on approach, %": [
+     2.31,
+     2.1,
+     true
+    ],
+    "25.1001 go-around soon after takeoff, %": [
+     1.93,
+     2.1,
+     false
+    ],
+    "25.149 rudder strength, ratio": [
+     2.65,
+     1,
+     true
+    ],
+    "water takeoff, hot day, spare thrust %": [
+     49.7,
+     25,
+     true
+    ],
+    "25.925 propeller to hull, m": [
+     1.18,
+     0.15,
+     true
+    ],
+    "25.925 propeller above still water, m": [
+     1.56,
+     0.457,
+     true
+    ],
+    "fuel fits in the wing, kg": [
+     7286.7,
+     0,
+     true
+    ],
+    "lands within limit": [
+     1086.0,
+     -1,
+     true
+    ],
+    "leaves island water within limit, kg": [
+     19.0,
+     0,
+     true
+    ],
+    "lands on island water with cargo, kg to spare": [
+     36.0,
+     0,
+     true
+    ]
+   },
+   "fails": [
+    "25.1001 go-around soon after takeoff, %"
+   ]
+  },
+  "short": {
+   "run_kg": 17000,
+   "climb_limited_kg": 15832,
+   "water_kg": 14300.0,
+   "water_landing_kg": 15100.0,
+   "land_kg": 16150.0,
+   "aspect": 10.25,
+   "length_scale": 1.1838859028995954,
+   "hull_width_m": 2.4648504498369572,
+   "span_m": 32.497086116459826,
+   "wing_m2": 103.03030303030303,
+   "root_m": 3.634899087621426,
+   "tip_m": 2.38196038696404,
+   "wing_x_m": 8.931235251474547,
+   "wing_z_m": 3.8546022013586096,
+   "boom_y_m": 4.202203012342113,
+   "engine_z_m": 4.107824243783628,
+   "prop_x_m": 6.08458159795247,
+   "prop_m": 3.5892423701703833,
+   "engine": "CT7-9C",
+   "kw": 1394,
+   "continuous_kw": 1305,
+   "engine_kg": 365.1,
+   "tail_x_m": 20.386515247931037,
+   "tail_chord_m": 1.6555786116096498,
+   "tail_m2": 22.083110290365294,
+   "fins_m2": 19.613052511203342,
+   "fin_rows": [
+    [
+     3.3200223340169046,
+     20.330421950841746,
+     1.6846238504098192
+    ],
+    [
+     4.107824243783628,
+     19.532629277427155,
+     2.8464334024165905
+    ],
+    [
+     7.03394562291717,
+     20.400149402628337,
+     2.0331667160118507
+    ],
+    [
+     7.540389707767207,
+     20.799045739335632,
+     1.4522619400084649
+    ]
+   ],
+   "float_y_m": 12.673863585419333,
+   "drag_m2": 3.7601276279791995,
+   "empty_kg": 11345,
+   "kit_kg": 64.32194243622351,
+   "home_kg": 11944,
+   "trip": {
+    "cargo_kg": 408,
+    "cruise_kt": 110,
+    "start_kg": 15832,
+    "arrive_kg": 14074,
+    "leave_island_kg": 13665,
+    "fuel_kg": 3878,
+    "zero_fuel_kg": 11953
+   },
+   "all_trips": {
+    "strict": {
+     "cargo_kg": -53,
+     "speed_kt_eas": 110,
+     "fuel_kg": 4339,
+     "island_arrival_kg": 13874,
+     "island_departure_kg": 13927
+    },
+    "expected": {
+     "cargo_kg": 408,
+     "speed_kt_eas": 110,
+     "fuel_kg": 3878,
+     "island_arrival_kg": 14074,
+     "island_departure_kg": 13665
+    },
+    "adverse": {
+     "cargo_kg": -169,
+     "speed_kt_eas": 110,
+     "fuel_kg": 4456,
+     "island_arrival_kg": 13874,
+     "island_departure_kg": 14043
+    }
+   },
+   "strict_fuel_kg": 4339,
+   "groups_kg": {
+    "wing": 1890,
+    "tail": 455,
+    "engines": 730,
+    "propellers": 466,
+    "propulsion_systems": 261,
+    "fuel_system": 69,
+    "controls": 193,
+    "instruments": 57,
+    "electrical": 458,
+    "avionics": 229,
+    "hydraulics": 113,
+    "furnishings": 188,
+    "air_and_ice": 231,
+    "body": 1705,
+    "cargo_body": 430,
+    "gear": 1077,
+    "nacelles": 222,
+    "floats": 248,
+    "mooring": 17,
+    "booms": 460,
+    "salt_protection": 56,
+    "legs_kneeling_ramps": 79,
+    "small_parts_left_out": 472,
+    "transport_rules_allowance": 362,
+    "growth": 516,
+    "trapped_fuel_and_oil": 66,
+    "stronger_hull_frames": 94,
+    "stern_foam": 136
+   },
+   "checks": {
+    "25.121a wheels down, %": [
+     1.57,
+     0,
+     true
+    ],
+    "25.121b after takeoff, %": [
+     2.4,
+     2.4,
+     true
+    ],
+    "25.121c wheels and flaps up, %": [
+     2.62,
+     1.2,
+     true
+    ],
+    "25.121d go-around on approach, %": [
+     1.59,
+     2.1,
+     false
+    ],
+    "25.1001 go-around soon after takeoff, %": [
+     2.11,
+     2.1,
+     true
+    ],
+    "25.149 rudder strength, ratio": [
+     2.28,
+     1,
+     true
+    ],
+    "water takeoff, hot day, spare thrust %": [
+     48.91,
+     25,
+     true
+    ],
+    "25.925 propeller to hull, m": [
+     1.18,
+     0.15,
+     true
+    ],
+    "25.925 propeller above still water, m": [
+     1.56,
+     0.457,
+     true
+    ],
+    "fuel fits in the wing, kg": [
+     8244.24,
+     0,
+     true
+    ],
+    "lands within limit": [
+     2076.0,
+     -1,
+     true
+    ],
+    "leaves island water within limit, kg": [
+     257.0,
+     0,
+     true
+    ],
+    "lands on island water with cargo, kg to spare": [
+     1026.0,
+     0,
+     true
+    ]
+   },
+   "fails": [
+    "25.121d go-around on approach, %"
+   ]
+  }
+ }
+}

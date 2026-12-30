@@ -1,0 +1,600 @@
+{
+ "status": "estimate, not approved for any use",
+ "speeds_kt": {
+  "cruise_limit": 165.0,
+  "dive": 230.0
+ },
+ "wings": {
+  "long": {
+   "loads": {
+    "pull_up_g": 2.6054910591088323,
+    "extra_g": {
+     "full": 1.54,
+     "full at dive speed": 1.07,
+     "empty": 1.71,
+     "empty at dive speed": 1.19,
+     "light": 1.97,
+     "light at dive speed": 1.37
+    },
+    "engine_and_boom_each_side_kg": 1416,
+    "manoeuvre_speed_kt": 132,
+    "tail_load_kN": 53.9,
+    "side_of_hull_m": 1.05,
+    "strut_meets_wing_m": 6.51,
+    "fuel_kg": 4342,
+    "fuel_reaches_m": 7.05,
+    "weight_with_empty_tanks_kg": 14798
+   },
+   "metal": {
+    "wing_kg": 2414,
+    "box_and_strut_kg": 1805,
+    "parts_kg": {
+     "covers": 1208,
+     "spar webs": 265,
+     "ribs": 180,
+     "leading edge": 133,
+     "trailing edge, fixed": 86,
+     "flaps": 147,
+     "ailerons or rudders": 63,
+     "struts": 331
+    },
+    "strut_tension_kN": 600,
+    "strut_push_kN": 230,
+    "cover_mm": {
+     "at_hull": 4.81,
+     "at_strut": 6.43,
+     "half_way_out": 2.14
+    },
+    "bending_kNm": {
+     "Pull-up, tanks full": {
+      "at_hull": -219,
+      "at_booms": 206,
+      "at_strut": 475,
+      "strut_kN": 600
+     },
+     "Pull-up, tanks empty": {
+      "at_hull": -172,
+      "at_booms": 156,
+      "at_strut": 400,
+      "strut_kN": 571
+     },
+     "Push-over, tanks full": {
+      "at_hull": 84,
+      "at_booms": -79,
+      "at_strut": -182,
+      "strut_kN": -230
+     },
+     "Gust, tanks full": {
+      "at_hull": -213,
+      "at_booms": 201,
+      "at_strut": 463,
+      "strut_kN": 585
+     },
+     "Gust, tanks empty, 3 t of cargo": {
+      "at_hull": -178,
+      "at_booms": 162,
+      "at_strut": 415,
+      "strut_kN": 593
+     },
+     "Gust, tanks and hold empty": {
+      "at_hull": -156,
+      "at_booms": 147,
+      "at_strut": 352,
+      "strut_kN": 493
+     },
+     "Down gust, tanks full": {
+      "at_hull": 45,
+      "at_booms": -43,
+      "at_strut": -99,
+      "strut_kN": -124
+     },
+     "Down gust, tanks and hold empty": {
+      "at_hull": 51,
+      "at_booms": -48,
+      "at_strut": -115,
+      "strut_kN": -161
+     },
+     "Gust at dive speed, tanks empty": {
+      "at_hull": -144,
+      "at_booms": 131,
+      "at_strut": 336,
+      "strut_kN": 480
+     },
+     "Full elevator, tanks full": {
+      "at_hull": -84,
+      "at_booms": 79,
+      "at_strut": 182,
+      "strut_kN": 230
+     },
+     "Full elevator, tanks empty": {
+      "at_hull": -66,
+      "at_booms": 60,
+      "at_strut": 153,
+      "strut_kN": 219
+     },
+     "Water landing, fuel for the way home": {
+      "at_hull": -36,
+      "at_booms": 64,
+      "at_strut": -4,
+      "strut_kN": -119
+     },
+     "Water landing, tanks empty": {
+      "at_hull": -24,
+      "at_booms": 46,
+      "at_strut": -5,
+      "strut_kN": -61
+     },
+     "Tip float hits the water, fuel aboard": {
+      "at_hull": -121,
+      "at_booms": 114,
+      "at_strut": 271,
+      "strut_kN": 315
+     },
+     "Tip float hits the water, tanks empty": {
+      "at_hull": -118,
+      "at_booms": 109,
+      "at_strut": 271,
+      "strut_kN": 331
+     }
+    },
+    "sized_by_minimum_share": 0.29
+   },
+   "carbon 2026": {
+    "wing_kg": 1629,
+    "box_and_strut_kg": 1097,
+    "parts_kg": {
+     "covers": 724,
+     "spar webs": 154,
+     "ribs": 128,
+     "leading edge": 115,
+     "trailing edge, fixed": 84,
+     "flaps": 144,
+     "ailerons or rudders": 62,
+     "struts": 219
+    },
+    "strut_tension_kN": 638,
+    "strut_push_kN": 245,
+    "cover_mm": {
+     "at_hull": 4.65,
+     "at_strut": 5.97,
+     "half_way_out": 2.26
+    },
+    "bending_kNm": {
+     "Pull-up, tanks full": {
+      "at_hull": -231,
+      "at_booms": 213,
+      "at_strut": 500,
+      "strut_kN": 638
+     },
+     "Pull-up, tanks empty": {
+      "at_hull": -184,
+      "at_booms": 163,
+      "at_strut": 425,
+      "strut_kN": 609
+     },
+     "Push-over, tanks full": {
+      "at_hull": 89,
+      "at_booms": -82,
+      "at_strut": -192,
+      "strut_kN": -245
+     },
+     "Gust, tanks full": {
+      "at_hull": -226,
+      "at_booms": 207,
+      "at_strut": 487,
+      "strut_kN": 622
+     },
+     "Gust, tanks empty, 3 t of cargo": {
+      "at_hull": -191,
+      "at_booms": 169,
+      "at_strut": 441,
+      "strut_kN": 632
+     },
+     "Gust, tanks and hold empty": {
+      "at_hull": -169,
+      "at_booms": 155,
+      "at_strut": 381,
+      "strut_kN": 536
+     },
+     "Down gust, tanks full": {
+      "at_hull": 48,
+      "at_booms": -44,
+      "at_strut": -104,
+      "strut_kN": -132
+     },
+     "Down gust, tanks and hold empty": {
+      "at_hull": 55,
+      "at_booms": -51,
+      "at_strut": -124,
+      "strut_kN": -175
+     },
+     "Gust at dive speed, tanks empty": {
+      "at_hull": -154,
+      "at_booms": 137,
+      "at_strut": 357,
+      "strut_kN": 511
+     },
+     "Full elevator, tanks full": {
+      "at_hull": -89,
+      "at_booms": 82,
+      "at_strut": 192,
+      "strut_kN": 245
+     },
+     "Full elevator, tanks empty": {
+      "at_hull": -71,
+      "at_booms": 63,
+      "at_strut": 163,
+      "strut_kN": 234
+     },
+     "Water landing, fuel for the way home": {
+      "at_hull": -50,
+      "at_booms": 75,
+      "at_strut": 30,
+      "strut_kN": -68
+     },
+     "Water landing, tanks empty": {
+      "at_hull": -37,
+      "at_booms": 56,
+      "at_strut": 29,
+      "strut_kN": -11
+     },
+     "Tip float hits the water, fuel aboard": {
+      "at_hull": -127,
+      "at_booms": 116,
+      "at_strut": 280,
+      "strut_kN": 330
+     },
+     "Tip float hits the water, tanks empty": {
+      "at_hull": -123,
+      "at_booms": 111,
+      "at_strut": 280,
+      "strut_kN": 346
+     }
+    },
+    "sized_by_minimum_share": 0.38
+   }
+  },
+  "short": {
+   "loads": {
+    "pull_up_g": 2.6054910591088323,
+    "extra_g": {
+     "full": 1.5,
+     "full at dive speed": 1.04,
+     "empty": 1.68,
+     "empty at dive speed": 1.17,
+     "light": 1.94,
+     "light at dive speed": 1.35
+    },
+    "engine_and_boom_each_side_kg": 1398,
+    "manoeuvre_speed_kt": 132,
+    "tail_load_kN": 49.7,
+    "side_of_hull_m": 1.05,
+    "strut_meets_wing_m": 6.51,
+    "fuel_kg": 4339,
+    "fuel_reaches_m": 6.29,
+    "weight_with_empty_tanks_kg": 14545
+   },
+   "metal": {
+    "wing_kg": 2160,
+    "box_and_strut_kg": 1535,
+    "parts_kg": {
+     "covers": 998,
+     "spar webs": 230,
+     "ribs": 195,
+     "leading edge": 133,
+     "trailing edge, fixed": 86,
+     "flaps": 147,
+     "ailerons or rudders": 63,
+     "struts": 307
+    },
+    "strut_tension_kN": 556,
+    "strut_push_kN": 213,
+    "cover_mm": {
+     "at_hull": 3.86,
+     "at_strut": 4.16,
+     "half_way_out": 1.9
+    },
+    "bending_kNm": {
+     "Pull-up, tanks full": {
+      "at_hull": -205,
+      "at_booms": 164,
+      "at_strut": 395,
+      "strut_kN": 556
+     },
+     "Pull-up, tanks empty": {
+      "at_hull": -154,
+      "at_booms": 115,
+      "at_strut": 324,
+      "strut_kN": 510
+     },
+     "Push-over, tanks full": {
+      "at_hull": 79,
+      "at_booms": -63,
+      "at_strut": -151,
+      "strut_kN": -213
+     },
+     "Gust, tanks full": {
+      "at_hull": -197,
+      "at_booms": 157,
+      "at_strut": 378,
+      "strut_kN": 533
+     },
+     "Gust, tanks empty, 3 t of cargo": {
+      "at_hull": -159,
+      "at_booms": 118,
+      "at_strut": 333,
+      "strut_kN": 524
+     },
+     "Gust, tanks and hold empty": {
+      "at_hull": -139,
+      "at_booms": 109,
+      "at_strut": 283,
+      "strut_kN": 435
+     },
+     "Down gust, tanks full": {
+      "at_hull": 39,
+      "at_booms": -31,
+      "at_strut": -75,
+      "strut_kN": -106
+     },
+     "Down gust, tanks and hold empty": {
+      "at_hull": 45,
+      "at_booms": -35,
+      "at_strut": -91,
+      "strut_kN": -139
+     },
+     "Gust at dive speed, tanks empty": {
+      "at_hull": -129,
+      "at_booms": 96,
+      "at_strut": 270,
+      "strut_kN": 424
+     },
+     "Full elevator, tanks full": {
+      "at_hull": -79,
+      "at_booms": 63,
+      "at_strut": 151,
+      "strut_kN": 213
+     },
+     "Full elevator, tanks empty": {
+      "at_hull": -59,
+      "at_booms": 44,
+      "at_strut": 125,
+      "strut_kN": 196
+     },
+     "Water landing, fuel for the way home": {
+      "at_hull": -49,
+      "at_booms": 81,
+      "at_strut": 7,
+      "strut_kN": -113
+     },
+     "Water landing, tanks empty": {
+      "at_hull": -26,
+      "at_booms": 49,
+      "at_strut": 4,
+      "strut_kN": -46
+     },
+     "Tip float hits the water, fuel aboard": {
+      "at_hull": -116,
+      "at_booms": 95,
+      "at_strut": 230,
+      "strut_kN": 285
+     },
+     "Tip float hits the water, tanks empty": {
+      "at_hull": -110,
+      "at_booms": 86,
+      "at_strut": 229,
+      "strut_kN": 304
+     }
+    },
+    "sized_by_minimum_share": 0.33
+   },
+   "carbon 2026": {
+    "wing_kg": 1488,
+    "box_and_strut_kg": 946,
+    "parts_kg": {
+     "covers": 611,
+     "spar webs": 134,
+     "ribs": 138,
+     "leading edge": 115,
+     "trailing edge, fixed": 84,
+     "flaps": 144,
+     "ailerons or rudders": 62,
+     "struts": 200
+    },
+    "strut_tension_kN": 583,
+    "strut_push_kN": 224,
+    "cover_mm": {
+     "at_hull": 3.72,
+     "at_strut": 3.62,
+     "half_way_out": 2.02
+    },
+    "bending_kNm": {
+     "Pull-up, tanks full": {
+      "at_hull": -210,
+      "at_booms": 169,
+      "at_strut": 412,
+      "strut_kN": 583
+     },
+     "Pull-up, tanks empty": {
+      "at_hull": -160,
+      "at_booms": 120,
+      "at_strut": 342,
+      "strut_kN": 536
+     },
+     "Push-over, tanks full": {
+      "at_hull": 81,
+      "at_booms": -65,
+      "at_strut": -158,
+      "strut_kN": -224
+     },
+     "Gust, tanks full": {
+      "at_hull": -202,
+      "at_booms": 162,
+      "at_strut": 395,
+      "strut_kN": 558
+     },
+     "Gust, tanks empty, 3 t of cargo": {
+      "at_hull": -165,
+      "at_booms": 123,
+      "at_strut": 351,
+      "strut_kN": 551
+     },
+     "Gust, tanks and hold empty": {
+      "at_hull": -146,
+      "at_booms": 115,
+      "at_strut": 302,
+      "strut_kN": 465
+     },
+     "Down gust, tanks full": {
+      "at_hull": 40,
+      "at_booms": -32,
+      "at_strut": -79,
+      "strut_kN": -111
+     },
+     "Down gust, tanks and hold empty": {
+      "at_hull": 47,
+      "at_booms": -37,
+      "at_strut": -97,
+      "strut_kN": -149
+     },
+     "Gust at dive speed, tanks empty": {
+      "at_hull": -133,
+      "at_booms": 100,
+      "at_strut": 284,
+      "strut_kN": 447
+     },
+     "Full elevator, tanks full": {
+      "at_hull": -81,
+      "at_booms": 65,
+      "at_strut": 158,
+      "strut_kN": 224
+     },
+     "Full elevator, tanks empty": {
+      "at_hull": -61,
+      "at_booms": 46,
+      "at_strut": 131,
+      "strut_kN": 206
+     },
+     "Water landing, fuel for the way home": {
+      "at_hull": -58,
+      "at_booms": 88,
+      "at_strut": 31,
+      "strut_kN": -75
+     },
+     "Water landing, tanks empty": {
+      "at_hull": -36,
+      "at_booms": 55,
+      "at_strut": 28,
+      "strut_kN": -8
+     },
+     "Tip float hits the water, fuel aboard": {
+      "at_hull": -118,
+      "at_booms": 97,
+      "at_strut": 236,
+      "strut_kN": 295
+     },
+     "Tip float hits the water, tanks empty": {
+      "at_hull": -112,
+      "at_booms": 88,
+      "at_strut": 236,
+      "strut_kN": 314
+     }
+    },
+    "sized_by_minimum_share": 0.43
+   }
+  }
+ },
+ "trials": {
+  "gust 20% stronger, for a wing that flexes": {
+   "long": {
+    "metal": 2464,
+    "carbon 2026": 1659
+   },
+   "short": {
+    "metal": 2188,
+    "carbon 2026": 1503
+   },
+   "difference": {
+    "metal": 276,
+    "carbon 2026": 156
+   }
+  },
+  "slower limits, 140 and 175 kt": {
+   "long": {
+    "metal": 2394,
+    "carbon 2026": 1618
+   },
+   "short": {
+    "metal": 2140,
+    "carbon 2026": 1478
+   },
+   "difference": {
+    "metal": 254,
+    "carbon 2026": 140
+   }
+  },
+  "tip floats kept 12.67 m out": {
+   "long": {
+    "metal": 2421,
+    "carbon 2026": 1633
+   },
+   "short": {
+    "metal": 2160,
+    "carbon 2026": 1488
+   },
+   "difference": {
+    "metal": 261,
+    "carbon 2026": 145
+   }
+  },
+  "no strut": {
+   "long": {
+    "metal": 2348,
+    "carbon 2026": 1591
+   },
+   "short": {
+    "metal": 2095,
+    "carbon 2026": 1436
+   },
+   "difference": {
+    "metal": 253,
+    "carbon 2026": 155
+   }
+  },
+  "strut meets the wing at 8 m": {
+   "long": {
+    "metal": 2574,
+    "carbon 2026": 1746
+   },
+   "short": {
+    "metal": 2315,
+    "carbon 2026": 1603
+   },
+   "difference": {
+    "metal": 259,
+    "carbon 2026": 143
+   }
+  }
+ },
+ "repeats_AP_008_kg": [
+  2491.7,
+  2491.7
+ ],
+ "difference_kg": {
+  "metal": {
+   "whole_wing": 254,
+   "box_and_strut": 270
+  },
+  "carbon 2026": {
+   "whole_wing": 141,
+   "box_and_strut": 151
+  },
+  "generator_carbon": 187,
+  "generator_as_metal": 224
+ },
+ "generator_wing_kg": {
+  "long": 2077,
+  "short": 1890
+ },
+ "generator_carbon_share_of_metal": 0.834
+}

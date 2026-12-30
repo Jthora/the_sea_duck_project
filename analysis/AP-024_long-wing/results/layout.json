@@ -1,0 +1,1971 @@
+{
+ "status": "estimate, not approved for any use",
+ "long": {
+  "balance": {
+   "positions": {
+    "plan": {
+     "empty_x": 8.992,
+     "empty_z": 2.9,
+     "cargo_middle_x": 9.43,
+     "rows": {
+      "1 runway takeoff": {
+       "kg": 16836,
+       "x": 9.026,
+       "z": 3.09,
+       "pct": 28.2,
+       "tips_on_tail_behind_pct": 65.8,
+       "guide_pct": 35.7,
+       "nose_wheel_share": 0.159,
+       "sideways_tip_deg": 62.3,
+       "step_behind_balance_m": 0.71,
+       "main_tyre_kg": 3542,
+       "nose_tyre_kg": 2669
+      },
+      "2 arrival at the islands": {
+       "kg": 15064,
+       "x": 8.989,
+       "z": 2.99,
+       "pct": 26.9,
+       "tips_on_tail_behind_pct": 65.8,
+       "guide_pct": 36.7,
+       "nose_wheel_share": 0.164,
+       "sideways_tip_deg": 61.7,
+       "step_behind_balance_m": 0.75,
+       "main_tyre_kg": 3149,
+       "nose_tyre_kg": 2467
+      },
+      "3 cargo out": {
+       "kg": 13916,
+       "x": 8.952,
+       "z": 3.05,
+       "pct": 25.7,
+       "tips_on_tail_behind_pct": 65.8,
+       "guide_pct": 36.1,
+       "nose_wheel_share": 0.169,
+       "sideways_tip_deg": 62.2,
+       "step_behind_balance_m": 0.79,
+       "main_tyre_kg": 2891,
+       "nose_tyre_kg": 2352
+      },
+      "4 takeoff from water": {
+       "kg": 13916,
+       "x": 8.952,
+       "z": 3.05,
+       "pct": 25.7,
+       "tips_on_tail_behind_pct": 65.8,
+       "guide_pct": 36.1,
+       "nose_wheel_share": 0.169,
+       "sideways_tip_deg": 62.2,
+       "step_behind_balance_m": 0.79,
+       "main_tyre_kg": 2891,
+       "nose_tyre_kg": 2352
+      },
+      "5 landing home, reserves left": {
+       "kg": 12203,
+       "x": 8.896,
+       "z": 2.93,
+       "pct": 23.8,
+       "tips_on_tail_behind_pct": 65.8,
+       "guide_pct": 37.2,
+       "nose_wheel_share": 0.177,
+       "sideways_tip_deg": 61.6,
+       "step_behind_balance_m": 0.84,
+       "main_tyre_kg": 2511,
+       "nose_tyre_kg": 2159
+      },
+      "empty, nobody aboard": {
+       "kg": 11598,
+       "x": 8.992,
+       "z": 2.9,
+       "pct": 27.0,
+       "tips_on_tail_behind_pct": 65.8,
+       "guide_pct": 37.4,
+       "nose_wheel_share": 0.163,
+       "sideways_tip_deg": 61.0,
+       "step_behind_balance_m": 0.75,
+       "main_tyre_kg": 2426,
+       "nose_tyre_kg": 1895
+      },
+      "crew, almost no fuel": {
+       "kg": 11998,
+       "x": 8.888,
+       "z": 2.91,
+       "pct": 23.5,
+       "tips_on_tail_behind_pct": 65.8,
+       "guide_pct": 37.4,
+       "nose_wheel_share": 0.178,
+       "sideways_tip_deg": 61.5,
+       "step_behind_balance_m": 0.85,
+       "main_tyre_kg": 2465,
+       "nose_tyre_kg": 2136
+      },
+      "crew, full tanks for this trip": {
+       "kg": 15688,
+       "x": 8.996,
+       "z": 3.15,
+       "pct": 27.2,
+       "tips_on_tail_behind_pct": 65.8,
+       "guide_pct": 35.2,
+       "nose_wheel_share": 0.163,
+       "sideways_tip_deg": 62.8,
+       "step_behind_balance_m": 0.74,
+       "main_tyre_kg": 3284,
+       "nose_tyre_kg": 2554
+      },
+      "3000 kg of cargo, short trip": {
+       "kg": 15698,
+       "x": 8.963,
+       "z": 2.83,
+       "pct": 26.1,
+       "tips_on_tail_behind_pct": 65.8,
+       "guide_pct": 38.1,
+       "nose_wheel_share": 0.167,
+       "sideways_tip_deg": 60.5,
+       "step_behind_balance_m": 0.78,
+       "main_tyre_kg": 3267,
+       "nose_tyre_kg": 2629
+      },
+      "trip cargo 1 m further forward": {
+       "kg": 15064,
+       "x": 8.913,
+       "z": 2.99,
+       "pct": 24.4,
+       "tips_on_tail_behind_pct": 65.8,
+       "guide_pct": 36.7,
+       "nose_wheel_share": 0.175,
+       "sideways_tip_deg": 62.0,
+       "step_behind_balance_m": 0.83,
+       "main_tyre_kg": 3109,
+       "nose_tyre_kg": 2630
+      },
+      "trip cargo against the rear door": {
+       "kg": 15064,
+       "x": 8.989,
+       "z": 2.99,
+       "pct": 26.9,
+       "tips_on_tail_behind_pct": 65.8,
+       "guide_pct": 36.7,
+       "nose_wheel_share": 0.164,
+       "sideways_tip_deg": 61.7,
+       "step_behind_balance_m": 0.75,
+       "main_tyre_kg": 3149,
+       "nose_tyre_kg": 2467
+      },
+      "500 kg on the rear edge": {
+       "kg": 15064,
+       "x": 9.18,
+       "z": 2.99,
+       "pct": 33.4,
+       "tips_on_tail_behind_pct": 65.8,
+       "guide_pct": 36.6,
+       "nose_wheel_share": 0.137,
+       "sideways_tip_deg": 60.9,
+       "step_behind_balance_m": 0.56,
+       "main_tyre_kg": 3251,
+       "nose_tyre_kg": 2059
+      },
+      "1000 kg on the rear edge": {
+       "kg": 15064,
+       "x": 9.371,
+       "z": 3.0,
+       "pct": 39.8,
+       "tips_on_tail_behind_pct": 65.8,
+       "guide_pct": 36.5,
+       "nose_wheel_share": 0.11,
+       "sideways_tip_deg": 60.2,
+       "step_behind_balance_m": 0.37,
+       "main_tyre_kg": 3353,
+       "nose_tyre_kg": 1652
+      }
+     }
+    },
+    "loose": {
+     "empty_x": 9.184,
+     "empty_z": 2.9,
+     "cargo_middle_x": 7.52,
+     "rows": {
+      "1 runway takeoff": {
+       "kg": 16836,
+       "x": 9.028,
+       "z": 3.09,
+       "pct": 28.2,
+       "tips_on_tail_behind_pct": 65.8,
+       "guide_pct": 35.7,
+       "nose_wheel_share": 0.158,
+       "sideways_tip_deg": 62.2,
+       "step_behind_balance_m": 0.71,
+       "main_tyre_kg": 3543,
+       "nose_tyre_kg": 2665
+      },
+      "2 arrival at the islands": {
+       "kg": 15064,
+       "x": 8.991,
+       "z": 2.99,
+       "pct": 27.0,
+       "tips_on_tail_behind_pct": 65.8,
+       "guide_pct": 36.7,
+       "nose_wheel_share": 0.164,
+       "sideways_tip_deg": 61.6,
+       "step_behind_balance_m": 0.75,
+       "main_tyre_kg": 3150,
+       "nose_tyre_kg": 2463
+      },
+      "3 cargo out": {
+       "kg": 13916,
+       "x": 9.112,
+       "z": 3.05,
+       "pct": 31.1,
+       "tips_on_tail_behind_pct": 65.8,
+       "guide_pct": 36.1,
+       "nose_wheel_share": 0.146,
+       "sideways_tip_deg": 61.6,
+       "step_behind_balance_m": 0.63,
+       "main_tyre_kg": 2970,
+       "nose_tyre_kg": 2036
+      },
+      "4 takeoff from water": {
+       "kg": 13916,
+       "x": 9.112,
+       "z": 3.05,
+       "pct": 31.1,
+       "tips_on_tail_behind_pct": 65.8,
+       "guide_pct": 36.1,
+       "nose_wheel_share": 0.146,
+       "sideways_tip_deg": 61.6,
+       "step_behind_balance_m": 0.63,
+       "main_tyre_kg": 2970,
+       "nose_tyre_kg": 2036
+      },
+      "5 landing home, reserves left": {
+       "kg": 12203,
+       "x": 9.079,
+       "z": 2.93,
+       "pct": 29.9,
+       "tips_on_tail_behind_pct": 65.8,
+       "guide_pct": 37.2,
+       "nose_wheel_share": 0.151,
+       "sideways_tip_deg": 60.8,
+       "step_behind_balance_m": 0.66,
+       "main_tyre_kg": 2590,
+       "nose_tyre_kg": 1843
+      },
+      "empty, nobody aboard": {
+       "kg": 11598,
+       "x": 9.184,
+       "z": 2.9,
+       "pct": 33.5,
+       "tips_on_tail_behind_pct": 65.8,
+       "guide_pct": 37.4,
+       "nose_wheel_share": 0.136,
+       "sideways_tip_deg": 60.2,
+       "step_behind_balance_m": 0.56,
+       "main_tyre_kg": 2505,
+       "nose_tyre_kg": 1579
+      },
+      "crew, almost no fuel": {
+       "kg": 11998,
+       "x": 9.074,
+       "z": 2.91,
+       "pct": 29.8,
+       "tips_on_tail_behind_pct": 65.8,
+       "guide_pct": 37.4,
+       "nose_wheel_share": 0.152,
+       "sideways_tip_deg": 60.7,
+       "step_behind_balance_m": 0.67,
+       "main_tyre_kg": 2544,
+       "nose_tyre_kg": 1820
+      },
+      "crew, full tanks for this trip": {
+       "kg": 15688,
+       "x": 9.138,
+       "z": 3.15,
+       "pct": 31.9,
+       "tips_on_tail_behind_pct": 65.8,
+       "guide_pct": 35.2,
+       "nose_wheel_share": 0.143,
+       "sideways_tip_deg": 62.2,
+       "step_behind_balance_m": 0.6,
+       "main_tyre_kg": 3363,
+       "nose_tyre_kg": 2238
+      },
+      "3000 kg of cargo, short trip": {
+       "kg": 15698,
+       "x": 8.963,
+       "z": 2.83,
+       "pct": 26.1,
+       "tips_on_tail_behind_pct": 65.8,
+       "guide_pct": 38.1,
+       "nose_wheel_share": 0.167,
+       "sideways_tip_deg": 60.5,
+       "step_behind_balance_m": 0.78,
+       "main_tyre_kg": 3267,
+       "nose_tyre_kg": 2629
+      },
+      "trip cargo 1 m further forward": {
+       "kg": 15064,
+       "x": 8.915,
+       "z": 2.99,
+       "pct": 24.4,
+       "tips_on_tail_behind_pct": 65.8,
+       "guide_pct": 36.7,
+       "nose_wheel_share": 0.174,
+       "sideways_tip_deg": 62.0,
+       "step_behind_balance_m": 0.83,
+       "main_tyre_kg": 3110,
+       "nose_tyre_kg": 2625
+      },
+      "trip cargo against the rear door": {
+       "kg": 15064,
+       "x": 9.137,
+       "z": 2.99,
+       "pct": 31.9,
+       "tips_on_tail_behind_pct": 65.8,
+       "guide_pct": 36.7,
+       "nose_wheel_share": 0.143,
+       "sideways_tip_deg": 61.1,
+       "step_behind_balance_m": 0.6,
+       "main_tyre_kg": 3228,
+       "nose_tyre_kg": 2151
+      },
+      "500 kg on the rear edge": {
+       "kg": 15064,
+       "x": 9.246,
+       "z": 2.99,
+       "pct": 35.6,
+       "tips_on_tail_behind_pct": 65.8,
+       "guide_pct": 36.6,
+       "nose_wheel_share": 0.127,
+       "sideways_tip_deg": 60.7,
+       "step_behind_balance_m": 0.49,
+       "main_tyre_kg": 3286,
+       "nose_tyre_kg": 1919
+      },
+      "1000 kg on the rear edge": {
+       "kg": 15064,
+       "x": 9.501,
+       "z": 3.0,
+       "pct": 44.1,
+       "tips_on_tail_behind_pct": 65.8,
+       "guide_pct": 36.5,
+       "nose_wheel_share": 0.091,
+       "sideways_tip_deg": 59.7,
+       "step_behind_balance_m": 0.24,
+       "main_tyre_kg": 3422,
+       "nose_tyre_kg": 1376
+      }
+     }
+    }
+   },
+   "group_places_m": {
+    "wing": [
+     9.38,
+     4.1
+    ],
+    "tail": [
+     20.84,
+     5.11
+    ],
+    "engines": [
+     7.2,
+     4.11
+    ],
+    "propellers": [
+     5.83,
+     4.11
+    ],
+    "propulsion_systems": [
+     7.81,
+     4.11
+    ],
+    "fuel_system": [
+     9.27,
+     3.85
+    ],
+    "controls": [
+     10.76,
+     3.55
+    ],
+    "instruments": [
+     1.61,
+     2.45
+    ],
+    "avionics": [
+     2.71,
+     2.05
+    ],
+    "electrical": [
+     3.26,
+     2.1
+    ],
+    "hydraulics": [
+     8.95,
+     1.3
+    ],
+    "furnishings": [
+     4.92,
+     2.2
+    ],
+    "air_and_ice": [
+     3.16,
+     2.8
+    ],
+    "body": [
+     7.99,
+     1.9
+    ],
+    "cargo_body": [
+     9.83,
+     1.6
+    ],
+    "gear": [
+     8.67,
+     0.75
+    ],
+    "nacelles": [
+     8.73,
+     4.11
+    ],
+    "floats": [
+     9.13,
+     2.66
+    ],
+    "mooring": [
+     0.9,
+     1.8
+    ],
+    "booms": [
+     14.68,
+     4.21
+    ],
+    "salt_protection": [
+     9.43,
+     2.2
+    ],
+    "legs_kneeling_ramps": [
+     10.15,
+     1.0
+    ],
+    "small_parts_left_out": [
+     11.81,
+     1.9
+    ],
+    "trapped_fuel_and_oil": [
+     9.44,
+     3.85
+    ],
+    "stronger_hull_frames": [
+     9.34,
+     0.6
+    ]
+   },
+   "range_trip_pct": [
+    23.8,
+    31.1
+   ],
+   "range_all_pct": [
+    23.5,
+    33.5
+   ],
+   "guide_pct": 35.2,
+   "margin_to_guide_pct": 3.3,
+   "sideways_tip_deg": 62.8,
+   "nose_wheel_share": [
+    0.136,
+    0.178
+   ],
+   "step_behind_balance_m": [
+    0.56,
+    0.85
+   ],
+   "most_on_one_main_tyre_kg": 3543,
+   "most_on_nose_tyre_kg": 2669,
+   "stability": {
+    "neutral_pct": 68.8,
+    "rear_limit_pct": 53.2,
+    "front_limit_pct": -12.6,
+    "yaw_stiffness": 0.092,
+    "rudder_needed_one_engine_deg": 12.9
+   }
+  },
+  "clearances": {
+   "propeller_to_hull_m": 1.3438354816227227,
+   "propeller_to_ground_m": 2.563203058698435,
+   "propeller_tips_apart_m": 4.815163654513842,
+   "propeller_to_wing_front_m": 2.103534493588515,
+   "tail_strike_deg": 16.44286235298306,
+   "cover_to_wing_m": 0.37826629772072273,
+   "fin_bottom_above_ground_m": 3.570022334016904,
+   "engine_back_to_front_spar_m": 0.17140598954865105
+  },
+  "room_under_folded_wheel_m": 0.06136813599012725,
+  "wheel_arms_found": true,
+  "hold": {
+   "length_m": 7.91,
+   "clear_width_m": 1.97,
+   "headroom_m": 2.0,
+   "volume_m3": 33.7,
+   "euro_pallets": 10,
+   "euro_pattern": "two lengthways",
+   "fits": {
+    "Small four-wheel-drive car": {
+     "length_m": 3.65,
+     "width_m": 1.65,
+     "height_m": 1.73,
+     "kg": 1135,
+     "tallest_in_hold_m": 1.78,
+     "tallest_through_rear_m": 1.76,
+     "fits": true
+    },
+    "Small hatchback": {
+     "length_m": 3.65,
+     "width_m": 1.64,
+     "height_m": 1.55,
+     "kg": 1000,
+     "tallest_in_hold_m": 1.79,
+     "tallest_through_rear_m": 1.77,
+     "fits": true
+    },
+    "Kei pickup truck": {
+     "length_m": 3.4,
+     "width_m": 1.48,
+     "height_m": 1.77,
+     "kg": 720,
+     "tallest_in_hold_m": 1.84,
+     "tallest_through_rear_m": 1.82,
+     "fits": true
+    },
+    "Farm utility vehicle": {
+     "length_m": 2.95,
+     "width_m": 1.57,
+     "height_m": 1.9,
+     "kg": 700,
+     "tallest_in_hold_m": 1.81,
+     "tallest_through_rear_m": 1.79,
+     "fits": false
+    },
+    "463L pallet with a 1.2 m load": {
+     "length_m": 2.743,
+     "width_m": 2.235,
+     "height_m": 1.26,
+     "kg": 3000,
+     "tallest_in_hold_m": 0.0,
+     "tallest_through_rear_m": 0.0,
+     "fits": false
+    },
+    "Euro pallet with a 1.5 m load": {
+     "length_m": 1.2,
+     "width_m": 0.8,
+     "height_m": 1.64,
+     "kg": 750,
+     "tallest_in_hold_m": 1.95,
+     "tallest_through_rear_m": 1.94,
+     "fits": true
+    }
+   }
+  },
+  "engine": {
+   "name": "GE CT7-9C",
+   "kw": 1394,
+   "l": 2.438,
+   "w": 0.66,
+   "h": 0.737,
+   "kg": 365.1
+  },
+  "foam": {
+   "weighed_kg": 136,
+   "drawn_kg": 138
+  },
+  "intact": {
+   "1 runway takeoff": {
+    "kg": 16836,
+    "draft_at_step_m": 1.12,
+    "nose_up_deg": 4.1,
+    "rear_edge_above_water_m": 0.28,
+    "side_door_sill_m": 0.7,
+    "propeller_above_water_m": 1.47,
+    "roll_stiffness_m": -1.7
+   },
+   "2 arrival at the islands": {
+    "kg": 15064,
+    "draft_at_step_m": 1.05,
+    "nose_up_deg": 3.9,
+    "rear_edge_above_water_m": 0.36,
+    "side_door_sill_m": 0.76,
+    "propeller_above_water_m": 1.53,
+    "roll_stiffness_m": -1.57
+   },
+   "3 cargo out": {
+    "kg": 13916,
+    "draft_at_step_m": 1.01,
+    "nose_up_deg": 3.9,
+    "rear_edge_above_water_m": 0.42,
+    "side_door_sill_m": 0.8,
+    "propeller_above_water_m": 1.57,
+    "roll_stiffness_m": -1.6
+   },
+   "4 takeoff from water": {
+    "kg": 13916,
+    "draft_at_step_m": 1.01,
+    "nose_up_deg": 3.9,
+    "rear_edge_above_water_m": 0.42,
+    "side_door_sill_m": 0.8,
+    "propeller_above_water_m": 1.57,
+    "roll_stiffness_m": -1.6
+   },
+   "5 landing home, reserves left": {
+    "kg": 12203,
+    "draft_at_step_m": 0.94,
+    "nose_up_deg": 3.7,
+    "rear_edge_above_water_m": 0.5,
+    "side_door_sill_m": 0.86,
+    "propeller_above_water_m": 1.62,
+    "roll_stiffness_m": -1.43
+   },
+   "empty, nobody aboard": {
+    "kg": 11598,
+    "draft_at_step_m": 0.92,
+    "nose_up_deg": 3.9,
+    "rear_edge_above_water_m": 0.5,
+    "side_door_sill_m": 0.89,
+    "propeller_above_water_m": 1.66,
+    "roll_stiffness_m": -1.38
+   },
+   "crew, almost no fuel": {
+    "kg": 11998,
+    "draft_at_step_m": 0.93,
+    "nose_up_deg": 3.7,
+    "rear_edge_above_water_m": 0.51,
+    "side_door_sill_m": 0.86,
+    "propeller_above_water_m": 1.63,
+    "roll_stiffness_m": -1.41
+   },
+   "crew, full tanks for this trip": {
+    "kg": 15688,
+    "draft_at_step_m": 1.07,
+    "nose_up_deg": 4.0,
+    "rear_edge_above_water_m": 0.34,
+    "side_door_sill_m": 0.74,
+    "propeller_above_water_m": 1.51,
+    "roll_stiffness_m": -1.74
+   },
+   "3000 kg of cargo, short trip": {
+    "kg": 15698,
+    "draft_at_step_m": 1.07,
+    "nose_up_deg": 3.9,
+    "rear_edge_above_water_m": 0.35,
+    "side_door_sill_m": 0.73,
+    "propeller_above_water_m": 1.5,
+    "roll_stiffness_m": -1.42
+   },
+   "trip cargo 1 m further forward": {
+    "kg": 15064,
+    "draft_at_step_m": 1.05,
+    "nose_up_deg": 3.8,
+    "rear_edge_above_water_m": 0.39,
+    "side_door_sill_m": 0.75,
+    "propeller_above_water_m": 1.52,
+    "roll_stiffness_m": -1.57
+   },
+   "trip cargo against the rear door": {
+    "kg": 15064,
+    "draft_at_step_m": 1.05,
+    "nose_up_deg": 3.9,
+    "rear_edge_above_water_m": 0.36,
+    "side_door_sill_m": 0.76,
+    "propeller_above_water_m": 1.53,
+    "roll_stiffness_m": -1.57
+   },
+   "500 kg on the rear edge": {
+    "kg": 15064,
+    "draft_at_step_m": 1.06,
+    "nose_up_deg": 4.4,
+    "rear_edge_above_water_m": 0.31,
+    "side_door_sill_m": 0.78,
+    "propeller_above_water_m": 1.56,
+    "roll_stiffness_m": -1.56
+   },
+   "1000 kg on the rear edge": {
+    "kg": 15064,
+    "draft_at_step_m": 1.06,
+    "nose_up_deg": 4.9,
+    "rear_edge_above_water_m": 0.25,
+    "side_door_sill_m": 0.8,
+    "propeller_above_water_m": 1.59,
+    "roll_stiffness_m": -1.56
+   },
+   "at the takeoff limit on water": {
+    "kg": 14300,
+    "draft_at_step_m": 1.02,
+    "nose_up_deg": 3.9,
+    "rear_edge_above_water_m": 0.4,
+    "side_door_sill_m": 0.78,
+    "propeller_above_water_m": 1.55,
+    "roll_stiffness_m": -1.61
+   },
+   "at the landing limit on water": {
+    "kg": 15100,
+    "draft_at_step_m": 1.05,
+    "nose_up_deg": 3.9,
+    "rear_edge_above_water_m": 0.36,
+    "side_door_sill_m": 0.76,
+    "propeller_above_water_m": 1.53,
+    "roll_stiffness_m": -1.57
+   }
+  },
+  "flooded": {
+   "walls_x": [
+    0,
+    1.54,
+    2.89,
+    4.68,
+    6.4,
+    7.93,
+    9.37,
+    10.92,
+    12.41,
+    14.03,
+    15.8
+   ],
+   "sealed_share": {
+    "space 8": 0.5,
+    "space 9": 0.5,
+    "space 10": 0.5
+   },
+   "sealed_m3": 4.56,
+   "foam_kg": 137,
+   "space_m3": [
+    2.12,
+    5.55,
+    4.91,
+    5.85,
+    4.84,
+    4.84,
+    2.89,
+    3.37,
+    3.13,
+    2.62
+   ],
+   "hold_m3": 38.4,
+   "pairs": 16,
+   "pairs_that_float": 16,
+   "worst": {
+    "pair": "9 + 10",
+    "floats": true,
+    "loading": "just after runway takeoff",
+    "deg": 6.4,
+    "roll_stiffness_m": -1.79,
+    "above_water_m": {
+     "roof hatch": 3.04,
+     "cockpit side windows": 2.35,
+     "side door sill": 0.7,
+     "inner rear door sill": 0.22
+    }
+   },
+   "lowest_hatch_m": 2.12,
+   "rows": [
+    {
+     "pair": "1 + 2",
+     "floats": true,
+     "loading": "just after runway takeoff",
+     "deg": 4.0,
+     "roll_stiffness_m": -1.7,
+     "above_water_m": {
+      "roof hatch": 2.89,
+      "cockpit side windows": 2.15,
+      "side door sill": 0.7,
+      "inner rear door sill": 0.4
+     }
+    },
+    {
+     "pair": "2 + 3",
+     "floats": true,
+     "loading": "leaving island water, 14,300 kg",
+     "deg": 2.0,
+     "roll_stiffness_m": -1.69,
+     "above_water_m": {
+      "roof hatch": 2.69,
+      "cockpit side windows": 1.91,
+      "side door sill": 0.62,
+      "inner rear door sill": 0.48
+     }
+    },
+    {
+     "pair": "3 + 4",
+     "floats": true,
+     "loading": "just after runway takeoff",
+     "deg": -0.7,
+     "roll_stiffness_m": -1.74,
+     "above_water_m": {
+      "roof hatch": 2.12,
+      "cockpit side windows": 1.3,
+      "side door sill": 0.22,
+      "inner rear door sill": 0.27
+     }
+    },
+    {
+     "pair": "4 + 5",
+     "floats": true,
+     "loading": "arriving with cargo, 15,100 kg",
+     "deg": 1.3,
+     "roll_stiffness_m": -1.62,
+     "above_water_m": {
+      "roof hatch": 2.41,
+      "cockpit side windows": 1.62,
+      "side door sill": 0.39,
+      "inner rear door sill": 0.3
+     }
+    },
+    {
+     "pair": "5 + 6",
+     "floats": true,
+     "loading": "just after runway takeoff",
+     "deg": 3.1,
+     "roll_stiffness_m": -1.7,
+     "above_water_m": {
+      "roof hatch": 2.54,
+      "cockpit side windows": 1.78,
+      "side door sill": 0.4,
+      "inner rear door sill": 0.18
+     }
+    },
+    {
+     "pair": "6 + 7",
+     "floats": true,
+     "loading": "just after runway takeoff",
+     "deg": 4.3,
+     "roll_stiffness_m": -1.65,
+     "above_water_m": {
+      "roof hatch": 2.71,
+      "cockpit side windows": 1.98,
+      "side door sill": 0.5,
+      "inner rear door sill": 0.18
+     }
+    },
+    {
+     "pair": "7 + 8",
+     "floats": true,
+     "loading": "just after runway takeoff",
+     "deg": 5.0,
+     "roll_stiffness_m": -1.7,
+     "above_water_m": {
+      "roof hatch": 2.87,
+      "cockpit side windows": 2.15,
+      "side door sill": 0.62,
+      "inner rear door sill": 0.25
+     }
+    },
+    {
+     "pair": "8 + 9",
+     "floats": true,
+     "loading": "just after runway takeoff",
+     "deg": 5.5,
+     "roll_stiffness_m": -1.79,
+     "above_water_m": {
+      "roof hatch": 2.95,
+      "cockpit side windows": 2.24,
+      "side door sill": 0.67,
+      "inner rear door sill": 0.26
+     }
+    },
+    {
+     "pair": "9 + 10",
+     "floats": true,
+     "loading": "just after runway takeoff",
+     "deg": 6.4,
+     "roll_stiffness_m": -1.79,
+     "above_water_m": {
+      "roof hatch": 3.04,
+      "cockpit side windows": 2.35,
+      "side door sill": 0.7,
+      "inner rear door sill": 0.22
+     }
+    },
+    {
+     "pair": "hold + 2",
+     "floats": true,
+     "loading": "just after runway takeoff",
+     "deg": 4.0,
+     "roll_stiffness_m": -1.7,
+     "above_water_m": {
+      "roof hatch": 2.89,
+      "cockpit side windows": 2.15,
+      "side door sill": 0.7,
+      "inner rear door sill": 0.4
+     }
+    },
+    {
+     "pair": "hold + 3",
+     "floats": true,
+     "loading": "leaving island water, 14,300 kg",
+     "deg": 2.4,
+     "roll_stiffness_m": -1.68,
+     "above_water_m": {
+      "roof hatch": 2.74,
+      "cockpit side windows": 1.97,
+      "side door sill": 0.66,
+      "inner rear door sill": 0.48
+     }
+    },
+    {
+     "pair": "hold + 4",
+     "floats": true,
+     "loading": "just after runway takeoff",
+     "deg": 2.4,
+     "roll_stiffness_m": -1.74,
+     "above_water_m": {
+      "roof hatch": 2.6,
+      "cockpit side windows": 1.83,
+      "side door sill": 0.51,
+      "inner rear door sill": 0.34
+     }
+    },
+    {
+     "pair": "hold + 5",
+     "floats": true,
+     "loading": "just after runway takeoff",
+     "deg": 3.3,
+     "roll_stiffness_m": -1.72,
+     "above_water_m": {
+      "roof hatch": 2.71,
+      "cockpit side windows": 1.96,
+      "side door sill": 0.56,
+      "inner rear door sill": 0.32
+     }
+    },
+    {
+     "pair": "hold + 6",
+     "floats": true,
+     "loading": "just after runway takeoff",
+     "deg": 3.9,
+     "roll_stiffness_m": -1.7,
+     "above_water_m": {
+      "roof hatch": 2.76,
+      "cockpit side windows": 2.02,
+      "side door sill": 0.58,
+      "inner rear door sill": 0.29
+     }
+    },
+    {
+     "pair": "hold + 7",
+     "floats": true,
+     "loading": "just after runway takeoff",
+     "deg": 4.4,
+     "roll_stiffness_m": -1.66,
+     "above_water_m": {
+      "roof hatch": 2.86,
+      "cockpit side windows": 2.13,
+      "side door sill": 0.64,
+      "inner rear door sill": 0.32
+     }
+    },
+    {
+     "pair": "hold + 8",
+     "floats": true,
+     "loading": "just after runway takeoff",
+     "deg": 4.6,
+     "roll_stiffness_m": -1.75,
+     "above_water_m": {
+      "roof hatch": 2.91,
+      "cockpit side windows": 2.18,
+      "side door sill": 0.68,
+      "inner rear door sill": 0.34
+     }
+    }
+   ]
+  },
+  "no_foam_pairs_that_float": 14,
+  "tip_floats": {
+   "out_from_centre_m": 13.71,
+   "share_of_half_span": 0.78,
+   "drawn_m3": 1.14,
+   "needed_by_the_1_5_rule_m3": 0.19,
+   "bottom_above_water_upright_m": 0.27,
+   "lean_when_float_touches_deg": 1.1,
+   "bottom_above_ground_m": 1.54
+  }
+ },
+ "short": {
+  "balance": {
+   "positions": {
+    "plan": {
+     "empty_x": 8.962,
+     "empty_z": 2.87,
+     "cargo_middle_x": 9.43,
+     "rows": {
+      "1 runway takeoff": {
+       "kg": 15831,
+       "x": 8.994,
+       "z": 3.11,
+       "pct": 27.0,
+       "tips_on_tail_behind_pct": 63.6,
+       "guide_pct": 35.7,
+       "nose_wheel_share": 0.166,
+       "sideways_tip_deg": 62.6,
+       "step_behind_balance_m": 0.75,
+       "main_tyre_kg": 3299,
+       "nose_tyre_kg": 2636
+      },
+      "2 arrival at the islands": {
+       "kg": 14074,
+       "x": 8.946,
+       "z": 3.01,
+       "pct": 25.5,
+       "tips_on_tail_behind_pct": 63.6,
+       "guide_pct": 36.5,
+       "nose_wheel_share": 0.173,
+       "sideways_tip_deg": 62.0,
+       "step_behind_balance_m": 0.79,
+       "main_tyre_kg": 2909,
+       "nose_tyre_kg": 2438
+      },
+      "3 cargo out": {
+       "kg": 13665,
+       "x": 8.932,
+       "z": 3.03,
+       "pct": 25.0,
+       "tips_on_tail_behind_pct": 63.6,
+       "guide_pct": 36.3,
+       "nose_wheel_share": 0.175,
+       "sideways_tip_deg": 62.3,
+       "step_behind_balance_m": 0.81,
+       "main_tyre_kg": 2817,
+       "nose_tyre_kg": 2395
+      },
+      "4 takeoff from water": {
+       "kg": 13665,
+       "x": 8.932,
+       "z": 3.03,
+       "pct": 25.0,
+       "tips_on_tail_behind_pct": 63.6,
+       "guide_pct": 36.3,
+       "nose_wheel_share": 0.175,
+       "sideways_tip_deg": 62.3,
+       "step_behind_balance_m": 0.81,
+       "main_tyre_kg": 2817,
+       "nose_tyre_kg": 2395
+      },
+      "5 landing home, reserves left": {
+       "kg": 11944,
+       "x": 8.866,
+       "z": 2.9,
+       "pct": 23.0,
+       "tips_on_tail_behind_pct": 63.6,
+       "guide_pct": 37.4,
+       "nose_wheel_share": 0.185,
+       "sideways_tip_deg": 61.6,
+       "step_behind_balance_m": 0.87,
+       "main_tyre_kg": 2435,
+       "nose_tyre_kg": 2204
+      },
+      "empty, nobody aboard": {
+       "kg": 11345,
+       "x": 8.962,
+       "z": 2.87,
+       "pct": 26.0,
+       "tips_on_tail_behind_pct": 63.6,
+       "guide_pct": 37.6,
+       "nose_wheel_share": 0.171,
+       "sideways_tip_deg": 61.0,
+       "step_behind_balance_m": 0.78,
+       "main_tyre_kg": 2351,
+       "nose_tyre_kg": 1940
+      },
+      "crew, almost no fuel": {
+       "kg": 11745,
+       "x": 8.858,
+       "z": 2.88,
+       "pct": 22.7,
+       "tips_on_tail_behind_pct": 63.6,
+       "guide_pct": 37.6,
+       "nose_wheel_share": 0.186,
+       "sideways_tip_deg": 61.5,
+       "step_behind_balance_m": 0.88,
+       "main_tyre_kg": 2391,
+       "nose_tyre_kg": 2182
+      },
+      "crew, full tanks for this trip": {
+       "kg": 15423,
+       "x": 8.983,
+       "z": 3.13,
+       "pct": 26.6,
+       "tips_on_tail_behind_pct": 63.6,
+       "guide_pct": 35.5,
+       "nose_wheel_share": 0.168,
+       "sideways_tip_deg": 62.8,
+       "step_behind_balance_m": 0.76,
+       "main_tyre_kg": 3207,
+       "nose_tyre_kg": 2593
+      },
+      "3000 kg of cargo, short trip": {
+       "kg": 15445,
+       "x": 8.965,
+       "z": 2.81,
+       "pct": 26.0,
+       "tips_on_tail_behind_pct": 63.6,
+       "guide_pct": 38.2,
+       "nose_wheel_share": 0.171,
+       "sideways_tip_deg": 60.4,
+       "step_behind_balance_m": 0.78,
+       "main_tyre_kg": 3202,
+       "nose_tyre_kg": 2635
+      },
+      "trip cargo 1 m further forward": {
+       "kg": 14074,
+       "x": 8.917,
+       "z": 3.01,
+       "pct": 24.6,
+       "tips_on_tail_behind_pct": 63.6,
+       "guide_pct": 36.5,
+       "nose_wheel_share": 0.177,
+       "sideways_tip_deg": 62.2,
+       "step_behind_balance_m": 0.82,
+       "main_tyre_kg": 2895,
+       "nose_tyre_kg": 2495
+      },
+      "trip cargo against the rear door": {
+       "kg": 14074,
+       "x": 8.946,
+       "z": 3.01,
+       "pct": 25.5,
+       "tips_on_tail_behind_pct": 63.6,
+       "guide_pct": 36.5,
+       "nose_wheel_share": 0.173,
+       "sideways_tip_deg": 62.0,
+       "step_behind_balance_m": 0.79,
+       "main_tyre_kg": 2909,
+       "nose_tyre_kg": 2438
+      },
+      "500 kg on the rear edge": {
+       "kg": 14166,
+       "x": 9.153,
+       "z": 3.01,
+       "pct": 31.9,
+       "tips_on_tail_behind_pct": 63.6,
+       "guide_pct": 36.5,
+       "nose_wheel_share": 0.144,
+       "sideways_tip_deg": 61.2,
+       "step_behind_balance_m": 0.59,
+       "main_tyre_kg": 3031,
+       "nose_tyre_kg": 2041
+      },
+      "1000 kg on the rear edge": {
+       "kg": 14666,
+       "x": 9.359,
+       "z": 2.99,
+       "pct": 38.3,
+       "tips_on_tail_behind_pct": 63.6,
+       "guide_pct": 36.7,
+       "nose_wheel_share": 0.115,
+       "sideways_tip_deg": 60.3,
+       "step_behind_balance_m": 0.38,
+       "main_tyre_kg": 3245,
+       "nose_tyre_kg": 1687
+      }
+     }
+    },
+    "loose": {
+     "empty_x": 9.156,
+     "empty_z": 2.87,
+     "cargo_middle_x": 5.75,
+     "rows": {
+      "1 runway takeoff": {
+       "kg": 15831,
+       "x": 9.038,
+       "z": 3.11,
+       "pct": 28.3,
+       "tips_on_tail_behind_pct": 63.6,
+       "guide_pct": 35.7,
+       "nose_wheel_share": 0.16,
+       "sideways_tip_deg": 62.4,
+       "step_behind_balance_m": 0.7,
+       "main_tyre_kg": 3323,
+       "nose_tyre_kg": 2538
+      },
+      "2 arrival at the islands": {
+       "kg": 14074,
+       "x": 8.996,
+       "z": 3.01,
+       "pct": 27.0,
+       "tips_on_tail_behind_pct": 63.6,
+       "guide_pct": 36.5,
+       "nose_wheel_share": 0.166,
+       "sideways_tip_deg": 61.8,
+       "step_behind_balance_m": 0.74,
+       "main_tyre_kg": 2933,
+       "nose_tyre_kg": 2340
+      },
+      "3 cargo out": {
+       "kg": 13665,
+       "x": 9.093,
+       "z": 3.03,
+       "pct": 30.0,
+       "tips_on_tail_behind_pct": 63.6,
+       "guide_pct": 36.3,
+       "nose_wheel_share": 0.153,
+       "sideways_tip_deg": 61.6,
+       "step_behind_balance_m": 0.65,
+       "main_tyre_kg": 2895,
+       "nose_tyre_kg": 2085
+      },
+      "4 takeoff from water": {
+       "kg": 13665,
+       "x": 9.093,
+       "z": 3.03,
+       "pct": 30.0,
+       "tips_on_tail_behind_pct": 63.6,
+       "guide_pct": 36.3,
+       "nose_wheel_share": 0.153,
+       "sideways_tip_deg": 61.6,
+       "step_behind_balance_m": 0.65,
+       "main_tyre_kg": 2895,
+       "nose_tyre_kg": 2085
+      },
+      "5 landing home, reserves left": {
+       "kg": 11944,
+       "x": 9.05,
+       "z": 2.9,
+       "pct": 28.7,
+       "tips_on_tail_behind_pct": 63.6,
+       "guide_pct": 37.4,
+       "nose_wheel_share": 0.159,
+       "sideways_tip_deg": 60.8,
+       "step_behind_balance_m": 0.69,
+       "main_tyre_kg": 2513,
+       "nose_tyre_kg": 1894
+      },
+      "empty, nobody aboard": {
+       "kg": 11345,
+       "x": 9.156,
+       "z": 2.87,
+       "pct": 32.0,
+       "tips_on_tail_behind_pct": 63.6,
+       "guide_pct": 37.6,
+       "nose_wheel_share": 0.144,
+       "sideways_tip_deg": 60.2,
+       "step_behind_balance_m": 0.58,
+       "main_tyre_kg": 2429,
+       "nose_tyre_kg": 1631
+      },
+      "crew, almost no fuel": {
+       "kg": 11745,
+       "x": 9.045,
+       "z": 2.88,
+       "pct": 28.5,
+       "tips_on_tail_behind_pct": 63.6,
+       "guide_pct": 37.6,
+       "nose_wheel_share": 0.159,
+       "sideways_tip_deg": 60.7,
+       "step_behind_balance_m": 0.7,
+       "main_tyre_kg": 2468,
+       "nose_tyre_kg": 1872
+      },
+      "crew, full tanks for this trip": {
+       "kg": 15423,
+       "x": 9.125,
+       "z": 3.13,
+       "pct": 31.0,
+       "tips_on_tail_behind_pct": 63.6,
+       "guide_pct": 35.5,
+       "nose_wheel_share": 0.148,
+       "sideways_tip_deg": 62.3,
+       "step_behind_balance_m": 0.61,
+       "main_tyre_kg": 3285,
+       "nose_tyre_kg": 2283
+      },
+      "3000 kg of cargo, short trip": {
+       "kg": 15445,
+       "x": 8.965,
+       "z": 2.81,
+       "pct": 26.0,
+       "tips_on_tail_behind_pct": 63.6,
+       "guide_pct": 38.2,
+       "nose_wheel_share": 0.171,
+       "sideways_tip_deg": 60.4,
+       "step_behind_balance_m": 0.78,
+       "main_tyre_kg": 3202,
+       "nose_tyre_kg": 2635
+      },
+      "trip cargo 1 m further forward": {
+       "kg": 14074,
+       "x": 8.967,
+       "z": 3.01,
+       "pct": 26.1,
+       "tips_on_tail_behind_pct": 63.6,
+       "guide_pct": 36.5,
+       "nose_wheel_share": 0.17,
+       "sideways_tip_deg": 62.0,
+       "step_behind_balance_m": 0.77,
+       "main_tyre_kg": 2919,
+       "nose_tyre_kg": 2398
+      },
+      "trip cargo against the rear door": {
+       "kg": 14074,
+       "x": 9.103,
+       "z": 3.01,
+       "pct": 30.3,
+       "tips_on_tail_behind_pct": 63.6,
+       "guide_pct": 36.5,
+       "nose_wheel_share": 0.151,
+       "sideways_tip_deg": 61.4,
+       "step_behind_balance_m": 0.64,
+       "main_tyre_kg": 2986,
+       "nose_tyre_kg": 2128
+      },
+      "500 kg on the rear edge": {
+       "kg": 14166,
+       "x": 9.308,
+       "z": 3.01,
+       "pct": 36.7,
+       "tips_on_tail_behind_pct": 63.6,
+       "guide_pct": 36.5,
+       "nose_wheel_share": 0.122,
+       "sideways_tip_deg": 60.6,
+       "step_behind_balance_m": 0.43,
+       "main_tyre_kg": 3109,
+       "nose_tyre_kg": 1732
+      },
+      "1000 kg on the rear edge": {
+       "kg": 14666,
+       "x": 9.509,
+       "z": 2.99,
+       "pct": 42.9,
+       "tips_on_tail_behind_pct": 63.6,
+       "guide_pct": 36.7,
+       "nose_wheel_share": 0.094,
+       "sideways_tip_deg": 59.7,
+       "step_behind_balance_m": 0.23,
+       "main_tyre_kg": 3322,
+       "nose_tyre_kg": 1378
+      }
+     }
+    }
+   },
+   "group_places_m": {
+    "wing": [
+     9.41,
+     4.1
+    ],
+    "tail": [
+     20.84,
+     5.11
+    ],
+    "engines": [
+     7.2,
+     4.11
+    ],
+    "propellers": [
+     5.83,
+     4.11
+    ],
+    "propulsion_systems": [
+     7.81,
+     4.11
+    ],
+    "fuel_system": [
+     9.29,
+     3.85
+    ],
+    "controls": [
+     10.76,
+     3.55
+    ],
+    "instruments": [
+     1.61,
+     2.45
+    ],
+    "avionics": [
+     2.71,
+     2.05
+    ],
+    "electrical": [
+     3.26,
+     2.1
+    ],
+    "hydraulics": [
+     8.98,
+     1.3
+    ],
+    "furnishings": [
+     4.92,
+     2.2
+    ],
+    "air_and_ice": [
+     3.16,
+     2.8
+    ],
+    "body": [
+     7.99,
+     1.9
+    ],
+    "cargo_body": [
+     9.83,
+     1.6
+    ],
+    "gear": [
+     8.69,
+     0.75
+    ],
+    "nacelles": [
+     8.84,
+     4.11
+    ],
+    "floats": [
+     9.13,
+     2.66
+    ],
+    "mooring": [
+     0.9,
+     1.8
+    ],
+    "booms": [
+     14.68,
+     4.21
+    ],
+    "salt_protection": [
+     9.43,
+     2.2
+    ],
+    "legs_kneeling_ramps": [
+     10.18,
+     1.0
+    ],
+    "small_parts_left_out": [
+     11.82,
+     1.9
+    ],
+    "trapped_fuel_and_oil": [
+     9.48,
+     3.85
+    ],
+    "stronger_hull_frames": [
+     9.34,
+     0.6
+    ]
+   },
+   "range_trip_pct": [
+    23.0,
+    30.0
+   ],
+   "range_all_pct": [
+    22.7,
+    32.0
+   ],
+   "guide_pct": 35.5,
+   "margin_to_guide_pct": 4.5,
+   "sideways_tip_deg": 62.8,
+   "nose_wheel_share": [
+    0.144,
+    0.186
+   ],
+   "step_behind_balance_m": [
+    0.58,
+    0.88
+   ],
+   "most_on_one_main_tyre_kg": 3323,
+   "most_on_nose_tyre_kg": 2636,
+   "stability": {
+    "neutral_pct": 63.5,
+    "rear_limit_pct": 47.9,
+    "front_limit_pct": -6.3,
+    "yaw_stiffness": 0.098,
+    "rudder_needed_one_engine_deg": 13.4
+   }
+  },
+  "clearances": {
+   "propeller_to_hull_m": 1.3438354816227231,
+   "propeller_to_ground_m": 2.563203058698436,
+   "propeller_tips_apart_m": 4.815163654513842,
+   "propeller_to_wing_front_m": 2.0379288816167205,
+   "tail_strike_deg": 16.523946182403012,
+   "cover_to_wing_m": 0.18144946180533772,
+   "fin_bottom_above_ground_m": 3.5700223340169046,
+   "engine_back_to_front_spar_m": 0.14516374475993388
+  },
+  "room_under_folded_wheel_m": 0.05828342270251541,
+  "wheel_arms_found": true,
+  "hold": {
+   "length_m": 7.91,
+   "clear_width_m": 1.97,
+   "headroom_m": 2.0,
+   "volume_m3": 33.7,
+   "euro_pallets": 10,
+   "euro_pattern": "two lengthways",
+   "fits": {
+    "Small four-wheel-drive car": {
+     "length_m": 3.65,
+     "width_m": 1.65,
+     "height_m": 1.73,
+     "kg": 1135,
+     "tallest_in_hold_m": 1.78,
+     "tallest_through_rear_m": 1.76,
+     "fits": true
+    },
+    "Small hatchback": {
+     "length_m": 3.65,
+     "width_m": 1.64,
+     "height_m": 1.55,
+     "kg": 1000,
+     "tallest_in_hold_m": 1.79,
+     "tallest_through_rear_m": 1.77,
+     "fits": true
+    },
+    "Kei pickup truck": {
+     "length_m": 3.4,
+     "width_m": 1.48,
+     "height_m": 1.77,
+     "kg": 720,
+     "tallest_in_hold_m": 1.84,
+     "tallest_through_rear_m": 1.82,
+     "fits": true
+    },
+    "Farm utility vehicle": {
+     "length_m": 2.95,
+     "width_m": 1.57,
+     "height_m": 1.9,
+     "kg": 700,
+     "tallest_in_hold_m": 1.81,
+     "tallest_through_rear_m": 1.79,
+     "fits": false
+    },
+    "463L pallet with a 1.2 m load": {
+     "length_m": 2.743,
+     "width_m": 2.235,
+     "height_m": 1.26,
+     "kg": 3000,
+     "tallest_in_hold_m": 0.0,
+     "tallest_through_rear_m": 0.0,
+     "fits": false
+    },
+    "Euro pallet with a 1.5 m load": {
+     "length_m": 1.2,
+     "width_m": 0.8,
+     "height_m": 1.64,
+     "kg": 750,
+     "tallest_in_hold_m": 1.95,
+     "tallest_through_rear_m": 1.94,
+     "fits": true
+    }
+   }
+  },
+  "engine": {
+   "name": "GE CT7-9C",
+   "kw": 1394,
+   "l": 2.438,
+   "w": 0.66,
+   "h": 0.737,
+   "kg": 365.1
+  },
+  "foam": {
+   "weighed_kg": 136,
+   "drawn_kg": 137
+  },
+  "intact": {
+   "1 runway takeoff": {
+    "kg": 15831,
+    "draft_at_step_m": 1.08,
+    "nose_up_deg": 4.0,
+    "rear_edge_above_water_m": 0.33,
+    "side_door_sill_m": 0.73,
+    "propeller_above_water_m": 1.5,
+    "roll_stiffness_m": -1.71
+   },
+   "2 arrival at the islands": {
+    "kg": 14074,
+    "draft_at_step_m": 1.02,
+    "nose_up_deg": 3.9,
+    "rear_edge_above_water_m": 0.41,
+    "side_door_sill_m": 0.79,
+    "propeller_above_water_m": 1.56,
+    "roll_stiffness_m": -1.57
+   },
+   "3 cargo out": {
+    "kg": 13665,
+    "draft_at_step_m": 1.0,
+    "nose_up_deg": 3.8,
+    "rear_edge_above_water_m": 0.43,
+    "side_door_sill_m": 0.8,
+    "propeller_above_water_m": 1.57,
+    "roll_stiffness_m": -1.58
+   },
+   "4 takeoff from water": {
+    "kg": 13665,
+    "draft_at_step_m": 1.0,
+    "nose_up_deg": 3.8,
+    "rear_edge_above_water_m": 0.43,
+    "side_door_sill_m": 0.8,
+    "propeller_above_water_m": 1.57,
+    "roll_stiffness_m": -1.58
+   },
+   "5 landing home, reserves left": {
+    "kg": 11944,
+    "draft_at_step_m": 0.93,
+    "nose_up_deg": 3.7,
+    "rear_edge_above_water_m": 0.51,
+    "side_door_sill_m": 0.86,
+    "propeller_above_water_m": 1.63,
+    "roll_stiffness_m": -1.4
+   },
+   "empty, nobody aboard": {
+    "kg": 11345,
+    "draft_at_step_m": 0.91,
+    "nose_up_deg": 3.9,
+    "rear_edge_above_water_m": 0.51,
+    "side_door_sill_m": 0.89,
+    "propeller_above_water_m": 1.66,
+    "roll_stiffness_m": -1.35
+   },
+   "crew, almost no fuel": {
+    "kg": 11745,
+    "draft_at_step_m": 0.93,
+    "nose_up_deg": 3.7,
+    "rear_edge_above_water_m": 0.52,
+    "side_door_sill_m": 0.87,
+    "propeller_above_water_m": 1.64,
+    "roll_stiffness_m": -1.38
+   },
+   "crew, full tanks for this trip": {
+    "kg": 15423,
+    "draft_at_step_m": 1.07,
+    "nose_up_deg": 4.0,
+    "rear_edge_above_water_m": 0.35,
+    "side_door_sill_m": 0.74,
+    "propeller_above_water_m": 1.52,
+    "roll_stiffness_m": -1.72
+   },
+   "3000 kg of cargo, short trip": {
+    "kg": 15445,
+    "draft_at_step_m": 1.07,
+    "nose_up_deg": 3.9,
+    "rear_edge_above_water_m": 0.36,
+    "side_door_sill_m": 0.74,
+    "propeller_above_water_m": 1.51,
+    "roll_stiffness_m": -1.4
+   },
+   "trip cargo 1 m further forward": {
+    "kg": 14074,
+    "draft_at_step_m": 1.01,
+    "nose_up_deg": 3.8,
+    "rear_edge_above_water_m": 0.42,
+    "side_door_sill_m": 0.79,
+    "propeller_above_water_m": 1.56,
+    "roll_stiffness_m": -1.57
+   },
+   "trip cargo against the rear door": {
+    "kg": 14074,
+    "draft_at_step_m": 1.02,
+    "nose_up_deg": 3.9,
+    "rear_edge_above_water_m": 0.41,
+    "side_door_sill_m": 0.79,
+    "propeller_above_water_m": 1.56,
+    "roll_stiffness_m": -1.57
+   },
+   "500 kg on the rear edge": {
+    "kg": 14166,
+    "draft_at_step_m": 1.02,
+    "nose_up_deg": 4.3,
+    "rear_edge_above_water_m": 0.35,
+    "side_door_sill_m": 0.81,
+    "propeller_above_water_m": 1.58,
+    "roll_stiffness_m": -1.56
+   },
+   "1000 kg on the rear edge": {
+    "kg": 14666,
+    "draft_at_step_m": 1.05,
+    "nose_up_deg": 4.9,
+    "rear_edge_above_water_m": 0.27,
+    "side_door_sill_m": 0.81,
+    "propeller_above_water_m": 1.6,
+    "roll_stiffness_m": -1.55
+   },
+   "at the takeoff limit on water": {
+    "kg": 14300,
+    "draft_at_step_m": 1.02,
+    "nose_up_deg": 3.8,
+    "rear_edge_above_water_m": 0.4,
+    "side_door_sill_m": 0.78,
+    "propeller_above_water_m": 1.55,
+    "roll_stiffness_m": -1.6
+   },
+   "at the landing limit on water": {
+    "kg": 15100,
+    "draft_at_step_m": 1.05,
+    "nose_up_deg": 3.9,
+    "rear_edge_above_water_m": 0.37,
+    "side_door_sill_m": 0.75,
+    "propeller_above_water_m": 1.52,
+    "roll_stiffness_m": -1.59
+   }
+  },
+  "flooded": {
+   "walls_x": [
+    0,
+    1.54,
+    2.89,
+    4.68,
+    6.4,
+    7.93,
+    9.4,
+    10.95,
+    12.41,
+    14.03,
+    15.8
+   ],
+   "sealed_share": {
+    "space 8": 0.5,
+    "space 9": 0.5,
+    "space 10": 0.5
+   },
+   "sealed_m3": 4.56,
+   "foam_kg": 137,
+   "space_m3": [
+    2.12,
+    5.55,
+    4.91,
+    5.85,
+    4.84,
+    4.84,
+    2.79,
+    3.37,
+    3.13,
+    2.62
+   ],
+   "hold_m3": 38.4,
+   "pairs": 16,
+   "pairs_that_float": 16,
+   "worst": {
+    "pair": "9 + 10",
+    "floats": true,
+    "loading": "just after runway takeoff",
+    "deg": 6.1,
+    "roll_stiffness_m": -1.81,
+    "above_water_m": {
+     "roof hatch": 3.05,
+     "cockpit side windows": 2.35,
+     "side door sill": 0.73,
+     "inner rear door sill": 0.28
+    }
+   },
+   "lowest_hatch_m": 2.2,
+   "rows": [
+    {
+     "pair": "1 + 2",
+     "floats": true,
+     "loading": "just after runway takeoff",
+     "deg": 3.9,
+     "roll_stiffness_m": -1.71,
+     "above_water_m": {
+      "roof hatch": 2.92,
+      "cockpit side windows": 2.18,
+      "side door sill": 0.73,
+      "inner rear door sill": 0.44
+     }
+    },
+    {
+     "pair": "2 + 3",
+     "floats": true,
+     "loading": "leaving island water, 14,300 kg",
+     "deg": 1.9,
+     "roll_stiffness_m": -1.68,
+     "above_water_m": {
+      "roof hatch": 2.68,
+      "cockpit side windows": 1.9,
+      "side door sill": 0.62,
+      "inner rear door sill": 0.48
+     }
+    },
+    {
+     "pair": "3 + 4",
+     "floats": true,
+     "loading": "arriving with cargo, 15,100 kg",
+     "deg": -0.7,
+     "roll_stiffness_m": -1.66,
+     "above_water_m": {
+      "roof hatch": 2.2,
+      "cockpit side windows": 1.37,
+      "side door sill": 0.3,
+      "inner rear door sill": 0.35
+     }
+    },
+    {
+     "pair": "4 + 5",
+     "floats": true,
+     "loading": "just after runway takeoff",
+     "deg": 1.3,
+     "roll_stiffness_m": -1.75,
+     "above_water_m": {
+      "roof hatch": 2.38,
+      "cockpit side windows": 1.58,
+      "side door sill": 0.35,
+      "inner rear door sill": 0.26
+     }
+    },
+    {
+     "pair": "5 + 6",
+     "floats": true,
+     "loading": "just after runway takeoff",
+     "deg": 3.0,
+     "roll_stiffness_m": -1.73,
+     "above_water_m": {
+      "roof hatch": 2.57,
+      "cockpit side windows": 1.82,
+      "side door sill": 0.44,
+      "inner rear door sill": 0.22
+     }
+    },
+    {
+     "pair": "6 + 7",
+     "floats": true,
+     "loading": "just after runway takeoff",
+     "deg": 4.2,
+     "roll_stiffness_m": -1.66,
+     "above_water_m": {
+      "roof hatch": 2.74,
+      "cockpit side windows": 2.01,
+      "side door sill": 0.54,
+      "inner rear door sill": 0.23
+     }
+    },
+    {
+     "pair": "7 + 8",
+     "floats": true,
+     "loading": "just after runway takeoff",
+     "deg": 4.8,
+     "roll_stiffness_m": -1.72,
+     "above_water_m": {
+      "roof hatch": 2.89,
+      "cockpit side windows": 2.17,
+      "side door sill": 0.65,
+      "inner rear door sill": 0.29
+     }
+    },
+    {
+     "pair": "8 + 9",
+     "floats": true,
+     "loading": "just after runway takeoff",
+     "deg": 5.3,
+     "roll_stiffness_m": -1.82,
+     "above_water_m": {
+      "roof hatch": 2.97,
+      "cockpit side windows": 2.26,
+      "side door sill": 0.7,
+      "inner rear door sill": 0.31
+     }
+    },
+    {
+     "pair": "9 + 10",
+     "floats": true,
+     "loading": "just after runway takeoff",
+     "deg": 6.1,
+     "roll_stiffness_m": -1.81,
+     "above_water_m": {
+      "roof hatch": 3.05,
+      "cockpit side windows": 2.35,
+      "side door sill": 0.73,
+      "inner rear door sill": 0.28
+     }
+    },
+    {
+     "pair": "hold + 2",
+     "floats": true,
+     "loading": "just after runway takeoff",
+     "deg": 3.9,
+     "roll_stiffness_m": -1.71,
+     "above_water_m": {
+      "roof hatch": 2.92,
+      "cockpit side windows": 2.18,
+      "side door sill": 0.73,
+      "inner rear door sill": 0.44
+     }
+    },
+    {
+     "pair": "hold + 3",
+     "floats": true,
+     "loading": "just after runway takeoff",
+     "deg": 2.4,
+     "roll_stiffness_m": -1.77,
+     "above_water_m": {
+      "roof hatch": 2.68,
+      "cockpit side windows": 1.91,
+      "side door sill": 0.59,
+      "inner rear door sill": 0.42
+     }
+    },
+    {
+     "pair": "hold + 4",
+     "floats": true,
+     "loading": "just after runway takeoff",
+     "deg": 2.3,
+     "roll_stiffness_m": -1.76,
+     "above_water_m": {
+      "roof hatch": 2.64,
+      "cockpit side windows": 1.86,
+      "side door sill": 0.55,
+      "inner rear door sill": 0.38
+     }
+    },
+    {
+     "pair": "hold + 5",
+     "floats": true,
+     "loading": "just after runway takeoff",
+     "deg": 3.2,
+     "roll_stiffness_m": -1.74,
+     "above_water_m": {
+      "roof hatch": 2.74,
+      "cockpit side windows": 1.99,
+      "side door sill": 0.6,
+      "inner rear door sill": 0.36
+     }
+    },
+    {
+     "pair": "hold + 6",
+     "floats": true,
+     "loading": "just after runway takeoff",
+     "deg": 3.8,
+     "roll_stiffness_m": -1.72,
+     "above_water_m": {
+      "roof hatch": 2.79,
+      "cockpit side windows": 2.05,
+      "side door sill": 0.61,
+      "inner rear door sill": 0.33
+     }
+    },
+    {
+     "pair": "hold + 7",
+     "floats": true,
+     "loading": "just after runway takeoff",
+     "deg": 4.3,
+     "roll_stiffness_m": -1.66,
+     "above_water_m": {
+      "roof hatch": 2.89,
+      "cockpit side windows": 2.15,
+      "side door sill": 0.68,
+      "inner rear door sill": 0.36
+     }
+    },
+    {
+     "pair": "hold + 8",
+     "floats": true,
+     "loading": "just after runway takeoff",
+     "deg": 4.5,
+     "roll_stiffness_m": -1.77,
+     "above_water_m": {
+      "roof hatch": 2.93,
+      "cockpit side windows": 2.2,
+      "side door sill": 0.71,
+      "inner rear door sill": 0.38
+     }
+    }
+   ]
+  },
+  "no_foam_pairs_that_float": 14,
+  "tip_floats": {
+   "out_from_centre_m": 12.67,
+   "share_of_half_span": 0.78,
+   "drawn_m3": 1.14,
+   "needed_by_the_1_5_rule_m3": 0.22,
+   "bottom_above_water_upright_m": 0.27,
+   "lean_when_float_touches_deg": 1.2,
+   "bottom_above_ground_m": 1.54
+  }
+ }
+}

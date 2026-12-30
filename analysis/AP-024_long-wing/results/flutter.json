@@ -1,0 +1,556 @@
+{
+ "status": "estimate, not approved for any use",
+ "required_kt": 264.5,
+ "calculated_speed_must_reach_kt": 311,
+ "check_against_V04_fps": [
+  [
+   "1",
+   "1",
+   "194",
+   194
+  ],
+  [
+   "9",
+   "2",
+   "200",
+   200
+  ],
+  [
+   "17",
+   "4",
+   "358",
+   337
+  ],
+  [
+   "25",
+   "4",
+   "464",
+   466
+  ],
+  [
+   "33",
+   "5",
+   "321",
+   321
+  ],
+  [
+   "41",
+   "6",
+   "365",
+   365
+  ],
+  [
+   "49",
+   "6",
+   "526",
+   514
+  ],
+  [
+   "57",
+   "7e",
+   "327",
+   328
+  ],
+  [
+   "65",
+   "7d",
+   "385",
+   386
+  ],
+  [
+   "73",
+   "7c",
+   "373",
+   372
+  ],
+  [
+   "81",
+   "7f",
+   "281",
+   281
+  ],
+  [
+   "89",
+   "7a",
+   "368",
+   369
+  ]
+ ],
+ "base": {
+  "long, carbon 2026, tanks full": {
+   "mirror": {
+    "still_air_Hz": [
+     2.4,
+     2.9,
+     3.69,
+     6.84,
+     7.49,
+     9.73,
+     10.12,
+     12.31
+    ],
+    "flutter_kt": 343,
+    "at_Hz": 3.6,
+    "at_height_m": 6000,
+    "steady_twist_off_kt": 462
+   },
+   "opposite": {
+    "still_air_Hz": [
+     2.65,
+     3.22,
+     4.65,
+     5.41,
+     7.57,
+     9.84,
+     10.6,
+     11.13
+    ],
+    "flutter_kt": 374,
+    "at_Hz": 4.6,
+    "at_height_m": 6000,
+    "steady_twist_off_kt": 459
+   }
+  },
+  "long, carbon 2026, tanks empty": {
+   "mirror": {
+    "still_air_Hz": [
+     2.4,
+     2.83,
+     3.7,
+     6.85,
+     7.53,
+     9.82,
+     10.22,
+     13.6
+    ],
+    "flutter_kt": 345,
+    "at_Hz": 3.6,
+    "at_height_m": 6000,
+    "steady_twist_off_kt": 460
+   },
+   "opposite": {
+    "still_air_Hz": [
+     2.66,
+     3.65,
+     4.68,
+     5.43,
+     7.61,
+     9.95,
+     10.66,
+     11.81
+    ],
+    "flutter_kt": 351,
+    "at_Hz": 4.7,
+    "at_height_m": 6000,
+    "steady_twist_off_kt": 458
+   }
+  },
+  "long, metal, tanks full": {
+   "mirror": {
+    "still_air_Hz": [
+     2.51,
+     3.1,
+     3.89,
+     6.92,
+     7.79,
+     9.83,
+     10.44,
+     12.67
+    ],
+    "flutter_kt": 348,
+    "at_Hz": 3.8,
+    "at_height_m": 6000,
+    "steady_twist_off_kt": 467
+   },
+   "opposite": {
+    "still_air_Hz": [
+     2.77,
+     3.35,
+     4.88,
+     5.62,
+     7.87,
+     10.0,
+     10.44,
+     11.45
+    ],
+    "flutter_kt": 386,
+    "at_Hz": 4.9,
+    "at_height_m": 6000,
+    "steady_twist_off_kt": 478
+   }
+  },
+  "long, metal, tanks empty": {
+   "mirror": {
+    "still_air_Hz": [
+     2.51,
+     3.01,
+     3.9,
+     6.93,
+     7.82,
+     9.97,
+     10.48,
+     13.69
+    ],
+    "flutter_kt": 351,
+    "at_Hz": 3.8,
+    "at_height_m": 6000,
+    "steady_twist_off_kt": 465
+   },
+   "opposite": {
+    "still_air_Hz": [
+     2.78,
+     3.78,
+     4.91,
+     5.65,
+     7.9,
+     10.11,
+     10.53,
+     12.08
+    ],
+    "flutter_kt": 366,
+    "at_Hz": 4.9,
+    "at_height_m": 6000,
+    "steady_twist_off_kt": 477
+   }
+  },
+  "short, carbon 2026, tanks full": {
+   "mirror": {
+    "still_air_Hz": [
+     2.84,
+     3.09,
+     4.37,
+     6.7,
+     8.17,
+     10.11,
+     12.47,
+     13.71
+    ],
+    "flutter_kt": 403,
+    "at_Hz": 4.3,
+    "at_height_m": 6000,
+    "steady_twist_off_kt": 492
+   },
+   "opposite": {
+    "still_air_Hz": [
+     2.7,
+     3.8,
+     5.28,
+     5.59,
+     8.36,
+     10.1,
+     10.7,
+     13.06
+    ],
+    "flutter_kt": 378,
+    "at_Hz": 5.4,
+    "at_height_m": 6000,
+    "steady_twist_off_kt": 494
+   }
+  },
+  "short, carbon 2026, tanks empty": {
+   "mirror": {
+    "still_air_Hz": [
+     2.79,
+     3.09,
+     4.39,
+     6.7,
+     8.22,
+     10.16,
+     12.63,
+     13.79
+    ],
+    "flutter_kt": 405,
+    "at_Hz": 4.3,
+    "at_height_m": 6000,
+    "steady_twist_off_kt": 490
+   },
+   "opposite": {
+    "still_air_Hz": [
+     2.71,
+     4.26,
+     5.35,
+     5.6,
+     8.43,
+     10.12,
+     10.8,
+     13.79
+    ],
+    "flutter_kt": 352,
+    "at_Hz": 5.4,
+    "at_height_m": 6000,
+    "steady_twist_off_kt": 496
+   }
+  },
+  "short, metal, tanks full": {
+   "mirror": {
+    "still_air_Hz": [
+     2.99,
+     3.24,
+     4.57,
+     6.77,
+     8.49,
+     10.53,
+     12.24,
+     12.71
+    ],
+    "flutter_kt": 407,
+    "at_Hz": 4.5,
+    "at_height_m": 6000,
+    "steady_twist_off_kt": 517
+   },
+   "opposite": {
+    "still_air_Hz": [
+     2.82,
+     3.93,
+     5.44,
+     5.85,
+     8.66,
+     10.02,
+     11.05,
+     12.98
+    ],
+    "flutter_kt": 392,
+    "at_Hz": 5.6,
+    "at_height_m": 6000,
+    "steady_twist_off_kt": 512
+   }
+  },
+  "short, metal, tanks empty": {
+   "mirror": {
+    "still_air_Hz": [
+     2.95,
+     3.23,
+     4.59,
+     6.77,
+     8.54,
+     10.58,
+     12.38,
+     12.71
+    ],
+    "flutter_kt": 410,
+    "at_Hz": 4.5,
+    "at_height_m": 6000,
+    "steady_twist_off_kt": 518
+   },
+   "opposite": {
+    "still_air_Hz": [
+     2.82,
+     4.39,
+     5.51,
+     5.85,
+     8.72,
+     10.02,
+     11.15,
+     13.75
+    ],
+    "flutter_kt": 371,
+    "at_Hz": 5.6,
+    "at_height_m": 6000,
+    "steady_twist_off_kt": 514
+   }
+  }
+ },
+ "stiffness": {
+  "whole aircraft 0.35 times as stiff": {
+   "long": {
+    "full": 202,
+    "empty": 202
+   },
+   "short": {
+    "full": 223,
+    "empty": 208
+   }
+  },
+  "whole aircraft 0.5 times as stiff": {
+   "long": {
+    "full": 241,
+    "empty": 242
+   },
+   "short": {
+    "full": 267,
+    "empty": 249
+   }
+  },
+  "whole aircraft 0.7 times as stiff": {
+   "long": {
+    "full": 286,
+    "empty": 288
+   },
+   "short": {
+    "full": 316,
+    "empty": 294
+   }
+  },
+  "whole aircraft 1.4 times as stiff": {
+   "long": {
+    "full": 408,
+    "empty": 411
+   },
+   "short": {
+    "full": 447,
+    "empty": 416
+   }
+  },
+  "wing half as stiff": {
+   "long": {
+    "full": 239,
+    "empty": 222
+   },
+   "short": {
+    "full": 249,
+    "empty": 227
+   }
+  },
+  "wing half as stiff in twist only": {
+   "long": {
+    "full": 201,
+    "empty": 196
+   },
+   "short": {
+    "full": 228,
+    "empty": 213
+   }
+  },
+  "wing 80% as stiff in twist only": {
+   "long": {
+    "full": 313,
+    "empty": 290
+   },
+   "short": {
+    "full": 342,
+    "empty": 314
+   }
+  },
+  "wing 90% as stiff in twist only": {
+   "long": {
+    "full": 333,
+    "empty": 320
+   },
+   "short": {
+    "full": 362,
+    "empty": 335
+   }
+  },
+  "booms half as stiff": {
+   "long": {
+    "full": 316,
+    "empty": 317
+   },
+   "short": {
+    "full": 352,
+    "empty": 327
+   }
+  },
+  "booms twice as stiff": {
+   "long": {
+    "full": 338,
+    "empty": 314
+   },
+   "short": {
+    "full": 351,
+    "empty": 322
+   }
+  },
+  "strut a quarter as stiff": {
+   "long": {
+    "full": 348,
+    "empty": 352
+   },
+   "short": {
+    "full": 380,
+    "empty": 358
+   }
+  },
+  "tail half as stiff": {
+   "long": {
+    "full": 330,
+    "empty": 333
+   },
+   "short": {
+    "full": 302,
+    "empty": 300
+   }
+  },
+  "no strut": {
+   "long": {
+    "full": 374,
+    "empty": 379
+   },
+   "short": {
+    "full": 426,
+    "empty": 430
+   }
+  },
+  "balance point at 22%": {
+   "long": {
+    "full": 342,
+    "empty": 344
+   },
+   "short": {
+    "full": 368,
+    "empty": 348
+   }
+  },
+  "balance point at 34%": {
+   "long": {
+    "full": 344,
+    "empty": 346
+   },
+   "short": {
+    "full": 385,
+    "empty": 354
+   }
+  },
+  "no damping": {
+   "long": {
+    "full": 312,
+    "empty": 316
+   },
+   "short": {
+    "full": 60,
+    "empty": 66
+   }
+  },
+  "no damping, whole aircraft 1.4 times as stiff": {
+   "long": {
+    "full": 370,
+    "empty": 375
+   },
+   "short": {
+    "full": 61,
+    "empty": 64
+   }
+  },
+  "damping 0.03": {
+   "long": {
+    "full": 404,
+    "empty": 386
+   },
+   "short": {
+    "full": 418,
+    "empty": 392
+   }
+  },
+  "more shapes counted, 34": {
+   "long": {
+    "full": 338,
+    "empty": 340
+   },
+   "short": {
+    "full": 377,
+    "empty": 351
+   }
+  },
+  "wing cut into 0.4 m pieces": {
+   "long": {
+    "full": 343,
+    "empty": 346
+   },
+   "short": {
+    "full": 377,
+    "empty": 351
+   }
+  }
+ },
+ "trials": {}
+}

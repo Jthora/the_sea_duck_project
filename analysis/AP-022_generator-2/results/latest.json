@@ -1,0 +1,86 @@
+{
+ "status": "estimate, not approved for any use",
+ "order": [
+  "strict",
+  "expected",
+  "bad day"
+ ],
+ "rows": [
+  {
+   "name": "Planning weight, from AP-022",
+   "empty_kg": 11640,
+   "takeoff_kg": 16817,
+   "cargo": [
+    622,
+    1075,
+    512
+   ],
+   "fails": [
+    "25.1001 go-around soon after takeoff, %"
+   ],
+   "leaves_water_to_spare_kg": 68.0,
+   "go_around_pct": 1.93
+  },
+  {
+   "name": "Most likely, AP-023",
+   "empty_kg": 10563,
+   "takeoff_kg": 16817,
+   "cargo": [
+    1764,
+    2211,
+    1658
+   ],
+   "fails": [
+    "25.1001 go-around soon after takeoff, %"
+   ],
+   "leaves_water_to_spare_kg": 1214.0,
+   "go_around_pct": 1.93
+  },
+  {
+   "name": "Most likely plus 5% growth",
+   "empty_kg": 11091,
+   "takeoff_kg": 16817,
+   "cargo": [
+    1205,
+    1655,
+    1097
+   ],
+   "fails": [
+    "25.1001 go-around soon after takeoff, %"
+   ],
+   "leaves_water_to_spare_kg": 653.0,
+   "go_around_pct": 1.93
+  },
+  {
+   "name": "Light end, AP-023",
+   "empty_kg": 9794,
+   "takeoff_kg": 16817,
+   "cargo": [
+    2575,
+    3017,
+    2471
+   ],
+   "fails": [
+    "25.1001 go-around soon after takeoff, %"
+   ],
+   "leaves_water_to_spare_kg": 2027.0,
+   "go_around_pct": 1.93
+  },
+  {
+   "name": "Heavy end, AP-023",
+   "empty_kg": 12960,
+   "takeoff_kg": 16817,
+   "cargo": [
+    -787,
+    -324,
+    -901
+   ],
+   "fails": [
+    "25.1001 go-around soon after takeoff, %",
+    "leaves island water within limit, kg"
+   ],
+   "leaves_water_to_spare_kg": -1345.0,
+   "go_around_pct": 1.93
+  }
+ ]
+}

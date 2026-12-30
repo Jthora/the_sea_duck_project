@@ -7,6 +7,18 @@
 
 [Version 1](../AP-018_aircraft-generator/README.md) said about 1,620 kg. Six checks then found errors in it, and this version fixes the ones we have good evidence for. Version 1 stays unchanged, so that those checks can be repeated.
 
+> **Update, 23:35.** Three later checks looked at this design. The [longer wing holds up](../AP-024_long-wing/README.md), a [part-by-part weight](../AP-023_part-by-part-weight/README.md) comes out about 1,100 kg lighter, and the [CN-235 test](../../validation/V-16_cn-235/README.md) suggests that our fuel and climb sums are too pessimistic. The next table adds the first two, with spray strips. The rest of this page is the version those checks used.
+
+| 17 tonnes, 35.2 m wing | Empty weight | Expected day | Strict | Bad day |
+|---|---|---|---|---|
+| Light end | 9,790 kg | 3,020 kg | 2,580 kg | 2,470 kg |
+| Most likely, part by part | 10,560 kg | 2,210 kg | 1,760 kg | 1,660 kg |
+| Most likely, plus 5% for growth | 11,090 kg | 1,650 kg | 1,210 kg | 1,100 kg |
+| **Planning weight. We keep it until the wing and the folding wheels pass a blind test** | **11,640 kg** | **1,080 kg** | **620 kg** | **510 kg** |
+| Heavy end | 12,960 kg | None | None | None |
+
+Only the planning row uses AP-022's own weights. [latest.py](latest.py) repeats the table.
+
 ## What each size carries
 
 Cargo in kilograms for 650 nautical miles (nm) each way, not counting 200 kg for two pilots. Each size uses the best of ten certified engines and the better of two wing shapes, and cruises at 5,400 m.
@@ -95,7 +107,7 @@ Our 17-tonne design matches the best of these cases, but weighs 3 tonnes more at
 9. **Validation.** None as a whole. Its parts carry the results of V-13 (passed), V-14 and V-15 (both missed). As a whole it [missed on the CN-235](../../validation/V-16_cn-235/README.md): range came out 19% too short on average over three aircraft, so its cargo figures may be too low.
 10. **Result.** [family.json](results/family.json).
 11. **Sensitivity.** The table above.
-12. **Limits.** Not for building or flying. The longer 35.2 m wing has not been checked for strength, flutter or balance: AP-019 drew the 32.5 m one. Its flooding result does not cover this wing either.
+12. **Limits.** Not for building or flying. [AP-024](../AP-024_long-wing/README.md) screened the 35.2 m wing for strength, flutter, balance and flooding.
 
 **Run it again**
 
@@ -103,4 +115,5 @@ Our 17-tonne design matches the best of these cases, but weighs 3 tonnes more at
 source tools/setup/activate.sh
 python analysis/AP-022_generator-2/generate2.py --check     # 4 s
 python analysis/AP-022_generator-2/generate2.py             # 25 s
+python analysis/AP-022_generator-2/latest.py                # 5 s, the update at the top
 ```

@@ -30,8 +30,9 @@ def colour(name, p, s):
         if name == "cover": c[(x < s.cover + .05)] = DARK
     elif name.startswith("wheel"): c[:] = RUBBER
     elif name.startswith(("leg", "float_leg", "wing_strut")): c[:] = METAL
-    elif name.startswith("blade"): c[:] = DARK; c[np.hypot(np.abs(y) - s.by, z - s.ez) > s.pd / 2 - .16] = SAND
+    elif name.startswith("blade"): c[:] = DARK; c[np.hypot(np.abs(y) - s.by, z - s.pz) > s.pd / 2 - .16] = SAND
     elif name.startswith("spinner"): c[:] = TEAL
+    elif name.startswith("strip"): c[:] = SAND
     elif name.startswith("fin"): c[z > s.ez + 1.9 * s.L] = TEAL
     elif name.startswith("wing"): c[np.abs(y) > s.b / 2 - 1.1] = TEAL
     elif name.startswith("tailplane"): c[np.abs(y) > s.th - .5] = TEAL
@@ -77,13 +78,13 @@ def three_view(s, out):
     P = A.build(s, 0, "down", False); ppm = 46; fig = plt.figure(figsize=(16, 11.4), facecolor=PAPER); ax = fig.add_axes([0, 0, 1, 1]); ax.set_xlim(0, 62); ax.set_ylim(0, 44.2); ax.axis("off"); ax.set_aspect("equal")
     def put(view, cx, base):
         img, (u0, u1, w0, w1) = shade(P, s, view, ppm); dy = base - (s.ground if view != "top" else w0); ax.imshow(img, extent=(cx + u0, cx + u1, dy + w0, dy + w1), zorder=3, interpolation="lanczos"); return lambda u, w: (cx + u, dy + w)
-    t = put("top", 18.6, 13.9); f = put("front", 18.6, 2.6); q = put("side", 59.4, 24.4)
-    for at, x0, x1 in ((f, -16.6, 16.6), (q, -23, .6)): a, b = at(x0, s.ground), at(x1, s.ground); ax.plot([a[0], b[0]], [a[1], b[1]], color=SOFT, lw=1.2, zorder=2)
+    t = put("top", 18.6, 13.9); f = put("front", 18.6, 2.6); q = put("side", 60.9, 24.4)
+    for at, x0, x1 in ((f, -s.b / 2 - .4, s.b / 2 + .4), (q, -23, .4)): a, b = at(x0, s.ground), at(x1, s.ground); ax.plot([a[0], b[0]], [a[1], b[1]], color=SOFT, lw=1.2, zorder=2)
     dim(ax, f(-s.b / 2, -.95), f(s.b / 2, -.95), "Wing span " + both(s.b)); dim(ax, q(-s.length, -1.0), q(0, -1.0), "Length " + both(s.length)); top = s.fins[-1][0]; dim(ax, q(-s.length - .6, s.ground), q(-s.length - .6, top), ""); a = q(-s.length + .1, top + .45); ax.text(a[0], a[1], both(top - s.ground) + " tall", color=INK, fontsize=10.5, ha="left")
     for at, u in ((q, -17.6), (f, 9.2)): p = at(u, s.ground); person(ax, p[0], p[1])
     p = q(-17.6, s.ground); ax.text(p[0], p[1] + 2.0, "1.8 m", color="#d2553a", fontsize=10.5, ha="center")
     ax.text(1.6, 42.0, "Sea Duck, 17-tonne study", color=INK, fontsize=25, weight="bold", va="center"); ax.text(1.6, 40.3, "Drawn from calculated sizes. Not a design to build.", color=SOFT, fontsize=13, va="center")
-    h = s.hold(); rows = [("Runway takeoff weight", f"{s.kg:,.0f} kg ({s.kg / .45359237:,.0f} lb)"), ("Water takeoff limit", f"{s.q['water_kg']:,.0f} kg"), ("Wing area", f"{s.area:.0f} m²"), ("Engines", f"2 × {s.q['kw']:,.0f} kW turboprops"), ("Propellers", f"{s.pd:.1f} m, five blades"), ("Hull", f"{s.tail:.1f} m long, {s.width:.2f} m wide"), ("Hold", f"{h['length_m']:.1f} m long, {h['headroom_m']:.2f} m high inside"), ("Main wheels", f"{s.track:.1f} m apart, two in line per side")]
+    h = s.hold(); rows = [("Runway takeoff weight", f"{s.kg:,.0f} kg ({s.kg / .45359237:,.0f} lb)"), ("Water takeoff limit", f"{s.q['water_kg']:,.0f} kg"), ("Wing area", f"{s.area:.0f} m²"), ("Engines", f"2 × {s.engine['name']}, {s.q['kw']:,.0f} kW"), ("Propellers", f"{s.pd:.2f} m, five blades"), ("Hull", f"{s.tail:.1f} m long, {s.width:.2f} m wide"), ("Hold", f"{h['length_m']:.1f} m long, {h['headroom_m']:.2f} m high inside"), ("Main wheels", f"{s.track:.1f} m apart, two in line per side")]
     for i, (a, b) in enumerate(rows): y = 19.6 - 1.45 * i; ax.text(39.2, y, a, color=SOFT, fontsize=13, va="center"); ax.text(48.4, y, b, color=INK, fontsize=13, va="center"); ax.plot([39.2, 60.6], [y - .72] * 2, color="#d9d4c7", lw=.8)
     ax.text(39.2, 21.6, "Main numbers, all estimates", color=INK, fontsize=15, weight="bold", va="center"); ax.text(39.2, 6.6, "Top and front views show the wheels and floats down.\nThe main wheels fold into the hull under the hold floor.", color=SOFT, fontsize=11, va="center", linespacing=1.5)
     fig.savefig(out, dpi=100, facecolor=PAPER); plt.close(fig)
@@ -103,7 +104,7 @@ def inside(s, out):
     ax.add_patch(Circle((s.nose["folded_x"], s.nose["pivot"]), r, fc="#4a5358", ec=INK, zorder=4)); ax.add_patch(Circle((s.nose["x"], s.axle), r, fc="none", ec=SOFT, ls="--", zorder=2)); ax.plot([-.6, 16.4], [s.ground] * 2, color=SOFT, lw=1)
     ax.plot([s.hip - 1.0, s.bulk], [s.cf] * 2, color=INK, lw=3, zorder=4); ax.plot([s.bulk] * 2, [s.cf, s.row(s.bulk)[5]], color=INK, lw=1.2, ls=":", zorder=3); red = "#d2553a"; ax.add_patch(Circle((s.hip, s.head - .13), .13, color=red, zorder=6)); ax.add_patch(FancyBboxPatch((s.hip - .13, s.cf + A.SEAT), .28, .62, boxstyle="round,pad=0,rounding_size=.09", color=red, zorder=6)); ax.add_patch(Rectangle((s.hip - .55, s.cf + A.SEAT), .5, .15, color=red, zorder=6)); ax.add_patch(Rectangle((s.hip - .58, s.cf), .13, .5, color=red, zorder=6)); person(ax, s.h0 + .55, s.floor)
     h = s.hip + .3; ax.plot([h, h + A.HATCH[0]], [s.row(h + .1)[5] + .03, s.row(h + .9)[5] + .03], color="#e0a030", lw=6, zorder=6, solid_capstyle="butt"); ax.annotate("roof hatch", (h + .5, s.row(h + .5)[5] + .05), (h - .1, 4.6), fontsize=11, color=INK, arrowprops=dict(arrowstyle="-", color=SOFT))
-    level = s.water; X = np.array([-.7, 16.2]); ax.plot(X, level[0] + (X - level[1]) * level[2], color="#2f7f86", lw=1.6, ls=(0, (6, 3)), zorder=6); ax.text(16.25, level[0] + (16.2 - level[1]) * level[2], "still water,\n13.6 t", fontsize=10, color="#2f7f86", va="center")
+    level = s.water; X = np.array([-.7, 16.2]); ax.plot(X, level[0] + (X - level[1]) * level[2], color="#2f7f86", lw=1.6, ls=(0, (6, 3)), zorder=6); ax.text(16.25, level[0] + (16.2 - level[1]) * level[2], f"still water,\n{s.q['water_kg'] / 1000:.1f} t", fontsize=10, color="#2f7f86", va="center")
     y0 = -4.2; X = np.linspace(0, s.tail, 200); half = np.array([max(s.half(x, z) for z in np.linspace(s.floor, s.floor + 1, 8)) if x < s.door else s.half(x, s.deck_z(x) - .02) for x in X]); ax.add_patch(Polygon(list(zip(X, y0 + half)) + list(zip(X[::-1], y0 - half[::-1])), fc="#e9e4d6", ec=INK, lw=2, zorder=1))
     X = np.linspace(s.h0, s.door, 60); hw = np.array([min(s.half(x, z) for z in (s.floor + .05, s.floor + 1.2)) - A.FRAME for x in X]); ax.add_patch(Polygon(list(zip(X, y0 + hw)) + list(zip(X[::-1], y0 - hw[::-1])), fc="#ffffff", ec=SOFT, lw=1, zorder=2))
     trips = [(x, y, l, d) for x, y, l, d in s.pallets(6)]
@@ -116,7 +117,7 @@ def inside(s, out):
 
 
 if __name__ == "__main__":
-    s = A.chosen(17000); import json
-    f = A.ROOT / "analysis/AP-019_large-aircraft/results/flooding.json"; r = json.load(open(f))["intact"]["4 takeoff from water"]; s.water = (r["draft_at_step_m"], s.step, math.tan(math.radians(r["nose_up_deg"])))
+    s = A.current("long"); import json
+    f = A.ROOT / "analysis/AP-024_long-wing/results/layout.json"; r = json.load(open(f))["long"]["intact"]["at the takeoff limit on water"]; s.water = (r["draft_at_step_m"], s.step, math.tan(math.radians(r["nose_up_deg"])))
     inside(s, HERE / "inside.png")
     if "--inside" not in sys.argv: three_view(s, HERE / "three_view.png")

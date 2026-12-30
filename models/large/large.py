@@ -1,12 +1,14 @@
 """The larger Sea Duck, drawn from a few numbers. Any runway weight from 12 to 20 tonnes.
 
     source tools/setup/activate.sh
-    python models/large/large.py                      17 t, writes output/large/ and the STEP file
-    python models/large/large.py --tonnes 14          another size
+    python models/large/large.py                      17 t with the 35.2 m wing, writes output/large/ and the STEP file
+    python models/large/large.py --wing short         17 t with the 32.5 m wing
+    python models/large/large.py --tonnes 14          another size, from the first generator
     python models/large/large.py --checks-only        numbers only, no 3D
     python models/large/large.py --open 55            rear cover raised
 
-The outer sizes come from the generator (analysis/AP-018), frozen in analysis/AP-019_large-aircraft/inputs/generator.json.
+The 17-tonne sizes, engine and propeller come from the second generator (analysis/AP-022), frozen in analysis/AP-024_long-wing/inputs/generator2.json.
+Other sizes, and the 17-tonne aircraft exactly as AP-019 checked it (--wing ap019), come from the first one: analysis/AP-019_large-aircraft/inputs/generator.json.
 People, pallets, tyres, doors and engines keep their real size. Everything is then placed and measured again.
 Axes: x from the nose toward the tail, y to the right wing, z up from the keel. Metres. "est" marks our own estimate.
 An outer shape and a space plan for study. Not a design to build.
@@ -16,6 +18,7 @@ import numpy as np
 sys.dont_write_bytecode = True
 HERE = pathlib.Path(__file__).resolve().parent; ROOT = HERE.parents[1]
 FROZEN = ROOT / "analysis/AP-019_large-aircraft/inputs/generator.json"
+FROZEN2 = ROOT / "analysis/AP-024_long-wing/inputs/generator2.json"
 SLIM = np.array(json.load(open(ROOT / "analysis/AP-006_hull-shape/inputs/stern_deck.json"))["hull_stations_m"])      # hull lines of the slim aircraft, m
 SLIM_W, SLIM_DOOR, SLIM_TAIL, SLIM_STEP, SLIM_FLOOR = 2.082, 9.152, 13.345, 8.016, 1.348
 
@@ -27,6 +30,7 @@ TYRES = [dict(name="6.50-10, 14 ply", d=.561, w=.169, loaded=.231, kg=3510, kt=1
 EURO = (1.20, .80, .144); P463 = (2.743, 2.235, .057)                 # Euro pallet; 463L pallet, 108 x 88 in
 SIDE_DOOR = (1.27, 1.42); HATCH = (.914, .508)                        # Twin Otter cabin door; 36 x 20 in roof hatch
 ENGINES = [dict(name="PT6A-67 size", kw=1268, l=1.87, w=.47, h=.70, kg=259), dict(name="PW121", kw=1603, l=2.13, w=.635, h=.79, kg=423), dict(name="PW127 size", kw=2051, l=2.13, w=.72, h=.84, kg=481)]
+CERTIFIED = {"CT7-9C": dict(name="GE CT7-9C", kw=1394, l=2.438, w=.660, h=.737, kg=365.1)}      # EASA IM.E.010 issue 10, sections 4 and 5: size with its propeller gearbox, dry weight
 # PW121: length, width, weight and power from EASA IM.E.041. Its height, and most of the other two rows, are recalled.
 CARS = {"Small four-wheel-drive car": (3.65, 1.65, 1.73, 1135), "Small hatchback": (3.65, 1.64, 1.55, 1000), "Kei pickup truck": (3.40, 1.48, 1.77, 720), "Farm utility vehicle": (2.95, 1.57, 1.90, 700)}   # recalled, rounded; no mirrors
 
@@ -37,8 +41,12 @@ def solve(f, lo, hi):
     return (lo + hi) / 2
 
 
-def inputs(kg):
-    """Read or interpolate the generator's numbers for this weight."""
+def inputs(kg, wing=None):
+    """Read or interpolate the generator's numbers for this weight. wing: "long" or "short" for AP-022's aircraft, None for AP-018's."""
+    if wing:
+        q = json.load(open(FROZEN2))["rows"][wing]
+        if kg != q["run_kg"]: raise SystemExit(f"The {wing} wing is only frozen at {q['run_kg']} kg.")
+        return q
     rows = json.load(open(FROZEN))["rows"]; w = [r["run_kg"] for r in rows]
     if not w[0] <= kg <= w[-1]: raise SystemExit(f"Choose a weight between {w[0]} and {w[-1]} kg.")
     j = max(0, min(len(w) - 2, sum(x <= kg for x in w) - 1)); a, b = rows[j], rows[j + 1]; t = (kg - w[j]) / (w[j + 1] - w[j])
@@ -50,17 +58,19 @@ def inputs(kg):
 
 
 class Large:
-    """One aircraft. wing_forward and wheel_pct move the wing and the main wheels; hull_width overrides the generator."""
-    def __init__(s, kg=17000, wing_forward=0., wheel_pct=36., track=4.1, hull_width=None, step_back=0., roof_back=False, lip=.20):
-        q = s.q = inputs(kg); s.kg = kg; L = s.L = q["length_scale"]; s.width = hull_width or q["hull_width_m"]; wide = s.width / SLIM_W
+    """One aircraft. wing_forward and wheel_pct move the wing and the main wheels; hull_width overrides the generator.
+
+    engine_up raises the engines and propellers above the booms, engine_forward moves them ahead, strip is the depth of the spray strips. All in metres."""
+    def __init__(s, kg=17000, wing_forward=0., wheel_pct=36., track=4.1, hull_width=None, step_back=0., roof_back=False, lip=.20, wing=None, engine_up=0., engine_forward=0., strip=0.):
+        q = s.q = inputs(kg, wing); s.kg = kg; L = s.L = q["length_scale"]; s.width = hull_width or q["hull_width_m"]; wide = s.width / SLIM_W
         s.st = SLIM * np.array([L, L, wide, L, wide, L, L]); s.step, s.door, s.tail = SLIM_STEP * L, SLIM_DOOR * L, SLIM_TAIL * L; s.top = float(s.st[:, 6].max()); s.ground = -.25
         s.floor = SLIM_FLOOR * L; s.edge = s.floor + lip * L
         # wing
-        s.b, s.root, s.tip, s.wz = q["span_m"], q["root_m"], q["tip_m"], q["wing_z_m"]; s.by, s.ez = q["boom_y_m"], q["engine_z_m"]; s.wx = q["wing_x_m"] - wing_forward; s.px = q["prop_x_m"] - wing_forward; s.pd = q["prop_m"]
+        s.b, s.root, s.tip, s.wz = q["span_m"], q["root_m"], q["tip_m"], q["wing_z_m"]; s.by, s.ez = q["boom_y_m"], q["engine_z_m"]; s.wx = q["wing_x_m"] - wing_forward; s.px = q["prop_x_m"] - wing_forward - engine_forward; s.pz = s.ez + engine_up; s.pd = q["prop_m"]; s.strip = strip
         y = np.linspace(0, s.b / 2, 2001); c = s.chord(y); s.area = 2 * float(np.trapezoid(c, y) if hasattr(np, "trapezoid") else np.trapz(c, y)); s.mac = float((c ** 2).sum() / c.sum()); s.le = s.wx - .25 * s.mac; s.dz = lambda y: np.maximum(0, abs(y) - s.by) * math.tan(math.radians(2.5))
         s.under = s.wz - .058 * s.root                                 # lowest point of a 15% thick, 3% cambered section
         s.cover = max(10.0 * L, s.wx + .75 * s.root + .12)             # the lifting cover hinges behind the wing and flaps
-        s.engine = next(e for e in ENGINES if e["kw"] >= q["kw"] * .999); s.nac_r = max(s.engine["h"], s.engine["w"]) / 2 + .22      # est: 0.22 m for mounts, exhaust and cowling
+        s.engine = CERTIFIED[q["engine"]] if "engine" in q else next(e for e in ENGINES if e["kw"] >= q["kw"] * .999); s.nac_r = max(s.engine["h"], s.engine["w"]) / 2 + .22      # est: 0.22 m for mounts, exhaust and cowling
         s.reshape(step_back, roof_back)
         # tail: the generator's areas and arm
         s.tx, s.tc, s.th, s.tz = q["tail_x_m"], q["tail_chord_m"], .245 * 22.9 * L, s.ez + .27 * L; s.fins = q["fin_rows"]
@@ -188,8 +198,8 @@ class Large:
         cut = np.abs(y - s.by) > .3; dv = np.where(cut, a * s.chord(y) ** 2, 0) * (y[1] - y[0]) * .85; V = np.cumsum(dv); need = kg / density / 2; j = int(np.searchsorted(V, need)); m = slice(0, max(j, 1)); c = s.chord(y[m]); wt = dv[m] / dv[m].sum()
         return dict(room_kg=2 * float(V[-1]) * density, out_to_y=float(y[min(j, len(y) - 1)]), x=float((wt * (s.wx + (front + rear) / 2 * c - .25 * c)).sum()), z=float(s.wz + .02 * s.root + (wt * s.dz(y[m])).sum()))
     def clear(s):
-        r = s.pd / 2; z = np.linspace(s.row(s.px)[0] + .001, s.row(s.px)[5] - .001, 300); side = min(math.hypot(s.by - s.half(s.px, v), s.ez - v) for v in z) - r
-        return dict(propeller_to_hull_m=side, propeller_to_ground_m=s.ez - r - s.ground, propeller_tips_apart_m=2 * (s.by - r), propeller_to_wing_front_m=s.wx - .25 * s.root - s.px - .15, tail_strike_deg=math.degrees(math.atan((s.row(s.tail)[0] - s.ground) / (s.tail - s.gx))), cover_to_wing_m=s.cover - (s.wx + .75 * s.root), fin_bottom_above_ground_m=s.fins[0][0] - s.ground, engine_back_to_front_spar_m=s.wx - .10 * s.root - (s.px + .15 + s.engine["l"]))
+        r = s.pd / 2; z = np.linspace(s.row(s.px)[0] + .001, s.row(s.px)[5] - .001, 300); side = min(math.hypot(s.by - s.half(s.px, v), s.pz - v) for v in z) - r
+        return dict(propeller_to_hull_m=side, propeller_to_ground_m=s.pz - r - s.ground, propeller_tips_apart_m=2 * (s.by - r), propeller_to_wing_front_m=s.wx - .25 * s.root - s.px - .15, tail_strike_deg=math.degrees(math.atan((s.row(s.tail)[0] - s.ground) / (s.tail - s.gx))), cover_to_wing_m=s.cover - (s.wx + .75 * s.root), fin_bottom_above_ground_m=s.fins[0][0] - s.ground, engine_back_to_front_spar_m=s.wx - .10 * s.root - (s.px + .15 + s.engine["l"]))
 
 
 # ------------------------------------------------------------------ 3D, only needed for the pictures and the STEP file
@@ -214,12 +224,12 @@ def build(s, open_deg=0., wheels="down", inside=True):
     wheel = lambda x, y, z: Pos(x, y, z) * Rot(90, 0, 0) * Cylinder(s.tyre["d"] / 2, s.tyre["w"]); down = wheels == "down"; ex = s.px + .15 + s.engine["l"]; tail0 = s.tx + .9 * s.tc
     for n, q in (("right", 1), ("left", -1)):
         P[f"wing_{n}"] = loft([w(q * s.by), w(q * (s.b / 2 - .5)), w(q * s.b / 2, .8)]); y = q * s.by; r = s.nac_r
-        P[f"nacelle_{n}"] = tube([(s.px + .22, .62 * r, s.ez), (s.px + .5, .86 * r, s.ez), (s.px + 1.1, r, s.ez - .03), (ex, r, s.ez - .08), (s.wx + .25 * s.root, .85 * r, s.ez - .06), (s.wx + .8 * s.root, .50 * L, s.ez)], y)
+        P[f"nacelle_{n}"] = tube([(s.px + .22, .62 * r, s.pz), (s.px + .5, .86 * r, s.pz), (s.px + 1.1, r, s.pz - .03), (ex, r, s.pz - .08), (s.wx + .25 * s.root, .85 * r, s.ez - .06), (s.wx + .8 * s.root, .50 * L, s.ez)], y)
         P[f"boom_{n}"] = tube([(s.wx + .8 * s.root - .3, .48 * L, s.ez), (s.wx + .8 * s.root, .47 * L, s.ez), ((s.wx + .8 * s.root + tail0) / 2, .33 * L, s.ez + .05 * L), (tail0, .16 * L, s.ez + .15 * L), (tail0 + .25, .05, s.ez + .15 * L)], y)
-        P[f"spinner_{n}"] = tube([(s.px - .55, .02, s.ez), (s.px - .45, .13, s.ez), (s.px - .2, .28, s.ez), (s.px + .25, .36, s.ez)], y)
+        P[f"spinner_{n}"] = tube([(s.px - .55, .02, s.pz), (s.px - .45, .13, s.pz), (s.px - .2, .28, s.pz), (s.px + .25, .36, s.pz)], y)
         P[f"fin_{n}"] = loft([C.section(lambda a, h, x=x, z=z: (x + a, y + h, z), c, .11) for z, x, c in s.fins])
         for i in range(5):
-            R = s.pd / 2; cuts = [C.section(lambda a, h, r=r, c=c, t=math.radians(tw): ((a - c / 2) * math.sin(t) + h * math.cos(t), (a - c / 2) * math.cos(t) - h * math.sin(t), r), c, .11) for r, c, tw in ((.28, .24, 62), (.45 * R, .33, 45), (.73 * R, .31, 31), (R, .17, 23))]; P[f"blade{i}_{n}"] = Pos(s.px, y, s.ez) * Rot(72 * i, 0, 0) * loft(cuts)
+            R = s.pd / 2; cuts = [C.section(lambda a, h, r=r, c=c, t=math.radians(tw): ((a - c / 2) * math.sin(t) + h * math.cos(t), (a - c / 2) * math.cos(t) - h * math.sin(t), r), c, .11) for r, c, tw in ((.28, .24, 62), (.45 * R, .33, 45), (.73 * R, .31, 31), (R, .17, 23))]; P[f"blade{i}_{n}"] = Pos(s.px, y, s.pz) * Rot(72 * i, 0, 0) * loft(cuts)
         f = q * s.float_y; F = s.float_size if hasattr(s, "float_size") else L; x0 = s.wx - 1.15 * F; P[f"float_{n}"] = tube([(x0 + a * F, r * F, s.float_z + h * F) for a, r, h in ((-.68, .045, .14), (-.40, .22, .08), (.35, .345, .02), (1.27, .37, 0), (2.30, .275, .07), (3.14, .045, .19))], f, 1.12)
         for i, dx in enumerate((-.35, .75)): P[f"float_leg{i}_{n}"] = loft([C.section(lambda a, h, z=z, x=s.wx + dx: (x + a - .16, f + h, z), .32, .3) for z in (s.float_z + .15, s.wz + float(s.dz(f)))])
         a, b = (s.wx + .15 * s.root, q * (s.half(s.wx, s.floor + .08) - .03), s.floor + .08), (s.wx + .15 * s.root, q * s.strut_y, s.wz + float(s.dz(s.strut_y)) - .10); P[f"wing_strut_{n}"] = loft([C.section(lambda u, h, p=p: (p[0] + u - .2, p[1], p[2] + h), .46, .25) for p in (a, b)])
@@ -231,6 +241,11 @@ def build(s, open_deg=0., wheels="down", inside=True):
             P[f"leg_cross_low_{n}"] = rod((s.arm_x[1], q * lo[0], lo[1]), (s.arm_x[0], q * lo[0], lo[1]), .09); P[f"leg_cross_high_{n}"] = rod((s.arm_x[1], q * hi[0], hi[1]), (s.arm_x[0], q * hi[0], hi[1]), .08); hub = yw - .19
             P[f"leg_upright_{n}"] = rod((xa, q * hi[0], hi[1] + .02), (s.gx, q * hub, zw), .11); P[f"leg_beam_{n}"] = rod((s.gx - s.pitch / 2, q * hub, zw), (s.gx + s.pitch / 2, q * hub, zw), .11)
             for i, dx in enumerate((-s.pitch / 2, s.pitch / 2)): P[f"leg_axle{i}_{n}"] = rod((s.gx + dx, q * hub, zw), (s.gx + dx, q * yw, zw), .07)
+    if s.strip:                                                      # thin vertical plates under the lower hull corners, from the nose to the step
+        for n, q in (("right", 1), ("left", -1)):
+            c = []
+            for x in np.linspace(STRIP_FROM * s.step, s.step - .02, 14): k, cy, cz, *_ = s.row(x); c.append(poly([(x, q * (cy - .025), cz + .02), (x, q * (cy - .005), cz + .02), (x, q * (cy - .005), cz - s.strip), (x, q * (cy - .025), cz - s.strip)]))
+            P[f"strip_{n}"] = loft(c)
     N = s.nose; P["wheel_nose"] = wheel(N["x"], 0, s.axle) if down else wheel(N["folded_x"], 0, N["pivot"])
     if down:
         P["leg_nose"] = rod((N["x"], 0, N["pivot"]), (N["x"], 0, .42), .12)
@@ -262,6 +277,13 @@ Large.pallets = pallets
 def chosen(kg=17000, **over):
     """The layout that AP-019 settled on. Its README explains each number."""
     s = Large(kg, **{**CHOICE, **over}); s.strut_y, s.float_z, s.float_size = 5.5 * s.L, 1.40 * s.L, s.L * FLOAT_GROW; return s
+STRIP_FROM = .10                                                     # the spray strips start this share of the way from the nose to the step, est
+
+
+def current(wing="long", **over):
+    """The 17-tonne aircraft of AP-022, laid out by AP-024. wing: "long" (35.2 m) or "short" (32.5 m)."""
+    return chosen(17000, **{**CURRENT, "wing": wing, **over})
+CURRENT = dict(engine_forward=.25, wheel_pct=37., strip=.076)      # the CT7-9C is 0.3 m longer than the engine of AP-019. Spray strips 0.032 of the hull width deep, as in NACA ACR L5F07
 CHOICE = dict(wing_forward=0., wheel_pct=35., track=4.3, step_back=.25, roof_back=True); FLOAT_GROW = .85; FOAM_SHARE, FOAM_KG_M3 = .5, 30.      # half of each space behind the wheels is sealed with closed-cell foam, est weight
 
 
@@ -281,7 +303,7 @@ def report(s):
         if isinstance(v, dict): return {k: tidy(q) for k, q in v.items()}
         if isinstance(v, (list, tuple)): return [tidy(q) for q in v]
         return round(float(v), 3) if isinstance(v, (float, np.floating)) else v
-    return tidy(dict(status="estimate, not approved for any use", runway_kg=s.kg, water_kg=s.q["water_kg"], span_m=s.b, length_m=s.length, wing_m2=s.area, hull_m=[s.tail, s.width, s.top], engine=s.engine["name"], power_kw=s.q["kw"], propeller_m=s.pd, average_chord_m=s.mac, average_chord_front_x=s.le, pilots_x=s.hip, cockpit_floor_z=s.cf, view_over_nose_deg=s.view, hold=s.hold(),
+    return tidy(dict(status="estimate, not approved for any use", runway_kg=s.kg, water_kg=s.q["water_kg"], span_m=s.b, length_m=s.length, wing_m2=s.area, hull_m=[s.tail, s.width, s.top], engine=s.engine["name"], power_kw=s.q["kw"], propeller_m=s.pd, engines_raised_m=s.pz - s.ez, spray_strip_m=s.strip, average_chord_m=s.mac, average_chord_front_x=s.le, pilots_x=s.hip, cockpit_floor_z=s.cf, view_over_nose_deg=s.view, hold=s.hold(),
                   hold_x=[s.h0, s.door], floor_z=s.floor, rear_edge_z=s.edge, main_wheels=dict(x=s.gx, track=s.track, folded_y=s.up_y, folded_z=s.up_z, bay_x=s.bay_x, bay_z=s.bay_z, room_under_folded_wheel=s.bay_room_under, arm=s.arm), nose_wheel=s.nose, tyre=s.tyre, step_x=s.step, cover_hinge_x=s.cover, watertight_walls_x=walls(s), tip_float_m3=float_volume(s), fuel=s.tank(s.q["trip"]["fuel_kg"]), nacelle_radius_m=s.nac_r, clearances=s.clear()))
 
 
@@ -289,19 +311,19 @@ def measure(s, P):
     """Hull volume two ways, and gaps between finished solids with the wheels up and down."""
     vol = sum(P[k].volume for k in ("hull_front", "hull_rear", "hull_stern")); xs, zs = np.linspace(0, s.tail, 401), np.linspace(0, s.top, 201); xm, zm = (xs[1:] + xs[:-1]) / 2, (zs[1:] + zs[:-1]) / 2
     hand = sum(2 * s.half(x, z) for x in xm for z in zm if x < s.door or z < s.deck_z(x)) * (xs[1] - xs[0]) * (zs[1] - zs[0]); near = lambda a, b: round(min(P[i].distance_to(P[j]) for i in P for j in P if i.startswith(a) and j.startswith(b) and i.endswith("right")), 3)
-    up = build(s, 0, "up", False); fold = [k for k in up if k.startswith("wheel") and k.endswith("right") or k == "wheel_nose"]; hull = [up["hull_front"], up["hull_rear"]]
+    up = build(s, 0, "up", False); fold = [k for k in up if k.startswith("wheel") and k.endswith("right") or k == "wheel_nose"]; hull = [up["hull_front"], up["hull_rear"], up["hull_stern"]]
     sticks = {k: round(1 - sum((lambda c: 0 if c is None else sum(o.volume for o in c) if isinstance(c, (list, tuple)) else c.volume)(h & up[k]) for h in hull) / up[k].volume, 3) for k in fold}
     raised = build(s, 55, "down", False)["cover"]
     return round(vol, 2), round(float(hand), 2), dict(propeller_to_wing=near("blade", "wing"), wheel_down_to_hull=near("wheel", "hull"), strut_to_wheel=near("wing_strut", "wheel"), strut_to_nacelle=near("wing_strut", "nacelle"), raised_cover_to_wing=round(raised.distance_to(P["wing_centre"]), 3), raised_cover_to_tailplane=round(raised.distance_to(P["tailplane"]), 3), raised_cover_to_boom=round(raised.distance_to(P["boom_right"]), 3), share_of_folded_wheel_outside_hull=sticks)
 
 
 if __name__ == "__main__":
-    a = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter); a.add_argument("--tonnes", type=float, default=17); a.add_argument("--open", type=float, default=0); a.add_argument("--checks-only", action="store_true"); a = a.parse_args()
-    s = chosen(round(a.tonnes * 1000)); r = report(s); print(json.dumps(r, indent=1))
+    a = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter); a.add_argument("--tonnes", type=float, default=17); a.add_argument("--wing", choices=("long", "short", "ap019"), default="long"); a.add_argument("--open", type=float, default=0); a.add_argument("--checks-only", action="store_true"); a = a.parse_args()
+    old = a.wing == "ap019" or a.tonnes != 17; s = chosen(round(a.tonnes * 1000)) if old else current(a.wing); tag = f"{a.tonnes:g}t" + ("" if old else "_" + a.wing); r = report(s); print(json.dumps(r, indent=1))
     if not a.checks_only:
         from build123d import Compound, export_step
         P = build(s, a.open); bad = [n for n, p in P.items() if not p.is_valid or p.volume <= 0]; print(len(P), "parts, invalid:", bad)
         r["hull_volume_m3"], r["hull_volume_by_strips_m3"], r["measured_on_the_3d_model_m"] = measure(s, P); print(json.dumps({k: r[k] for k in ("hull_volume_m3", "hull_volume_by_strips_m3", "measured_on_the_3d_model_m")}, indent=1))
         out = ROOT / "output/large"; out.mkdir(parents=True, exist_ok=True)
         for n, p in P.items(): p.label = n
-        f = out / f"large_{a.tonnes:g}t.step"; export_step(Compound(children=list(P.values())), str(f)); print(f, round(f.stat().st_size / 1e6, 1), "MB"); (out / f"large_{a.tonnes:g}t.json").write_text(json.dumps(r, indent=1) + "\n")
+        f = out / f"large_{tag}.step"; export_step(Compound(children=list(P.values())), str(f)); print(f, round(f.stat().st_size / 1e6, 1), "MB"); (out / f"large_{tag}.json").write_text(json.dumps(r, indent=1) + "\n")

@@ -2,21 +2,27 @@
 
 **Status:** study shape, not a design to build. Everything here is an estimate, and no person has checked it yet.
 
-![Top, front and side views of a white and teal twin-boom flying boat, with a red figure 1.8 m tall beside it.](three_view.png)
+![Top, front and side views of a white and teal twin-boom flying boat with long wings, and a red figure 1.8 m tall beside it.](three_view.png)
 
-This script draws a Sea Duck of any runway weight from 12 to 20 tonnes. The wing, hull width, tail and engine power come from the [aircraft generator](../../analysis/AP-018_aircraft-generator/README.md). People, pallets, tyres, doors and engines keep their real size, so the script has to find room for them.
+This script draws the 17-tonne Sea Duck with its 35.2 m wing and two GE CT7-9C engines. The sizes come from the [second aircraft generator](../../analysis/AP-022_generator-2/README.md), frozen in [generator2.json](../../analysis/AP-024_long-wing/inputs/generator2.json). People, pallets, tyres, doors and engines keep their real size, so the script has to find room for them.
 
 ```bash
 source tools/setup/activate.sh
 python models/large/large.py                  # 17 t, about 20 s, writes output/large/
-python models/large/large.py --tonnes 14      # another size
+python models/large/large.py --wing short     # the same aircraft with a 32.5 m wing
+python models/large/large.py --wing ap019     # the earlier version that AP-019 checked
+python models/large/large.py --tonnes 14      # another size, 12 to 20 t
 python models/large/large.py --open 55        # rear cover raised
 python models/large/large.py --checks-only    # numbers only, 4 s
 python models/large/pictures.py               # both pictures, about 12 s, no Blender needed
 ```
 
+Sizes other than 17 tonnes still come from the [first generator](../../analysis/AP-018_aircraft-generator/README.md). They have older engine figures and weights.
+
+Two more settings are for scripts: `engine_up` raises the engines above the booms, and `strip` sets the depth of the spray strips under the front of the hull. For example, `large.current("long", engine_up=0.3, strip=0)`.
+
 The STEP file for CAD programs is about 8 MB, so it is written to `output/large/` and is not kept in Git.
 
 ![The same aircraft cut open from nose to tail. Two rows of three pallets stand in the hold, and the folded wheels sit in the hull below the floor.](inside.png)
 
-What fits, how it balances and how it floats with holes in it are in [AP-019](../../analysis/AP-019_large-aircraft/README.md).
+Balance, flooding, strength and flutter of this version are in [AP-024](../../analysis/AP-024_long-wing/README.md). [AP-019](../../analysis/AP-019_large-aircraft/README.md) covers the earlier version. Its own scripts still use that version and still give the same numbers.
