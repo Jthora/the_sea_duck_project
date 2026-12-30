@@ -1,0 +1,11 @@
+Frozen 2026-12-29 22:43:09 CST, before any of the seven empty weights was opened.
+Pass mark: each prediction within 3 points of gross weight (predicted minus published, divided by gross).
+Verdict on the method: passed only if all five aircraft in the main group pass. The two outside the 10 to 30 tonne range are reported separately.
+
+83673acdbfcaca558110a7934e629888cf45ec249f82b21b01261dcca33d183e  validation/V-14_flying-boat-weights/predictions.csv
+5cd6062e8a3a7dcfb5216adf1c02d2ae6664b5c14f7452a93f9ca27d0c8e8128  validation/V-14_flying-boat-weights/inputs.py
+abf31227cae3f4741a61da27b0a5fb6a9194245da00412ee635f9d676c436919  validation/V-14_flying-boat-weights/predict.py
+e6df58dc0a38eb0d59d8f9dc530d6a1956d552a7338a21d995061c70955cf555  analysis/AP-001_empty-weight/weights_v1.py
+eeda652a0a11d3e24ff04add4d72414a5bfb36d6ae0d74b43917afed41d6d737  analysis/AP-001_empty-weight/weights_v2.py
+2cb512550f265fecde5e4a8d5c4df7436ac908968552174853bf34be40600039  analysis/AP-001_empty-weight/inputs/calibration.json
+bd4028b0c1189ca66c82b0c00f3f63d697cd476c005127d7aa16ddda442542e8  data/group-weights.csv

@@ -1,0 +1,57 @@
+{
+ "frozen_files_unchanged": true,
+ "scores": {
+  "Martin PBM-5A Mariner": {
+   "group": "main",
+   "gross_kg": 27352,
+   "predicted_kg": 16469.0,
+   "published_kg": 18030.0,
+   "miss_points": -5.7,
+   "passed": false
+  },
+  "Beriev Be-6": {
+   "group": "main",
+   "gross_kg": 23456,
+   "predicted_kg": 14509.0,
+   "published_kg": 18827.0,
+   "miss_points": -18.4,
+   "passed": false
+  },
+  "Douglas DF": {
+   "group": "main",
+   "gross_kg": 12927,
+   "predicted_kg": 9217.0,
+   "published_kg": 7484.0,
+   "miss_points": 13.4,
+   "passed": false
+  },
+  "Dornier Do 24T": {
+   "group": "main",
+   "gross_kg": 13700,
+   "predicted_kg": 9132.0,
+   "published_kg": 9400.0,
+   "miss_points": -2.0,
+   "passed": true
+  },
+  "Sikorsky S-43": {
+   "group": "outside",
+   "gross_kg": 8845,
+   "predicted_kg": 6369.0,
+   "published_kg": 5783.0,
+   "miss_points": 6.6,
+   "passed": false
+  },
+  "Martin P5M-2S Marlin": {
+   "group": "outside",
+   "gross_kg": 31751,
+   "predicted_kg": 18833.0,
+   "published_kg": 22325.0,
+   "miss_points": -11.0,
+   "passed": false
+  }
+ },
+ "main_average": -3.2,
+ "main_spread": 13.1,
+ "all_average": -2.8,
+ "all_spread": 11.6
+}

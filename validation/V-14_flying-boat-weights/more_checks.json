@@ -1,0 +1,98 @@
+{
+ "hulls": {
+  "Grumman UF-1 Albatross, short wing": {
+   "predicted_kg": 9198,
+   "published_kg": 8990,
+   "miss_points": 1.4,
+   "booms_kg": 0,
+   "rear_door_and_floor_kg": 0
+  },
+  "Grumman UF-2 Albatross, long wing": {
+   "predicted_kg": 10294,
+   "published_kg": 10444,
+   "miss_points": -0.9,
+   "booms_kg": 0,
+   "rear_door_and_floor_kg": 0
+  },
+  "Canadair CL-215, weighed 1972": {
+   "predicted_kg": 12340,
+   "published_kg": 12628,
+   "miss_points": -1.5,
+   "booms_kg": 0,
+   "rear_door_and_floor_kg": 0
+  },
+  "Canadair CL-415, turboprop": {
+   "predicted_kg": 10372,
+   "published_kg": 13608,
+   "miss_points": -16.3,
+   "booms_kg": 0,
+   "rear_door_and_floor_kg": 0
+  }
+ },
+ "booms": {
+  "Fairchild R4Q-2 (C-119)": {
+   "predicted_kg": 17884,
+   "published_kg": 18197,
+   "miss_points": -0.9,
+   "booms_kg": 848,
+   "rear_door_and_floor_kg": 655
+  },
+  "Fairchild C-82A": {
+   "predicted_kg": 14278,
+   "published_kg": 14742,
+   "miss_points": -1.9,
+   "booms_kg": 727,
+   "rear_door_and_floor_kg": 531
+  },
+  "Nord Noratlas N.2501": {
+   "predicted_kg": 12378,
+   "published_kg": 13075,
+   "miss_points": -3.4,
+   "booms_kg": 627,
+   "rear_door_and_floor_kg": 433
+  }
+ },
+ "parts": {
+  "Dornier Wal, 1920s": {
+   "wing": [
+    970,
+    759
+   ],
+   "tail": [
+    308,
+    198
+   ],
+   "hull": [
+    913,
+    1204
+   ],
+   "power": [
+    1492,
+    1221
+   ]
+  },
+  "Sikorsky S-38, 1928": {
+   "wing": [
+    803,
+    604
+   ],
+   "tail": [
+    207,
+    77
+   ],
+   "hull": [
+    758,
+    1048
+   ],
+   "power": [
+    1128,
+    842
+   ]
+  }
+ },
+ "wheels": {
+  "real_difference_kg": 3134,
+  "our_gear_kg": 1552,
+  "pbm5_without_wheels_miss_points": 0.1
+ }
+}

@@ -3,7 +3,7 @@
 **Class:** A explore &nbsp; **Status:** draft. A second AI agent checked it and [found errors](../../validation/V-15_generator-vs-real-aircraft/README.md)
 **Date:** 2026-12-29, about 22:10 to 22:32 CST &nbsp; **Prepared by:** AI agent (see [ai-use.md](ai-use.md)) &nbsp; **Checked by:** nobody yet
 
-> **Read this first.** The [check against real aircraft](../../validation/V-15_generator-vs-real-aircraft/README.md) missed its pass mark. The sums are right, but some rules are too kind and others too harsh. Together, the proposed fixes bring 17 tonnes down to about **1,000 to 1,500 kg** of cargo. The true figure could lie anywhere from none to 2,400 kg. The tables below are the first version, and they will be replaced once the other checks are in.
+> **Read this first.** The [check against real aircraft](../../validation/V-15_generator-vs-real-aircraft/README.md) missed its pass mark. The sums are right, but some rules are too kind and others too harsh. Together, the proposed fixes bring 17 tonnes down to about **1,000 to 1,500 kg** of cargo. The true figure could lie anywhere from none to 2,400 kg, mostly because [our weight sums are uncertain](../../validation/V-14_flying-boat-weights/README.md). The tables below are the first version, and they will be replaced once the other checks are in.
 
 **The trip:** 650 nautical miles (nm) from Ecuador to the Galápagos with cargo, unload, and 650 back without refuelling.
 
@@ -84,7 +84,11 @@ Meeting a check here is a first look on paper. It is not compliance with a rule.
 
 ## Can the weights be trusted?
 
-Better here than at the old size. The same formulas missed the Albatross by -0.3% of takeoff weight and the CL-215 by +0.9%. On small Grumman amphibians they were 10 to 21% too high. That check was not blind, and none of those aircraft has twin booms and a rear door.
+**Only roughly.** We first wrote that they work better at this size. A [sealed test on other large flying boats](../../validation/V-14_flying-boat-weights/README.md) says otherwise: one of four came within 3% of takeoff weight, and the misses ran from 18% too light to 13% too heavy. At 17 tonnes, anything from 9,600 to 12,400 kg empty is believable. Our 11,218 kg sits a little on the heavy side of the middle. At 12,400 kg, only about 370 kg of cargo is left.
+
+Two things in our sum need work. It counts about 600 kg of savings from carbon parts, although every aircraft behind the formulas was metal. It may also undercount wheels that fold into a hull, by up to about 1,100 kg.
+
+The earlier check was kinder. The same formulas missed the Albatross by -0.3% of takeoff weight and the CL-215 by +0.9%. On small Grumman amphibians they were 10 to 21% too high. That check was not blind, and none of those aircraft has twin booms and a rear door.
 
 An error of 3% of takeoff weight would be about 500 kg at 17 tonnes. **That is a third of the cargo.**
 

@@ -1,0 +1,76 @@
+{
+ "near_misses_points": [
+  -16.3,
+  -5.7,
+  -3.4,
+  -3.0,
+  -1.9,
+  -1.5,
+  -0.9,
+  -0.9,
+  1.4
+ ],
+ "median": -1.9,
+ "15000": {
+  "generator_kg": 10020,
+  "formulas_all_metal_kg": 9321,
+  "carbon_saving_taken_kg": 522,
+  "bare_cabin_saving_kg": 301,
+  "salt_legs_and_package_kg": 289,
+  "rules_kg": 323,
+  "small_parts_kg": 434,
+  "growth_kg": 469,
+  "likely_kg": 9660.0,
+  "low_kg": 8580.0,
+  "high_kg": 11010.0,
+  "cargo_650_nm_kg": {
+   "generator": {
+    "strict": 861,
+    "expected": 1240
+   },
+   "low": {
+    "strict": 2419,
+    "expected": 2789
+   },
+   "likely": {
+    "strict": 1254,
+    "expected": 1632
+   },
+   "high": {
+    "strict": -214,
+    "expected": 170
+   }
+  }
+ },
+ "17000": {
+  "generator_kg": 11218,
+  "formulas_all_metal_kg": 10481,
+  "carbon_saving_taken_kg": 601,
+  "bare_cabin_saving_kg": 335,
+  "salt_legs_and_package_kg": 313,
+  "rules_kg": 361,
+  "small_parts_kg": 472,
+  "growth_kg": 526,
+  "likely_kg": 10840.0,
+  "low_kg": 9620.0,
+  "high_kg": 12380.0,
+  "cargo_650_nm_kg": {
+   "generator": {
+    "strict": 1199,
+    "expected": 1621
+   },
+   "low": {
+    "strict": 2920,
+    "expected": 3334
+   },
+   "likely": {
+    "strict": 1603,
+    "expected": 2024
+   },
+   "high": {
+    "strict": -60,
+    "expected": 370
+   }
+  }
+ }
+}
