@@ -108,7 +108,7 @@ All five are being worked on.
 4. **Design.** AP-006's hull shape, scaled by the cube root of the water weight. The tail keeps its proportions.
 5. **Method.** Weights from [AP-001](../AP-001_empty-weight/README.md), drag from [AP-007](../AP-007_drag/README.md), water takeoff from AP-002, and a trip flown in order. [generate.py](generate.py), [levers.py](levers.py), [candidates.py](candidates.py).
 6. **Inputs.** Written at the top of each script. "est" marks our estimates.
-7. **Assumptions.** Propeller factor 0.80. 5% growth. A guessed 340 to 380 kg for the transport rules. Engines above 1,300 kW weigh 0.27 kg per kW.
+7. **Assumptions.** Propeller factor 0.80, which [V-13](../../validation/V-13_propeller/README.md) supports in the climb. The 0.76 used for takeoff is too hopeful at low speed. A trial with the measured trend costs about 25 kg of cargo, and the next version will include it. 5% growth. A guessed 340 to 380 kg for the transport rules. Engines above 1,300 kW weigh 0.27 kg per kW.
 8. **Verification.** At 8.6 tonnes it gives 6,154 kg empty and 18.7 m long. AP-010 and AP-011 give 6,200 kg and 18.6 m.
 9. **Validation.** None for the whole model.
 10. **Result.** [candidates.json](results/candidates.json), [levers.json](results/levers.json), [family.json](results/family.json).

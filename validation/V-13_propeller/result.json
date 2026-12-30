@@ -1,0 +1,123 @@
+{
+ "scored, 3 blades": {
+  "points": 8,
+  "average_size_pct": 4.6,
+  "signed_average_pct": -4.6,
+  "worst_pct": -6.2,
+  "share_measured": 0.825,
+  "share_predicted": 0.782
+ },
+ "scored, 4 blades": {
+  "points": 9,
+  "average_size_pct": 2.3,
+  "signed_average_pct": -1.3,
+  "worst_pct": -3.6,
+  "share_measured": 0.806,
+  "share_predicted": 0.793
+ },
+ "scored, 3 and 4 blades": {
+  "points": 17,
+  "average_size_pct": 3.4,
+  "signed_average_pct": -2.9,
+  "worst_pct": -6.2,
+  "share_measured": 0.815,
+  "share_predicted": 0.788
+ },
+ "slow, 3 blades": {
+  "points": 6,
+  "average_size_pct": 4.9,
+  "signed_average_pct": -3.9,
+  "worst_pct": -8.3,
+  "share_measured": 0.759,
+  "share_predicted": 0.72
+ },
+ "slow, 4 blades": {
+  "points": 6,
+  "average_size_pct": 2.6,
+  "signed_average_pct": -0.5,
+  "worst_pct": 5.6,
+  "share_measured": 0.758,
+  "share_predicted": 0.752
+ },
+ "slow, 3 and 4 blades": {
+  "points": 12,
+  "average_size_pct": 3.8,
+  "signed_average_pct": -2.2,
+  "worst_pct": -8.3,
+  "share_measured": 0.759,
+  "share_predicted": 0.736
+ },
+ "loaded harder, 3 blades": {
+  "points": 11,
+  "average_size_pct": 6.6,
+  "signed_average_pct": 6.2,
+  "worst_pct": 11.1,
+  "share_measured": 0.536,
+  "share_predicted": 0.571
+ },
+ "loaded harder, 4 blades": {
+  "points": 9,
+  "average_size_pct": 9.1,
+  "signed_average_pct": 9.1,
+  "worst_pct": 13.1,
+  "share_measured": 0.533,
+  "share_predicted": 0.591
+ },
+ "loaded harder, 3 and 4 blades": {
+  "points": 20,
+  "average_size_pct": 7.7,
+  "signed_average_pct": 7.5,
+  "worst_pct": 13.1,
+  "share_measured": 0.535,
+  "share_predicted": 0.58
+ },
+ "other, 3 blades": {
+  "points": 8,
+  "average_size_pct": 6.1,
+  "signed_average_pct": -5.0,
+  "worst_pct": -26.4,
+  "share_measured": 0.871,
+  "share_predicted": 0.827
+ },
+ "other, 4 blades": {
+  "points": 9,
+  "average_size_pct": 4.3,
+  "signed_average_pct": -0.4,
+  "worst_pct": -17.9,
+  "share_measured": 0.819,
+  "share_predicted": 0.816
+ },
+ "other, 3 and 4 blades": {
+  "points": 17,
+  "average_size_pct": 5.2,
+  "signed_average_pct": -2.6,
+  "worst_pct": -26.4,
+  "share_measured": 0.843,
+  "share_predicted": 0.821
+ },
+ "cruise-like, added later, 3 blades": {
+  "points": 9,
+  "average_size_pct": 2.2,
+  "signed_average_pct": -0.5,
+  "worst_pct": 5.2,
+  "share_measured": 0.854,
+  "share_predicted": 0.849
+ },
+ "cruise-like, added later, 4 blades": {
+  "points": 9,
+  "average_size_pct": 2.0,
+  "signed_average_pct": 1.6,
+  "worst_pct": 8.0,
+  "share_measured": 0.843,
+  "share_predicted": 0.856
+ },
+ "cruise-like, added later, 3 and 4 blades": {
+  "points": 18,
+  "average_size_pct": 2.1,
+  "signed_average_pct": 0.5,
+  "worst_pct": 8.0,
+  "share_measured": 0.848,
+  "share_predicted": 0.853
+ },
+ "verdict": "passed"
+}
