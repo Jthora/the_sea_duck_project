@@ -57,7 +57,7 @@ At about 15 tonnes, our sums put a Sea Duck level with an Albatross flying boat 
 
 | Rule | Does it stop us? |
 |---|---|
-| US commercial flights with two engines must stay within 180 minutes of an airport on one engine | **No.** Halfway needs about 108 knots on one engine. Our first estimates are about 130 knots today and 138 at 15 tonnes |
+| Flights with two engines must stay close enough to an airport on one engine | **It depends on the operator.** US on-demand flights (Part 135) allow 180 minutes, and we need about 128 to 150. US airlines and Ecuador's paid flights allow [60 minutes without special approval](../../docs/research/operating-rules.md#how-far-a-twin-may-fly-from-an-airport) |
 | Cargo for the islands is inspected on the mainland. The agency's cargo page allows only Guayaquil and Quito | **No, but it rules out Salinas,** our shortest route. Guayaquil to San Cristóbal is 589 nm |
 | Engines and propellers need approval | **No.** We buy approved ones |
 

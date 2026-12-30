@@ -35,14 +35,14 @@ ELEMENTS:
 
 [TEXT]
 STATEMENT: >>>
-First draft, taken from the ten day-one rules in the certification research. All are Proposed. A qualified engineer must review them, and each needs a named owner.
+First draft, taken from the ten day-one rules in the certification research. AC-1 to AC-4 changed on 2026-12-29, when the main design moved to 15 to 17 tonnes under the transport rules (docs/decisions.md). The 8,618 kg aircraft stays as a reference and followed the older wording. All are Proposed. A qualified engineer must review them, and each needs a named owner.
 <<<
 
 [REQUIREMENT]
 UID: AC-1
 STATUS: Proposed
 BASIS: >>>
-docs/research/certification-path.md, section 11; 14 CFR 23.2005
+docs/decisions.md; AP-018; AP-020; 14 CFR 25.25, 25.523
 <<<
 VERIFICATION: >>>
 Weight sheet at every revision; weighing.
@@ -50,10 +50,10 @@ Weight sheet at every revision; weighing.
 OWNER: Not assigned
 TITLE: Maximum takeoff weight
 STATEMENT: >>>
-Maximum takeoff weight shall not exceed 8,618 kg (19,000 lb). The target at first design freeze is 7,938 kg (17,500 lb).
+Maximum takeoff weight shall not exceed 17,000 kg from a runway. Maximum takeoff weight from water is planned at 14,000 kg, and maximum water landing weight at 15,100 kg.
 <<<
 RATIONALE: >>>
-One pound more moves the aircraft to the airliner rules. Weight will grow.
+The owner lifted the 19,000 lb limit because it stopped the benchmark trip. The lighter water weight keeps the hull light. Weight will grow, so every revision is checked.
 <<<
 RELATIONS:
 - TYPE: Parent
@@ -63,7 +63,7 @@ RELATIONS:
 UID: AC-2
 STATUS: Proposed
 BASIS: >>>
-docs/research/certification-path.md, section 11; 14 CFR 110.2, 119.23, 125.1
+docs/research/operating-rules.md; 14 CFR 25.25, 110.2, 119.23, 125.1
 <<<
 VERIFICATION: >>>
 Weight sheet, using the definition in 14 CFR 110.2.
@@ -71,10 +71,10 @@ Weight sheet, using the definition in 14 CFR 110.2.
 OWNER: Not assigned
 TITLE: Payload capacity
 STATEMENT: >>>
-A certified maximum zero fuel weight shall keep payload capacity below 2,722 kg (6,000 lb).
+A certified maximum zero fuel weight shall keep payload capacity below 2,722 kg (6,000 lb). A second approved figure may allow up to 3,402 kg (7,500 lb) for the 3,000 kg mission.
 <<<
 RATIONALE: >>>
-Reaching 6,000 lb can bring in heavier operating rules, even for an aid group.
+In the US, 6,000 lb and 7,500 lb bring in heavier operating rules. In Ecuador the line for paid flights is a takeoff weight of 5,700 kg, so this requirement does not help there.
 <<<
 RELATIONS:
 - TYPE: Parent
@@ -86,7 +86,7 @@ RELATIONS:
 UID: AC-3
 STATUS: Proposed
 BASIS: >>>
-docs/research/certification-path.md, section 11; 14 CFR 23.2005
+docs/decisions.md; requirements/part-25; 14 CFR 25
 <<<
 VERIFICATION: >>>
 Agreed certification basis.
@@ -94,10 +94,10 @@ Agreed certification basis.
 OWNER: Not assigned
 TITLE: Certification level
 STATEMENT: >>>
-The design shall meet Part 23 normal category, Level 4.
+The design shall meet the transport category rules, 14 CFR Part 25. The rule list in requirements/part-25 records each rule, its test and its state.
 <<<
 RATIONALE: >>>
-Lets later versions carry medical teams and evacuees.
+An aircraft above 8,618 kg (19,000 lb) cannot use Part 23.
 <<<
 RELATIONS:
 - TYPE: Parent
@@ -107,7 +107,7 @@ RELATIONS:
 UID: AC-4
 STATUS: Proposed
 BASIS: >>>
-docs/research/certification-path.md, section 11; 14 CFR 23.2120(b)
+14 CFR 25.121(b); AP-018
 <<<
 VERIFICATION: >>>
 Performance analysis, then flight test, including a hot day.
@@ -115,7 +115,7 @@ Performance analysis, then flight test, including a hot day.
 OWNER: Not assigned
 TITLE: Climb after engine failure
 STATEMENT: >>>
-With one engine failed at maximum weight, the climb gradient shall be at least 2 percent at 400 ft, gear up, approach flaps.
+With one engine failed at maximum weight, the climb gradient shall be at least 2.4 percent with the wheels up and flaps set for takeoff. The other climb cases of 14 CFR 25.119 and 25.121 also apply.
 <<<
 RATIONALE: >>>
 Usually sets engine size.

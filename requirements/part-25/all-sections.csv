@@ -1,0 +1,406 @@
+section,title,subpart,state,why
+25.1,Applicability,Subpart A—General,"applies, routine",Says what Part 25 covers
+25.2,Special retroactive requirements,Subpart A—General,does not apply (our reading),Old changes for earlier aircraft
+25.3,Special provisions for ETOPS type design approvals,Subpart A—General,does not apply (our reading),For applications made before 2007 and engine or aircraft combinations of that time
+25.4,Definitions,Subpart A—General,"applies, routine",Defines the terms used
+25.5,Incorporations by reference,Subpart A—General,"applies, routine",Lists documents made part of the rules; paid standards must be read by a person
+25.21,Proof of compliance,Subpart B—Flight,"applies, routine",Proof must cover every weight and balance point; includes how ice is treated
+25.23,Load distribution limits,Subpart B—Flight,"design-driving: 25.23-25.29, 25.1519","Weight and balance limits, including weight without fuel"
+25.25,Weight limits,Subpart B—Flight,"design-driving: 25.23-25.29, 25.1519","Weight and balance limits, including weight without fuel"
+25.27,Center of gravity limits,Subpart B—Flight,"design-driving: 25.23-25.29, 25.1519","Weight and balance limits, including weight without fuel"
+25.29,Empty weight and corresponding center of gravity,Subpart B—Flight,"design-driving: 25.23-25.29, 25.1519","Weight and balance limits, including weight without fuel"
+25.31,Removable ballast,Subpart B—Flight,applies only if chosen,Only if we fit removable ballast
+25.33,Propeller speed and pitch limits,Subpart B—Flight,"applies, routine",Propeller speed limits keep engine and propeller within their approvals
+25.101,General,Subpart B—Flight,"applies, routine",General method for performance figures
+25.103,Stall speed,Subpart B—Flight,"design-driving: 25.103, 25.201-25.207",Every takeoff and landing speed is a multiple of stall speed
+25.105,Takeoff,Subpart B—Flight,"design-driving: 25.105, 25.109-25.115",Sets which runways and lakes the aircraft can use
+25.107,Takeoff speeds,Subpart B—Flight,design-driving: 25.107,"Sets the takeoff speeds, and so the fin size and the distance"
+25.109,Accelerate-stop distance,Subpart B—Flight,"design-driving: 25.105, 25.109-25.115",Sets which runways and lakes the aircraft can use
+25.111,Takeoff path,Subpart B—Flight,"design-driving: 25.105, 25.109-25.115",Sets which runways and lakes the aircraft can use
+25.113,Takeoff distance and takeoff run,Subpart B—Flight,"design-driving: 25.105, 25.109-25.115",Sets which runways and lakes the aircraft can use
+25.115,Takeoff flight path,Subpart B—Flight,"design-driving: 25.105, 25.109-25.115",Sets which runways and lakes the aircraft can use
+25.117,Climb: general,Subpart B—Flight,design-driving: 25.117-25.119,3.2% climb with both engines; also decides fuel dumping
+25.119,Landing climb: All-engines-operating,Subpart B—Flight,design-driving: 25.117-25.119,3.2% climb with both engines; also decides fuel dumping
+25.121,Climb: One-engine-inoperative,Subpart B—Flight,design-driving: 25.121,"Sets engine power, propeller size and wingspan"
+25.123,En route flight paths,Subpart B—Flight,design-driving: 25.123,Sets height and speed over the ocean on one engine
+25.125,Landing,Subpart B—Flight,design-driving: 25.125,Sets landing distance on land and water
+25.143,General,Subpart B—Flight,"design-driving: 25.143-25.147, 25.161-25.181",Sets tail size and the balance range for cargo
+25.145,Longitudinal control,Subpart B—Flight,"design-driving: 25.143-25.147, 25.161-25.181",Sets tail size and the balance range for cargo
+25.147,Directional and lateral control,Subpart B—Flight,"design-driving: 25.143-25.147, 25.161-25.181",Sets tail size and the balance range for cargo
+25.149,Minimum control speed,Subpart B—Flight,design-driving: 25.149,Sets fin and rudder size
+25.161,Trim,Subpart B—Flight,"design-driving: 25.143-25.147, 25.161-25.181",Sets tail size and the balance range for cargo
+25.171,General,Subpart B—Flight,"design-driving: 25.143-25.147, 25.161-25.181",Sets tail size and the balance range for cargo
+25.173,Static longitudinal stability,Subpart B—Flight,"design-driving: 25.143-25.147, 25.161-25.181",Sets tail size and the balance range for cargo
+25.175,Demonstration of static longitudinal stability,Subpart B—Flight,"design-driving: 25.143-25.147, 25.161-25.181",Sets tail size and the balance range for cargo
+25.177,Static lateral-directional stability,Subpart B—Flight,"design-driving: 25.143-25.147, 25.161-25.181",Sets tail size and the balance range for cargo
+25.181,Dynamic stability,Subpart B—Flight,"design-driving: 25.143-25.147, 25.161-25.181",Sets tail size and the balance range for cargo
+25.201,Stall demonstration,Subpart B—Flight,"design-driving: 25.103, 25.201-25.207",Every takeoff and landing speed is a multiple of stall speed
+25.203,Stall characteristics,Subpart B—Flight,"design-driving: 25.103, 25.201-25.207",Every takeoff and landing speed is a multiple of stall speed
+25.207,Stall warning,Subpart B—Flight,"design-driving: 25.103, 25.201-25.207",Every takeoff and landing speed is a multiple of stall speed
+25.231,Longitudinal stability and control,Subpart B—Flight,design-driving: 25.231,Limits hull shape and wave height
+25.233,Directional stability and control,Subpart B—Flight,"applies, routine",No ground loops; steerable on the ground at 90-degree crosswind and on water
+25.235,Taxiing condition,Subpart B—Flight,"applies, routine",Wheel legs must cope with the roughest expected ground
+25.237,Wind velocities,Subpart B—Flight,design-driving: 25.237,Sets side float and water steering needs
+25.239,"Spray characteristics, control, and stability on water",Subpart B—Flight,design-driving: 25.239,Shapes the hull bottom and the propeller height
+25.251,Vibration and buffeting,Subpart B—Flight,"applies, routine",No heavy shaking at any speed; found in flight tests
+25.253,High-speed characteristics,Subpart B—Flight,"applies, routine",Recovery from too high a speed
+25.255,Out-of-trim characteristics,Subpart B—Flight,"applies, routine","Recovery when badly trimmed; written for aircraft with powered trim, checked in flight"
+25.301,Loads,Subpart C—Structure,design-driving: 25.301-25.307,The basic strength rule and how it is proved
+25.302,Interaction of systems and structures,Subpart C—Structure,design-driving: 25.301-25.307,The basic strength rule and how it is proved
+25.303,Factor of safety,Subpart C—Structure,design-driving: 25.301-25.307,The basic strength rule and how it is proved
+25.305,Strength and deformation,Subpart C—Structure,design-driving: 25.301-25.307,The basic strength rule and how it is proved
+25.307,Proof of structure,Subpart C—Structure,design-driving: 25.301-25.307,The basic strength rule and how it is proved
+25.321,General,Subpart C—Structure,design-driving: 25.321-25.337,Sets the g limits and design speeds for the whole structure
+25.331,Symmetric maneuvering conditions,Subpart C—Structure,design-driving: 25.321-25.337,Sets the g limits and design speeds for the whole structure
+25.333,Flight maneuvering envelope,Subpart C—Structure,design-driving: 25.321-25.337,Sets the g limits and design speeds for the whole structure
+25.335,Design airspeeds,Subpart C—Structure,design-driving: 25.321-25.337,Sets the g limits and design speeds for the whole structure
+25.337,Limit maneuvering load factors,Subpart C—Structure,design-driving: 25.321-25.337,Sets the g limits and design speeds for the whole structure
+25.341,Gust and turbulence loads,Subpart C—Structure,design-driving: 25.341,Gusts may size the wing
+25.343,Design fuel and oil loads,Subpart C—Structure,design-driving: 25.343-25.345,Makes the weight limit without fuel a real wing limit
+25.345,High lift devices,Subpart C—Structure,design-driving: 25.343-25.345,Makes the weight limit without fuel a real wing limit
+25.349,Rolling conditions,Subpart C—Structure,"design-driving: 25.349-25.351, 25.367","Sizes fins, rudders and booms"
+25.351,Yaw maneuver conditions,Subpart C—Structure,"design-driving: 25.349-25.351, 25.367","Sizes fins, rudders and booms"
+25.353,Rudder control reversal conditions,Subpart C—Structure,applies only if chosen,Rudder reversal loads; text covers powered rudders
+25.361,Engine and auxiliary power unit torque,Subpart C—Structure,"design-driving: 25.361-25.363, 25.371",Sizes engine mounts and the front of the wing
+25.362,Engine failure loads,Subpart C—Structure,"design-driving: 25.361-25.363, 25.371",Sizes engine mounts and the front of the wing
+25.363,Side load on engine and auxiliary power unit mounts,Subpart C—Structure,"design-driving: 25.361-25.363, 25.371",Sizes engine mounts and the front of the wing
+25.365,Pressurized compartment loads,Subpart C—Structure,does not apply (our reading),Unpressurised
+25.367,Unsymmetrical loads due to engine failure,Subpart C—Structure,"design-driving: 25.349-25.351, 25.367","Sizes fins, rudders and booms"
+25.371,Gyroscopic loads,Subpart C—Structure,"design-driving: 25.361-25.363, 25.371",Sizes engine mounts and the front of the wing
+25.373,Speed control devices,Subpart C—Structure,applies only if chosen,Only with speed brakes or similar
+25.391,Control surface loads: General,Subpart C—Structure,"applies, routine",Loads on control surfaces; our own calculation
+25.393,Loads parallel to hinge line,Subpart C—Structure,"applies, routine",Hinge loads along the hinge
+25.395,Control system,Subpart C—Structure,"applies, routine",Control system carries 1.25 times the calculated hinge loads
+25.397,Control system loads,Subpart C—Structure,"applies, routine",Set pilot forces on controls
+25.399,Dual control system,Subpart C—Structure,"applies, routine",Two pilots pushing together or against each other
+25.405,Secondary control system,Subpart C—Structure,"applies, routine","Loads on wheel, flap and trim levers"
+25.407,Trim tab effects,Subpart C—Structure,"applies, routine",Trim tab effect on loads
+25.409,Tabs,Subpart C—Structure,"applies, routine",Loads on tabs
+25.415,Ground gust conditions,Subpart C—Structure,"design-driving: 25.415, 25.679","Sets control locks and stops, also at anchor"
+25.427,Unsymmetrical loads,Subpart C—Structure,"design-driving: 25.427, 25.445",Special cases for a tailplane carried on two fins
+25.445,Auxiliary aerodynamic surfaces,Subpart C—Structure,"design-driving: 25.427, 25.445",Special cases for a tailplane carried on two fins
+25.457,Wing flaps,Subpart C—Structure,"applies, routine",Flaps designed for the loads in 25.345
+25.459,Special devices,Subpart C—Structure,applies only if chosen,"Only with slots, spoilers or other special devices"
+25.471,General,Subpart C—Structure,"design-driving: 25.471, 25.477-25.495, 25.499-25.511, 25.723",Sizes wheel legs and hull frames; needs drop tests
+25.473,Landing load conditions and assumptions,Subpart C—Structure,design-driving: 25.473,Sets the landing impact on wheels
+25.477,Landing gear arrangement,Subpart C—Structure,"design-driving: 25.471, 25.477-25.495, 25.499-25.511, 25.723",Sizes wheel legs and hull frames; needs drop tests
+25.479,Level landing conditions,Subpart C—Structure,"design-driving: 25.471, 25.477-25.495, 25.499-25.511, 25.723",Sizes wheel legs and hull frames; needs drop tests
+25.481,Tail-down landing conditions,Subpart C—Structure,"design-driving: 25.471, 25.477-25.495, 25.499-25.511, 25.723",Sizes wheel legs and hull frames; needs drop tests
+25.483,One-gear landing conditions,Subpart C—Structure,"design-driving: 25.471, 25.477-25.495, 25.499-25.511, 25.723",Sizes wheel legs and hull frames; needs drop tests
+25.485,Side load conditions,Subpart C—Structure,"design-driving: 25.471, 25.477-25.495, 25.499-25.511, 25.723",Sizes wheel legs and hull frames; needs drop tests
+25.487,Rebound landing condition,Subpart C—Structure,"design-driving: 25.471, 25.477-25.495, 25.499-25.511, 25.723",Sizes wheel legs and hull frames; needs drop tests
+25.489,Ground handling conditions,Subpart C—Structure,"design-driving: 25.471, 25.477-25.495, 25.499-25.511, 25.723",Sizes wheel legs and hull frames; needs drop tests
+25.491,"Taxi, takeoff and landing roll",Subpart C—Structure,"design-driving: 25.471, 25.477-25.495, 25.499-25.511, 25.723",Sizes wheel legs and hull frames; needs drop tests
+25.493,Braked roll conditions,Subpart C—Structure,"design-driving: 25.471, 25.477-25.495, 25.499-25.511, 25.723",Sizes wheel legs and hull frames; needs drop tests
+25.495,Turning,Subpart C—Structure,"design-driving: 25.471, 25.477-25.495, 25.499-25.511, 25.723",Sizes wheel legs and hull frames; needs drop tests
+25.497,Tail-wheel yawing,Subpart C—Structure,does not apply (our reading),For tail wheels; we have a nose wheel
+25.499,Nose-wheel yaw and steering,Subpart C—Structure,"design-driving: 25.471, 25.477-25.495, 25.499-25.511, 25.723",Sizes wheel legs and hull frames; needs drop tests
+25.503,Pivoting,Subpart C—Structure,"design-driving: 25.471, 25.477-25.495, 25.499-25.511, 25.723",Sizes wheel legs and hull frames; needs drop tests
+25.507,Reversed braking,Subpart C—Structure,"design-driving: 25.471, 25.477-25.495, 25.499-25.511, 25.723",Sizes wheel legs and hull frames; needs drop tests
+25.509,Towing loads,Subpart C—Structure,"design-driving: 25.471, 25.477-25.495, 25.499-25.511, 25.723",Sizes wheel legs and hull frames; needs drop tests
+25.511,Ground load: unsymmetrical loads on multiple-wheel units,Subpart C—Structure,"design-driving: 25.471, 25.477-25.495, 25.499-25.511, 25.723",Sizes wheel legs and hull frames; needs drop tests
+25.519,Jacking and tie-down provisions,Subpart C—Structure,"applies, routine",Jacking and tie-down points; useful at anchor and on ramps too
+25.521,General,Subpart C—Structure,"design-driving: 25.521, 25.525-25.537","Sizes the hull bottom, floats and wing joint"
+25.523,Design weights and center of gravity positions,Subpart C—Structure,design-driving: 25.523,Allows a lower weight limit on water
+25.525,Application of loads,Subpart C—Structure,"design-driving: 25.521, 25.525-25.537","Sizes the hull bottom, floats and wing joint"
+25.527,Hull and main float load factors,Subpart C—Structure,"design-driving: 25.521, 25.525-25.537","Sizes the hull bottom, floats and wing joint"
+25.529,Hull and main float landing conditions,Subpart C—Structure,"design-driving: 25.521, 25.525-25.537","Sizes the hull bottom, floats and wing joint"
+25.531,Hull and main float takeoff condition,Subpart C—Structure,"design-driving: 25.521, 25.525-25.537","Sizes the hull bottom, floats and wing joint"
+25.533,Hull and main float bottom pressures,Subpart C—Structure,"design-driving: 25.521, 25.525-25.537","Sizes the hull bottom, floats and wing joint"
+25.535,Auxiliary float loads,Subpart C—Structure,"design-driving: 25.521, 25.525-25.537","Sizes the hull bottom, floats and wing joint"
+25.537,Seawing loads,Subpart C—Structure,"design-driving: 25.521, 25.525-25.537","Sizes the hull bottom, floats and wing joint"
+25.561,General,Subpart C—Structure,"design-driving: 25.561-25.562, 25.785-25.787","Sizes seats, cargo nets and floor"
+25.562,Emergency landing dynamic conditions,Subpart C—Structure,"design-driving: 25.561-25.562, 25.785-25.787","Sizes seats, cargo nets and floor"
+25.563,Structural ditching provisions,Subpart C—Structure,applies only if chosen,Only if we ask for ditching approval; see 25.801
+25.571,Damage-tolerance and fatigue evaluation of structure,Subpart C—Structure,design-driving: 25.571,Needs several load paths and a full-size fatigue test
+25.581,Lightning protection,Subpart C—Structure,design-driving: 25.581,Needs conducting skins and bonding
+25.601,General,Subpart D—Design and Construction,"applies, routine",No design features that experience shows to be unsafe
+25.603,Materials,Subpart D—Design and Construction,design-driving: 25.603-25.605,Each new making method needs its own test programme
+25.605,Fabrication methods,Subpart D—Design and Construction,design-driving: 25.603-25.605,Each new making method needs its own test programme
+25.607,Fasteners,Subpart D—Design and Construction,"applies, routine",Important bolts need a second lock
+25.609,Protection of structure,Subpart D—Design and Construction,design-driving: 25.609-25.611,"Salt water makes drainage, coatings and hatches a main driver"
+25.611,Accessibility provisions,Subpart D—Design and Construction,design-driving: 25.609-25.611,"Salt water makes drainage, coatings and hatches a main driver"
+25.613,Material strength properties and material design values,Subpart D—Design and Construction,design-driving: 25.613,Limits which materials can carry main loads at first
+25.619,Special factors,Subpart D—Design and Construction,"applies, routine",Extra strength factors for uncertain parts
+25.621,Casting factors,Subpart D—Design and Construction,applies only if chosen,Only if main parts are cast
+25.623,Bearing factors,Subpart D—Design and Construction,"applies, routine",Extra strength where joints move or shake
+25.625,Fitting factors,Subpart D—Design and Construction,"applies, routine",1.15 factor on fittings
+25.629,Aeroelastic stability requirements,Subpart D—Design and Construction,design-driving: 25.629,Sets boom and fin stiffness
+25.631,Bird strike damage,Subpart D—Design and Construction,design-driving: 25.631,Needs strong or multiple spars in the tail
+25.651,Proof of strength,Subpart D—Design and Construction,"applies, routine",Control surfaces tested to limit load
+25.655,Installation,Subpart D—Design and Construction,"applies, routine",Surfaces must not hit each other
+25.657,Hinges,Subpart D—Design and Construction,"applies, routine",Strength factors for hinges
+25.671,General,Subpart D—Design and Construction,design-driving: 25.671-25.672,Needs separate control paths
+25.672,Stability augmentation and automatic and power-operated systems,Subpart D—Design and Construction,design-driving: 25.671-25.672,Needs separate control paths
+25.675,Stops,Subpart D—Design and Construction,"applies, routine",Stops on every control
+25.677,Trim systems,Subpart D—Design and Construction,"applies, routine","Trim must be clear, safe and hold its position"
+25.679,Control system gust locks,Subpart D—Design and Construction,"design-driving: 25.415, 25.679","Sets control locks and stops, also at anchor"
+25.681,Limit load static tests,Subpart D—Design and Construction,"applies, routine",Control system tested at limit load
+25.683,Operation tests,Subpart D—Design and Construction,"applies, routine",Controls must work freely under load
+25.685,Control system details,Subpart D—Design and Construction,"applies, routine","Controls must not jam, rub or freeze"
+25.689,Cable systems,Subpart D—Design and Construction,applies only if chosen,Only with cable controls
+25.693,Joints,Subpart D—Design and Construction,"applies, routine",Strength factors for control joints
+25.697,"Lift and drag devices, controls",Subpart D—Design and Construction,"applies, routine",Flap lever and speed of flap movement
+25.699,Lift and drag device indicator,Subpart D—Design and Construction,"applies, routine",Flap position shown to pilots
+25.701,Flap and slat interconnection,Subpart D—Design and Construction,"applies, routine","Left and right flaps linked, or shown safe if uneven"
+25.703,Takeoff warning system,Subpart D—Design and Construction,"applies, routine",Horn if set wrongly for takeoff; should include the rear door
+25.721,General,Subpart D—Design and Construction,design-driving: 25.721,Keeps tanks away from legs and nacelles
+25.723,Shock absorption tests,Subpart D—Design and Construction,"design-driving: 25.471, 25.477-25.495, 25.499-25.511, 25.723",Sizes wheel legs and hull frames; needs drop tests
+25.729,Retracting mechanism,Subpart D—Design and Construction,design-driving: 25.729-25.733,Sets wheel bay size and protection from burst tyres
+25.731,Wheels,Subpart D—Design and Construction,design-driving: 25.729-25.733,Sets wheel bay size and protection from burst tyres
+25.733,Tires,Subpart D—Design and Construction,design-driving: 25.729-25.733,Sets wheel bay size and protection from burst tyres
+25.735,Brakes and braking systems,Subpart D—Design and Construction,design-driving: 25.735,Sets brake and wheel size
+25.737,Skis,Subpart D—Design and Construction,applies only if chosen,Only with skis
+25.751,Main float buoyancy,Subpart D—Design and Construction,does not apply (our reading),"We have side floats, not main floats"
+25.753,Main float design,Subpart D—Design and Construction,does not apply (our reading),"We have side floats, not main floats"
+25.755,Hulls,Subpart D—Design and Construction,design-driving: 25.755,"Sets bulkheads, sealed floor and float size"
+25.771,Pilot compartment,Subpart D—Design and Construction,"design-driving: 25.771, 25.773-25.775, 25.875",Fixes the cockpit ahead of the propeller plane
+25.772,Pilot compartment doors,Subpart D—Design and Construction,does not apply (our reading),No required cockpit door without passengers
+25.773,Pilot compartment view,Subpart D—Design and Construction,"design-driving: 25.771, 25.773-25.775, 25.875",Fixes the cockpit ahead of the propeller plane
+25.775,Windshields and windows,Subpart D—Design and Construction,"design-driving: 25.771, 25.773-25.775, 25.875",Fixes the cockpit ahead of the propeller plane
+25.777,Cockpit controls,Subpart D—Design and Construction,"applies, routine",Cockpit controls easy to reach and hard to confuse
+25.779,Motion and effect of cockpit controls,Subpart D—Design and Construction,"applies, routine",Standard directions for controls
+25.781,Cockpit control knob shape,Subpart D—Design and Construction,"applies, routine",Standard knob shapes
+25.783,Fuselage doors,Subpart D—Design and Construction,design-driving: 25.783,The rear cargo door needs proven latches and warnings
+25.785,"Seats, berths, safety belts, and harnesses",Subpart D—Design and Construction,"design-driving: 25.561-25.562, 25.785-25.787","Sizes seats, cargo nets and floor"
+25.787,Stowage compartments,Subpart D—Design and Construction,"design-driving: 25.561-25.562, 25.785-25.787","Sizes seats, cargo nets and floor"
+25.789,Retention of items of mass in passenger and crew compartments and galleys,Subpart D—Design and Construction,"applies, routine",Loose items in the cockpit held down
+25.791,Passenger information signs and placards,Subpart D—Design and Construction,does not apply (our reading),No passengers
+25.793,Floor surfaces,Subpart D—Design and Construction,"applies, routine",Floors not slippery when wet
+25.795,Security considerations,Subpart D—Design and Construction,does not apply (our reading),"For aircraft with passengers or more than 100,000 lb"
+25.801,Ditching,Subpart D—Design and Construction,design-driving: 25.801-25.810,Needs a crew hatch above water
+25.803,Emergency evacuation,Subpart D—Design and Construction,design-driving: 25.801-25.810,Needs a crew hatch above water
+25.807,Emergency exits,Subpart D—Design and Construction,design-driving: 25.801-25.810,Needs a crew hatch above water
+25.809,Emergency exit arrangement,Subpart D—Design and Construction,design-driving: 25.801-25.810,Needs a crew hatch above water
+25.810,Emergency egress assist means and escape routes,Subpart D—Design and Construction,design-driving: 25.801-25.810,Needs a crew hatch above water
+25.811,Emergency exit marking,Subpart D—Design and Construction,"applies, routine","Exits marked, also from outside"
+25.812,Emergency lighting,Subpart D—Design and Construction,"applies, routine","Independent emergency light required by the text, though its details are for passengers; ask the authority what two pilots need"
+25.813,Emergency exit access,Subpart D—Design and Construction,does not apply (our reading),No passengers
+25.815,Width of aisle,Subpart D—Design and Construction,does not apply (our reading),No passengers
+25.817,Maximum number of seats abreast,Subpart D—Design and Construction,does not apply (our reading),No passengers
+25.819,Lower deck service compartments (including galleys),Subpart D—Design and Construction,does not apply (our reading),No lower deck
+25.820,Lavatory doors,Subpart D—Design and Construction,applies only if chosen,Only with a lavatory
+25.831,Ventilation,Subpart D—Design and Construction,design-driving: 25.831,Fresh air for two people; no exhaust or smoke
+25.832,Cabin ozone concentration,Subpart D—Design and Construction,does not apply (our reading),"For flight above 27,000 ft"
+25.833,Combustion heating systems,Subpart D—Design and Construction,applies only if chosen,Only with a combustion heater
+25.841,Pressurized cabins,Subpart D—Design and Construction,does not apply (our reading),Unpressurised
+25.843,Tests for pressurized cabins,Subpart D—Design and Construction,does not apply (our reading),Unpressurised
+25.851,Fire extinguishers,Subpart D—Design and Construction,"applies, routine","Hand extinguisher in the cockpit, and one for any hold the crew can enter"
+25.853,Compartment interiors,Subpart D—Design and Construction,"applies, routine",Interior materials pass flame tests
+25.854,Lavatory fire protection,Subpart D—Design and Construction,does not apply (our reading),For 20 or more passengers
+25.855,Cargo or baggage compartments,Subpart D—Design and Construction,design-driving: 25.855-25.858,"Decides liner, detectors and airflow for the hold"
+25.856,Thermal/Acoustic insulation materials,Subpart D—Design and Construction,design-driving: 25.855-25.858,"Decides liner, detectors and airflow for the hold"
+25.857,Cargo compartment classification,Subpart D—Design and Construction,design-driving: 25.855-25.858,"Decides liner, detectors and airflow for the hold"
+25.858,Cargo or baggage compartment smoke or fire detection systems,Subpart D—Design and Construction,design-driving: 25.855-25.858,"Decides liner, detectors and airflow for the hold"
+25.859,Combustion heater fire protection,Subpart D—Design and Construction,applies only if chosen,Only with a combustion heater
+25.863,Flammable fluid fire protection,Subpart D—Design and Construction,design-driving: 25.863-25.867,Fire-resistant boom roots behind the engines
+25.865,"Fire protection of flight controls, engine mounts, and other flight structure",Subpart D—Design and Construction,design-driving: 25.863-25.867,Fire-resistant boom roots behind the engines
+25.867,Fire protection: other components,Subpart D—Design and Construction,design-driving: 25.863-25.867,Fire-resistant boom roots behind the engines
+25.869,Fire protection: systems,Subpart D—Design and Construction,"applies, routine",Wires and oxygen lines protected from fire
+25.871,Leveling means,Subpart D—Design and Construction,"applies, routine",Marks for levelling the aircraft
+25.875,Reinforcement near propellers,Subpart D—Design and Construction,"design-driving: 25.771, 25.773-25.775, 25.875",Fixes the cockpit ahead of the propeller plane
+25.899,Electrical bonding and protection against static electricity,Subpart D—Design and Construction,"applies, routine",Bonding against static and shock
+25.901,Installation,Subpart E—Powerplant,design-driving: 25.901-25.903,Limits us to certified engines
+25.903,Engines,Subpart E—Powerplant,design-driving: 25.901-25.903,Limits us to certified engines
+25.904,Automatic takeoff thrust control system (ATTCS),Subpart E—Powerplant,applies only if chosen,Only with automatic extra power after an engine failure
+25.905,Propellers,Subpart E—Powerplant,"design-driving: 25.905, 25.907","Limits us to certified propellers, tested on this aircraft"
+25.907,Propeller vibration and fatigue,Subpart E—Powerplant,"design-driving: 25.905, 25.907","Limits us to certified propellers, tested on this aircraft"
+25.925,Propeller clearance,Subpart E—Powerplant,design-driving: 25.925,Sets engine height and boom spacing
+25.929,Propeller deicing,Subpart E—Powerplant,"design-driving: 25.929, 25.1093",Inlets must work in ice and snow even without ice approval
+25.933,Reversing systems,Subpart E—Powerplant,"design-driving: 25.933, 25.937",A propeller fault may set the fin and rudder loads
+25.934,Turbojet engine thrust reverser system tests,Subpart E—Powerplant,does not apply (our reading),Turbojets only
+25.937,Turbopropeller-drag limiting systems,Subpart E—Powerplant,"design-driving: 25.933, 25.937",A propeller fault may set the fin and rudder loads
+25.939,Turbine engine operating characteristics,Subpart E—Powerplant,"applies, routine",Engines run without surge at every condition; found in flight tests
+25.941,"Inlet, engine, and exhaust compatibility",Subpart E—Powerplant,applies only if chosen,Only if inlet or exhaust shape can move
+25.943,Negative acceleration,Subpart E—Powerplant,"applies, routine",No engine trouble at brief negative g
+25.945,Thrust or power augmentation system,Subpart E—Powerplant,applies only if chosen,Only with water or fluid injection
+25.951,General,Subpart E—Powerplant,"applies, routine","Fuel system gives steady flow, also with hot, cold or wet fuel"
+25.952,Fuel system analysis and test,Subpart E—Powerplant,"applies, routine",Fuel system tested as a whole
+25.953,Fuel system independence,Subpart E—Powerplant,"applies, routine",Each engine fed on its own
+25.954,Fuel system lightning protection,Subpart E—Powerplant,"design-driving: 25.954, 25.981","Shapes wiring, vents and joints in every tank"
+25.955,Fuel flow,Subpart E—Powerplant,"applies, routine",Enough fuel flow at every attitude
+25.957,Flow between interconnected tanks,Subpart E—Powerplant,"applies, routine",Linked tanks must not overflow
+25.959,Unusable fuel supply,Subpart E—Powerplant,"applies, routine",Unusable fuel measured
+25.961,Fuel system hot weather operation,Subpart E—Powerplant,"applies, routine",Works with hot fuel
+25.963,Fuel tanks: general,Subpart E—Powerplant,design-driving: 25.963-25.969,"The wing is the tank, so tank loads are wing loads"
+25.965,Fuel tank tests,Subpart E—Powerplant,design-driving: 25.963-25.969,"The wing is the tank, so tank loads are wing loads"
+25.967,Fuel tank installations,Subpart E—Powerplant,design-driving: 25.963-25.969,"The wing is the tank, so tank loads are wing loads"
+25.969,Fuel tank expansion space,Subpart E—Powerplant,design-driving: 25.963-25.969,"The wing is the tank, so tank loads are wing loads"
+25.971,Fuel tank sump,Subpart E—Powerplant,"applies, routine",Water drain sump in each tank
+25.973,Fuel tank filler connection,Subpart E—Powerplant,"applies, routine","Filler caps marked, sealed and bonded"
+25.975,Fuel tank vents and carburetor vapor vents,Subpart E—Powerplant,"applies, routine",Vents must not siphon or block; place them clear of spray
+25.977,Fuel tank outlet,Subpart E—Powerplant,"applies, routine",Screen at each tank outlet
+25.979,Pressure fueling system,Subpart E—Powerplant,"applies, routine",Pressure refuelling stops by itself
+25.981,Fuel tank explosion prevention,Subpart E—Powerplant,"design-driving: 25.954, 25.981","Shapes wiring, vents and joints in every tank"
+25.991,Fuel pumps,Subpart E—Powerplant,"applies, routine",Main and emergency fuel pumps
+25.993,Fuel system lines and fittings,Subpart E—Powerplant,"applies, routine",Fuel pipes flexible where parts move
+25.994,Fuel system components,Subpart E—Powerplant,"applies, routine",Fuel parts in nacelle and hull protected in a wheels-up landing; checked with 25.721
+25.995,Fuel valves,Subpart E—Powerplant,"applies, routine",Fuel valves supported and stopped
+25.997,Fuel strainer or filter,Subpart E—Powerplant,"applies, routine",Fuel filter easy to clean
+25.999,Fuel system drains,Subpart E—Powerplant,"applies, routine",Fuel drains that work on the ground
+25.1001,Fuel jettisoning system,Subpart E—Powerplant,design-driving: 25.1001,May add dump valves
+25.1011,General,Subpart E—Powerplant,"applies, routine",Each engine has its own oil
+25.1013,Oil tanks,Subpart E—Powerplant,"applies, routine",Oil tank size and fire protection
+25.1015,Oil tank tests,Subpart E—Powerplant,"applies, routine",Oil tank pressure test
+25.1017,Oil lines and fittings,Subpart E—Powerplant,"applies, routine",Oil pipes and vents
+25.1019,Oil strainer or filter,Subpart E—Powerplant,"applies, routine",Oil filter with bypass and warning
+25.1021,Oil system drains,Subpart E—Powerplant,"applies, routine",Oil drains
+25.1023,Oil radiators,Subpart E—Powerplant,"applies, routine",Oil coolers survive vibration and fire
+25.1025,Oil valves,Subpart E—Powerplant,"applies, routine",Oil valves
+25.1027,Propeller feathering system,Subpart E—Powerplant,"applies, routine",Oil kept in reserve to feather the propeller
+25.1041,General,Subpart E—Powerplant,"applies, routine",Engine cooling proved in every condition
+25.1043,Cooling tests,Subpart E—Powerplant,"applies, routine",Cooling test method
+25.1045,Cooling test procedures,Subpart E—Powerplant,"applies, routine","Cooling test; includes taxiing downwind on water for 10 minutes, 5 knots above hump speed"
+25.1091,Air induction,Subpart E—Powerplant,design-driving: 25.1091,Sets inlet height and position
+25.1093,Induction system icing protection,Subpart E—Powerplant,"design-driving: 25.929, 25.1093",Inlets must work in ice and snow even without ice approval
+25.1101,Carburetor air preheater design,Subpart E—Powerplant,does not apply (our reading),Piston engines only
+25.1103,Induction system ducts and air duct systems,Subpart E—Powerplant,"applies, routine",Air ducts drained and fire-resistant near engines
+25.1105,Induction system screens,Subpart E—Powerplant,does not apply (our reading),Carburettor screens; piston engines
+25.1107,Inter-coolers and after-coolers,Subpart E—Powerplant,does not apply (our reading),Piston engines
+25.1121,General,Subpart E—Powerplant,"applies, routine","Exhaust kept away from people, fuel and structure"
+25.1123,Exhaust piping,Subpart E—Powerplant,"applies, routine",Exhaust pipes resist heat and shaking
+25.1125,Exhaust heat exchangers,Subpart E—Powerplant,does not apply (our reading),No exhaust heat exchanger planned
+25.1127,Exhaust driven turbo-superchargers,Subpart E—Powerplant,does not apply (our reading),Piston engines only
+25.1141,Powerplant controls: general,Subpart E—Powerplant,"applies, routine",Engine controls survive fire
+25.1142,Auxiliary power unit controls,Subpart E—Powerplant,applies only if chosen,Only with an auxiliary power unit
+25.1143,Engine controls,Subpart E—Powerplant,"applies, routine",Separate power lever for each engine
+25.1145,Ignition switches,Subpart E—Powerplant,"applies, routine",Ignition switches grouped
+25.1147,Mixture controls,Subpart E—Powerplant,does not apply (our reading),Piston engines only
+25.1149,Propeller speed and pitch controls,Subpart E—Powerplant,"applies, routine",Propeller controls separate and clear
+25.1153,Propeller feathering controls,Subpart E—Powerplant,"applies, routine","Feather control guarded, one for each propeller"
+25.1155,Reverse thrust and propeller pitch settings below the flight regime,Subpart E—Powerplant,"applies, routine",No accidental reverse in flight; a stop is needed on the levers
+25.1157,Carburetor air temperature controls,Subpart E—Powerplant,does not apply (our reading),Piston engines only
+25.1159,Supercharger controls,Subpart E—Powerplant,does not apply (our reading),Piston engines only
+25.1161,Fuel jettisoning system controls,Subpart E—Powerplant,applies only if chosen,Only if fuel dumping is fitted
+25.1163,Powerplant accessories,Subpart E—Powerplant,"applies, routine",Accessories mounted and sealed safely
+25.1165,Engine ignition systems,Subpart E—Powerplant,"applies, routine",Ignition power for each engine
+25.1167,Accessory gearboxes,Subpart E—Powerplant,applies only if chosen,Only with gearboxes separate from the engine
+25.1181,Designated fire zones; regions included,Subpart E—Powerplant,"design-driving: 25.1181-25.1182, 25.1189-25.1191, 25.1193-25.1195, 25.1203","Sets nacelle layout: firewalls, detectors and extinguishers"
+25.1182,"Nacelle areas behind firewalls, and engine pod attaching structures containing flammable fluid lines",Subpart E—Powerplant,"design-driving: 25.1181-25.1182, 25.1189-25.1191, 25.1193-25.1195, 25.1203","Sets nacelle layout: firewalls, detectors and extinguishers"
+25.1183,Flammable fluid-carrying components,Subpart E—Powerplant,"applies, routine",Pipes with fuel or oil in hot zones resist fire
+25.1185,Flammable fluids,Subpart E—Powerplant,"applies, routine",No fuel or oil tank in a fire zone
+25.1187,Drainage and ventilation of fire zones,Subpart E—Powerplant,"applies, routine",Fire zones drained and ventilated
+25.1189,Shutoff means,Subpart E—Powerplant,"design-driving: 25.1181-25.1182, 25.1189-25.1191, 25.1193-25.1195, 25.1203","Sets nacelle layout: firewalls, detectors and extinguishers"
+25.1191,Firewalls,Subpart E—Powerplant,"design-driving: 25.1181-25.1182, 25.1189-25.1191, 25.1193-25.1195, 25.1203","Sets nacelle layout: firewalls, detectors and extinguishers"
+25.1192,Engine accessory section diaphragm,Subpart E—Powerplant,does not apply (our reading),Piston engines only
+25.1193,Cowling and nacelle skin,Subpart E—Powerplant,"design-driving: 25.1181-25.1182, 25.1189-25.1191, 25.1193-25.1195, 25.1203","Sets nacelle layout: firewalls, detectors and extinguishers"
+25.1195,Fire extinguishing systems,Subpart E—Powerplant,"design-driving: 25.1181-25.1182, 25.1189-25.1191, 25.1193-25.1195, 25.1203","Sets nacelle layout: firewalls, detectors and extinguishers"
+25.1197,Fire extinguishing agents,Subpart E—Powerplant,"applies, routine",Choice of extinguishing agent
+25.1199,Extinguishing agent containers,Subpart E—Powerplant,"applies, routine",Extinguisher bottles vent safely
+25.1201,Fire extinguishing system materials,Subpart E—Powerplant,"applies, routine",Extinguisher parts resist fire
+25.1203,Fire detector system,Subpart E—Powerplant,"design-driving: 25.1181-25.1182, 25.1189-25.1191, 25.1193-25.1195, 25.1203","Sets nacelle layout: firewalls, detectors and extinguishers"
+25.1207,Compliance,Subpart E—Powerplant,"applies, routine","How fire protection is shown, mostly by test"
+25.1301,Function and installation,Subpart F—Equipment,"applies, routine",Every item fits its purpose and is labelled
+25.1302,Installed systems and equipment for use by the flightcrew,Subpart F—Equipment,"applies, routine",Crew can use the equipment without likely error
+25.1303,Flight and navigation instruments,Subpart F—Equipment,"design-driving: 25.1303-25.1307, 25.1321-25.1322",Sets cockpit layout and warnings
+25.1305,Powerplant instruments,Subpart F—Equipment,"design-driving: 25.1303-25.1307, 25.1321-25.1322",Sets cockpit layout and warnings
+25.1307,Miscellaneous equipment,Subpart F—Equipment,"design-driving: 25.1303-25.1307, 25.1321-25.1322",Sets cockpit layout and warnings
+25.1309,"Equipment, systems, and installations",Subpart F—Equipment,design-driving: 25.1309,Decides how many independent systems are needed
+25.1310,Power source capacity and distribution,Subpart F—Equipment,"design-driving: 25.1310, 25.1351-25.1363","Decides generators, batteries and separation"
+25.1316,Electrical and electronic system lightning protection,Subpart F—Equipment,design-driving: 25.1316-25.1317,Protects electronics that flight depends on
+25.1317,High-intensity Radiated Fields (HIRF) Protection,Subpart F—Equipment,design-driving: 25.1316-25.1317,Protects electronics that flight depends on
+25.1321,Arrangement and visibility,Subpart F—Equipment,"design-driving: 25.1303-25.1307, 25.1321-25.1322",Sets cockpit layout and warnings
+25.1322,Flightcrew alerting,Subpart F—Equipment,"design-driving: 25.1303-25.1307, 25.1321-25.1322",Sets cockpit layout and warnings
+25.1323,Airspeed indicating system,Subpart F—Equipment,"applies, routine",Airspeed system calibrated and heated
+25.1324,Angle of attack system,Subpart F—Equipment,"applies, routine",Angle sensor heated if fitted
+25.1325,Static pressure systems,Subpart F—Equipment,"applies, routine","Static ports placed clear of ice, water and airflow errors"
+25.1326,Pitot heat indication systems,Subpart F—Equipment,"applies, routine",Light if pitot heat is off
+25.1327,Magnetic direction indicator,Subpart F—Equipment,"applies, routine",Compass error limits
+25.1329,Flight guidance system,Subpart F—Equipment,applies only if chosen,Only with an autopilot; likely wanted on a long route
+25.1331,Instruments using a power supply,Subpart F—Equipment,"applies, routine",Instruments show loss of power
+25.1333,Instrument systems,Subpart F—Equipment,"applies, routine",Left and right instruments independent
+25.1337,Powerplant instruments,Subpart F—Equipment,"applies, routine","Fuel, oil and propeller gauges"
+25.1351,General,Subpart F—Equipment,"design-driving: 25.1310, 25.1351-25.1363","Decides generators, batteries and separation"
+25.1353,Electrical equipment and installations,Subpart F—Equipment,"design-driving: 25.1310, 25.1351-25.1363","Decides generators, batteries and separation"
+25.1355,Distribution system,Subpart F—Equipment,"design-driving: 25.1310, 25.1351-25.1363","Decides generators, batteries and separation"
+25.1357,Circuit protective devices,Subpart F—Equipment,"design-driving: 25.1310, 25.1351-25.1363","Decides generators, batteries and separation"
+25.1360,Precautions against injury,Subpart F—Equipment,"design-driving: 25.1310, 25.1351-25.1363","Decides generators, batteries and separation"
+25.1362,Electrical supplies for emergency conditions,Subpart F—Equipment,"design-driving: 25.1310, 25.1351-25.1363","Decides generators, batteries and separation"
+25.1363,Electrical system tests,Subpart F—Equipment,"design-driving: 25.1310, 25.1351-25.1363","Decides generators, batteries and separation"
+25.1365,"Electrical appliances, motors, and transformers",Subpart F—Equipment,"applies, routine",Electrical items safe when they fail
+25.1381,Instrument lights,Subpart F—Equipment,"applies, routine",Instrument lights
+25.1383,Landing lights,Subpart F—Equipment,"applies, routine",Landing lights
+25.1385,Position light system installation,Subpart F—Equipment,"applies, routine",Position lights placed as set
+25.1387,Position light system dihedral angles,Subpart F—Equipment,"applies, routine",Angles the position lights cover
+25.1389,Position light distribution and intensities,Subpart F—Equipment,"applies, routine",Brightness of position lights
+25.1391,Minimum intensities in the horizontal plane of forward and rear position lights,Subpart F—Equipment,"applies, routine","Lowest brightness, level"
+25.1393,Minimum intensities in any vertical plane of forward and rear position lights,Subpart F—Equipment,"applies, routine","Lowest brightness, up and down"
+25.1395,Maximum intensities in overlapping beams of forward and rear position lights,Subpart F—Equipment,"applies, routine",Highest brightness where beams overlap
+25.1397,Color specifications,Subpart F—Equipment,"applies, routine",Colours of lights
+25.1399,Riding light,Subpart F—Equipment,"applies, routine",White anchor light visible for 2 nautical miles
+25.1401,Anticollision light system,Subpart F—Equipment,"applies, routine",Flashing anticollision lights
+25.1403,Wing icing detection lights,Subpart F—Equipment,applies only if chosen,Only for approval to fly in ice at night
+25.1411,General,Subpart F—Equipment,"applies, routine","Safety equipment easy to reach, with stowage for rafts"
+25.1415,Ditching equipment,Subpart F—Equipment,"applies, routine","Rafts, vests and signals when operating rules ask for them"
+25.1419,Ice protection,Subpart F—Equipment,design-driving: 25.1419-25.1420,Needed only for approval to fly in ice; affects engine and wing heat later
+25.1420,Supercooled large drop icing conditions,Subpart F—Equipment,design-driving: 25.1419-25.1420,Needed only for approval to fly in ice; affects engine and wing heat later
+25.1421,Megaphones,Subpart F—Equipment,applies only if chosen,Only if a megaphone is carried
+25.1423,Public address system,Subpart F—Equipment,does not apply (our reading),No passengers
+25.1431,Electronic equipment,Subpart F—Equipment,"applies, routine",Electronics tested for their surroundings
+25.1433,Vacuum systems,Subpart F—Equipment,applies only if chosen,Only with vacuum instruments
+25.1435,Hydraulic systems,Subpart F—Equipment,applies only if chosen,Only with hydraulics; likely for wheels and brakes
+25.1438,Pressurization and pneumatic systems,Subpart F—Equipment,applies only if chosen,Only with compressed-air systems
+25.1439,Protective breathing equipment,Subpart F—Equipment,"applies, routine",Smoke mask for the crew
+25.1441,Oxygen equipment and supply,Subpart F—Equipment,design-driving: 25.1441-25.1450,Crew oxygen is needed at our cruise height
+25.1443,Minimum mass flow of supplemental oxygen,Subpart F—Equipment,design-driving: 25.1441-25.1450,Crew oxygen is needed at our cruise height
+25.1445,Equipment standards for the oxygen distributing system,Subpart F—Equipment,design-driving: 25.1441-25.1450,Crew oxygen is needed at our cruise height
+25.1447,Equipment standards for oxygen dispensing units,Subpart F—Equipment,design-driving: 25.1441-25.1450,Crew oxygen is needed at our cruise height
+25.1449,Means for determining use of oxygen,Subpart F—Equipment,design-driving: 25.1441-25.1450,Crew oxygen is needed at our cruise height
+25.1450,Chemical oxygen generators,Subpart F—Equipment,design-driving: 25.1441-25.1450,Crew oxygen is needed at our cruise height
+25.1453,Protection of oxygen equipment from rupture,Subpart F—Equipment,"applies, routine",Oxygen lines protected from bursting
+25.1455,Draining of fluids subject to freezing,Subpart F—Equipment,"applies, routine",Drains must not form dangerous ice
+25.1457,Cockpit voice recorders,Subpart F—Equipment,"applies, routine",Voice recorder where operating rules ask for it
+25.1459,Flight data recorders,Subpart F—Equipment,"applies, routine",Flight data recorder where operating rules ask for it
+25.1461,Equipment containing high energy rotors,Subpart F—Equipment,applies only if chosen,Only with other fast-spinning equipment
+25.1501,General,Subpart G—Operating Limitations and Information,"applies, routine",Limits must be set and given to the crew
+25.1503,Airspeed limitations: general,Subpart G—Operating Limitations and Information,"applies, routine",Airspeed limits follow from design
+25.1505,Maximum operating limit speed,Subpart G—Operating Limitations and Information,"applies, routine",Highest speed limit
+25.1507,Maneuvering speed,Subpart G—Operating Limitations and Information,"applies, routine",Manoeuvring speed limit
+25.1511,Flap extended speed,Subpart G—Operating Limitations and Information,"applies, routine",Flap speed limit
+25.1513,Minimum control speed,Subpart G—Operating Limitations and Information,"applies, routine",Control speed on one engine is published
+25.1515,Landing gear speeds,Subpart G—Operating Limitations and Information,"applies, routine",Wheel-lowering speeds
+25.1516,Other speed limitations,Subpart G—Operating Limitations and Information,"applies, routine",Other speed limits
+25.1517,"Rough air speed, V RA",Subpart G—Operating Limitations and Information,"applies, routine",Speed for rough air
+25.1519,"Weight, center of gravity, and weight distribution",Subpart G—Operating Limitations and Information,"design-driving: 25.23-25.29, 25.1519","Weight and balance limits, including weight without fuel"
+25.1521,Powerplant limitations,Subpart G—Operating Limitations and Information,"applies, routine",Engine limits copied from engine approval
+25.1522,Auxiliary power unit limitations,Subpart G—Operating Limitations and Information,applies only if chosen,Only with an auxiliary power unit
+25.1523,Minimum flight crew,Subpart G—Operating Limitations and Information,design-driving: 25.1523,Decides one or two pilots
+25.1525,Kinds of operation,Subpart G—Operating Limitations and Information,"applies, routine",Kinds of flying allowed
+25.1527,Ambient air temperature and operating altitude,Subpart G—Operating Limitations and Information,"applies, routine",Height and temperature limits
+25.1529,Instructions for Continued Airworthiness,Subpart G—Operating Limitations and Information,design-driving: 25.1529,Needs inspection hatches planned from the start
+25.1531,Maneuvering flight load factors,Subpart G—Operating Limitations and Information,"applies, routine",Published g limits
+25.1533,Additional operating limitations,Subpart G—Operating Limitations and Information,"applies, routine","Extra limits, such as takeoff distances"
+25.1535,ETOPS approval,Subpart G—Operating Limitations and Information,design-driving: 25.1535,Depends on operator: 60-minute limit for public cargo in two countries
+25.1541,General,Subpart G—Operating Limitations and Information,"applies, routine",Markings and placards
+25.1543,Instrument markings: general,Subpart G—Operating Limitations and Information,"applies, routine",Instrument markings
+25.1545,Airspeed limitation information,Subpart G—Operating Limitations and Information,"applies, routine",Speed limits shown
+25.1547,Magnetic direction indicator,Subpart G—Operating Limitations and Information,"applies, routine",Compass card
+25.1549,Powerplant and auxiliary power unit instruments,Subpart G—Operating Limitations and Information,"applies, routine",Engine gauge colours
+25.1551,Oil quantity indication,Subpart G—Operating Limitations and Information,"applies, routine",Oil level marks
+25.1553,Fuel quantity indicator,Subpart G—Operating Limitations and Information,"applies, routine",Unusable fuel mark
+25.1555,Control markings,Subpart G—Operating Limitations and Information,"applies, routine",Control markings
+25.1557,Miscellaneous markings and placards,Subpart G—Operating Limitations and Information,"applies, routine","Cargo, fuel and exit placards"
+25.1561,Safety equipment,Subpart G—Operating Limitations and Information,"applies, routine",Safety gear marked
+25.1563,Airspeed placard,Subpart G—Operating Limitations and Information,"applies, routine",Flap speed placard
+25.1581,General,Subpart G—Operating Limitations and Information,"applies, routine",Flight manual contents
+25.1583,Operating limitations,Subpart G—Operating Limitations and Information,"applies, routine","Limits in the flight manual, including weights"
+25.1585,Operating procedures,Subpart G—Operating Limitations and Information,"applies, routine","Procedures in the flight manual, including water handling"
+25.1587,Performance information,Subpart G—Operating Limitations and Information,"applies, routine",Performance in the flight manual
+25.1701,Definition,Subpart H—Electrical Wiring Interconnection Systems (EWIS),"applies, routine",Defines wiring systems
+25.1703,Function and installation: EWIS,Subpart H—Electrical Wiring Interconnection Systems (EWIS),"applies, routine",Wiring suitable and long-lasting
+25.1705,Systems and functions: EWIS,Subpart H—Electrical Wiring Interconnection Systems (EWIS),"applies, routine",Lists systems whose wiring must meet their own rules
+25.1707,System separation: EWIS,Subpart H—Electrical Wiring Interconnection Systems (EWIS),"design-driving: 25.1707-25.1709, 25.1721","Sets separate wire routes, protected from cargo"
+25.1709,System safety: EWIS,Subpart H—Electrical Wiring Interconnection Systems (EWIS),"design-driving: 25.1707-25.1709, 25.1721","Sets separate wire routes, protected from cargo"
+25.1711,Component identification: EWIS,Subpart H—Electrical Wiring Interconnection Systems (EWIS),"applies, routine",Wires labelled
+25.1713,Fire protection: EWIS,Subpart H—Electrical Wiring Interconnection Systems (EWIS),"applies, routine",Wiring resists fire
+25.1715,Electrical bonding and protection against static electricity: EWIS,Subpart H—Electrical Wiring Interconnection Systems (EWIS),"applies, routine",Wiring bonded
+25.1717,Circuit protective devices: EWIS,Subpart H—Electrical Wiring Interconnection Systems (EWIS),"applies, routine",Breakers suit the wires
+25.1719,Accessibility provisions: EWIS,Subpart H—Electrical Wiring Interconnection Systems (EWIS),"applies, routine",Wiring can be inspected
+25.1721,Protection of EWIS,Subpart H—Electrical Wiring Interconnection Systems (EWIS),"design-driving: 25.1707-25.1709, 25.1721","Sets separate wire routes, protected from cargo"
+25.1723,Flammable fluid fire protection: EWIS,Subpart H—Electrical Wiring Interconnection Systems (EWIS),"applies, routine",Wiring near fuel and oil
+25.1725,Powerplants: EWIS,Subpart H—Electrical Wiring Interconnection Systems (EWIS),"applies, routine",Wiring near engines
+25.1727,Flammable fluid shutoff means: EWIS,Subpart H—Electrical Wiring Interconnection Systems (EWIS),"applies, routine",Wiring of shut-off valves
+25.1729,Instructions for Continued Airworthiness: EWIS,Subpart H—Electrical Wiring Interconnection Systems (EWIS),"applies, routine",Wiring inspection tasks
+25.1731,Powerplant and APU fire detector system: EWIS,Subpart H—Electrical Wiring Interconnection Systems (EWIS),"applies, routine",Wiring of engine fire detectors
+25.1733,"Fire detector systems, general: EWIS",Subpart H—Electrical Wiring Interconnection Systems (EWIS),"applies, routine",Wiring of other fire detectors
+25.1801,SFAR No. 111—Lavatory Oxygen Systems,Subpart I—Special Federal Aviation Regulations,does not apply (our reading),For passenger lavatories

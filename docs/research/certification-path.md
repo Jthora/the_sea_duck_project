@@ -10,6 +10,8 @@ Checked 2026-12-29 against eCFR text current to 2026-12-11. This is orientation 
 
 ## Short answer
 
+> **Updated on 2026-12-29.** The main design is now [15 to 17 tonnes under Part 25](../decisions.md). Points 1 and 2 describe the smaller reference aircraft. The [operating rules report](operating-rules.md) adds that 6,000 and 7,500 lb are US lines. In Ecuador, any paid flight above 5,700 kg takeoff weight uses the airline rules, which includes the smaller aircraft.
+
 1. **Fly prototypes as experimental (research and development), then certify under Part 23 normal category at or below 19,000 lb.** Buy already-certified engines and propellers.
 2. **Stay under 6,000 lb payload capacity if possible, and never exceed 7,500 lb by accident.** Payload, not only takeoff weight, decides which operating rules apply (section 2).
 3. **A Part 23 airplane can reach the Galápagos with stops, but the nonstop flight probably pushes the design into Part 25.** Our [sizing tool](../../tools/sizing/sea_duck_sizing.py) puts its typical case, 1,000 kg of cargo via Guayaquil, at 8,249 kg (about 18,200 lb). Even its best nonstop case is 26,979 kg. (Updated after a reference weight in the tool was corrected.)

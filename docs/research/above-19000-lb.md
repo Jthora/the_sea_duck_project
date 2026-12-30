@@ -32,7 +32,7 @@ Part 23 has 68 sections and about 9,900 words. Part 25 has 405 sections and abou
 
 We found no published comparison for one aircraft built both ways. For scale, the Cessna SkyCourier, designed to exactly 19,000 lb by an experienced maker with a proven engine, took over four years and more than 2,100 test hours ([certification report](certification-path.md)).
 
-We have no honest figure for the larger one yet. Either is far beyond a volunteer budget and needs partners.
+We have no price for the larger one yet. The [certification effort report](certification-effort.md) lists the work instead. Either is far beyond a volunteer budget and needs partners.
 
 ## Two more lines: 6,000 and 7,500 lb of payload
 
@@ -43,6 +43,8 @@ For cargo carried for hire, US rules also look at **payload capacity**. Up to 7,
 This catches us by surprise. Without a limit on weight before fuel, the rule counts room for fuel as payload, and a 15-tonne Sea Duck would be over the line.
 
 **Solution:** certify a maximum weight without fuel that keeps payload at 7,500 lb or less. That still allows more than the 2,200 kg we aim for. **Test:** repeat the payload-capacity sum from the finished weight table.
+
+These are US lines. [Ecuador decides by takeoff weight](operating-rules.md), so this fix does not help there.
 
 ## Is there a shortcut?
 
