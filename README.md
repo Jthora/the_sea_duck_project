@@ -126,7 +126,9 @@ Later aircraft may use hydrogen, methanol, batteries or solar power. The first w
 
 AI agents should read [CLAUDE.md](CLAUDE.md) first. AI agents wrote the research reports, so check a source before relying on a number. Qualified people must make every decision that safety depends on.
 
-## Licence and names
+## Patents, licence and names
+
+We file no patents. Every design here is published, dated and detailed enough to build from, so that nobody can patent it later. Anyone may build on the ideas, and the best engineering should win. See [keeping our ideas free](docs/prior-art/README.md).
 
 No licence has been chosen yet. You can read everything and discuss it, but you do not yet have permission to reuse it. The [open decisions](docs/decisions.md) include our suggested licences.
 

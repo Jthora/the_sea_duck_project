@@ -15,11 +15,13 @@ When you create, edit or review text that people will read, follow the `human-fa
 - Add each report to `docs/research/README.md`, and each correction to `docs/decisions.md`.
 - Prefer a small working file with a short report over a long report.
 
-## Patents: find the open route
-- Whenever research or design work meets a patent, propose an open alternative that does the job as well or better, and a test that would prove it.
-- A valid route leaves out something every independent claim requires, or uses expired patents and older public work. Relabelling a patented design as open source still infringes.
-- Publish our own designs with dates, so that others cannot patent them later. Ask a maintainer first, because publishing also limits what we could patent.
-- Mark each route "needs a patent lawyer's check" until that is done.
+## Patents: keep ideas free
+- The project files no patents. Everything we design is published as dated prior art, so that nobody can patent it later. See [keeping our ideas free](docs/prior-art/README.md).
+- Write each new design or idea as a disclosure from `docs/prior-art/TEMPLATE.md`: enough to build it, with exact values, ranges, named variations and search words. Publish soon, because an earlier filing by someone else still wins.
+- Before publishing, act as a rival filer and add text that closes each gap. Run `python3 tools/prior_art.py`.
+- Sending anything to an outside archive, disclosure site or patent office needs a maintainer's approval.
+- Whenever research or design work meets someone else's patent, propose an open alternative that does the job as well or better, and a test that would prove it. A valid route leaves out something every independent claim requires, or uses expired patents and older public work. Relabelling a patented design as open source still infringes.
+- Mark each route around someone else's patent "needs a patent lawyer's check" until that is done. Keep views on whether a patent is valid or infringed out of disclosures.
 
 ## Engineering
 - SI units in files; add feet, pounds or nautical miles where aviation uses them.

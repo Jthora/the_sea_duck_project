@@ -21,7 +21,7 @@ What has been settled, what is still open, and what earlier reports got wrong. N
 | 2026-12-29 | If a physical build becomes affordable, the first is a small radio-controlled seaplane, floated and towed on a lake before it flies. It is sized for a home printer. Full-size parts need an outside shop |
 | 2026-12-29 | Wave 1 of the [engineering capability plan](research/engineering-capability-plan.md) starts after the airframe group: a check of all our claims, and a virtual test laboratory (first planned as a physical test rig) |
 | 2026-12-29 | A think tank works on making the airframe lighter and slicker |
-| 2026-12-29 | We look for unpatented ground and prepare open disclosures there. Nothing is published until the owner approves it and a patent lawyer has checked it |
+| 2026-12-30 | The project files no patents. It publishes every design and idea as dated prior art, detailed enough to build from, so that nobody can patent it later. Sending copies to outside archives or patent offices needs a maintainer's approval. See [keeping our ideas free](prior-art/README.md) |
 | 2026-12-29 | When a patent stands in our way, we develop and publish a competitive open alternative. It must be a different design, because an open copy would still infringe |
 | 2026-12-29 | Newcomers get a small, easy start. The README is visual and fun, and documents follow the project's writing guide |
 | 2026-12-29 | Every research effort is documented, with timestamps |
@@ -42,8 +42,7 @@ What has been settled, what is still open, and what earlier reports got wrong. N
 | Who is the named project lead? | One person, in writing | Funders, reviewers and later the FAA need one |
 | Which country and US state? Any students involved? | Record here | Decides which grants are possible |
 | What neutral name is used when raising money? | Shortlist three, then check trademarks | Disney owns "Sea Duck" and its look |
-| Do we want to patent anything? | Decide before the first public upload | Publishing usually ends the chance of a European patent. It also stops others from patenting the same idea later. See the [ME-1A patent report](research/me-1a/3-patents-certification-market.md) |
-| Which licences? | Software Apache-2.0; 3D designs CERN-OHL-W v2; documents and test data CC BY 4.0 | Without a licence nobody may legally reuse the work. **Publishing openly cannot be undone.** See [legal research](research/funding/7-legal-and-open-source.md) |
+| Which licences? | Software Apache-2.0; 3D designs CERN-OHL-W v2; documents and test data CC BY 4.0 | Without a licence nobody may legally reuse the work. The suggested software and hardware licences grant a patent licence and end it for anyone who sues over patents in the work. CC BY 4.0 grants no patent rights. **Publishing openly cannot be undone.** See [legal research](research/funding/7-legal-and-open-source.md) |
 
 ## Working assumptions
 

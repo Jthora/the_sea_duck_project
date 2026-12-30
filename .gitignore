@@ -27,8 +27,8 @@ spooles.out
 CLAUDE.local.md
 .private-terms
 
-# Draft invention disclosures. Publishing cannot be undone and affects patents,
-# so remove these lines only after a maintainer decides to publish.
+# Drafts waiting for review before they move to docs/prior-art/ and are published.
+# Keep the wait short: someone else's earlier filing still wins.
 /docs/disclosures/
 /docs/research/open-future/
 /data/open-inventions/
