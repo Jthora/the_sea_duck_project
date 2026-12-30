@@ -3,7 +3,7 @@
     python validation/V-12_electric-motor/predict.py torque       about 1 minute
     python validation/V-12_electric-motor/predict.py rest         about 1 minute; the two can run one after the other
 """
-import csv, math, multiprocessing, pathlib, sys
+import csv, functools, math, multiprocessing, pathlib, sys
 sys.dont_write_bytecode = True
 import numpy as np
 import inputs
@@ -16,7 +16,9 @@ KH, KE, BUILD, RHO = .0173, 6.3e-5, 1.6, 7650   # est: iron loss W/kg = KH f B^2
 DRAG = lambda rpm: 30 * rpm / 1000 + 1.5 * (rpm / 1000) ** 2                 # est W: bearings, air and oil
 
 
-def ready(temp=inputs.TEMPERATURE, **kw): m = Motor(inputs.motor(temp, **kw), inputs.steel(), n=N, fine=FINE); m.settle(12); return m
+@functools.lru_cache(4)
+def build(temp): m = Motor(inputs.motor(temp), inputs.steel(), n=N, fine=FINE); m.settle(12); return m
+def ready(temp=inputs.TEMPERATURE): m = build(temp); m.f.start = None; return m          # each worker draws the motor once
 def standstill(a):
     """Direct current into phase a, back through b and c, with the rotor moved in 5 degree steps. Angle = current direction ahead of the magnets."""
     amps, m = a[0], ready(); rows = []; m.f.start = None

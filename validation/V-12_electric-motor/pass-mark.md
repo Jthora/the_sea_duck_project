@@ -1,6 +1,6 @@
 # Pass marks for V-12, written before the measured results were opened
 
-*2026-12-29 21:36 CST.* The measured results were read from the report by a separate AI agent and sealed. The agent that wrote the prediction saw only sizes, materials and test conditions.
+*Written 2026-12-29 at 21:20 CST. An earlier copy said 21:36, which was wrong; the marks are unchanged.* The measured results were read from the report by a separate AI agent and sealed. The agent that wrote the prediction saw only sizes, materials and test conditions.
 
 | Quantity | Pass |
 |---|---|

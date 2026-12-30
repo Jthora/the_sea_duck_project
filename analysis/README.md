@@ -16,7 +16,8 @@ Each folder here answers one question in a way that another person can repeat. A
 | [AP-011](AP-011_slim-aircraft/README.md) | Does the slimmer aircraft balance, stand on its wheels and stay afloat with two spaces flooded? | Yes on paper, with the wing 0.10 m further forward and wheel legs in the hull sides |
 | [AP-012](AP-012_hydrogen-flotation/README.md) | Can hydrogen tanks also keep the aircraft upright and afloat? | Partly. Side sponsons survive damage best but cost cargo and range, so the tanks stay above the wing |
 | [AP-013](AP-013_card-gains/README.md) | Which technology cards would really improve the aircraft? | Lighter structure and more hot-day power. Most fuel-saving gadgets weigh more than they save on short trips |
-| [AP-014](AP-014_cargo-first/README.md) | If cargo comes first, is watching the waves enough, and which wing and engine carry the most? | Enough in sheltered water, not in open channels. PT6A-65B engines keep cargo above 1,000 kg on a hot day |
+| [AP-014](AP-014_cargo-first/README.md) | If cargo comes first, is watching the waves enough, and which wing and engine carry the most? | Enough in sheltered water, not in open channels. The best engine depends on a propeller figure we have only guessed |
+| [AP-015](AP-015_motor-boost/README.md) | How good must an electric motor be to help the first aircraft? | About 60 kW per side could win back most hot-day cargo. The battery matters more than the motor |
 
 To start one, copy `_template/` to a name such as `AP-001_empty-weight/`. Add the folders you need: `inputs/`, `model/`, `environment/`, `verification/`, `validation/`, `results/` and `review/`.
 

@@ -5,6 +5,8 @@
 
 **The first Sea Duck puts cargo first. It waits for calm water instead of carrying extra equipment for rough water.** This works well where the landing place is sheltered. It fails in open channels, where a calm enough day may not come for weeks.
 
+**Update, 2026-12-29 21:35 CST: do not choose an engine yet.** One guessed propeller number decides which is best. [See below](#one-number-could-change-the-answer).
+
 Two changes each lift hot-day cargo over 300 nm (nautical miles) from about 730 kg to more than 1,000 kg: stronger engines, or a wing 2 m longer. We suggest the engines, because they leave more margin.
 
 ## Can we just watch the weather?
@@ -52,13 +54,30 @@ We tried 504 mixes of engine, wing area, span, struts and cruise speed. A mix pa
 | Least spare thrust on the water | 35% | **48%** | 39% | 43% |
 | Empty weight | 6,200 kg | 6,235 kg | 6,274 kg | 6,262 kg |
 
-**Suggested choice: PT6A-65B engines with today's wing.** The longer wing carries 39 kg more, but passes the climb test by only 0.04 points. That is far smaller than our errors, so any growth in weight or drag would fail it. The longer wing remains a good second choice, and it does better on long trips.
+**First suggestion, now on hold: PT6A-65B engines with today's wing.** The longer wing carries 39 kg more, but passes the climb test by only 0.04 points. That is far smaller than our errors, so any growth in weight or drag would fail it. The longer wing remains a good second choice, and it does better on long trips.
 
 A wing area of 61 m², which we already have, came out best. A smaller wing lands faster and needs a heavier hull bottom.
 
+## One number could change the answer
+
+The climb sums compare a real propeller with a perfect one. We guessed that ours gives 0.74 of the perfect thrust in the climb. A free NASA method gives about 0.81 to 0.85 for ordinary blades, and lower values for narrow ones. The [design tools report](../../docs/research/make-or-buy/6-design-tools-data-standards.md) found this, and the [skeptic](../../docs/research/make-or-buy/8-skeptic.md) repeated it.
+
+Cargo over 300 nm on a 30 °C day:
+
+| Propeller factor | PT6A-60A, today's wing | PT6A-65B, today's wing | PT6A-60A, 27 m wing |
+|---|---|---|---|
+| 0.70 | 457 kg | **1,037 kg** | 801 kg |
+| 0.74, our guess | 739 kg | 1,037 kg | **1,076 kg** |
+| 0.78 | 1,015 kg | 1,037 kg | **1,076 kg** |
+| 0.80 or more | **1,124 kg** | 1,037 kg | 1,076 kg |
+
+These use 120 knots, so they differ slightly from the figures above, which use 130 for today's aircraft.
+
+**If the factor is 0.80 or more, today's engines carry the most and the hot-day problem disappears.** The stronger engines would still climb faster and be the safer guess. The next job is to predict a published propeller test with the NASA method, then use it for our blades.
+
 ## The package
 
-1. **Claim.** Watching waves at the landing place is enough in sheltered water, and not in open channels. PT6A-65B engines hold cargo above 1,000 kg on a 30 °C day. **Supported by calculation only.**
+1. **Claim.** Watching waves at the landing place is enough in sheltered water, and not in open channels. PT6A-65B engines hold cargo above 1,000 kg on a 30 °C day at any propeller factor from 0.70 to 0.85. **Supported by calculation only.**
 2. **Decision.** Cargo first is settled. This package helps choose the engine and landing places. If it is wrong, we lose design time and no hardware.
 3. **Requirement.** AC-1 and AC-4, problems P1 and P9.
 4. **Design.** Slim aircraft of [AP-011](../AP-011_slim-aircraft/README.md), 8,618 kg (19,000 lb) at takeoff.
@@ -67,7 +86,7 @@ A wing area of 61 m², which we already have, came out best. A smaller wing land
 7. **Assumptions.** Daylight is 7:00 to 17:00 local solar time. The model's wave height stands in for a live reading. The cargo table assumes fuel is available at the destination. It includes a reserve to reach a backup.
 8. **Verification.** Both scripts run cleanly. The unchanged aircraft gives AP-013's cargo figures.
 9. **Validation.** None. We have not compared the wave model with buoys, or these cargo figures with a real aircraft.
-10. **Result.** [weather.json](results/weather.json) and [wing.json](results/wing.json).
+10. **Result.** [weather.json](results/weather.json) and [wing.json](results/wing.json) and [propeller.json](results/propeller.json).
 11. **Sensitivity.** The wave limit matters most: at 1.5 m instead of 1.0 m, the Floreana channel goes from 25% to 90% of days.
 12. **Limits.** Waves only: no wind, storms, fog, currents, or swell period. Grid cells are several kilometres wide, so small bays are not seen. Flutter and dock space for the longer wing are not checked. Not for flight planning, building or flying.
 
@@ -79,4 +98,5 @@ A wing area of 61 m², which we already have, came out best. A smaller wing land
 python3 analysis/AP-014_cargo-first/weather.py    # 8 s, needs internet
 source tools/setup/activate.sh
 python analysis/AP-014_cargo-first/wing.py        # 7 s
+python analysis/AP-014_cargo-first/propeller.py   # 2 s
 ```

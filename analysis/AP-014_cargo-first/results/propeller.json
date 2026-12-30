@@ -1,0 +1,131 @@
+{
+ "status": "estimate, not approved for any use",
+ "cases": [
+  {
+   "aircraft": "PT6A-60A, 25 m wing",
+   "factor": 0.7,
+   "climb_hot_pct": 0.74,
+   "cargo_300_nm_normal_kg": 1124,
+   "cargo_300_nm_hot_kg": 457
+  },
+  {
+   "aircraft": "PT6A-60A, 25 m wing",
+   "factor": 0.74,
+   "climb_hot_pct": 1.27,
+   "cargo_300_nm_normal_kg": 1124,
+   "cargo_300_nm_hot_kg": 739
+  },
+  {
+   "aircraft": "PT6A-60A, 25 m wing",
+   "factor": 0.78,
+   "climb_hot_pct": 1.79,
+   "cargo_300_nm_normal_kg": 1124,
+   "cargo_300_nm_hot_kg": 1015
+  },
+  {
+   "aircraft": "PT6A-60A, 25 m wing",
+   "factor": 0.8,
+   "climb_hot_pct": 2.05,
+   "cargo_300_nm_normal_kg": 1124,
+   "cargo_300_nm_hot_kg": 1124
+  },
+  {
+   "aircraft": "PT6A-60A, 25 m wing",
+   "factor": 0.82,
+   "climb_hot_pct": 2.31,
+   "cargo_300_nm_normal_kg": 1124,
+   "cargo_300_nm_hot_kg": 1124
+  },
+  {
+   "aircraft": "PT6A-60A, 25 m wing",
+   "factor": 0.85,
+   "climb_hot_pct": 2.7,
+   "cargo_300_nm_normal_kg": 1124,
+   "cargo_300_nm_hot_kg": 1124
+  },
+  {
+   "aircraft": "PT6A-65B, 25 m wing",
+   "factor": 0.7,
+   "climb_hot_pct": 2.35,
+   "cargo_300_nm_normal_kg": 1037,
+   "cargo_300_nm_hot_kg": 1037
+  },
+  {
+   "aircraft": "PT6A-65B, 25 m wing",
+   "factor": 0.74,
+   "climb_hot_pct": 2.95,
+   "cargo_300_nm_normal_kg": 1037,
+   "cargo_300_nm_hot_kg": 1037
+  },
+  {
+   "aircraft": "PT6A-65B, 25 m wing",
+   "factor": 0.78,
+   "climb_hot_pct": 3.55,
+   "cargo_300_nm_normal_kg": 1037,
+   "cargo_300_nm_hot_kg": 1037
+  },
+  {
+   "aircraft": "PT6A-65B, 25 m wing",
+   "factor": 0.8,
+   "climb_hot_pct": 3.84,
+   "cargo_300_nm_normal_kg": 1037,
+   "cargo_300_nm_hot_kg": 1037
+  },
+  {
+   "aircraft": "PT6A-65B, 25 m wing",
+   "factor": 0.82,
+   "climb_hot_pct": 4.13,
+   "cargo_300_nm_normal_kg": 1037,
+   "cargo_300_nm_hot_kg": 1037
+  },
+  {
+   "aircraft": "PT6A-65B, 25 m wing",
+   "factor": 0.85,
+   "climb_hot_pct": 4.57,
+   "cargo_300_nm_normal_kg": 1037,
+   "cargo_300_nm_hot_kg": 1037
+  },
+  {
+   "aircraft": "PT6A-60A, 27 m wing",
+   "factor": 0.7,
+   "climb_hot_pct": 1.51,
+   "cargo_300_nm_normal_kg": 1076,
+   "cargo_300_nm_hot_kg": 801
+  },
+  {
+   "aircraft": "PT6A-60A, 27 m wing",
+   "factor": 0.74,
+   "climb_hot_pct": 2.04,
+   "cargo_300_nm_normal_kg": 1076,
+   "cargo_300_nm_hot_kg": 1076
+  },
+  {
+   "aircraft": "PT6A-60A, 27 m wing",
+   "factor": 0.78,
+   "climb_hot_pct": 2.57,
+   "cargo_300_nm_normal_kg": 1076,
+   "cargo_300_nm_hot_kg": 1076
+  },
+  {
+   "aircraft": "PT6A-60A, 27 m wing",
+   "factor": 0.8,
+   "climb_hot_pct": 2.83,
+   "cargo_300_nm_normal_kg": 1076,
+   "cargo_300_nm_hot_kg": 1076
+  },
+  {
+   "aircraft": "PT6A-60A, 27 m wing",
+   "factor": 0.82,
+   "climb_hot_pct": 3.09,
+   "cargo_300_nm_normal_kg": 1076,
+   "cargo_300_nm_hot_kg": 1076
+  },
+  {
+   "aircraft": "PT6A-60A, 27 m wing",
+   "factor": 0.85,
+   "climb_hot_pct": 3.47,
+   "cargo_300_nm_normal_kg": 1076,
+   "cargo_300_nm_hot_kg": 1076
+  }
+ ]
+}

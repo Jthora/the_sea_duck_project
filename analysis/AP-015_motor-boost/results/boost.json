@@ -1,0 +1,100 @@
+{
+ "status": "estimate, not approved for any use",
+ "rival": {
+  "name": "PT6A-65B engines",
+  "cargo_hot_kg": 1032,
+  "cargo_normal_kg": 1032
+ },
+ "now": {
+  "boost_kw": 0,
+  "motors_kg": 0,
+  "battery_kg": 0,
+  "all_kg": 0,
+  "climb_hot_pct": 1.27,
+  "hot_limit_kg": 8210,
+  "cargo_hot_kg": 728,
+  "cargo_normal_kg": 1115
+ },
+ "best": {
+  "certified today (ENGINeUS 100, 125 kW for 5 min, 51.6 kg) / battery today": {
+   "boost_kw": 55,
+   "motors_kg": 45,
+   "battery_kg": 59,
+   "all_kg": 120,
+   "climb_hot_pct": 1.99,
+   "hot_limit_kg": 8610,
+   "cargo_hot_kg": 988,
+   "cargo_normal_kg": 995
+  },
+  "maker's figure (magni650, 700 kW, 206 kg with cables and inverters) / battery today": {
+   "boost_kw": 55,
+   "motors_kg": 32,
+   "battery_kg": 59,
+   "all_kg": 105,
+   "climb_hot_pct": 1.99,
+   "hot_limit_kg": 8610,
+   "cargo_hot_kg": 1003,
+   "cargo_normal_kg": 1010
+  },
+  "a very good custom motor, everything included / battery today": {
+   "boost_kw": 55,
+   "motors_kg": 18,
+   "battery_kg": 59,
+   "all_kg": 88,
+   "climb_hot_pct": 1.99,
+   "hot_limit_kg": 8610,
+   "cargo_hot_kg": 1019,
+   "cargo_normal_kg": 1026
+  },
+  "a perfect motor weighing nothing / battery today": {
+   "boost_kw": 60,
+   "motors_kg": 0,
+   "battery_kg": 64,
+   "all_kg": 74,
+   "climb_hot_pct": 2.05,
+   "hot_limit_kg": 8618,
+   "cargo_hot_kg": 1041,
+   "cargo_normal_kg": 1041
+  },
+  "certified today (ENGINeUS 100, 125 kW for 5 min, 51.6 kg) / battery hoped for in 2032": {
+   "boost_kw": 55,
+   "motors_kg": 45,
+   "battery_kg": 34,
+   "all_kg": 92,
+   "climb_hot_pct": 1.99,
+   "hot_limit_kg": 8610,
+   "cargo_hot_kg": 1015,
+   "cargo_normal_kg": 1023
+  },
+  "maker's figure (magni650, 700 kW, 206 kg with cables and inverters) / battery hoped for in 2032": {
+   "boost_kw": 60,
+   "motors_kg": 35,
+   "battery_kg": 38,
+   "all_kg": 84,
+   "climb_hot_pct": 2.05,
+   "hot_limit_kg": 8618,
+   "cargo_hot_kg": 1031,
+   "cargo_normal_kg": 1031
+  },
+  "a very good custom motor, everything included / battery hoped for in 2032": {
+   "boost_kw": 60,
+   "motors_kg": 20,
+   "battery_kg": 38,
+   "all_kg": 66,
+   "climb_hot_pct": 2.05,
+   "hot_limit_kg": 8618,
+   "cargo_hot_kg": 1049,
+   "cargo_normal_kg": 1049
+  },
+  "a perfect motor weighing nothing / battery hoped for in 2032": {
+   "boost_kw": 60,
+   "motors_kg": 0,
+   "battery_kg": 38,
+   "all_kg": 43,
+   "climb_hot_pct": 2.05,
+   "hot_limit_kg": 8618,
+   "cargo_hot_kg": 1072,
+   "cargo_normal_kg": 1072
+  }
+ }
+}

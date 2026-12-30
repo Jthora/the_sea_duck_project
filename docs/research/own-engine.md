@@ -1,6 +1,6 @@
 # Could we design our own open engine?
 
-*Research note. Started 2026-12-29 20:58 CST, finished 2026-12-29 21:08 CST. Not legal advice.*
+*Research note. Started 2026-12-29 20:58 CST, finished 2026-12-29 21:08 CST. Plan and first test added at 21:40 CST. Not legal advice.*
 
 **An open engine is possible, but the first Sea Duck should not wait for it.** We can start on the design for free. Proving that it is safe and long-lasting takes real engines and thousands of running hours, and AI cannot replace that.
 
@@ -39,11 +39,30 @@ A 10% cut in fuel use is worth about 100 kg of cargo over 300 nautical miles ([A
 
 Publishing drawings would not replace today's engine makers. Buyers also pay for approval, spare parts, repairs and someone who answers for failures. Open designs could still break the lock-in: several workshops could make the same part, and any maker could start from a tested design.
 
-## What we suggest
+## The plan: an open engine programme beside the aircraft
 
-1. Keep PT6A-65B engines as the plan, with a standard mounting that another engine could use later.
-2. Start an open engine model with pyCycle and Cantera, which are free. Pass mark: predict the power and fuel use of a published engine within 5% before proposing changes.
-3. Treat the motor as the first engine design and the turboprop as a separate long-term project.
+The aircraft keeps bought turboprops, on a standard mounting that another engine could use later. The engine programme runs beside it and never holds it up. Each step opens the next.
+
+| Step | Work | Move on when | State |
+|---|---|---|---|
+| 1. Predict a real motor | Our own field solver, compared with a 2010 Prius motor | Voltage, torque and efficiency all pass | [**Missed once**](../../validation/V-12_electric-motor/README.md). Finding the cause is next |
+| 2. Predict a second motor | A different motor from the same laboratory, blind | All marks pass | Waiting for step 1 |
+| 3. Predict a real propeller | NASA's method against NACA TR 640 | Thrust within 5% on average | To do. **The aircraft needs this first** |
+| 4. Design our first motor | About [60 kW, a motor and generator](../../analysis/AP-015_motor-boost/README.md), with battery, cooling and controller | It beats a certified motor on complete weight at the same power, time and temperature | Waiting for step 2 |
+| 5. Predict a real turboprop | PT6A power and fuel use in pyCycle | Within 3% at three published points | To do |
+| 6. Design an open turboprop on paper | About 800 kW, for salt air, hot days and easy repair | A gain larger than our own error | Long term |
+
+**Count the complete weight.** Headline figures often leave parts out:
+
+| Machine | Headline | What we found |
+|---|---|---|
+| magniX magni650, 700 kW | About 4.9 kW per kg, for a bare motor of 144 kg | [206 kg with cables and inverters](https://www.emobility-engineering.com/magnix-magni350-650-magnidrive-100/), or 3.4 kW per kg |
+| Safran ENGINeUS 100, certified | 5 kW per kg, from the maker | [51.6 kg for 125 kW](https://www.easa.europa.eu/sites/default/files/dfu/tcds_e.251_-_engineus100_series_0.pdf), or 2.4 kW per kg |
+| NASA HEMM, 1.4 MW | 16 kW per kg | A target for [electromagnetic weight only](https://ntrs.nasa.gov/citations/20190029589). We found no test of the complete machine |
+
+**A motor moves energy but does not store it.** For whole trips the battery or fuel cell decides the range, so a lighter motor alone does not make an electric Sea Duck.
+
+**Where the work lives.** General solvers belong in [PhysForge](https://github.com/Jthora/PhysForge). Motor tests and designs stay here for now. A separate engine repository makes sense once step 2 passes and there is a design worth sharing.
 
 ## Not checked
 
@@ -51,4 +70,4 @@ Publishing drawings would not replace today's engine makers. Buyers also pay for
 - What the Catalyst cost to develop. We found no figure.
 - Export rules. **Check them before publishing details of hot turbine parts.**
 - Patents on modern motors, blade cooling and coatings. Each route needs a patent lawyer's check.
-- We read the rule text directly. The engine news and the MIT study were read as search summaries.
+- We read the rule text directly. The engine news, the magni650 weights, the HEMM paper and the MIT study were read as search summaries or passed on to us.
