@@ -1,0 +1,35 @@
+{
+ "each curve predicted from the others": {
+  "readings": 321,
+  "drag_error_mean_pct": -0.2,
+  "drag_error_rms_pct": 4.7
+ },
+ "heavy loads (80 to 120 lb) from light ones": {
+  "readings": 106,
+  "drag_error_mean_pct": -9.4,
+  "drag_error_rms_pct": 13.6,
+  "lever_error_rms_widths": 0.167
+ },
+ "9 and 11 degrees from 2 to 7": {
+  "readings": 47,
+  "drag_error_mean_pct": -6.3,
+  "drag_error_rms_pct": 12.3,
+  "lever_error_rms_widths": 0.169
+ },
+ "5 degrees from its neighbours": {
+  "readings": 90,
+  "drag_error_mean_pct": 1.7,
+  "drag_error_rms_pct": 7.6,
+  "lever_error_rms_widths": 0.125
+ },
+ "floating lever minus measured, slowest readings, widths": [
+  -0.06,
+  -0.045,
+  -0.031,
+  -0.013,
+  -0.16,
+  -0.164,
+  -0.22,
+  -0.235
+ ]
+}

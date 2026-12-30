@@ -1,0 +1,270 @@
+point,set,propellers,tail_angle_deg,flap_deg,angle_of_attack_deg,coefficient_wanted
+W001,held-back,removed,-3.2,0,-3.3,pitching moment
+W002,held-back,removed,-3.2,0,-1.5,pitching moment
+W003,held-back,removed,-3.2,0,0.4,pitching moment
+W004,held-back,removed,-3.2,0,2.2,pitching moment
+W005,held-back,removed,-3.2,0,4.0,pitching moment
+W006,held-back,removed,-3.2,0,6.8,pitching moment
+W007,held-back,removed,-3.2,0,8.6,pitching moment
+W008,held-back,removed,-3.2,0,10.5,pitching moment
+W009,held-back,removed,-3.2,0,12.4,pitching moment
+W010,held-back,removed,-3.2,0,14.3,pitching moment
+W011,held-back,removed,-3.2,0,18.3,pitching moment
+W012,practice,removed,0,0,-3.0,lift
+W013,practice,removed,0,0,-2.1,lift
+W014,practice,removed,0,0,-1.2,lift
+W015,practice,removed,0,0,-0.3,lift
+W016,practice,removed,0,0,0.6,lift
+W017,practice,removed,0,0,1.5,lift
+W018,practice,removed,0,0,2.5,lift
+W019,practice,removed,0,0,3.4,lift
+W020,practice,removed,0,0,4.3,lift
+W021,practice,removed,0,0,5.2,lift
+W022,practice,removed,0,0,6.1,lift
+W023,practice,removed,0,0,7.1,lift
+W024,practice,removed,0,0,8.0,lift
+W025,practice,removed,0,0,8.9,lift
+W026,practice,removed,0,0,9.8,lift
+W027,practice,removed,0,0,10.8,lift
+W028,practice,removed,0,0,11.7,lift
+W029,practice,removed,0,0,12.5,lift
+W030,practice,removed,0,0,13.6,lift
+W031,practice,removed,0,0,14.6,lift
+W032,practice,removed,0,0,15.5,lift
+W033,practice,removed,0,0,16.5,lift
+W034,practice,removed,0,0,-3.0,drag
+W035,practice,removed,0,0,-2.1,drag
+W036,practice,removed,0,0,-1.2,drag
+W037,practice,removed,0,0,-0.3,drag
+W038,practice,removed,0,0,0.6,drag
+W039,practice,removed,0,0,1.5,drag
+W040,practice,removed,0,0,2.4,drag
+W041,practice,removed,0,0,3.3,drag
+W042,practice,removed,0,0,4.2,drag
+W043,practice,removed,0,0,5.2,drag
+W044,practice,removed,0,0,6.1,drag
+W045,practice,removed,0,0,7.1,drag
+W046,practice,removed,0,0,8.1,drag
+W047,practice,removed,0,0,8.9,drag
+W048,practice,removed,0,0,9.7,drag
+W049,practice,removed,0,0,10.8,drag
+W050,practice,removed,0,0,11.7,drag
+W051,practice,removed,0,0,12.6,drag
+W052,practice,removed,0,0,13.5,drag
+W053,practice,removed,0,0,14.5,drag
+W054,practice,removed,0,0,15.4,drag
+W055,practice,removed,0,0,16.4,drag
+W056,practice,removed,0,0,-3.0,pitching moment
+W057,practice,removed,0,0,-1.2,pitching moment
+W058,practice,removed,0,0,-0.3,pitching moment
+W059,practice,removed,0,0,0.6,pitching moment
+W060,practice,removed,0,0,1.5,pitching moment
+W061,practice,removed,0,0,2.5,pitching moment
+W062,practice,removed,0,0,3.4,pitching moment
+W063,practice,removed,0,0,4.3,pitching moment
+W064,practice,removed,0,0,5.2,pitching moment
+W065,practice,removed,0,0,6.1,pitching moment
+W066,practice,removed,0,0,7.1,pitching moment
+W067,practice,removed,0,0,8.0,pitching moment
+W068,practice,removed,0,0,8.9,pitching moment
+W069,practice,removed,0,0,9.8,pitching moment
+W070,practice,removed,0,0,10.8,pitching moment
+W071,practice,removed,0,0,11.7,pitching moment
+W072,practice,removed,0,0,12.6,pitching moment
+W073,practice,removed,0,0,13.6,pitching moment
+W074,practice,removed,0,0,15.5,pitching moment
+W075,practice,removed,0,0,16.5,pitching moment
+W076,practice,removed,1.8,0,-3.3,pitching moment
+W077,practice,removed,1.8,0,-1.5,pitching moment
+W078,practice,removed,1.8,0,0.4,pitching moment
+W079,practice,removed,1.8,0,2.2,pitching moment
+W080,practice,removed,1.8,0,4.0,pitching moment
+W081,practice,removed,1.8,0,6.7,pitching moment
+W082,practice,removed,1.8,0,8.6,pitching moment
+W083,practice,removed,1.8,0,10.5,pitching moment
+W084,practice,removed,1.8,0,12.4,pitching moment
+W085,practice,removed,1.8,0,14.3,pitching moment
+W086,practice,removed,1.8,0,18.4,pitching moment
+W087,held-back,removed,5.8,0,-3.0,lift
+W088,held-back,removed,5.8,0,-2.1,lift
+W089,held-back,removed,5.8,0,-1.2,lift
+W090,held-back,removed,5.8,0,-0.3,lift
+W091,held-back,removed,5.8,0,0.6,lift
+W092,held-back,removed,5.8,0,1.5,lift
+W093,held-back,removed,5.8,0,2.4,lift
+W094,held-back,removed,5.8,0,3.3,lift
+W095,held-back,removed,5.8,0,4.2,lift
+W096,held-back,removed,5.8,0,5.2,lift
+W097,held-back,removed,5.8,0,6.1,lift
+W098,held-back,removed,5.8,0,7.0,lift
+W099,held-back,removed,5.8,0,7.9,lift
+W100,held-back,removed,5.8,0,8.9,lift
+W101,held-back,removed,5.8,0,9.8,lift
+W102,held-back,removed,5.8,0,10.8,lift
+W103,held-back,removed,5.8,0,11.7,lift
+W104,held-back,removed,5.8,0,12.6,lift
+W105,held-back,removed,5.8,0,13.6,lift
+W106,held-back,removed,5.8,0,14.5,lift
+W107,held-back,removed,5.8,0,15.5,lift
+W108,held-back,removed,5.8,0,16.5,lift
+W109,held-back,removed,5.8,0,-3.0,pitching moment
+W110,held-back,removed,5.8,0,-2.1,pitching moment
+W111,held-back,removed,5.8,0,-1.1,pitching moment
+W112,held-back,removed,5.8,0,-0.3,pitching moment
+W113,held-back,removed,5.8,0,0.6,pitching moment
+W114,held-back,removed,5.8,0,1.5,pitching moment
+W115,held-back,removed,5.8,0,2.4,pitching moment
+W116,held-back,removed,5.8,0,3.3,pitching moment
+W117,held-back,removed,5.8,0,4.2,pitching moment
+W118,held-back,removed,5.8,0,5.2,pitching moment
+W119,held-back,removed,5.8,0,6.1,pitching moment
+W120,held-back,removed,5.8,0,7.0,pitching moment
+W121,held-back,removed,5.8,0,8.0,pitching moment
+W122,held-back,removed,5.8,0,8.9,pitching moment
+W123,held-back,removed,5.8,0,9.8,pitching moment
+W124,held-back,removed,5.8,0,10.8,pitching moment
+W125,held-back,removed,5.8,0,11.7,pitching moment
+W126,held-back,removed,5.8,0,12.6,pitching moment
+W127,held-back,removed,5.8,0,13.6,pitching moment
+W128,held-back,removed,5.8,0,14.5,pitching moment
+W129,held-back,removed,5.8,0,15.5,pitching moment
+W130,held-back,removed,5.8,0,16.5,pitching moment
+W131,practice,windmilling,5.4,0,-3.3,lift
+W132,practice,windmilling,5.4,0,-2.4,lift
+W133,practice,windmilling,5.4,0,-1.5,lift
+W134,practice,windmilling,5.4,0,-0.6,lift
+W135,practice,windmilling,5.4,0,0.3,lift
+W136,practice,windmilling,5.4,0,1.2,lift
+W137,practice,windmilling,5.4,0,2.2,lift
+W138,practice,windmilling,5.4,0,3.1,lift
+W139,practice,windmilling,5.4,0,4.9,lift
+W140,practice,windmilling,5.4,0,8.6,lift
+W141,practice,windmilling,5.4,0,10.5,lift
+W142,practice,windmilling,5.4,0,12.3,lift
+W143,practice,windmilling,5.4,0,14.2,lift
+W144,practice,windmilling,5.4,0,15.2,lift
+W145,practice,windmilling,5.4,0,16.2,lift
+W146,practice,windmilling,5.4,0,17.2,lift
+W147,practice,windmilling,5.4,0,18.3,lift
+W148,practice,windmilling,5.4,0,19.3,lift
+W149,practice,windmilling,5.4,0,1.2,drag
+W150,practice,windmilling,5.4,0,2.2,drag
+W151,practice,windmilling,5.4,0,3.1,drag
+W152,practice,windmilling,5.4,0,4.9,drag
+W153,practice,windmilling,5.4,0,6.7,drag
+W154,practice,windmilling,5.4,0,8.6,drag
+W155,practice,windmilling,5.4,0,10.5,drag
+W156,practice,windmilling,5.4,0,12.3,drag
+W157,practice,windmilling,5.4,0,14.2,drag
+W158,practice,windmilling,5.4,0,15.2,drag
+W159,practice,windmilling,5.4,0,16.2,drag
+W160,practice,windmilling,5.4,0,17.2,drag
+W161,practice,windmilling,5.4,0,18.3,drag
+W162,practice,windmilling,5.4,0,-3.4,pitching moment
+W163,practice,windmilling,5.4,0,-2.4,pitching moment
+W164,practice,windmilling,5.4,0,-1.5,pitching moment
+W165,practice,windmilling,5.4,0,0.3,pitching moment
+W166,practice,windmilling,5.4,0,2.2,pitching moment
+W167,practice,windmilling,5.4,0,4.9,pitching moment
+W168,practice,windmilling,5.4,0,6.7,pitching moment
+W169,practice,windmilling,5.4,0,8.6,pitching moment
+W170,practice,windmilling,5.4,0,10.5,pitching moment
+W171,practice,windmilling,5.4,0,12.3,pitching moment
+W172,practice,windmilling,5.4,0,15.1,pitching moment
+W173,practice,windmilling,5.4,0,16.2,pitching moment
+W174,practice,windmilling,5.4,0,17.0,pitching moment
+W175,practice,windmilling,5.4,0,18.3,pitching moment
+W176,practice,windmilling,5.4,0,19.3,pitching moment
+W177,practice,windmilling,5.4,0,21.4,pitching moment
+W178,practice,windmilling,5.4,0,22.4,pitching moment
+W179,practice,windmilling,5.4,15,-3.4,lift
+W180,practice,windmilling,5.4,15,-2.5,lift
+W181,practice,windmilling,5.4,15,-1.5,lift
+W182,practice,windmilling,5.4,15,0.3,lift
+W183,practice,windmilling,5.4,15,1.2,lift
+W184,practice,windmilling,5.4,15,2.2,lift
+W185,practice,windmilling,5.4,15,3.0,lift
+W186,practice,windmilling,5.4,15,6.7,lift
+W187,practice,windmilling,5.4,15,8.6,lift
+W188,practice,windmilling,5.4,15,10.5,lift
+W189,practice,windmilling,5.4,15,12.3,lift
+W190,practice,windmilling,5.4,15,14.2,lift
+W191,practice,windmilling,5.4,15,15.2,lift
+W192,practice,windmilling,5.4,15,16.2,lift
+W193,practice,windmilling,5.4,15,17.2,lift
+W194,practice,windmilling,5.4,15,19.4,lift
+W195,practice,windmilling,5.4,15,2.2,drag
+W196,practice,windmilling,5.4,15,3.0,drag
+W197,practice,windmilling,5.4,15,4.9,drag
+W198,practice,windmilling,5.4,15,6.7,drag
+W199,practice,windmilling,5.4,15,8.6,drag
+W200,practice,windmilling,5.4,15,10.5,drag
+W201,practice,windmilling,5.4,15,14.2,drag
+W202,practice,windmilling,5.4,15,15.2,drag
+W203,practice,windmilling,5.4,15,17.2,drag
+W204,practice,windmilling,5.4,15,18.3,drag
+W205,held-back,windmilling,5.4,30,-3.4,lift
+W206,held-back,windmilling,5.4,30,-2.5,lift
+W207,held-back,windmilling,5.4,30,-1.6,lift
+W208,held-back,windmilling,5.4,30,-0.7,lift
+W209,held-back,windmilling,5.4,30,0.3,lift
+W210,held-back,windmilling,5.4,30,1.2,lift
+W211,held-back,windmilling,5.4,30,2.1,lift
+W212,held-back,windmilling,5.4,30,3.0,lift
+W213,held-back,windmilling,5.4,30,6.7,lift
+W214,held-back,windmilling,5.4,30,8.5,lift
+W215,held-back,windmilling,5.4,30,10.4,lift
+W216,held-back,windmilling,5.4,30,12.3,lift
+W217,held-back,windmilling,5.4,30,14.2,lift
+W218,held-back,windmilling,5.4,30,15.1,lift
+W219,held-back,windmilling,5.4,30,16.1,lift
+W220,held-back,windmilling,5.4,30,17.1,lift
+W221,held-back,windmilling,5.4,30,18.3,lift
+W222,held-back,windmilling,5.4,30,19.3,lift
+W223,held-back,windmilling,5.4,30,-3.4,drag
+W224,held-back,windmilling,5.4,30,-2.5,drag
+W225,held-back,windmilling,5.4,30,-1.6,drag
+W226,held-back,windmilling,5.4,30,-0.7,drag
+W227,held-back,windmilling,5.4,30,0.3,drag
+W228,held-back,windmilling,5.4,30,1.2,drag
+W229,held-back,windmilling,5.4,30,2.1,drag
+W230,held-back,windmilling,5.4,30,3.0,drag
+W231,held-back,windmilling,5.4,30,4.8,drag
+W232,held-back,windmilling,5.4,30,6.7,drag
+W233,held-back,windmilling,5.4,30,8.5,drag
+W234,held-back,windmilling,5.4,30,10.4,drag
+W235,held-back,windmilling,5.4,30,12.3,drag
+W236,held-back,windmilling,5.4,30,14.2,drag
+W237,held-back,windmilling,5.4,30,15.1,drag
+W238,held-back,windmilling,5.4,30,16.1,drag
+W239,held-back,windmilling,5.4,30,17.1,drag
+W240,held-back,windmilling,5.4,30,18.2,drag
+W241,held-back,windmilling,5.4,40,-3.4,lift
+W242,held-back,windmilling,5.4,40,-2.5,lift
+W243,held-back,windmilling,5.4,40,-0.7,lift
+W244,held-back,windmilling,5.4,40,0.2,lift
+W245,held-back,windmilling,5.4,40,1.1,lift
+W246,held-back,windmilling,5.4,40,2.1,lift
+W247,held-back,windmilling,5.4,40,3.0,lift
+W248,held-back,windmilling,5.4,40,6.6,lift
+W249,held-back,windmilling,5.4,40,8.5,lift
+W250,held-back,windmilling,5.4,40,10.4,lift
+W251,held-back,windmilling,5.4,40,12.2,lift
+W252,held-back,windmilling,5.4,40,14.2,lift
+W253,held-back,windmilling,5.4,40,15.1,lift
+W254,held-back,windmilling,5.4,40,16.1,lift
+W255,held-back,windmilling,5.4,40,19.3,lift
+W256,held-back,windmilling,5.4,40,-2.5,drag
+W257,held-back,windmilling,5.4,40,-1.6,drag
+W258,held-back,windmilling,5.4,40,-0.7,drag
+W259,held-back,windmilling,5.4,40,0.2,drag
+W260,held-back,windmilling,5.4,40,1.1,drag
+W261,held-back,windmilling,5.4,40,2.1,drag
+W262,held-back,windmilling,5.4,40,3.0,drag
+W263,held-back,windmilling,5.4,40,4.8,drag
+W264,held-back,windmilling,5.4,40,6.6,drag
+W265,held-back,windmilling,5.4,40,8.5,drag
+W266,held-back,windmilling,5.4,40,10.4,drag
+W267,held-back,windmilling,5.4,40,12.3,drag
+W268,held-back,windmilling,5.4,40,14.2,drag
+W269,held-back,windmilling,5.4,40,15.1,drag

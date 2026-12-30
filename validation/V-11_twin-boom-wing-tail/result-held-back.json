@@ -1,0 +1,257 @@
+{
+ "prediction.csv": {
+  "lift slope, tail 5.8, removed": {
+   "measured": 0.09166,
+   "predicted": 0.09081,
+   "error_pct": -0.92013,
+   "limit": 7,
+   "passed": true
+  },
+  "lift at zero angle, tail 5.8, removed": {
+   "measured": 0.13645,
+   "predicted": 0.11744
+  },
+  "neutral point behind moment centre, tail 5.8, removed, % chord": {
+   "measured": 0.41461,
+   "predicted": 5.96841,
+   "error_points": 5.5538,
+   "limit": 5,
+   "passed": false
+  },
+  "tail effect on moment per degree": {
+   "measured": -0.00895,
+   "predicted": -0.00887,
+   "error_pct": -0.90643,
+   "limit": 15,
+   "passed": true
+  },
+  "extra lift from 30 degrees of flap": {
+   "measured": 0.10071,
+   "predicted": 0.11807,
+   "error_pct": 17.23383,
+   "limit": 20,
+   "passed": true
+  },
+  "drag with 30 degrees of flap, no mark set": {
+   "measured": 0.02873,
+   "predicted": 0.03434
+  },
+  "extra lift from 40 degrees of flap": {
+   "measured": 0.12696,
+   "predicted": 0.13031,
+   "error_pct": 2.63527,
+   "limit": 20,
+   "passed": true
+  },
+  "drag with 40 degrees of flap, no mark set": {
+   "measured": 0.03386,
+   "predicted": 0.03668
+  },
+  "all lift points before the stall": {
+   "points": 37,
+   "average_error": -0.01681,
+   "typical_error": 0.01946,
+   "inside_band_pct": 78.37838
+  },
+  "all drag points before the stall": {
+   "points": 22,
+   "average_error": 0.00409,
+   "typical_error": 0.0044,
+   "inside_band_pct": 100.0
+  },
+  "all pitching moment points before the stall": {
+   "points": 27,
+   "average_error": -0.04969,
+   "typical_error": 0.05324,
+   "inside_band_pct": 0.0
+  },
+  "all lift points after the first predicted stall": {
+   "points": 18,
+   "average_error": -0.11151,
+   "typical_error": 0.13802,
+   "inside_band_pct": 55.55556
+  },
+  "all drag points after the first predicted stall": {
+   "points": 10,
+   "average_error": 0.03413,
+   "typical_error": 0.03906,
+   "inside_band_pct": 90.0
+  },
+  "all pitching moment points after the first predicted stall": {
+   "points": 6,
+   "average_error": -0.08083,
+   "typical_error": 0.08361,
+   "inside_band_pct": 16.66667
+  }
+ },
+ "prediction-no-allowance.csv": {
+  "lift slope, tail 5.8, removed": {
+   "measured": 0.09166,
+   "predicted": 0.09546,
+   "error_pct": 4.14871,
+   "limit": 7,
+   "passed": true
+  },
+  "lift at zero angle, tail 5.8, removed": {
+   "measured": 0.13645,
+   "predicted": 0.12374
+  },
+  "neutral point behind moment centre, tail 5.8, removed, % chord": {
+   "measured": 0.41461,
+   "predicted": 5.70681,
+   "error_points": 5.2922,
+   "limit": 5,
+   "passed": false
+  },
+  "tail effect on moment per degree": {
+   "measured": -0.00895,
+   "predicted": -0.00932,
+   "error_pct": 4.04448,
+   "limit": 15,
+   "passed": true
+  },
+  "extra lift from 30 degrees of flap": {
+   "measured": 0.10071,
+   "predicted": 0.12285,
+   "error_pct": 21.98181,
+   "limit": 20,
+   "passed": false
+  },
+  "drag with 30 degrees of flap, no mark set": {
+   "measured": 0.02873,
+   "predicted": 0.03275
+  },
+  "extra lift from 40 degrees of flap": {
+   "measured": 0.12696,
+   "predicted": 0.13551,
+   "error_pct": 6.73235,
+   "limit": 20,
+   "passed": true
+  },
+  "drag with 40 degrees of flap, no mark set": {
+   "measured": 0.03386,
+   "predicted": 0.03508
+  },
+  "all lift points before the stall": {
+   "points": 38,
+   "average_error": 0.00703,
+   "typical_error": 0.02248,
+   "inside_band_pct": 84.21053
+  },
+  "all drag points before the stall": {
+   "points": 22,
+   "average_error": 0.00279,
+   "typical_error": 0.00332,
+   "inside_band_pct": 100.0
+  },
+  "all pitching moment points before the stall": {
+   "points": 28,
+   "average_error": -0.05171,
+   "typical_error": 0.05544,
+   "inside_band_pct": 3.57143
+  },
+  "all lift points after the first predicted stall": {
+   "points": 17,
+   "average_error": -0.05588,
+   "typical_error": 0.0917,
+   "inside_band_pct": 70.58824
+  },
+  "all drag points after the first predicted stall": {
+   "points": 10,
+   "average_error": 0.02692,
+   "typical_error": 0.03434,
+   "inside_band_pct": 90.0
+  },
+  "all pitching moment points after the first predicted stall": {
+   "points": 5,
+   "average_error": -0.10294,
+   "typical_error": 0.11461,
+   "inside_band_pct": 0.0
+  }
+ },
+ "prediction-other-centre.csv": {
+  "lift slope, tail 5.8, removed": {
+   "measured": 0.09166,
+   "predicted": 0.09081,
+   "error_pct": -0.92013,
+   "limit": 7,
+   "passed": true
+  },
+  "lift at zero angle, tail 5.8, removed": {
+   "measured": 0.13645,
+   "predicted": 0.11744
+  },
+  "neutral point behind moment centre, tail 5.8, removed, % chord": {
+   "measured": 0.41461,
+   "predicted": 9.64943,
+   "error_points": 9.23482,
+   "limit": 5,
+   "passed": false
+  },
+  "tail effect on moment per degree": {
+   "measured": -0.00895,
+   "predicted": -0.00907,
+   "error_pct": 1.32251,
+   "limit": 15,
+   "passed": true
+  },
+  "extra lift from 30 degrees of flap": {
+   "measured": 0.10071,
+   "predicted": 0.11807,
+   "error_pct": 17.23383,
+   "limit": 20,
+   "passed": true
+  },
+  "drag with 30 degrees of flap, no mark set": {
+   "measured": 0.02873,
+   "predicted": 0.03434
+  },
+  "extra lift from 40 degrees of flap": {
+   "measured": 0.12696,
+   "predicted": 0.13031,
+   "error_pct": 2.63527,
+   "limit": 20,
+   "passed": true
+  },
+  "drag with 40 degrees of flap, no mark set": {
+   "measured": 0.03386,
+   "predicted": 0.03668
+  },
+  "all lift points before the stall": {
+   "points": 37,
+   "average_error": -0.01681,
+   "typical_error": 0.01946,
+   "inside_band_pct": 78.37838
+  },
+  "all drag points before the stall": {
+   "points": 22,
+   "average_error": 0.00409,
+   "typical_error": 0.0044,
+   "inside_band_pct": 100.0
+  },
+  "all pitching moment points before the stall": {
+   "points": 27,
+   "average_error": -0.06869,
+   "typical_error": 0.07697,
+   "inside_band_pct": 3.7037
+  },
+  "all lift points after the first predicted stall": {
+   "points": 18,
+   "average_error": -0.11151,
+   "typical_error": 0.13802,
+   "inside_band_pct": 55.55556
+  },
+  "all drag points after the first predicted stall": {
+   "points": 10,
+   "average_error": 0.03413,
+   "typical_error": 0.03906,
+   "inside_band_pct": 90.0
+  },
+  "all pitching moment points after the first predicted stall": {
+   "points": 6,
+   "average_error": -0.12232,
+   "typical_error": 0.12444,
+   "inside_band_pct": 16.66667
+  }
+ }
+}

@@ -1,0 +1,22 @@
+series,item,value,unit,value_si,unit_si,source,note
+all,loading,"one load at the free end of a cantilever, raised until failure",-,,,TN 2662 PDF 4-6 and 53,The web between end bays carries constant shear
+all,web hold on flanges,riveted,-,,,TN 2662 PDF 53-55,Web fills the frame between flanges and uprights
+I-40,overall beam length,120,in,3.048,m,TN 2662 PDF 53,
+I-40,test section length,100,in,2.540,m,TN 2662 PDF 53,
+I-40,overall depth (1D and 2D),41.1,in,1.044,m,TN 2662 PDF 53,
+I-40,overall depth (3D and 4D),43.1,in,1.095,m,TN 2662 PDF 53,
+I-40,flange reinforcement,"4 in steel channel, 5.4 lb/ft, over the 52 5/8 in next to the support",-,,,TN 2662 PDF 53,
+I-40,end bays,three web thicknesses,-,,,TN 2662 PDF 53,
+"I-25, II-25, III-25",overall beam length,81.75,in,2.076,m,TN 2662 PDF 54,
+"I-25, II-25, III-25",test section length,60,in,1.524,m,TN 2662 PDF 54,
+I-25,overall depth,26.1,in,0.663,m,TN 2662 PDF 54,
+"II-25, III-25",overall depth,25.5,in,0.648,m,TN 2662 PDF 54,
+"I-25, II-25-6S, II-25-9S, III-25-4D, III-25-6D, III-25-7D",web position,between the two flange angles,-,,,TN 2662 PDF 54,
+other II-25 and III-25,web position,on one side of the flange angles,-,,,TN 2662 PDF 54,Read from the small section sketches: check before detailed modelling
+IV-72,overall beam length,152,in,3.861,m,TN 2662 PDF 55,
+IV-72,test section length,108,in,2.743,m,TN 2662 PDF 55,
+IV-72,overall depth,77.5,in,1.969,m,TN 2662 PDF 55,
+IV-72,flanges,"built-up steel, drawn in figure 9(a)",-,,,TN 2662 PDF 55,Shape not typed
+IV-72,end bays,two web thicknesses,-,,,TN 2662 PDF 55,
+IV-72,extra strip,lengthwise strip at half depth,-,,,TN 2662 PDF 55,
+all,measured metal strength,not tabulated,-,,,TN 2662,"Use published typical strengths and stiffness, give the source, and label them estimates"

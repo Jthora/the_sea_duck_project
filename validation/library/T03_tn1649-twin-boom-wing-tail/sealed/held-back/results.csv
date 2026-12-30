@@ -1,0 +1,121 @@
+point,coefficient,value
+W001,pitching moment,0.0441
+W002,pitching moment,0.0468
+W003,pitching moment,0.0503
+W004,pitching moment,0.0467
+W005,pitching moment,0.0404
+W006,pitching moment,0.0366
+W007,pitching moment,0.0350
+W008,pitching moment,0.0311
+W009,pitching moment,0.0318
+W010,pitching moment,0.0299
+W011,pitching moment,0.0221
+W087,lift,-0.1554
+W088,lift,-0.0565
+W089,lift,0.0195
+W090,lift,0.1052
+W091,lift,0.1915
+W092,lift,0.2772
+W093,lift,0.3696
+W094,lift,0.4607
+W095,lift,0.5477
+W096,lift,0.6136
+W097,lift,0.6952
+W098,lift,0.7677
+W099,lift,0.8342
+W100,lift,0.9177
+W101,lift,0.9812
+W102,lift,1.0368
+W103,lift,1.1064
+W104,lift,1.1620
+W105,lift,1.2044
+W106,lift,1.2528
+W107,lift,1.2818
+W108,lift,1.2679
+W109,pitching moment,-0.0328
+W110,pitching moment,-0.0327
+W111,pitching moment,-0.0383
+W112,pitching moment,-0.0306
+W113,pitching moment,-0.0396
+W114,pitching moment,-0.0359
+W115,pitching moment,-0.0392
+W116,pitching moment,-0.0418
+W117,pitching moment,-0.0417
+W118,pitching moment,-0.0394
+W119,pitching moment,-0.0383
+W120,pitching moment,-0.0376
+W121,pitching moment,-0.0333
+W122,pitching moment,-0.0355
+W123,pitching moment,-0.0362
+W124,pitching moment,-0.0365
+W125,pitching moment,-0.0368
+W126,pitching moment,-0.0327
+W127,pitching moment,-0.0387
+W128,pitching moment,-0.0343
+W129,pitching moment,-0.0422
+W130,pitching moment,-0.0409
+W205,lift,-0.1057
+W206,lift,-0.0064
+W207,lift,0.0717
+W208,lift,0.1650
+W209,lift,0.2446
+W210,lift,0.3333
+W211,lift,0.4216
+W212,lift,0.5143
+W213,lift,0.8335
+W214,lift,0.9695
+W215,lift,1.1015
+W216,lift,1.2193
+W217,lift,1.3046
+W218,lift,1.3401
+W219,lift,1.3477
+W220,lift,1.3492
+W221,lift,1.2513
+W222,lift,1.1523
+W223,drag,0.0248
+W224,drag,0.0228
+W225,drag,0.0231
+W226,drag,0.0233
+W227,drag,0.0241
+W228,drag,0.0258
+W229,drag,0.0276
+W230,drag,0.0304
+W231,drag,0.0370
+W232,drag,0.0484
+W233,drag,0.0618
+W234,drag,0.0739
+W235,drag,0.0916
+W236,drag,0.1094
+W237,drag,0.1252
+W238,drag,0.1393
+W239,drag,0.1687
+W240,drag,0.2206
+W241,lift,-0.0795
+W242,lift,0.0087
+W243,lift,0.1912
+W244,lift,0.2683
+W245,lift,0.3565
+W246,lift,0.4463
+W247,lift,0.5340
+W248,lift,0.8487
+W249,lift,0.9939
+W250,lift,1.1269
+W251,lift,1.2462
+W252,lift,1.3249
+W253,lift,1.3553
+W254,lift,1.3655
+W255,lift,1.1751
+W256,drag,0.0268
+W257,drag,0.0275
+W258,drag,0.0278
+W259,drag,0.0287
+W260,drag,0.0309
+W261,drag,0.0332
+W262,drag,0.0351
+W263,drag,0.0422
+W264,drag,0.0525
+W265,drag,0.0650
+W266,drag,0.0792
+W267,drag,0.0950
+W268,drag,0.1153
+W269,drag,0.1303

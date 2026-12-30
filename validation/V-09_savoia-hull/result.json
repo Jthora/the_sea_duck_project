@@ -1,0 +1,667 @@
+{
+ "pass_marks": {
+  "drag_pct": 10,
+  "moment_lbft": 10,
+  "free_trim_deg": 1.5
+ },
+ "1_tank_plus_corrections": {
+  "held-back": {
+   "all": {
+    "runs": 88,
+    "mean_error": 0.52,
+    "typical_error": 2.95,
+    "typical_pct_of_average": 29.4,
+    "mean_pct": 5.2,
+    "within_15pct": 38
+   },
+   "moment": {
+    "runs": 87,
+    "mean_error": -8.67,
+    "typical_error": 25.18
+   },
+   "below the hump, Cv under 2": {
+    "runs": 29,
+    "mean_error": -1.62,
+    "typical_error": 2.35,
+    "typical_pct_of_average": 22.3,
+    "mean_pct": -15.4,
+    "within_15pct": 15
+   },
+   "hump, Cv 2 to 3.5": {
+    "runs": 26,
+    "mean_error": 0.1,
+    "typical_error": 2.49,
+    "typical_pct_of_average": 18.7,
+    "mean_pct": 0.7,
+    "within_15pct": 15
+   },
+   "skimming, Cv 3.5 to 5.5": {
+    "runs": 8,
+    "mean_error": -0.27,
+    "typical_error": 1.02,
+    "typical_pct_of_average": 10.2,
+    "mean_pct": -2.6,
+    "within_15pct": 7
+   },
+   "near takeoff, Cv over 5.5": {
+    "runs": 25,
+    "mean_error": 3.7,
+    "typical_error": 4.17,
+    "typical_pct_of_average": 70.8,
+    "mean_pct": 62.8,
+    "within_15pct": 1
+   }
+  },
+  "practice": {
+   "all": {
+    "runs": 170,
+    "mean_error": 1.37,
+    "typical_error": 2.96,
+    "typical_pct_of_average": 34.8,
+    "mean_pct": 16.2,
+    "within_15pct": 95
+   },
+   "moment": {
+    "runs": 166,
+    "mean_error": -4.0,
+    "typical_error": 25.3
+   },
+   "below the hump, Cv under 2": {
+    "runs": 53,
+    "mean_error": -0.72,
+    "typical_error": 1.36,
+    "typical_pct_of_average": 15.6,
+    "mean_pct": -8.3,
+    "within_15pct": 39
+   },
+   "hump, Cv 2 to 3.5": {
+    "runs": 46,
+    "mean_error": 0.48,
+    "typical_error": 1.29,
+    "typical_pct_of_average": 10.0,
+    "mean_pct": 3.8,
+    "within_15pct": 41
+   },
+   "skimming, Cv 3.5 to 5.5": {
+    "runs": 18,
+    "mean_error": 1.06,
+    "typical_error": 2.09,
+    "typical_pct_of_average": 25.6,
+    "mean_pct": 12.9,
+    "within_15pct": 12
+   },
+   "near takeoff, Cv over 5.5": {
+    "runs": 53,
+    "mean_error": 4.35,
+    "typical_error": 4.82,
+    "typical_pct_of_average": 107.6,
+    "mean_pct": 97.0,
+    "within_15pct": 3
+   }
+  }
+ },
+ "2_plain_tank_scaling": {
+  "held-back": {
+   "all": {
+    "runs": 88,
+    "mean_error": 0.68,
+    "typical_error": 2.99,
+    "typical_pct_of_average": 29.9,
+    "mean_pct": 6.8,
+    "within_15pct": 28
+   },
+   "moment": null,
+   "below the hump, Cv under 2": {
+    "runs": 29,
+    "mean_error": -1.62,
+    "typical_error": 2.35,
+    "typical_pct_of_average": 22.3,
+    "mean_pct": -15.4,
+    "within_15pct": 15
+   },
+   "hump, Cv 2 to 3.5": {
+    "runs": 26,
+    "mean_error": 0.35,
+    "typical_error": 2.57,
+    "typical_pct_of_average": 19.2,
+    "mean_pct": 2.6,
+    "within_15pct": 9
+   },
+   "skimming, Cv 3.5 to 5.5": {
+    "runs": 8,
+    "mean_error": 0.53,
+    "typical_error": 1.45,
+    "typical_pct_of_average": 14.5,
+    "mean_pct": 5.3,
+    "within_15pct": 3
+   },
+   "near takeoff, Cv over 5.5": {
+    "runs": 25,
+    "mean_error": 3.76,
+    "typical_error": 4.2,
+    "typical_pct_of_average": 71.3,
+    "mean_pct": 63.8,
+    "within_15pct": 1
+   }
+  },
+  "practice": {
+   "all": {
+    "runs": 170,
+    "mean_error": 1.69,
+    "typical_error": 3.3,
+    "typical_pct_of_average": 38.9,
+    "mean_pct": 19.9,
+    "within_15pct": 87
+   },
+   "moment": null,
+   "below the hump, Cv under 2": {
+    "runs": 53,
+    "mean_error": -0.72,
+    "typical_error": 1.36,
+    "typical_pct_of_average": 15.6,
+    "mean_pct": -8.2,
+    "within_15pct": 39
+   },
+   "hump, Cv 2 to 3.5": {
+    "runs": 46,
+    "mean_error": 0.74,
+    "typical_error": 1.45,
+    "typical_pct_of_average": 11.2,
+    "mean_pct": 5.7,
+    "within_15pct": 37
+   },
+   "skimming, Cv 3.5 to 5.5": {
+    "runs": 18,
+    "mean_error": 1.76,
+    "typical_error": 2.37,
+    "typical_pct_of_average": 29.1,
+    "mean_pct": 21.6,
+    "within_15pct": 9
+   },
+   "near takeoff, Cv over 5.5": {
+    "runs": 53,
+    "mean_error": 4.9,
+    "typical_error": 5.41,
+    "typical_pct_of_average": 120.8,
+    "mean_pct": 109.3,
+    "within_15pct": 2
+   }
+  }
+ },
+ "3_planing_formulas_only": {
+  "held-back": {
+   "all": {
+    "runs": 27,
+    "mean_error": -1.0,
+    "typical_error": 1.77,
+    "typical_pct_of_average": 22.4,
+    "mean_pct": -12.6,
+    "within_15pct": 17
+   },
+   "moment": {
+    "runs": 27,
+    "mean_error": 13.95,
+    "typical_error": 27.03
+   },
+   "below the hump, Cv under 2": {
+    "runs": 2
+   },
+   "hump, Cv 2 to 3.5": {
+    "runs": 14,
+    "mean_error": -0.41,
+    "typical_error": 1.23,
+    "typical_pct_of_average": 14.9,
+    "mean_pct": -4.9,
+    "within_15pct": 12
+   },
+   "skimming, Cv 3.5 to 5.5": {
+    "runs": 6,
+    "mean_error": -0.95,
+    "typical_error": 1.19,
+    "typical_pct_of_average": 18.4,
+    "mean_pct": -14.6,
+    "within_15pct": 3
+   },
+   "near takeoff, Cv over 5.5": {
+    "runs": 5,
+    "mean_error": -3.1,
+    "typical_error": 3.3,
+    "typical_pct_of_average": 35.2,
+    "mean_pct": -33.1,
+    "within_15pct": 0
+   }
+  },
+  "practice": {
+   "all": {
+    "runs": 66,
+    "mean_error": -0.99,
+    "typical_error": 1.82,
+    "typical_pct_of_average": 22.5,
+    "mean_pct": -12.3,
+    "within_15pct": 34
+   },
+   "moment": {
+    "runs": 65,
+    "mean_error": 12.16,
+    "typical_error": 28.54
+   },
+   "below the hump, Cv under 2": {
+    "runs": 2
+   },
+   "hump, Cv 2 to 3.5": {
+    "runs": 21,
+    "mean_error": -0.2,
+    "typical_error": 1.18,
+    "typical_pct_of_average": 10.2,
+    "mean_pct": -1.7,
+    "within_15pct": 18
+   },
+   "skimming, Cv 3.5 to 5.5": {
+    "runs": 13,
+    "mean_error": -0.91,
+    "typical_error": 1.44,
+    "typical_pct_of_average": 18.4,
+    "mean_pct": -11.7,
+    "within_15pct": 8
+   },
+   "near takeoff, Cv over 5.5": {
+    "runs": 30,
+    "mean_error": -1.77,
+    "typical_error": 2.27,
+    "typical_pct_of_average": 38.4,
+    "mean_pct": -30.0,
+    "within_15pct": 8
+   }
+  }
+ },
+ "best_trim": [
+  {
+   "load_lb": 5.0,
+   "speed_fps": 34.8,
+   "cv": 5.6,
+   "tank_best_trim": -1.0,
+   "predicted_best_trim": 1.0,
+   "tank_lb": 1.43,
+   "predicted_lb": 3.27,
+   "error_pct": 129
+  },
+  {
+   "load_lb": 5.0,
+   "speed_fps": 40,
+   "cv": 6.5,
+   "tank_best_trim": -1.0,
+   "predicted_best_trim": 1.0,
+   "tank_lb": 1.56,
+   "predicted_lb": 4.06,
+   "error_pct": 160
+  },
+  {
+   "load_lb": 5.0,
+   "speed_fps": 50,
+   "cv": 8.1,
+   "tank_best_trim": -1.0,
+   "predicted_best_trim": 1.0,
+   "tank_lb": 2.17,
+   "predicted_lb": 5.47,
+   "error_pct": 152
+  },
+  {
+   "load_lb": 10.0,
+   "speed_fps": 34.8,
+   "cv": 5.6,
+   "tank_best_trim": 1.0,
+   "predicted_best_trim": 1.0,
+   "tank_lb": 2.01,
+   "predicted_lb": 4.47,
+   "error_pct": 122
+  },
+  {
+   "load_lb": 10.0,
+   "speed_fps": 40,
+   "cv": 6.5,
+   "tank_best_trim": 1.0,
+   "predicted_best_trim": 1.0,
+   "tank_lb": 2.63,
+   "predicted_lb": 5.3,
+   "error_pct": 102
+  },
+  {
+   "load_lb": 10.0,
+   "speed_fps": 50,
+   "cv": 8.1,
+   "tank_best_trim": -1.0,
+   "predicted_best_trim": 1.0,
+   "tank_lb": 2.76,
+   "predicted_lb": 7.35,
+   "error_pct": 166
+  },
+  {
+   "load_lb": 20.0,
+   "speed_fps": 29.5,
+   "cv": 4.8,
+   "tank_best_trim": 1.0,
+   "predicted_best_trim": 1.0,
+   "tank_lb": 3.23,
+   "predicted_lb": 4.83,
+   "error_pct": 50
+  },
+  {
+   "load_lb": 20.0,
+   "speed_fps": 34.8,
+   "cv": 5.6,
+   "tank_best_trim": -1.0,
+   "predicted_best_trim": 1.0,
+   "tank_lb": 3.23,
+   "predicted_lb": 6.18,
+   "error_pct": 91
+  },
+  {
+   "load_lb": 20.0,
+   "speed_fps": 40,
+   "cv": 6.5,
+   "tank_best_trim": -1.0,
+   "predicted_best_trim": 1.0,
+   "tank_lb": 3.41,
+   "predicted_lb": 7.26,
+   "error_pct": 113
+  },
+  {
+   "load_lb": 20.0,
+   "speed_fps": 44.5,
+   "cv": 7.2,
+   "tank_best_trim": -1.0,
+   "predicted_best_trim": 1.0,
+   "tank_lb": 3.62,
+   "predicted_lb": 8.36,
+   "error_pct": 131
+  },
+  {
+   "load_lb": 20.0,
+   "speed_fps": 50,
+   "cv": 8.1,
+   "tank_best_trim": -1.0,
+   "predicted_best_trim": 1.0,
+   "tank_lb": 4.16,
+   "predicted_lb": 10.32,
+   "error_pct": 148
+  },
+  {
+   "load_lb": 40.0,
+   "speed_fps": 13.5,
+   "cv": 2.2,
+   "tank_best_trim": 3.0,
+   "predicted_best_trim": 5.0,
+   "tank_lb": 5.59,
+   "predicted_lb": 6.73,
+   "error_pct": 20
+  },
+  {
+   "load_lb": 40.0,
+   "speed_fps": 16,
+   "cv": 2.6,
+   "tank_best_trim": 3.0,
+   "predicted_best_trim": 3.0,
+   "tank_lb": 6.46,
+   "predicted_lb": 7.1,
+   "error_pct": 10
+  },
+  {
+   "load_lb": 40.0,
+   "speed_fps": 17.4,
+   "cv": 2.8,
+   "tank_best_trim": 3.0,
+   "predicted_best_trim": 3.0,
+   "tank_lb": 6.17,
+   "predicted_lb": 6.56,
+   "error_pct": 6
+  },
+  {
+   "load_lb": 40.0,
+   "speed_fps": 20,
+   "cv": 3.2,
+   "tank_best_trim": 3.0,
+   "predicted_best_trim": 3.0,
+   "tank_lb": 5.83,
+   "predicted_lb": 5.56,
+   "error_pct": -5
+  },
+  {
+   "load_lb": 40.0,
+   "speed_fps": 25,
+   "cv": 4.0,
+   "tank_best_trim": 1.0,
+   "predicted_best_trim": 1.0,
+   "tank_lb": 5.01,
+   "predicted_lb": 4.78,
+   "error_pct": -5
+  },
+  {
+   "load_lb": 40.0,
+   "speed_fps": 29.5,
+   "cv": 4.8,
+   "tank_best_trim": 1.0,
+   "predicted_best_trim": 1.0,
+   "tank_lb": 5.25,
+   "predicted_lb": 5.08,
+   "error_pct": -3
+  },
+  {
+   "load_lb": 40.0,
+   "speed_fps": 34.8,
+   "cv": 5.6,
+   "tank_best_trim": -1.0,
+   "predicted_best_trim": 1.0,
+   "tank_lb": 5.38,
+   "predicted_lb": 7.41,
+   "error_pct": 38
+  },
+  {
+   "load_lb": 40.0,
+   "speed_fps": 40,
+   "cv": 6.5,
+   "tank_best_trim": -1.0,
+   "predicted_best_trim": 1.0,
+   "tank_lb": 5.24,
+   "predicted_lb": 10.08,
+   "error_pct": 92
+  },
+  {
+   "load_lb": 40.0,
+   "speed_fps": 44.5,
+   "cv": 7.2,
+   "tank_best_trim": -1.0,
+   "predicted_best_trim": -1.0,
+   "tank_lb": 6.04,
+   "predicted_lb": 10.44,
+   "error_pct": 73
+  },
+  {
+   "load_lb": 60.0,
+   "speed_fps": 13.5,
+   "cv": 2.2,
+   "tank_best_trim": 3.0,
+   "predicted_best_trim": 3.0,
+   "tank_lb": 8.73,
+   "predicted_lb": 11.57,
+   "error_pct": 33
+  },
+  {
+   "load_lb": 60.0,
+   "speed_fps": 16,
+   "cv": 2.6,
+   "tank_best_trim": 3.0,
+   "predicted_best_trim": 5.0,
+   "tank_lb": 9.23,
+   "predicted_lb": 11.88,
+   "error_pct": 29
+  },
+  {
+   "load_lb": 60.0,
+   "speed_fps": 17.4,
+   "cv": 2.8,
+   "tank_best_trim": 3.0,
+   "predicted_best_trim": 5.0,
+   "tank_lb": 10.3,
+   "predicted_lb": 11.56,
+   "error_pct": 12
+  },
+  {
+   "load_lb": 60.0,
+   "speed_fps": 20,
+   "cv": 3.2,
+   "tank_best_trim": 3.0,
+   "predicted_best_trim": 3.0,
+   "tank_lb": 9.18,
+   "predicted_lb": 9.32,
+   "error_pct": 2
+  },
+  {
+   "load_lb": 60.0,
+   "speed_fps": 25,
+   "cv": 4.0,
+   "tank_best_trim": 1.0,
+   "predicted_best_trim": 3.0,
+   "tank_lb": 8.03,
+   "predicted_lb": 8.4,
+   "error_pct": 5
+  },
+  {
+   "load_lb": 60.0,
+   "speed_fps": 29.5,
+   "cv": 4.8,
+   "tank_best_trim": 1.0,
+   "predicted_best_trim": 1.0,
+   "tank_lb": 7.74,
+   "predicted_lb": 7.14,
+   "error_pct": -8
+  },
+  {
+   "load_lb": 60.0,
+   "speed_fps": 34.8,
+   "cv": 5.6,
+   "tank_best_trim": 1.0,
+   "predicted_best_trim": 1.0,
+   "tank_lb": 7.65,
+   "predicted_lb": 7.6,
+   "error_pct": -1
+  },
+  {
+   "load_lb": 60.0,
+   "speed_fps": 40,
+   "cv": 6.5,
+   "tank_best_trim": 1.0,
+   "predicted_best_trim": 1.0,
+   "tank_lb": 7.84,
+   "predicted_lb": 11.04,
+   "error_pct": 41
+  },
+  {
+   "load_lb": 80.0,
+   "speed_fps": 13.5,
+   "cv": 2.2,
+   "tank_best_trim": 5.0,
+   "predicted_best_trim": 7.0,
+   "tank_lb": 13.14,
+   "predicted_lb": 14.97,
+   "error_pct": 14
+  },
+  {
+   "load_lb": 80.0,
+   "speed_fps": 16,
+   "cv": 2.6,
+   "tank_best_trim": 3.0,
+   "predicted_best_trim": 9.0,
+   "tank_lb": 14.77,
+   "predicted_lb": 15.98,
+   "error_pct": 8
+  },
+  {
+   "load_lb": 80.0,
+   "speed_fps": 17.4,
+   "cv": 2.8,
+   "tank_best_trim": 5.0,
+   "predicted_best_trim": 9.0,
+   "tank_lb": 15.3,
+   "predicted_lb": 16.64,
+   "error_pct": 9
+  },
+  {
+   "load_lb": 80.0,
+   "speed_fps": 20,
+   "cv": 3.2,
+   "tank_best_trim": 5.0,
+   "predicted_best_trim": 5.0,
+   "tank_lb": 14.61,
+   "predicted_lb": 15.35,
+   "error_pct": 5
+  },
+  {
+   "load_lb": 100.0,
+   "speed_fps": 13.5,
+   "cv": 2.2,
+   "tank_best_trim": 5.0,
+   "predicted_best_trim": 9.0,
+   "tank_lb": 18.14,
+   "predicted_lb": 17.51,
+   "error_pct": -3
+  },
+  {
+   "load_lb": 100.0,
+   "speed_fps": 16,
+   "cv": 2.6,
+   "tank_best_trim": 7.0,
+   "predicted_best_trim": 9.0,
+   "tank_lb": 20.26,
+   "predicted_lb": 18.74,
+   "error_pct": -8
+  },
+  {
+   "load_lb": 100.0,
+   "speed_fps": 17.4,
+   "cv": 2.8,
+   "tank_best_trim": 7.0,
+   "predicted_best_trim": 9.0,
+   "tank_lb": 20.92,
+   "predicted_lb": 19.5,
+   "error_pct": -7
+  }
+ ],
+ "free_to_pitch": {
+  "resistance_lb, all": {
+   "readings": 23,
+   "mean_error": 0.68,
+   "typical_error": 2.52,
+   "typical_pct": 21.5
+  },
+  "resistance_lb, up to 26 ft/s": {
+   "readings": 19,
+   "mean_error": -0.28,
+   "typical_error": 1.17,
+   "typical_pct": 9.3
+  },
+  "resistance_lb, faster": {
+   "readings": 4,
+   "mean_error": 5.25,
+   "typical_error": 5.48,
+   "typical_pct": 73.7
+  },
+  "trim_deg, all": {
+   "readings": 26,
+   "mean_error": 0.56,
+   "typical_error": 2.25,
+   "typical_pct": 37.2
+  },
+  "trim_deg, up to 26 ft/s": {
+   "readings": 22,
+   "mean_error": 0.22,
+   "typical_error": 2.15,
+   "typical_pct": 32.9
+  },
+  "trim_deg, faster": {
+   "readings": 4,
+   "mean_error": 2.41,
+   "typical_error": 2.73,
+   "typical_pct": 80.5
+  }
+ }
+}

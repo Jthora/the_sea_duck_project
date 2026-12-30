@@ -1,0 +1,11 @@
+item,value,unit,value_si,unit_si,source,note
+model scale,1/7,-,,,TN 1649 PDF 7,Model size divided by full size
+air speed,54,mph,24.1,m/s,TN 1649 PDF 8,About
+Mach number,0.07,-,,,TN 1649 PDF 9,About
+Reynolds number,1980000,-,,,TN 1649 PDF 9,On the mean aerodynamic chord
+yaw,0,deg,,,TN 1649 PDF 50-51,
+elevators and rudders and ailerons,neutral,-,,,TN 1649 PDF 50-51,
+axes,stability axes,-,,,TN 1649 PDF 4,Drag is minus the longitudinal force; lift is square to the wind
+corrections already made,"tunnel blocking, jet boundary, support drag",-,,,TN 1649 PDF 9,Predict free air
+tail angle,measured from the thrust line,deg,,,TN 1649 PDF 6,The wing chord lies on the thrust line
+flow transition,not fixed or stated,-,,,TN 1649,Try natural and forced transition and report both

@@ -1,0 +1,52 @@
+{
+ "tail_z": {
+  "lift": 0.0164,
+  "drag": 0.011,
+  "pitching moment": 0.0131
+ },
+ "tail_x": {
+  "lift": 0.0194,
+  "drag": 0.0119,
+  "pitching moment": 0.0171
+ },
+ "fin_chord": {
+  "lift": 0.0233,
+  "drag": 0.0135,
+  "pitching moment": 0.0157
+ },
+ "nacelle_d": {
+  "lift": 0.0,
+  "drag": 0.0002,
+  "pitching moment": 0.0019
+ },
+ "boom_d": {
+  "lift": 0.0006,
+  "drag": 0.0003,
+  "pitching moment": 0.0011
+ },
+ "windmill_cd": {
+  "lift": 0.0,
+  "drag": 0.0065,
+  "pitching moment": 0.0
+ },
+ "wake_dip": {
+  "lift": 0.0222,
+  "drag": 0.0133,
+  "pitching moment": 0.0131
+ },
+ "transition": {
+  "lift": 0.0329,
+  "drag": 0.0147,
+  "pitching moment": 0.019
+ },
+ "section": {
+  "lift": 0.048,
+  "drag": 0.0133,
+  "pitching moment": 0.0166
+ },
+ "allowances": {
+  "lift": 0.0476,
+  "drag": 0.0127,
+  "pitching moment": 0.0154
+ }
+}

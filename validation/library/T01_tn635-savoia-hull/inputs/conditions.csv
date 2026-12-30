@@ -1,0 +1,22 @@
+item,value,unit,value_si,unit_si,source,note
+model scale,1/5.25,-,,,PDF 5,Model size divided by full size
+length over all,74.48,in,1.8918,m,PDF 5 and 13,
+length of front body to step,37.03,in,0.9406,m,PDF 5 and 13,
+greatest beam,14.24,in,0.3617,m,PDF 5 and 15,"Twice the largest chine half-breadth, 7.12 in"
+step depth at keel,0.60,in,0.0152,m,PDF 5,Matches the offsets
+step depth at chine,1.23,in,0.0312,m,PDF 5,Matches the offsets
+bottom hollow at step,0.22,in,0.0056,m,PDF 5,Chine is lower than keel by this much
+front keel angle to base line,3.35,deg,,,PDF 5,Printed as 3 deg 21 min; bow up
+rear keel angle to base line,1.25,deg,,,PDF 5,"Printed as 1 deg 15 min; rises towards the stern"
+moment centre forward of step,0.03,in,0.0008,m,PDF 5 and 15,
+moment centre above base line,1.81,in,0.0460,m,PDF 15,"1.56 in above the deck, and the deck is 0.25 in above the base line in the drawing. This gives NACA's 11.31 in when measured from the chine at the step, not from the keel"
+water weight,63.5,lb/cu ft,1017.2,kg/m3,PDF 7,Converted as a mass density
+water temperature and viscosity,not recorded,,,,,"Estimate needed. TN 2876 records 1.055e-5 sq ft/s (9.80e-7 m2/s) in the same laboratory in 1952"
+trim,angle between base line and horizontal,deg,,,PDF 6,Positive bow up
+trimming moment sign,positive raises the bow,,,,PDF 6,Taken about the moment centre
+load,force carried by the water,lb,,,PDF 7,"Fixed-trim runs: held constant at each load"
+free-to-trim: load at rest,81.5,lb,362.5,N,PDF 7,Model free to pitch about the moment centre
+free-to-trim: get-away speed,48.5,ft/s,14.783,m/s,PDF 7,Speed at which the load reaches zero
+free-to-trim: load at other speeds,81.5*(1-(V/48.5)^2),lb,,,Our approximation,"V in ft/s. A towed hydrofoil supplied the lift; the plotted load is within about 2.5 lb of this formula"
+turbulence stimulation,none mentioned,,,,,Smooth wet-sanded enamel on mahogany
+air drag of the model,not stated whether removed,,,,,Treat as an uncertainty

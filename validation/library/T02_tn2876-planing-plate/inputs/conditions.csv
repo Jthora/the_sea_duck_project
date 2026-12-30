@@ -1,0 +1,18 @@
+item,value,unit,value_si,unit_si,source,note
+shape,"plain V bottom, constant along its length, no chine flare",,,,PDF 5,Langley tank model 276
+dead rise,20,deg,,,PDF 5,Angle of each bottom face above horizontal
+beam,4.00,in,0.1016,m,PDF 5,
+length,36.0,in,0.9144,m,PDF 5,
+water weight,63.4,lb/cu ft,1015.6,kg/m3,PDF 9,
+water viscosity,1.055e-5,sq ft/s,9.801e-7,m2/s,PDF 9,Average during the tests
+gravity,32.2,ft/s2,9.815,m/s2,PDF 4,
+trim,angle between keel and horizontal,deg,,,PDF 5,Positive bow up
+load coefficient C_delta,load/(w*beam^3),-,,,PDF 4,w = weight of water per unit volume
+speed coefficient C_V,speed/sqrt(g*beam),-,,,PDF 5,
+air drag,shielded and corrected,,,,PDF 6,
+stated accuracy: load,0.15,lb,0.67,N,PDF 6,Plus or minus
+stated accuracy: trim,0.10,deg,,,PDF 6,Plus or minus
+stated accuracy: speed,0.20,ft/s,0.061,m/s,PDF 6,Plus or minus
+stated accuracy: resistance,0.15,lb,0.67,N,PDF 6,Plus or minus
+stated accuracy: moment,0.50,lb ft,0.68,N m,PDF 6,Plus or minus
+stated accuracy: wetted length,0.25,in,0.0064,m,PDF 6,Plus or minus

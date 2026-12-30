@@ -1,0 +1,50 @@
+{
+ "aircraft": "AP-010 PROVEN, 8,618 kg, drag area 2.6 m2, hull factor 1.15 as in AP-010",
+ "savoia_smoother_error_pct_rms": 10.6,
+ "cases": {
+  "S-40 tank, 2.50 m width (used in AP-010)": {
+   "lifts_off": true,
+   "liftoff_kt": 73.8,
+   "hump_spare": 54.6,
+   "least_spare": 35.0,
+   "least_at_kt": 66.8,
+   "run_m": 763.8,
+   "time_s": 32.4,
+   "load_coefficient_at_rest": 0.55,
+   "share_of_lookups_beyond_tank_data": null
+  },
+  "Savoia tank, 2.67 m width, same rule": {
+   "lifts_off": true,
+   "liftoff_kt": 73.8,
+   "hump_spare": 99.2,
+   "least_spare": 98.7,
+   "least_at_kt": 28.4,
+   "run_m": 439.9,
+   "time_s": 21.0,
+   "load_coefficient_at_rest": 0.45,
+   "share_of_lookups_beyond_tank_data": 0.0
+  },
+  "Savoia tank, real 2.01 m width": {
+   "lifts_off": true,
+   "liftoff_kt": 73.8,
+   "hump_spare": 59.0,
+   "least_spare": 59.0,
+   "least_at_kt": 22.1,
+   "run_m": 449.4,
+   "time_s": 22.3,
+   "load_coefficient_at_rest": 1.07,
+   "share_of_lookups_beyond_tank_data": 0.34
+  },
+  "Savoia tank, real width, drag as tested (factor 1.0)": {
+   "lifts_off": true,
+   "liftoff_kt": 73.8,
+   "hump_spare": 81.5,
+   "least_spare": 81.5,
+   "least_at_kt": 22.1,
+   "run_m": 422.6,
+   "time_s": 20.6,
+   "load_coefficient_at_rest": 1.07,
+   "share_of_lookups_beyond_tank_data": 0.34
+  }
+ }
+}

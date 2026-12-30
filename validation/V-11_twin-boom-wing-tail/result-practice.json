@@ -1,0 +1,326 @@
+{
+ "prediction.csv": {
+  "lift slope, tail 0.0, removed": {
+   "measured": 0.09154,
+   "predicted": 0.09084,
+   "error_pct": -0.76182,
+   "limit": 7,
+   "passed": true
+  },
+  "lift at zero angle, tail 0.0, removed": {
+   "measured": 0.09756,
+   "predicted": 0.08563
+  },
+  "neutral point behind moment centre, tail 0.0, removed, % chord": {
+   "measured": 1.30519,
+   "predicted": 5.86198,
+   "error_points": 4.55679,
+   "limit": 5,
+   "passed": true
+  },
+  "lift slope, tail 5.4, windmilling": {
+   "measured": 0.0939,
+   "predicted": 0.09334,
+   "error_pct": -0.59153,
+   "limit": 7,
+   "passed": true
+  },
+  "lift at zero angle, tail 5.4, windmilling": {
+   "measured": 0.1384,
+   "predicted": 0.11501
+  },
+  "neutral point behind moment centre, tail 5.4, windmilling, % chord": {
+   "measured": 1.71861,
+   "predicted": 6.22999,
+   "error_points": 4.51138,
+   "limit": 5,
+   "passed": true
+  },
+  "tail effect on moment per degree": {
+   "measured": -0.01071,
+   "predicted": -0.00876,
+   "error_pct": -18.17812,
+   "limit": 15,
+   "passed": false
+  },
+  "drag at low lift, propellers removed": {
+   "measured": 0.0219,
+   "predicted": 0.01424,
+   "error_pct": 35.27415,
+   "points": 10,
+   "limit": 15,
+   "passed": false
+  },
+  "drag at low lift, propellers windmilling": {
+   "measured": 0.02365,
+   "predicted": 0.03045,
+   "error_pct": 29.96575,
+   "points": 4,
+   "limit": 15,
+   "passed": false
+  },
+  "extra lift from 15 degrees of flap": {
+   "measured": 0.07144,
+   "predicted": 0.08425,
+   "error_pct": 17.92026,
+   "limit": 20,
+   "passed": true
+  },
+  "drag with 15 degrees of flap, no mark set": {
+   "measured": 0.0333,
+   "predicted": 0.03862
+  },
+  "all lift points before the stall": {
+   "points": 44,
+   "average_error": -0.01707,
+   "typical_error": 0.0198,
+   "inside_band_pct": 81.81818
+  },
+  "all drag points before the stall": {
+   "points": 36,
+   "average_error": -0.00517,
+   "typical_error": 0.00952,
+   "inside_band_pct": 38.88889
+  },
+  "all pitching moment points before the stall": {
+   "points": 39,
+   "average_error": -0.05279,
+   "typical_error": 0.0562,
+   "inside_band_pct": 0.0
+  },
+  "all lift points after the first predicted stall": {
+   "points": 12,
+   "average_error": -0.09807,
+   "typical_error": 0.11679,
+   "inside_band_pct": 66.66667
+  },
+  "all drag points after the first predicted stall": {
+   "points": 9,
+   "average_error": 0.02381,
+   "typical_error": 0.03746,
+   "inside_band_pct": 100.0
+  },
+  "all pitching moment points after the first predicted stall": {
+   "points": 9,
+   "average_error": -0.11696,
+   "typical_error": 0.12095,
+   "inside_band_pct": 33.33333
+  }
+ },
+ "prediction-no-allowance.csv": {
+  "lift slope, tail 0.0, removed": {
+   "measured": 0.09154,
+   "predicted": 0.09543,
+   "error_pct": 4.25197,
+   "limit": 7,
+   "passed": true
+  },
+  "lift at zero angle, tail 0.0, removed": {
+   "measured": 0.09756,
+   "predicted": 0.09009
+  },
+  "neutral point behind moment centre, tail 0.0, removed, % chord": {
+   "measured": 1.30519,
+   "predicted": 5.51327,
+   "error_points": 4.20809,
+   "limit": 5,
+   "passed": true
+  },
+  "lift slope, tail 5.4, windmilling": {
+   "measured": 0.0939,
+   "predicted": 0.09803,
+   "error_pct": 4.40189,
+   "limit": 7,
+   "passed": true
+  },
+  "lift at zero angle, tail 5.4, windmilling": {
+   "measured": 0.1384,
+   "predicted": 0.12115
+  },
+  "neutral point behind moment centre, tail 5.4, windmilling, % chord": {
+   "measured": 1.71861,
+   "predicted": 5.9613,
+   "error_points": 4.24269,
+   "limit": 5,
+   "passed": true
+  },
+  "tail effect on moment per degree": {
+   "measured": -0.01071,
+   "predicted": -0.00912,
+   "error_pct": -14.84082,
+   "limit": 15,
+   "passed": true
+  },
+  "drag at low lift, propellers removed": {
+   "measured": 0.0219,
+   "predicted": 0.01358,
+   "error_pct": 38.5727,
+   "points": 10,
+   "limit": 15,
+   "passed": false
+  },
+  "drag at low lift, propellers windmilling": {
+   "measured": 0.02365,
+   "predicted": 0.02887,
+   "error_pct": 22.92903,
+   "points": 4,
+   "limit": 15,
+   "passed": false
+  },
+  "extra lift from 15 degrees of flap": {
+   "measured": 0.07144,
+   "predicted": 0.08781,
+   "error_pct": 22.91258,
+   "limit": 20,
+   "passed": false
+  },
+  "drag with 15 degrees of flap, no mark set": {
+   "measured": 0.0333,
+   "predicted": 0.03755
+  },
+  "all lift points before the stall": {
+   "points": 46,
+   "average_error": 0.01062,
+   "typical_error": 0.02648,
+   "inside_band_pct": 82.6087
+  },
+  "all drag points before the stall": {
+   "points": 37,
+   "average_error": -0.0052,
+   "typical_error": 0.00878,
+   "inside_band_pct": 40.54054
+  },
+  "all pitching moment points before the stall": {
+   "points": 40,
+   "average_error": -0.05367,
+   "typical_error": 0.05705,
+   "inside_band_pct": 2.5
+  },
+  "all lift points after the first predicted stall": {
+   "points": 10,
+   "average_error": -0.04187,
+   "typical_error": 0.06973,
+   "inside_band_pct": 90.0
+  },
+  "all drag points after the first predicted stall": {
+   "points": 8,
+   "average_error": 0.0111,
+   "typical_error": 0.02428,
+   "inside_band_pct": 100.0
+  },
+  "all pitching moment points after the first predicted stall": {
+   "points": 8,
+   "average_error": -0.10653,
+   "typical_error": 0.10746,
+   "inside_band_pct": 50.0
+  }
+ },
+ "prediction-other-centre.csv": {
+  "lift slope, tail 0.0, removed": {
+   "measured": 0.09154,
+   "predicted": 0.09084,
+   "error_pct": -0.76182,
+   "limit": 7,
+   "passed": true
+  },
+  "lift at zero angle, tail 0.0, removed": {
+   "measured": 0.09756,
+   "predicted": 0.08563
+  },
+  "neutral point behind moment centre, tail 0.0, removed, % chord": {
+   "measured": 1.30519,
+   "predicted": 9.54299,
+   "error_points": 8.2378,
+   "limit": 5,
+   "passed": false
+  },
+  "lift slope, tail 5.4, windmilling": {
+   "measured": 0.0939,
+   "predicted": 0.09334,
+   "error_pct": -0.59153,
+   "limit": 7,
+   "passed": true
+  },
+  "lift at zero angle, tail 5.4, windmilling": {
+   "measured": 0.1384,
+   "predicted": 0.11501
+  },
+  "neutral point behind moment centre, tail 5.4, windmilling, % chord": {
+   "measured": 1.71861,
+   "predicted": 9.87546,
+   "error_points": 8.15685,
+   "limit": 5,
+   "passed": false
+  },
+  "tail effect on moment per degree": {
+   "measured": -0.01071,
+   "predicted": -0.00897,
+   "error_pct": -16.26979,
+   "limit": 15,
+   "passed": false
+  },
+  "drag at low lift, propellers removed": {
+   "measured": 0.0219,
+   "predicted": 0.01424,
+   "error_pct": 35.27415,
+   "points": 10,
+   "limit": 15,
+   "passed": false
+  },
+  "drag at low lift, propellers windmilling": {
+   "measured": 0.02365,
+   "predicted": 0.03045,
+   "error_pct": 29.96575,
+   "points": 4,
+   "limit": 15,
+   "passed": false
+  },
+  "extra lift from 15 degrees of flap": {
+   "measured": 0.07144,
+   "predicted": 0.08425,
+   "error_pct": 17.92026,
+   "limit": 20,
+   "passed": true
+  },
+  "drag with 15 degrees of flap, no mark set": {
+   "measured": 0.0333,
+   "predicted": 0.03862
+  },
+  "all lift points before the stall": {
+   "points": 44,
+   "average_error": -0.01707,
+   "typical_error": 0.0198,
+   "inside_band_pct": 81.81818
+  },
+  "all drag points before the stall": {
+   "points": 36,
+   "average_error": -0.00517,
+   "typical_error": 0.00952,
+   "inside_band_pct": 38.88889
+  },
+  "all pitching moment points before the stall": {
+   "points": 39,
+   "average_error": -0.07296,
+   "typical_error": 0.08106,
+   "inside_band_pct": 2.5641
+  },
+  "all lift points after the first predicted stall": {
+   "points": 12,
+   "average_error": -0.09807,
+   "typical_error": 0.11679,
+   "inside_band_pct": 66.66667
+  },
+  "all drag points after the first predicted stall": {
+   "points": 9,
+   "average_error": 0.02381,
+   "typical_error": 0.03746,
+   "inside_band_pct": 100.0
+  },
+  "all pitching moment points after the first predicted stall": {
+   "points": 9,
+   "average_error": -0.15892,
+   "typical_error": 0.16177,
+   "inside_band_pct": 11.11111
+  }
+ }
+}

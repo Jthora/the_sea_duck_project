@@ -1,0 +1,88 @@
+{
+ "saved": "2026-12-29 19:23:48 CST",
+ "pass_mark": "sum of the groups that can be compared within 4% of takeoff weight, and no single group off by more than 4% of takeoff weight",
+ "honesty": "The writer is an AI. Cessna 404 group weights appear in a well-known textbook, so it may have met them in training; treat that row as not blind. The other two were not knowingly seen.",
+ "aircraft": {
+  "Tecnam P2006T": {
+   "groups_kg": {
+    "wing": 159.9,
+    "tail": 52.6,
+    "engines": 128.0,
+    "propellers": 18.9,
+    "propulsion_systems": 45.8,
+    "fuel_system": 9.2,
+    "controls": 33.5,
+    "instruments": 9.8,
+    "electrical": 79.5,
+    "avionics": 39.7,
+    "hydraulics": 19.7,
+    "furnishings": 113.6,
+    "air_and_ice": 74.1,
+    "body": 109.5,
+    "gear": 84.5,
+    "nacelles": 43.3
+   },
+   "total_kg": 1021.6,
+   "wing_and_tail_by_AP001_formula_kg": {
+    "wing": 189.2,
+    "tail": 39.3
+   },
+   "limit_load_factor": 3.8,
+   "takeoff_kg": 1230
+  },
+  "BN-2A Islander": {
+   "groups_kg": {
+    "wing": 374.3,
+    "tail": 110.8,
+    "engines": 360.0,
+    "propellers": 43.8,
+    "propulsion_systems": 128.8,
+    "fuel_system": 17.8,
+    "controls": 60.6,
+    "instruments": 17.8,
+    "electrical": 143.8,
+    "avionics": 71.8,
+    "hydraulics": 35.6,
+    "furnishings": 220.8,
+    "air_and_ice": 96.2,
+    "body": 183.7,
+    "gear": 167.4,
+    "nacelles": 121.7
+   },
+   "total_kg": 2154.9,
+   "wing_and_tail_by_AP001_formula_kg": {
+    "wing": 479.9,
+    "tail": 102.5
+   },
+   "limit_load_factor": 3.55,
+   "takeoff_kg": 2994
+  },
+  "Cessna 404": {
+   "groups_kg": {
+    "wing": 278.9,
+    "tail": 81.3,
+    "engines": 580.0,
+    "propellers": 76.6,
+    "propulsion_systems": 207.4,
+    "fuel_system": 27.2,
+    "controls": 71.1,
+    "instruments": 20.9,
+    "electrical": 168.9,
+    "avionics": 84.3,
+    "hydraulics": 41.8,
+    "furnishings": 261.3,
+    "air_and_ice": 126.4,
+    "body": 263.2,
+    "gear": 201.4,
+    "nacelles": 296.0
+   },
+   "total_kg": 2786.7,
+   "wing_and_tail_by_AP001_formula_kg": {
+    "wing": 441.1,
+    "tail": 93.6
+   },
+   "limit_load_factor": 3.4,
+   "takeoff_kg": 3810
+  }
+ }
+}

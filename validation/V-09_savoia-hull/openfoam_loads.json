@@ -1,0 +1,163 @@
+{
+ "whole hull, pressure only": {
+  "lift_N": 200.0,
+  "drag_N": 34.0,
+  "wet_area_m2": 0.264,
+  "median_face_mm": 12.2
+ },
+ "front bottom": {
+  "lift_N": 204.7,
+  "drag_N": 25.9,
+  "wet_area_m2": 0.229,
+  "median_face_mm": 11.6
+ },
+ "step face": {
+  "lift_N": -0.4,
+  "drag_N": 4.5,
+  "wet_area_m2": 0.001,
+  "median_face_mm": 11.8
+ },
+ "rear bottom": {
+  "lift_N": -9.1,
+  "drag_N": 1.6,
+  "wet_area_m2": 0.035,
+  "median_face_mm": 11.0
+ },
+ "sides and deck": {
+  "lift_N": 4.8,
+  "drag_N": 2.0,
+  "wet_area_m2": 0.0,
+  "median_face_mm": 14.0
+ },
+ "bottom by position": [
+  {
+   "ahead_of_step_m": -1.2,
+   "lift_N": 0.0,
+   "mean_pressure_Pa": 3,
+   "water_share": 0.0
+  },
+  {
+   "ahead_of_step_m": -1.1,
+   "lift_N": 0.0,
+   "mean_pressure_Pa": 2,
+   "water_share": 0.0
+  },
+  {
+   "ahead_of_step_m": -1.0,
+   "lift_N": 0.0,
+   "mean_pressure_Pa": 1,
+   "water_share": 0.02
+  },
+  {
+   "ahead_of_step_m": -0.9,
+   "lift_N": -3.9,
+   "mean_pressure_Pa": -145,
+   "water_share": 0.07
+  },
+  {
+   "ahead_of_step_m": -0.8,
+   "lift_N": 1.4,
+   "mean_pressure_Pa": 44,
+   "water_share": 0.13
+  },
+  {
+   "ahead_of_step_m": -0.7,
+   "lift_N": 0.5,
+   "mean_pressure_Pa": 14,
+   "water_share": 0.09
+  },
+  {
+   "ahead_of_step_m": -0.6,
+   "lift_N": 0.3,
+   "mean_pressure_Pa": 7,
+   "water_share": 0.08
+  },
+  {
+   "ahead_of_step_m": -0.5,
+   "lift_N": 0.2,
+   "mean_pressure_Pa": 6,
+   "water_share": 0.09
+  },
+  {
+   "ahead_of_step_m": -0.4,
+   "lift_N": 0.7,
+   "mean_pressure_Pa": 16,
+   "water_share": 0.09
+  },
+  {
+   "ahead_of_step_m": -0.3,
+   "lift_N": 0.9,
+   "mean_pressure_Pa": 19,
+   "water_share": 0.08
+  },
+  {
+   "ahead_of_step_m": -0.2,
+   "lift_N": 0.4,
+   "mean_pressure_Pa": 8,
+   "water_share": 0.08
+  },
+  {
+   "ahead_of_step_m": -0.1,
+   "lift_N": -13.4,
+   "mean_pressure_Pa": -303,
+   "water_share": 0.1
+  },
+  {
+   "ahead_of_step_m": 0.0,
+   "lift_N": -8.5,
+   "mean_pressure_Pa": -220,
+   "water_share": 0.97
+  },
+  {
+   "ahead_of_step_m": 0.1,
+   "lift_N": 51.9,
+   "mean_pressure_Pa": 1179,
+   "water_share": 0.95
+  },
+  {
+   "ahead_of_step_m": 0.2,
+   "lift_N": 60.5,
+   "mean_pressure_Pa": 1363,
+   "water_share": 0.95
+  },
+  {
+   "ahead_of_step_m": 0.3,
+   "lift_N": 46.8,
+   "mean_pressure_Pa": 996,
+   "water_share": 0.84
+  },
+  {
+   "ahead_of_step_m": 0.4,
+   "lift_N": 28.3,
+   "mean_pressure_Pa": 668,
+   "water_share": 0.58
+  },
+  {
+   "ahead_of_step_m": 0.5,
+   "lift_N": 20.8,
+   "mean_pressure_Pa": 476,
+   "water_share": 0.3
+  },
+  {
+   "ahead_of_step_m": 0.6,
+   "lift_N": 8.0,
+   "mean_pressure_Pa": 177,
+   "water_share": 0.06
+  },
+  {
+   "ahead_of_step_m": 0.7,
+   "lift_N": 0.1,
+   "mean_pressure_Pa": 4,
+   "water_share": 0.0
+  }
+ ],
+ "formulas at the tank's draft": {
+  "draft_mm": 63.5,
+  "lift_N": 163.2,
+  "keel_wet_m": 0.73
+ },
+ "formulas, 2.5 mm deeper": {
+  "lift_N": 172.2,
+  "keel_wet_m": 0.76
+ }
+}

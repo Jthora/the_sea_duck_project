@@ -1,0 +1,32 @@
+item,value,unit,value_si,unit_si,source,note
+wing span,497.14,in,12.6274,m,TN 1649 PDF 32,
+centre-section chord (constant),68.57,in,1.7417,m,TN 1649 PDF 32,
+centre-section half width,51.43,in,1.3063,m,TN 1649 PDF 32,Constant chord out to here
+"outer panel span, each side",197.14,in,5.0074,m,TN 1649 PDF 32,Straight taper
+tip chord,13.71,in,0.3482,m,TN 1649 PDF 32,
+reference chord for pitching moment,46.80,in,1.1887,m,TN 1649 PDF 5,"Printed as the mean aerodynamic chord, 3.9 ft; it equals area divided by span. The true mean aerodynamic chord of this shape is 53.70 in"
+root leading edge ahead of 0.20-chord line,13.71,in,0.3482,m,TN 1649 PDF 32,0.20-chord line has no sweep
+tip leading edge ahead of 0.20-chord line,2.74,in,0.0696,m,TN 1649 PDF 32,
+moment centre behind root leading edge,16.41,in,0.4167,m,TN 1649 PDF 24 and 32,"DERIVED: 25% of the true mean chord, whose leading edge is 1.74 ft behind the root at full size. The symbol on the drawing measures 16.7 in"
+"moment centre, other possible reading",14.68,in,0.3729,m,TN 1649 PDF 24,If 25% of the printed 46.80 in was meant. Report the pitching moment for both
+moment centre height above thrust line,0.00,in,0.0000,m,TN 1649 PDF 24,
+"flap span, total",67.30,in,1.7094,m,TN 1649 PDF 32,Plain flap on the centre section between the booms
+flap hinge behind leading edge,59.66,in,1.5153,m,TN 1649 PDF 32,0.87 chord
+tailplane span,76.88,in,1.9528,m,TN 1649 PDF 32,Fits between the fins
+tailplane chord (constant),15.48,in,0.3932,m,TN 1649 PDF 32,Section not given: assume a thin symmetrical one
+tailplane reference line behind wing 0.20-chord line,101.61,in,2.5809,m,TN 1649 PDF 32,The drawing dimensions the elevator hinge line at half chord: check this against the figure
+tailplane height above thrust line,19.40,in,0.4928,m,TN 1649 PDF 32,"ESTIMATE scaled from the drawing, plus or minus 1 in"
+boom centre from middle,41.14,in,1.0450,m,TN 1649 PDF 32,Each side; an engine nacelle is on the front
+inner nacelle centre from middle,13.71,in,0.3482,m,TN 1649 PDF 32,Each side
+propeller plane to rear of fin,151.69,in,3.8529,m,TN 1649 PDF 32,
+propeller diameter,26.00,in,0.6604,m,TN 1649 PDF 6,Four blades; removed or windmilling in these runs
+wing area,161.6,sq ft,15.01,m2,TN 1649 PDF 5,Reference area
+aspect ratio,10.6,-,,,TN 1649 PDF 24,
+outer panel dihedral,-1.7,deg,,,TN 1649 PDF 24,Slightly drooped because the wing is upside down
+wing twist,0,deg,,,TN 1649 PDF 24,
+wing chord to thrust line,0,deg,,,TN 1649 PDF 32,
+root section,"NACA 63(4)-020, rear 15% turned down",-,,,TN 1649 PDF 24,See section_trace.csv
+tip section,"NACA 65(3)-018, rear 15% turned down",-,,,TN 1649 PDF 24,
+boom angle to thrust line,13,deg,,,TN 1649 PDF 8,Booms rise towards the tail
+"fins, total area, both",8.163,sq ft,0.7584,m2,TN 1649 PDF 24,400 sq ft at full size
+fuselage,none,-,,,TN 1649 PDF 32,
