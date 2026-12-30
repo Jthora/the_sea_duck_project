@@ -58,7 +58,7 @@ The numbers come from [frontier_sums.py](frontier_sums.py), from the cards named
 
 **Why it can work.** A sealed tank cannot boil away. Its heat warms the liquid instead, and the pressure slowly rises. A full tank at 1.2 bar could take about 5 hours of heat before reaching 3 bar, and a half-full tank about 2.5 hours.
 
-**What nobody can do yet.** We found no measured hold time for a tank like ours on moving water. Warm hydrogen floats, so a hot layer forms at the top and sets the pressure while the rest stays cold. The real time could be far shorter than the sum.
+**What nobody can do yet.** We found no measured hold time for a tank like ours on moving water. Warm hydrogen floats, so a hot layer forms at the top and sets the pressure while the rest stays cold. NASA's [ground tests](https://ntrs.nasa.gov/citations/19920009200) of a smaller tank saw pressure rise several times faster than a well-mixed sum, so the real time could be far shorter.
 
 **Ways past it.** Spray cold liquid from the bottom through the gas space. Stir with a small pump for a minute at a time. Let the boat's own rocking mix the tank. Before landing, let the fuel cells draw the pressure down to 1.2 bar, which chills the liquid at no cost.
 
