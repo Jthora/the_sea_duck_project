@@ -1,0 +1,809 @@
+{
+ "status": "estimate, not approved for any use",
+ "at_14400": {
+  "K1, low drag, mid thrust": {
+   "kg": 14400,
+   "lifts_off": true,
+   "load_coefficient_at_rest": 1.075,
+   "liftoff_kt": 75.3,
+   "least_spare_pct": 96.0,
+   "least_at_kt": 28.4,
+   "hump_spare_pct": 96.0,
+   "hump_at_kt": 28.4,
+   "hump_water_drag_kN": 20.8,
+   "hump_thrust_kN": 44.4,
+   "late_spare_pct": 136.3,
+   "late_at_kt": 68.8,
+   "time_s": 21.4,
+   "run_m": 443,
+   "share_from_tank_data": 0.82,
+   "share_inside_bouncing_limits": 0.79,
+   "other_sources": [
+    "below tank speeds"
+   ]
+  },
+  "K1, low drag, low thrust": {
+   "kg": 14400,
+   "lifts_off": true,
+   "load_coefficient_at_rest": 1.075,
+   "liftoff_kt": 75.3,
+   "least_spare_pct": 61.0,
+   "least_at_kt": 28.4,
+   "hump_spare_pct": 61.0,
+   "hump_at_kt": 28.4,
+   "hump_water_drag_kN": 20.8,
+   "hump_thrust_kN": 36.5,
+   "late_spare_pct": 96.6,
+   "late_at_kt": 68.8,
+   "time_s": 30.6,
+   "run_m": 634,
+   "share_from_tank_data": 0.82,
+   "share_inside_bouncing_limits": 0.79,
+   "other_sources": [
+    "below tank speeds"
+   ]
+  },
+  "K1, middle drag, mid thrust": {
+   "kg": 14400,
+   "lifts_off": true,
+   "load_coefficient_at_rest": 1.075,
+   "liftoff_kt": 75.3,
+   "least_spare_pct": 57.2,
+   "least_at_kt": 28.4,
+   "hump_spare_pct": 57.2,
+   "hump_at_kt": 28.4,
+   "hump_water_drag_kN": 26.4,
+   "hump_thrust_kN": 44.4,
+   "late_spare_pct": 96.5,
+   "late_at_kt": 68.3,
+   "time_s": 25.2,
+   "run_m": 525,
+   "share_from_tank_data": 0.82,
+   "share_inside_bouncing_limits": 0.79,
+   "other_sources": [
+    "below tank speeds"
+   ]
+  },
+  "K1, middle drag, low thrust": {
+   "kg": 14400,
+   "lifts_off": true,
+   "load_coefficient_at_rest": 1.075,
+   "liftoff_kt": 75.3,
+   "least_spare_pct": 29.2,
+   "least_at_kt": 28.4,
+   "hump_spare_pct": 29.2,
+   "hump_at_kt": 28.4,
+   "hump_water_drag_kN": 26.4,
+   "hump_thrust_kN": 36.5,
+   "late_spare_pct": 63.4,
+   "late_at_kt": 68.3,
+   "time_s": 39.8,
+   "run_m": 823,
+   "share_from_tank_data": 0.82,
+   "share_inside_bouncing_limits": 0.79,
+   "other_sources": [
+    "below tank speeds"
+   ]
+  },
+  "K1, high drag, mid thrust": {
+   "kg": 14400,
+   "lifts_off": true,
+   "load_coefficient_at_rest": 1.075,
+   "liftoff_kt": 75.3,
+   "least_spare_pct": 35.2,
+   "least_at_kt": 28.4,
+   "hump_spare_pct": 35.2,
+   "hump_at_kt": 28.4,
+   "hump_water_drag_kN": 31.0,
+   "hump_thrust_kN": 44.4,
+   "late_spare_pct": 75.9,
+   "late_at_kt": 47.4,
+   "time_s": 29.8,
+   "run_m": 613,
+   "share_from_tank_data": 0.82,
+   "share_inside_bouncing_limits": 0.79,
+   "other_sources": [
+    "below tank speeds"
+   ]
+  },
+  "K1, high drag, low thrust": {
+   "kg": 14400,
+   "lifts_off": true,
+   "load_coefficient_at_rest": 1.075,
+   "liftoff_kt": 75.3,
+   "least_spare_pct": 11.1,
+   "least_at_kt": 28.4,
+   "hump_spare_pct": 11.1,
+   "hump_at_kt": 28.4,
+   "hump_water_drag_kN": 31.0,
+   "hump_thrust_kN": 36.5,
+   "late_spare_pct": 45.5,
+   "late_at_kt": 47.4,
+   "time_s": 55.7,
+   "run_m": 1109,
+   "share_from_tank_data": 0.82,
+   "share_inside_bouncing_limits": 0.79,
+   "other_sources": [
+    "below tank speeds"
+   ]
+  },
+  "F2, low drag, mid thrust": {
+   "kg": 14400,
+   "lifts_off": true,
+   "load_coefficient_at_rest": 1.075,
+   "liftoff_kt": 75.3,
+   "least_spare_pct": 73.5,
+   "least_at_kt": 28.9,
+   "hump_spare_pct": 73.5,
+   "hump_at_kt": 28.9,
+   "hump_water_drag_kN": 20.7,
+   "hump_thrust_kN": 39.3,
+   "late_spare_pct": 97.6,
+   "late_at_kt": 68.8,
+   "time_s": 27.4,
+   "run_m": 584,
+   "share_from_tank_data": 0.82,
+   "share_inside_bouncing_limits": 0.79,
+   "other_sources": [
+    "below tank speeds"
+   ]
+  },
+  "F2, low drag, low thrust": {
+   "kg": 14400,
+   "lifts_off": true,
+   "load_coefficient_at_rest": 1.075,
+   "liftoff_kt": 75.3,
+   "least_spare_pct": 45.9,
+   "least_at_kt": 28.4,
+   "hump_spare_pct": 45.9,
+   "hump_at_kt": 28.4,
+   "hump_water_drag_kN": 20.8,
+   "hump_thrust_kN": 33.1,
+   "late_spare_pct": 66.8,
+   "late_at_kt": 68.8,
+   "time_s": 39.6,
+   "run_m": 849,
+   "share_from_tank_data": 0.82,
+   "share_inside_bouncing_limits": 0.79,
+   "other_sources": [
+    "below tank speeds"
+   ]
+  },
+  "F2, middle drag, mid thrust": {
+   "kg": 14400,
+   "lifts_off": true,
+   "load_coefficient_at_rest": 1.075,
+   "liftoff_kt": 75.3,
+   "least_spare_pct": 39.2,
+   "least_at_kt": 28.4,
+   "hump_spare_pct": 39.2,
+   "hump_at_kt": 28.4,
+   "hump_water_drag_kN": 26.4,
+   "hump_thrust_kN": 39.4,
+   "late_spare_pct": 64.7,
+   "late_at_kt": 68.8,
+   "time_s": 34.4,
+   "run_m": 736,
+   "share_from_tank_data": 0.82,
+   "share_inside_bouncing_limits": 0.79,
+   "other_sources": [
+    "below tank speeds"
+   ]
+  },
+  "F2, middle drag, low thrust": {
+   "kg": 14400,
+   "lifts_off": true,
+   "load_coefficient_at_rest": 1.075,
+   "liftoff_kt": 75.3,
+   "least_spare_pct": 17.1,
+   "least_at_kt": 28.4,
+   "hump_spare_pct": 17.1,
+   "hump_at_kt": 28.4,
+   "hump_water_drag_kN": 26.4,
+   "hump_thrust_kN": 33.1,
+   "late_spare_pct": 39.0,
+   "late_at_kt": 68.8,
+   "time_s": 57.7,
+   "run_m": 1232,
+   "share_from_tank_data": 0.82,
+   "share_inside_bouncing_limits": 0.79,
+   "other_sources": [
+    "below tank speeds"
+   ]
+  },
+  "F2, high drag, mid thrust": {
+   "kg": 14400,
+   "lifts_off": true,
+   "load_coefficient_at_rest": 1.075,
+   "liftoff_kt": 75.3,
+   "least_spare_pct": 19.8,
+   "least_at_kt": 28.4,
+   "hump_spare_pct": 19.8,
+   "hump_at_kt": 28.4,
+   "hump_water_drag_kN": 31.0,
+   "hump_thrust_kN": 39.4,
+   "late_spare_pct": 50.2,
+   "late_at_kt": 68.3,
+   "time_s": 44.0,
+   "run_m": 925,
+   "share_from_tank_data": 0.82,
+   "share_inside_bouncing_limits": 0.79,
+   "other_sources": [
+    "below tank speeds"
+   ]
+  },
+  "F2, high drag, low thrust": {
+   "kg": 14400,
+   "lifts_off": false,
+   "load_coefficient_at_rest": 1.075,
+   "liftoff_kt": 75.3,
+   "least_spare_pct": 0.7,
+   "least_at_kt": 28.4,
+   "hump_spare_pct": 0.7,
+   "hump_at_kt": 28.4,
+   "hump_water_drag_kN": 31.0,
+   "hump_thrust_kN": 33.1,
+   "late_spare_pct": null,
+   "late_at_kt": null,
+   "time_s": null,
+   "run_m": null,
+   "share_from_tank_data": 0.34,
+   "share_inside_bouncing_limits": 1.0,
+   "other_sources": [
+    "below tank speeds"
+   ]
+  }
+ },
+ "heaviest_with_25pct": {
+  "K1, low drag, mid thrust": 16500.0,
+  "K1, low drag, low thrust": 16500.0,
+  "K1, middle drag, mid thrust": 16500.0,
+  "K1, middle drag, low thrust": 14760.0,
+  "K1, high drag, mid thrust": 15300.0,
+  "K1, high drag, low thrust": 13170.0,
+  "F2, low drag, mid thrust": 16500.0,
+  "F2, low drag, low thrust": 16160.0,
+  "F2, middle drag, mid thrust": 15640.0,
+  "F2, middle drag, low thrust": 13720.0,
+  "F2, high drag, mid thrust": 13950.0,
+  "F2, high drag, low thrust": 12120.0
+ },
+ "changes_K1_middle": {
+  "nose held at 8 degrees after the start": {
+   "kg": 14400,
+   "lifts_off": true,
+   "load_coefficient_at_rest": 1.075,
+   "liftoff_kt": 75.3,
+   "least_spare_pct": 49.7,
+   "least_at_kt": 27.5,
+   "hump_spare_pct": 49.7,
+   "hump_at_kt": 27.5,
+   "hump_water_drag_kN": 27.8,
+   "hump_thrust_kN": 44.5,
+   "late_spare_pct": 66.9,
+   "late_at_kt": 60.5,
+   "time_s": 26.0,
+   "run_m": 534,
+   "share_from_tank_data": 0.76,
+   "share_inside_bouncing_limits": 0.66,
+   "other_sources": [
+    "below tank speeds"
+   ]
+  },
+  "drag from model 146": {
+   "kg": 14400,
+   "lifts_off": true,
+   "load_coefficient_at_rest": 1.075,
+   "liftoff_kt": 75.3,
+   "least_spare_pct": 67.4,
+   "least_at_kt": 30.9,
+   "hump_spare_pct": 67.4,
+   "hump_at_kt": 30.9,
+   "hump_water_drag_kN": 24.3,
+   "hump_thrust_kN": 44.2,
+   "late_spare_pct": 86.2,
+   "late_at_kt": 66.3,
+   "time_s": 25.6,
+   "run_m": 539,
+   "share_from_tank_data": 0.76,
+   "share_inside_bouncing_limits": 0.79,
+   "other_sources": [
+    "below tank speeds"
+   ]
+  },
+  "drag from the V-20 method": {
+   "kg": 14400,
+   "lifts_off": true,
+   "load_coefficient_at_rest": 1.075,
+   "liftoff_kt": 75.3,
+   "least_spare_pct": 68.3,
+   "least_at_kt": 25.5,
+   "hump_spare_pct": 68.3,
+   "hump_at_kt": 25.5,
+   "hump_water_drag_kN": 25.1,
+   "hump_thrust_kN": 44.7,
+   "late_spare_pct": 130.4,
+   "late_at_kt": 61.0,
+   "time_s": 22.9,
+   "run_m": 467,
+   "share_from_tank_data": 0.0,
+   "share_inside_bouncing_limits": 0.79,
+   "other_sources": [
+    "V-20 method"
+   ]
+  },
+  "15 C": {
+   "kg": 14400,
+   "lifts_off": true,
+   "load_coefficient_at_rest": 1.075,
+   "liftoff_kt": 73.4,
+   "least_spare_pct": 63.5,
+   "least_at_kt": 28.4,
+   "hump_spare_pct": 63.5,
+   "hump_at_kt": 28.4,
+   "hump_water_drag_kN": 26.1,
+   "hump_thrust_kN": 45.8,
+   "late_spare_pct": 105.5,
+   "late_at_kt": 66.8,
+   "time_s": 22.9,
+   "run_m": 464,
+   "share_from_tank_data": 0.82,
+   "share_inside_bouncing_limits": 0.79,
+   "other_sources": [
+    "below tank speeds"
+   ]
+  },
+  "highest lift 1.7": {
+   "kg": 14400,
+   "lifts_off": true,
+   "load_coefficient_at_rest": 1.075,
+   "liftoff_kt": 79.6,
+   "least_spare_pct": 57.2,
+   "least_at_kt": 28.4,
+   "hump_spare_pct": 57.2,
+   "hump_at_kt": 28.4,
+   "hump_water_drag_kN": 26.4,
+   "hump_thrust_kN": 44.4,
+   "late_spare_pct": 96.5,
+   "late_at_kt": 68.3,
+   "time_s": 26.6,
+   "run_m": 580,
+   "share_from_tank_data": 0.79,
+   "share_inside_bouncing_limits": 0.8,
+   "other_sources": [
+    "below tank speeds",
+    "lighter than tested"
+   ]
+  },
+  "15,100 kg": {
+   "kg": 15100,
+   "lifts_off": true,
+   "load_coefficient_at_rest": 1.127,
+   "liftoff_kt": 77.1,
+   "least_spare_pct": 47.7,
+   "least_at_kt": 28.9,
+   "hump_spare_pct": 47.7,
+   "hump_at_kt": 28.9,
+   "hump_water_drag_kN": 28.1,
+   "hump_thrust_kN": 44.4,
+   "late_spare_pct": 86.7,
+   "late_at_kt": 69.7,
+   "time_s": 29.0,
+   "run_m": 618,
+   "share_from_tank_data": 0.83,
+   "share_inside_bouncing_limits": 0.79,
+   "other_sources": [
+    "below tank speeds"
+   ]
+  },
+  "one engine stopped at the start": {
+   "kg": 14400,
+   "lifts_off": false,
+   "load_coefficient_at_rest": 1.075,
+   "liftoff_kt": 75.3,
+   "least_spare_pct": -5.0,
+   "least_at_kt": 16.8,
+   "hump_spare_pct": -5.0,
+   "hump_at_kt": 16.8,
+   "hump_water_drag_kN": 23.2,
+   "hump_thrust_kN": 22.7,
+   "late_spare_pct": null,
+   "late_at_kt": null,
+   "time_s": null,
+   "run_m": null,
+   "share_from_tank_data": 0.0,
+   "share_inside_bouncing_limits": 1.0,
+   "other_sources": [
+    "below tank speeds"
+   ]
+  }
+ },
+ "leaving_island": {
+  "K1, 13966 kg, middle drag, mid thrust": {
+   "kg": 13966,
+   "lifts_off": true,
+   "load_coefficient_at_rest": 1.043,
+   "liftoff_kt": 74.1,
+   "least_spare_pct": 63.8,
+   "least_at_kt": 28.4,
+   "hump_spare_pct": 63.8,
+   "hump_at_kt": 28.4,
+   "hump_water_drag_kN": 25.3,
+   "hump_thrust_kN": 44.4,
+   "late_spare_pct": 103.0,
+   "late_at_kt": 67.3,
+   "time_s": 23.2,
+   "run_m": 477,
+   "share_from_tank_data": 0.82,
+   "share_inside_bouncing_limits": 0.78,
+   "other_sources": [
+    "below tank speeds"
+   ]
+  },
+  "K1, 13966 kg, high drag, mid thrust": {
+   "kg": 13966,
+   "lifts_off": true,
+   "load_coefficient_at_rest": 1.043,
+   "liftoff_kt": 74.1,
+   "least_spare_pct": 40.9,
+   "least_at_kt": 28.4,
+   "hump_spare_pct": 40.9,
+   "hump_at_kt": 28.4,
+   "hump_water_drag_kN": 29.7,
+   "hump_thrust_kN": 44.4,
+   "late_spare_pct": 82.8,
+   "late_at_kt": 47.4,
+   "time_s": 27.0,
+   "run_m": 550,
+   "share_from_tank_data": 0.82,
+   "share_inside_bouncing_limits": 0.78,
+   "other_sources": [
+    "below tank speeds"
+   ]
+  },
+  "K1, 13966 kg, high drag, low thrust": {
+   "kg": 13966,
+   "lifts_off": true,
+   "load_coefficient_at_rest": 1.043,
+   "liftoff_kt": 74.1,
+   "least_spare_pct": 15.8,
+   "least_at_kt": 28.4,
+   "hump_spare_pct": 15.8,
+   "hump_at_kt": 28.4,
+   "hump_water_drag_kN": 29.7,
+   "hump_thrust_kN": 36.5,
+   "late_spare_pct": 51.2,
+   "late_at_kt": 47.4,
+   "time_s": 47.4,
+   "run_m": 943,
+   "share_from_tank_data": 0.82,
+   "share_inside_bouncing_limits": 0.78,
+   "other_sources": [
+    "below tank speeds"
+   ]
+  },
+  "K1, 12831 kg, middle drag, mid thrust": {
+   "kg": 12831,
+   "lifts_off": true,
+   "load_coefficient_at_rest": 0.958,
+   "liftoff_kt": 71.0,
+   "least_spare_pct": 82.8,
+   "least_at_kt": 27.5,
+   "hump_spare_pct": 82.8,
+   "hump_at_kt": 27.5,
+   "hump_water_drag_kN": 22.7,
+   "hump_thrust_kN": 44.5,
+   "late_spare_pct": 122.9,
+   "late_at_kt": 63.4,
+   "time_s": 18.6,
+   "run_m": 364,
+   "share_from_tank_data": 0.81,
+   "share_inside_bouncing_limits": 0.78,
+   "other_sources": [
+    "below tank speeds"
+   ]
+  },
+  "K1, 12831 kg, high drag, mid thrust": {
+   "kg": 12831,
+   "lifts_off": true,
+   "load_coefficient_at_rest": 0.958,
+   "liftoff_kt": 71.0,
+   "least_spare_pct": 57.3,
+   "least_at_kt": 27.0,
+   "hump_spare_pct": 57.3,
+   "hump_at_kt": 27.0,
+   "hump_water_drag_kN": 26.7,
+   "hump_thrust_kN": 44.6,
+   "late_spare_pct": 101.5,
+   "late_at_kt": 47.4,
+   "time_s": 20.9,
+   "run_m": 408,
+   "share_from_tank_data": 0.81,
+   "share_inside_bouncing_limits": 0.78,
+   "other_sources": [
+    "below tank speeds"
+   ]
+  },
+  "K1, 12831 kg, high drag, low thrust": {
+   "kg": 12831,
+   "lifts_off": true,
+   "load_coefficient_at_rest": 0.958,
+   "liftoff_kt": 71.0,
+   "least_spare_pct": 29.1,
+   "least_at_kt": 27.0,
+   "hump_spare_pct": 29.1,
+   "hump_at_kt": 27.0,
+   "hump_water_drag_kN": 26.7,
+   "hump_thrust_kN": 36.6,
+   "late_spare_pct": 66.7,
+   "late_at_kt": 47.4,
+   "time_s": 33.1,
+   "run_m": 641,
+   "share_from_tank_data": 0.81,
+   "share_inside_bouncing_limits": 0.78,
+   "other_sources": [
+    "below tank speeds"
+   ]
+  },
+  "F2, 13380 kg, middle drag, mid thrust": {
+   "kg": 13380,
+   "lifts_off": true,
+   "load_coefficient_at_rest": 0.999,
+   "liftoff_kt": 72.6,
+   "least_spare_pct": 53.5,
+   "least_at_kt": 27.9,
+   "hump_spare_pct": 53.5,
+   "hump_at_kt": 27.9,
+   "hump_water_drag_kN": 23.9,
+   "hump_thrust_kN": 39.5,
+   "late_spare_pct": 78.9,
+   "late_at_kt": 65.4,
+   "time_s": 27.2,
+   "run_m": 559,
+   "share_from_tank_data": 0.82,
+   "share_inside_bouncing_limits": 0.78,
+   "other_sources": [
+    "below tank speeds"
+   ]
+  },
+  "F2, 13380 kg, high drag, mid thrust": {
+   "kg": 13380,
+   "lifts_off": true,
+   "load_coefficient_at_rest": 0.999,
+   "liftoff_kt": 72.6,
+   "least_spare_pct": 32.1,
+   "least_at_kt": 27.9,
+   "hump_spare_pct": 32.1,
+   "hump_at_kt": 27.9,
+   "hump_water_drag_kN": 28.1,
+   "hump_thrust_kN": 39.5,
+   "late_spare_pct": 62.9,
+   "late_at_kt": 65.4,
+   "time_s": 32.7,
+   "run_m": 665,
+   "share_from_tank_data": 0.82,
+   "share_inside_bouncing_limits": 0.78,
+   "other_sources": [
+    "below tank speeds"
+   ]
+  },
+  "F2, 13380 kg, high drag, low thrust": {
+   "kg": 13380,
+   "lifts_off": true,
+   "load_coefficient_at_rest": 0.999,
+   "liftoff_kt": 72.6,
+   "least_spare_pct": 11.1,
+   "least_at_kt": 27.9,
+   "hump_spare_pct": 11.1,
+   "hump_at_kt": 27.9,
+   "hump_water_drag_kN": 28.1,
+   "hump_thrust_kN": 33.2,
+   "late_spare_pct": 37.5,
+   "late_at_kt": 65.4,
+   "time_s": 59.4,
+   "run_m": 1188,
+   "share_from_tank_data": 0.82,
+   "share_inside_bouncing_limits": 0.78,
+   "other_sources": [
+    "below tank speeds"
+   ]
+  },
+  "F2, 12264 kg, middle drag, mid thrust": {
+   "kg": 12264,
+   "lifts_off": true,
+   "load_coefficient_at_rest": 0.915,
+   "liftoff_kt": 69.5,
+   "least_spare_pct": 70.3,
+   "least_at_kt": 27.0,
+   "hump_spare_pct": 70.3,
+   "hump_at_kt": 27.0,
+   "hump_water_drag_kN": 21.6,
+   "hump_thrust_kN": 39.6,
+   "late_spare_pct": 98.0,
+   "late_at_kt": 62.0,
+   "time_s": 21.3,
+   "run_m": 419,
+   "share_from_tank_data": 0.81,
+   "share_inside_bouncing_limits": 0.78,
+   "other_sources": [
+    "below tank speeds"
+   ]
+  },
+  "F2, 12264 kg, high drag, mid thrust": {
+   "kg": 12264,
+   "lifts_off": true,
+   "load_coefficient_at_rest": 0.915,
+   "liftoff_kt": 69.5,
+   "least_spare_pct": 46.6,
+   "least_at_kt": 27.0,
+   "hump_spare_pct": 46.6,
+   "hump_at_kt": 27.0,
+   "hump_water_drag_kN": 25.4,
+   "hump_thrust_kN": 39.6,
+   "late_spare_pct": 80.0,
+   "late_at_kt": 61.5,
+   "time_s": 24.5,
+   "run_m": 480,
+   "share_from_tank_data": 0.81,
+   "share_inside_bouncing_limits": 0.78,
+   "other_sources": [
+    "below tank speeds"
+   ]
+  },
+  "F2, 12264 kg, high drag, low thrust": {
+   "kg": 12264,
+   "lifts_off": true,
+   "load_coefficient_at_rest": 0.915,
+   "liftoff_kt": 69.5,
+   "least_spare_pct": 23.3,
+   "least_at_kt": 27.0,
+   "hump_spare_pct": 23.3,
+   "hump_at_kt": 27.0,
+   "hump_water_drag_kN": 25.4,
+   "hump_thrust_kN": 33.3,
+   "late_spare_pct": 51.9,
+   "late_at_kt": 61.5,
+   "time_s": 38.8,
+   "run_m": 759,
+   "share_from_tank_data": 0.81,
+   "share_inside_bouncing_limits": 0.78,
+   "other_sources": [
+    "below tank speeds"
+   ]
+  }
+ },
+ "fixes_K1_high_drag_low_thrust": {
+  "as designed": {
+   "kg": 14400,
+   "lifts_off": true,
+   "load_coefficient_at_rest": 1.075,
+   "liftoff_kt": 75.3,
+   "least_spare_pct": 11.1,
+   "least_at_kt": 28.4,
+   "hump_spare_pct": 11.1,
+   "hump_at_kt": 28.4,
+   "hump_water_drag_kN": 31.0,
+   "hump_thrust_kN": 36.5,
+   "late_spare_pct": 45.5,
+   "late_at_kt": 47.4,
+   "time_s": 55.7,
+   "run_m": 1109,
+   "share_from_tank_data": 0.82,
+   "share_inside_bouncing_limits": 0.79,
+   "other_sources": [
+    "below tank speeds"
+   ],
+   "heaviest_with_25pct": 13170.0
+  },
+  "hull 5% wider": {
+   "kg": 14400,
+   "lifts_off": true,
+   "load_coefficient_at_rest": 0.929,
+   "liftoff_kt": 75.3,
+   "least_spare_pct": 14.0,
+   "least_at_kt": 27.9,
+   "hump_spare_pct": 14.0,
+   "hump_at_kt": 27.9,
+   "hump_water_drag_kN": 30.3,
+   "hump_thrust_kN": 36.5,
+   "late_spare_pct": 42.7,
+   "late_at_kt": 67.3,
+   "time_s": 54.1,
+   "run_m": 1108,
+   "share_from_tank_data": 0.82,
+   "share_inside_bouncing_limits": 0.79,
+   "other_sources": [
+    "below tank speeds"
+   ],
+   "heaviest_with_25pct": 13320.0
+  },
+  "hull 10% wider": {
+   "kg": 14400,
+   "lifts_off": true,
+   "load_coefficient_at_rest": 0.808,
+   "liftoff_kt": 75.3,
+   "least_spare_pct": 15.5,
+   "least_at_kt": 26.5,
+   "hump_spare_pct": 15.5,
+   "hump_at_kt": 26.5,
+   "hump_water_drag_kN": 30.2,
+   "hump_thrust_kN": 36.6,
+   "late_spare_pct": 37.5,
+   "late_at_kt": 65.8,
+   "time_s": 54.0,
+   "run_m": 1133,
+   "share_from_tank_data": 0.81,
+   "share_inside_bouncing_limits": 0.79,
+   "other_sources": [
+    "below tank speeds"
+   ],
+   "heaviest_with_25pct": 13450.0
+  },
+  "hull 20% wider": {
+   "kg": 14400,
+   "lifts_off": true,
+   "load_coefficient_at_rest": 0.622,
+   "liftoff_kt": 75.3,
+   "least_spare_pct": 16.7,
+   "least_at_kt": 26.0,
+   "hump_spare_pct": 16.7,
+   "hump_at_kt": 26.0,
+   "hump_water_drag_kN": 29.9,
+   "hump_thrust_kN": 36.6,
+   "late_spare_pct": 29.5,
+   "late_at_kt": 62.4,
+   "time_s": 55.6,
+   "run_m": 1221,
+   "share_from_tank_data": 0.79,
+   "share_inside_bouncing_limits": 0.79,
+   "other_sources": [
+    "below tank speeds"
+   ],
+   "heaviest_with_25pct": 13610.0
+  },
+  "propeller 3.9 m": {
+   "kg": 14400,
+   "lifts_off": true,
+   "load_coefficient_at_rest": 1.075,
+   "liftoff_kt": 75.3,
+   "least_spare_pct": 24.7,
+   "least_at_kt": 28.4,
+   "hump_spare_pct": 24.7,
+   "hump_at_kt": 28.4,
+   "hump_water_drag_kN": 31.0,
+   "hump_thrust_kN": 41.0,
+   "late_spare_pct": 60.8,
+   "late_at_kt": 47.4,
+   "time_s": 37.7,
+   "run_m": 781,
+   "share_from_tank_data": 0.82,
+   "share_inside_bouncing_limits": 0.79,
+   "other_sources": [
+    "below tank speeds"
+   ],
+   "heaviest_with_25pct": 14380.0
+  },
+  "propeller 4.2 m": {
+   "kg": 14400,
+   "lifts_off": true,
+   "load_coefficient_at_rest": 1.075,
+   "liftoff_kt": 75.3,
+   "least_spare_pct": 35.8,
+   "least_at_kt": 28.4,
+   "hump_spare_pct": 35.8,
+   "hump_at_kt": 28.4,
+   "hump_water_drag_kN": 31.0,
+   "hump_thrust_kN": 44.6,
+   "late_spare_pct": 70.9,
+   "late_at_kt": 68.3,
+   "time_s": 30.6,
+   "run_m": 645,
+   "share_from_tank_data": 0.82,
+   "share_inside_bouncing_limits": 0.79,
+   "other_sources": [
+    "below tank speeds"
+   ],
+   "heaviest_with_25pct": 15360.0
+  }
+ }
+}

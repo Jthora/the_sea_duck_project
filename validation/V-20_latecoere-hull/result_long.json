@@ -1,0 +1,60 @@
+{
+ "145": {
+  "hump, speed 2 to 3.5, load 0.6 and over": {
+   "cases": 30,
+   "typical_error_pct": 7.0,
+   "average_pct": -0.2,
+   "lowest_pct": -8.3,
+   "highest_pct": 21.0,
+   "s40_only_typical": 9.7,
+   "formulas_only_typical": 9.7
+  },
+  "middle, 3.5 to 5.5": {
+   "cases": 60,
+   "typical_error_pct": 3.3,
+   "average_pct": -0.5,
+   "lowest_pct": -9.3,
+   "highest_pct": 9.4,
+   "s40_only_typical": 9.7,
+   "formulas_only_typical": 18.8
+  },
+  "fast, over 5.5": {
+   "cases": 58,
+   "typical_error_pct": 7.3,
+   "average_pct": 4.6,
+   "lowest_pct": -5.4,
+   "highest_pct": 21.6,
+   "s40_only_typical": 33.0,
+   "formulas_only_typical": 63.0
+  }
+ },
+ "146": {
+  "hump, speed 2 to 3.5, load 0.6 and over": {
+   "cases": 24,
+   "typical_error_pct": 6.3,
+   "average_pct": -2.4,
+   "lowest_pct": -8.7,
+   "highest_pct": 17.1,
+   "s40_only_typical": 8.7,
+   "formulas_only_typical": 9.3
+  },
+  "middle, 3.5 to 5.5": {
+   "cases": 67,
+   "typical_error_pct": 5.2,
+   "average_pct": -2.8,
+   "lowest_pct": -13.3,
+   "highest_pct": 3.1,
+   "s40_only_typical": 9.4,
+   "formulas_only_typical": 14.3
+  },
+  "fast, over 5.5": {
+   "cases": 83,
+   "typical_error_pct": 4.5,
+   "average_pct": -0.7,
+   "lowest_pct": -6.6,
+   "highest_pct": 16.3,
+   "s40_only_typical": 38.7,
+   "formulas_only_typical": 59.4
+  }
+ }
+}
