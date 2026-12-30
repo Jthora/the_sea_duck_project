@@ -1,0 +1,1362 @@
+{
+ "status": "estimate, not approved for any use",
+ "intact": {
+  "1 runway takeoff": {
+   "kg": 17000,
+   "draft_at_step_m": 1.14,
+   "nose_up_deg": 4.1,
+   "rear_edge_above_water_m": 0.23,
+   "side_door_sill_m": 0.64,
+   "propeller_above_water_m": 1.26,
+   "roll_stiffness_m": -1.69
+  },
+  "2 arrival at the islands": {
+   "kg": 15117,
+   "draft_at_step_m": 1.06,
+   "nose_up_deg": 4.0,
+   "rear_edge_above_water_m": 0.33,
+   "side_door_sill_m": 0.7,
+   "propeller_above_water_m": 1.32,
+   "roll_stiffness_m": -1.56
+  },
+  "3 cargo out": {
+   "kg": 13630,
+   "draft_at_step_m": 1.01,
+   "nose_up_deg": 3.9,
+   "rear_edge_above_water_m": 0.39,
+   "side_door_sill_m": 0.76,
+   "propeller_above_water_m": 1.38,
+   "roll_stiffness_m": -1.61
+  },
+  "4 takeoff from water": {
+   "kg": 13630,
+   "draft_at_step_m": 1.01,
+   "nose_up_deg": 3.9,
+   "rear_edge_above_water_m": 0.39,
+   "side_door_sill_m": 0.76,
+   "propeller_above_water_m": 1.38,
+   "roll_stiffness_m": -1.61
+  },
+  "5 landing home, reserves left": {
+   "kg": 11890,
+   "draft_at_step_m": 0.94,
+   "nose_up_deg": 3.8,
+   "rear_edge_above_water_m": 0.47,
+   "side_door_sill_m": 0.82,
+   "propeller_above_water_m": 1.44,
+   "roll_stiffness_m": -1.44
+  },
+  "empty, nobody aboard": {
+   "kg": 11350,
+   "draft_at_step_m": 0.92,
+   "nose_up_deg": 4.0,
+   "rear_edge_above_water_m": 0.47,
+   "side_door_sill_m": 0.85,
+   "propeller_above_water_m": 1.47,
+   "roll_stiffness_m": -1.4
+  },
+  "crew, almost no fuel": {
+   "kg": 11750,
+   "draft_at_step_m": 0.93,
+   "nose_up_deg": 3.8,
+   "rear_edge_above_water_m": 0.48,
+   "side_door_sill_m": 0.82,
+   "propeller_above_water_m": 1.44,
+   "roll_stiffness_m": -1.42
+  },
+  "crew, full tanks for this trip": {
+   "kg": 15513,
+   "draft_at_step_m": 1.08,
+   "nose_up_deg": 4.1,
+   "rear_edge_above_water_m": 0.3,
+   "side_door_sill_m": 0.69,
+   "propeller_above_water_m": 1.32,
+   "roll_stiffness_m": -1.75
+  },
+  "3000 kg of cargo, short trip": {
+   "kg": 15450,
+   "draft_at_step_m": 1.07,
+   "nose_up_deg": 3.9,
+   "rear_edge_above_water_m": 0.32,
+   "side_door_sill_m": 0.68,
+   "propeller_above_water_m": 1.31,
+   "roll_stiffness_m": -1.43
+  },
+  "trip cargo 1 m further forward": {
+   "kg": 15117,
+   "draft_at_step_m": 1.06,
+   "nose_up_deg": 3.7,
+   "rear_edge_above_water_m": 0.36,
+   "side_door_sill_m": 0.69,
+   "propeller_above_water_m": 1.31,
+   "roll_stiffness_m": -1.57
+  },
+  "trip cargo against the rear door": {
+   "kg": 15117,
+   "draft_at_step_m": 1.06,
+   "nose_up_deg": 4.0,
+   "rear_edge_above_water_m": 0.32,
+   "side_door_sill_m": 0.7,
+   "propeller_above_water_m": 1.33,
+   "roll_stiffness_m": -1.56
+  },
+  "500 kg on the rear edge": {
+   "kg": 15117,
+   "draft_at_step_m": 1.07,
+   "nose_up_deg": 4.5,
+   "rear_edge_above_water_m": 0.27,
+   "side_door_sill_m": 0.72,
+   "propeller_above_water_m": 1.35,
+   "roll_stiffness_m": -1.56
+  },
+  "1000 kg on the rear edge": {
+   "kg": 15117,
+   "draft_at_step_m": 1.07,
+   "nose_up_deg": 5.0,
+   "rear_edge_above_water_m": 0.2,
+   "side_door_sill_m": 0.74,
+   "propeller_above_water_m": 1.38,
+   "roll_stiffness_m": -1.55
+  }
+ },
+ "sealed_hull_m3": 74.7,
+ "whole_hull_m3": 90.1,
+ "wheel_bays_m3": 2.06,
+ "exits_x_z": {
+  "roof hatch": [
+   3.13,
+   3.5
+  ],
+  "cockpit side windows": [
+   2.03,
+   2.69
+  ],
+  "side door sill": [
+   6.76,
+   1.57
+  ],
+  "inner rear door sill": [
+   10.66,
+   1.57
+  ]
+ },
+ "generator_walls": {
+  "walls_x": [
+   0.0,
+   1.08,
+   4.21,
+   6.32,
+   8.43,
+   9.34,
+   11.65,
+   13.3,
+   15.54
+  ],
+  "sealed_share": {},
+  "sealed_m3": 0,
+  "foam_kg": 0,
+  "space_m3": [
+   0.82,
+   10.53,
+   6.51,
+   6.58,
+   2.86,
+   4.66,
+   3.14,
+   3.43
+  ],
+  "hold_m3": 36.1,
+  "pairs": 12,
+  "pairs_that_float": 9,
+  "worst": {
+   "pair": "5 + 6",
+   "floats": true,
+   "loading": "just after runway takeoff",
+   "deg": 10.7,
+   "roll_stiffness_m": -1.65,
+   "above_water_m": {
+    "roof hatch": 2.98,
+    "cockpit side windows": 2.38,
+    "side door sill": 0.37,
+    "inner rear door sill": -0.37
+   }
+  },
+  "lowest_hatch_m": 1.81,
+  "rows": [
+   {
+    "pair": "1 + 2",
+    "floats": true,
+    "loading": "leaving island water",
+    "deg": 2.7,
+    "roll_stiffness_m": -1.67,
+    "above_water_m": {
+     "roof hatch": 2.76,
+     "cockpit side windows": 2.01,
+     "side door sill": 0.66,
+     "inner rear door sill": 0.48
+    }
+   },
+   {
+    "pair": "2 + 3",
+    "floats": true,
+    "loading": "leaving island water",
+    "deg": -3.6,
+    "roll_stiffness_m": -1.54,
+    "above_water_m": {
+     "roof hatch": 1.81,
+     "cockpit side windows": 0.93,
+     "side door sill": 0.11,
+     "inner rear door sill": 0.36
+    }
+   },
+   {
+    "pair": "3 + 4",
+    "floats": true,
+    "loading": "leaving island water",
+    "deg": 0.5,
+    "roll_stiffness_m": -1.66,
+    "above_water_m": {
+     "roof hatch": 2.23,
+     "cockpit side windows": 1.44,
+     "side door sill": 0.28,
+     "inner rear door sill": 0.24
+    }
+   },
+   {
+    "pair": "4 + 5",
+    "floats": true,
+    "loading": "just after runway takeoff",
+    "deg": 3.2,
+    "roll_stiffness_m": -1.67,
+    "above_water_m": {
+     "roof hatch": 2.46,
+     "cockpit side windows": 1.71,
+     "side door sill": 0.33,
+     "inner rear door sill": 0.12
+    }
+   },
+   {
+    "pair": "5 + 6",
+    "floats": true,
+    "loading": "just after runway takeoff",
+    "deg": 10.7,
+    "roll_stiffness_m": -1.65,
+    "above_water_m": {
+     "roof hatch": 2.98,
+     "cockpit side windows": 2.38,
+     "side door sill": 0.37,
+     "inner rear door sill": -0.37
+    }
+   },
+   {
+    "pair": "6 + 7",
+    "floats": false,
+    "loading": "just after runway takeoff"
+   },
+   {
+    "pair": "7 + 8",
+    "floats": false,
+    "loading": "leaving island water"
+   },
+   {
+    "pair": "hold + 2",
+    "floats": true,
+    "loading": "leaving island water",
+    "deg": 2.7,
+    "roll_stiffness_m": -1.67,
+    "above_water_m": {
+     "roof hatch": 2.76,
+     "cockpit side windows": 2.01,
+     "side door sill": 0.66,
+     "inner rear door sill": 0.48
+    }
+   },
+   {
+    "pair": "hold + 3",
+    "floats": true,
+    "loading": "just after runway takeoff",
+    "deg": 1.9,
+    "roll_stiffness_m": -1.73,
+    "above_water_m": {
+     "roof hatch": 2.46,
+     "cockpit side windows": 1.69,
+     "side door sill": 0.41,
+     "inner rear door sill": 0.28
+    }
+   },
+   {
+    "pair": "hold + 4",
+    "floats": true,
+    "loading": "just after runway takeoff",
+    "deg": 3.2,
+    "roll_stiffness_m": -1.7,
+    "above_water_m": {
+     "roof hatch": 2.56,
+     "cockpit side windows": 1.82,
+     "side door sill": 0.44,
+     "inner rear door sill": 0.22
+    }
+   },
+   {
+    "pair": "hold + 5",
+    "floats": true,
+    "loading": "just after runway takeoff",
+    "deg": 4.2,
+    "roll_stiffness_m": -1.69,
+    "above_water_m": {
+     "roof hatch": 2.75,
+     "cockpit side windows": 2.03,
+     "side door sill": 0.56,
+     "inner rear door sill": 0.28
+    }
+   },
+   {
+    "pair": "hold + 6",
+    "floats": false,
+    "loading": "just after runway takeoff"
+   }
+  ]
+ },
+ "trials": {
+  "our walls, no foam": {
+   "walls_x": [
+    0,
+    1.55,
+    2.91,
+    4.6,
+    6.3,
+    7.8,
+    9.18,
+    10.72,
+    12.2,
+    13.8,
+    15.54
+   ],
+   "sealed_share": {},
+   "sealed_m3": 0,
+   "foam_kg": 0,
+   "space_m3": [
+    2.0,
+    5.82,
+    4.48,
+    5.56,
+    4.61,
+    4.61,
+    2.78,
+    3.21,
+    2.97,
+    2.49
+   ],
+   "hold_m3": 36.1,
+   "pairs": 16,
+   "pairs_that_float": 14,
+   "worst": {
+    "pair": "7 + 8",
+    "floats": true,
+    "loading": "just after runway takeoff",
+    "deg": 11.6,
+    "roll_stiffness_m": -1.68,
+    "above_water_m": {
+     "roof hatch": 3.13,
+     "cockpit side windows": 2.55,
+     "side door sill": 0.46,
+     "inner rear door sill": -0.34
+    }
+   },
+   "lowest_hatch_m": 2.08,
+   "rows": [
+    {
+     "pair": "1 + 2",
+     "floats": true,
+     "loading": "just after runway takeoff",
+     "deg": 4.0,
+     "roll_stiffness_m": -1.7,
+     "above_water_m": {
+      "roof hatch": 2.81,
+      "cockpit side windows": 2.08,
+      "side door sill": 0.63,
+      "inner rear door sill": 0.36
+     }
+    },
+    {
+     "pair": "2 + 3",
+     "floats": true,
+     "loading": "leaving island water",
+     "deg": 2.1,
+     "roll_stiffness_m": -1.69,
+     "above_water_m": {
+      "roof hatch": 2.67,
+      "cockpit side windows": 1.91,
+      "side door sill": 0.61,
+      "inner rear door sill": 0.47
+     }
+    },
+    {
+     "pair": "3 + 4",
+     "floats": true,
+     "loading": "just after runway takeoff",
+     "deg": -0.6,
+     "roll_stiffness_m": -1.72,
+     "above_water_m": {
+      "roof hatch": 2.08,
+      "cockpit side windows": 1.26,
+      "side door sill": 0.19,
+      "inner rear door sill": 0.23
+     }
+    },
+    {
+     "pair": "4 + 5",
+     "floats": true,
+     "loading": "leaving island water",
+     "deg": 1.3,
+     "roll_stiffness_m": -1.68,
+     "above_water_m": {
+      "roof hatch": 2.42,
+      "cockpit side windows": 1.64,
+      "side door sill": 0.42,
+      "inner rear door sill": 0.33
+     }
+    },
+    {
+     "pair": "5 + 6",
+     "floats": true,
+     "loading": "just after runway takeoff",
+     "deg": 3.2,
+     "roll_stiffness_m": -1.69,
+     "above_water_m": {
+      "roof hatch": 2.47,
+      "cockpit side windows": 1.72,
+      "side door sill": 0.34,
+      "inner rear door sill": 0.13
+     }
+    },
+    {
+     "pair": "6 + 7",
+     "floats": true,
+     "loading": "just after runway takeoff",
+     "deg": 4.4,
+     "roll_stiffness_m": -1.65,
+     "above_water_m": {
+      "roof hatch": 2.64,
+      "cockpit side windows": 1.92,
+      "side door sill": 0.43,
+      "inner rear door sill": 0.13
+     }
+    },
+    {
+     "pair": "7 + 8",
+     "floats": true,
+     "loading": "just after runway takeoff",
+     "deg": 11.6,
+     "roll_stiffness_m": -1.68,
+     "above_water_m": {
+      "roof hatch": 3.13,
+      "cockpit side windows": 2.55,
+      "side door sill": 0.46,
+      "inner rear door sill": -0.34
+     }
+    },
+    {
+     "pair": "8 + 9",
+     "floats": false,
+     "loading": "just after runway takeoff"
+    },
+    {
+     "pair": "9 + 10",
+     "floats": false,
+     "loading": "leaving island water"
+    },
+    {
+     "pair": "hold + 2",
+     "floats": true,
+     "loading": "just after runway takeoff",
+     "deg": 4.0,
+     "roll_stiffness_m": -1.7,
+     "above_water_m": {
+      "roof hatch": 2.81,
+      "cockpit side windows": 2.08,
+      "side door sill": 0.63,
+      "inner rear door sill": 0.36
+     }
+    },
+    {
+     "pair": "hold + 3",
+     "floats": true,
+     "loading": "leaving island water",
+     "deg": 2.5,
+     "roll_stiffness_m": -1.68,
+     "above_water_m": {
+      "roof hatch": 2.73,
+      "cockpit side windows": 1.97,
+      "side door sill": 0.64,
+      "inner rear door sill": 0.47
+     }
+    },
+    {
+     "pair": "hold + 4",
+     "floats": true,
+     "loading": "just after runway takeoff",
+     "deg": 2.4,
+     "roll_stiffness_m": -1.72,
+     "above_water_m": {
+      "roof hatch": 2.53,
+      "cockpit side windows": 1.77,
+      "side door sill": 0.45,
+      "inner rear door sill": 0.29
+     }
+    },
+    {
+     "pair": "hold + 5",
+     "floats": true,
+     "loading": "just after runway takeoff",
+     "deg": 3.3,
+     "roll_stiffness_m": -1.71,
+     "above_water_m": {
+      "roof hatch": 2.64,
+      "cockpit side windows": 1.9,
+      "side door sill": 0.5,
+      "inner rear door sill": 0.27
+     }
+    },
+    {
+     "pair": "hold + 6",
+     "floats": true,
+     "loading": "just after runway takeoff",
+     "deg": 4.0,
+     "roll_stiffness_m": -1.69,
+     "above_water_m": {
+      "roof hatch": 2.69,
+      "cockpit side windows": 1.96,
+      "side door sill": 0.51,
+      "inner rear door sill": 0.24
+     }
+    },
+    {
+     "pair": "hold + 7",
+     "floats": true,
+     "loading": "just after runway takeoff",
+     "deg": 4.5,
+     "roll_stiffness_m": -1.65,
+     "above_water_m": {
+      "roof hatch": 2.79,
+      "cockpit side windows": 2.07,
+      "side door sill": 0.58,
+      "inner rear door sill": 0.27
+     }
+    },
+    {
+     "pair": "hold + 8",
+     "floats": true,
+     "loading": "just after runway takeoff",
+     "deg": 5.3,
+     "roll_stiffness_m": -1.72,
+     "above_water_m": {
+      "roof hatch": 2.85,
+      "cockpit side windows": 2.14,
+      "side door sill": 0.58,
+      "inner rear door sill": 0.22
+     }
+    }
+   ]
+  },
+  "our walls, foam in the last two spaces only": {
+   "walls_x": [
+    0,
+    1.55,
+    2.91,
+    4.6,
+    6.3,
+    7.8,
+    9.18,
+    10.72,
+    12.2,
+    13.8,
+    15.54
+   ],
+   "sealed_share": {
+    "space 9": 0.6,
+    "space 10": 0.6
+   },
+   "sealed_m3": 3.28,
+   "foam_kg": 98,
+   "space_m3": [
+    2.0,
+    5.82,
+    4.48,
+    5.56,
+    4.61,
+    4.61,
+    2.78,
+    3.21,
+    2.97,
+    2.49
+   ],
+   "hold_m3": 36.1,
+   "pairs": 16,
+   "pairs_that_float": 16,
+   "worst": {
+    "pair": "7 + 8",
+    "floats": true,
+    "loading": "just after runway takeoff",
+    "deg": 11.6,
+    "roll_stiffness_m": -1.68,
+    "above_water_m": {
+     "roof hatch": 3.13,
+     "cockpit side windows": 2.55,
+     "side door sill": 0.46,
+     "inner rear door sill": -0.34
+    }
+   },
+   "lowest_hatch_m": 2.08,
+   "rows": [
+    {
+     "pair": "1 + 2",
+     "floats": true,
+     "loading": "just after runway takeoff",
+     "deg": 4.0,
+     "roll_stiffness_m": -1.7,
+     "above_water_m": {
+      "roof hatch": 2.81,
+      "cockpit side windows": 2.08,
+      "side door sill": 0.63,
+      "inner rear door sill": 0.36
+     }
+    },
+    {
+     "pair": "2 + 3",
+     "floats": true,
+     "loading": "leaving island water",
+     "deg": 2.1,
+     "roll_stiffness_m": -1.69,
+     "above_water_m": {
+      "roof hatch": 2.67,
+      "cockpit side windows": 1.91,
+      "side door sill": 0.61,
+      "inner rear door sill": 0.47
+     }
+    },
+    {
+     "pair": "3 + 4",
+     "floats": true,
+     "loading": "just after runway takeoff",
+     "deg": -0.6,
+     "roll_stiffness_m": -1.72,
+     "above_water_m": {
+      "roof hatch": 2.08,
+      "cockpit side windows": 1.26,
+      "side door sill": 0.19,
+      "inner rear door sill": 0.23
+     }
+    },
+    {
+     "pair": "4 + 5",
+     "floats": true,
+     "loading": "leaving island water",
+     "deg": 1.3,
+     "roll_stiffness_m": -1.68,
+     "above_water_m": {
+      "roof hatch": 2.42,
+      "cockpit side windows": 1.64,
+      "side door sill": 0.42,
+      "inner rear door sill": 0.33
+     }
+    },
+    {
+     "pair": "5 + 6",
+     "floats": true,
+     "loading": "just after runway takeoff",
+     "deg": 3.2,
+     "roll_stiffness_m": -1.69,
+     "above_water_m": {
+      "roof hatch": 2.47,
+      "cockpit side windows": 1.72,
+      "side door sill": 0.34,
+      "inner rear door sill": 0.13
+     }
+    },
+    {
+     "pair": "6 + 7",
+     "floats": true,
+     "loading": "just after runway takeoff",
+     "deg": 4.4,
+     "roll_stiffness_m": -1.65,
+     "above_water_m": {
+      "roof hatch": 2.64,
+      "cockpit side windows": 1.92,
+      "side door sill": 0.43,
+      "inner rear door sill": 0.13
+     }
+    },
+    {
+     "pair": "7 + 8",
+     "floats": true,
+     "loading": "just after runway takeoff",
+     "deg": 11.6,
+     "roll_stiffness_m": -1.68,
+     "above_water_m": {
+      "roof hatch": 3.13,
+      "cockpit side windows": 2.55,
+      "side door sill": 0.46,
+      "inner rear door sill": -0.34
+     }
+    },
+    {
+     "pair": "8 + 9",
+     "floats": true,
+     "loading": "just after runway takeoff",
+     "deg": 10.4,
+     "roll_stiffness_m": -1.74,
+     "above_water_m": {
+      "roof hatch": 3.13,
+      "cockpit side windows": 2.53,
+      "side door sill": 0.54,
+      "inner rear door sill": -0.17
+     }
+    },
+    {
+     "pair": "9 + 10",
+     "floats": true,
+     "loading": "just after runway takeoff",
+     "deg": 5.9,
+     "roll_stiffness_m": -1.77,
+     "above_water_m": {
+      "roof hatch": 2.93,
+      "cockpit side windows": 2.23,
+      "side door sill": 0.63,
+      "inner rear door sill": 0.22
+     }
+    },
+    {
+     "pair": "hold + 2",
+     "floats": true,
+     "loading": "just after runway takeoff",
+     "deg": 4.0,
+     "roll_stiffness_m": -1.7,
+     "above_water_m": {
+      "roof hatch": 2.81,
+      "cockpit side windows": 2.08,
+      "side door sill": 0.63,
+      "inner rear door sill": 0.36
+     }
+    },
+    {
+     "pair": "hold + 3",
+     "floats": true,
+     "loading": "leaving island water",
+     "deg": 2.5,
+     "roll_stiffness_m": -1.68,
+     "above_water_m": {
+      "roof hatch": 2.73,
+      "cockpit side windows": 1.97,
+      "side door sill": 0.64,
+      "inner rear door sill": 0.47
+     }
+    },
+    {
+     "pair": "hold + 4",
+     "floats": true,
+     "loading": "just after runway takeoff",
+     "deg": 2.4,
+     "roll_stiffness_m": -1.72,
+     "above_water_m": {
+      "roof hatch": 2.53,
+      "cockpit side windows": 1.77,
+      "side door sill": 0.45,
+      "inner rear door sill": 0.29
+     }
+    },
+    {
+     "pair": "hold + 5",
+     "floats": true,
+     "loading": "just after runway takeoff",
+     "deg": 3.3,
+     "roll_stiffness_m": -1.71,
+     "above_water_m": {
+      "roof hatch": 2.64,
+      "cockpit side windows": 1.9,
+      "side door sill": 0.5,
+      "inner rear door sill": 0.27
+     }
+    },
+    {
+     "pair": "hold + 6",
+     "floats": true,
+     "loading": "just after runway takeoff",
+     "deg": 4.0,
+     "roll_stiffness_m": -1.69,
+     "above_water_m": {
+      "roof hatch": 2.69,
+      "cockpit side windows": 1.96,
+      "side door sill": 0.51,
+      "inner rear door sill": 0.24
+     }
+    },
+    {
+     "pair": "hold + 7",
+     "floats": true,
+     "loading": "just after runway takeoff",
+     "deg": 4.5,
+     "roll_stiffness_m": -1.65,
+     "above_water_m": {
+      "roof hatch": 2.79,
+      "cockpit side windows": 2.07,
+      "side door sill": 0.58,
+      "inner rear door sill": 0.27
+     }
+    },
+    {
+     "pair": "hold + 8",
+     "floats": true,
+     "loading": "just after runway takeoff",
+     "deg": 5.3,
+     "roll_stiffness_m": -1.72,
+     "above_water_m": {
+      "roof hatch": 2.85,
+      "cockpit side windows": 2.14,
+      "side door sill": 0.58,
+      "inner rear door sill": 0.22
+     }
+    }
+   ]
+  },
+  "our walls, half foam in three stern spaces": {
+   "walls_x": [
+    0,
+    1.55,
+    2.91,
+    4.6,
+    6.3,
+    7.8,
+    9.18,
+    10.72,
+    12.2,
+    13.8,
+    15.54
+   ],
+   "sealed_share": {
+    "space 8": 0.5,
+    "space 9": 0.5,
+    "space 10": 0.5
+   },
+   "sealed_m3": 4.34,
+   "foam_kg": 130,
+   "space_m3": [
+    2.0,
+    5.82,
+    4.48,
+    5.56,
+    4.61,
+    4.61,
+    2.78,
+    3.21,
+    2.97,
+    2.49
+   ],
+   "hold_m3": 36.1,
+   "pairs": 16,
+   "pairs_that_float": 16,
+   "worst": {
+    "pair": "9 + 10",
+    "floats": true,
+    "loading": "just after runway takeoff",
+    "deg": 7.1,
+    "roll_stiffness_m": -1.78,
+    "above_water_m": {
+     "roof hatch": 3.0,
+     "cockpit side windows": 2.33,
+     "side door sill": 0.62,
+     "inner rear door sill": 0.13
+    }
+   },
+   "lowest_hatch_m": 2.08,
+   "rows": [
+    {
+     "pair": "1 + 2",
+     "floats": true,
+     "loading": "just after runway takeoff",
+     "deg": 4.0,
+     "roll_stiffness_m": -1.7,
+     "above_water_m": {
+      "roof hatch": 2.81,
+      "cockpit side windows": 2.08,
+      "side door sill": 0.63,
+      "inner rear door sill": 0.36
+     }
+    },
+    {
+     "pair": "2 + 3",
+     "floats": true,
+     "loading": "leaving island water",
+     "deg": 2.1,
+     "roll_stiffness_m": -1.69,
+     "above_water_m": {
+      "roof hatch": 2.67,
+      "cockpit side windows": 1.91,
+      "side door sill": 0.61,
+      "inner rear door sill": 0.47
+     }
+    },
+    {
+     "pair": "3 + 4",
+     "floats": true,
+     "loading": "just after runway takeoff",
+     "deg": -0.6,
+     "roll_stiffness_m": -1.72,
+     "above_water_m": {
+      "roof hatch": 2.08,
+      "cockpit side windows": 1.26,
+      "side door sill": 0.19,
+      "inner rear door sill": 0.23
+     }
+    },
+    {
+     "pair": "4 + 5",
+     "floats": true,
+     "loading": "leaving island water",
+     "deg": 1.3,
+     "roll_stiffness_m": -1.68,
+     "above_water_m": {
+      "roof hatch": 2.42,
+      "cockpit side windows": 1.64,
+      "side door sill": 0.42,
+      "inner rear door sill": 0.33
+     }
+    },
+    {
+     "pair": "5 + 6",
+     "floats": true,
+     "loading": "just after runway takeoff",
+     "deg": 3.2,
+     "roll_stiffness_m": -1.69,
+     "above_water_m": {
+      "roof hatch": 2.47,
+      "cockpit side windows": 1.72,
+      "side door sill": 0.34,
+      "inner rear door sill": 0.13
+     }
+    },
+    {
+     "pair": "6 + 7",
+     "floats": true,
+     "loading": "just after runway takeoff",
+     "deg": 4.4,
+     "roll_stiffness_m": -1.65,
+     "above_water_m": {
+      "roof hatch": 2.64,
+      "cockpit side windows": 1.92,
+      "side door sill": 0.43,
+      "inner rear door sill": 0.13
+     }
+    },
+    {
+     "pair": "7 + 8",
+     "floats": true,
+     "loading": "just after runway takeoff",
+     "deg": 5.1,
+     "roll_stiffness_m": -1.7,
+     "above_water_m": {
+      "roof hatch": 2.8,
+      "cockpit side windows": 2.09,
+      "side door sill": 0.55,
+      "inner rear door sill": 0.2
+     }
+    },
+    {
+     "pair": "8 + 9",
+     "floats": true,
+     "loading": "just after runway takeoff",
+     "deg": 5.8,
+     "roll_stiffness_m": -1.81,
+     "above_water_m": {
+      "roof hatch": 2.89,
+      "cockpit side windows": 2.19,
+      "side door sill": 0.59,
+      "inner rear door sill": 0.2
+     }
+    },
+    {
+     "pair": "9 + 10",
+     "floats": true,
+     "loading": "just after runway takeoff",
+     "deg": 7.1,
+     "roll_stiffness_m": -1.78,
+     "above_water_m": {
+      "roof hatch": 3.0,
+      "cockpit side windows": 2.33,
+      "side door sill": 0.62,
+      "inner rear door sill": 0.13
+     }
+    },
+    {
+     "pair": "hold + 2",
+     "floats": true,
+     "loading": "just after runway takeoff",
+     "deg": 4.0,
+     "roll_stiffness_m": -1.7,
+     "above_water_m": {
+      "roof hatch": 2.81,
+      "cockpit side windows": 2.08,
+      "side door sill": 0.63,
+      "inner rear door sill": 0.36
+     }
+    },
+    {
+     "pair": "hold + 3",
+     "floats": true,
+     "loading": "leaving island water",
+     "deg": 2.5,
+     "roll_stiffness_m": -1.68,
+     "above_water_m": {
+      "roof hatch": 2.73,
+      "cockpit side windows": 1.97,
+      "side door sill": 0.64,
+      "inner rear door sill": 0.47
+     }
+    },
+    {
+     "pair": "hold + 4",
+     "floats": true,
+     "loading": "just after runway takeoff",
+     "deg": 2.4,
+     "roll_stiffness_m": -1.72,
+     "above_water_m": {
+      "roof hatch": 2.53,
+      "cockpit side windows": 1.77,
+      "side door sill": 0.45,
+      "inner rear door sill": 0.29
+     }
+    },
+    {
+     "pair": "hold + 5",
+     "floats": true,
+     "loading": "just after runway takeoff",
+     "deg": 3.3,
+     "roll_stiffness_m": -1.71,
+     "above_water_m": {
+      "roof hatch": 2.64,
+      "cockpit side windows": 1.9,
+      "side door sill": 0.5,
+      "inner rear door sill": 0.27
+     }
+    },
+    {
+     "pair": "hold + 6",
+     "floats": true,
+     "loading": "just after runway takeoff",
+     "deg": 4.0,
+     "roll_stiffness_m": -1.69,
+     "above_water_m": {
+      "roof hatch": 2.69,
+      "cockpit side windows": 1.96,
+      "side door sill": 0.51,
+      "inner rear door sill": 0.24
+     }
+    },
+    {
+     "pair": "hold + 7",
+     "floats": true,
+     "loading": "just after runway takeoff",
+     "deg": 4.5,
+     "roll_stiffness_m": -1.65,
+     "above_water_m": {
+      "roof hatch": 2.79,
+      "cockpit side windows": 2.07,
+      "side door sill": 0.58,
+      "inner rear door sill": 0.27
+     }
+    },
+    {
+     "pair": "hold + 8",
+     "floats": true,
+     "loading": "just after runway takeoff",
+     "deg": 4.7,
+     "roll_stiffness_m": -1.74,
+     "above_water_m": {
+      "roof hatch": 2.84,
+      "cockpit side windows": 2.12,
+      "side door sill": 0.61,
+      "inner rear door sill": 0.3
+     }
+    }
+   ]
+  },
+  "the same with 70% foam": {
+   "walls_x": [
+    0,
+    1.55,
+    2.91,
+    4.6,
+    6.3,
+    7.8,
+    9.18,
+    10.72,
+    12.2,
+    13.8,
+    15.54
+   ],
+   "sealed_share": {
+    "space 8": 0.7,
+    "space 9": 0.7,
+    "space 10": 0.7
+   },
+   "sealed_m3": 6.07,
+   "foam_kg": 182,
+   "space_m3": [
+    2.0,
+    5.82,
+    4.48,
+    5.56,
+    4.61,
+    4.61,
+    2.78,
+    3.21,
+    2.97,
+    2.49
+   ],
+   "hold_m3": 36.1,
+   "pairs": 16,
+   "pairs_that_float": 16,
+   "worst": {
+    "pair": "9 + 10",
+    "floats": true,
+    "loading": "just after runway takeoff",
+    "deg": 5.3,
+    "roll_stiffness_m": -1.76,
+    "above_water_m": {
+     "roof hatch": 2.89,
+     "cockpit side windows": 2.19,
+     "side door sill": 0.63,
+     "inner rear door sill": 0.27
+    }
+   },
+   "lowest_hatch_m": 2.08,
+   "rows": [
+    {
+     "pair": "1 + 2",
+     "floats": true,
+     "loading": "just after runway takeoff",
+     "deg": 4.0,
+     "roll_stiffness_m": -1.7,
+     "above_water_m": {
+      "roof hatch": 2.81,
+      "cockpit side windows": 2.08,
+      "side door sill": 0.63,
+      "inner rear door sill": 0.36
+     }
+    },
+    {
+     "pair": "2 + 3",
+     "floats": true,
+     "loading": "leaving island water",
+     "deg": 2.1,
+     "roll_stiffness_m": -1.69,
+     "above_water_m": {
+      "roof hatch": 2.67,
+      "cockpit side windows": 1.91,
+      "side door sill": 0.61,
+      "inner rear door sill": 0.47
+     }
+    },
+    {
+     "pair": "3 + 4",
+     "floats": true,
+     "loading": "just after runway takeoff",
+     "deg": -0.6,
+     "roll_stiffness_m": -1.72,
+     "above_water_m": {
+      "roof hatch": 2.08,
+      "cockpit side windows": 1.26,
+      "side door sill": 0.19,
+      "inner rear door sill": 0.23
+     }
+    },
+    {
+     "pair": "4 + 5",
+     "floats": true,
+     "loading": "leaving island water",
+     "deg": 1.3,
+     "roll_stiffness_m": -1.68,
+     "above_water_m": {
+      "roof hatch": 2.42,
+      "cockpit side windows": 1.64,
+      "side door sill": 0.42,
+      "inner rear door sill": 0.33
+     }
+    },
+    {
+     "pair": "5 + 6",
+     "floats": true,
+     "loading": "just after runway takeoff",
+     "deg": 3.2,
+     "roll_stiffness_m": -1.69,
+     "above_water_m": {
+      "roof hatch": 2.47,
+      "cockpit side windows": 1.72,
+      "side door sill": 0.34,
+      "inner rear door sill": 0.13
+     }
+    },
+    {
+     "pair": "6 + 7",
+     "floats": true,
+     "loading": "just after runway takeoff",
+     "deg": 4.4,
+     "roll_stiffness_m": -1.65,
+     "above_water_m": {
+      "roof hatch": 2.64,
+      "cockpit side windows": 1.92,
+      "side door sill": 0.43,
+      "inner rear door sill": 0.13
+     }
+    },
+    {
+     "pair": "7 + 8",
+     "floats": true,
+     "loading": "just after runway takeoff",
+     "deg": 4.9,
+     "roll_stiffness_m": -1.69,
+     "above_water_m": {
+      "roof hatch": 2.79,
+      "cockpit side windows": 2.08,
+      "side door sill": 0.56,
+      "inner rear door sill": 0.23
+     }
+    },
+    {
+     "pair": "8 + 9",
+     "floats": true,
+     "loading": "just after runway takeoff",
+     "deg": 5.0,
+     "roll_stiffness_m": -1.77,
+     "above_water_m": {
+      "roof hatch": 2.86,
+      "cockpit side windows": 2.14,
+      "side door sill": 0.61,
+      "inner rear door sill": 0.28
+     }
+    },
+    {
+     "pair": "9 + 10",
+     "floats": true,
+     "loading": "just after runway takeoff",
+     "deg": 5.3,
+     "roll_stiffness_m": -1.76,
+     "above_water_m": {
+      "roof hatch": 2.89,
+      "cockpit side windows": 2.19,
+      "side door sill": 0.63,
+      "inner rear door sill": 0.27
+     }
+    },
+    {
+     "pair": "hold + 2",
+     "floats": true,
+     "loading": "just after runway takeoff",
+     "deg": 4.0,
+     "roll_stiffness_m": -1.7,
+     "above_water_m": {
+      "roof hatch": 2.81,
+      "cockpit side windows": 2.08,
+      "side door sill": 0.63,
+      "inner rear door sill": 0.36
+     }
+    },
+    {
+     "pair": "hold + 3",
+     "floats": true,
+     "loading": "leaving island water",
+     "deg": 2.5,
+     "roll_stiffness_m": -1.68,
+     "above_water_m": {
+      "roof hatch": 2.73,
+      "cockpit side windows": 1.97,
+      "side door sill": 0.64,
+      "inner rear door sill": 0.47
+     }
+    },
+    {
+     "pair": "hold + 4",
+     "floats": true,
+     "loading": "just after runway takeoff",
+     "deg": 2.4,
+     "roll_stiffness_m": -1.72,
+     "above_water_m": {
+      "roof hatch": 2.53,
+      "cockpit side windows": 1.77,
+      "side door sill": 0.45,
+      "inner rear door sill": 0.29
+     }
+    },
+    {
+     "pair": "hold + 5",
+     "floats": true,
+     "loading": "just after runway takeoff",
+     "deg": 3.3,
+     "roll_stiffness_m": -1.71,
+     "above_water_m": {
+      "roof hatch": 2.64,
+      "cockpit side windows": 1.9,
+      "side door sill": 0.5,
+      "inner rear door sill": 0.27
+     }
+    },
+    {
+     "pair": "hold + 6",
+     "floats": true,
+     "loading": "just after runway takeoff",
+     "deg": 4.0,
+     "roll_stiffness_m": -1.69,
+     "above_water_m": {
+      "roof hatch": 2.69,
+      "cockpit side windows": 1.96,
+      "side door sill": 0.51,
+      "inner rear door sill": 0.24
+     }
+    },
+    {
+     "pair": "hold + 7",
+     "floats": true,
+     "loading": "just after runway takeoff",
+     "deg": 4.5,
+     "roll_stiffness_m": -1.65,
+     "above_water_m": {
+      "roof hatch": 2.79,
+      "cockpit side windows": 2.07,
+      "side door sill": 0.58,
+      "inner rear door sill": 0.27
+     }
+    },
+    {
+     "pair": "hold + 8",
+     "floats": true,
+     "loading": "just after runway takeoff",
+     "deg": 4.4,
+     "roll_stiffness_m": -1.73,
+     "above_water_m": {
+      "roof hatch": 2.83,
+      "cockpit side windows": 2.11,
+      "side door sill": 0.62,
+      "inner rear door sill": 0.32
+     }
+    }
+   ]
+  }
+ },
+ "foam_position": {
+  "bottom": {
+   "7 + 8": 5.0,
+   "8 + 9": 5.2,
+   "9 + 10": 6.9
+  },
+  "top": {
+   "7 + 8": 5.3,
+   "8 + 9": 6.2,
+   "9 + 10": 7.4
+  }
+ },
+ "tip_floats": {
+  "drawn_m3": 1.08,
+  "needed_by_the_1_5_rule_m3": 0.22,
+  "lean_when_float_touches_deg": 1.0
+ }
+}

@@ -4,6 +4,7 @@
 |---|---|---|
 | [concept/](concept/) | The aircraft shown in the README, plus the scripts for its pictures | build123d and Blender |
 | [slim/](slim/) | The slimmer aircraft with wheels down, wing struts, inner door, rear deck and lifting cover | build123d and Blender |
+| [large/](large/README.md) | **The main design:** a 17-tonne Sea Duck with a real hold, wheels and watertight spaces. It can be drawn from 12 to 20 tonnes | build123d |
 | [layout/](layout/) | Hold, ramp, doors, engines, wheels, people and tanks placed inside the concept, with 25 fit checks | build123d |
 | [systems/](systems/README.md) | Electrical loads, wiring diagrams, hazards and a simulated cockpit | Python |
 | [energy/](energy/README.md) | Solar and energy calculations | Python |

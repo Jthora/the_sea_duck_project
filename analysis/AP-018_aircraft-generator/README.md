@@ -3,7 +3,7 @@
 **Class:** A explore &nbsp; **Status:** draft. A second AI agent checked it and [found errors](../../validation/V-15_generator-vs-real-aircraft/README.md)
 **Date:** 2026-12-29, about 22:10 to 22:32 CST &nbsp; **Prepared by:** AI agent (see [ai-use.md](ai-use.md)) &nbsp; **Checked by:** nobody yet
 
-> **Read this first.** The [check against real aircraft](../../validation/V-15_generator-vs-real-aircraft/README.md) missed its pass mark. The sums are right, but some rules are too kind and others too harsh. Together, the proposed fixes bring 17 tonnes down to about **1,000 to 1,500 kg** of cargo. The true figure could lie anywhere from none to 2,400 kg, mostly because [our weight sums are uncertain](../../validation/V-14_flying-boat-weights/README.md). The tables below are the first version, and they will be replaced once the other checks are in.
+> **Read this first.** The [check against real aircraft](../../validation/V-15_generator-vs-real-aircraft/README.md) missed its pass mark. The sums are right, but some rules are too kind and others too harsh. Together, the proposed fixes bring 17 tonnes down to about **1,000 to 1,500 kg** of cargo. The true figure could lie anywhere from none to 2,400 kg, mostly because [our weight sums are uncertain](../../validation/V-14_flying-boat-weights/README.md). The tables below are the first version. **[AP-022](../AP-022_generator-2/README.md) replaces them.**
 
 **The trip:** 650 nautical miles (nm) from Ecuador to the Galápagos with cargo, unload, and 650 back without refuelling.
 
@@ -114,7 +114,7 @@ All five are being worked on.
 4. **Design.** AP-006's hull shape, scaled by the cube root of the water weight. The tail keeps its proportions.
 5. **Method.** Weights from [AP-001](../AP-001_empty-weight/README.md), drag from [AP-007](../AP-007_drag/README.md), water takeoff from AP-002, and a trip flown in order. [generate.py](generate.py), [levers.py](levers.py), [candidates.py](candidates.py).
 6. **Inputs.** Written at the top of each script. "est" marks our estimates.
-7. **Assumptions.** Propeller factor 0.80, which [V-13](../../validation/V-13_propeller/README.md) supports in the climb. The 0.76 used for takeoff is too hopeful at low speed. A trial with the measured trend costs about 25 kg of cargo, and the next version will include it. 5% growth. A guessed 340 to 380 kg for the transport rules. Engines above 1,300 kW weigh 0.27 kg per kW.
+7. **Assumptions.** Propeller factor 0.80, which [V-13](../../validation/V-13_propeller/README.md) supports in the climb. The 0.76 used for takeoff is too hopeful at low speed. A trial with the measured trend costs about 25 kg of cargo, and AP-022 includes it. 5% growth. A guessed 340 to 380 kg for the transport rules. Engines above 1,300 kW weigh 0.27 kg per kW.
 8. **Verification.** At 8.6 tonnes it gives 6,154 kg empty and 18.7 m long. AP-010 and AP-011 give 6,200 kg and 18.6 m.
 9. **Validation.** None for the whole model.
 10. **Result.** [candidates.json](results/candidates.json), [levers.json](results/levers.json), [family.json](results/family.json).

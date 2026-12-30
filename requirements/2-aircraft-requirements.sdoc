@@ -42,7 +42,7 @@ First draft, taken from the ten day-one rules in the certification research. AC-
 UID: AC-1
 STATUS: Proposed
 BASIS: >>>
-docs/decisions.md; AP-018; AP-020; 14 CFR 25.25, 25.523
+docs/decisions.md; AP-020; AP-022; 14 CFR 25.25, 25.523
 <<<
 VERIFICATION: >>>
 Weight sheet at every revision; weighing.
@@ -50,7 +50,7 @@ Weight sheet at every revision; weighing.
 OWNER: Not assigned
 TITLE: Maximum takeoff weight
 STATEMENT: >>>
-Maximum takeoff weight shall not exceed 17,000 kg from a runway. Maximum takeoff weight from water is planned at 14,000 kg, and maximum water landing weight at 15,100 kg.
+Maximum takeoff weight shall not exceed 17,000 kg from a runway. Maximum takeoff weight from water is planned at 14,300 kg, and maximum water landing weight at 15,100 kg.
 <<<
 RATIONALE: >>>
 The owner lifted the 19,000 lb limit because it stopped the benchmark trip. The lighter water weight keeps the hull light. Weight will grow, so every revision is checked.
@@ -107,7 +107,7 @@ RELATIONS:
 UID: AC-4
 STATUS: Proposed
 BASIS: >>>
-14 CFR 25.121(b); AP-018
+14 CFR 25.121(b); AP-022
 <<<
 VERIFICATION: >>>
 Performance analysis, then flight test, including a hot day.

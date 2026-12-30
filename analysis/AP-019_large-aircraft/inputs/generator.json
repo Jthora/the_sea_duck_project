@@ -1,0 +1,553 @@
+{
+ "status": "estimate, not approved for any use",
+ "taken": "2026-12-29 22:34 CST",
+ "source": "analysis/AP-018_aircraft-generator, PACKAGE candidates",
+ "rows": [
+  {
+   "run_kg": 12000,
+   "water_kg": 9600.0,
+   "land_kg": 11400.0,
+   "length_scale": 1.0366247677657745,
+   "hull_width_m": 2.158252766488342,
+   "span_m": 27.303013486693104,
+   "wing_m2": 72.72727272727273,
+   "root_m": 3.047356437255897,
+   "tip_m": 1.9969419077472352,
+   "wing_x_m": 7.820297248025001,
+   "wing_z_m": 3.375136152923422,
+   "boom_y_m": 3.679499613184616,
+   "engine_z_m": 3.5968604257432077,
+   "prop_x_m": 5.327732993932198,
+   "prop_m": 3.2176800094523332,
+   "kw": 1120.322109375,
+   "engine_kg": 247.16595675756372,
+   "tail_x_m": 17.850678500926634,
+   "tail_chord_m": 1.2732699875088411,
+   "tail_m2": 14.871085431271187,
+   "fins_m2": 13.207712846019032,
+   "fin_rows": [
+    [
+     2.907051576970538,
+     17.891296980467317,
+     1.2956080574651365
+    ],
+    [
+     3.5968604257432077,
+     17.254625923886717,
+     2.1891308557169546
+    ],
+    [
+     6.159007578327411,
+     17.97091692536607,
+     1.5636648969406821
+    ],
+    [
+     6.602456123966985,
+     18.28925245365637,
+     1.116903497814773
+    ]
+   ],
+   "float_y_m": 10.64817525981031,
+   "empty_kg": 8025,
+   "kit_kg": 145.9299905705218,
+   "home_kg": 8476,
+   "trip": {
+    "cargo_kg": 880,
+    "cruise_kt": 145,
+    "start_kg": 12000,
+    "arrive_kg": 10635,
+    "leave_island_kg": 9755,
+    "fuel_kg": 2895,
+    "zero_fuel_kg": 9105
+   },
+   "strict_fuel_kg": 3208,
+   "groups_kg": {
+    "wing": 1257,
+    "tail": 287,
+    "engines": 494,
+    "propellers": 361,
+    "propulsion_systems": 177,
+    "fuel_system": 56,
+    "controls": 153,
+    "instruments": 45,
+    "electrical": 363,
+    "avionics": 181,
+    "hydraulics": 90,
+    "furnishings": 168,
+    "air_and_ice": 86,
+    "body": 1200,
+    "cargo_body": 323,
+    "gear": 825,
+    "nacelles": 151,
+    "floats": 175,
+    "mooring": 14,
+    "booms": 352,
+    "salt_protection": 43,
+    "legs_kneeling_ramps": 62,
+    "small_parts_left_out": 374,
+    "transport_rules_allowance": 268,
+    "growth": 375
+   },
+   "generator_worst_lean_deg": -16.61,
+   "fails": [
+    "25.1001 go-around soon after takeoff, %",
+    "leaves island water within limit, kg"
+   ]
+  },
+  {
+   "run_kg": 15000,
+   "water_kg": 12000.0,
+   "land_kg": 14250.0,
+   "length_scale": 1.1166701801104149,
+   "hull_width_m": 2.3249073149898836,
+   "span_m": 30.525697073419664,
+   "wing_m2": 90.9090909090909,
+   "root_m": 3.413671093793341,
+   "tip_m": 2.236989012220636,
+   "wing_x_m": 8.424159838752969,
+   "wing_z_m": 3.6357552057194886,
+   "boom_y_m": 3.963620804301917,
+   "engine_z_m": 3.874600438212009,
+   "prop_x_m": 5.739126390677478,
+   "prop_m": 3.579899653018569,
+   "kw": 1386.75234375,
+   "engine_kg": 374.4231328125,
+   "tail_x_m": 19.229060501501344,
+   "tail_chord_m": 1.5414092309954126,
+   "tail_m2": 19.392931318650884,
+   "fins_m2": 17.223777597343513,
+   "fin_rows": [
+    [
+     3.1315263815686105,
+     19.186415419009744,
+     1.5684514982058584
+    ],
+    [
+     3.874600438212009,
+     18.4409960978046,
+     2.6501421866236923
+    ],
+    [
+     6.63458979145892,
+     19.254307539867824,
+     1.8929587047312086
+    ],
+    [
+     7.112280256443963,
+     19.627017200470394,
+     1.352113360522292
+    ]
+   ],
+   "float_y_m": 11.905021858633669,
+   "empty_kg": 10020,
+   "kit_kg": 166.93079555429009,
+   "home_kg": 10525,
+   "trip": {
+    "cargo_kg": 1238,
+    "cruise_kt": 145,
+    "start_kg": 15000,
+    "arrive_kg": 13324,
+    "leave_island_kg": 12086,
+    "fuel_kg": 3542,
+    "zero_fuel_kg": 11458
+   },
+   "strict_fuel_kg": 3921,
+   "groups_kg": {
+    "wing": 1632,
+    "tail": 390,
+    "engines": 749,
+    "propellers": 463,
+    "propulsion_systems": 268,
+    "fuel_system": 64,
+    "controls": 177,
+    "instruments": 52,
+    "electrical": 421,
+    "avionics": 210,
+    "hydraulics": 104,
+    "furnishings": 180,
+    "air_and_ice": 86,
+    "body": 1474,
+    "cargo_body": 383,
+    "gear": 979,
+    "nacelles": 228,
+    "floats": 219,
+    "mooring": 16,
+    "booms": 409,
+    "salt_protection": 50,
+    "legs_kneeling_ramps": 72,
+    "small_parts_left_out": 434,
+    "transport_rules_allowance": 323,
+    "growth": 469
+   },
+   "generator_worst_lean_deg": -16.61,
+   "fails": [
+    "25.1001 go-around soon after takeoff, %",
+    "leaves island water within limit, kg"
+   ]
+  },
+  {
+   "run_kg": 17000,
+   "water_kg": 13600.0,
+   "land_kg": 16150.0,
+   "length_scale": 1.164244351424815,
+   "hull_width_m": 2.423956739666465,
+   "span_m": 32.497086116459826,
+   "wing_m2": 103.03030303030303,
+   "root_m": 3.6379834723090254,
+   "tip_m": 2.3839815935964443,
+   "wing_x_m": 8.783059387148803,
+   "wing_z_m": 3.7906514715058806,
+   "boom_y_m": 4.132485325382381,
+   "engine_z_m": 4.039672371093857,
+   "prop_x_m": 5.983633844147836,
+   "prop_m": 3.8023106633301267,
+   "kw": 1564.416533203125,
+   "engine_kg": 422.3924639648438,
+   "tail_x_m": 20.048287731535318,
+   "tail_chord_m": 1.7162930118723765,
+   "tail_m2": 22.513144498867813,
+   "fins_m2": 19.994986188211403,
+   "fin_rows": [
+    [
+     3.2649406834868167,
+     19.948260697521818,
+     1.746403415589436
+    ],
+    [
+     4.039672371093857,
+     19.13276305799961,
+     2.9508195642718054
+    ],
+    [
+     6.917247210777154,
+     20.00754903604812,
+     2.107728260194147
+    ],
+    [
+     7.415289009953109,
+     20.41529785580922,
+     1.505520185852962
+    ]
+   ],
+   "float_y_m": 12.673863585419333,
+   "empty_kg": 11218,
+   "kit_kg": 180.15215823213873,
+   "home_kg": 11758,
+   "trip": {
+    "cargo_kg": 1619,
+    "cruise_kt": 145,
+    "start_kg": 17000,
+    "arrive_kg": 15117,
+    "leave_island_kg": 13498,
+    "fuel_kg": 3963,
+    "zero_fuel_kg": 13037
+   },
+   "strict_fuel_kg": 4385,
+   "groups_kg": {
+    "wing": 1890,
+    "tail": 463,
+    "engines": 845,
+    "propellers": 534,
+    "propulsion_systems": 302,
+    "fuel_system": 69,
+    "controls": 193,
+    "instruments": 57,
+    "electrical": 458,
+    "avionics": 229,
+    "hydraulics": 113,
+    "furnishings": 188,
+    "air_and_ice": 86,
+    "body": 1655,
+    "cargo_body": 422,
+    "gear": 1077,
+    "nacelles": 257,
+    "floats": 248,
+    "mooring": 17,
+    "booms": 444,
+    "salt_protection": 54,
+    "legs_kneeling_ramps": 79,
+    "small_parts_left_out": 472,
+    "transport_rules_allowance": 361,
+    "growth": 526
+   },
+   "generator_worst_lean_deg": -16.61,
+   "fails": [
+    "25.1001 go-around soon after takeoff, %"
+   ]
+  },
+  {
+   "run_kg": 20000,
+   "water_kg": 16000.0,
+   "land_kg": 19000.0,
+   "length_scale": 1.2290545652448832,
+   "hull_width_m": 2.5588916048398467,
+   "span_m": 35.24803884507963,
+   "wing_m2": 121.21212121212122,
+   "root_m": 3.9512579521494593,
+   "tip_m": 2.5892713095524864,
+   "wing_x_m": 9.2719876402074,
+   "wing_z_m": 4.001666394691889,
+   "boom_y_m": 4.362529179336713,
+   "engine_z_m": 4.2645495885037645,
+   "prop_x_m": 6.316725938076078,
+   "prop_m": 4.113591748038052,
+   "kw": 1831.04736328125,
+   "engine_kg": 494.38278808593753,
+   "tail_x_m": 21.164319613516884,
+   "tail_chord_m": 1.9739476446958528,
+   "tail_m2": 27.334263649332698,
+   "fins_m2": 24.276849649360273,
+   "fin_rows": [
+    [
+     3.446690763311262,
+     20.976245597731456,
+     2.0085783051291135
+    ],
+    [
+     4.2645495885037645,
+     20.05846959271338,
+     3.393804722459537
+    ],
+    [
+     7.302310939218775,
+     21.021769781028866,
+     2.424146230328241
+    ],
+    [
+     7.828077326842527,
+     21.480657783537897,
+     1.731533021663029
+    ]
+   ],
+   "float_y_m": 13.746735149581054,
+   "empty_kg": 13013,
+   "kit_kg": 199.05105152471347,
+   "home_kg": 13606,
+   "trip": {
+    "cargo_kg": 2191,
+    "cruise_kt": 145,
+    "start_kg": 20000,
+    "arrive_kg": 17805,
+    "leave_island_kg": 15614,
+    "fuel_kg": 4595,
+    "zero_fuel_kg": 15405
+   },
+   "strict_fuel_kg": 5083,
+   "groups_kg": {
+    "wing": 2289,
+    "tail": 580,
+    "engines": 989,
+    "propellers": 642,
+    "propulsion_systems": 354,
+    "fuel_system": 76,
+    "controls": 215,
+    "instruments": 63,
+    "electrical": 510,
+    "avionics": 255,
+    "hydraulics": 126,
+    "furnishings": 199,
+    "air_and_ice": 86,
+    "body": 1924,
+    "cargo_body": 478,
+    "gear": 1221,
+    "nacelles": 301,
+    "floats": 292,
+    "mooring": 19,
+    "booms": 495,
+    "salt_protection": 60,
+    "legs_kneeling_ramps": 88,
+    "small_parts_left_out": 526,
+    "transport_rules_allowance": 417,
+    "growth": 610
+   },
+   "generator_worst_lean_deg": -16.61,
+   "fails": [
+    "25.1001 go-around soon after takeoff, %"
+   ]
+  }
+ ],
+ "wider_hull_17t": [
+  {
+   "run_kg": 17000,
+   "water_kg": 13600.0,
+   "land_kg": 16150.0,
+   "length_scale": 1.164244351424815,
+   "hull_width_m": 2.5451545766497885,
+   "span_m": 32.497086116459826,
+   "wing_m2": 103.03030303030303,
+   "root_m": 3.6379834723090254,
+   "tip_m": 2.3839815935964443,
+   "wing_x_m": 8.783059387148803,
+   "wing_z_m": 3.7906514715058806,
+   "boom_y_m": 4.132485325382381,
+   "engine_z_m": 4.039672371093857,
+   "prop_x_m": 5.983633844147836,
+   "prop_m": 3.8068564063715797,
+   "kw": 1568.15935546875,
+   "engine_kg": 423.4030259765625,
+   "tail_x_m": 20.048287731535318,
+   "tail_chord_m": 1.7162930118723765,
+   "tail_m2": 22.513144498867813,
+   "fins_m2": 19.994986188211403,
+   "fin_rows": [
+    [
+     3.2649406834868167,
+     19.948260697521818,
+     1.746403415589436
+    ],
+    [
+     4.039672371093857,
+     19.13276305799961,
+     2.9508195642718054
+    ],
+    [
+     6.917247210777154,
+     20.00754903604812,
+     2.107728260194147
+    ],
+    [
+     7.415289009953109,
+     20.41529785580922,
+     1.505520185852962
+    ]
+   ],
+   "float_y_m": 12.673863585419333,
+   "empty_kg": 11306,
+   "kit_kg": 180.15215823213873,
+   "home_kg": 11849,
+   "trip": {
+    "cargo_kg": 1504,
+    "cruise_kt": 145,
+    "start_kg": 17000,
+    "arrive_kg": 15108,
+    "leave_island_kg": 13604,
+    "fuel_kg": 3989,
+    "zero_fuel_kg": 13011
+   },
+   "strict_fuel_kg": 4416,
+   "groups_kg": {
+    "wing": 1890,
+    "tail": 463,
+    "engines": 847,
+    "propellers": 535,
+    "propulsion_systems": 303,
+    "fuel_system": 69,
+    "controls": 193,
+    "instruments": 57,
+    "electrical": 458,
+    "avionics": 229,
+    "hydraulics": 113,
+    "furnishings": 188,
+    "air_and_ice": 86,
+    "body": 1715,
+    "cargo_body": 438,
+    "gear": 1077,
+    "nacelles": 258,
+    "floats": 248,
+    "mooring": 17,
+    "booms": 444,
+    "salt_protection": 54,
+    "legs_kneeling_ramps": 79,
+    "small_parts_left_out": 472,
+    "transport_rules_allowance": 363,
+    "growth": 530
+   },
+   "generator_worst_lean_deg": -15.92,
+   "fails": [
+    "25.1001 go-around soon after takeoff, %",
+    "leaves island water within limit, kg"
+   ]
+  },
+  {
+   "run_kg": 17000,
+   "water_kg": 13600.0,
+   "land_kg": 16150.0,
+   "length_scale": 1.164244351424815,
+   "hull_width_m": 2.6663524136331116,
+   "span_m": 32.497086116459826,
+   "wing_m2": 103.03030303030303,
+   "root_m": 3.6379834723090254,
+   "tip_m": 2.3839815935964443,
+   "wing_x_m": 8.783059387148803,
+   "wing_z_m": 3.7906514715058806,
+   "boom_y_m": 4.132485325382381,
+   "engine_z_m": 4.039672371093857,
+   "prop_x_m": 5.983633844147836,
+   "prop_m": 3.8114471454749466,
+   "kw": 1571.9437646484375,
+   "engine_kg": 424.42481645507814,
+   "tail_x_m": 20.048287731535318,
+   "tail_chord_m": 1.7162930118723765,
+   "tail_m2": 22.513144498867813,
+   "fins_m2": 19.994986188211403,
+   "fin_rows": [
+    [
+     3.2649406834868167,
+     19.948260697521818,
+     1.746403415589436
+    ],
+    [
+     4.039672371093857,
+     19.13276305799961,
+     2.9508195642718054
+    ],
+    [
+     6.917247210777154,
+     20.00754903604812,
+     2.107728260194147
+    ],
+    [
+     7.415289009953109,
+     20.41529785580922,
+     1.505520185852962
+    ]
+   ],
+   "float_y_m": 12.673863585419333,
+   "empty_kg": 11395,
+   "kit_kg": 180.15215823213873,
+   "home_kg": 11941,
+   "trip": {
+    "cargo_kg": 1389,
+    "cruise_kt": 145,
+    "start_kg": 17000,
+    "arrive_kg": 15100,
+    "leave_island_kg": 13711,
+    "fuel_kg": 4016,
+    "zero_fuel_kg": 12984
+   },
+   "strict_fuel_kg": 4447,
+   "groups_kg": {
+    "wing": 1890,
+    "tail": 463,
+    "engines": 849,
+    "propellers": 537,
+    "propulsion_systems": 304,
+    "fuel_system": 69,
+    "controls": 193,
+    "instruments": 57,
+    "electrical": 458,
+    "avionics": 229,
+    "hydraulics": 113,
+    "furnishings": 188,
+    "air_and_ice": 86,
+    "body": 1776,
+    "cargo_body": 455,
+    "gear": 1077,
+    "nacelles": 259,
+    "floats": 248,
+    "mooring": 17,
+    "booms": 444,
+    "salt_protection": 54,
+    "legs_kneeling_ramps": 79,
+    "small_parts_left_out": 472,
+    "transport_rules_allowance": 366,
+    "growth": 534
+   },
+   "generator_worst_lean_deg": -15.3,
+   "fails": [
+    "25.1001 go-around soon after takeoff, %",
+    "leaves island water within limit, kg"
+   ]
+  }
+ ]
+}

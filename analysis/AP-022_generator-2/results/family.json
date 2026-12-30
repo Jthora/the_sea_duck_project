@@ -1,0 +1,2731 @@
+{
+ "status": "estimate, not approved for any use",
+ "best": [
+  {
+   "engine": "CT7-9C3",
+   "built_for_kg": 12000,
+   "wing_aspect": 10.25,
+   "span_m": 27.3,
+   "climb_limited_kg": 12000,
+   "empty_kg": 8804,
+   "drag_m2": 2.84,
+   "prop_m": 3.47,
+   "water_limit_kg": 10094,
+   "water_landing_limit_kg": 10659,
+   "trips": {
+    "strict": {
+     "cargo_kg": -640,
+     "speed_kt_eas": 115,
+     "fuel_kg": 3636,
+     "island_arrival_kg": 10393,
+     "island_departure_kg": 11033
+    },
+    "expected": {
+     "cargo_kg": -257,
+     "speed_kt_eas": 115,
+     "fuel_kg": 3253,
+     "island_arrival_kg": 10554,
+     "island_departure_kg": 10811
+    },
+    "adverse": {
+     "cargo_kg": -734,
+     "speed_kt_eas": 115,
+     "fuel_kg": 3730,
+     "island_arrival_kg": 10393,
+     "island_departure_kg": 11127
+    }
+   },
+   "checks": {
+    "25.121a wheels down, %": [
+     3.98,
+     0,
+     true
+    ],
+    "25.121b after takeoff, %": [
+     4.86,
+     2.4,
+     true
+    ],
+    "25.121c wheels and flaps up, %": [
+     5.38,
+     1.2,
+     true
+    ],
+    "25.121d go-around on approach, %": [
+     5.11,
+     2.1,
+     true
+    ],
+    "25.1001 go-around soon after takeoff, %": [
+     4.43,
+     2.1,
+     true
+    ],
+    "25.149 rudder strength, ratio": [
+     1.76,
+     1,
+     true
+    ],
+    "water takeoff, hot day, spare thrust %": [
+     95.56,
+     25,
+     true
+    ],
+    "25.925 propeller to hull, m": [
+     0.91,
+     0.15,
+     true
+    ],
+    "25.925 propeller above still water, m": [
+     1.25,
+     0.457,
+     true
+    ],
+    "fuel fits in the wing, kg": [
+     3802.0,
+     0,
+     true
+    ],
+    "lands within limit": [
+     846.0,
+     -1,
+     true
+    ],
+    "leaves island water within limit, kg": [
+     -1032.88,
+     0,
+     false
+    ],
+    "lands on island water with cargo, kg to spare": [
+     104.82,
+     0,
+     true
+    ]
+   },
+   "fails": [
+    "leaves island water within limit, kg"
+   ],
+   "groups_kg": {
+    "wing": 1257,
+    "tail": 283,
+    "engines": 732,
+    "propellers": 432,
+    "propulsion_systems": 262,
+    "fuel_system": 56,
+    "controls": 153,
+    "instruments": 45,
+    "electrical": 363,
+    "avionics": 181,
+    "hydraulics": 90,
+    "furnishings": 168,
+    "air_and_ice": 196,
+    "body": 1236,
+    "cargo_body": 329,
+    "gear": 825,
+    "nacelles": 223,
+    "floats": 175,
+    "mooring": 14,
+    "booms": 364,
+    "salt_protection": 44,
+    "legs_kneeling_ramps": 62,
+    "small_parts_left_out": 374,
+    "transport_rules_allowance": 269,
+    "growth": 401,
+    "trapped_fuel_and_oil": 52,
+    "stronger_hull_frames": 66,
+    "stern_foam": 96
+   },
+   "one_engine_ceiling_m": {
+    "full": 3600,
+    "85% weight": 4400
+   },
+   "length_m": 19.8,
+   "hull_m": [
+    14.1,
+    2.19,
+    3.32
+   ]
+  },
+  {
+   "engine": "CT7-9C3",
+   "built_for_kg": 14000,
+   "wing_aspect": 10.25,
+   "span_m": 29.5,
+   "climb_limited_kg": 14000,
+   "empty_kg": 9812,
+   "drag_m2": 3.21,
+   "prop_m": 3.47,
+   "water_limit_kg": 11776,
+   "water_landing_limit_kg": 12435,
+   "trips": {
+    "strict": {
+     "cargo_kg": 72,
+     "speed_kt_eas": 115,
+     "fuel_kg": 3917,
+     "island_arrival_kg": 12236,
+     "island_departure_kg": 12164
+    },
+    "expected": {
+     "cargo_kg": 482,
+     "speed_kt_eas": 115,
+     "fuel_kg": 3506,
+     "island_arrival_kg": 12412,
+     "island_departure_kg": 11930
+    },
+    "adverse": {
+     "cargo_kg": -28,
+     "speed_kt_eas": 115,
+     "fuel_kg": 4016,
+     "island_arrival_kg": 12236,
+     "island_departure_kg": 12264
+    }
+   },
+   "checks": {
+    "25.121a wheels down, %": [
+     1.97,
+     0,
+     true
+    ],
+    "25.121b after takeoff, %": [
+     2.84,
+     2.4,
+     true
+    ],
+    "25.121c wheels and flaps up, %": [
+     3.57,
+     1.2,
+     true
+    ],
+    "25.121d go-around on approach, %": [
+     3.05,
+     2.1,
+     true
+    ],
+    "25.1001 go-around soon after takeoff, %": [
+     2.46,
+     2.1,
+     true
+    ],
+    "25.149 rudder strength, ratio": [
+     2.11,
+     1,
+     true
+    ],
+    "water takeoff, hot day, spare thrust %": [
+     68.37,
+     25,
+     true
+    ],
+    "25.925 propeller to hull, m": [
+     1.05,
+     0.15,
+     true
+    ],
+    "25.925 propeller above still water, m": [
+     1.4,
+     0.457,
+     true
+    ],
+    "fuel fits in the wing, kg": [
+     5475.4,
+     0,
+     true
+    ],
+    "lands within limit": [
+     888.0,
+     -1,
+     true
+    ],
+    "leaves island water within limit, kg": [
+     -487.53,
+     0,
+     false
+    ],
+    "lands on island water with cargo, kg to spare": [
+     23.29,
+     0,
+     true
+    ]
+   },
+   "fails": [
+    "leaves island water within limit, kg"
+   ],
+   "groups_kg": {
+    "wing": 1505,
+    "tail": 349,
+    "engines": 732,
+    "propellers": 432,
+    "propulsion_systems": 262,
+    "fuel_system": 61,
+    "controls": 169,
+    "instruments": 50,
+    "electrical": 402,
+    "avionics": 201,
+    "hydraulics": 100,
+    "furnishings": 176,
+    "air_and_ice": 211,
+    "body": 1425,
+    "cargo_body": 370,
+    "gear": 928,
+    "nacelles": 223,
+    "floats": 204,
+    "mooring": 15,
+    "booms": 404,
+    "salt_protection": 49,
+    "legs_kneeling_ramps": 69,
+    "small_parts_left_out": 415,
+    "transport_rules_allowance": 306,
+    "growth": 447,
+    "trapped_fuel_and_oil": 58,
+    "stronger_hull_frames": 77,
+    "stern_foam": 112
+   },
+   "one_engine_ceiling_m": {
+    "full": 2500,
+    "85% weight": 3400
+   },
+   "length_m": 20.9,
+   "hull_m": [
+    14.8,
+    2.31,
+    3.49
+   ]
+  },
+  {
+   "engine": "CT7-9C",
+   "built_for_kg": 15000,
+   "wing_aspect": 10.25,
+   "span_m": 30.5,
+   "climb_limited_kg": 15000,
+   "empty_kg": 10346,
+   "drag_m2": 3.39,
+   "prop_m": 3.59,
+   "water_limit_kg": 12618,
+   "water_landing_limit_kg": 13324,
+   "trips": {
+    "strict": {
+     "cargo_kg": 312,
+     "speed_kt_eas": 115,
+     "fuel_kg": 4141,
+     "island_arrival_kg": 13126,
+     "island_departure_kg": 12814
+    },
+    "expected": {
+     "cargo_kg": 745,
+     "speed_kt_eas": 115,
+     "fuel_kg": 3708,
+     "island_arrival_kg": 13313,
+     "island_departure_kg": 12568
+    },
+    "adverse": {
+     "cargo_kg": 208,
+     "speed_kt_eas": 115,
+     "fuel_kg": 4246,
+     "island_arrival_kg": 13126,
+     "island_departure_kg": 12918
+    }
+   },
+   "checks": {
+    "25.121a wheels down, %": [
+     1.99,
+     0,
+     true
+    ],
+    "25.121b after takeoff, %": [
+     2.84,
+     2.4,
+     true
+    ],
+    "25.121c wheels and flaps up, %": [
+     2.9,
+     1.2,
+     true
+    ],
+    "25.121d go-around on approach, %": [
+     3.05,
+     2.1,
+     true
+    ],
+    "25.1001 go-around soon after takeoff, %": [
+     2.47,
+     2.1,
+     true
+    ],
+    "25.149 rudder strength, ratio": [
+     2.14,
+     1,
+     true
+    ],
+    "water takeoff, hot day, spare thrust %": [
+     68.19,
+     25,
+     true
+    ],
+    "25.925 propeller to hull, m": [
+     1.05,
+     0.15,
+     true
+    ],
+    "25.925 propeller above still water, m": [
+     1.42,
+     0.457,
+     true
+    ],
+    "fuel fits in the wing, kg": [
+     6280.29,
+     0,
+     true
+    ],
+    "lands within limit": [
+     937.0,
+     -1,
+     true
+    ],
+    "leaves island water within limit, kg": [
+     -300.35,
+     0,
+     false
+    ],
+    "lands on island water with cargo, kg to spare": [
+     10.53,
+     0,
+     true
+    ]
+   },
+   "fails": [
+    "leaves island water within limit, kg"
+   ],
+   "groups_kg": {
+    "wing": 1632,
+    "tail": 384,
+    "engines": 730,
+    "propellers": 466,
+    "propulsion_systems": 261,
+    "fuel_system": 64,
+    "controls": 177,
+    "instruments": 52,
+    "electrical": 421,
+    "avionics": 210,
+    "hydraulics": 104,
+    "furnishings": 180,
+    "air_and_ice": 218,
+    "body": 1519,
+    "cargo_body": 391,
+    "gear": 979,
+    "nacelles": 222,
+    "floats": 219,
+    "mooring": 16,
+    "booms": 423,
+    "salt_protection": 52,
+    "legs_kneeling_ramps": 72,
+    "small_parts_left_out": 434,
+    "transport_rules_allowance": 325,
+    "growth": 471,
+    "trapped_fuel_and_oil": 60,
+    "stronger_hull_frames": 83,
+    "stern_foam": 120
+   },
+   "one_engine_ceiling_m": {
+    "full": 2000,
+    "85% weight": 2900
+   },
+   "length_m": 21.5,
+   "hull_m": [
+    15.2,
+    2.36,
+    3.57
+   ]
+  },
+  {
+   "engine": "CT7-9C",
+   "built_for_kg": 16000,
+   "wing_aspect": 12,
+   "span_m": 34.1,
+   "climb_limited_kg": 16000,
+   "empty_kg": 11082,
+   "drag_m2": 3.63,
+   "prop_m": 3.59,
+   "water_limit_kg": 13459,
+   "water_landing_limit_kg": 14212,
+   "trips": {
+    "strict": {
+     "cargo_kg": 516,
+     "speed_kt_eas": 115,
+     "fuel_kg": 4202,
+     "island_arrival_kg": 14101,
+     "island_departure_kg": 13585
+    },
+    "expected": {
+     "cargo_kg": 954,
+     "speed_kt_eas": 115,
+     "fuel_kg": 3764,
+     "island_arrival_kg": 14291,
+     "island_departure_kg": 13337
+    },
+    "adverse": {
+     "cargo_kg": 410,
+     "speed_kt_eas": 115,
+     "fuel_kg": 4308,
+     "island_arrival_kg": 14101,
+     "island_departure_kg": 13691
+    }
+   },
+   "checks": {
+    "25.121a wheels down, %": [
+     2.15,
+     0,
+     true
+    ],
+    "25.121b after takeoff, %": [
+     2.94,
+     2.4,
+     true
+    ],
+    "25.121c wheels and flaps up, %": [
+     2.86,
+     1.2,
+     true
+    ],
+    "25.121d go-around on approach, %": [
+     2.99,
+     2.1,
+     true
+    ],
+    "25.1001 go-around soon after takeoff, %": [
+     2.45,
+     2.1,
+     true
+    ],
+    "25.149 rudder strength, ratio": [
+     2.5,
+     1,
+     true
+    ],
+    "water takeoff, hot day, spare thrust %": [
+     58.8,
+     25,
+     true
+    ],
+    "25.925 propeller to hull, m": [
+     1.12,
+     0.15,
+     true
+    ],
+    "25.925 propeller above still water, m": [
+     1.49,
+     0.457,
+     true
+    ],
+    "fuel fits in the wing, kg": [
+     6409.41,
+     0,
+     true
+    ],
+    "lands within limit": [
+     909.0,
+     -1,
+     true
+    ],
+    "leaves island water within limit, kg": [
+     -232.18,
+     0,
+     false
+    ],
+    "lands on island water with cargo, kg to spare": [
+     -79.24,
+     0,
+     false
+    ]
+   },
+   "fails": [
+    "leaves island water within limit, kg",
+    "lands on island water with cargo, kg to spare"
+   ],
+   "groups_kg": {
+    "wing": 1935,
+    "tail": 450,
+    "engines": 730,
+    "propellers": 466,
+    "propulsion_systems": 261,
+    "fuel_system": 66,
+    "controls": 185,
+    "instruments": 54,
+    "electrical": 440,
+    "avionics": 219,
+    "hydraulics": 109,
+    "furnishings": 184,
+    "air_and_ice": 231,
+    "body": 1612,
+    "cargo_body": 411,
+    "gear": 1028,
+    "nacelles": 222,
+    "floats": 233,
+    "mooring": 17,
+    "booms": 441,
+    "salt_protection": 54,
+    "legs_kneeling_ramps": 76,
+    "small_parts_left_out": 453,
+    "transport_rules_allowance": 355,
+    "growth": 504,
+    "trapped_fuel_and_oil": 63,
+    "stronger_hull_frames": 88,
+    "stern_foam": 128
+   },
+   "one_engine_ceiling_m": {
+    "full": 1800,
+    "85% weight": 2700
+   },
+   "length_m": 22.0,
+   "hull_m": [
+    15.5,
+    2.42,
+    3.65
+   ]
+  },
+  {
+   "engine": "CT7-9C",
+   "built_for_kg": 17000,
+   "wing_aspect": 12,
+   "span_m": 35.2,
+   "climb_limited_kg": 16836,
+   "empty_kg": 11598,
+   "drag_m2": 3.82,
+   "prop_m": 3.59,
+   "water_limit_kg": 14300,
+   "water_landing_limit_kg": 15100,
+   "trips": {
+    "strict": {
+     "cargo_kg": 696,
+     "speed_kt_eas": 115,
+     "fuel_kg": 4342,
+     "island_arrival_kg": 14867,
+     "island_departure_kg": 14171
+    },
+    "expected": {
+     "cargo_kg": 1148,
+     "speed_kt_eas": 115,
+     "fuel_kg": 3890,
+     "island_arrival_kg": 15064,
+     "island_departure_kg": 13916
+    },
+    "adverse": {
+     "cargo_kg": 587,
+     "speed_kt_eas": 115,
+     "fuel_kg": 4451,
+     "island_arrival_kg": 14867,
+     "island_departure_kg": 14281
+    }
+   },
+   "checks": {
+    "25.121a wheels down, %": [
+     1.62,
+     0,
+     true
+    ],
+    "25.121b after takeoff, %": [
+     2.4,
+     2.4,
+     true
+    ],
+    "25.121c wheels and flaps up, %": [
+     2.41,
+     1.2,
+     true
+    ],
+    "25.121d go-around on approach, %": [
+     2.31,
+     2.1,
+     true
+    ],
+    "25.1001 go-around soon after takeoff, %": [
+     1.93,
+     2.1,
+     false
+    ],
+    "25.149 rudder strength, ratio": [
+     2.65,
+     1,
+     true
+    ],
+    "water takeoff, hot day, spare thrust %": [
+     49.7,
+     25,
+     true
+    ],
+    "25.925 propeller to hull, m": [
+     1.18,
+     0.15,
+     true
+    ],
+    "25.925 propeller above still water, m": [
+     1.56,
+     0.457,
+     true
+    ],
+    "fuel fits in the wing, kg": [
+     7286.7,
+     0,
+     true
+    ],
+    "lands within limit": [
+     1086.0,
+     -1,
+     true
+    ],
+    "leaves island water within limit, kg": [
+     19.0,
+     0,
+     true
+    ],
+    "lands on island water with cargo, kg to spare": [
+     36.0,
+     0,
+     true
+    ]
+   },
+   "fails": [
+    "25.1001 go-around soon after takeoff, %"
+   ],
+   "groups_kg": {
+    "wing": 2077,
+    "tail": 490,
+    "engines": 730,
+    "propellers": 466,
+    "propulsion_systems": 261,
+    "fuel_system": 69,
+    "controls": 193,
+    "instruments": 57,
+    "electrical": 458,
+    "avionics": 229,
+    "hydraulics": 113,
+    "furnishings": 188,
+    "air_and_ice": 238,
+    "body": 1705,
+    "cargo_body": 430,
+    "gear": 1077,
+    "nacelles": 222,
+    "floats": 248,
+    "mooring": 17,
+    "booms": 460,
+    "salt_protection": 56,
+    "legs_kneeling_ramps": 79,
+    "small_parts_left_out": 472,
+    "transport_rules_allowance": 375,
+    "growth": 528,
+    "trapped_fuel_and_oil": 66,
+    "stronger_hull_frames": 94,
+    "stern_foam": 136
+   },
+   "one_engine_ceiling_m": {
+    "full": 1000,
+    "85% weight": 2300
+   },
+   "length_m": 22.5,
+   "hull_m": [
+    15.8,
+    2.46,
+    3.73
+   ]
+  },
+  {
+   "engine": "PW119C",
+   "built_for_kg": 18000,
+   "wing_aspect": 10.25,
+   "span_m": 33.4,
+   "climb_limited_kg": 18000,
+   "empty_kg": 12102,
+   "drag_m2": 3.95,
+   "prop_m": 3.88,
+   "water_limit_kg": 15141,
+   "water_landing_limit_kg": 15988,
+   "trips": {
+    "strict": {
+     "cargo_kg": 479,
+     "speed_kt_eas": 115,
+     "fuel_kg": 5220,
+     "island_arrival_kg": 15638,
+     "island_departure_kg": 15159
+    },
+    "expected": {
+     "cargo_kg": 1026,
+     "speed_kt_eas": 115,
+     "fuel_kg": 4672,
+     "island_arrival_kg": 15873,
+     "island_departure_kg": 14848
+    },
+    "adverse": {
+     "cargo_kg": 347,
+     "speed_kt_eas": 115,
+     "fuel_kg": 5352,
+     "island_arrival_kg": 15638,
+     "island_departure_kg": 15291
+    }
+   },
+   "checks": {
+    "25.121a wheels down, %": [
+     1.74,
+     0,
+     true
+    ],
+    "25.121b after takeoff, %": [
+     2.56,
+     2.4,
+     true
+    ],
+    "25.121c wheels and flaps up, %": [
+     1.79,
+     1.2,
+     true
+    ],
+    "25.121d go-around on approach, %": [
+     2.77,
+     2.1,
+     true
+    ],
+    "25.1001 go-around soon after takeoff, %": [
+     2.2,
+     2.1,
+     true
+    ],
+    "25.149 rudder strength, ratio": [
+     2.27,
+     1,
+     true
+    ],
+    "water takeoff, hot day, spare thrust %": [
+     64.28,
+     25,
+     true
+    ],
+    "25.925 propeller to hull, m": [
+     1.09,
+     0.15,
+     true
+    ],
+    "25.925 propeller above still water, m": [
+     1.48,
+     0.457,
+     true
+    ],
+    "fuel fits in the wing, kg": [
+     8485.17,
+     0,
+     true
+    ],
+    "lands within limit": [
+     1227.0,
+     -1,
+     true
+    ],
+    "leaves island water within limit, kg": [
+     -149.82,
+     0,
+     false
+    ],
+    "lands on island water with cargo, kg to spare": [
+     115.24,
+     0,
+     true
+    ]
+   },
+   "fails": [
+    "leaves island water within limit, kg"
+   ],
+   "groups_kg": {
+    "wing": 2021,
+    "tail": 493,
+    "engines": 823,
+    "propellers": 558,
+    "propulsion_systems": 294,
+    "fuel_system": 71,
+    "controls": 200,
+    "instruments": 59,
+    "electrical": 475,
+    "avionics": 237,
+    "hydraulics": 118,
+    "furnishings": 192,
+    "air_and_ice": 238,
+    "body": 1798,
+    "cargo_body": 450,
+    "gear": 1126,
+    "nacelles": 251,
+    "floats": 263,
+    "mooring": 18,
+    "booms": 477,
+    "salt_protection": 58,
+    "legs_kneeling_ramps": 82,
+    "small_parts_left_out": 490,
+    "transport_rules_allowance": 381,
+    "growth": 551,
+    "trapped_fuel_and_oil": 69,
+    "stronger_hull_frames": 100,
+    "stern_foam": 144
+   },
+   "one_engine_ceiling_m": {
+    "full": 0,
+    "85% weight": 2100
+   },
+   "length_m": 22.9,
+   "hull_m": [
+    16.1,
+    2.51,
+    3.8
+   ]
+  },
+  {
+   "engine": "PW123AF",
+   "built_for_kg": 20000,
+   "wing_aspect": 10.25,
+   "span_m": 35.2,
+   "climb_limited_kg": 19968,
+   "empty_kg": 13295,
+   "drag_m2": 4.33,
+   "prop_m": 4.05,
+   "water_limit_kg": 16824,
+   "water_landing_limit_kg": 17765,
+   "trips": {
+    "strict": {
+     "cargo_kg": 1017,
+     "speed_kt_eas": 115,
+     "fuel_kg": 5456,
+     "island_arrival_kg": 17486,
+     "island_departure_kg": 16469
+    },
+    "expected": {
+     "cargo_kg": 1588,
+     "speed_kt_eas": 115,
+     "fuel_kg": 4885,
+     "island_arrival_kg": 17734,
+     "island_departure_kg": 16146
+    },
+    "adverse": {
+     "cargo_kg": 880,
+     "speed_kt_eas": 115,
+     "fuel_kg": 5593,
+     "island_arrival_kg": 17486,
+     "island_departure_kg": 16606
+    }
+   },
+   "checks": {
+    "25.121a wheels down, %": [
+     1.61,
+     0,
+     true
+    ],
+    "25.121b after takeoff, %": [
+     2.4,
+     2.4,
+     true
+    ],
+    "25.121c wheels and flaps up, %": [
+     2.24,
+     1.2,
+     true
+    ],
+    "25.121d go-around on approach, %": [
+     2.59,
+     2.1,
+     true
+    ],
+    "25.1001 go-around soon after takeoff, %": [
+     2.06,
+     2.1,
+     false
+    ],
+    "25.149 rudder strength, ratio": [
+     2.35,
+     1,
+     true
+    ],
+    "water takeoff, hot day, spare thrust %": [
+     61.96,
+     25,
+     true
+    ],
+    "25.925 propeller to hull, m": [
+     1.11,
+     0.15,
+     true
+    ],
+    "25.925 propeller above still water, m": [
+     1.51,
+     0.457,
+     true
+    ],
+    "fuel fits in the wing, kg": [
+     10613.28,
+     0,
+     true
+    ],
+    "lands within limit": [
+     1266.0,
+     -1,
+     true
+    ],
+    "leaves island water within limit, kg": [
+     217.53,
+     0,
+     true
+    ],
+    "lands on island water with cargo, kg to spare": [
+     30.71,
+     0,
+     true
+    ]
+   },
+   "fails": [
+    "25.1001 go-around soon after takeoff, %"
+   ],
+   "groups_kg": {
+    "wing": 2289,
+    "tail": 570,
+    "engines": 900,
+    "propellers": 619,
+    "propulsion_systems": 322,
+    "fuel_system": 76,
+    "controls": 215,
+    "instruments": 63,
+    "electrical": 510,
+    "avionics": 255,
+    "hydraulics": 126,
+    "furnishings": 199,
+    "air_and_ice": 250,
+    "body": 1982,
+    "cargo_body": 488,
+    "gear": 1221,
+    "nacelles": 274,
+    "floats": 292,
+    "mooring": 19,
+    "booms": 512,
+    "salt_protection": 62,
+    "legs_kneeling_ramps": 88,
+    "small_parts_left_out": 526,
+    "transport_rules_allowance": 419,
+    "growth": 606,
+    "trapped_fuel_and_oil": 74,
+    "stronger_hull_frames": 111,
+    "stern_foam": 160
+   },
+   "one_engine_ceiling_m": {
+    "full": 1000,
+    "85% weight": 2800
+   },
+   "length_m": 23.8,
+   "hull_m": [
+    16.7,
+    2.6,
+    3.93
+   ]
+  }
+ ],
+ "all_engines": {
+  "12000": [
+   {
+    "engine": "CT7-9C3",
+    "aspect": 10.25,
+    "limit_kg": 12000,
+    "cargo": [
+     -640,
+     -257,
+     -734
+    ]
+   },
+   {
+    "engine": "CT7-9C3",
+    "aspect": 12,
+    "limit_kg": 12000,
+    "cargo": [
+     -740,
+     -365,
+     -832
+    ]
+   },
+   {
+    "engine": "CT7-9C",
+    "aspect": 10.25,
+    "limit_kg": 12000,
+    "cargo": [
+     -761,
+     -369,
+     -857
+    ]
+   },
+   {
+    "engine": "PT6A-67F",
+    "aspect": 10.25,
+    "limit_kg": 12000,
+    "cargo": [
+     -787,
+     -346,
+     -895
+    ]
+   },
+   {
+    "engine": "TPE331-14GR",
+    "aspect": 10.25,
+    "limit_kg": 12000,
+    "cargo": [
+     -803,
+     -372,
+     -903
+    ]
+   },
+   {
+    "engine": "CT7-9C",
+    "aspect": 12,
+    "limit_kg": 12000,
+    "cargo": [
+     -860,
+     -475,
+     -954
+    ]
+   },
+   {
+    "engine": "PT6A-67F",
+    "aspect": 12,
+    "limit_kg": 12000,
+    "cargo": [
+     -884,
+     -451,
+     -990
+    ]
+   },
+   {
+    "engine": "TPE331-14GR",
+    "aspect": 12,
+    "limit_kg": 12000,
+    "cargo": [
+     -908,
+     -481,
+     -1008
+    ]
+   },
+   {
+    "engine": "PW118A",
+    "aspect": 10.25,
+    "limit_kg": 12000,
+    "cargo": [
+     -1191,
+     -764,
+     -1292
+    ]
+   },
+   {
+    "engine": "PW118A",
+    "aspect": 12,
+    "limit_kg": 12000,
+    "cargo": [
+     -1292,
+     -868,
+     -1394
+    ]
+   },
+   {
+    "engine": "PW120A",
+    "aspect": 10.25,
+    "limit_kg": 12000,
+    "cargo": [
+     -1377,
+     -947,
+     -1478
+    ]
+   },
+   {
+    "engine": "PW120A",
+    "aspect": 12,
+    "limit_kg": 12000,
+    "cargo": [
+     -1474,
+     -1049,
+     -1579
+    ]
+   },
+   {
+    "engine": "PW121",
+    "aspect": 10.25,
+    "limit_kg": 12000,
+    "cargo": [
+     -1554,
+     -1113,
+     -1658
+    ]
+   },
+   {
+    "engine": "PW119C",
+    "aspect": 10.25,
+    "limit_kg": 12000,
+    "cargo": [
+     -1654,
+     -1203,
+     -1758
+    ]
+   },
+   {
+    "engine": "PW121",
+    "aspect": 12,
+    "limit_kg": 12000,
+    "cargo": [
+     -1654,
+     -1214,
+     -1759
+    ]
+   },
+   {
+    "engine": "PW119C",
+    "aspect": 12,
+    "limit_kg": 12000,
+    "cargo": [
+     -1762,
+     -1313,
+     -1867
+    ]
+   },
+   {
+    "engine": "PW123AF",
+    "aspect": 10.25,
+    "limit_kg": 12000,
+    "cargo": [
+     -1851,
+     -1401,
+     -1955
+    ]
+   },
+   {
+    "engine": "PW123AF",
+    "aspect": 12,
+    "limit_kg": 12000,
+    "cargo": [
+     -1962,
+     -1516,
+     -2065
+    ]
+   }
+  ],
+  "14000": [
+   {
+    "engine": "CT7-9C3",
+    "aspect": 10.25,
+    "limit_kg": 14000,
+    "cargo": [
+     72,
+     482,
+     -28
+    ]
+   },
+   {
+    "engine": "CT7-9C",
+    "aspect": 10.25,
+    "limit_kg": 14000,
+    "cargo": [
+     -42,
+     377,
+     -144
+    ]
+   },
+   {
+    "engine": "CT7-9C3",
+    "aspect": 12,
+    "limit_kg": 14000,
+    "cargo": [
+     -50,
+     351,
+     -147
+    ]
+   },
+   {
+    "engine": "PT6A-67F",
+    "aspect": 10.25,
+    "limit_kg": 13981,
+    "cargo": [
+     -122,
+     350,
+     -236
+    ]
+   },
+   {
+    "engine": "CT7-9C",
+    "aspect": 12,
+    "limit_kg": 14000,
+    "cargo": [
+     -166,
+     245,
+     -265
+    ]
+   },
+   {
+    "engine": "PT6A-67F",
+    "aspect": 12,
+    "limit_kg": 14000,
+    "cargo": [
+     -221,
+     240,
+     -334
+    ]
+   },
+   {
+    "engine": "TPE331-14GR",
+    "aspect": 12,
+    "limit_kg": 14000,
+    "cargo": [
+     -226,
+     228,
+     -336
+    ]
+   },
+   {
+    "engine": "PW118A",
+    "aspect": 10.25,
+    "limit_kg": 14000,
+    "cargo": [
+     -486,
+     -26,
+     -598
+    ]
+   },
+   {
+    "engine": "PW118A",
+    "aspect": 12,
+    "limit_kg": 14000,
+    "cargo": [
+     -605,
+     -154,
+     -714
+    ]
+   },
+   {
+    "engine": "TPE331-14GR",
+    "aspect": 10.25,
+    "limit_kg": 13433,
+    "cargo": [
+     -633,
+     -174,
+     -745
+    ]
+   },
+   {
+    "engine": "PW120A",
+    "aspect": 10.25,
+    "limit_kg": 14000,
+    "cargo": [
+     -666,
+     -205,
+     -779
+    ]
+   },
+   {
+    "engine": "PW120A",
+    "aspect": 12,
+    "limit_kg": 14000,
+    "cargo": [
+     -787,
+     -336,
+     -898
+    ]
+   },
+   {
+    "engine": "PW121",
+    "aspect": 10.25,
+    "limit_kg": 14000,
+    "cargo": [
+     -847,
+     -371,
+     -960
+    ]
+   },
+   {
+    "engine": "PW119C",
+    "aspect": 10.25,
+    "limit_kg": 14000,
+    "cargo": [
+     -946,
+     -462,
+     -1060
+    ]
+   },
+   {
+    "engine": "PW121",
+    "aspect": 12,
+    "limit_kg": 14000,
+    "cargo": [
+     -967,
+     -501,
+     -1081
+    ]
+   },
+   {
+    "engine": "PW119C",
+    "aspect": 12,
+    "limit_kg": 14000,
+    "cargo": [
+     -1076,
+     -593,
+     -1190
+    ]
+   },
+   {
+    "engine": "PW123AF",
+    "aspect": 10.25,
+    "limit_kg": 14000,
+    "cargo": [
+     -1133,
+     -652,
+     -1242
+    ]
+   },
+   {
+    "engine": "PW123AF",
+    "aspect": 12,
+    "limit_kg": 14000,
+    "cargo": [
+     -1267,
+     -789,
+     -1379
+    ]
+   },
+   {
+    "engine": "PW127XT-M",
+    "aspect": 10.25,
+    "limit_kg": 14000,
+    "cargo": [
+     -1557,
+     -1064,
+     -1667
+    ]
+   },
+   {
+    "engine": "PW127XT-M",
+    "aspect": 12,
+    "limit_kg": 14000,
+    "cargo": [
+     -1700,
+     -1214,
+     -1812
+    ]
+   }
+  ],
+  "15000": [
+   {
+    "engine": "CT7-9C",
+    "aspect": 10.25,
+    "limit_kg": 15000,
+    "cargo": [
+     312,
+     745,
+     208
+    ]
+   },
+   {
+    "engine": "CT7-9C3",
+    "aspect": 12,
+    "limit_kg": 15000,
+    "cargo": [
+     289,
+     704,
+     188
+    ]
+   },
+   {
+    "engine": "CT7-9C",
+    "aspect": 12,
+    "limit_kg": 15000,
+    "cargo": [
+     177,
+     601,
+     75
+    ]
+   },
+   {
+    "engine": "PT6A-67F",
+    "aspect": 12,
+    "limit_kg": 15000,
+    "cargo": [
+     102,
+     579,
+     -14
+    ]
+   },
+   {
+    "engine": "CT7-9C3",
+    "aspect": 10.25,
+    "limit_kg": 14621,
+    "cargo": [
+     68,
+     491,
+     -35
+    ]
+   },
+   {
+    "engine": "PW118A",
+    "aspect": 10.25,
+    "limit_kg": 14963,
+    "cargo": [
+     -172,
+     303,
+     -287
+    ]
+   },
+   {
+    "engine": "PW118A",
+    "aspect": 12,
+    "limit_kg": 15000,
+    "cargo": [
+     -268,
+     197,
+     -381
+    ]
+   },
+   {
+    "engine": "PW120A",
+    "aspect": 10.25,
+    "limit_kg": 15000,
+    "cargo": [
+     -311,
+     163,
+     -426
+    ]
+   },
+   {
+    "engine": "TPE331-14GR",
+    "aspect": 12,
+    "limit_kg": 14478,
+    "cargo": [
+     -383,
+     82,
+     -496
+    ]
+   },
+   {
+    "engine": "PW120A",
+    "aspect": 12,
+    "limit_kg": 15000,
+    "cargo": [
+     -444,
+     21,
+     -557
+    ]
+   },
+   {
+    "engine": "PW121",
+    "aspect": 10.25,
+    "limit_kg": 15000,
+    "cargo": [
+     -489,
+     0,
+     -608
+    ]
+   },
+   {
+    "engine": "PT6A-67F",
+    "aspect": 10.25,
+    "limit_kg": 14176,
+    "cargo": [
+     -535,
+     -52,
+     -652
+    ]
+   },
+   {
+    "engine": "PW119C",
+    "aspect": 10.25,
+    "limit_kg": 15000,
+    "cargo": [
+     -591,
+     -87,
+     -708
+    ]
+   },
+   {
+    "engine": "PW121",
+    "aspect": 12,
+    "limit_kg": 15000,
+    "cargo": [
+     -623,
+     -144,
+     -740
+    ]
+   },
+   {
+    "engine": "PW119C",
+    "aspect": 12,
+    "limit_kg": 15000,
+    "cargo": [
+     -728,
+     -232,
+     -849
+    ]
+   },
+   {
+    "engine": "PW123AF",
+    "aspect": 10.25,
+    "limit_kg": 15000,
+    "cargo": [
+     -770,
+     -275,
+     -886
+    ]
+   },
+   {
+    "engine": "PW123AF",
+    "aspect": 12,
+    "limit_kg": 15000,
+    "cargo": [
+     -917,
+     -422,
+     -1033
+    ]
+   },
+   {
+    "engine": "TPE331-14GR",
+    "aspect": 10.25,
+    "limit_kg": 13618,
+    "cargo": [
+     -1049,
+     -572,
+     -1164
+    ]
+   },
+   {
+    "engine": "PW127XT-M",
+    "aspect": 10.25,
+    "limit_kg": 15000,
+    "cargo": [
+     -1187,
+     -682,
+     -1303
+    ]
+   },
+   {
+    "engine": "PW127XT-M",
+    "aspect": 12,
+    "limit_kg": 15000,
+    "cargo": [
+     -1346,
+     -844,
+     -1460
+    ]
+   }
+  ],
+  "16000": [
+   {
+    "engine": "CT7-9C",
+    "aspect": 12,
+    "limit_kg": 16000,
+    "cargo": [
+     516,
+     954,
+     410
+    ]
+   },
+   {
+    "engine": "CT7-9C3",
+    "aspect": 12,
+    "limit_kg": 15744,
+    "cargo": [
+     382,
+     811,
+     278
+    ]
+   },
+   {
+    "engine": "CT7-9C",
+    "aspect": 10.25,
+    "limit_kg": 15646,
+    "cargo": [
+     333,
+     779,
+     225
+    ]
+   },
+   {
+    "engine": "PW118A",
+    "aspect": 12,
+    "limit_kg": 16000,
+    "cargo": [
+     64,
+     544,
+     -52
+    ]
+   },
+   {
+    "engine": "PW120A",
+    "aspect": 10.25,
+    "limit_kg": 15945,
+    "cargo": [
+     -12,
+     477,
+     -130
+    ]
+   },
+   {
+    "engine": "PW120A",
+    "aspect": 12,
+    "limit_kg": 16000,
+    "cargo": [
+     -105,
+     374,
+     -221
+    ]
+   },
+   {
+    "engine": "PW121",
+    "aspect": 10.25,
+    "limit_kg": 16000,
+    "cargo": [
+     -133,
+     370,
+     -255
+    ]
+   },
+   {
+    "engine": "PW119C",
+    "aspect": 10.25,
+    "limit_kg": 16000,
+    "cargo": [
+     -231,
+     287,
+     -357
+    ]
+   },
+   {
+    "engine": "PT6A-67F",
+    "aspect": 12,
+    "limit_kg": 15264,
+    "cargo": [
+     -268,
+     221,
+     -387
+    ]
+   },
+   {
+    "engine": "PW121",
+    "aspect": 12,
+    "limit_kg": 16000,
+    "cargo": [
+     -280,
+     213,
+     -400
+    ]
+   },
+   {
+    "engine": "CT7-9C3",
+    "aspect": 10.25,
+    "limit_kg": 14807,
+    "cargo": [
+     -319,
+     119,
+     -430
+    ]
+   },
+   {
+    "engine": "PW119C",
+    "aspect": 12,
+    "limit_kg": 16000,
+    "cargo": [
+     -381,
+     128,
+     -504
+    ]
+   },
+   {
+    "engine": "PW123AF",
+    "aspect": 10.25,
+    "limit_kg": 16000,
+    "cargo": [
+     -406,
+     107,
+     -525
+    ]
+   },
+   {
+    "engine": "PW123AF",
+    "aspect": 12,
+    "limit_kg": 16000,
+    "cargo": [
+     -563,
+     -55,
+     -686
+    ]
+   },
+   {
+    "engine": "PW118A",
+    "aspect": 10.25,
+    "limit_kg": 15156,
+    "cargo": [
+     -579,
+     -94,
+     -698
+    ]
+   },
+   {
+    "engine": "PW127XT-M",
+    "aspect": 10.25,
+    "limit_kg": 16000,
+    "cargo": [
+     -817,
+     -299,
+     -935
+    ]
+   },
+   {
+    "engine": "TPE331-14GR",
+    "aspect": 12,
+    "limit_kg": 14664,
+    "cargo": [
+     -804,
+     -321,
+     -926
+    ]
+   },
+   {
+    "engine": "PT6A-67F",
+    "aspect": 10.25,
+    "limit_kg": 14354,
+    "cargo": [
+     -946,
+     -445,
+     -1073
+    ]
+   },
+   {
+    "engine": "PW127XT-M",
+    "aspect": 12,
+    "limit_kg": 16000,
+    "cargo": [
+     -990,
+     -474,
+     -1108
+    ]
+   },
+   {
+    "engine": "TPE331-14GR",
+    "aspect": 10.25,
+    "limit_kg": 13787,
+    "cargo": [
+     -1473,
+     -985,
+     -1597
+    ]
+   }
+  ],
+  "17000": [
+   {
+    "engine": "CT7-9C",
+    "aspect": 12,
+    "limit_kg": 16836,
+    "cargo": [
+     696,
+     1148,
+     587
+    ]
+   },
+   {
+    "engine": "PW120A",
+    "aspect": 12,
+    "limit_kg": 17000,
+    "cargo": [
+     229,
+     723,
+     110
+    ]
+   },
+   {
+    "engine": "PW119C",
+    "aspect": 10.25,
+    "limit_kg": 17000,
+    "cargo": [
+     125,
+     657,
+     -3
+    ]
+   },
+   {
+    "engine": "PW121",
+    "aspect": 10.25,
+    "limit_kg": 16878,
+    "cargo": [
+     104,
+     620,
+     -21
+    ]
+   },
+   {
+    "engine": "PW121",
+    "aspect": 12,
+    "limit_kg": 17000,
+    "cargo": [
+     60,
+     566,
+     -63
+    ]
+   },
+   {
+    "engine": "PW119C",
+    "aspect": 12,
+    "limit_kg": 17000,
+    "cargo": [
+     -36,
+     487,
+     -162
+    ]
+   },
+   {
+    "engine": "PW123AF",
+    "aspect": 10.25,
+    "limit_kg": 17000,
+    "cargo": [
+     -42,
+     489,
+     -167
+    ]
+   },
+   {
+    "engine": "CT7-9C",
+    "aspect": 10.25,
+    "limit_kg": 15832,
+    "cargo": [
+     -53,
+     408,
+     -169
+    ]
+   },
+   {
+    "engine": "CT7-9C3",
+    "aspect": 12,
+    "limit_kg": 15931,
+    "cargo": [
+     -51,
+     388,
+     -158
+    ]
+   },
+   {
+    "engine": "PW123AF",
+    "aspect": 12,
+    "limit_kg": 17000,
+    "cargo": [
+     -209,
+     312,
+     -335
+    ]
+   },
+   {
+    "engine": "PW118A",
+    "aspect": 12,
+    "limit_kg": 16307,
+    "cargo": [
+     -257,
+     234,
+     -377
+    ]
+   },
+   {
+    "engine": "PW120A",
+    "aspect": 10.25,
+    "limit_kg": 16141,
+    "cargo": [
+     -415,
+     84,
+     -537
+    ]
+   },
+   {
+    "engine": "PW127XT-M",
+    "aspect": 10.25,
+    "limit_kg": 17000,
+    "cargo": [
+     -446,
+     87,
+     -567
+    ]
+   },
+   {
+    "engine": "PW127XT-M",
+    "aspect": 12,
+    "limit_kg": 17000,
+    "cargo": [
+     -631,
+     -99,
+     -755
+    ]
+   },
+   {
+    "engine": "PT6A-67F",
+    "aspect": 12,
+    "limit_kg": 15444,
+    "cargo": [
+     -681,
+     -175,
+     -809
+    ]
+   },
+   {
+    "engine": "CT7-9C3",
+    "aspect": 10.25,
+    "limit_kg": 14977,
+    "cargo": [
+     -740,
+     -292,
+     -854
+    ]
+   },
+   {
+    "engine": "PW118A",
+    "aspect": 10.25,
+    "limit_kg": 15332,
+    "cargo": [
+     -987,
+     -484,
+     -1115
+    ]
+   },
+   {
+    "engine": "TPE331-14GR",
+    "aspect": 12,
+    "limit_kg": 14833,
+    "cargo": [
+     -1248,
+     -756,
+     -1373
+    ]
+   },
+   {
+    "engine": "PT6A-67F",
+    "aspect": 10.25,
+    "limit_kg": 14514,
+    "cargo": [
+     -1387,
+     -876,
+     -1518
+    ]
+   },
+   {
+    "engine": "TPE331-14GR",
+    "aspect": 10.25,
+    "limit_kg": 13918,
+    "cargo": [
+     -1935,
+     -1438,
+     -2063
+    ]
+   }
+  ],
+  "18000": [
+   {
+    "engine": "PW119C",
+    "aspect": 10.25,
+    "limit_kg": 18000,
+    "cargo": [
+     479,
+     1026,
+     347
+    ]
+   },
+   {
+    "engine": "PW121",
+    "aspect": 12,
+    "limit_kg": 18000,
+    "cargo": [
+     395,
+     916,
+     269
+    ]
+   },
+   {
+    "engine": "PW123AF",
+    "aspect": 10.25,
+    "limit_kg": 18000,
+    "cargo": [
+     325,
+     868,
+     194
+    ]
+   },
+   {
+    "engine": "PW119C",
+    "aspect": 12,
+    "limit_kg": 18000,
+    "cargo": [
+     305,
+     841,
+     176
+    ]
+   },
+   {
+    "engine": "CT7-9C",
+    "aspect": 12,
+    "limit_kg": 17024,
+    "cargo": [
+     264,
+     726,
+     151
+    ]
+   },
+   {
+    "engine": "PW123AF",
+    "aspect": 12,
+    "limit_kg": 18000,
+    "cargo": [
+     145,
+     678,
+     16
+    ]
+   },
+   {
+    "engine": "PW120A",
+    "aspect": 12,
+    "limit_kg": 17356,
+    "cargo": [
+     -46,
+     459,
+     -169
+    ]
+   },
+   {
+    "engine": "PW127XT-M",
+    "aspect": 10.25,
+    "limit_kg": 18000,
+    "cargo": [
+     -75,
+     473,
+     -202
+    ]
+   },
+   {
+    "engine": "PW127XT-M",
+    "aspect": 12,
+    "limit_kg": 18000,
+    "cargo": [
+     -273,
+     276,
+     -399
+    ]
+   },
+   {
+    "engine": "PW121",
+    "aspect": 10.25,
+    "limit_kg": 17073,
+    "cargo": [
+     -298,
+     229,
+     -426
+    ]
+   },
+   {
+    "engine": "CT7-9C3",
+    "aspect": 12,
+    "limit_kg": 16104,
+    "cargo": [
+     -447,
+     5,
+     -562
+    ]
+   },
+   {
+    "engine": "CT7-9C",
+    "aspect": 10.25,
+    "limit_kg": 16003,
+    "cargo": [
+     -472,
+     -1,
+     -591
+    ]
+   },
+   {
+    "engine": "PW118A",
+    "aspect": 12,
+    "limit_kg": 16486,
+    "cargo": [
+     -665,
+     -157,
+     -793
+    ]
+   },
+   {
+    "engine": "PW120A",
+    "aspect": 10.25,
+    "limit_kg": 16321,
+    "cargo": [
+     -814,
+     -298,
+     -945
+    ]
+   },
+   {
+    "engine": "PT6A-67F",
+    "aspect": 12,
+    "limit_kg": 15609,
+    "cargo": [
+     -1139,
+     -623,
+     -1271
+    ]
+   },
+   {
+    "engine": "CT7-9C3",
+    "aspect": 10.25,
+    "limit_kg": 15122,
+    "cargo": [
+     -1187,
+     -722,
+     -1304
+    ]
+   },
+   {
+    "engine": "PW118A",
+    "aspect": 10.25,
+    "limit_kg": 15493,
+    "cargo": [
+     -1419,
+     -907,
+     -1551
+    ]
+   },
+   {
+    "engine": "TPE331-14GR",
+    "aspect": 12,
+    "limit_kg": 14974,
+    "cargo": [
+     -1724,
+     -1221,
+     -1852
+    ]
+   },
+   {
+    "engine": "PT6A-67F",
+    "aspect": 10.25,
+    "limit_kg": 14638,
+    "cargo": [
+     -1865,
+     -1342,
+     -2000
+    ]
+   },
+   {
+    "engine": "TPE331-14GR",
+    "aspect": 10.25,
+    "limit_kg": 14049,
+    "cargo": [
+     -2401,
+     -1894,
+     -2532
+    ]
+   }
+  ],
+  "20000": [
+   {
+    "engine": "PW123AF",
+    "aspect": 10.25,
+    "limit_kg": 19968,
+    "cargo": [
+     1017,
+     1588,
+     880
+    ]
+   },
+   {
+    "engine": "PW123AF",
+    "aspect": 12,
+    "limit_kg": 20000,
+    "cargo": [
+     840,
+     1400,
+     706
+    ]
+   },
+   {
+    "engine": "PW119C",
+    "aspect": 12,
+    "limit_kg": 19744,
+    "cargo": [
+     733,
+     1298,
+     597
+    ]
+   },
+   {
+    "engine": "PW127XT-M",
+    "aspect": 10.25,
+    "limit_kg": 20000,
+    "cargo": [
+     668,
+     1252,
+     533
+    ]
+   },
+   {
+    "engine": "PW127XT-M",
+    "aspect": 12,
+    "limit_kg": 20000,
+    "cargo": [
+     450,
+     1024,
+     312
+    ]
+   },
+   {
+    "engine": "PW119C",
+    "aspect": 10.25,
+    "limit_kg": 18562,
+    "cargo": [
+     -150,
+     427,
+     -296
+    ]
+   },
+   {
+    "engine": "PW121",
+    "aspect": 12,
+    "limit_kg": 18530,
+    "cargo": [
+     -291,
+     258,
+     -429
+    ]
+   },
+   {
+    "engine": "CT7-9C",
+    "aspect": 12,
+    "limit_kg": 17358,
+    "cargo": [
+     -585,
+     -99,
+     -709
+    ]
+   },
+   {
+    "engine": "PW120A",
+    "aspect": 12,
+    "limit_kg": 17710,
+    "cargo": [
+     -894,
+     -363,
+     -1028
+    ]
+   },
+   {
+    "engine": "PW121",
+    "aspect": 10.25,
+    "limit_kg": 17422,
+    "cargo": [
+     -1122,
+     -568,
+     -1263
+    ]
+   },
+   {
+    "engine": "CT7-9C3",
+    "aspect": 12,
+    "limit_kg": 16387,
+    "cargo": [
+     -1372,
+     -893,
+     -1499
+    ]
+   },
+   {
+    "engine": "CT7-9C",
+    "aspect": 10.25,
+    "limit_kg": 16274,
+    "cargo": [
+     -1380,
+     -881,
+     -1513
+    ]
+   },
+   {
+    "engine": "PW118A",
+    "aspect": 12,
+    "limit_kg": 16794,
+    "cargo": [
+     -1586,
+     -1048,
+     -1726
+    ]
+   },
+   {
+    "engine": "PW120A",
+    "aspect": 10.25,
+    "limit_kg": 16624,
+    "cargo": [
+     -1702,
+     -1165,
+     -1840
+    ]
+   },
+   {
+    "engine": "CT7-9C3",
+    "aspect": 10.25,
+    "limit_kg": 15391,
+    "cargo": [
+     -2096,
+     -1611,
+     -2226
+    ]
+   },
+   {
+    "engine": "PT6A-67F",
+    "aspect": 12,
+    "limit_kg": 15859,
+    "cargo": [
+     -2127,
+     -1580,
+     -2273
+    ]
+   },
+   {
+    "engine": "PW118A",
+    "aspect": 10.25,
+    "limit_kg": 15757,
+    "cargo": [
+     -2349,
+     -1810,
+     -2487
+    ]
+   },
+   {
+    "engine": "TPE331-14GR",
+    "aspect": 12,
+    "limit_kg": 15205,
+    "cargo": [
+     -2730,
+     -2198,
+     -2871
+    ]
+   },
+   {
+    "engine": "PT6A-67F",
+    "aspect": 10.25,
+    "limit_kg": 14912,
+    "cargo": [
+     -2801,
+     -2248,
+     -2951
+    ]
+   },
+   {
+    "engine": "TPE331-14GR",
+    "aspect": 10.25,
+    "limit_kg": 14299,
+    "cargo": [
+     -3357,
+     -2821,
+     -3495
+    ]
+   }
+  ]
+ },
+ "what_if": [
+  {
+   "run_kg": 15000,
+   "name": "As designed",
+   "cargo": [
+    312,
+    745,
+    208
+   ],
+   "limit_kg": 15000,
+   "empty_kg": 10346
+  },
+  {
+   "run_kg": 15000,
+   "name": "Empty weight at V-14's light end, -9.5% of takeoff weight",
+   "cargo": [
+    1830,
+    2253,
+    1730
+   ],
+   "limit_kg": 15000,
+   "empty_kg": 8921
+  },
+  {
+   "run_kg": 15000,
+   "name": "Empty weight at V-14's most likely, -2.3%",
+   "cargo": [
+    681,
+    1112,
+    578
+   ],
+   "limit_kg": 15000,
+   "empty_kg": 10001
+  },
+  {
+   "run_kg": 15000,
+   "name": "Empty weight at V-14's heavy end, +6.8%",
+   "cargo": [
+    -786,
+    -343,
+    -894
+   ],
+   "limit_kg": 15000,
+   "empty_kg": 11366
+  },
+  {
+   "run_kg": 15000,
+   "name": "Drag 15% higher",
+   "cargo": [
+    26,
+    489,
+    -87
+   ],
+   "limit_kg": 15000,
+   "empty_kg": 10346
+  },
+  {
+   "run_kg": 15000,
+   "name": "Drag 10% lower",
+   "cargo": [
+    494,
+    908,
+    394
+   ],
+   "limit_kg": 15000,
+   "empty_kg": 10346
+  },
+  {
+   "run_kg": 15000,
+   "name": "Climb rule as V-15 proposed",
+   "cargo": [
+    312,
+    745,
+    208
+   ],
+   "limit_kg": 15000,
+   "empty_kg": 10346
+  },
+  {
+   "run_kg": 15000,
+   "name": "Better materials, 2032",
+   "cargo": [
+    1180,
+    1607,
+    1079
+   ],
+   "limit_kg": 15000,
+   "empty_kg": 9533
+  },
+  {
+   "run_kg": 15000,
+   "name": "Hull 25% wider",
+   "cargo": [
+    -235,
+    214,
+    -345
+   ],
+   "limit_kg": 15000,
+   "empty_kg": 10749
+  },
+  {
+   "run_kg": 17000,
+   "name": "As designed",
+   "cargo": [
+    696,
+    1148,
+    587
+   ],
+   "limit_kg": 16836,
+   "empty_kg": 11598
+  },
+  {
+   "run_kg": 17000,
+   "name": "Empty weight at V-14's light end, -9.5% of takeoff weight",
+   "cargo": [
+    2405,
+    2847,
+    2301
+   ],
+   "limit_kg": 16836,
+   "empty_kg": 9983
+  },
+  {
+   "run_kg": 17000,
+   "name": "Empty weight at V-14's most likely, -2.3%",
+   "cargo": [
+    1111,
+    1561,
+    1003
+   ],
+   "limit_kg": 16836,
+   "empty_kg": 11207
+  },
+  {
+   "run_kg": 17000,
+   "name": "Empty weight at V-14's heavy end, +6.8%",
+   "cargo": [
+    -537,
+    -77,
+    -650
+   ],
+   "limit_kg": 16836,
+   "empty_kg": 12754
+  },
+  {
+   "run_kg": 17000,
+   "name": "Drag 15% higher",
+   "cargo": [
+    -71,
+    413,
+    -189
+   ],
+   "limit_kg": 16371,
+   "empty_kg": 11598
+  },
+  {
+   "run_kg": 17000,
+   "name": "Drag 10% lower",
+   "cargo": [
+    1062,
+    1493,
+    959
+   ],
+   "limit_kg": 17000,
+   "empty_kg": 11598
+  },
+  {
+   "run_kg": 17000,
+   "name": "Climb rule as V-15 proposed",
+   "cargo": [
+    850,
+    1303,
+    741
+   ],
+   "limit_kg": 17000,
+   "empty_kg": 11598
+  },
+  {
+   "run_kg": 17000,
+   "name": "Better materials, 2032",
+   "cargo": [
+    1704,
+    2150,
+    1598
+   ],
+   "limit_kg": 16836,
+   "empty_kg": 10648
+  },
+  {
+   "run_kg": 17000,
+   "name": "Hull 25% wider",
+   "cargo": [
+    -100,
+    368,
+    -214
+   ],
+   "limit_kg": 16643,
+   "empty_kg": 12050
+  }
+ ],
+ "albatross": [
+  {
+   "empty_kg": 9358,
+   "drag_m2": 2.5,
+   "climb_limited_kg": 13882,
+   "trips": {
+    "strict": {
+     "cargo_kg": 743,
+     "speed_kt_eas": 125,
+     "fuel_kg": 3581,
+     "island_arrival_kg": 12270,
+     "island_departure_kg": 11527
+    },
+    "expected": {
+     "cargo_kg": 1111,
+     "speed_kt_eas": 120,
+     "fuel_kg": 3213,
+     "island_arrival_kg": 12424,
+     "island_departure_kg": 11313
+    },
+    "adverse": {
+     "cargo_kg": 660,
+     "speed_kt_eas": 125,
+     "fuel_kg": 3664,
+     "island_arrival_kg": 12270,
+     "island_departure_kg": 11610
+    }
+   }
+  },
+  {
+   "empty_kg": 9358,
+   "drag_m2": 2.97,
+   "climb_limited_kg": 13882,
+   "trips": {
+    "strict": {
+     "cargo_kg": 491,
+     "speed_kt_eas": 115,
+     "fuel_kg": 3833,
+     "island_arrival_kg": 12151,
+     "island_departure_kg": 11660
+    },
+    "expected": {
+     "cargo_kg": 893,
+     "speed_kt_eas": 115,
+     "fuel_kg": 3431,
+     "island_arrival_kg": 12324,
+     "island_departure_kg": 11431
+    },
+    "adverse": {
+     "cargo_kg": 394,
+     "speed_kt_eas": 115,
+     "fuel_kg": 3930,
+     "island_arrival_kg": 12151,
+     "island_departure_kg": 11756
+    }
+   }
+  },
+  {
+   "empty_kg": 9658,
+   "drag_m2": 2.97,
+   "climb_limited_kg": 13882,
+   "trips": {
+    "strict": {
+     "cargo_kg": 170,
+     "speed_kt_eas": 115,
+     "fuel_kg": 3854,
+     "island_arrival_kg": 12151,
+     "island_departure_kg": 11980
+    },
+    "expected": {
+     "cargo_kg": 574,
+     "speed_kt_eas": 115,
+     "fuel_kg": 3450,
+     "island_arrival_kg": 12324,
+     "island_departure_kg": 11749
+    },
+    "adverse": {
+     "cargo_kg": 72,
+     "speed_kt_eas": 115,
+     "fuel_kg": 3952,
+     "island_arrival_kg": 12151,
+     "island_departure_kg": 12078
+    }
+   }
+  },
+  {
+   "empty_kg": 9658,
+   "drag_m2": 4.09,
+   "climb_limited_kg": 13882,
+   "trips": {
+    "strict": {
+     "cargo_kg": -393,
+     "speed_kt_eas": 110,
+     "fuel_kg": 4417,
+     "island_arrival_kg": 11896,
+     "island_departure_kg": 12290
+    },
+    "expected": {
+     "cargo_kg": 79,
+     "speed_kt_eas": 110,
+     "fuel_kg": 3945,
+     "island_arrival_kg": 12100,
+     "island_departure_kg": 12021
+    },
+    "adverse": {
+     "cargo_kg": -513,
+     "speed_kt_eas": 110,
+     "fuel_kg": 4537,
+     "island_arrival_kg": 11896,
+     "island_departure_kg": 12409
+    }
+   }
+  }
+ ]
+}

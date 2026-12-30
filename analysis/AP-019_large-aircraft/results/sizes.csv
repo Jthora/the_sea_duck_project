@@ -1,0 +1,6 @@
+runway_kg,hull_width_m,tyre,hold_length_m,clear_width_m,headroom_m,hold_m3,euro_pallets,vehicles_that_fit,balance_pct,room_before_tail_guide_pct,sideways_tip_deg,wheel_arms_found,room_under_folded_wheel_m,engine,propeller_to_hull_m,engine_to_front_spar_m,flooded_pairs_that_float,worst_lean_deg,foam_kg
+12000,2.16,"6.50-10, 14 ply",6.39,1.8,1.74,20.7,8,none,23.0 to 32.5,2.8,63.0,True,0.051,PT6A-67 size,1.14,0.17,16 of 16,6.7,94
+14000,2.27,"6.50-10, 14 ply",6.96,1.86,1.83,25.0,10,Small hatchback,23.7 to 32.1,2.5,62.9,True,0.116,PW121,1.16,0.01,16 of 16,6.9,110
+15000,2.32,"6.50-10, 14 ply",7.24,1.89,1.88,27.4,10,Small hatchback,23.7 to 31.7,2.5,62.8,True,0.11,PW121,1.17,0.06,16 of 16,7.0,118
+17000,2.42,"8.50-10, 14 ply",7.72,1.95,1.97,31.8,10,Small hatchback; Kei pickup truck,23.9 to 31.9,2.0,62.8,True,0.048,PW121,1.19,0.16,16 of 16,7.1,130
+20000,2.56,"8.50-10, 16 ply",8.37,2.01,2.08,38.4,12,Small four-wheel-drive car; Small hatchback; Kei pickup truck,23.7 to 32.3,1.4,62.6,True,0.092,PW127 size,1.2,0.28,16 of 16,7.3,157

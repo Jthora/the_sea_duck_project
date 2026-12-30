@@ -1,0 +1,7 @@
+hull_width_m,clear_width_m,euro_pallets,"Small four-wheel-drive car: tallest that goes in, m","Small hatchback: tallest that goes in, m","Kei pickup truck: tallest that goes in, m","Farm utility vehicle: tallest that goes in, m","463L pallet with a 1.2 m load: tallest that goes in, m","Euro pallet with a 1.5 m load: tallest that goes in, m",loads_that_fit
+2.42,1.95,10,1.72,1.72,1.78,1.75,0.0,1.9,Small hatchback; Kei pickup truck; Euro pallet with a 1.5 m load
+2.5,2.01,10,1.74,1.74,1.79,1.77,0.0,1.9,Small four-wheel-drive car; Small hatchback; Kei pickup truck; Euro pallet with a 1.5 m load
+2.6,2.09,10,1.76,1.77,1.81,1.79,0.0,1.91,Small four-wheel-drive car; Small hatchback; Kei pickup truck; Euro pallet with a 1.5 m load
+2.7,2.17,13,1.78,1.79,1.82,1.8,0.0,1.91,Small four-wheel-drive car; Small hatchback; Kei pickup truck; Euro pallet with a 1.5 m load
+2.72,2.19,13,1.79,1.79,1.83,1.81,1.52,1.91,Small four-wheel-drive car; Small hatchback; Kei pickup truck; 463L pallet with a 1.2 m load; Euro pallet with a 1.5 m load
+2.8,2.25,13,1.8,1.8,1.84,1.82,1.58,1.91,Small four-wheel-drive car; Small hatchback; Kei pickup truck; 463L pallet with a 1.2 m load; Euro pallet with a 1.5 m load
