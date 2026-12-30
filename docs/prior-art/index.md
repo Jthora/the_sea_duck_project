@@ -19,6 +19,7 @@ Built by `tools/prior_art.py`. Each is public earlier work that anyone may build
 | [Shorter disclosures: airframe](ideas-airframe.md) | 2026-12-29 |  |
 | [Shorter disclosures: ideas from the breakthrough think tank](ideas-breakthroughs.md) | 2026-12-30 | hydrogen aircraft, liquid hydrogen tank, fuel cell, boil-off, cathode exhaust inerting, flying boat step, radiator exhaust, superconducting motor, turboprop, water ballast |
 | [Shorter disclosures: combinations](ideas-combined.md) | 2026-12-29 |  |
+| [Shorter disclosures: ideas from the airframe and hydrogen studies](ideas-group-a.md) | 2026-12-30 | hydrogen tank, fuel cell nacelle, propeller blade release, inclined radiator, tip clearance control, centrifugal compressor, thermal stratification, wall skirt, crash ventilation, spill tray, motor extension shaft |
 | [Shorter disclosures: sensing, software and controls](ideas-intelligence.md) | 2026-12-29 |  |
 | [Shorter disclosures: missions and safety](ideas-mission.md) | 2026-12-29 |  |
 | [Shorter disclosures: power and energy](ideas-power.md) | 2026-12-29 |  |

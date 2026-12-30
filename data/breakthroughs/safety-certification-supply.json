@@ -318,7 +318,7 @@
   "evidence": "idea",
   "gain": "Peak pressure held to tens of kPa instead of several hundred (est).",
   "cargo_effect_kg": null,
-  "limits": "In long, narrow gaps a flame can speed up until it detonates, and vents cannot stop that. Panels set too low may open in a gust or bird strike.",
+  "limits": "In long, narrow gaps a flame can speed up until it detonates, and vents cannot stop that. Panels set too low may open in a gust or bird strike. In a published test a 24 m3 room with a 3.7 m2 weak side still passed 2 bar. Our pod would need 2 to 7 m2 of fast-opening skin (est, AP-033).",
   "conflicts": "Rival to SC-009, which needs a sealed fairing. Panels must also keep HS-020's dry space sealed.",
   "our_side": "ours",
   "prepare_now": "Keep the fairing gap open and wide rather than long and narrow, and place panels away from the propeller plane and tail.",
@@ -335,7 +335,8 @@
     "url": "analysis/AP-026_breakthrough-sea-duck/README.md",
     "opened": true
    }
-  ]
+  ],
+  "checker_note": "Updated 2026-12-30 from group A results."
  },
  {
   "id": "SC-009",
@@ -535,7 +536,7 @@
   "evidence": "study",
   "gain": "Fire duration near the hull of tens of seconds rather than minutes (study estimate for a large aircraft; not yet calculated for ours).",
   "cargo_effect_kg": null,
-  "limits": "Hydrogen-air clouds can explode if partly confined, for example between pod, wing and hull, which a kerosene pool fire does not do. On water, the SH2IFT tests (HYD-034) saw frequent ignition and pressure pulses. The 1981 results are calculations, and they assumed tanks inside a fuselage rather than a pod above the wing.",
+  "limits": "Hydrogen-air clouds can explode if partly confined, for example between pod, wing and hull, which a kerosene pool fire does not do. On water, the SH2IFT tests (HYD-034) saw frequent ignition and pressure pulses. The 1981 results are calculations, and they assumed tanks inside a fuselage rather than a pod above the wing. AP-033: the cloud can stay low in cool air, and a filled hold or bay can explode.",
   "conflicts": "A pod above the wing puts the rising cloud next to the wing and engines; trade with HS-028 placement.",
   "our_side": "ours",
   "prepare_now": "Place the pod and vents so a rising plume moves away from the exits, and add the spill cases to the hazard list.",
@@ -563,7 +564,7 @@
     "opened": false
    }
   ],
-  "checker_note": "Opened the NASA record and the scanned report. The abstract gives no figures; the summary table confirms most of the numbers, but the 32 s and 22 s for hydrogen could not be read in the machine text."
+  "checker_note": "Opened the NASA record and the scanned report. The abstract gives no figures; the summary table confirms most of the numbers, but the 32 s and 22 s for hydrogen could not be read in the machine text. Updated 2026-12-30 from group A results."
  },
  {
   "id": "SC-014",
@@ -585,7 +586,7 @@
    "SC-044 library of old tests",
    "validation/ case layout"
   ],
-  "status": "Integral spill and boil-off models for liquid hydrogen have been published (general knowledge; none opened). The project has not run one.",
+  "status": "Distance agreed with five published spills within a factor of 2. Duration is not tested (V-23).",
   "evidence": "study",
   "gain": "A checked spill tool for crash, ditching and ramp cases.",
   "cargo_effect_kg": null,
@@ -611,7 +612,8 @@
     "url": "https://ntrs.nasa.gov/citations/19830002825",
     "opened": true
    }
-  ]
+  ],
+  "checker_note": "Updated 2026-12-30 from group A results."
  },
  {
   "id": "SC-015",

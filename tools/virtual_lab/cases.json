@@ -1879,6 +1879,348 @@
     }
    ],
    "computer": "Any laptop, plain Python"
+  },
+  "V-19": {
+   "title": "Weight of a braced wing and body-folding wheels",
+   "folder": "V-19_wing-and-wheels",
+   "method": "AP-023 part sums from loads",
+   "blind": "wheels yes; the wing not strictly, because the other parts were seen",
+   "needs": [],
+   "use": "First weights of straight braced wings and of straight legs that fold into a body",
+   "not_for": "Wheels on swinging arms in a hull, which are ours",
+   "seals": {
+    "validation/V-19_wing-and-wheels/prediction.json": {
+     "sha256": "c2e9857d255b1cf8055314dca0be13dc74dd140e668fbf63a7077731071956fb",
+     "record": "validation/V-19_wing-and-wheels/sealed.txt"
+    },
+    "validation/V-19_wing-and-wheels/predict.py": {
+     "sha256": "402519705329847ef236a54c2967fce774c4a42486c5e364365d60a1f3c97044",
+     "record": "validation/V-19_wing-and-wheels/sealed.txt"
+    },
+    "analysis/AP-023_part-by-part-weight/method.py": {
+     "sha256": "251fad98789dfdf9e3d532bfae72ccf00561d7d5e075f9db25eac1995fafcd25",
+     "record": "validation/V-19_wing-and-wheels/sealed.txt"
+    },
+    "analysis/AP-008_structure-weight/sizing.py": {
+     "sha256": "adfc5ced32461c4824a7d056475986707e987170c940ec8cb69e785a0759b4cd",
+     "record": "validation/V-19_wing-and-wheels/sealed.txt"
+    }
+   },
+   "marks": [
+    {
+     "what": "Do X wing",
+     "file": "result.json",
+     "at": [
+      "marks",
+      "Do X wing, struts and upper wing",
+      "miss_percent"
+     ],
+     "unit": "%",
+     "max": 15
+    },
+    {
+     "what": "C-141A wheels",
+     "file": "result.json",
+     "at": [
+      "marks",
+      "C-141A wheels",
+      "miss_percent"
+     ],
+     "unit": "%",
+     "max": 15
+    },
+    {
+     "what": "C-133B wheels",
+     "file": "result.json",
+     "at": [
+      "marks",
+      "C-133B wheels",
+      "miss_percent"
+     ],
+     "unit": "%",
+     "max": 15
+    }
+   ],
+   "stages": [
+    {
+     "what": "score",
+     "steps": [
+      {
+       "run": "score.py"
+      }
+     ],
+     "compare": [
+      "result.json"
+     ]
+    }
+   ],
+   "computer": "Any laptop; the project's tools for V-20 and V-22"
+  },
+  "V-20": {
+   "title": "Water drag of the Latecoere 521 hull",
+   "folder": "V-20_latecoere-hull",
+   "method": "Planing formulas with scaled S-40 tank data",
+   "blind": "yes, except one half-hidden sentence. Pushed to Git first",
+   "needs": [
+    "numpy"
+   ],
+   "use": "Best-angle drag of one stepped hull with a V bottom near 20 degrees, front 2.8 to 4.7 widths long",
+   "not_for": "Nose angle, balance, bouncing, spray, waves",
+   "seals": {
+    "validation/V-20_latecoere-hull/prediction.json": {
+     "sha256": "ecc408ece589517c856a1fd197b900267b55f6cae26f0e5b4ecc15ada53831d7",
+     "record": "validation/V-20_latecoere-hull/prediction.sha256"
+    },
+    "validation/V-20_latecoere-hull/hull_drag.py": {
+     "sha256": "3b925c62fe8492853dd93777a617ca473695a86915ed7a85fde833e7245354a2",
+     "record": "validation/V-20_latecoere-hull/prediction.sha256"
+    },
+    "validation/V-20_latecoere-hull/predict.py": {
+     "sha256": "a2f6647ebd024c57ab453e39455b2463af3f0ad5c036c6d4883cc4d42c58a68a",
+     "record": "validation/V-20_latecoere-hull/prediction.sha256"
+    }
+   },
+   "marks": [
+    {
+     "what": "typical error at the hump",
+     "file": "result.json",
+     "at": [
+      "hump",
+      "typical_error_pct"
+     ],
+     "unit": "%",
+     "max": 15
+    },
+    {
+     "what": "typical error near takeoff, 2 of 4 speeds",
+     "file": "result.json",
+     "at": [
+      "near_takeoff",
+      "typical_error_pct"
+     ],
+     "unit": "%",
+     "max": 25
+    }
+   ],
+   "stages": [
+    {
+     "what": "score",
+     "steps": [
+      {
+       "run": "score.py"
+      }
+     ],
+     "compare": [
+      "result.json"
+     ]
+    }
+   ],
+   "computer": "Any laptop; the project's tools for V-20 and V-22"
+  },
+  "V-21": {
+   "title": "Efficiency of a small centrifugal compressor",
+   "folder": "V-21_small-compressor",
+   "method": "One-dimensional loss sums (meanline.py)",
+   "blind": "yes. Pushed to Git first",
+   "needs": [],
+   "use": "Efficiency of single wheels of 4:1 to 6:1 and about 1 to 5 kg/s, within 2 points",
+   "not_for": "The effect of tip gap on a whole stage, and pressure ratio",
+   "seals": {
+    "validation/V-21_small-compressor/meanline.py": {
+     "sha256": "e07ad1a790f9f4b61efc5f306c5cfd96cb699b2e64e6f3feb64ebdb4a91cb838",
+     "record": "validation/V-21_small-compressor/prediction.sha256"
+    },
+    "validation/V-21_small-compressor/predict.py": {
+     "sha256": "da408b040d6d91aa95b8eb7681a4773af702218e1bb56ee5777c8994bc0ca496",
+     "record": "validation/V-21_small-compressor/prediction.sha256"
+    },
+    "validation/V-21_small-compressor/prediction.json": {
+     "sha256": "66709167574b35d10955c480886e9f0ac4a163fd9cbccd4760c776b8329a17bf",
+     "record": "validation/V-21_small-compressor/prediction.sha256"
+    }
+   },
+   "marks": [
+    {
+     "what": "average efficiency error",
+     "file": "result.json",
+     "at": [
+      "mean_points"
+     ],
+     "unit": " points",
+     "max": 2
+    },
+    {
+     "what": "worst efficiency error",
+     "file": "result.json",
+     "at": [
+      "worst_points"
+     ],
+     "unit": " points",
+     "max": 4
+    },
+    {
+     "what": "loss for each 1% of tip gap (measured 0.166, mark +30%)",
+     "file": "result.json",
+     "at": [
+      "slope_predicted"
+     ],
+     "unit": " points",
+     "max": 0.216
+    }
+   ],
+   "stages": [
+    {
+     "what": "score",
+     "steps": [
+      {
+       "run": "score.py"
+      }
+     ],
+     "compare": [
+      "result.json"
+     ]
+    }
+   ],
+   "computer": "Any laptop; the project's tools for V-20 and V-22"
+  },
+  "V-22": {
+   "title": "Pressure rise in closed hydrogen tanks",
+   "folder": "V-22_sealed-hydrogen-tank",
+   "method": "Layered liquid and gas (tankmodel.py)",
+   "blind": "yes, except a few qualitative facts. Pushed to Git first",
+   "needs": [],
+   "use": "Closed, still tanks up to about 70 W/m2, with the waiting time shortened by a quarter",
+   "not_for": "Gas drawn from a still tank, rocking tanks, high heat",
+   "seals": {
+    "validation/V-22_sealed-hydrogen-tank/tankmodel.py": {
+     "sha256": "d2463b028bc07d1ea3b79eaf5abb008fab0dcab5dbb77112e55789e1296076f3",
+     "record": "validation/V-22_sealed-hydrogen-tank/prediction.sha256"
+    },
+    "validation/V-22_sealed-hydrogen-tank/predict.py": {
+     "sha256": "333c212fe86510ff46a3c2080c278d5a93bf5d550580af4490bd0332365a4341",
+     "record": "validation/V-22_sealed-hydrogen-tank/prediction.sha256"
+    },
+    "validation/V-22_sealed-hydrogen-tank/properties.json": {
+     "sha256": "4b12be956345e86a4409777a98829e89d4f800b86c4c18d2f46e8e03b8869301",
+     "record": "validation/V-22_sealed-hydrogen-tank/prediction.sha256"
+    },
+    "validation/V-22_sealed-hydrogen-tank/make_properties.py": {
+     "sha256": "a4d2865c8f7d2c6362cb8151d24fe23b3debf8f4783d64a72e0c5970dc54f126",
+     "record": "validation/V-22_sealed-hydrogen-tank/prediction.sha256"
+    },
+    "validation/V-22_sealed-hydrogen-tank/prediction.json": {
+     "sha256": "80c704090176412718f4788a0544a99965cc9d2afcecc4a3fc7c84f604c2a01d",
+     "record": "validation/V-22_sealed-hydrogen-tank/prediction.sha256"
+    }
+   },
+   "marks": [
+    {
+     "what": "average error, 4.89 m3 tank",
+     "file": "result.json",
+     "at": [
+      "tank_4_89_m3",
+      "average_miss_pct"
+     ],
+     "unit": "%",
+     "max": 25
+    },
+    {
+     "what": "worst factor, 4.89 m3 tank",
+     "file": "result.json",
+     "at": [
+      "tank_4_89_m3",
+      "worst_factor"
+     ],
+     "unit": "",
+     "max": 1.6
+    },
+    {
+     "what": "average error, small spheres, no part of the main mark",
+     "file": "result.json",
+     "at": [
+      "small_spheres",
+      "average_miss_pct"
+     ],
+     "unit": "%"
+    }
+   ],
+   "stages": [
+    {
+     "what": "score",
+     "steps": [
+      {
+       "run": "score.py"
+      }
+     ],
+     "compare": [
+      "result.json"
+     ]
+    }
+   ],
+   "computer": "Any laptop; the project's tools for V-20 and V-22"
+  },
+  "V-23": {
+   "title": "Cloud from a large liquid hydrogen spill",
+   "folder": "V-23_hydrogen-spill",
+   "method": "Pool and cloud sum (spill.py)",
+   "blind": "yes, except some temperatures. Pushed to Git first",
+   "needs": [],
+   "use": "Ground distance to 4% gas, for up to about 1 kg/s in 3 to 7 m/s of cool damp wind, within a factor of 2",
+   "not_for": "How long a cloud lasts, larger spills, and anything beside an aircraft",
+   "seals": {
+    "validation/V-23_hydrogen-spill/prediction.json": {
+     "sha256": "76de70cee690d94bc1c2abb462015db0148f0419394e9c5af1229aebcf800189",
+     "record": "validation/V-23_hydrogen-spill/prediction.sha256"
+    },
+    "validation/V-23_hydrogen-spill/predict.py": {
+     "sha256": "cba669a376b9df0c1487966980c2a8fcbc712a59274e6eaae2c6ad5e882f0130",
+     "record": "validation/V-23_hydrogen-spill/prediction.sha256"
+    },
+    "validation/V-23_hydrogen-spill/spill.py": {
+     "sha256": "9622a19397fd8521459f7eb8ce3b7c1212aab72577abba989f5fb2863b65b61a",
+     "record": "validation/V-23_hydrogen-spill/prediction.sha256"
+    },
+    "validation/V-23_hydrogen-spill/hide_results.py": {
+     "sha256": "be831808a88f70a00cfe7d3e4396c19c5ce536930a04a8fa085fef3c99179e16",
+     "record": "validation/V-23_hydrogen-spill/prediction.sha256"
+    }
+   },
+   "marks": [
+    {
+     "what": "distance within a factor of 2 (1 is yes)",
+     "file": "result.json",
+     "at": [
+      "distance_test",
+      "met"
+     ],
+     "unit": "",
+     "min": 1
+    },
+    {
+     "what": "duration within a factor of 2 (1 is yes)",
+     "file": "result.json",
+     "at": [
+      "duration_test",
+      "met"
+     ],
+     "unit": "",
+     "min": 1
+    }
+   ],
+   "stages": [
+    {
+     "what": "score",
+     "steps": [
+      {
+       "run": "score.py"
+      }
+     ],
+     "compare": [
+      "result.json"
+     ]
+    }
+   ],
+   "computer": "Any laptop; the project's tools for V-20 and V-22"
   }
  }
 }

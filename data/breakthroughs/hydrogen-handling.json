@@ -245,7 +245,7 @@
   "evidence": "measured",
   "gain": "Pressure held within a 7 kPa band (measured), instead of relief-valve swings. Mixing removes the early venting caused by a warm surface layer.",
   "cargo_effect_kg": null,
-  "limits": "Tested at 20 to 50 W. Our foam tank leaks about 1,964 W (AP-026), 40 to 100 times more, so the pump, valve and heat exchanger must be scaled up. It does not reduce the heat coming in; it controls where it goes. The pump's own heat adds to the load. The cargo range is for a slightly lower design pressure and fewer early vents (est).",
+  "limits": "Tested at 20 to 50 W. Our foam tank leaks about 1,964 W (AP-026), 40 to 100 times more, so the pump, valve and heat exchanger must be scaled up. It does not reduce the heat coming in; it controls where it goes. The pump's own heat adds to the load. The cargo range is for a slightly lower design pressure and fewer early vents (est). For our tank a jet stirrer needs about 13 m3/h and 70 to 100 W (est, AP-032).",
   "conflicts": "Adds a pump and heat to the tank, against the simplicity of HF-022.",
   "our_side": "both",
   "prepare_now": "Leave room along the vessel axis for a spray bar, and let the mounting rings carry it.",
@@ -263,7 +263,7 @@
     "opened": true
    }
   ],
-  "checker_note": "Status checked against the NASA abstract; the claim that it was a Boeing system is not in that source and was removed. cargo_effect_kg set to null: no mass or hydrogen saving is estimated in the card."
+  "checker_note": "Status checked against the NASA abstract; the claim that it was a Boeing system is not in that source and was removed. cargo_effect_kg set to null: no mass or hydrogen saving is estimated in the card. Updated 2026-12-30 from group A results."
  },
  {
   "id": "HF-007",
@@ -287,11 +287,8 @@
   ],
   "status": "Holding a closed cryogenic tank until its relief pressure is reached is normal for ground tanks and road tankers (our understanding, not yet backed by a source). The hold times here are our own sums, not compared with a test.",
   "evidence": "study",
-  "gain": "No hydrogen vented for about 5 h with a full load, or about 2.5 h with half a load, at 1,964 W (est).",
-  "cargo_effect_kg": [
-   20,
-   55
-  ],
+  "gain": "A closed wait of 0.2 to 1.0 h when the tank is still, or 1.3 to 4.3 h with a stirring pump (AP-032)",
+  "cargo_effect_kg": null,
   "limits": "Higher pressure lowers the liquid density (65.2 kg/m3 at 3 bar against 67.7 at 2 bar, our sums), so the tank must be a few percent larger for the same fuel. Layering could cut the hold sharply (to be checked). The cargo range assumes the 32 kg of spare hydrogen for a 2-hour stop (2 h at 16 kg/h) is no longer needed, plus its share of tank weight (est).",
   "conflicts": "Needs more empty space at fill. HF-016 (subcooled fill) does the same job better where a base can supply it. Rival to HF-012 and HF-013.",
   "our_side": "ours",
@@ -320,7 +317,7 @@
     "opened": false
    }
   ],
-  "checker_note": "Merged HS-017 (the same closed hold during the island stop), including its point on mixing; its half-load sum (about 2.2 h for 410 kg warming 4 K) agrees with this card's 2.5 h."
+  "checker_note": "Merged HS-017 (the same closed hold during the island stop), including its point on mixing; its half-load sum (about 2.2 h for 410 kg warming 4 K) agrees with this card's 2.5 h. Updated 2026-12-30 from group A results."
  },
  {
   "id": "HF-008",
@@ -480,7 +477,7 @@
   "evidence": "idea",
   "gain": "A plume that is buoyant from the outlet; the size of the flammable cloud is not yet calculated.",
   "cargo_effect_kg": null,
-  "limits": "A large emergency vent, such as after insulation damage, may exceed the warmer. Vent fires from lightning or static can still happen.",
+  "limits": "A large emergency vent, such as after insulation damage, may exceed the warmer. Vent fires from lightning or static can still happen. Warm gas can still mix down to the weight of cool air, so warm it well above 25 K (V-23).",
   "conflicts": "The warmer weighs a few kilograms (est).",
   "our_side": "ours",
   "prepare_now": "Choose a vent outlet position on the 3D model clear of propellers, intakes and the cabin door.",
@@ -502,7 +499,8 @@
     "url": "https://hyram.sandia.gov",
     "opened": false
    }
-  ]
+  ],
+  "checker_note": "Updated 2026-12-30 from group A results."
  },
  {
   "id": "HF-012",
@@ -525,7 +523,7 @@
   "evidence": "idea",
   "gain": "Up to about 290 kW of electricity from gas that would otherwise be vented (est).",
   "cargo_effect_kg": null,
-  "limits": "Fans and ground cooling may weigh more than the benefit on short stops. Running hours wear the stacks. It does not save hydrogen; it only uses it.",
+  "limits": "Fans and ground cooling may weigh more than the benefit on short stops. Running hours wear the stacks. It does not save hydrogen; it only uses it. AP-032: about 5 kg/h holds a still tank, and up to 17 kg/h if waves mix it. Not yet compared with a test.",
   "conflicts": "HF-007 and HF-016 remove the boil-off this card uses; they are rivals.",
   "our_side": "ours",
   "prepare_now": "Add a ground mode to the fuel cell requirements: one module at 10 to 15% power with fan cooling.",
@@ -547,7 +545,8 @@
     "url": "https://www.eurekalert.org/news-releases/658254",
     "opened": false
    }
-  ]
+  ],
+  "checker_note": "Updated 2026-12-30 from group A results."
  },
  {
   "id": "HF-013",

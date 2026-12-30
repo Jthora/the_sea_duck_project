@@ -5,7 +5,7 @@
 
 In the fuel cell version, both propellers draw on one shared supply. That saves weight, but one fault could then stop them both. This study removed every part of six layouts, one at a time, and then everything in one place at a time, as a fire or a broken propeller blade might.
 
-**Put at least one section of fuel cells away from the engine housings (nacelles).** With three equal sections, one in each nacelle and one elsewhere, no single part or place stops the climb, except the hydrogen tank and its pod. Four sections with two in each nacelle fail that test, although there are more of them.
+**Put at least one section of fuel cells away from the engine housings (nacelles).** With three equal sections, one in each nacelle and one elsewhere, no single part or place stops the climb, except the hydrogen tank and its pod. A broken blade that crosses to the far motor would also do it, so the motors must sit out of its path. Four sections with two in each nacelle fail that test, although there are more of them.
 
 ![Four layouts. Two halves and four sections that all sit in the nacelles need 3,024 kW. Three or four sections with some away from the nacelles need 2,268 and 2,016 kW, less than the 2,308 kW in our design](results/places.png)
 
@@ -25,6 +25,18 @@ Our design carries 2,308 kW of fuel cells. After a failure the aircraft must sti
 **Why the nacelle matters.** Losing a nacelle takes away its motor and its fuel cells together. The other propeller must then lift the aircraft alone, which needs 1,394 kW at the shaft. Half of our fuel cells give only 1,063.
 
 **Shared items matter as much.** In the first layout, one tank outlet, one pressure control, one coolant loop or one mistake in shared software stops everything.
+
+## One blade can reach the far side
+
+The [3D drawing](../AP-030_two-versions-one-airframe/README.md) shows that a blade from one propeller can cross to the other nacelle. We added that case to the search.
+
+| A left blade breaks off and also cuts | Shaft power left |
+|---|---|
+| the fuel cells in the right nacelle | 1,394 kW, enough to climb |
+| **the motor on the right** | **none** |
+| one of the two inverters on the right | 697 kW, too little to climb |
+
+No arrangement of fuel cells helps in the second case. **Set each motor and its inverters at least 0.75 m behind its propeller, on a shaft.** At the far nacelle, 8.4 m away, the usual 5° blade path is 0.74 m wide on each side. The far propeller itself stays in the path, as on every twin with propellers side by side.
 
 ## A useful side result
 
@@ -58,6 +70,8 @@ The third section should stay out of the cabin, because it needs hydrogen. Behin
 - The need for uneven power is a straight line between two calculated cases (est).
 - Three sections leave a margin of only 40 kW. The motor alone is sized exactly to its need, with nothing to spare.
 - No current rule covers a shared supply like this. The FAA would write special conditions, and might ask for more.
+
+The blade cases are in `far_blade.py`.
 
 ## Method and checks
 

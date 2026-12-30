@@ -1189,7 +1189,7 @@
    150,
    270
   ],
-  "limits": "More sections mean more converters and more protection. Sections must not share coolant, air supply or software in a way that lets one fault take two. Common causes such as the hydrogen supply or a software error need their own answers.",
+  "limits": "More sections mean more converters and more protection. Sections must not share coolant, air supply or software in a way that lets one fault take two. Common causes such as the hydrogen supply or a software error need their own answers. AP-034: one section must sit away from the nacelles, and if both propellers keep turning only about 1,180 kW is needed.",
   "conflicts": "A single air compressor shared between stacks (FB-024) or one coolant loop breaks independence. Each extra section adds converter and switch mass. It is the same saving that FB-036 counts, so the two are not additive: FB-036 counts fuel cell modules, this card counts independent network sections. With only two buses a bus fault removes half the modules, which is why at least three sections are needed for FB-036's figure to hold.",
   "our_side": "ours",
   "prepare_now": "Redraw F2's network with three and with four sections, and add a check to the AP-026 model that the worst single failure still leaves one-engine climb power.",
@@ -1212,7 +1212,7 @@
     "opened": true
    }
   ],
-  "checker_note": "Conflicts now say this saving overlaps FB-036 and must not be added to it. Links to deleted duplicate cards now point to their replacements."
+  "checker_note": "Conflicts now say this saving overlaps FB-036 and must not be added to it. Links to deleted duplicate cards now point to their replacements. Updated 2026-12-30 from group A results."
  },
  {
   "id": "EN-026",

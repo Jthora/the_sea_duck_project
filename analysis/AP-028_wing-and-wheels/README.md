@@ -1,7 +1,7 @@
 # AP-028: the wing, its strut and the folding wheels
 
 **Class:** A explore &nbsp; **Status:** draft, not checked by a person
-**Date:** 2026-12-30, 11:46 to 12:01 CST &nbsp; **Prepared by:** AI agent (see [ai-use.md](ai-use.md)) &nbsp; **Checked by:** nobody yet
+**Date:** 2026-12-30, 11:46 to 11:58 CST &nbsp; **Prepared by:** AI agent (see [ai-use.md](ai-use.md)) &nbsp; **Checked by:** nobody yet
 
 **Keep the planning weight at 11,640 kg. The most likely empty weight goes up by about 200 kg, to 10,770 kg.** That costs about 210 kg of cargo.
 

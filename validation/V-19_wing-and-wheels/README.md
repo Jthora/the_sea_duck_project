@@ -1,6 +1,6 @@
 # V-19: can we weigh a braced wing, and wheels that fold into a body?
 
-*2026-12-30, 11:46 to 12:01 CST. Prepared by an AI agent. No person has checked it.*
+*2026-12-30, 11:46 to 11:58 CST. Prepared by an AI agent. No person has checked it.*
 
 **All three marks were met, but the wing test was not properly blind.** Our part-by-part method made the wing of the Dornier Do X, a flying boat of 1929 with strut-braced wings, 12% too heavy. It weighed the folding wheels of two large cargo aircraft within 5%. Neither test covers wheels that swing out of a hull on arms, which is what we have drawn.
 

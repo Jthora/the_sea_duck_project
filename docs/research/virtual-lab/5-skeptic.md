@@ -2,6 +2,8 @@
 
 Started 2026-12-30 01:01 CST. Finished 2026-12-30 01:33 CST. One AI agent; no person has checked it.
 
+> **Later, 2026-12-30:** the Latécoère test proposed below was [passed](../../../validation/V-20_latecoere-hull/README.md). A NACA hull close to ours was also found, so [takeoff from calm water](../../../analysis/AP-029_leaving-the-water/README.md) is now likely by calculation.
+
 **The records can be trusted. Some of the advice was too generous.** The old data were typed correctly, the saved predictions are intact, and all 15 cases gave the same results again. But most "usable ranges" do not cover our 17-tonne aircraft. This folder's other reports now carry correction notes.
 
 ## What each method may decide

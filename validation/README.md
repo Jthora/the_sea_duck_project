@@ -2,7 +2,7 @@
 
 A simulation can look convincing and still be wrong. Before we use a tool for design, it has to reproduce a published test. The pass marks below are our own targets.
 
-**Run them yourself:** `python3 tools/virtual_lab/lab.py run all` repeats all 16 finished cases in about 12 minutes. The [scoreboard](scoreboard.csv) lists the method, pass mark, result, safe range, time and memory of each. [How the runner works](../tools/virtual_lab/README.md).
+**Run them yourself:** `python3 tools/virtual_lab/lab.py run all` repeats all 21 finished cases in about 12 minutes. The [scoreboard](scoreboard.csv) lists the method, pass mark, result, safe range, time and memory of each. [How the runner works](../tools/virtual_lab/README.md).
 
 `check_tools.py` shows only that a tool is installed and gives sensible answers, so it does not count here.
 
@@ -27,6 +27,11 @@ A simulation can look convincing and still be wrong. Before we use a tool for de
 | V-16 CN-235, Saab 340B and Dash 8-300 | Generator version 2 (AP-022) | Makers' sheets | Range, fuel and two-engine climb within 10%, one-engine slope within 0.6 points, one-engine ceiling within 600 m, predicted blind | [**Missed**](V-16_cn-235/README.md): range 1 of 11, on average 19% too short. One-engine slope 0 of 4, too pessimistic |
 | V-17 Part-by-part weights | Our load-based sums (AP-023) | [NASA CR-151970](https://ntrs.nasa.gov/citations/19770019162) | Wing, body and landing gear within 15% each, total within 8%, predicted blind | [**Passed on the C-130, missed on the F-28 jet**](V-17_part-weights/README.md): total 2% light and 26% light. No water hull or folding wheels tested blind |
 | V-18 Heat-saving turboprop | Our gas-cycle sum | [NASA CR-175077](https://ntrs.nasa.gov/citations/19910014891) | Fuel use within 4% on average and 8% at worst, predicted blind | [**Passed**](V-18_heat-saving-turboprop/README.md): 2.5% on average. The answers are an engine maker's calculations, not measurements |
+| V-19 Braced wing and folding wheels | AP-023 part sums | [NACA AC 109](https://ntrs.nasa.gov/citations/19930090252), [NASA CR-151970](https://ntrs.nasa.gov/citations/19770019162) | Within 15% each | [**Passed**](V-19_wing-and-wheels/README.md), but the wing was not strictly blind: +12%. Wheels +2% and -4% |
+| V-20 Latécoère 521 hull | Planing formulas with tank data | [NACA TN 836](https://ntrs.nasa.gov/citations/19930081590) | Drag within 15% at the hump and 25% near takeoff, blind | [**Passed**](V-20_latecoere-hull/README.md): 12% and 5%, the second on only two speeds |
+| V-21 Small compressor | One-dimensional loss sums | [NASA TM X-3552](https://ntrs.nasa.gov/citations/19770018140) | Efficiency within 2 points, and its slope with tip gap within 30%, blind | [**Missed**](V-21_small-compressor/README.md): efficiency 0.7 points off, slope 2.7 times too steep |
+| V-22 Sealed hydrogen tank | Layered tank sum | [NASA TM-105411](https://ntrs.nasa.gov/citations/19920009200) and others | Pressure rise within 25%, blind | [**Passed**](V-22_sealed-hydrogen-tank/README.md) on the 4.89 m³ tank: 18%. A second set of small tanks missed: 28% |
+| V-23 Hydrogen spill | Pool and cloud sum | [FFI 20/03101](https://www.ffi.no/en/publications-archive/large-scale-leakage-of-liquid-hydrogen-lh2-tests-related-to-bunkering-and-maritime-use) | Distance and duration within a factor of 2, blind | [**Missed**](V-23_hydrogen-spill/README.md): distance met in 5 of 5, duration could not be tested |
 
 Give each case its own folder with the inputs, script, comparison plot and result. Keep the result when it misses the target, and explain the gap.
 

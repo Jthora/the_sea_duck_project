@@ -54,15 +54,15 @@ The numbers come from [frontier_sums.py](frontier_sums.py), from the cards named
 **The deciding test.** *Free:* calculate the stress in tiles of several sizes, and check the method on published Shuttle foam tests. *Later:* cool a foam panel with liquid nitrogen and spray it with salt water for 1,000 cycles. **Drop it if** heat leak doubles.
 
 ### 3. A sealed stop on the island
-*Cards HF-007, HF-005, HF-006, HF-016. Worth 20 to 55 kg, and it removes a two-hour limit.*
+*Cards HF-007, HF-005, HF-006, HF-012. No gain in cargo. It decides how long a hydrogen aircraft can wait.*
 
-**Why it can work.** A sealed tank cannot boil away. Its heat warms the liquid instead, and the pressure slowly rises. A full tank at 1.2 bar could take about 5 hours of heat before reaching 3 bar, and a half-full tank about 2.5 hours.
+**Why it can work.** A sealed tank cannot boil away. Its heat warms the liquid instead, and the pressure rises. If all the liquid warmed together, a half-full tank would take hours to reach its limit.
 
-**What nobody can do yet.** We found no measured hold time for a tank like ours on moving water. Warm hydrogen floats, so a hot layer forms at the top and sets the pressure while the rest stays cold. NASA's [ground tests](https://ntrs.nasa.gov/citations/19920009200) of a smaller tank saw pressure rise several times faster than a well-mixed sum, so the real time could be far shorter.
+**What nobody can do yet.** Keep a still tank from layering. Warm hydrogen floats to the top and sets the pressure while the rest stays cold. Our [layered sum](../../../analysis/AP-032_island-stop/README.md) agreed with NASA's 4.89 m³ tank, and it gives ours only 20 to 60 minutes when half full. We found no measurements for a tank rocking on water.
 
-**Ways past it.** Spray cold liquid from the bottom through the gas space. Stir with a small pump for a minute at a time. Let the boat's own rocking mix the tank. Before landing, let the fuel cells draw the pressure down to 1.2 bar, which chills the liquid at no cost.
+**Ways past it.** Draw about 5 kg/h of the warm gas from the top and run a fuel cell on it, which carries away the most heat for each kilogram. Lower the pressure before landing, so the tank starts cold. Stir it with a small jet. Lead the warm stream along the wall straight to the outlet. Use vacuum insulation, which weighs about 130 kg more and waits for days.
 
-**The deciding test.** *Free:* predict the pressure rise in NASA's published closed-tank tests before reading them. **Drop it if** a mixed tank still reaches 3 bar within two hours.
+**The deciding test.** *Free:* predict a published test in which gas was drawn from the top of a still tank. **Drop the gas draw if** pressure keeps climbing with it.
 
 ## Fuel cells
 
@@ -176,7 +176,7 @@ The numbers come from [frontier_sums.py](frontier_sums.py), from the cards named
 
 **Ways past it.** Give each section its own air, coolant, controller and place in the aircraft. Use two outlets from the tank. Let converters limit fault current, so a short circuit in one section cannot drag the others down. Write the controllers separately. Prove by exhaustive computer search that no listed fault stops both sides.
 
-**The deciding test.** *Free:* build the fault tree and search it with open software. **Return to separate sets if** any single fault leaves less than climb power. That costs about 430 kg.
+**The deciding test.** *Free:* build the fault tree and search it with open software. **Return to separate sets if** any single fault leaves less than climb power. That costs about 430 kg. Our [first search](../../../analysis/AP-034_shared-power-failures/README.md) finds that three sections in three places leave only the tank, and a blade that reaches the far motor.
 
 ## Turboprops, including the kerosene version
 
@@ -192,7 +192,7 @@ The numbers come from [frontier_sums.py](frontier_sums.py), from the cards named
 **The deciding test.** *Free:* predict when published hydrogen burners flash back, using the flow speed at the wall. **Drop a burner if** no hole size keeps its face cool at takeoff pressure.
 
 ### 15. A small turboprop that wastes less
-*Cards TP-025, TP-026, TP-027, TP-021. The largest gain for the kerosene version: about 580 kg from the compressor alone, and 1,000 kg from all parts.*
+*Cards TP-025, TP-026, TP-027, TP-021. The largest gain for the kerosene version: about 250 kg from a compressor like the best tested today, and 580 kg at the goal NASA set in 1986.*
 
 **Why it can work.** A small engine wastes more than a large one. In its last compressor stages the blades are very short, so the gap at their tips is a larger share of the blade, and air leaks back. Our [engine study](../../../analysis/AP-027_heat-saving-turboprop/README.md) finds that a better compressor would save about 15% of the fuel, with no hotter materials.
 
@@ -242,9 +242,9 @@ The numbers come from [frontier_sums.py](frontier_sums.py), from the cards named
 ### 19. A hydrogen crash people can walk away from
 *Cards SC-013, SC-014, SC-015, HS-028. No cargo gain. Without it no hydrogen version can carry people.*
 
-**Why it can work.** Spilled hydrogen boils in seconds and rises. A 1981 NASA study calculated that its fire would end far sooner than one of kerosene, which burns in a pool for many minutes.
+**Why it can work.** Spilled hydrogen boils in seconds. Its cold cloud can stay low before it rises. A 1981 NASA study calculated that its fire would end far sooner than one of kerosene, which burns in a pool for many minutes.
 
-**What nobody can do yet.** Show it for a tank above a wing, on water. The whole load would make about 9,700 m³ of gas when warm, and it burns over a very wide range of mixtures. In the open it burns quickly. Trapped between pod, wing and hull, it could explode.
+**What nobody can do yet.** Show it for a tank above a wing, on water. The whole load would make about 9,700 m³ of gas when warm, and it burns over a very wide range of mixtures. Our [first study](../../../analysis/AP-033_crash-cloud/README.md) finds that the open gap under the pod clears in about 20 seconds. Closed spaces are the danger: the hold with both ends open, and the space inside the pod skin.
 
 **Ways past it.** Leave wide gaps, so gas cannot collect. Make the pod's top panels blow off. Fill the space around the tank with gas that cannot burn. Let the mounts crush slowly, so the tank stays whole. Close valves on both sides of any pipe that tears. Release fuel before a planned water landing.
 

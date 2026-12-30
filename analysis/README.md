@@ -30,6 +30,13 @@ Each folder here answers one question in a way that another person can repeat. A
 | [AP-025](AP-025_propulsion-crossover/README.md) | When would hydrogen beat kerosene? | Not with today's hardware. With 2032 targets, fuel cells carry about 1,600 kg and kerosene 2,400 kg. Fuel cells win once complete tanks pass about 50% hydrogen by weight, or 40% with lighter fuel cells |
 | [AP-026](AP-026_breakthrough-sea-duck/README.md) | What does a Sea Duck designed for the breakthroughs carry, beside a kerosene one? | Our own tank design reaches about 56% hydrogen by weight. With it, hydrogen versions carry 3,030 to 3,980 kg to the Galápagos and back, against 2,210 to 2,590 for kerosene. The tank has not been drawn or weighed |
 | [AP-027](AP-027_heat-saving-turboprop/README.md) | Is a turboprop that recovers its exhaust heat worth it? | Only if the exchanger is light: -260 to +320 kg of cargo with today's parts. A better compressor gains about 580 kg without one |
+| [AP-028](AP-028_wing-and-wheels/README.md) | What do the wing and folding wheels weigh, and does the strut pay? | The wing is about 200 kg heavier than we thought. The strut is optional. Planning weight stays |
+| [AP-029](AP-029_leaving-the-water/README.md) | Can the 17-tonne aircraft leave the water? | Very likely, by calculation: 57% spare thrust with kerosene and 39% with fuel cells. Bouncing and waves are open |
+| [AP-030](AP-030_two-versions-one-airframe/README.md) | Do both versions fit one airframe? | Kerosene and fuel cells, yes. Hydrogen turboprops need their engines moved |
+| [AP-031](AP-031_small-compressor/README.md) | How much of a better small compressor is within reach? | About 250 kg of cargo out of 580 |
+| [AP-032](AP-032_island-stop/README.md) | How long can the sealed hydrogen tank wait? | Under an hour when still. A small draw of gas should extend it to hours, untested |
+| [AP-033](AP-033_crash-cloud/README.md) | Where does the hydrogen go after a crash? | It can collect in closed spaces, above all the hold. Survival is not shown |
+| [AP-034](AP-034_shared-power-failures/README.md) | Can one failure stop both propellers? | With three separate sections, only the tank, or a blade that reaches the far motor |
 
 To start one, copy `_template/` to a name such as `AP-001_empty-weight/`. Add the folders you need: `inputs/`, `model/`, `environment/`, `verification/`, `validation/`, `results/` and `review/`.
 

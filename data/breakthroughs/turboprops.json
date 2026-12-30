@@ -1013,7 +1013,7 @@
   "gain": "Perhaps 3 to 6% less fuel per kWh going from 16 to 25 to 1 (est).",
   "cargo_effect_kg": [
    110,
-   580
+   350
   ],
   "limits": "Small cores lose efficiency with every millimetre of tip gap, the margin against compressor stall narrows, and hotter exit air limits materials.",
   "conflicts": "Works against recuperation (TP-021), whose gain shrinks as pressure ratio rises. K2 already assumes 10% less fuel in total. Range in kg: K1 gains about 38 kg per 1% less fuel (AP-026: 379 kg for 10%) (est).",
@@ -1043,7 +1043,7 @@
     "opened": false
    }
   ],
-  "checker_note": "Datasheet opened: it does not say 'two variable stator stages' or 'than rivals', so both were removed. Certification date confirmed by search. Cargo range changed after AP-027, which flew the engine on the 17-tonne aircraft and counted its weight."
+  "checker_note": "Datasheet opened: it does not say 'two variable stator stages' or 'than rivals', so both were removed. Certification date confirmed by search. Cargo range changed after AP-027, which flew the engine on the 17-tonne aircraft and counted its weight. Updated 2026-12-30 from group A results."
  },
  {
   "id": "TP-026",

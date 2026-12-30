@@ -25,6 +25,8 @@ Ecuador to the Galápagos and back without refuelling, 17-tonne aircraft of [AP-
 
 "Fuel saved" is for the engine without a recuperator. "Better" means what NASA's study of 1986 expected by the year 2000.
 
+[AP-031](../AP-031_small-compressor/README.md) finds that about half of the compressor's gain is within reach by today's tests.
+
 **That forecast has not come true.** The study's final engine, with a recuperator, was to burn 0.30 lb/hp-h. The best certified engine in our [engine list](../AP-021_engine-and-altitude/README.md) burns about 0.445 at takeoff, 40 years later. The physics allows the gain, but something has made it hard to reach in a small engine.
 
 ## The weight question

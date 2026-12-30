@@ -54,7 +54,7 @@ uv run --group shape python models/concept/concept.py   # concept model
 source tools/setup/activate.sh                 # full engineering tools on the path
 python tools/setup/check_tools.py              # known-answer check of every tool
 python3 -m unittest discover tools/sizing      # calculator tests
-python3 tools/virtual_lab/lab.py run all       # repeat all 16 published tests, about 12 minutes
+python3 tools/virtual_lab/lab.py run all       # repeat all 21 published tests, about 13 minutes
 strictdoc export . --output-dir output/requirements
 python3 compute/flow.py list                   # optional flow simulations; read compute/README.md first
 ```
