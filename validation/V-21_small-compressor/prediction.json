@@ -1,0 +1,62 @@
+{
+ "saved_before_opening": true,
+ "target": "NASA TM X-3552, vaned diffuser, 100% equivalent speed: peak overall total-to-total efficiency at each gap, and pressure ratio at that peak",
+ "pass_mark": {
+  "efficiency_points": "within 2 on average and 4 at worst",
+  "slope": "points of efficiency for each 1% of gap, straight-line fit, within 30%",
+  "pressure_ratio": "reported beside a mark of 5% on average, not part of the pass"
+ },
+ "flow_kg_s": 1.033,
+ "points": {
+  "3.9": {
+   "eff": 0.7909,
+   "pr": 5.647,
+   "work": 0.7031,
+   "eff_impeller": 0.8644,
+   "poly": 0.8341
+  },
+  "6.4": {
+   "eff": 0.7801,
+   "pr": 5.5965,
+   "work": 0.7082,
+   "eff_impeller": 0.853,
+   "poly": 0.8252
+  },
+  "8.9": {
+   "eff": 0.7689,
+   "pr": 5.5376,
+   "work": 0.7129,
+   "eff_impeller": 0.8414,
+   "poly": 0.8161
+  },
+  "11.3": {
+   "eff": 0.758,
+   "pr": 5.4743,
+   "work": 0.717,
+   "eff_impeller": 0.8299,
+   "poly": 0.807
+  }
+ },
+ "slope_points_per_percent_gap": -0.445,
+ "seen_before_sealing": [
+  "TM X-3552: geometry, design figures (efficiency goal 0.769, pressure ratio 5.91), measured blade angles and thickness. A search also showed scraps of its text about choke flow and a diffuser mismatch, without efficiencies",
+  "TP-1091: a careless search showed that its impeller efficiency would be 0.854 at no gap. It is therefore an open case here, not a blind one",
+  "NASA CC3 results, used openly to choose exit blockage 0.10 and the friction formula. Nothing was adjusted after the first TM X-3552 run"
+ ],
+ "open_check": {
+  "NASA CC3 stage, measured 0.832 and 3.97": {
+   "work": 0.712,
+   "eff_impeller": 0.898,
+   "pr": 4.079,
+   "eff": 0.83,
+   "poly": 0.86
+  },
+  "NASA CC3 with vaneless diffuser, measured peak 0.867": {
+   "work": 0.712,
+   "eff_impeller": 0.898,
+   "pr": 4.286,
+   "eff": 0.866,
+   "poly": 0.89
+  }
+ }
+}
