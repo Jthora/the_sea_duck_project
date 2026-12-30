@@ -2,7 +2,7 @@
 
 A simulation can look convincing and still be wrong. Before we use a tool for design, it has to reproduce a published test. The pass marks below are our own targets.
 
-**Run them yourself:** `python3 tools/virtual_lab/lab.py run all` repeats all 15 finished cases in about 12 minutes. The [scoreboard](scoreboard.csv) lists the method, pass mark, result, safe range, time and memory of each. [How the runner works](../tools/virtual_lab/README.md).
+**Run them yourself:** `python3 tools/virtual_lab/lab.py run all` repeats all 16 finished cases in about 12 minutes. The [scoreboard](scoreboard.csv) lists the method, pass mark, result, safe range, time and memory of each. [How the runner works](../tools/virtual_lab/README.md).
 
 `check_tools.py` shows only that a tool is installed and gives sensible answers, so it does not count here.
 
@@ -26,6 +26,7 @@ A simulation can look convincing and still be wrong. Before we use a tool for de
 | V-15 Aircraft generator (AP-018) | Our own trip, climb and drag sums | Published figures for real aircraft | Climb slope within 0.8 points, fuel within 10%, drag within 15% | [**Missed**](V-15_generator-vs-real-aircraft/README.md): climb 4 of 9, fuel 6 of 15, drag 4 of 5. Only some rows were blind |
 | V-16 CN-235, Saab 340B and Dash 8-300 | Generator version 2 (AP-022) | Makers' sheets | Range, fuel and two-engine climb within 10%, one-engine slope within 0.6 points, one-engine ceiling within 600 m, predicted blind | [**Missed**](V-16_cn-235/README.md): range 1 of 11, on average 19% too short. One-engine slope 0 of 4, too pessimistic |
 | V-17 Part-by-part weights | Our load-based sums (AP-023) | [NASA CR-151970](https://ntrs.nasa.gov/citations/19770019162) | Wing, body and landing gear within 15% each, total within 8%, predicted blind | [**Passed on the C-130, missed on the F-28 jet**](V-17_part-weights/README.md): total 2% light and 26% light. No water hull or folding wheels tested blind |
+| V-18 Heat-saving turboprop | Our gas-cycle sum | [NASA CR-175077](https://ntrs.nasa.gov/citations/19910014891) | Fuel use within 4% on average and 8% at worst, predicted blind | [**Passed**](V-18_heat-saving-turboprop/README.md): 2.5% on average. The answers are an engine maker's calculations, not measurements |
 
 Give each case its own folder with the inputs, script, comparison plot and result. Keep the result when it misses the target, and explain the gap.
 

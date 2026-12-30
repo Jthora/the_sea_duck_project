@@ -1,0 +1,424 @@
+{
+ "status": "estimate, not approved for any use",
+ "saving_without_exchanger": 0.27034225529779954,
+ "today_engine": {
+  "pr": 17.0,
+  "sfc_cruise": 0.2778867340713547,
+  "air_kg_s": 6.064589770945028,
+  "exhaust_k": 762.7022768426895,
+  "compressor_k": 703.9374532153305,
+  "burner_in_k": 703.9374532153305
+ },
+ "better_without_exchanger": {
+  "pr": 25.0,
+  "sfc_cruise": 0.2027622076651648,
+  "air_kg_s": 3.089218728824047,
+  "exhaust_k": 833.9903798775988,
+  "compressor_k": 746.1528242623926,
+  "burner_in_k": 746.1528242623926
+ },
+ "designs": {
+  "today, 0.6": {
+   "pr": 8.5,
+   "sfc_cruise": 0.2507166689785544,
+   "air_kg_s": 5.749550365122919,
+   "exhaust_k": 899.1538029250061,
+   "compressor_k": 553.5694349719034,
+   "burner_in_k": 760.9216004662144,
+   "saving": 0.09777388324634351,
+   "low_kg": 152.93803971226964,
+   "high_kg": 408.2027845663733
+  },
+  "today, 0.7": {
+   "pr": 7.5,
+   "sfc_cruise": 0.2382404092791746,
+   "air_kg_s": 5.822556763322101,
+   "exhaust_k": 921.0446586848125,
+   "compressor_k": 529.9839489026551,
+   "burner_in_k": 803.7286214641374,
+   "saving": 0.14267080767518714,
+   "low_kg": 215.43460024291775,
+   "high_kg": 575.0106636422862
+  },
+  "today, 0.75": {
+   "pr": 7.0,
+   "sfc_cruise": 0.23119092982973752,
+   "air_kg_s": 5.886009885551321,
+   "exhaust_k": 933.38079637921,
+   "compressor_k": 517.416942486916,
+   "burner_in_k": 829.392369553196,
+   "saving": 0.1680389832125877,
+   "low_kg": 264.8704448498094,
+   "high_kg": 706.9585391603007
+  },
+  "today, 0.8": {
+   "pr": 6.5,
+   "sfc_cruise": 0.22347721861905187,
+   "air_kg_s": 5.973578342500955,
+   "exhaust_k": 946.8498934836409,
+   "compressor_k": 504.2559327290863,
+   "burner_in_k": 858.3340243605624,
+   "saving": 0.19579745551412964,
+   "low_kg": 334.5203871800535,
+   "high_kg": 892.8593160865789
+  },
+  "better, 0.6": {
+   "pr": 15.0,
+   "sfc_cruise": 0.19119532824604724,
+   "air_kg_s": 3.1431459323581086,
+   "exhaust_k": 943.3844469086828,
+   "compressor_k": 633.9065069216748,
+   "burner_in_k": 819.5957178828322,
+   "saving": 0.3119666943260674,
+   "low_kg": 83.60768180072569,
+   "high_kg": 223.1550017667546
+  },
+  "better, 0.7": {
+   "pr": 12.5,
+   "sfc_cruise": 0.18404584932557647,
+   "air_kg_s": 3.1915144623932163,
+   "exhaust_k": 979.9963918441174,
+   "compressor_k": 598.0251544493732,
+   "burner_in_k": 865.4088091453473,
+   "saving": 0.3376947268079452,
+   "low_kg": 118.086035108549,
+   "high_kg": 315.1802418835702
+  },
+  "better, 0.75": {
+   "pr": 11.0,
+   "sfc_cruise": 0.17965799719199144,
+   "air_kg_s": 3.246409330274666,
+   "exhaust_k": 1006.5145003211209,
+   "compressor_k": 574.0583051954851,
+   "burner_in_k": 898.4051463453497,
+   "saving": 0.3534848009482182,
+   "low_kg": 146.08841986235998,
+   "high_kg": 389.920649518647
+  },
+  "better, 0.8": {
+   "pr": 9.5,
+   "sfc_cruise": 0.17458386980318802,
+   "air_kg_s": 3.333333933211993,
+   "exhaust_k": 1037.8063599216227,
+   "compressor_k": 547.7437948905874,
+   "burner_in_k": 939.7995946507976,
+   "saving": 0.3717444973160935,
+   "low_kg": 186.66670025987162,
+   "high_kg": 498.2270400173245
+  }
+ },
+ "cargo": {
+  "hotter, more cooling air, no exchanger": {
+   "expected": 2358
+  },
+  "hotter, more cooling air, with exchanger": {
+   "expected": 2584
+  },
+  "hotter, uncooled, no exchanger": {
+   "expected": 2575
+  },
+  "hotter, uncooled, with exchanger": {
+   "expected": 2917
+  },
+  "better compressor, no exchanger": {
+   "expected": 2790
+  },
+  "better compressor, with exchanger": {
+   "expected": 2783
+  },
+  "better turbine shapes, no exchanger": {
+   "expected": 2520
+  },
+  "better turbine shapes, with exchanger": {
+   "expected": 2641
+  },
+  "compressor and turbine shapes, no exchanger": {
+   "expected": 3048
+  },
+  "compressor and turbine shapes, with exchanger": {
+   "expected": 2945
+  },
+  "better parts at 17:1, no exchanger": {
+   "expected": 3071
+  },
+  "kerosene now": {
+   "expected": 2210
+  },
+  "kerosene now, planning": {
+   "expected": 1075
+  },
+  "today 0.6 low": {
+   "expected": 2346
+  },
+  "today 0.6 high": {
+   "expected": 2078
+  },
+  "today 0.7 low": {
+   "expected": 2452
+  },
+  "today 0.7 high": {
+   "expected": 2076
+  },
+  "today 0.75 low": {
+   "expected": 2497
+  },
+  "today 0.75 high": {
+   "expected": 2035
+  },
+  "today 0.8 low": {
+   "expected": 2530
+  },
+  "today 0.8 high": {
+   "expected": 1948
+  },
+  "better 0.6 low": {
+   "expected": 3234
+  },
+  "better 0.6 high": {
+   "expected": 3089
+  },
+  "better 0.7 low": {
+   "expected": 3296
+  },
+  "better 0.7 high": {
+   "expected": 3092
+  },
+  "better 0.75 low": {
+   "expected": 3327
+  },
+  "better 0.75 high": {
+   "expected": 3075
+  },
+  "better 0.8 low": {
+   "expected": 3355
+  },
+  "better 0.8 high": {
+   "expected": 3033
+  },
+  "line today 0": {
+   "expected": 2677
+  },
+  "line better 0": {
+   "expected": 3478
+  },
+  "line today 200": {
+   "expected": 2468
+  },
+  "line better 200": {
+   "expected": 3271
+  },
+  "line today 400": {
+   "expected": 2259
+  },
+  "line better 400": {
+   "expected": 3065
+  },
+  "line today 600": {
+   "expected": 2049
+  },
+  "line better 600": {
+   "expected": 2858
+  },
+  "line today 800": {
+   "expected": 1840
+  },
+  "line better 800": {
+   "expected": 2650
+  },
+  "line today 1000": {
+   "expected": 1630
+  },
+  "line better 1000": {
+   "expected": 2443
+  },
+  "today days": {
+   "strict": 1877,
+   "expected": 2264,
+   "adverse": 1785
+  },
+  "today planning": {
+   "expected": 1135
+  },
+  "today 300 nm": {
+   "expected": 3791
+  },
+  "today 1000 nm": {
+   "expected": 736
+  },
+  "today drag 0": {
+   "expected": 2337
+  },
+  "today drag 0.15": {
+   "expected": 2153
+  },
+  "better days": {
+   "strict": 2911,
+   "expected": 3201,
+   "adverse": 2843
+  },
+  "better planning": {
+   "expected": 2086
+  },
+  "better 300 nm": {
+   "expected": 4324
+  },
+  "better 1000 nm": {
+   "expected": 2053
+  },
+  "better drag 0": {
+   "expected": 3268
+  },
+  "better drag 0.15": {
+   "expected": 3100
+  },
+  "plain 300 nm": {
+   "expected": 3971
+  },
+  "plain 1000 nm": {
+   "expected": 448
+  },
+  "better parts without exchanger": {
+   "expected": 3232
+  },
+  "hydrogen, no exchanger": {
+   "expected": 2727
+  },
+  "hydrogen, today's parts": {
+   "expected": 2683
+  },
+  "hydrogen, better parts": {
+   "expected": 3450
+  }
+ },
+ "fuel_kg": {
+  "hotter, more cooling air, no exchanger": 3696,
+  "hotter, more cooling air, with exchanger": 3249,
+  "hotter, uncooled, no exchanger": 3479,
+  "hotter, uncooled, with exchanger": 2941,
+  "better compressor, no exchanger": 3264,
+  "better compressor, with exchanger": 3035,
+  "better turbine shapes, no exchanger": 3534,
+  "better turbine shapes, with exchanger": 3165,
+  "compressor and turbine shapes, no exchanger": 3007,
+  "compressor and turbine shapes, with exchanger": 2888,
+  "better parts at 17:1, no exchanger": 2984,
+  "kerosene now": 3844,
+  "kerosene now, planning": 3902,
+  "today 0.6 low": 3506,
+  "today 0.6 high": 3518,
+  "today 0.7 low": 3337,
+  "today 0.7 high": 3354,
+  "today 0.75 low": 3243,
+  "today 0.75 high": 3262,
+  "today 0.8 low": 3140,
+  "today 0.8 high": 3164,
+  "better 0.6 low": 2687,
+  "better 0.6 high": 2692,
+  "better 0.7 low": 2590,
+  "better 0.7 high": 2597,
+  "better 0.75 low": 2531,
+  "better 0.75 high": 2540,
+  "better 0.8 low": 2463,
+  "better 0.8 high": 2474,
+  "line today 0": 3328,
+  "line better 0": 2526,
+  "line today 200": 3337,
+  "line better 200": 2533,
+  "line today 400": 3346,
+  "line better 400": 2540,
+  "line today 600": 3355,
+  "line better 600": 2547,
+  "line today 800": 3364,
+  "line better 800": 2554,
+  "line today 1000": 3374,
+  "line better 1000": 2561,
+  "today days": 3345,
+  "today planning": 3397,
+  "today 300 nm": 1819,
+  "today 1000 nm": 4874,
+  "today drag 0": 3322,
+  "today drag 0.15": 3381,
+  "better days": 2535,
+  "better planning": 2574,
+  "better 300 nm": 1387,
+  "better 1000 nm": 3683,
+  "better drag 0": 2518,
+  "better drag 0.15": 2562,
+  "plain 300 nm": 2084,
+  "plain 1000 nm": 5606,
+  "better parts without exchanger": 2822,
+  "hydrogen, no exchanger": 1589,
+  "hydrogen, today's parts": 1382,
+  "hydrogen, better parts": 1050
+ },
+ "one_part_at_a_time": {
+  "hotter, more cooling air": {
+   "plain": {
+    "saving": 0.039025673962859164,
+    "pr": 17.5,
+    "exhaust_k": 843.993978251842
+   },
+   "exchanger": {
+    "saving": 0.16541151011301802,
+    "pr": 9.5,
+    "exhaust_k": 982.2534372858704
+   }
+  },
+  "hotter, uncooled": {
+   "plain": {
+    "saving": 0.09640204353118886,
+    "pr": 20.5,
+    "exhaust_k": 898.7981916940297
+   },
+   "exchanger": {
+    "saving": 0.24578472332298618,
+    "pr": 9.0,
+    "exhaust_k": 1071.855372751365
+   }
+  },
+  "better compressor": {
+   "plain": {
+    "saving": 0.15317874103525397,
+    "pr": 24.5,
+    "exhaust_k": 705.6170368300078
+   },
+   "exchanger": {
+    "saving": 0.2214764047096447,
+    "pr": 9.5,
+    "exhaust_k": 877.0037691917342
+   }
+  },
+  "better turbine shapes": {
+   "plain": {
+    "saving": 0.08190894524716541,
+    "pr": 16.5,
+    "exhaust_k": 746.2010027537377
+   },
+   "exchanger": {
+    "saving": 0.1875955156330429,
+    "pr": 8.0,
+    "exhaust_k": 892.3079125899384
+   }
+  },
+  "compressor and turbine shapes": {
+   "plain": {
+    "saving": 0.22148033230646602,
+    "pr": 25.0,
+    "exhaust_k": 679.9556554453076
+   },
+   "exchanger": {
+    "saving": 0.26011652015061903,
+    "pr": 10.0,
+    "exhaust_k": 849.6406857369194
+   }
+  }
+ },
+ "break_even_kg_both": {
+  "today": 446.6666666666667,
+  "better": 237.8640776699029
+ },
+ "break_even_kg_per_kg_s": {
+  "today": 38.35657468213481,
+  "better": 36.63494856481609
+ }
+}

@@ -29,6 +29,7 @@ Each folder here answers one question in a way that another person can repeat. A
 | [AP-024](AP-024_long-wing/README.md) | Is the 35.2 m wing worth keeping? | Yes. It carries at least 660 kg more than the 32.5 m wing, with its own metal counted. It passes our flutter screening by 10%, which depends on a wing that is stiff in twist |
 | [AP-025](AP-025_propulsion-crossover/README.md) | When would hydrogen beat kerosene? | Not with today's hardware. With 2032 targets, fuel cells carry about 1,600 kg and kerosene 2,400 kg. Fuel cells win once complete tanks pass about 50% hydrogen by weight, or 40% with lighter fuel cells |
 | [AP-026](AP-026_breakthrough-sea-duck/README.md) | What does a Sea Duck designed for the breakthroughs carry, beside a kerosene one? | Our own tank design reaches about 56% hydrogen by weight. With it, hydrogen versions carry 3,030 to 3,980 kg to the Galápagos and back, against 2,210 to 2,590 for kerosene. The tank has not been drawn or weighed |
+| [AP-027](AP-027_heat-saving-turboprop/README.md) | Is a turboprop that recovers its exhaust heat worth it? | Only if the exchanger is light: -260 to +320 kg of cargo with today's parts. A better compressor gains about 580 kg without one |
 
 To start one, copy `_template/` to a name such as `AP-001_empty-weight/`. Add the folders you need: `inputs/`, `model/`, `environment/`, `verification/`, `validation/`, `results/` and `review/`.
 

@@ -22,7 +22,7 @@ The numbers come from [frontier_sums.py](frontier_sums.py), from the cards named
 | [12](#12-high-voltage-in-thin-air) | High-voltage wiring | Insulation with no gas-filled voids after years of use |
 | [13](#13-shared-power-that-cannot-fail-all-at-once) | Shared power | Proof that no single cause removes two sections |
 | [14](#14-burning-hydrogen-without-flashback) | Hydrogen turboprop | A burner a flame cannot climb back into |
-| [15](#15-a-heat-saving-turboprop-light-enough-to-fly) | Lower fuel burn | A foil heat exchanger that survives thermal shock |
+| [15](#15-a-small-turboprop-that-wastes-less) | Lower fuel burn | A small compressor nearly as efficient as a large one |
 | [16](#16-getting-water-back-from-the-exhaust) | Steam-injected engine | A condenser with little weight and drag |
 | [17](#17-smooth-airflow-after-a-salt-water-takeoff) | Low-drag wing | A leading edge that sheds sea drops |
 | [18](#18-a-hull-step-that-disappears-in-flight) | Low-drag hull | Air to the step on water, no ledge in flight |
@@ -191,16 +191,16 @@ The numbers come from [frontier_sums.py](frontier_sums.py), from the cards named
 
 **The deciding test.** *Free:* predict when published hydrogen burners flash back, using the flow speed at the wall. **Drop a burner if** no hole size keeps its face cool at takeoff pressure.
 
-### 15. A heat-saving turboprop light enough to fly
-*Cards TP-021, TP-022, TP-023, TP-024. The largest possible gain for the kerosene version: 150 to 600 kg.*
+### 15. A small turboprop that wastes less
+*Cards TP-025, TP-026, TP-027, TP-021. The largest gain for the kerosene version: about 580 kg from the compressor alone, and 1,000 kg from all parts.*
 
-**Why it can work.** A turboprop throws hot gas away. A heat exchanger, called a recuperator, can use it to warm the air going to the burner.
+**Why it can work.** A small engine wastes more than a large one. In its last compressor stages the blades are very short, so the gap at their tips is a larger share of the blade, and air leaks back. Our [engine study](../../../analysis/AP-027_heat-saving-turboprop/README.md) finds that a better compressor would save about 15% of the fuel, with no hotter materials.
 
-**What nobody can do yet.** Put one in service on an aircraft. Allison's turboprop of the 1960s reached the test stand but not production. Adding one to today's 17:1 engine saves only about 10%, because its compressed air is already nearly as hot as its exhaust. An engine built around it, with a pressure ratio near 5:1, could save about 25% before weight and drag are counted. The hard part is foil about 0.1 mm thick that is heated and cooled on every flight.
+**What nobody can do yet.** Bring a small compressor near the quality of a large one. NASA expected it by the year 2000. The best certified engine in our list still burns nearly half as much fuel again as the engine NASA forecast.
 
-**Ways past it.** Let the foil cells slide freely instead of welding them to a stiff frame. Use many small modules and shut off any that leak. Print them in an alloy that tolerates heat. Bypass the exchanger during takeoff, when temperatures jump. Use a slowly turning ceramic wheel, as 1960s gas-turbine cars did.
+**Ways past it.** Let the casing grow and shrink with the rotor, so the gap stays small. Replace the last short blades with one centrifugal wheel. Print blades and disc as one piece, and polish them. Search for blade shapes with free optimisation software. Or avoid the need for high pressure: a heat exchanger that warms the air with exhaust gives the same fuel use at 11:1 instead of 25:1. It pays only if it weighs less than about 38 kg for each kg/s of air, and published designs range from 19 to 50.
 
-**The deciding test.** *Free:* reproduce the published fuel use of the Allison engine, then add weight and drag for ours. **Drop it if** the exchanger weighs more than the fuel it saves over 1,300 nautical miles.
+**The deciding test.** *Free:* predict a published NASA small-compressor test before reading it. **Drop a design if** its gain disappears at the tip gap that can be held in service.
 
 ### 16. Getting water back from the exhaust
 *Card TP-016. Worth up to 400 kg on the hydrogen turboprop.*
@@ -265,7 +265,7 @@ The numbers come from [frontier_sums.py](frontier_sums.py), from the cards named
 
 These five need no purchase and could change the design. The order is our judgement.
 
-1. **The heat-saving turboprop (15).** It has the largest gain, and it helps the kerosene version.
+1. **The small compressor (15).** It has the largest gain, and it helps the kerosene version.
 2. **The sealed island stop (3).** It uses existing hardware and removes a limit on every hydrogen version.
 3. **Shared power (13).** It is a logic problem that a computer can search completely.
 4. **The crash cloud (19).** A bad answer would move the tank and change everything else.

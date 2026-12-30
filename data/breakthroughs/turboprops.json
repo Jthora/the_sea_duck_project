@@ -797,8 +797,8 @@
   "evidence": "measured",
   "gain": "15 to 25% less fuel at cruise power (est), for 40 to 60% more engine weight with older designs and perhaps 25 to 35% with foil (est).",
   "cargo_effect_kg": [
-   150,
-   600
+   -260,
+   320
   ],
   "limits": "Thin foil cracks from repeated heating and cooling, worst during fast throttle changes. Salt and soot block fine passages. The exchanger takes a lot of nacelle volume.",
   "conflicts": "Raises combustor entry temperature, which raises NOx and, on hydrogen, self-ignition risk (TP-007). Its gain falls as pressure ratio rises (TP-025). Rival of TP-022 and TP-023. Range in kg: K1 gains about 38 kg per 1% less fuel (AP-026: 379 kg for 10%), minus 180 to 440 kg of added engine weight for both engines (est).",
@@ -843,7 +843,7 @@
     "opened": false
    }
   ],
-  "checker_note": "The 36% result belongs to a 5,500 hp-class test engine that led to the T78, not to the T78; the T78 was never produced. Status corrected from a search."
+  "checker_note": "The 36% result belongs to a 5,500 hp-class test engine that led to the T78, not to the T78; the T78 was never produced. Status corrected from a search. Cargo range changed after AP-027, which flew the engine on the 17-tonne aircraft and counted its weight."
  },
  {
   "id": "TP-022",
@@ -866,8 +866,8 @@
   "evidence": "measured",
   "gain": "Fuel savings like TP-021's (est), possibly in less volume.",
   "cargo_effect_kg": [
-   150,
-   600
+   -260,
+   320
   ],
   "limits": "Seals leak some compressed air into the exhaust and wear. Our compressor delivers about 16 bar if it matches the newest turboprop (GE Catalyst datasheet), far above the few bar of car turbines (est), so leakage would be harder to stop.",
   "conflicts": "Rival of TP-021. Salt and soot clog the matrix. Range in kg as TP-021 (est).",
@@ -891,7 +891,8 @@
     "url": "https://www.geaerospace.com/sites/default/files/GECatalyst-Datasheet.pdf",
     "opened": true
    }
-  ]
+  ],
+  "checker_note": "Cargo range changed after AP-027, which flew the engine on the 17-tonne aircraft and counted its weight."
  },
  {
   "id": "TP-023",
@@ -914,7 +915,7 @@
   "evidence": "measured, source not read",
   "gain": "Perhaps 20 to 30% less fuel at cruise against a simple turboprop (est), for more weight and volume than TP-021.",
   "cargo_effect_kg": [
-   100,
+   -260,
    650
   ],
   "limits": "Two exchangers add weight and, with an air-cooled intercooler, drag at 150 kt. Heat cycling cracks thin walls.",
@@ -939,7 +940,8 @@
     "url": "https://research.chalmers.se/en/publication/524556",
     "opened": false
    }
-  ]
+  ],
+  "checker_note": "Cargo range changed after AP-027, which flew the engine on the 17-tonne aircraft and counted its weight."
  },
  {
   "id": "TP-024",
@@ -1011,7 +1013,7 @@
   "gain": "Perhaps 3 to 6% less fuel per kWh going from 16 to 25 to 1 (est).",
   "cargo_effect_kg": [
    110,
-   230
+   580
   ],
   "limits": "Small cores lose efficiency with every millimetre of tip gap, the margin against compressor stall narrows, and hotter exit air limits materials.",
   "conflicts": "Works against recuperation (TP-021), whose gain shrinks as pressure ratio rises. K2 already assumes 10% less fuel in total. Range in kg: K1 gains about 38 kg per 1% less fuel (AP-026: 379 kg for 10%) (est).",
@@ -1041,7 +1043,7 @@
     "opened": false
    }
   ],
-  "checker_note": "Datasheet opened: it does not say 'two variable stator stages' or 'than rivals', so both were removed. Certification date confirmed by search."
+  "checker_note": "Datasheet opened: it does not say 'two variable stator stages' or 'than rivals', so both were removed. Certification date confirmed by search. Cargo range changed after AP-027, which flew the engine on the 17-tonne aircraft and counted its weight."
  },
  {
   "id": "TP-026",
@@ -1107,7 +1109,7 @@
   "gain": "Perhaps 3 to 6% less fuel (est) and a few kg less per engine.",
   "cargo_effect_kg": [
    110,
-   230
+   365
   ],
   "limits": "Steam and salt attack bare SiC (TP-028). Debris strikes chip it. It is costly to make.",
   "conflicts": "Hydrogen exhaust's extra steam (TP-017) speeds CMC loss. Rival of TP-014 and TP-029. Range in kg: K1 gains about 38 kg per 1% less fuel (AP-026: 379 kg for 10%) (est).",
@@ -1131,7 +1133,8 @@
     "url": "data/technologies/cards/engines.json",
     "opened": true
    }
-  ]
+  ],
+  "checker_note": "Cargo range changed after AP-027, which flew the engine on the 17-tonne aircraft and counted its weight."
  },
  {
   "id": "TP-028",

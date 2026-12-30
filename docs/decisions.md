@@ -65,6 +65,7 @@ Older reports keep their original text. Where they disagree with this table, use
 
 | Date | What was said | Correction |
 |---|---|---|
+| 2026-12-30 | A heat exchanger in the exhaust is the largest possible gain for the kerosene engine, worth 150 to 600 kg | **No.** With its weight counted it changes cargo by -260 to +320 kg with today's parts. A more efficient small compressor is worth about 580 kg. See [AP-027](../analysis/AP-027_heat-saving-turboprop/README.md) |
 | 2026-12-30 | Our flutter method, with 15% taken off the speed, can clear a wing | It can only reject one. Five of 86 tests still came out too high, one by 21%. The 17-tonne wing's [10% margin](../analysis/AP-024_long-wing/README.md#flutter) shows that it was not rejected, and no more. Booms, tail and struts are not covered. See the [skeptic's check](research/virtual-lab/5-skeptic.md) |
 | 2026-12-30 | Tank data from the S-40 flying boat can size our hull | Our hull is longer and more heavily loaded for its width than any hull we tested. Use the data to compare hulls, beside the planing formulas, and not to show that ours can take off |
 | 2026-12-30 | AP-008 lets all stiffened webs carry 125 MPa | Ten of 34 NACA beams failed below that. Size webs and uprights with NACA's formulas, with the load divided by 1.25. AP-008's wings were also 11 to 26% too light on four of five small twins. See [V-05](../validation/V-05_thin-web-beams/README.md) |

@@ -1799,6 +1799,86 @@
     }
    ],
    "computer": "Any computer with Python 3.9 and 2 GB of memory (estimate)"
+  },
+  "V-18": {
+   "title": "Fuel use of turboprops with a heat exchanger",
+   "folder": "V-18_heat-saving-turboprop",
+   "method": "Gas-cycle sum with changing heat capacity (cycle.py)",
+   "blind": "yes for fuel use, except three savings that were seen. Pushed to Git before the answers were opened. The answers are calculations by an engine maker",
+   "needs": [],
+   "use": "Steady fuel use of small turboprops: 3:1 to 15:1 with a recuperator, about 13:1 without",
+   "not_for": "Part power, higher pressure ratios, weight, or proof against a measured engine",
+   "seals": {
+    "validation/V-18_heat-saving-turboprop/prediction.json": {
+     "sha256": "d31db2b99ad9cf7bf5698a083c67152abfc7015cc2ea447fbd1a319a10422aac",
+     "record": "validation/V-18_heat-saving-turboprop/prediction.sha256"
+    },
+    "validation/V-18_heat-saving-turboprop/cycle.py": {
+     "sha256": "db6a4dfb847d17e6df761f77389bcaaa7046079f0e1b4a23405264a8ed25ce73",
+     "record": "validation/V-18_heat-saving-turboprop/prediction.sha256"
+    },
+    "validation/V-18_heat-saving-turboprop/predict.py": {
+     "sha256": "6b057654693bffd0b359519a93953f0fdd7d4459f27c78d4370d39bd4ab767e1",
+     "record": "validation/V-18_heat-saving-turboprop/prediction.sha256"
+    }
+   },
+   "marks": [
+    {
+     "what": "average size of fuel error",
+     "file": "result.json",
+     "at": [
+      "mean_pct"
+     ],
+     "max": 4,
+     "unit": "%"
+    },
+    {
+     "what": "worst engine",
+     "file": "result.json",
+     "at": [
+      "worst_pct"
+     ],
+     "max": 8,
+     "unit": "%"
+    },
+    {
+     "what": "savings, average miss",
+     "file": "result.json",
+     "at": [
+      "saving_points"
+     ],
+     "max": 3,
+     "unit": "points"
+    }
+   ],
+   "stages": [
+    {
+     "what": "predict again",
+     "remove": [
+      "prediction.json"
+     ],
+     "steps": [
+      {
+       "run": "predict.py"
+      }
+     ],
+     "compare": [
+      "prediction.json"
+     ]
+    },
+    {
+     "what": "score",
+     "steps": [
+      {
+       "run": "score.py"
+      }
+     ],
+     "compare": [
+      "result.json"
+     ]
+    }
+   ],
+   "computer": "Any laptop, plain Python"
   }
  }
 }

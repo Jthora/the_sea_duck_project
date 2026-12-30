@@ -1,0 +1,119 @@
+{
+ "passed": true,
+ "mean_pct": 2.49,
+ "worst_pct": 5.1,
+ "saving_points": 2.07,
+ "sealed_ok": true,
+ "rows": {
+  "reference, takeoff": {
+   "predicted": 0.4609,
+   "report": 0.466,
+   "miss_pct": -1.1,
+   "power_miss_pct": 0.1
+  },
+  "reference, takeoff installed": {
+   "predicted": 0.4868,
+   "report": 0.495,
+   "miss_pct": -1.7,
+   "power_miss_pct": 0.8
+  },
+  "reference, cruise installed": {
+   "predicted": 0.4657,
+   "report": 0.469,
+   "miss_pct": -0.7,
+   "power_miss_pct": -0.1
+  },
+  "level 1 today's parts, 70%": {
+   "predicted": 0.4001,
+   "report": 0.396,
+   "miss_pct": 1.0,
+   "power_miss_pct": 0.0
+  },
+  "level 1 today's parts, 80%": {
+   "predicted": 0.3756,
+   "report": 0.371,
+   "miss_pct": 1.2,
+   "power_miss_pct": -0.2
+  },
+  "level 1 today's parts, 90%": {
+   "predicted": 0.3455,
+   "report": 0.341,
+   "miss_pct": 1.3,
+   "power_miss_pct": 0.0
+  },
+  "level 2 better airflow, 70%": {
+   "predicted": 0.3803,
+   "report": 0.362,
+   "miss_pct": 5.1,
+   "power_miss_pct": -4.7
+  },
+  "level 2 better airflow, 80%": {
+   "predicted": 0.3592,
+   "report": 0.343,
+   "miss_pct": 4.7,
+   "power_miss_pct": -4.7
+  },
+  "level 2 better airflow, 90%": {
+   "predicted": 0.3326,
+   "report": 0.318,
+   "miss_pct": 4.6,
+   "power_miss_pct": -4.5
+  },
+  "level 3 better cooling, hotter, 70%": {
+   "predicted": 0.3555,
+   "report": 0.346,
+   "miss_pct": 2.7,
+   "power_miss_pct": -2.5
+  },
+  "level 3 better cooling, hotter, 80%": {
+   "predicted": 0.3379,
+   "report": 0.328,
+   "miss_pct": 3.0,
+   "power_miss_pct": -3.1
+  },
+  "level 3 better cooling, hotter, 90%": {
+   "predicted": 0.316,
+   "report": 0.306,
+   "miss_pct": 3.3,
+   "power_miss_pct": -3.3
+  },
+  "level 5 or uncooled ceramic, 70%": {
+   "predicted": 0.3339,
+   "report": 0.326,
+   "miss_pct": 2.4,
+   "power_miss_pct": -2.4
+  },
+  "level 5 or uncooled ceramic, 80%": {
+   "predicted": 0.3136,
+   "report": 0.305,
+   "miss_pct": 2.8,
+   "power_miss_pct": -3.0
+  },
+  "level 5 or uncooled ceramic, 90%": {
+   "predicted": 0.2863,
+   "report": 0.279,
+   "miss_pct": 2.6,
+   "power_miss_pct": -2.4
+  },
+  "final engine, takeoff": {
+   "predicted": 0.2934,
+   "report": 0.303,
+   "miss_pct": -3.2,
+   "power_miss_pct": 3.8
+  },
+  "final engine, cruise installed": {
+   "predicted": 0.2979,
+   "report": 0.301,
+   "miss_pct": -1.0,
+   "power_miss_pct": 1.2
+  }
+ },
+ "mercury_50_not_blind": {
+  "efficiency_pct": 40.5,
+  "maker_pct": 38.5,
+  "power_kw": 4848,
+  "maker_kw": 4600,
+  "exhaust_c": 363,
+  "maker_exhaust_c": 366
+ }
+}
