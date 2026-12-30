@@ -1,0 +1,199 @@
+{
+ "pass_mark": "Each set is scored by itself. Average size of error 25% or less, and no case off by more than a factor of 1.6",
+ "saved_before_opening": true,
+ "seen_beforehand": [
+  "the statement that pressure rose several times faster than a mixed sum",
+  "that the warm layer in one test was about 5 cm deep",
+  "that the 29% full tests were not quite steady",
+  "small spheres: filling changes the rate only slightly; tests 1 and 2 of the larger one ended before 100 psia; test 2 rate (9.7 kPa/min) slipped through a search, so it is left out",
+  "an AI may have met these public reports in training; no rate was recalled"
+ ],
+ "cases": [
+  {
+   "kPa_per_h": 0.282,
+   "hours_to_end": 69.2,
+   "heat_kept": 0.985,
+   "heat_flux_W_m2": 0.35,
+   "fill": 0.83,
+   "from_kPa": 121,
+   "to_kPa": 128,
+   "mixed_kPa_per_h": 0.209
+  },
+  {
+   "kPa_per_h": 2.614,
+   "hours_to_end": 21.5,
+   "heat_kept": 0.985,
+   "heat_flux_W_m2": 2.0,
+   "fill": 0.83,
+   "from_kPa": 159,
+   "to_kPa": 172,
+   "mixed_kPa_per_h": 1.384
+  },
+  {
+   "kPa_per_h": 5.493,
+   "hours_to_end": 14.9,
+   "heat_kept": 0.986,
+   "heat_flux_W_m2": 3.5,
+   "fill": 0.83,
+   "from_kPa": 186,
+   "to_kPa": 200,
+   "mixed_kPa_per_h": 2.609
+  },
+  {
+   "kPa_per_h": 2.872,
+   "hours_to_end": 16.6,
+   "heat_kept": 0.99,
+   "heat_flux_W_m2": 2.0,
+   "fill": 0.49,
+   "from_kPa": 145,
+   "to_kPa": 159,
+   "mixed_kPa_per_h": 1.874
+  },
+  {
+   "kPa_per_h": 5.694,
+   "hours_to_end": 15.2,
+   "heat_kept": 0.991,
+   "heat_flux_W_m2": 3.5,
+   "fill": 0.49,
+   "from_kPa": 186,
+   "to_kPa": 200,
+   "mixed_kPa_per_h": 3.649
+  },
+  {
+   "kPa_per_h": 3.402,
+   "hours_to_end": 18.1,
+   "heat_kept": 0.993,
+   "heat_flux_W_m2": 2.0,
+   "fill": 0.29,
+   "from_kPa": 159,
+   "to_kPa": 172,
+   "mixed_kPa_per_h": 2.578
+  },
+  {
+   "kPa_per_h": 6.725,
+   "hours_to_end": 13.5,
+   "heat_kept": 0.994,
+   "heat_flux_W_m2": 3.5,
+   "fill": 0.29,
+   "from_kPa": 186,
+   "to_kPa": 200,
+   "mixed_kPa_per_h": 4.767
+  }
+ ],
+ "small_spheres": [
+  {
+   "diameter_m": 0.559,
+   "test": 1,
+   "fill": 0.316,
+   "wet_W_m2": 70,
+   "dry_W_m2": 43,
+   "kPa_per_min": 5.85,
+   "minutes": 45.0,
+   "minutes_to_300_kPa": 33.8
+  },
+  {
+   "diameter_m": 0.559,
+   "test": 3,
+   "fill": 0.798,
+   "wet_W_m2": 71,
+   "dry_W_m2": 64,
+   "kPa_per_min": 13.17,
+   "minutes": 44.8,
+   "minutes_to_300_kPa": 17.8
+  },
+  {
+   "diameter_m": 0.559,
+   "test": 4,
+   "fill": 0.542,
+   "wet_W_m2": 264,
+   "dry_W_m2": 131,
+   "kPa_per_min": 22.71,
+   "minutes": 25.9,
+   "minutes_to_300_kPa": 8.2
+  },
+  {
+   "diameter_m": 0.229,
+   "test": 1,
+   "fill": 0.346,
+   "wet_W_m2": 63,
+   "dry_W_m2": 49,
+   "kPa_per_min": 17.93,
+   "minutes": 32.8,
+   "minutes_to_300_kPa": 12.4
+  },
+  {
+   "diameter_m": 0.229,
+   "test": 2,
+   "fill": 0.514,
+   "wet_W_m2": 63,
+   "dry_W_m2": 52,
+   "kPa_per_min": 19.23,
+   "minutes": 30.6,
+   "minutes_to_300_kPa": 11.8
+  },
+  {
+   "diameter_m": 0.229,
+   "test": 3,
+   "fill": 0.349,
+   "wet_W_m2": 253,
+   "dry_W_m2": 144,
+   "kPa_per_min": 51.31,
+   "minutes": 11.5,
+   "minutes_to_300_kPa": 4.3
+  },
+  {
+   "diameter_m": 0.229,
+   "test": 4,
+   "fill": 0.489,
+   "wet_W_m2": 254,
+   "dry_W_m2": 154,
+   "kPa_per_min": 58.05,
+   "minutes": 10.2,
+   "minutes_to_300_kPa": 3.9
+  },
+  {
+   "diameter_m": 0.229,
+   "test": 5,
+   "fill": 0.765,
+   "wet_W_m2": 254,
+   "dry_W_m2": 171,
+   "kPa_per_min": 87.78,
+   "minutes": 6.8,
+   "minutes_to_300_kPa": 2.7
+  },
+  {
+   "diameter_m": 0.229,
+   "test": 6,
+   "fill": 0.368,
+   "wet_W_m2": 466,
+   "dry_W_m2": 235,
+   "kPa_per_min": 86.04,
+   "minutes": 6.9,
+   "minutes_to_300_kPa": 2.3
+  },
+  {
+   "diameter_m": 0.229,
+   "test": 7,
+   "fill": 0.507,
+   "wet_W_m2": 450,
+   "dry_W_m2": 247,
+   "kPa_per_min": 96.47,
+   "minutes": 6.2,
+   "minutes_to_300_kPa": 2.2
+  },
+  {
+   "diameter_m": 0.229,
+   "test": 8,
+   "fill": 0.772,
+   "wet_W_m2": 447,
+   "dry_W_m2": 308,
+   "kPa_per_min": 163.63,
+   "minutes": 3.7,
+   "minutes_to_300_kPa": 1.3
+  }
+ ],
+ "not_scored": {
+  "2.0 W/m2, 83% full, started at one temperature": 2.576,
+  "3.5 W/m2, 83% full, started at one temperature": 5.466
+ }
+}
