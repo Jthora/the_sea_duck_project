@@ -13,7 +13,7 @@ Two changes each lift hot-day cargo over 300 nm (nautical miles) from about 730 
 
 We counted three years of modelled wave heights, hour by hour. A day is usable if the aircraft can leave in daylight, fly 3 hours, and find the water calm enough for the 2 hours it needs there.
 
-We have not yet tested what waves the hull can take. **1.0 m is a cautious working limit, not a result.** "Leave below 0.8 m" keeps 0.2 m in hand for waves that grow during the flight.
+We have not yet tested what waves the hull can take. **1.0 m was a working limit, not a result, and it now looks too hopeful.** [AP-020](../AP-020_large-hull-water/README.md) suggests 0.45 m for short waves and 0.8 m for long ones. That cuts usable days at sheltered Santa Cruz from 99% to 53%. "Leave below 0.8 m" keeps 0.2 m in hand for waves that grow during the flight.
 
 | Landing place | Usable days, limit 1.0 m, leave below 0.8 m | Longest wait | Usable days, limit 1.5 m, leave below 1.3 m |
 |---|---|---|---|

@@ -1,0 +1,87 @@
+{
+ "status": "wave model, not measurements",
+ "source": "Open-Meteo marine model, hourly 2023-2025, CC BY 4.0",
+ "places": {
+  "Santa Cruz, Galapagos, sheltered north side": {
+   "hours": 26278,
+   "median_height_m": 0.42,
+   "median_period_s": 6.85,
+   "share_of_hours_with_4_to_7_s": 0.511,
+   "limit_depends_on_period": {
+    "days": 1093,
+    "usable_days_pct": 53.3,
+    "longest_wait_days": 28,
+    "too_rough_on_arrival_pct": 6.5,
+    "too_rough_before_leaving_pct": 3.5
+   },
+   "plain_1_0_m": {
+    "days": 1094,
+    "usable_days_pct": 99.1,
+    "longest_wait_days": 2,
+    "too_rough_on_arrival_pct": 0.0,
+    "too_rough_before_leaving_pct": 0.0
+   },
+   "plain_0_45_m": {
+    "days": 1094,
+    "usable_days_pct": 25.7,
+    "longest_wait_days": 88,
+    "too_rough_on_arrival_pct": 1.65,
+    "too_rough_before_leaving_pct": 3.39
+   }
+  },
+  "Santa Cruz-Floreana channel, Galapagos": {
+   "hours": 26278,
+   "median_height_m": 1.0,
+   "median_period_s": 9.9,
+   "share_of_hours_with_4_to_7_s": 0.026,
+   "limit_depends_on_period": {
+    "days": 1093,
+    "usable_days_pct": 2.2,
+    "longest_wait_days": 648,
+    "too_rough_on_arrival_pct": 0.0,
+    "too_rough_before_leaving_pct": 0.0
+   },
+   "plain_1_0_m": {
+    "days": 1094,
+    "usable_days_pct": 23.6,
+    "longest_wait_days": 184,
+    "too_rough_on_arrival_pct": 0.11,
+    "too_rough_before_leaving_pct": 0.32
+   },
+   "plain_0_45_m": {
+    "days": 1094,
+    "usable_days_pct": 0.0,
+    "longest_wait_days": 1094,
+    "too_rough_on_arrival_pct": null,
+    "too_rough_before_leaving_pct": null
+   }
+  },
+  "San Cristobal-Santa Cruz channel, Galapagos": {
+   "hours": 26278,
+   "median_height_m": 1.34,
+   "median_period_s": 10.0,
+   "share_of_hours_with_4_to_7_s": 0.009,
+   "limit_depends_on_period": {
+    "days": 1093,
+    "usable_days_pct": 0.0,
+    "longest_wait_days": 1093,
+    "too_rough_on_arrival_pct": null,
+    "too_rough_before_leaving_pct": null
+   },
+   "plain_1_0_m": {
+    "days": 1094,
+    "usable_days_pct": 1.3,
+    "longest_wait_days": 570,
+    "too_rough_on_arrival_pct": 0.0,
+    "too_rough_before_leaving_pct": 0.0
+   },
+   "plain_0_45_m": {
+    "days": 1094,
+    "usable_days_pct": 0.0,
+    "longest_wait_days": 1094,
+    "too_rough_on_arrival_pct": null,
+    "too_rough_before_leaving_pct": null
+   }
+  }
+ }
+}

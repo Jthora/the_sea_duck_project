@@ -1,0 +1,171 @@
+{
+ "status": "estimate, not approved for any use",
+ "generator": {
+  "generate.py": "0df5179c1ba8",
+  "candidates.py": "132373c6877f",
+  "levers.py": "42fa9f216aa0"
+ },
+ "rows": [
+  {
+   "water_kg": 12000,
+   "loads": {
+    "stall_landing_kt": 56.59342512400836,
+    "stall_takeoff_kt": 60.89764790197622,
+    "step_g": 2.5240910336437965,
+    "takeoff_g": 0.974210574388834,
+    "keel_kPa": 149.08888356012187,
+    "chine_kPa": 111.8166626700914,
+    "frame_kPa": 56.58123570706802,
+    "step_load_kN": 297.0345280209952,
+    "float_kN": 20.482675794847985
+   },
+   "same_hull_kg": 1478.4955147922217,
+   "same_hull_parts": {
+    "bottom plating": 131.77700609996347,
+    "bottom stringers": 103.11035657891446,
+    "bottom frames": 201.24641026382767,
+    "side and roof frames": 336.02715694427405,
+    "side and roof skin": 303.23265933056496,
+    "side and roof stringers": 106.13143076569771,
+    "keel and chines": 60.851471436357706,
+    "watertight bulkheads": 86.21847668940195,
+    "strong frames": 149.90054668321977
+   },
+   "plate_mm_at_step": 1.049932877097664,
+   "thickest_plate_mm": 1.049932877097664,
+   "bow_landing_kNm": 203.24686293829936,
+   "strong_frames_sized_by_water": false,
+   "grown_hull_kg": 1337.6214293622104,
+   "wing_kg": 1350.3411382303766,
+   "wing_without_water_kg": 1350.3411382303766
+  },
+  {
+   "water_kg": 13600,
+   "loads": {
+    "stall_landing_kt": 60.24830179821646,
+    "stall_takeoff_kt": 64.83049685648577,
+    "step_g": 2.7437431645100867,
+    "takeoff_g": 1.0589885898109108,
+    "keel_kPa": 168.96740136813813,
+    "chine_kPa": 126.72555102610359,
+    "frame_kPa": 64.12540046801041,
+    "step_load_kN": 365.9342330977026,
+    "float_kN": 23.21369923416106
+   },
+   "same_hull_kg": 1531.2887539570677,
+   "same_hull_parts": {
+    "bottom plating": 134.95016670973106,
+    "bottom stringers": 114.96257391796894,
+    "bottom frames": 212.4775810630704,
+    "side and roof frames": 380.33318701439345,
+    "side and roof skin": 303.25893226747843,
+    "side and roof stringers": 106.14062629361743,
+    "keel and chines": 60.851471436357706,
+    "watertight bulkheads": 86.21847668940195,
+    "strong frames": 132.09573856504826
+   },
+   "plate_mm_at_step": 1.1177389018007315,
+   "thickest_plate_mm": 1.1177389018007315,
+   "bow_landing_kNm": 326.0159603945152,
+   "strong_frames_sized_by_water": false,
+   "grown_hull_kg": 1531.2887539570677,
+   "wing_kg": 1298.1611470241403,
+   "wing_without_water_kg": 1298.1611470241403
+  },
+  {
+   "water_kg": 15100,
+   "loads": {
+    "stall_landing_kt": 63.48393371930661,
+    "stall_takeoff_kt": 68.31221532535703,
+    "step_g": 2.9419513154518557,
+    "takeoff_g": 1.1354899814024706,
+    "keel_kPa": 187.60351181315332,
+    "chine_kPa": 140.702633859865,
+    "frame_kPa": 71.19805493139391,
+    "step_load_kN": 435.64537170190675,
+    "float_kN": 25.774033708517045
+   },
+   "same_hull_kg": 1600.5164128394629,
+   "same_hull_parts": {
+    "bottom plating": 140.1618658421673,
+    "bottom stringers": 126.5729250952404,
+    "bottom frames": 223.00680368736042,
+    "side and roof frames": 421.87009020513057,
+    "side and roof skin": 303.5104009768565,
+    "side and roof stringers": 106.22864034189973,
+    "keel and chines": 60.851471436357706,
+    "watertight bulkheads": 86.21847668940195,
+    "strong frames": 132.09573856504826
+   },
+   "plate_mm_at_step": 1.1777670115095091,
+   "thickest_plate_mm": 1.1777670115095091,
+   "bow_landing_kNm": 311.90090704542877,
+   "strong_frames_sized_by_water": false,
+   "grown_hull_kg": 1759.0752139069523,
+   "wing_kg": 1298.1611470241403,
+   "wing_without_water_kg": 1298.1611470241403
+  },
+  {
+   "water_kg": 17000,
+   "loads": {
+    "stall_landing_kt": 67.35964917486741,
+    "stall_takeoff_kt": 72.48269899309429,
+    "step_g": 3.183831908672852,
+    "takeoff_g": 1.2288474033474164,
+    "keel_kPa": 211.20925171017257,
+    "chine_kPa": 158.40693878262945,
+    "frame_kPa": 80.15675058501303,
+    "step_load_kN": 530.7863281821726,
+    "float_kN": 29.017124042701315
+   },
+   "same_hull_kg": 1680.3714969637897,
+   "same_hull_parts": {
+    "bottom plating": 147.33614559060754,
+    "bottom stringers": 141.81155662846058,
+    "bottom frames": 236.34381901146116,
+    "side and roof frames": 474.5405764658699,
+    "side and roof skin": 303.8390746832395,
+    "side and roof stringers": 106.34367613913379,
+    "keel and chines": 60.851471436357706,
+    "watertight bulkheads": 86.21847668940195,
+    "strong frames": 123.08670031925757
+   },
+   "plate_mm_at_step": 1.2496700827611877,
+   "thickest_plate_mm": 1.2496700827611877,
+   "bow_landing_kNm": 470.04189382848693,
+   "strong_frames_sized_by_water": true,
+   "grown_hull_kg": 2052.6377496195364,
+   "wing_kg": 1435.083754483919,
+   "wing_without_water_kg": 1240.3876683977985
+  }
+ ],
+ "per_tonne": {
+  "same_hull": 46.15177258826346,
+  "grown_hull": 151.85763996658974,
+  "wing": 0.0
+ },
+ "which_limit_costs": {
+  "both 13.6 t": 1531.2887539570677,
+  "takeoff limit raised to 15.1 t only": 1548.1108042667754,
+  "landing limit raised to 15.1 t only": 1583.6943625297552,
+  "both 15.1 t": 1600.5164128394629
+ },
+ "jrs1": {
+  "landings": 48,
+  "rule_step_g": 2.766748050211349,
+  "measured_highest_g": 1.94,
+  "measured_mean_g": 1.000775,
+  "rule_keel_psi": 18.67050274431902,
+  "measured_highest_gauge_psi": 41,
+  "rule_frame_psi": 8.20450261440498,
+  "measured_average_under_psi": 9
+ },
+ "hull_13600": {
+  "beam": 2.3354741689581786,
+  "fore": 9.332582721021318,
+  "aft": 5.495233338725129,
+  "beta": 20.067455295477235,
+  "step": 9.332582721021318,
+  "post": 14.827816059746446
+ }
+}
