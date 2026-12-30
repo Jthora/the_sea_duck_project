@@ -1,0 +1,55 @@
+{
+ "seal": "unchanged",
+ "marks": {
+  "Do X wing, struts and upper wing": {
+   "predicted_kg": 8445,
+   "published_kg": 7559,
+   "miss_percent": 11.7,
+   "counts": true,
+   "within_15": true
+  },
+  "C-141A wheels": {
+   "predicted_kg": 4889,
+   "published_kg": 4776,
+   "miss_percent": 2.4,
+   "counts": true,
+   "within_15": true
+  },
+  "C-133B wheels": {
+   "predicted_kg": 4806,
+   "published_kg": 5018,
+   "miss_percent": -4.2,
+   "counts": true,
+   "within_15": true
+  },
+  "C-5A wheels": {
+   "predicted_kg": 13638,
+   "published_kg": 17068,
+   "miss_percent": -20.1,
+   "counts": false,
+   "within_15": false
+  }
+ },
+ "all_counted_marks_met": true,
+ "C_141A_parts": {
+  "tyres, wheels, brakes": {
+   "predicted_kg": 1577,
+   "published_kg": 1856,
+   "miss_percent": -15
+  },
+  "legs, main and nose": {
+   "predicted_kg": 2739,
+   "published_kg": 2372,
+   "miss_percent": 15
+  },
+  "folding jacks and controls": {
+   "predicted_kg": 574,
+   "published_kg": 548,
+   "miss_percent": 5
+  }
+ },
+ "upper_wing": {
+  "assumed_kg_per_m2": 20,
+  "published_kg_per_m2": 18
+ }
+}

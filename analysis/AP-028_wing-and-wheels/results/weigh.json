@@ -1,0 +1,453 @@
+{
+ "status": "estimate, not approved for any use",
+ "PBY_5A": {
+  "published_struts_kg": 102.2,
+  "published_wing_kg": 2060.8,
+  "by_strut_thickness_m": {
+   "0.07": {
+    "total": 2041,
+    "wing": 1847,
+    "struts": 194,
+    "joints": 0,
+    "pull_kN": 501,
+    "push_kN": 172,
+    "peak_kNm": 399
+   },
+   "0.1": {
+    "total": 1955,
+    "wing": 1847,
+    "struts": 108,
+    "joints": 0,
+    "pull_kN": 501,
+    "push_kN": 172,
+    "peak_kNm": 399
+   },
+   "0.12": {
+    "total": 1892,
+    "wing": 1803,
+    "struts": 89,
+    "joints": 0,
+    "pull_kN": 412,
+    "push_kN": 140,
+    "peak_kNm": 401
+   }
+  },
+  "without_struts": 2030
+ },
+ "wing_kg": {
+  "AP-024: two thin struts a side, 0.07 m, stiff": {
+   "metal": {
+    "total": 2414,
+    "wing": 2083,
+    "struts": 331,
+    "joints": 0,
+    "pull_kN": 600,
+    "push_kN": 230,
+    "peak_kNm": 491
+   },
+   "carbon": {
+    "total": 1629,
+    "wing": 1411,
+    "struts": 219,
+    "joints": 0,
+    "pull_kN": 638,
+    "push_kN": 245,
+    "peak_kNm": 517
+   },
+   "half_of_carbon_saving": 2022
+  },
+  "As drawn, 0.115 m, stiff": {
+   "metal": {
+    "total": 2223,
+    "wing": 2083,
+    "struts": 140,
+    "joints": 0,
+    "pull_kN": 600,
+    "push_kN": 230,
+    "peak_kNm": 491
+   },
+   "carbon": {
+    "total": 1500,
+    "wing": 1411,
+    "struts": 90,
+    "joints": 0,
+    "pull_kN": 638,
+    "push_kN": 245,
+    "peak_kNm": 517
+   },
+   "half_of_carbon_saving": 1862
+  },
+  "As drawn, stretches": {
+   "metal": {
+    "total": 2188,
+    "wing": 2066,
+    "struts": 122,
+    "joints": 0,
+    "pull_kN": 524,
+    "push_kN": 201,
+    "peak_kNm": 492
+   },
+   "carbon": {
+    "total": 1481,
+    "wing": 1401,
+    "struts": 80,
+    "joints": 0,
+    "pull_kN": 568,
+    "push_kN": 218,
+    "peak_kNm": 518
+   },
+   "half_of_carbon_saving": 1835
+  },
+  "As drawn, stretches, with joints": {
+   "metal": {
+    "total": 2233,
+    "wing": 2066,
+    "struts": 122,
+    "joints": 45,
+    "pull_kN": 524,
+    "push_kN": 201,
+    "peak_kNm": 492
+   },
+   "carbon": {
+    "total": 1515,
+    "wing": 1401,
+    "struts": 80,
+    "joints": 34,
+    "pull_kN": 568,
+    "push_kN": 218,
+    "peak_kNm": 518
+   },
+   "half_of_carbon_saving": 1874
+  },
+  "No strut": {
+   "metal": {
+    "total": 2348,
+    "wing": 2348,
+    "struts": 0,
+    "joints": 0,
+    "pull_kN": 0,
+    "push_kN": 0,
+    "peak_kNm": 958
+   },
+   "carbon": {
+    "total": 1591,
+    "wing": 1591,
+    "struts": 0,
+    "joints": 0,
+    "pull_kN": 0,
+    "push_kN": 0,
+    "peak_kNm": 1031
+   },
+   "half_of_carbon_saving": 1970
+  },
+  "No strut, wing 17% thick": {
+   "metal": {
+    "total": 2238,
+    "wing": 2238,
+    "struts": 0,
+    "joints": 0,
+    "pull_kN": 0,
+    "push_kN": 0,
+    "peak_kNm": 969
+   },
+   "carbon": {
+    "total": 1527,
+    "wing": 1527,
+    "struts": 0,
+    "joints": 0,
+    "pull_kN": 0,
+    "push_kN": 0,
+    "peak_kNm": 1037
+   },
+   "half_of_carbon_saving": 1883
+  },
+  "Strut meets the wing at 5.5 m": {
+   "metal": {
+    "total": 2296,
+    "wing": 2148,
+    "struts": 104,
+    "joints": 45,
+    "pull_kN": 528,
+    "push_kN": 202,
+    "peak_kNm": 583
+   },
+   "carbon": {
+    "total": 1554,
+    "wing": 1452,
+    "struts": 68,
+    "joints": 34,
+    "pull_kN": 574,
+    "push_kN": 220,
+    "peak_kNm": 615
+   },
+   "half_of_carbon_saving": 1925
+  },
+  "Strut meets the wing at 7.5 m": {
+   "metal": {
+    "total": 2193,
+    "wing": 1977,
+    "struts": 172,
+    "joints": 45,
+    "pull_kN": 537,
+    "push_kN": 206,
+    "peak_kNm": 403
+   },
+   "carbon": {
+    "total": 1498,
+    "wing": 1350,
+    "struts": 114,
+    "joints": 34,
+    "pull_kN": 577,
+    "push_kN": 221,
+    "peak_kNm": 423
+   },
+   "half_of_carbon_saving": 1845
+  },
+  "Strut meets the wing at 8.5 m": {
+   "metal": {
+    "total": 2186,
+    "wing": 1880,
+    "struts": 261,
+    "joints": 45,
+    "pull_kN": 550,
+    "push_kN": 211,
+    "peak_kNm": 311
+   },
+   "carbon": {
+    "total": 1507,
+    "wing": 1302,
+    "struts": 171,
+    "joints": 34,
+    "pull_kN": 580,
+    "push_kN": 222,
+    "peak_kNm": 326
+   },
+   "half_of_carbon_saving": 1847
+  },
+  "Strut meets the wing at 9.5 m": {
+   "metal": {
+    "total": 2217,
+    "wing": 1804,
+    "struts": 368,
+    "joints": 45,
+    "pull_kN": 545,
+    "push_kN": 209,
+    "peak_kNm": 242
+   },
+   "carbon": {
+    "total": 1542,
+    "wing": 1270,
+    "struts": 238,
+    "joints": 34,
+    "pull_kN": 568,
+    "push_kN": 218,
+    "peak_kNm": 252
+   },
+   "half_of_carbon_saving": 1880
+  },
+  "Strut at 8.5 m, 0.16 m thick": {
+   "metal": {
+    "total": 2083,
+    "wing": 1875,
+    "struts": 163,
+    "joints": 45,
+    "pull_kN": 526,
+    "push_kN": 202,
+    "peak_kNm": 312
+   },
+   "carbon": {
+    "total": 1436,
+    "wing": 1298,
+    "struts": 104,
+    "joints": 34,
+    "pull_kN": 557,
+    "push_kN": 214,
+    "peak_kNm": 326
+   },
+   "half_of_carbon_saving": 1759
+  }
+ },
+ "joints_kg": {
+  "total": 45,
+  "tie_across_hull": 21
+ },
+ "strut_drag_m2": {
+  "in_generator": 0.085,
+  "as_drawn_with_mid_brace": 0.141,
+  "length_m": 5.84,
+  "at_8.5_m": 0.234
+ },
+ "cargo": {
+  "most likely": {
+   "strut_as_drawn": {
+    "empty_kg": 10563,
+    "expected": 2139,
+    "strict": 1689,
+    "bad_day": 1582
+   },
+   "no_strut": {
+    "empty_kg": 10668,
+    "expected": 2209,
+    "strict": 1767,
+    "bad_day": 1662
+   },
+   "strut_at_8.5_m": {
+    "empty_kg": 10438,
+    "expected": 2148,
+    "strict": 1695,
+    "bad_day": 1586
+   },
+   "no_strut_17_percent_thick, extra wing drag not counted": {
+    "empty_kg": 10573,
+    "expected": 2309,
+    "strict": 1867,
+    "bad_day": 1762
+   },
+   "no_strut, all metal": {
+    "empty_kg": 10688,
+    "expected": 2188,
+    "strict": 1745,
+    "bad_day": 1640
+   },
+   "no_strut, all carbon": {
+    "empty_kg": 10646,
+    "expected": 2232,
+    "strict": 1790,
+    "bad_day": 1685
+   }
+  },
+  "planning": {
+   "strut_as_drawn": {
+    "empty_kg": 11640,
+    "expected": 1003,
+    "strict": 546,
+    "bad_day": 436
+   },
+   "no_strut": {
+    "empty_kg": 11745,
+    "expected": 1074,
+    "strict": 625,
+    "bad_day": 516
+   }
+  },
+  "worth_of_0.1_m2": 129,
+  "worth_of_100_kg": 105
+ },
+ "published_over_formula": {
+  "PBY-5A": {
+   "braced": true,
+   "ratio": 1.14
+  },
+  "Do X": {
+   "braced": true,
+   "ratio": 0.87
+  },
+  "CV-600": {
+   "braced": false,
+   "ratio": 1.03
+  },
+  "C-130A": {
+   "braced": false,
+   "ratio": 0.9
+  },
+  "C-130E": {
+   "braced": false,
+   "ratio": 0.91
+  }
+ },
+ "formula_for_our_wing": {
+  "no_correction": 2313,
+  "generator_with_strut": 2076,
+  "generator_without": 2531,
+  "factor": 1.312,
+  "carbon": 0.834
+ },
+ "arms": {
+  "PBY_5A": {
+   "arm_m": 1.6,
+   "both_sides_kg": 417,
+   "published_kg": 457
+  },
+  "ours": {
+   "arm_m": 1.28,
+   "both_sides_kg": 259
+  },
+  "ours_from_PBY_share": 468
+ },
+ "AP_023_wing_kg": {
+  "carbon": 1369,
+  "metal": 1969,
+  "likely": 1669
+ },
+ "planning_minus_likely_kg": {
+  "Wing with struts": 203,
+  "Hull shell": -112,
+  "Cargo floor, rear deck, cover, inner door": -186,
+  "Tail": -160,
+  "Booms": 127,
+  "Folding wheels, all of it": -76,
+  "Wing-tip floats": 62,
+  "Engine housings and mounts": -113,
+  "Engines": 0,
+  "Propellers": 79,
+  "Propulsion systems": -18,
+  "Fuel system": -19,
+  "Flight controls": -22,
+  "Instruments": -5,
+  "Hydraulics": -15,
+  "Electrical": -42,
+  "Avionics": 1,
+  "Ice protection, bare cabin": 0,
+  "Seats and trim, bare": 0,
+  "Anchor and salt protection": -27,
+  "Trapped fuel and oil": 0,
+  "Stern foam": 0,
+  "Crew oxygen, smoother skin": 0,
+  "Transport rules, damage, birds": 188,
+  "Small parts left out": 472,
+  "Growth": 528
+ },
+ "whole_aircraft_kg": {
+  "before": [
+   9791,
+   10560,
+   12955
+  ],
+  "now": [
+   9880,
+   10765,
+   13078
+  ],
+  "order": "low, most likely, high; with spray strips"
+ },
+ "wing_range_kg": [
+  1353,
+  1874,
+  2568
+ ],
+ "cargo_at_new_weights": {
+  "low": {
+   "empty_kg": 9880,
+   "expected": 2856,
+   "strict": 2411,
+   "bad_day": 2306
+  },
+  "most likely": {
+   "empty_kg": 10765,
+   "expected": 1926,
+   "strict": 1476,
+   "bad_day": 1368
+  },
+  "high": {
+   "empty_kg": 13078,
+   "expected": -522,
+   "strict": -989,
+   "bad_day": -1104
+  }
+ },
+ "wheels_range_kg": [
+  1048,
+  1232,
+  1948
+ ]
+}
