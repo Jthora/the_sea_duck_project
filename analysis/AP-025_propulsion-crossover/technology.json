@@ -1,0 +1,65 @@
+{
+ "about": "Values for crossover.py. kind: measured, maker's claim, target, study (a published calculation) or estimate (ours). Complete means installed and ready to fly.",
+ "units": {
+  "fc": "kW net electric per kg, fuel cell system without radiators and tank",
+  "fc_eff_full": "share of hydrogen's heat turned into net electricity at full power",
+  "fc_temp_c": "coolant temperature, C",
+  "tank": "hydrogen / (hydrogen + complete tank system), by weight",
+  "motor": "kW per kg, motor with inverter",
+  "cold_motor": "kW per kg, superconducting motor with its electronics and cooling",
+  "chain": "share of electricity that reaches the propeller shaft",
+  "cooling": "share of shaft power spent on cooling",
+  "radiator": "kg per kW of heat per C between coolant and air",
+  "battery_kw_kg": "kW per kg, complete pack",
+  "battery_wh_kg": "Wh per kg, complete pack",
+  "turbine_fuel": "turboprop fuel use compared with the CT7-9C",
+  "pod_drag": "m2 of drag area for 210 kg of hydrogen; grows with volume to the 2/3"
+ },
+ "sets": {
+  "today": {
+   "fc": {"value": 1.0, "kind": "estimate", "why": "No weighed complete aircraft system was found. Our propulsion report uses 1.0"},
+   "fc_eff_full": {"value": 0.47, "kind": "estimate", "why": "Usual for low-temperature cells at full power"},
+   "fc_temp_c": {"value": 80, "kind": "measured", "why": "Usual low-temperature cell coolant"},
+   "tank": {"value": 0.21, "kind": "estimate", "why": "From a 42 kg vessel measured at 29%; the only flown crewed system is 11%"},
+   "motor": {"value": 3.4, "kind": "maker's claim", "why": "magniX, with inverter and cables"},
+   "cold_motor": {"value": 3.4, "kind": "estimate", "why": "None fit to fly, so the ordinary motor is used"},
+   "chain": {"value": 0.92, "kind": "estimate", "why": "Motor, inverter, cables and gearbox"},
+   "cooling": {"value": 0.08, "kind": "study", "why": "Our propulsion report: 4 to 11%"},
+   "radiator": {"value": 8, "kind": "estimate", "why": "Range 5 to 12"},
+   "battery_kw_kg": {"value": 1.0, "kind": "maker's claim", "why": "Airbus EcoPulse pack"},
+   "battery_wh_kg": {"value": 176, "kind": "maker's claim", "why": "Best complete aviation pack in our propulsion report"},
+   "turbine_fuel": {"value": 1.0, "kind": "measured", "why": "CT7-9C, AP-021"},
+   "pod_drag": {"value": 0.23, "kind": "estimate", "why": "AP-012"}
+  },
+  "target_2032": {
+   "fc": {"value": 2.0, "kind": "target", "why": "Aimed for by several programmes; no complete system shown"},
+   "fc_eff_full": {"value": 0.50, "kind": "target", "why": "3 points better than today"},
+   "fc_temp_c": {"value": 90, "kind": "target", "why": "Warmer low-temperature cells"},
+   "tank": {"value": 0.35, "kind": "target", "why": "Our propulsion report hopes for 31%; this is a more hopeful goal"},
+   "motor": {"value": 8.0, "kind": "target", "why": "Between production drives (3 to 4) and H3X's claim of 10.7 at 200 kW"},
+   "cold_motor": {"value": 12.0, "kind": "estimate", "why": "Including cooling; no such machine has been weighed"},
+   "chain": {"value": 0.94, "kind": "target", "why": "2 points better than today"},
+   "cooling": {"value": 0.05, "kind": "study", "why": "Our propulsion report: 4% if takeoff heat goes elsewhere"},
+   "radiator": {"value": 7, "kind": "estimate", "why": "Slightly lighter than today"},
+   "battery_kw_kg": {"value": 2.0, "kind": "estimate", "why": "Twice today's claim"},
+   "battery_wh_kg": {"value": 300, "kind": "target", "why": "Hoped for in our propulsion report"},
+   "turbine_fuel": {"value": 0.95, "kind": "estimate", "why": "Turboprops improve as well"},
+   "pod_drag": {"value": 0.23, "kind": "estimate", "why": "AP-012"}
+  },
+  "breakthrough": {
+   "fc": {"value": 3.0, "kind": "target", "why": "Upper end of published goals"},
+   "fc_eff_full": {"value": 0.52, "kind": "target", "why": "5 points better than today"},
+   "fc_temp_c": {"value": 160, "kind": "target", "why": "High-temperature cells, with the efficiency of cool ones. Nobody has shown both"},
+   "tank": {"value": 0.50, "kind": "maker's claim", "why": "GTL claims over 55% for a small tank; not a complete system"},
+   "motor": {"value": 12.0, "kind": "target", "why": "H3X's goal for continuous power"},
+   "cold_motor": {"value": 16.0, "kind": "estimate", "why": "Including cooling; no such machine has been weighed"},
+   "chain": {"value": 0.95, "kind": "target", "why": "3 points better than today"},
+   "cooling": {"value": 0.03, "kind": "estimate", "why": "Hot coolant needs less air"},
+   "radiator": {"value": 6, "kind": "estimate", "why": "Lighter than today"},
+   "battery_kw_kg": {"value": 4.0, "kind": "estimate", "why": "Four times today's claim"},
+   "battery_wh_kg": {"value": 300, "kind": "target", "why": "Power is the limit, not energy"},
+   "turbine_fuel": {"value": 0.90, "kind": "estimate", "why": "Turboprops improve as well"},
+   "pod_drag": {"value": 0.23, "kind": "estimate", "why": "AP-012"}
+  }
+ }
+}

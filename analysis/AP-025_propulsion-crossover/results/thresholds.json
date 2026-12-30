@@ -1,0 +1,587 @@
+{
+ "status": "estimate, not approved for any use",
+ "kerosene_kg": {
+  "today planning": 1075,
+  "today likely": 2210,
+  "target_2032 planning": 1267,
+  "target_2032 likely": 2400,
+  "breakthrough planning": 1460,
+  "breakthrough likely": 2589
+ },
+ "tank_needed": [
+  {
+   "system": "h2_turbine",
+   "technology": "target_2032",
+   "goal_kg": 1000,
+   "over": {},
+   "tank_needed": 0.52,
+   "weight": "planning"
+  },
+  {
+   "system": "h2_reserve",
+   "technology": "target_2032",
+   "goal_kg": 1000,
+   "over": {},
+   "tank_needed": 0.56,
+   "weight": "planning"
+  },
+  {
+   "system": "fc_shared",
+   "technology": "target_2032",
+   "goal_kg": 1000,
+   "over": {
+    "fc": 0.75
+   },
+   "tank_needed": null,
+   "weight": "planning"
+  },
+  {
+   "system": "fc_shared",
+   "technology": "target_2032",
+   "goal_kg": 1000,
+   "over": {
+    "fc": 1.0
+   },
+   "tank_needed": 0.88,
+   "weight": "planning"
+  },
+  {
+   "system": "fc_shared",
+   "technology": "target_2032",
+   "goal_kg": 1000,
+   "over": {
+    "fc": 1.5
+   },
+   "tank_needed": 0.52,
+   "weight": "planning"
+  },
+  {
+   "system": "fc_shared",
+   "technology": "target_2032",
+   "goal_kg": 1000,
+   "over": {
+    "fc": 2.0
+   },
+   "tank_needed": 0.44,
+   "weight": "planning"
+  },
+  {
+   "system": "fc_shared",
+   "technology": "target_2032",
+   "goal_kg": 1000,
+   "over": {
+    "fc": 2.5
+   },
+   "tank_needed": 0.39,
+   "weight": "planning"
+  },
+  {
+   "system": "fc_shared",
+   "technology": "target_2032",
+   "goal_kg": 1000,
+   "over": {
+    "fc": 3.0
+   },
+   "tank_needed": 0.36,
+   "weight": "planning"
+  },
+  {
+   "system": "fc_shared",
+   "technology": "target_2032",
+   "goal_kg": 1000,
+   "over": {
+    "fc": 4.0
+   },
+   "tank_needed": 0.34,
+   "weight": "planning"
+  },
+  {
+   "system": "h2_turbine",
+   "technology": "target_2032",
+   "goal_kg": 1267,
+   "over": {},
+   "tank_needed": 0.57,
+   "weight": "planning"
+  },
+  {
+   "system": "h2_reserve",
+   "technology": "target_2032",
+   "goal_kg": 1267,
+   "over": {},
+   "tank_needed": 0.61,
+   "weight": "planning"
+  },
+  {
+   "system": "fc_shared",
+   "technology": "target_2032",
+   "goal_kg": 1267,
+   "over": {
+    "fc": 0.75
+   },
+   "tank_needed": null,
+   "weight": "planning"
+  },
+  {
+   "system": "fc_shared",
+   "technology": "target_2032",
+   "goal_kg": 1267,
+   "over": {
+    "fc": 1.0
+   },
+   "tank_needed": null,
+   "weight": "planning"
+  },
+  {
+   "system": "fc_shared",
+   "technology": "target_2032",
+   "goal_kg": 1267,
+   "over": {
+    "fc": 1.5
+   },
+   "tank_needed": 0.6,
+   "weight": "planning"
+  },
+  {
+   "system": "fc_shared",
+   "technology": "target_2032",
+   "goal_kg": 1267,
+   "over": {
+    "fc": 2.0
+   },
+   "tank_needed": 0.49,
+   "weight": "planning"
+  },
+  {
+   "system": "fc_shared",
+   "technology": "target_2032",
+   "goal_kg": 1267,
+   "over": {
+    "fc": 2.5
+   },
+   "tank_needed": 0.44,
+   "weight": "planning"
+  },
+  {
+   "system": "fc_shared",
+   "technology": "target_2032",
+   "goal_kg": 1267,
+   "over": {
+    "fc": 3.0
+   },
+   "tank_needed": 0.41,
+   "weight": "planning"
+  },
+  {
+   "system": "fc_shared",
+   "technology": "target_2032",
+   "goal_kg": 1267,
+   "over": {
+    "fc": 4.0
+   },
+   "tank_needed": 0.38,
+   "weight": "planning"
+  },
+  {
+   "system": "h2_turbine",
+   "technology": "target_2032",
+   "goal_kg": 1000,
+   "over": {},
+   "tank_needed": 0.39,
+   "weight": "likely"
+  },
+  {
+   "system": "h2_reserve",
+   "technology": "target_2032",
+   "goal_kg": 1000,
+   "over": {},
+   "tank_needed": 0.4,
+   "weight": "likely"
+  },
+  {
+   "system": "fc_shared",
+   "technology": "target_2032",
+   "goal_kg": 1000,
+   "over": {
+    "fc": 0.75
+   },
+   "tank_needed": 0.71,
+   "weight": "likely"
+  },
+  {
+   "system": "fc_shared",
+   "technology": "target_2032",
+   "goal_kg": 1000,
+   "over": {
+    "fc": 1.0
+   },
+   "tank_needed": 0.45,
+   "weight": "likely"
+  },
+  {
+   "system": "fc_shared",
+   "technology": "target_2032",
+   "goal_kg": 1000,
+   "over": {
+    "fc": 1.5
+   },
+   "tank_needed": 0.34,
+   "weight": "likely"
+  },
+  {
+   "system": "fc_shared",
+   "technology": "target_2032",
+   "goal_kg": 1000,
+   "over": {
+    "fc": 2.0
+   },
+   "tank_needed": 0.3,
+   "weight": "likely"
+  },
+  {
+   "system": "fc_shared",
+   "technology": "target_2032",
+   "goal_kg": 1000,
+   "over": {
+    "fc": 2.5
+   },
+   "tank_needed": 0.28,
+   "weight": "likely"
+  },
+  {
+   "system": "fc_shared",
+   "technology": "target_2032",
+   "goal_kg": 1000,
+   "over": {
+    "fc": 3.0
+   },
+   "tank_needed": 0.27,
+   "weight": "likely"
+  },
+  {
+   "system": "fc_shared",
+   "technology": "target_2032",
+   "goal_kg": 1000,
+   "over": {
+    "fc": 4.0
+   },
+   "tank_needed": 0.25,
+   "weight": "likely"
+  },
+  {
+   "system": "h2_turbine",
+   "technology": "target_2032",
+   "goal_kg": 2400,
+   "over": {},
+   "tank_needed": 0.57,
+   "weight": "likely"
+  },
+  {
+   "system": "h2_reserve",
+   "technology": "target_2032",
+   "goal_kg": 2400,
+   "over": {},
+   "tank_needed": 0.61,
+   "weight": "likely"
+  },
+  {
+   "system": "fc_shared",
+   "technology": "target_2032",
+   "goal_kg": 2400,
+   "over": {
+    "fc": 0.75
+   },
+   "tank_needed": null,
+   "weight": "likely"
+  },
+  {
+   "system": "fc_shared",
+   "technology": "target_2032",
+   "goal_kg": 2400,
+   "over": {
+    "fc": 1.0
+   },
+   "tank_needed": null,
+   "weight": "likely"
+  },
+  {
+   "system": "fc_shared",
+   "technology": "target_2032",
+   "goal_kg": 2400,
+   "over": {
+    "fc": 1.5
+   },
+   "tank_needed": 0.6,
+   "weight": "likely"
+  },
+  {
+   "system": "fc_shared",
+   "technology": "target_2032",
+   "goal_kg": 2400,
+   "over": {
+    "fc": 2.0
+   },
+   "tank_needed": 0.49,
+   "weight": "likely"
+  },
+  {
+   "system": "fc_shared",
+   "technology": "target_2032",
+   "goal_kg": 2400,
+   "over": {
+    "fc": 2.5
+   },
+   "tank_needed": 0.44,
+   "weight": "likely"
+  },
+  {
+   "system": "fc_shared",
+   "technology": "target_2032",
+   "goal_kg": 2400,
+   "over": {
+    "fc": 3.0
+   },
+   "tank_needed": 0.4,
+   "weight": "likely"
+  },
+  {
+   "system": "fc_shared",
+   "technology": "target_2032",
+   "goal_kg": 2400,
+   "over": {
+    "fc": 4.0
+   },
+   "tank_needed": 0.38,
+   "weight": "likely"
+  },
+  {
+   "system": "fc_shared",
+   "technology": "target_2032",
+   "goal_kg": 1000,
+   "over": {
+    "fc": 1.0
+   },
+   "tank_needed": 0.67,
+   "weight": "likely",
+   "where": "water"
+  },
+  {
+   "system": "fc_shared",
+   "technology": "target_2032",
+   "goal_kg": 1000,
+   "over": {
+    "fc": 1.5
+   },
+   "tank_needed": 0.44,
+   "weight": "likely",
+   "where": "water"
+  },
+  {
+   "system": "fc_shared",
+   "technology": "target_2032",
+   "goal_kg": 1000,
+   "over": {
+    "fc": 2.0
+   },
+   "tank_needed": 0.36,
+   "weight": "likely",
+   "where": "water"
+  },
+  {
+   "system": "fc_shared",
+   "technology": "target_2032",
+   "goal_kg": 1000,
+   "over": {
+    "fc": 3.0
+   },
+   "tank_needed": 0.32,
+   "weight": "likely",
+   "where": "water"
+  }
+ ],
+ "one_at_a_time": [
+  {
+   "system": "fc_shared",
+   "start": "target_2032",
+   "value": "fc",
+   "moved_to": 1.0,
+   "cargo_kg": 325,
+   "change_kg": -1298
+  },
+  {
+   "system": "fc_shared",
+   "start": "target_2032",
+   "value": "fc",
+   "moved_to": 3.0,
+   "cargo_kg": 2057,
+   "change_kg": 434
+  },
+  {
+   "system": "fc_shared",
+   "start": "target_2032",
+   "value": "fc_eff_full",
+   "moved_to": 0.47,
+   "cargo_kg": 1392,
+   "change_kg": -231
+  },
+  {
+   "system": "fc_shared",
+   "start": "target_2032",
+   "value": "fc_eff_full",
+   "moved_to": 0.52,
+   "cargo_kg": 1750,
+   "change_kg": 127
+  },
+  {
+   "system": "fc_shared",
+   "start": "target_2032",
+   "value": "tank",
+   "moved_to": 0.21,
+   "cargo_kg": -514,
+   "change_kg": -2137
+  },
+  {
+   "system": "fc_shared",
+   "start": "target_2032",
+   "value": "tank",
+   "moved_to": 0.5,
+   "cargo_kg": 2503,
+   "change_kg": 880
+  },
+  {
+   "system": "fc_shared",
+   "start": "target_2032",
+   "value": "motor",
+   "moved_to": 3.4,
+   "cargo_kg": 1111,
+   "change_kg": -512
+  },
+  {
+   "system": "fc_shared",
+   "start": "target_2032",
+   "value": "motor",
+   "moved_to": 12.0,
+   "cargo_kg": 1748,
+   "change_kg": 125
+  },
+  {
+   "system": "fc_shared",
+   "start": "target_2032",
+   "value": "chain",
+   "moved_to": 0.92,
+   "cargo_kg": 1517,
+   "change_kg": -106
+  },
+  {
+   "system": "fc_shared",
+   "start": "target_2032",
+   "value": "chain",
+   "moved_to": 0.95,
+   "cargo_kg": 1677,
+   "change_kg": 54
+  },
+  {
+   "system": "fc_shared",
+   "start": "target_2032",
+   "value": "cooling",
+   "moved_to": 0.08,
+   "cargo_kg": 1463,
+   "change_kg": -160
+  },
+  {
+   "system": "fc_shared",
+   "start": "target_2032",
+   "value": "cooling",
+   "moved_to": 0.03,
+   "cargo_kg": 1720,
+   "change_kg": 97
+  },
+  {
+   "system": "fc_shared",
+   "start": "target_2032",
+   "value": "fc_temp_c",
+   "moved_to": 80,
+   "cargo_kg": 1569,
+   "change_kg": -54
+  },
+  {
+   "system": "fc_shared",
+   "start": "target_2032",
+   "value": "fc_temp_c",
+   "moved_to": 160,
+   "cargo_kg": 1768,
+   "change_kg": 145
+  },
+  {
+   "system": "fc_shared",
+   "start": "target_2032",
+   "value": "radiator",
+   "moved_to": 8,
+   "cargo_kg": 1585,
+   "change_kg": -38
+  },
+  {
+   "system": "fc_shared",
+   "start": "target_2032",
+   "value": "radiator",
+   "moved_to": 6,
+   "cargo_kg": 1662,
+   "change_kg": 39
+  },
+  {
+   "system": "fc_shared",
+   "start": "target_2032",
+   "value": "pod_drag",
+   "moved_to": 0.115,
+   "cargo_kg": 2047,
+   "change_kg": 424
+  },
+  {
+   "system": "fc_shared",
+   "start": "target_2032",
+   "value": "pod_drag",
+   "moved_to": 0.345,
+   "cargo_kg": 1166,
+   "change_kg": -457
+  },
+  {
+   "system": "fc_shared",
+   "start": "target_2032",
+   "value": "radiator",
+   "moved_to": 12,
+   "cargo_kg": 1427,
+   "change_kg": -196
+  },
+  {
+   "system": "h2_turbine",
+   "start": "target_2032",
+   "value": "tank",
+   "moved_to": 0.21,
+   "cargo_kg": -3151,
+   "change_kg": -3666
+  },
+  {
+   "system": "h2_turbine",
+   "start": "target_2032",
+   "value": "tank",
+   "moved_to": 0.5,
+   "cargo_kg": 2000,
+   "change_kg": 1485
+  },
+  {
+   "system": "h2_turbine",
+   "start": "target_2032",
+   "value": "turbine_fuel",
+   "moved_to": 0.9,
+   "cargo_kg": 801,
+   "change_kg": 286
+  },
+  {
+   "system": "h2_turbine",
+   "start": "target_2032",
+   "value": "pod_drag",
+   "moved_to": 0.115,
+   "cargo_kg": 1118,
+   "change_kg": 603
+  }
+ ]
+}

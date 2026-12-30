@@ -27,6 +27,7 @@ Each folder here answers one question in a way that another person can repeat. A
 | [AP-022](AP-022_generator-2/README.md) | What does each size carry, with every correction so far? | **At 17 tonnes, about 1,150 kg on an expected day and 590 on a bad one.** Weight is so uncertain that it could be nothing or 2,850 kg |
 | [AP-023](AP-023_part-by-part-weight/README.md) | What does the drawn 17-tonne aircraft weigh, part by part? | Most likely about 10,400 kg empty, nearly 1,000 kg less than the formulas say. Believable from 9,600 to 12,700 kg. The folding wheels are the largest risk |
 | [AP-024](AP-024_long-wing/README.md) | Is the 35.2 m wing worth keeping? | Yes. It carries at least 660 kg more than the 32.5 m wing, with its own metal counted. It passes our flutter screening by 10%, which depends on a wing that is stiff in twist |
+| [AP-025](AP-025_propulsion-crossover/README.md) | When would hydrogen beat kerosene? | Not with today's hardware. With 2032 targets, fuel cells carry about 1,600 kg and kerosene 2,400 kg. Fuel cells win once complete tanks pass about 50% hydrogen by weight, or 40% with lighter fuel cells |
 
 To start one, copy `_template/` to a name such as `AP-001_empty-weight/`. Add the folders you need: `inputs/`, `model/`, `environment/`, `verification/`, `validation/`, `results/` and `review/`.
 

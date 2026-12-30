@@ -1,0 +1,2698 @@
+{
+ "status": "estimate, not approved for any use",
+ "order": [
+  "strict",
+  "expected",
+  "adverse"
+ ],
+ "rows": [
+  {
+   "system": "kerosene",
+   "technology": "today",
+   "fc_kw": 0,
+   "run_kg": 17000,
+   "weight": "planning",
+   "where": "runway",
+   "refuel": false,
+   "climb_limited_kg": 16817,
+   "empty_without_tank_kg": 11640,
+   "drag_m2": 3.84,
+   "parts_kg": {},
+   "trips": {
+    "strict": {
+     "cargo_kg": 621,
+     "speed_kt_eas": 115,
+     "fuel_kg": 4356,
+     "reserve_kg": 551,
+     "h2_kg": 3805,
+     "tank_kg": 0,
+     "takeoff_kg": 16817,
+     "island_arrival_kg": 14844,
+     "island_departure_kg": 14223
+    },
+    "expected": {
+     "cargo_kg": 1075,
+     "speed_kt_eas": 115,
+     "fuel_kg": 3902,
+     "reserve_kg": 406,
+     "h2_kg": 3496,
+     "tank_kg": 0,
+     "takeoff_kg": 16817,
+     "island_arrival_kg": 15041,
+     "island_departure_kg": 13966
+    },
+    "adverse": {
+     "cargo_kg": 512,
+     "speed_kt_eas": 115,
+     "fuel_kg": 4465,
+     "reserve_kg": 567,
+     "h2_kg": 3898,
+     "tank_kg": 0,
+     "takeoff_kg": 16817,
+     "island_arrival_kg": 14844,
+     "island_departure_kg": 14332
+    }
+   }
+  },
+  {
+   "system": "kerosene",
+   "technology": "today",
+   "fc_kw": 0,
+   "run_kg": 17000,
+   "weight": "likely",
+   "where": "runway",
+   "refuel": false,
+   "climb_limited_kg": 16817,
+   "empty_without_tank_kg": 10563,
+   "drag_m2": 3.84,
+   "parts_kg": {},
+   "trips": {
+    "strict": {
+     "cargo_kg": 1764,
+     "speed_kt_eas": 115,
+     "fuel_kg": 4290,
+     "reserve_kg": 540,
+     "h2_kg": 3751,
+     "tank_kg": 0,
+     "takeoff_kg": 16817,
+     "island_arrival_kg": 14844,
+     "island_departure_kg": 13080
+    },
+    "expected": {
+     "cargo_kg": 2210,
+     "speed_kt_eas": 115,
+     "fuel_kg": 3844,
+     "reserve_kg": 398,
+     "h2_kg": 3445,
+     "tank_kg": 0,
+     "takeoff_kg": 16817,
+     "island_arrival_kg": 15041,
+     "island_departure_kg": 12831
+    },
+    "adverse": {
+     "cargo_kg": 1658,
+     "speed_kt_eas": 115,
+     "fuel_kg": 4397,
+     "reserve_kg": 556,
+     "h2_kg": 3841,
+     "tank_kg": 0,
+     "takeoff_kg": 16817,
+     "island_arrival_kg": 14844,
+     "island_departure_kg": 13186
+    }
+   }
+  },
+  {
+   "system": "h2_turbine",
+   "technology": "today",
+   "fc_kw": 0,
+   "run_kg": 17000,
+   "weight": "planning",
+   "where": "runway",
+   "refuel": false,
+   "climb_limited_kg": 16025,
+   "empty_without_tank_kg": 11788,
+   "drag_m2": 4.84,
+   "parts_kg": {
+    "wing_without_fuel_relief": 100,
+    "hydrogen_burners": 37,
+    "hydrogen_pumps_pipes": 80,
+    "kerosene_system_removed": -69
+   },
+   "trips": {
+    "strict": {
+     "cargo_kg": -9999
+    },
+    "expected": {
+     "cargo_kg": -5026,
+     "speed_kt_eas": 115,
+     "fuel_kg": 1903,
+     "reserve_kg": 193,
+     "h2_kg": 1903,
+     "tank_kg": 7159,
+     "takeoff_kg": 16025,
+     "island_arrival_kg": 15278,
+     "island_departure_kg": 20304
+    },
+    "adverse": {
+     "cargo_kg": -9999
+    }
+   }
+  },
+  {
+   "system": "h2_turbine",
+   "technology": "today",
+   "fc_kw": 0,
+   "run_kg": 17000,
+   "weight": "likely",
+   "where": "runway",
+   "refuel": false,
+   "climb_limited_kg": 16037,
+   "empty_without_tank_kg": 10711,
+   "drag_m2": 4.82,
+   "parts_kg": {
+    "wing_without_fuel_relief": 100,
+    "hydrogen_burners": 37,
+    "hydrogen_pumps_pipes": 80,
+    "kerosene_system_removed": -69
+   },
+   "trips": {
+    "strict": {
+     "cargo_kg": -4842,
+     "speed_kt_eas": 115,
+     "fuel_kg": 2093,
+     "reserve_kg": 258,
+     "h2_kg": 2093,
+     "tank_kg": 7875,
+     "takeoff_kg": 16037,
+     "island_arrival_kg": 15211,
+     "island_departure_kg": 20053
+    },
+    "expected": {
+     "cargo_kg": -3699,
+     "speed_kt_eas": 115,
+     "fuel_kg": 1853,
+     "reserve_kg": 186,
+     "h2_kg": 1853,
+     "tank_kg": 6972,
+     "takeoff_kg": 16037,
+     "island_arrival_kg": 15292,
+     "island_departure_kg": 18991
+    },
+    "adverse": {
+     "cargo_kg": -5153,
+     "speed_kt_eas": 115,
+     "fuel_kg": 2159,
+     "reserve_kg": 267,
+     "h2_kg": 2159,
+     "tank_kg": 8121,
+     "takeoff_kg": 16037,
+     "island_arrival_kg": 15211,
+     "island_departure_kg": 20364
+    }
+   }
+  },
+  {
+   "system": "h2_reserve",
+   "technology": "today",
+   "fc_kw": 0,
+   "run_kg": 17000,
+   "weight": "planning",
+   "where": "runway",
+   "refuel": false,
+   "climb_limited_kg": 16083,
+   "empty_without_tank_kg": 11857,
+   "drag_m2": 4.76,
+   "parts_kg": {
+    "wing_without_fuel_relief": 100,
+    "hydrogen_burners": 37,
+    "hydrogen_pumps_pipes": 80
+   },
+   "trips": {
+    "strict": {
+     "cargo_kg": -5496,
+     "speed_kt_eas": 115,
+     "fuel_kg": 2573,
+     "reserve_kg": 725,
+     "h2_kg": 1847,
+     "tank_kg": 6950,
+     "takeoff_kg": 16083,
+     "island_arrival_kg": 15261,
+     "island_departure_kg": 20758
+    },
+    "expected": {
+     "cargo_kg": -4512,
+     "speed_kt_eas": 115,
+     "fuel_kg": 2207,
+     "reserve_kg": 525,
+     "h2_kg": 1683,
+     "tank_kg": 6331,
+     "takeoff_kg": 16083,
+     "island_arrival_kg": 15342,
+     "island_departure_kg": 19854
+    },
+    "adverse": {
+     "cargo_kg": -9999
+    }
+   }
+  },
+  {
+   "system": "h2_reserve",
+   "technology": "today",
+   "fc_kw": 0,
+   "run_kg": 17000,
+   "weight": "likely",
+   "where": "runway",
+   "refuel": false,
+   "climb_limited_kg": 16095,
+   "empty_without_tank_kg": 10779,
+   "drag_m2": 4.74,
+   "parts_kg": {
+    "wing_without_fuel_relief": 100,
+    "hydrogen_burners": 37,
+    "hydrogen_pumps_pipes": 80
+   },
+   "trips": {
+    "strict": {
+     "cargo_kg": -4162,
+     "speed_kt_eas": 115,
+     "fuel_kg": 2501,
+     "reserve_kg": 699,
+     "h2_kg": 1801,
+     "tank_kg": 6777,
+     "takeoff_kg": 16095,
+     "island_arrival_kg": 15275,
+     "island_departure_kg": 19437
+    },
+    "expected": {
+     "cargo_kg": -3210,
+     "speed_kt_eas": 115,
+     "fuel_kg": 2149,
+     "reserve_kg": 507,
+     "h2_kg": 1642,
+     "tank_kg": 6177,
+     "takeoff_kg": 16095,
+     "island_arrival_kg": 15355,
+     "island_departure_kg": 18566
+    },
+    "adverse": {
+     "cargo_kg": -4440,
+     "speed_kt_eas": 115,
+     "fuel_kg": 2579,
+     "reserve_kg": 725,
+     "h2_kg": 1854,
+     "tank_kg": 6976,
+     "takeoff_kg": 16095,
+     "island_arrival_kg": 15275,
+     "island_departure_kg": 19715
+    }
+   }
+  },
+  {
+   "system": "fc_separate",
+   "technology": "today",
+   "fc_kw": 3294,
+   "run_kg": 17000,
+   "weight": "planning",
+   "where": "runway",
+   "refuel": false,
+   "climb_limited_kg": 16195,
+   "empty_without_tank_kg": 15684,
+   "drag_m2": 4.61,
+   "parts_kg": {
+    "wing_without_fuel_relief": 100,
+    "turboprops_removed": -730,
+    "engine_systems_removed": -131,
+    "kerosene_system_removed": -69,
+    "fuel_cells": 3294,
+    "motors_and_inverters": 820,
+    "cables_and_switches": 165,
+    "radiators": 535,
+    "hydrogen_pipes": 60
+   },
+   "trips": {
+    "strict": {
+     "cargo_kg": -6690,
+     "speed_kt_eas": 115,
+     "fuel_kg": 1470,
+     "reserve_kg": 166,
+     "h2_kg": 1470,
+     "tank_kg": 5530,
+     "takeoff_kg": 16195,
+     "island_arrival_kg": 15662,
+     "island_departure_kg": 22352
+    },
+    "expected": {
+     "cargo_kg": -5898,
+     "speed_kt_eas": 115,
+     "fuel_kg": 1304,
+     "reserve_kg": 119,
+     "h2_kg": 1304,
+     "tank_kg": 4905,
+     "takeoff_kg": 16195,
+     "island_arrival_kg": 15713,
+     "island_departure_kg": 21611
+    },
+    "adverse": {
+     "cargo_kg": -6932,
+     "speed_kt_eas": 115,
+     "fuel_kg": 1521,
+     "reserve_kg": 173,
+     "h2_kg": 1521,
+     "tank_kg": 5722,
+     "takeoff_kg": 16195,
+     "island_arrival_kg": 15662,
+     "island_departure_kg": 22594
+    }
+   }
+  },
+  {
+   "system": "fc_separate",
+   "technology": "today",
+   "fc_kw": 3294,
+   "run_kg": 17000,
+   "weight": "likely",
+   "where": "runway",
+   "refuel": false,
+   "climb_limited_kg": 16211,
+   "empty_without_tank_kg": 14607,
+   "drag_m2": 4.59,
+   "parts_kg": {
+    "wing_without_fuel_relief": 100,
+    "turboprops_removed": -730,
+    "engine_systems_removed": -131,
+    "kerosene_system_removed": -69,
+    "fuel_cells": 3294,
+    "motors_and_inverters": 820,
+    "cables_and_switches": 165,
+    "radiators": 535,
+    "hydrogen_pipes": 60
+   },
+   "trips": {
+    "strict": {
+     "cargo_kg": -5273,
+     "speed_kt_eas": 115,
+     "fuel_kg": 1402,
+     "reserve_kg": 155,
+     "h2_kg": 1402,
+     "tank_kg": 5275,
+     "takeoff_kg": 16211,
+     "island_arrival_kg": 15680,
+     "island_departure_kg": 20954
+    },
+    "expected": {
+     "cargo_kg": -4532,
+     "speed_kt_eas": 115,
+     "fuel_kg": 1247,
+     "reserve_kg": 111,
+     "h2_kg": 1247,
+     "tank_kg": 4690,
+     "takeoff_kg": 16211,
+     "island_arrival_kg": 15731,
+     "island_departure_kg": 20264
+    },
+    "adverse": {
+     "cargo_kg": -5492,
+     "speed_kt_eas": 115,
+     "fuel_kg": 1448,
+     "reserve_kg": 161,
+     "h2_kg": 1448,
+     "tank_kg": 5448,
+     "takeoff_kg": 16211,
+     "island_arrival_kg": 15680,
+     "island_departure_kg": 21172
+    }
+   }
+  },
+  {
+   "system": "fc_shared",
+   "technology": "today",
+   "fc_kw": 2765,
+   "run_kg": 17000,
+   "weight": "planning",
+   "where": "runway",
+   "refuel": false,
+   "climb_limited_kg": 16195,
+   "empty_without_tank_kg": 15042,
+   "drag_m2": 4.61,
+   "parts_kg": {
+    "wing_without_fuel_relief": 100,
+    "turboprops_removed": -730,
+    "engine_systems_removed": -131,
+    "kerosene_system_removed": -69,
+    "fuel_cells": 2765,
+    "motors_and_inverters": 820,
+    "cables_and_switches": 138,
+    "radiators": 449,
+    "hydrogen_pipes": 60
+   },
+   "trips": {
+    "strict": {
+     "cargo_kg": -6045,
+     "speed_kt_eas": 115,
+     "fuel_kg": 1469,
+     "reserve_kg": 164,
+     "h2_kg": 1469,
+     "tank_kg": 5528,
+     "takeoff_kg": 16195,
+     "island_arrival_kg": 15652,
+     "island_departure_kg": 21697
+    },
+    "expected": {
+     "cargo_kg": -5259,
+     "speed_kt_eas": 115,
+     "fuel_kg": 1304,
+     "reserve_kg": 117,
+     "h2_kg": 1304,
+     "tank_kg": 4907,
+     "takeoff_kg": 16195,
+     "island_arrival_kg": 15704,
+     "island_departure_kg": 20962
+    },
+    "adverse": {
+     "cargo_kg": -6283,
+     "speed_kt_eas": 115,
+     "fuel_kg": 1519,
+     "reserve_kg": 171,
+     "h2_kg": 1519,
+     "tank_kg": 5715,
+     "takeoff_kg": 16195,
+     "island_arrival_kg": 15652,
+     "island_departure_kg": 21934
+    }
+   }
+  },
+  {
+   "system": "fc_shared",
+   "technology": "today",
+   "fc_kw": 2513,
+   "run_kg": 17000,
+   "weight": "likely",
+   "where": "runway",
+   "refuel": false,
+   "climb_limited_kg": 16207,
+   "empty_without_tank_kg": 13660,
+   "drag_m2": 4.59,
+   "parts_kg": {
+    "wing_without_fuel_relief": 100,
+    "turboprops_removed": -730,
+    "engine_systems_removed": -131,
+    "kerosene_system_removed": -69,
+    "fuel_cells": 2513,
+    "motors_and_inverters": 820,
+    "cables_and_switches": 126,
+    "radiators": 408,
+    "hydrogen_pipes": 60
+   },
+   "trips": {
+    "strict": {
+     "cargo_kg": -9999
+    },
+    "expected": {
+     "cargo_kg": -3644,
+     "speed_kt_eas": 115,
+     "fuel_kg": 1258,
+     "reserve_kg": 110,
+     "h2_kg": 1258,
+     "tank_kg": 4733,
+     "takeoff_kg": 16207,
+     "island_arrival_kg": 15711,
+     "island_departure_kg": 19355
+    },
+    "adverse": {
+     "cargo_kg": -9999
+    }
+   }
+  },
+  {
+   "system": "fc_battery",
+   "technology": "today",
+   "fc_kw": 1759,
+   "run_kg": 17000,
+   "weight": "planning",
+   "where": "runway",
+   "refuel": false,
+   "climb_limited_kg": 16307,
+   "empty_without_tank_kg": 14577,
+   "drag_m2": 4.47,
+   "parts_kg": {
+    "wing_without_fuel_relief": 100,
+    "turboprops_removed": -730,
+    "engine_systems_removed": -131,
+    "kerosene_system_removed": -69,
+    "fuel_cells": 1759,
+    "motors_and_inverters": 820,
+    "cables_and_switches": 88,
+    "radiators": 286,
+    "hydrogen_pipes": 60,
+    "battery": 754
+   },
+   "trips": {
+    "strict": {
+     "cargo_kg": -9999
+    },
+    "expected": {
+     "cargo_kg": -9999
+    },
+    "adverse": {
+     "cargo_kg": -9999
+    }
+   }
+  },
+  {
+   "system": "fc_battery",
+   "technology": "today",
+   "fc_kw": 1759,
+   "run_kg": 17000,
+   "weight": "likely",
+   "where": "runway",
+   "refuel": false,
+   "climb_limited_kg": 16307,
+   "empty_without_tank_kg": 13500,
+   "drag_m2": 4.47,
+   "parts_kg": {
+    "wing_without_fuel_relief": 100,
+    "turboprops_removed": -730,
+    "engine_systems_removed": -131,
+    "kerosene_system_removed": -69,
+    "fuel_cells": 1759,
+    "motors_and_inverters": 820,
+    "cables_and_switches": 88,
+    "radiators": 286,
+    "hydrogen_pipes": 60,
+    "battery": 754
+   },
+   "trips": {
+    "strict": {
+     "cargo_kg": -9999
+    },
+    "expected": {
+     "cargo_kg": -9999
+    },
+    "adverse": {
+     "cargo_kg": -9999
+    }
+   }
+  },
+  {
+   "system": "fc_cold",
+   "technology": "today",
+   "fc_kw": 2513,
+   "run_kg": 17000,
+   "weight": "planning",
+   "where": "runway",
+   "refuel": false,
+   "climb_limited_kg": 16207,
+   "empty_without_tank_kg": 14738,
+   "drag_m2": 4.6,
+   "parts_kg": {
+    "wing_without_fuel_relief": 100,
+    "turboprops_removed": -730,
+    "engine_systems_removed": -131,
+    "kerosene_system_removed": -69,
+    "fuel_cells": 2513,
+    "motors_and_inverters": 820,
+    "cables_and_switches": 126,
+    "radiators": 408,
+    "hydrogen_pipes": 60
+   },
+   "trips": {
+    "strict": {
+     "cargo_kg": -9999
+    },
+    "expected": {
+     "cargo_kg": -4729,
+     "speed_kt_eas": 115,
+     "fuel_kg": 1260,
+     "reserve_kg": 112,
+     "h2_kg": 1260,
+     "tank_kg": 4738,
+     "takeoff_kg": 16207,
+     "island_arrival_kg": 15726,
+     "island_departure_kg": 20454
+    },
+    "adverse": {
+     "cargo_kg": -9999
+    }
+   }
+  },
+  {
+   "system": "fc_cold",
+   "technology": "today",
+   "fc_kw": 2513,
+   "run_kg": 17000,
+   "weight": "likely",
+   "where": "runway",
+   "refuel": false,
+   "climb_limited_kg": 16224,
+   "empty_without_tank_kg": 13660,
+   "drag_m2": 4.57,
+   "parts_kg": {
+    "wing_without_fuel_relief": 100,
+    "turboprops_removed": -730,
+    "engine_systems_removed": -131,
+    "kerosene_system_removed": -69,
+    "fuel_cells": 2513,
+    "motors_and_inverters": 820,
+    "cables_and_switches": 126,
+    "radiators": 408,
+    "hydrogen_pipes": 60
+   },
+   "trips": {
+    "strict": {
+     "cargo_kg": -4086,
+     "speed_kt_eas": 115,
+     "fuel_kg": 1354,
+     "reserve_kg": 145,
+     "h2_kg": 1354,
+     "tank_kg": 5095,
+     "takeoff_kg": 16224,
+     "island_arrival_kg": 15693,
+     "island_departure_kg": 19779
+    },
+    "expected": {
+     "cargo_kg": -3382,
+     "speed_kt_eas": 115,
+     "fuel_kg": 1206,
+     "reserve_kg": 105,
+     "h2_kg": 1206,
+     "tank_kg": 4539,
+     "takeoff_kg": 16224,
+     "island_arrival_kg": 15744,
+     "island_departure_kg": 19126
+    },
+    "adverse": {
+     "cargo_kg": -4288,
+     "speed_kt_eas": 115,
+     "fuel_kg": 1397,
+     "reserve_kg": 151,
+     "h2_kg": 1397,
+     "tank_kg": 5255,
+     "takeoff_kg": 16224,
+     "island_arrival_kg": 15693,
+     "island_departure_kg": 19981
+    }
+   }
+  },
+  {
+   "system": "kerosene",
+   "technology": "target_2032",
+   "fc_kw": 0,
+   "run_kg": 17000,
+   "weight": "planning",
+   "where": "runway",
+   "refuel": false,
+   "climb_limited_kg": 16817,
+   "empty_without_tank_kg": 11640,
+   "drag_m2": 3.84,
+   "parts_kg": {},
+   "trips": {
+    "strict": {
+     "cargo_kg": 837,
+     "speed_kt_eas": 115,
+     "fuel_kg": 4140,
+     "reserve_kg": 523,
+     "h2_kg": 3617,
+     "tank_kg": 0,
+     "takeoff_kg": 16817,
+     "island_arrival_kg": 14938,
+     "island_departure_kg": 14102
+    },
+    "expected": {
+     "cargo_kg": 1267,
+     "speed_kt_eas": 115,
+     "fuel_kg": 3710,
+     "reserve_kg": 386,
+     "h2_kg": 3324,
+     "tank_kg": 0,
+     "takeoff_kg": 16817,
+     "island_arrival_kg": 15126,
+     "island_departure_kg": 13859
+    },
+    "adverse": {
+     "cargo_kg": 733,
+     "speed_kt_eas": 115,
+     "fuel_kg": 4244,
+     "reserve_kg": 539,
+     "h2_kg": 3705,
+     "tank_kg": 0,
+     "takeoff_kg": 16817,
+     "island_arrival_kg": 14938,
+     "island_departure_kg": 14205
+    }
+   }
+  },
+  {
+   "system": "kerosene",
+   "technology": "target_2032",
+   "fc_kw": 0,
+   "run_kg": 17000,
+   "weight": "likely",
+   "where": "runway",
+   "refuel": false,
+   "climb_limited_kg": 16817,
+   "empty_without_tank_kg": 10563,
+   "drag_m2": 3.84,
+   "parts_kg": {},
+   "trips": {
+    "strict": {
+     "cargo_kg": 1976,
+     "speed_kt_eas": 115,
+     "fuel_kg": 4078,
+     "reserve_kg": 513,
+     "h2_kg": 3566,
+     "tank_kg": 0,
+     "takeoff_kg": 16817,
+     "island_arrival_kg": 14938,
+     "island_departure_kg": 12962
+    },
+    "expected": {
+     "cargo_kg": 2400,
+     "speed_kt_eas": 115,
+     "fuel_kg": 3655,
+     "reserve_kg": 378,
+     "h2_kg": 3276,
+     "tank_kg": 0,
+     "takeoff_kg": 16817,
+     "island_arrival_kg": 15126,
+     "island_departure_kg": 12726
+    },
+    "adverse": {
+     "cargo_kg": 1875,
+     "speed_kt_eas": 115,
+     "fuel_kg": 4179,
+     "reserve_kg": 528,
+     "h2_kg": 3651,
+     "tank_kg": 0,
+     "takeoff_kg": 16817,
+     "island_arrival_kg": 14938,
+     "island_departure_kg": 13063
+    }
+   }
+  },
+  {
+   "system": "h2_turbine",
+   "technology": "target_2032",
+   "fc_kw": 0,
+   "run_kg": 17000,
+   "weight": "planning",
+   "where": "runway",
+   "refuel": false,
+   "climb_limited_kg": 16087,
+   "empty_without_tank_kg": 11788,
+   "drag_m2": 4.75,
+   "parts_kg": {
+    "wing_without_fuel_relief": 100,
+    "hydrogen_burners": 37,
+    "hydrogen_pumps_pipes": 80,
+    "kerosene_system_removed": -69
+   },
+   "trips": {
+    "strict": {
+     "cargo_kg": -1221,
+     "speed_kt_eas": 115,
+     "fuel_kg": 1862,
+     "reserve_kg": 223,
+     "h2_kg": 1862,
+     "tank_kg": 3458,
+     "takeoff_kg": 16087,
+     "island_arrival_kg": 15304,
+     "island_departure_kg": 16525
+    },
+    "expected": {
+     "cargo_kg": -666,
+     "speed_kt_eas": 115,
+     "fuel_kg": 1668,
+     "reserve_kg": 164,
+     "h2_kg": 1668,
+     "tank_kg": 3097,
+     "takeoff_kg": 16087,
+     "island_arrival_kg": 15381,
+     "island_departure_kg": 16047
+    },
+    "adverse": {
+     "cargo_kg": -1361,
+     "speed_kt_eas": 115,
+     "fuel_kg": 1911,
+     "reserve_kg": 230,
+     "h2_kg": 1911,
+     "tank_kg": 3549,
+     "takeoff_kg": 16087,
+     "island_arrival_kg": 15304,
+     "island_departure_kg": 16665
+    }
+   }
+  },
+  {
+   "system": "h2_turbine",
+   "technology": "target_2032",
+   "fc_kw": 0,
+   "run_kg": 17000,
+   "weight": "likely",
+   "where": "runway",
+   "refuel": false,
+   "climb_limited_kg": 16099,
+   "empty_without_tank_kg": 10711,
+   "drag_m2": 4.74,
+   "parts_kg": {
+    "wing_without_fuel_relief": 100,
+    "hydrogen_burners": 37,
+    "hydrogen_pumps_pipes": 80,
+    "kerosene_system_removed": -69
+   },
+   "trips": {
+    "strict": {
+     "cargo_kg": -27,
+     "speed_kt_eas": 115,
+     "fuel_kg": 1825,
+     "reserve_kg": 217,
+     "h2_kg": 1825,
+     "tank_kg": 3390,
+     "takeoff_kg": 16099,
+     "island_arrival_kg": 15317,
+     "island_departure_kg": 15344
+    },
+    "expected": {
+     "cargo_kg": 515,
+     "speed_kt_eas": 115,
+     "fuel_kg": 1636,
+     "reserve_kg": 159,
+     "h2_kg": 1636,
+     "tank_kg": 3037,
+     "takeoff_kg": 16099,
+     "island_arrival_kg": 15394,
+     "island_departure_kg": 14879
+    },
+    "adverse": {
+     "cargo_kg": -161,
+     "speed_kt_eas": 115,
+     "fuel_kg": 1873,
+     "reserve_kg": 224,
+     "h2_kg": 1873,
+     "tank_kg": 3478,
+     "takeoff_kg": 16099,
+     "island_arrival_kg": 15317,
+     "island_departure_kg": 15479
+    }
+   }
+  },
+  {
+   "system": "h2_reserve",
+   "technology": "target_2032",
+   "fc_kw": 0,
+   "run_kg": 17000,
+   "weight": "planning",
+   "where": "runway",
+   "refuel": false,
+   "climb_limited_kg": 16141,
+   "empty_without_tank_kg": 11857,
+   "drag_m2": 4.68,
+   "parts_kg": {
+    "wing_without_fuel_relief": 100,
+    "hydrogen_burners": 37,
+    "hydrogen_pumps_pipes": 80
+   },
+   "trips": {
+    "strict": {
+     "cargo_kg": -1182,
+     "speed_kt_eas": 115,
+     "fuel_kg": 2243,
+     "reserve_kg": 616,
+     "h2_kg": 1628,
+     "tank_kg": 3023,
+     "takeoff_kg": 16141,
+     "island_arrival_kg": 15363,
+     "island_departure_kg": 16545
+    },
+    "expected": {
+     "cargo_kg": -636,
+     "speed_kt_eas": 115,
+     "fuel_kg": 1945,
+     "reserve_kg": 451,
+     "h2_kg": 1494,
+     "tank_kg": 2775,
+     "takeoff_kg": 16141,
+     "island_arrival_kg": 15439,
+     "island_departure_kg": 16075
+    },
+    "adverse": {
+     "cargo_kg": -1321,
+     "speed_kt_eas": 115,
+     "fuel_kg": 2305,
+     "reserve_kg": 636,
+     "h2_kg": 1669,
+     "tank_kg": 3100,
+     "takeoff_kg": 16141,
+     "island_arrival_kg": 15363,
+     "island_departure_kg": 16684
+    }
+   }
+  },
+  {
+   "system": "h2_reserve",
+   "technology": "target_2032",
+   "fc_kw": 0,
+   "run_kg": 17000,
+   "weight": "likely",
+   "where": "runway",
+   "refuel": false,
+   "climb_limited_kg": 16149,
+   "empty_without_tank_kg": 10779,
+   "drag_m2": 4.67,
+   "parts_kg": {
+    "wing_without_fuel_relief": 100,
+    "hydrogen_burners": 37,
+    "hydrogen_pumps_pipes": 80
+   },
+   "trips": {
+    "strict": {
+     "cargo_kg": 6,
+     "speed_kt_eas": 115,
+     "fuel_kg": 2197,
+     "reserve_kg": 599,
+     "h2_kg": 1598,
+     "tank_kg": 2967,
+     "takeoff_kg": 16149,
+     "island_arrival_kg": 15372,
+     "island_departure_kg": 15366
+    },
+    "expected": {
+     "cargo_kg": 540,
+     "speed_kt_eas": 115,
+     "fuel_kg": 1906,
+     "reserve_kg": 439,
+     "h2_kg": 1467,
+     "tank_kg": 2724,
+     "takeoff_kg": 16149,
+     "island_arrival_kg": 15448,
+     "island_departure_kg": 14908
+    },
+    "adverse": {
+     "cargo_kg": -127,
+     "speed_kt_eas": 115,
+     "fuel_kg": 2256,
+     "reserve_kg": 618,
+     "h2_kg": 1637,
+     "tank_kg": 3041,
+     "takeoff_kg": 16149,
+     "island_arrival_kg": 15372,
+     "island_departure_kg": 15499
+    }
+   }
+  },
+  {
+   "system": "fc_separate",
+   "technology": "target_2032",
+   "fc_kw": 3122,
+   "run_kg": 17000,
+   "weight": "planning",
+   "where": "runway",
+   "refuel": false,
+   "climb_limited_kg": 16299,
+   "empty_without_tank_kg": 13264,
+   "drag_m2": 4.48,
+   "parts_kg": {
+    "wing_without_fuel_relief": 100,
+    "turboprops_removed": -730,
+    "engine_systems_removed": -131,
+    "kerosene_system_removed": -69,
+    "fuel_cells": 1561,
+    "motors_and_inverters": 348,
+    "cables_and_switches": 156,
+    "radiators": 328,
+    "hydrogen_pipes": 60
+   },
+   "trips": {
+    "strict": {
+     "cargo_kg": -276,
+     "speed_kt_eas": 115,
+     "fuel_kg": 1089,
+     "reserve_kg": 109,
+     "h2_kg": 1089,
+     "tank_kg": 2022,
+     "takeoff_kg": 16299,
+     "island_arrival_kg": 15826,
+     "island_departure_kg": 16102
+    },
+    "expected": {
+     "cargo_kg": 28,
+     "speed_kt_eas": 115,
+     "fuel_kg": 982,
+     "reserve_kg": 80,
+     "h2_kg": 982,
+     "tank_kg": 1824,
+     "takeoff_kg": 16299,
+     "island_arrival_kg": 15870,
+     "island_departure_kg": 15842
+    },
+    "adverse": {
+     "cargo_kg": -354,
+     "speed_kt_eas": 115,
+     "fuel_kg": 1116,
+     "reserve_kg": 113,
+     "h2_kg": 1116,
+     "tank_kg": 2073,
+     "takeoff_kg": 16299,
+     "island_arrival_kg": 15826,
+     "island_departure_kg": 16180
+    }
+   }
+  },
+  {
+   "system": "fc_separate",
+   "technology": "target_2032",
+   "fc_kw": 3122,
+   "run_kg": 17000,
+   "weight": "likely",
+   "where": "runway",
+   "refuel": false,
+   "climb_limited_kg": 16307,
+   "empty_without_tank_kg": 12187,
+   "drag_m2": 4.47,
+   "parts_kg": {
+    "wing_without_fuel_relief": 100,
+    "turboprops_removed": -730,
+    "engine_systems_removed": -131,
+    "kerosene_system_removed": -69,
+    "fuel_cells": 1561,
+    "motors_and_inverters": 348,
+    "cables_and_switches": 156,
+    "radiators": 328,
+    "hydrogen_pipes": 60
+   },
+   "trips": {
+    "strict": {
+     "cargo_kg": 903,
+     "speed_kt_eas": 115,
+     "fuel_kg": 1056,
+     "reserve_kg": 104,
+     "h2_kg": 1056,
+     "tank_kg": 1961,
+     "takeoff_kg": 16307,
+     "island_arrival_kg": 15835,
+     "island_departure_kg": 14932
+    },
+    "expected": {
+     "cargo_kg": 1197,
+     "speed_kt_eas": 115,
+     "fuel_kg": 953,
+     "reserve_kg": 76,
+     "h2_kg": 953,
+     "tank_kg": 1770,
+     "takeoff_kg": 16307,
+     "island_arrival_kg": 15879,
+     "island_departure_kg": 14683
+    },
+    "adverse": {
+     "cargo_kg": 829,
+     "speed_kt_eas": 115,
+     "fuel_kg": 1082,
+     "reserve_kg": 107,
+     "h2_kg": 1082,
+     "tank_kg": 2009,
+     "takeoff_kg": 16307,
+     "island_arrival_kg": 15835,
+     "island_departure_kg": 15005
+    }
+   }
+  },
+  {
+   "system": "fc_shared",
+   "technology": "target_2032",
+   "fc_kw": 2382,
+   "run_kg": 17000,
+   "weight": "planning",
+   "where": "runway",
+   "refuel": false,
+   "climb_limited_kg": 16294,
+   "empty_without_tank_kg": 12779,
+   "drag_m2": 4.49,
+   "parts_kg": {
+    "wing_without_fuel_relief": 100,
+    "turboprops_removed": -730,
+    "engine_systems_removed": -131,
+    "kerosene_system_removed": -69,
+    "fuel_cells": 1191,
+    "motors_and_inverters": 348,
+    "cables_and_switches": 119,
+    "radiators": 250,
+    "hydrogen_pipes": 60
+   },
+   "trips": {
+    "strict": {
+     "cargo_kg": 142,
+     "speed_kt_eas": 115,
+     "fuel_kg": 1111,
+     "reserve_kg": 110,
+     "h2_kg": 1111,
+     "tank_kg": 2062,
+     "takeoff_kg": 16294,
+     "island_arrival_kg": 15806,
+     "island_departure_kg": 15665
+    },
+    "expected": {
+     "cargo_kg": 452,
+     "speed_kt_eas": 115,
+     "fuel_kg": 1002,
+     "reserve_kg": 81,
+     "h2_kg": 1002,
+     "tank_kg": 1861,
+     "takeoff_kg": 16294,
+     "island_arrival_kg": 15852,
+     "island_departure_kg": 15400
+    },
+    "adverse": {
+     "cargo_kg": 63,
+     "speed_kt_eas": 115,
+     "fuel_kg": 1138,
+     "reserve_kg": 114,
+     "h2_kg": 1138,
+     "tank_kg": 2114,
+     "takeoff_kg": 16294,
+     "island_arrival_kg": 15806,
+     "island_departure_kg": 15743
+    }
+   }
+  },
+  {
+   "system": "fc_shared",
+   "technology": "target_2032",
+   "fc_kw": 2382,
+   "run_kg": 17000,
+   "weight": "likely",
+   "where": "runway",
+   "refuel": false,
+   "climb_limited_kg": 16303,
+   "empty_without_tank_kg": 11702,
+   "drag_m2": 4.48,
+   "parts_kg": {
+    "wing_without_fuel_relief": 100,
+    "turboprops_removed": -730,
+    "engine_systems_removed": -131,
+    "kerosene_system_removed": -69,
+    "fuel_cells": 1191,
+    "motors_and_inverters": 348,
+    "cables_and_switches": 119,
+    "radiators": 250,
+    "hydrogen_pipes": 60
+   },
+   "trips": {
+    "strict": {
+     "cargo_kg": 1323,
+     "speed_kt_eas": 115,
+     "fuel_kg": 1077,
+     "reserve_kg": 104,
+     "h2_kg": 1077,
+     "tank_kg": 2000,
+     "takeoff_kg": 16303,
+     "island_arrival_kg": 15815,
+     "island_departure_kg": 14492
+    },
+    "expected": {
+     "cargo_kg": 1623,
+     "speed_kt_eas": 115,
+     "fuel_kg": 972,
+     "reserve_kg": 77,
+     "h2_kg": 972,
+     "tank_kg": 1805,
+     "takeoff_kg": 16303,
+     "island_arrival_kg": 15862,
+     "island_departure_kg": 14238
+    },
+    "adverse": {
+     "cargo_kg": 1249,
+     "speed_kt_eas": 115,
+     "fuel_kg": 1103,
+     "reserve_kg": 108,
+     "h2_kg": 1103,
+     "tank_kg": 2048,
+     "takeoff_kg": 16303,
+     "island_arrival_kg": 15815,
+     "island_departure_kg": 14566
+    }
+   }
+  },
+  {
+   "system": "fc_battery",
+   "technology": "target_2032",
+   "fc_kw": 2263,
+   "run_kg": 17000,
+   "weight": "planning",
+   "where": "runway",
+   "refuel": false,
+   "climb_limited_kg": 16290,
+   "empty_without_tank_kg": 12761,
+   "drag_m2": 4.49,
+   "parts_kg": {
+    "wing_without_fuel_relief": 100,
+    "turboprops_removed": -730,
+    "engine_systems_removed": -131,
+    "kerosene_system_removed": -69,
+    "fuel_cells": 1132,
+    "motors_and_inverters": 348,
+    "cables_and_switches": 113,
+    "radiators": 238,
+    "hydrogen_pipes": 60,
+    "battery": 60
+   },
+   "trips": {
+    "strict": {
+     "cargo_kg": 129,
+     "speed_kt_eas": 115,
+     "fuel_kg": 1120,
+     "reserve_kg": 111,
+     "h2_kg": 1120,
+     "tank_kg": 2080,
+     "takeoff_kg": 16290,
+     "island_arrival_kg": 15798,
+     "island_departure_kg": 15669
+    },
+    "expected": {
+     "cargo_kg": 441,
+     "speed_kt_eas": 115,
+     "fuel_kg": 1011,
+     "reserve_kg": 81,
+     "h2_kg": 1011,
+     "tank_kg": 1877,
+     "takeoff_kg": 16290,
+     "island_arrival_kg": 15844,
+     "island_departure_kg": 15403
+    },
+    "adverse": {
+     "cargo_kg": 49,
+     "speed_kt_eas": 115,
+     "fuel_kg": 1148,
+     "reserve_kg": 114,
+     "h2_kg": 1148,
+     "tank_kg": 2132,
+     "takeoff_kg": 16290,
+     "island_arrival_kg": 15798,
+     "island_departure_kg": 15749
+    }
+   }
+  },
+  {
+   "system": "fc_battery",
+   "technology": "target_2032",
+   "fc_kw": 2263,
+   "run_kg": 17000,
+   "weight": "likely",
+   "where": "runway",
+   "refuel": false,
+   "climb_limited_kg": 16299,
+   "empty_without_tank_kg": 11684,
+   "drag_m2": 4.48,
+   "parts_kg": {
+    "wing_without_fuel_relief": 100,
+    "turboprops_removed": -730,
+    "engine_systems_removed": -131,
+    "kerosene_system_removed": -69,
+    "fuel_cells": 1132,
+    "motors_and_inverters": 348,
+    "cables_and_switches": 113,
+    "radiators": 238,
+    "hydrogen_pipes": 60,
+    "battery": 60
+   },
+   "trips": {
+    "strict": {
+     "cargo_kg": 1312,
+     "speed_kt_eas": 115,
+     "fuel_kg": 1086,
+     "reserve_kg": 105,
+     "h2_kg": 1086,
+     "tank_kg": 2017,
+     "takeoff_kg": 16299,
+     "island_arrival_kg": 15807,
+     "island_departure_kg": 14495
+    },
+    "expected": {
+     "cargo_kg": 1614,
+     "speed_kt_eas": 115,
+     "fuel_kg": 980,
+     "reserve_kg": 77,
+     "h2_kg": 980,
+     "tank_kg": 1820,
+     "takeoff_kg": 16299,
+     "island_arrival_kg": 15853,
+     "island_departure_kg": 14239
+    },
+    "adverse": {
+     "cargo_kg": 1237,
+     "speed_kt_eas": 115,
+     "fuel_kg": 1112,
+     "reserve_kg": 108,
+     "h2_kg": 1112,
+     "tank_kg": 2065,
+     "takeoff_kg": 16299,
+     "island_arrival_kg": 15807,
+     "island_departure_kg": 14570
+    }
+   }
+  },
+  {
+   "system": "fc_cold",
+   "technology": "target_2032",
+   "fc_kw": 2382,
+   "run_kg": 17000,
+   "weight": "planning",
+   "where": "runway",
+   "refuel": false,
+   "climb_limited_kg": 16307,
+   "empty_without_tank_kg": 12663,
+   "drag_m2": 4.47,
+   "parts_kg": {
+    "wing_without_fuel_relief": 100,
+    "turboprops_removed": -730,
+    "engine_systems_removed": -131,
+    "kerosene_system_removed": -69,
+    "fuel_cells": 1191,
+    "motors_and_inverters": 232,
+    "cables_and_switches": 119,
+    "radiators": 250,
+    "hydrogen_pipes": 60
+   },
+   "trips": {
+    "strict": {
+     "cargo_kg": 394,
+     "speed_kt_eas": 115,
+     "fuel_kg": 1067,
+     "reserve_kg": 105,
+     "h2_kg": 1067,
+     "tank_kg": 1982,
+     "takeoff_kg": 16307,
+     "island_arrival_kg": 15835,
+     "island_departure_kg": 15440
+    },
+    "expected": {
+     "cargo_kg": 691,
+     "speed_kt_eas": 115,
+     "fuel_kg": 963,
+     "reserve_kg": 77,
+     "h2_kg": 963,
+     "tank_kg": 1789,
+     "takeoff_kg": 16307,
+     "island_arrival_kg": 15879,
+     "island_departure_kg": 15188
+    },
+    "adverse": {
+     "cargo_kg": 319,
+     "speed_kt_eas": 115,
+     "fuel_kg": 1093,
+     "reserve_kg": 108,
+     "h2_kg": 1093,
+     "tank_kg": 2031,
+     "takeoff_kg": 16307,
+     "island_arrival_kg": 15835,
+     "island_departure_kg": 15516
+    }
+   }
+  },
+  {
+   "system": "fc_cold",
+   "technology": "target_2032",
+   "fc_kw": 2382,
+   "run_kg": 17000,
+   "weight": "likely",
+   "where": "runway",
+   "refuel": false,
+   "climb_limited_kg": 16307,
+   "empty_without_tank_kg": 11586,
+   "drag_m2": 4.47,
+   "parts_kg": {
+    "wing_without_fuel_relief": 100,
+    "turboprops_removed": -730,
+    "engine_systems_removed": -131,
+    "kerosene_system_removed": -69,
+    "fuel_cells": 1191,
+    "motors_and_inverters": 232,
+    "cables_and_switches": 119,
+    "radiators": 250,
+    "hydrogen_pipes": 60
+   },
+   "trips": {
+    "strict": {
+     "cargo_kg": 1556,
+     "speed_kt_eas": 115,
+     "fuel_kg": 1038,
+     "reserve_kg": 100,
+     "h2_kg": 1038,
+     "tank_kg": 1927,
+     "takeoff_kg": 16307,
+     "island_arrival_kg": 15835,
+     "island_departure_kg": 14279
+    },
+    "expected": {
+     "cargo_kg": 1844,
+     "speed_kt_eas": 115,
+     "fuel_kg": 937,
+     "reserve_kg": 73,
+     "h2_kg": 937,
+     "tank_kg": 1740,
+     "takeoff_kg": 16307,
+     "island_arrival_kg": 15879,
+     "island_departure_kg": 14036
+    },
+    "adverse": {
+     "cargo_kg": 1485,
+     "speed_kt_eas": 115,
+     "fuel_kg": 1063,
+     "reserve_kg": 103,
+     "h2_kg": 1063,
+     "tank_kg": 1973,
+     "takeoff_kg": 16307,
+     "island_arrival_kg": 15835,
+     "island_departure_kg": 14350
+    }
+   }
+  },
+  {
+   "system": "kerosene",
+   "technology": "breakthrough",
+   "fc_kw": 0,
+   "run_kg": 17000,
+   "weight": "planning",
+   "where": "runway",
+   "refuel": false,
+   "climb_limited_kg": 16817,
+   "empty_without_tank_kg": 11640,
+   "drag_m2": 3.84,
+   "parts_kg": {},
+   "trips": {
+    "strict": {
+     "cargo_kg": 1052,
+     "speed_kt_eas": 115,
+     "fuel_kg": 3925,
+     "reserve_kg": 495,
+     "h2_kg": 3430,
+     "tank_kg": 0,
+     "takeoff_kg": 16817,
+     "island_arrival_kg": 15033,
+     "island_departure_kg": 13981
+    },
+    "expected": {
+     "cargo_kg": 1460,
+     "speed_kt_eas": 115,
+     "fuel_kg": 3518,
+     "reserve_kg": 366,
+     "h2_kg": 3152,
+     "tank_kg": 0,
+     "takeoff_kg": 16817,
+     "island_arrival_kg": 15211,
+     "island_departure_kg": 13751
+    },
+    "adverse": {
+     "cargo_kg": 954,
+     "speed_kt_eas": 115,
+     "fuel_kg": 4023,
+     "reserve_kg": 510,
+     "h2_kg": 3513,
+     "tank_kg": 0,
+     "takeoff_kg": 16817,
+     "island_arrival_kg": 15033,
+     "island_departure_kg": 14078
+    }
+   }
+  },
+  {
+   "system": "kerosene",
+   "technology": "breakthrough",
+   "fc_kw": 0,
+   "run_kg": 17000,
+   "weight": "likely",
+   "where": "runway",
+   "refuel": false,
+   "climb_limited_kg": 16817,
+   "empty_without_tank_kg": 10563,
+   "drag_m2": 3.84,
+   "parts_kg": {},
+   "trips": {
+    "strict": {
+     "cargo_kg": 2188,
+     "speed_kt_eas": 115,
+     "fuel_kg": 3867,
+     "reserve_kg": 485,
+     "h2_kg": 3381,
+     "tank_kg": 0,
+     "takeoff_kg": 16817,
+     "island_arrival_kg": 15033,
+     "island_departure_kg": 12845
+    },
+    "expected": {
+     "cargo_kg": 2589,
+     "speed_kt_eas": 115,
+     "fuel_kg": 3465,
+     "reserve_kg": 358,
+     "h2_kg": 3107,
+     "tank_kg": 0,
+     "takeoff_kg": 16817,
+     "island_arrival_kg": 15211,
+     "island_departure_kg": 12622
+    },
+    "adverse": {
+     "cargo_kg": 2093,
+     "speed_kt_eas": 115,
+     "fuel_kg": 3962,
+     "reserve_kg": 500,
+     "h2_kg": 3462,
+     "tank_kg": 0,
+     "takeoff_kg": 16817,
+     "island_arrival_kg": 15033,
+     "island_departure_kg": 12940
+    }
+   }
+  },
+  {
+   "system": "h2_turbine",
+   "technology": "breakthrough",
+   "fc_kw": 0,
+   "run_kg": 17000,
+   "weight": "planning",
+   "where": "runway",
+   "refuel": false,
+   "climb_limited_kg": 16128,
+   "empty_without_tank_kg": 11788,
+   "drag_m2": 4.7,
+   "parts_kg": {
+    "wing_without_fuel_relief": 100,
+    "hydrogen_burners": 37,
+    "hydrogen_pumps_pipes": 80,
+    "kerosene_system_removed": -69
+   },
+   "trips": {
+    "strict": {
+     "cargo_kg": 720,
+     "speed_kt_eas": 115,
+     "fuel_kg": 1710,
+     "reserve_kg": 202,
+     "h2_kg": 1710,
+     "tank_kg": 1710,
+     "takeoff_kg": 16128,
+     "island_arrival_kg": 15388,
+     "island_departure_kg": 14668
+    },
+    "expected": {
+     "cargo_kg": 1066,
+     "speed_kt_eas": 115,
+     "fuel_kg": 1537,
+     "reserve_kg": 149,
+     "h2_kg": 1537,
+     "tank_kg": 1537,
+     "takeoff_kg": 16128,
+     "island_arrival_kg": 15460,
+     "island_departure_kg": 14394
+    },
+    "adverse": {
+     "cargo_kg": 636,
+     "speed_kt_eas": 115,
+     "fuel_kg": 1752,
+     "reserve_kg": 208,
+     "h2_kg": 1752,
+     "tank_kg": 1752,
+     "takeoff_kg": 16128,
+     "island_arrival_kg": 15388,
+     "island_departure_kg": 14752
+    }
+   }
+  },
+  {
+   "system": "h2_turbine",
+   "technology": "breakthrough",
+   "fc_kw": 0,
+   "run_kg": 17000,
+   "weight": "likely",
+   "where": "runway",
+   "refuel": false,
+   "climb_limited_kg": 16137,
+   "empty_without_tank_kg": 10711,
+   "drag_m2": 4.69,
+   "parts_kg": {
+    "wing_without_fuel_relief": 100,
+    "hydrogen_burners": 37,
+    "hydrogen_pumps_pipes": 80,
+    "kerosene_system_removed": -69
+   },
+   "trips": {
+    "strict": {
+     "cargo_kg": 1865,
+     "speed_kt_eas": 115,
+     "fuel_kg": 1681,
+     "reserve_kg": 197,
+     "h2_kg": 1681,
+     "tank_kg": 1681,
+     "takeoff_kg": 16137,
+     "island_arrival_kg": 15397,
+     "island_departure_kg": 13532
+    },
+    "expected": {
+     "cargo_kg": 2205,
+     "speed_kt_eas": 115,
+     "fuel_kg": 1511,
+     "reserve_kg": 145,
+     "h2_kg": 1511,
+     "tank_kg": 1511,
+     "takeoff_kg": 16137,
+     "island_arrival_kg": 15469,
+     "island_departure_kg": 13264
+    },
+    "adverse": {
+     "cargo_kg": 1783,
+     "speed_kt_eas": 115,
+     "fuel_kg": 1722,
+     "reserve_kg": 203,
+     "h2_kg": 1722,
+     "tank_kg": 1722,
+     "takeoff_kg": 16137,
+     "island_arrival_kg": 15397,
+     "island_departure_kg": 13614
+    }
+   }
+  },
+  {
+   "system": "h2_reserve",
+   "technology": "breakthrough",
+   "fc_kw": 0,
+   "run_kg": 17000,
+   "weight": "planning",
+   "where": "runway",
+   "refuel": false,
+   "climb_limited_kg": 16170,
+   "empty_without_tank_kg": 11857,
+   "drag_m2": 4.64,
+   "parts_kg": {
+    "wing_without_fuel_relief": 100,
+    "hydrogen_burners": 37,
+    "hydrogen_pumps_pipes": 80
+   },
+   "trips": {
+    "strict": {
+     "cargo_kg": 545,
+     "speed_kt_eas": 115,
+     "fuel_kg": 2064,
+     "reserve_kg": 561,
+     "h2_kg": 1504,
+     "tank_kg": 1504,
+     "takeoff_kg": 16170,
+     "island_arrival_kg": 15433,
+     "island_departure_kg": 14888
+    },
+    "expected": {
+     "cargo_kg": 933,
+     "speed_kt_eas": 115,
+     "fuel_kg": 1796,
+     "reserve_kg": 412,
+     "h2_kg": 1384,
+     "tank_kg": 1384,
+     "takeoff_kg": 16170,
+     "island_arrival_kg": 15505,
+     "island_departure_kg": 14572
+    },
+    "adverse": {
+     "cargo_kg": 455,
+     "speed_kt_eas": 115,
+     "fuel_kg": 2118,
+     "reserve_kg": 578,
+     "h2_kg": 1540,
+     "tank_kg": 1540,
+     "takeoff_kg": 16170,
+     "island_arrival_kg": 15433,
+     "island_departure_kg": 14978
+    }
+   }
+  },
+  {
+   "system": "h2_reserve",
+   "technology": "breakthrough",
+   "fc_kw": 0,
+   "run_kg": 17000,
+   "weight": "likely",
+   "where": "runway",
+   "refuel": false,
+   "climb_limited_kg": 16178,
+   "empty_without_tank_kg": 10779,
+   "drag_m2": 4.64,
+   "parts_kg": {
+    "wing_without_fuel_relief": 100,
+    "hydrogen_burners": 37,
+    "hydrogen_pumps_pipes": 80
+   },
+   "trips": {
+    "strict": {
+     "cargo_kg": 1694,
+     "speed_kt_eas": 115,
+     "fuel_kg": 2026,
+     "reserve_kg": 547,
+     "h2_kg": 1479,
+     "tank_kg": 1479,
+     "takeoff_kg": 16178,
+     "island_arrival_kg": 15442,
+     "island_departure_kg": 13748
+    },
+    "expected": {
+     "cargo_kg": 2075,
+     "speed_kt_eas": 115,
+     "fuel_kg": 1763,
+     "reserve_kg": 403,
+     "h2_kg": 1361,
+     "tank_kg": 1361,
+     "takeoff_kg": 16178,
+     "island_arrival_kg": 15514,
+     "island_departure_kg": 13439
+    },
+    "adverse": {
+     "cargo_kg": 1607,
+     "speed_kt_eas": 115,
+     "fuel_kg": 2078,
+     "reserve_kg": 564,
+     "h2_kg": 1514,
+     "tank_kg": 1514,
+     "takeoff_kg": 16178,
+     "island_arrival_kg": 15442,
+     "island_departure_kg": 13835
+    }
+   }
+  },
+  {
+   "system": "fc_separate",
+   "technology": "breakthrough",
+   "fc_kw": 3026,
+   "run_kg": 17000,
+   "weight": "planning",
+   "where": "runway",
+   "refuel": false,
+   "climb_limited_kg": 16332,
+   "empty_without_tank_kg": 12379,
+   "drag_m2": 4.44,
+   "parts_kg": {
+    "wing_without_fuel_relief": 100,
+    "turboprops_removed": -730,
+    "engine_systems_removed": -131,
+    "kerosene_system_removed": -69,
+    "fuel_cells": 1009,
+    "motors_and_inverters": 232,
+    "cables_and_switches": 151,
+    "radiators": 116,
+    "hydrogen_pipes": 60
+   },
+   "trips": {
+    "strict": {
+     "cargo_kg": 1816,
+     "speed_kt_eas": 115,
+     "fuel_kg": 969,
+     "reserve_kg": 93,
+     "h2_kg": 969,
+     "tank_kg": 969,
+     "takeoff_kg": 16332,
+     "island_arrival_kg": 15889,
+     "island_departure_kg": 14073
+    },
+    "expected": {
+     "cargo_kg": 1999,
+     "speed_kt_eas": 115,
+     "fuel_kg": 877,
+     "reserve_kg": 69,
+     "h2_kg": 877,
+     "tank_kg": 877,
+     "takeoff_kg": 16332,
+     "island_arrival_kg": 15931,
+     "island_departure_kg": 13932
+    },
+    "adverse": {
+     "cargo_kg": 1771,
+     "speed_kt_eas": 115,
+     "fuel_kg": 991,
+     "reserve_kg": 96,
+     "h2_kg": 991,
+     "tank_kg": 991,
+     "takeoff_kg": 16332,
+     "island_arrival_kg": 15889,
+     "island_departure_kg": 14118
+    }
+   }
+  },
+  {
+   "system": "fc_separate",
+   "technology": "breakthrough",
+   "fc_kw": 3026,
+   "run_kg": 17000,
+   "weight": "likely",
+   "where": "runway",
+   "refuel": false,
+   "climb_limited_kg": 16340,
+   "empty_without_tank_kg": 11301,
+   "drag_m2": 4.43,
+   "parts_kg": {
+    "wing_without_fuel_relief": 100,
+    "turboprops_removed": -730,
+    "engine_systems_removed": -131,
+    "kerosene_system_removed": -69,
+    "fuel_cells": 1009,
+    "motors_and_inverters": 232,
+    "cables_and_switches": 151,
+    "radiators": 116,
+    "hydrogen_pipes": 60
+   },
+   "trips": {
+    "strict": {
+     "cargo_kg": 2952,
+     "speed_kt_eas": 115,
+     "fuel_kg": 943,
+     "reserve_kg": 89,
+     "h2_kg": 943,
+     "tank_kg": 943,
+     "takeoff_kg": 16340,
+     "island_arrival_kg": 15898,
+     "island_departure_kg": 12946
+    },
+    "expected": {
+     "cargo_kg": 3131,
+     "speed_kt_eas": 115,
+     "fuel_kg": 854,
+     "reserve_kg": 66,
+     "h2_kg": 854,
+     "tank_kg": 854,
+     "takeoff_kg": 16340,
+     "island_arrival_kg": 15940,
+     "island_departure_kg": 12809
+    },
+    "adverse": {
+     "cargo_kg": 2910,
+     "speed_kt_eas": 115,
+     "fuel_kg": 964,
+     "reserve_kg": 92,
+     "h2_kg": 964,
+     "tank_kg": 964,
+     "takeoff_kg": 16340,
+     "island_arrival_kg": 15898,
+     "island_departure_kg": 12988
+    }
+   }
+  },
+  {
+   "system": "fc_shared",
+   "technology": "breakthrough",
+   "fc_kw": 2308,
+   "run_kg": 17000,
+   "weight": "planning",
+   "where": "runway",
+   "refuel": false,
+   "climb_limited_kg": 16328,
+   "empty_without_tank_kg": 12076,
+   "drag_m2": 4.44,
+   "parts_kg": {
+    "wing_without_fuel_relief": 100,
+    "turboprops_removed": -730,
+    "engine_systems_removed": -131,
+    "kerosene_system_removed": -69,
+    "fuel_cells": 769,
+    "motors_and_inverters": 232,
+    "cables_and_switches": 115,
+    "radiators": 89,
+    "hydrogen_pipes": 60
+   },
+   "trips": {
+    "strict": {
+     "cargo_kg": 2070,
+     "speed_kt_eas": 115,
+     "fuel_kg": 990,
+     "reserve_kg": 94,
+     "h2_kg": 990,
+     "tank_kg": 990,
+     "takeoff_kg": 16328,
+     "island_arrival_kg": 15872,
+     "island_departure_kg": 13801
+    },
+    "expected": {
+     "cargo_kg": 2258,
+     "speed_kt_eas": 115,
+     "fuel_kg": 897,
+     "reserve_kg": 70,
+     "h2_kg": 897,
+     "tank_kg": 897,
+     "takeoff_kg": 16328,
+     "island_arrival_kg": 15914,
+     "island_departure_kg": 13657
+    },
+    "adverse": {
+     "cargo_kg": 2025,
+     "speed_kt_eas": 115,
+     "fuel_kg": 1013,
+     "reserve_kg": 97,
+     "h2_kg": 1013,
+     "tank_kg": 1013,
+     "takeoff_kg": 16328,
+     "island_arrival_kg": 15872,
+     "island_departure_kg": 13847
+    }
+   }
+  },
+  {
+   "system": "fc_shared",
+   "technology": "breakthrough",
+   "fc_kw": 2308,
+   "run_kg": 17000,
+   "weight": "likely",
+   "where": "runway",
+   "refuel": false,
+   "climb_limited_kg": 16336,
+   "empty_without_tank_kg": 10999,
+   "drag_m2": 4.43,
+   "parts_kg": {
+    "wing_without_fuel_relief": 100,
+    "turboprops_removed": -730,
+    "engine_systems_removed": -131,
+    "kerosene_system_removed": -69,
+    "fuel_cells": 769,
+    "motors_and_inverters": 232,
+    "cables_and_switches": 115,
+    "radiators": 89,
+    "hydrogen_pipes": 60
+   },
+   "trips": {
+    "strict": {
+     "cargo_kg": 3209,
+     "speed_kt_eas": 115,
+     "fuel_kg": 964,
+     "reserve_kg": 90,
+     "h2_kg": 964,
+     "tank_kg": 964,
+     "takeoff_kg": 16336,
+     "island_arrival_kg": 15881,
+     "island_departure_kg": 12672
+    },
+    "expected": {
+     "cargo_kg": 3391,
+     "speed_kt_eas": 115,
+     "fuel_kg": 873,
+     "reserve_kg": 66,
+     "h2_kg": 873,
+     "tank_kg": 873,
+     "takeoff_kg": 16336,
+     "island_arrival_kg": 15923,
+     "island_departure_kg": 12532
+    },
+    "adverse": {
+     "cargo_kg": 3166,
+     "speed_kt_eas": 115,
+     "fuel_kg": 986,
+     "reserve_kg": 93,
+     "h2_kg": 986,
+     "tank_kg": 986,
+     "takeoff_kg": 16336,
+     "island_arrival_kg": 15881,
+     "island_departure_kg": 12715
+    }
+   }
+  },
+  {
+   "system": "fc_battery",
+   "technology": "breakthrough",
+   "fc_kw": 2193,
+   "run_kg": 17000,
+   "weight": "planning",
+   "where": "runway",
+   "refuel": false,
+   "climb_limited_kg": 16323,
+   "empty_without_tank_kg": 12056,
+   "drag_m2": 4.45,
+   "parts_kg": {
+    "wing_without_fuel_relief": 100,
+    "turboprops_removed": -730,
+    "engine_systems_removed": -131,
+    "kerosene_system_removed": -69,
+    "fuel_cells": 731,
+    "motors_and_inverters": 232,
+    "cables_and_switches": 110,
+    "radiators": 84,
+    "hydrogen_pipes": 60,
+    "battery": 29
+   },
+   "trips": {
+    "strict": {
+     "cargo_kg": 2071,
+     "speed_kt_eas": 115,
+     "fuel_kg": 998,
+     "reserve_kg": 95,
+     "h2_kg": 998,
+     "tank_kg": 998,
+     "takeoff_kg": 16323,
+     "island_arrival_kg": 15864,
+     "island_departure_kg": 13792
+    },
+    "expected": {
+     "cargo_kg": 2260,
+     "speed_kt_eas": 115,
+     "fuel_kg": 903,
+     "reserve_kg": 70,
+     "h2_kg": 903,
+     "tank_kg": 903,
+     "takeoff_kg": 16323,
+     "island_arrival_kg": 15907,
+     "island_departure_kg": 13647
+    },
+    "adverse": {
+     "cargo_kg": 2025,
+     "speed_kt_eas": 115,
+     "fuel_kg": 1021,
+     "reserve_kg": 98,
+     "h2_kg": 1021,
+     "tank_kg": 1021,
+     "takeoff_kg": 16323,
+     "island_arrival_kg": 15864,
+     "island_departure_kg": 13838
+    }
+   }
+  },
+  {
+   "system": "fc_battery",
+   "technology": "breakthrough",
+   "fc_kw": 2193,
+   "run_kg": 17000,
+   "weight": "likely",
+   "where": "runway",
+   "refuel": false,
+   "climb_limited_kg": 16332,
+   "empty_without_tank_kg": 10979,
+   "drag_m2": 4.44,
+   "parts_kg": {
+    "wing_without_fuel_relief": 100,
+    "turboprops_removed": -730,
+    "engine_systems_removed": -131,
+    "kerosene_system_removed": -69,
+    "fuel_cells": 731,
+    "motors_and_inverters": 232,
+    "cables_and_switches": 110,
+    "radiators": 84,
+    "hydrogen_pipes": 60,
+    "battery": 29
+   },
+   "trips": {
+    "strict": {
+     "cargo_kg": 3210,
+     "speed_kt_eas": 115,
+     "fuel_kg": 971,
+     "reserve_kg": 91,
+     "h2_kg": 971,
+     "tank_kg": 971,
+     "takeoff_kg": 16332,
+     "island_arrival_kg": 15873,
+     "island_departure_kg": 12662
+    },
+    "expected": {
+     "cargo_kg": 3394,
+     "speed_kt_eas": 115,
+     "fuel_kg": 879,
+     "reserve_kg": 67,
+     "h2_kg": 879,
+     "tank_kg": 879,
+     "takeoff_kg": 16332,
+     "island_arrival_kg": 15916,
+     "island_departure_kg": 12522
+    },
+    "adverse": {
+     "cargo_kg": 3167,
+     "speed_kt_eas": 115,
+     "fuel_kg": 993,
+     "reserve_kg": 93,
+     "h2_kg": 993,
+     "tank_kg": 993,
+     "takeoff_kg": 16332,
+     "island_arrival_kg": 15873,
+     "island_departure_kg": 12706
+    }
+   }
+  },
+  {
+   "system": "fc_cold",
+   "technology": "breakthrough",
+   "fc_kw": 2308,
+   "run_kg": 17000,
+   "weight": "planning",
+   "where": "runway",
+   "refuel": false,
+   "climb_limited_kg": 16336,
+   "empty_without_tank_kg": 12018,
+   "drag_m2": 4.43,
+   "parts_kg": {
+    "wing_without_fuel_relief": 100,
+    "turboprops_removed": -730,
+    "engine_systems_removed": -131,
+    "kerosene_system_removed": -69,
+    "fuel_cells": 769,
+    "motors_and_inverters": 174,
+    "cables_and_switches": 115,
+    "radiators": 89,
+    "hydrogen_pipes": 60
+   },
+   "trips": {
+    "strict": {
+     "cargo_kg": 2205,
+     "speed_kt_eas": 115,
+     "fuel_kg": 956,
+     "reserve_kg": 91,
+     "h2_kg": 956,
+     "tank_kg": 956,
+     "takeoff_kg": 16336,
+     "island_arrival_kg": 15894,
+     "island_departure_kg": 13689
+    },
+    "expected": {
+     "cargo_kg": 2385,
+     "speed_kt_eas": 115,
+     "fuel_kg": 866,
+     "reserve_kg": 67,
+     "h2_kg": 866,
+     "tank_kg": 866,
+     "takeoff_kg": 16336,
+     "island_arrival_kg": 15936,
+     "island_departure_kg": 13551
+    },
+    "adverse": {
+     "cargo_kg": 2162,
+     "speed_kt_eas": 115,
+     "fuel_kg": 978,
+     "reserve_kg": 94,
+     "h2_kg": 978,
+     "tank_kg": 978,
+     "takeoff_kg": 16336,
+     "island_arrival_kg": 15894,
+     "island_departure_kg": 13733
+    }
+   }
+  },
+  {
+   "system": "fc_cold",
+   "technology": "breakthrough",
+   "fc_kw": 2308,
+   "run_kg": 17000,
+   "weight": "likely",
+   "where": "runway",
+   "refuel": false,
+   "climb_limited_kg": 16344,
+   "empty_without_tank_kg": 10941,
+   "drag_m2": 4.42,
+   "parts_kg": {
+    "wing_without_fuel_relief": 100,
+    "turboprops_removed": -730,
+    "engine_systems_removed": -131,
+    "kerosene_system_removed": -69,
+    "fuel_cells": 769,
+    "motors_and_inverters": 174,
+    "cables_and_switches": 115,
+    "radiators": 89,
+    "hydrogen_pipes": 60
+   },
+   "trips": {
+    "strict": {
+     "cargo_kg": 3341,
+     "speed_kt_eas": 115,
+     "fuel_kg": 931,
+     "reserve_kg": 87,
+     "h2_kg": 931,
+     "tank_kg": 931,
+     "takeoff_kg": 16344,
+     "island_arrival_kg": 15903,
+     "island_departure_kg": 12562
+    },
+    "expected": {
+     "cargo_kg": 3516,
+     "speed_kt_eas": 115,
+     "fuel_kg": 843,
+     "reserve_kg": 64,
+     "h2_kg": 843,
+     "tank_kg": 843,
+     "takeoff_kg": 16344,
+     "island_arrival_kg": 15944,
+     "island_departure_kg": 12428
+    },
+    "adverse": {
+     "cargo_kg": 3299,
+     "speed_kt_eas": 115,
+     "fuel_kg": 952,
+     "reserve_kg": 89,
+     "h2_kg": 952,
+     "tank_kg": 952,
+     "takeoff_kg": 16344,
+     "island_arrival_kg": 15903,
+     "island_departure_kg": 12604
+    }
+   }
+  },
+  {
+   "system": "kerosene",
+   "technology": "target_2032",
+   "fc_kw": 0,
+   "run_kg": 17000,
+   "weight": "likely",
+   "where": "water",
+   "refuel": false,
+   "climb_limited_kg": 16817,
+   "empty_without_tank_kg": 10563,
+   "drag_m2": 3.84,
+   "parts_kg": {},
+   "trips": {
+    "expected": {
+     "cargo_kg": 2373,
+     "speed_kt_eas": 115,
+     "fuel_kg": 3653,
+     "reserve_kg": 378,
+     "h2_kg": 3275,
+     "tank_kg": 0,
+     "takeoff_kg": 16789,
+     "island_arrival_kg": 15099,
+     "island_departure_kg": 12726
+    }
+   }
+  },
+  {
+   "system": "kerosene",
+   "technology": "target_2032",
+   "fc_kw": 0,
+   "run_kg": 17000,
+   "weight": "likely",
+   "where": "runway",
+   "refuel": true,
+   "climb_limited_kg": 16817,
+   "empty_without_tank_kg": 10563,
+   "drag_m2": 3.84,
+   "parts_kg": {},
+   "trips": {
+    "expected": {
+     "cargo_kg": 3953,
+     "speed_kt_eas": 115,
+     "fuel_kg": 2101,
+     "reserve_kg": 410,
+     "h2_kg": 1691,
+     "tank_kg": 0,
+     "takeoff_kg": 16817,
+     "island_arrival_kg": 15126,
+     "island_departure_kg": 12864
+    }
+   }
+  },
+  {
+   "system": "h2_turbine",
+   "technology": "target_2032",
+   "fc_kw": 0,
+   "run_kg": 17000,
+   "weight": "likely",
+   "where": "water",
+   "refuel": false,
+   "climb_limited_kg": 16195,
+   "empty_without_tank_kg": 10711,
+   "drag_m2": 4.61,
+   "parts_kg": {
+    "wing_without_fuel_relief": 100,
+    "hydrogen_burners": 37,
+    "hydrogen_pumps_pipes": 80,
+    "kerosene_system_removed": -69
+   },
+   "trips": {
+    "expected": {
+     "cargo_kg": -9999
+    }
+   }
+  },
+  {
+   "system": "h2_turbine",
+   "technology": "target_2032",
+   "fc_kw": 0,
+   "run_kg": 17000,
+   "weight": "likely",
+   "where": "runway",
+   "refuel": true,
+   "climb_limited_kg": 16340,
+   "empty_without_tank_kg": 10711,
+   "drag_m2": 4.43,
+   "parts_kg": {
+    "wing_without_fuel_relief": 100,
+    "hydrogen_burners": 37,
+    "hydrogen_pumps_pipes": 80,
+    "kerosene_system_removed": -69
+   },
+   "trips": {
+    "expected": {
+     "cargo_kg": 2938,
+     "speed_kt_eas": 115,
+     "fuel_kg": 872,
+     "reserve_kg": 159,
+     "h2_kg": 872,
+     "tank_kg": 1620,
+     "takeoff_kg": 16340,
+     "island_arrival_kg": 15655,
+     "island_departure_kg": 13402
+    }
+   }
+  },
+  {
+   "system": "h2_reserve",
+   "technology": "target_2032",
+   "fc_kw": 0,
+   "run_kg": 17000,
+   "weight": "likely",
+   "where": "water",
+   "refuel": false,
+   "climb_limited_kg": 16195,
+   "empty_without_tank_kg": 10779,
+   "drag_m2": 4.61,
+   "parts_kg": {
+    "wing_without_fuel_relief": 100,
+    "hydrogen_burners": 37,
+    "hydrogen_pumps_pipes": 80
+   },
+   "trips": {
+    "expected": {
+     "cargo_kg": -9999
+    }
+   }
+  },
+  {
+   "system": "h2_reserve",
+   "technology": "target_2032",
+   "fc_kw": 0,
+   "run_kg": 17000,
+   "weight": "likely",
+   "where": "runway",
+   "refuel": true,
+   "climb_limited_kg": 16394,
+   "empty_without_tank_kg": 10779,
+   "drag_m2": 4.36,
+   "parts_kg": {
+    "wing_without_fuel_relief": 100,
+    "hydrogen_burners": 37,
+    "hydrogen_pumps_pipes": 80
+   },
+   "trips": {
+    "expected": {
+     "cargo_kg": 2952,
+     "speed_kt_eas": 115,
+     "fuel_kg": 1148,
+     "reserve_kg": 440,
+     "h2_kg": 708,
+     "tank_kg": 1315,
+     "takeoff_kg": 16394,
+     "island_arrival_kg": 15713,
+     "island_departure_kg": 13442
+    }
+   }
+  },
+  {
+   "system": "fc_shared",
+   "technology": "target_2032",
+   "fc_kw": 2382,
+   "run_kg": 17000,
+   "weight": "likely",
+   "where": "water",
+   "refuel": false,
+   "climb_limited_kg": 16307,
+   "empty_without_tank_kg": 11702,
+   "drag_m2": 4.47,
+   "parts_kg": {
+    "wing_without_fuel_relief": 100,
+    "turboprops_removed": -730,
+    "engine_systems_removed": -131,
+    "kerosene_system_removed": -69,
+    "fuel_cells": 1191,
+    "motors_and_inverters": 348,
+    "cables_and_switches": 119,
+    "radiators": 250,
+    "hydrogen_pipes": 60
+   },
+   "trips": {
+    "expected": {
+     "cargo_kg": 899,
+     "speed_kt_eas": 115,
+     "fuel_kg": 953,
+     "reserve_kg": 76,
+     "h2_kg": 953,
+     "tank_kg": 1770,
+     "takeoff_kg": 15524,
+     "island_arrival_kg": 15099,
+     "island_departure_kg": 14201
+    }
+   }
+  },
+  {
+   "system": "fc_shared",
+   "technology": "target_2032",
+   "fc_kw": 2382,
+   "run_kg": 17000,
+   "weight": "likely",
+   "where": "runway",
+   "refuel": true,
+   "climb_limited_kg": 16473,
+   "empty_without_tank_kg": 11702,
+   "drag_m2": 4.26,
+   "parts_kg": {
+    "wing_without_fuel_relief": 100,
+    "turboprops_removed": -730,
+    "engine_systems_removed": -131,
+    "kerosene_system_removed": -69,
+    "fuel_cells": 1191,
+    "motors_and_inverters": 348,
+    "cables_and_switches": 119,
+    "radiators": 250,
+    "hydrogen_pipes": 60
+   },
+   "trips": {
+    "expected": {
+     "cargo_kg": 3069,
+     "speed_kt_eas": 115,
+     "fuel_kg": 526,
+     "reserve_kg": 81,
+     "h2_kg": 526,
+     "tank_kg": 976,
+     "takeoff_kg": 16473,
+     "island_arrival_kg": 16045,
+     "island_departure_kg": 13404
+    }
+   }
+  },
+  {
+   "system": "kerosene",
+   "technology": "breakthrough",
+   "fc_kw": 0,
+   "run_kg": 17000,
+   "weight": "likely",
+   "where": "water",
+   "refuel": false,
+   "climb_limited_kg": 16817,
+   "empty_without_tank_kg": 10563,
+   "drag_m2": 3.84,
+   "parts_kg": {},
+   "trips": {
+    "expected": {
+     "cargo_kg": 2477,
+     "speed_kt_eas": 115,
+     "fuel_kg": 3460,
+     "reserve_kg": 358,
+     "h2_kg": 3101,
+     "tank_kg": 0,
+     "takeoff_kg": 16700,
+     "island_arrival_kg": 15099,
+     "island_departure_kg": 12622
+    }
+   }
+  },
+  {
+   "system": "kerosene",
+   "technology": "breakthrough",
+   "fc_kw": 0,
+   "run_kg": 17000,
+   "weight": "likely",
+   "where": "runway",
+   "refuel": true,
+   "climb_limited_kg": 16817,
+   "empty_without_tank_kg": 10563,
+   "drag_m2": 3.84,
+   "parts_kg": {},
+   "trips": {
+    "expected": {
+     "cargo_kg": 4059,
+     "speed_kt_eas": 115,
+     "fuel_kg": 1996,
+     "reserve_kg": 389,
+     "h2_kg": 1607,
+     "tank_kg": 0,
+     "takeoff_kg": 16817,
+     "island_arrival_kg": 15211,
+     "island_departure_kg": 12758
+    }
+   }
+  },
+  {
+   "system": "h2_turbine",
+   "technology": "breakthrough",
+   "fc_kw": 0,
+   "run_kg": 17000,
+   "weight": "likely",
+   "where": "water",
+   "refuel": false,
+   "climb_limited_kg": 16141,
+   "empty_without_tank_kg": 10711,
+   "drag_m2": 4.69,
+   "parts_kg": {
+    "wing_without_fuel_relief": 100,
+    "hydrogen_burners": 37,
+    "hydrogen_pumps_pipes": 80,
+    "kerosene_system_removed": -69
+   },
+   "trips": {
+    "expected": {
+     "cargo_kg": 1845,
+     "speed_kt_eas": 115,
+     "fuel_kg": 1502,
+     "reserve_kg": 145,
+     "h2_kg": 1502,
+     "tank_kg": 1502,
+     "takeoff_kg": 15759,
+     "island_arrival_kg": 15099,
+     "island_departure_kg": 13255
+    }
+   }
+  },
+  {
+   "system": "h2_turbine",
+   "technology": "breakthrough",
+   "fc_kw": 0,
+   "run_kg": 17000,
+   "weight": "likely",
+   "where": "runway",
+   "refuel": true,
+   "climb_limited_kg": 16353,
+   "empty_without_tank_kg": 10711,
+   "drag_m2": 4.41,
+   "parts_kg": {
+    "wing_without_fuel_relief": 100,
+    "hydrogen_burners": 37,
+    "hydrogen_pumps_pipes": 80,
+    "kerosene_system_removed": -69
+   },
+   "trips": {
+    "expected": {
+     "cargo_kg": 3786,
+     "speed_kt_eas": 115,
+     "fuel_kg": 828,
+     "reserve_kg": 151,
+     "h2_kg": 828,
+     "tank_kg": 828,
+     "takeoff_kg": 16353,
+     "island_arrival_kg": 15702,
+     "island_departure_kg": 12566
+    }
+   }
+  },
+  {
+   "system": "h2_reserve",
+   "technology": "breakthrough",
+   "fc_kw": 0,
+   "run_kg": 17000,
+   "weight": "likely",
+   "where": "water",
+   "refuel": false,
+   "climb_limited_kg": 16182,
+   "empty_without_tank_kg": 10779,
+   "drag_m2": 4.63,
+   "parts_kg": {
+    "wing_without_fuel_relief": 100,
+    "hydrogen_burners": 37,
+    "hydrogen_pumps_pipes": 80
+   },
+   "trips": {
+    "expected": {
+     "cargo_kg": 1671,
+     "speed_kt_eas": 115,
+     "fuel_kg": 1753,
+     "reserve_kg": 402,
+     "h2_kg": 1351,
+     "tank_kg": 1351,
+     "takeoff_kg": 15755,
+     "island_arrival_kg": 15099,
+     "island_departure_kg": 13428
+    }
+   }
+  },
+  {
+   "system": "h2_reserve",
+   "technology": "breakthrough",
+   "fc_kw": 0,
+   "run_kg": 17000,
+   "weight": "likely",
+   "where": "runway",
+   "refuel": true,
+   "climb_limited_kg": 16411,
+   "empty_without_tank_kg": 10779,
+   "drag_m2": 4.34,
+   "parts_kg": {
+    "wing_without_fuel_relief": 100,
+    "hydrogen_burners": 37,
+    "hydrogen_pumps_pipes": 80
+   },
+   "trips": {
+    "expected": {
+     "cargo_kg": 3670,
+     "speed_kt_eas": 115,
+     "fuel_kg": 1089,
+     "reserve_kg": 416,
+     "h2_kg": 673,
+     "tank_kg": 673,
+     "takeoff_kg": 16411,
+     "island_arrival_kg": 15764,
+     "island_departure_kg": 12741
+    }
+   }
+  },
+  {
+   "system": "fc_shared",
+   "technology": "breakthrough",
+   "fc_kw": 2308,
+   "run_kg": 17000,
+   "weight": "likely",
+   "where": "water",
+   "refuel": false,
+   "climb_limited_kg": 16340,
+   "empty_without_tank_kg": 10999,
+   "drag_m2": 4.43,
+   "parts_kg": {
+    "wing_without_fuel_relief": 100,
+    "turboprops_removed": -730,
+    "engine_systems_removed": -131,
+    "kerosene_system_removed": -69,
+    "fuel_cells": 769,
+    "motors_and_inverters": 232,
+    "cables_and_switches": 115,
+    "radiators": 89,
+    "hydrogen_pipes": 60
+   },
+   "trips": {
+    "expected": {
+     "cargo_kg": 2587,
+     "speed_kt_eas": 115,
+     "fuel_kg": 854,
+     "reserve_kg": 66,
+     "h2_kg": 854,
+     "tank_kg": 854,
+     "takeoff_kg": 15495,
+     "island_arrival_kg": 15099,
+     "island_departure_kg": 12512
+    }
+   }
+  },
+  {
+   "system": "fc_shared",
+   "technology": "breakthrough",
+   "fc_kw": 2308,
+   "run_kg": 17000,
+   "weight": "likely",
+   "where": "runway",
+   "refuel": true,
+   "climb_limited_kg": 16485,
+   "empty_without_tank_kg": 10999,
+   "drag_m2": 4.24,
+   "parts_kg": {
+    "wing_without_fuel_relief": 100,
+    "turboprops_removed": -730,
+    "engine_systems_removed": -131,
+    "kerosene_system_removed": -69,
+    "fuel_cells": 769,
+    "motors_and_inverters": 232,
+    "cables_and_switches": 115,
+    "radiators": 89,
+    "hydrogen_pipes": 60
+   },
+   "trips": {
+    "expected": {
+     "cargo_kg": 4300,
+     "speed_kt_eas": 115,
+     "fuel_kg": 493,
+     "reserve_kg": 75,
+     "h2_kg": 493,
+     "tank_kg": 493,
+     "takeoff_kg": 16485,
+     "island_arrival_kg": 16084,
+     "island_departure_kg": 12185
+    }
+   }
+  }
+ ]
+}
