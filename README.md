@@ -110,6 +110,7 @@ Later aircraft may use hydrogen, methanol, batteries or solar power. The first w
 | [models/](models/) | 3D models, including historic hulls rebuilt from published data |
 | [analysis/](analysis/) | One repeatable calculation package per question |
 | [compute/](compute/) | Optional flow simulations, with step-by-step instructions for a Linux computer |
+| [PhysForge](https://github.com/Jthora/PhysForge) | A separate, linked project that works on making those simulations faster. Optional |
 | [validation/](validation/) | Published tests that our tools must reproduce before we trust them |
 | [data/](data/) | Reference aircraft, and where every outside file came from |
 | [tools/](tools/) | The calculator and tool setup |

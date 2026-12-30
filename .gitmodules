@@ -1,0 +1,3 @@
+[submodule "physforge"]
+	path = physforge
+	url = https://github.com/Jthora/PhysForge.git

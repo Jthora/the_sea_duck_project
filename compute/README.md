@@ -134,6 +134,14 @@ This needs [uv](https://docs.astral.sh/uv/getting-started/installation/), Ubuntu
 
 **It does not speed up the hull runs.** The installed OpenFOAM uses the processor only. OpenFOAM v2612, released in December 2026, can move some work to a graphics card. Its release notes do not mention the water-surface solver we use or small ARM computers, so we treat that as unproven. The test tells us whether writing or adopting a graphics-card solver would be worth the effort.
 
+### Making the hull runs faster
+
+That work has its own repository, [PhysForge](https://github.com/Jthora/PhysForge). It holds a profile of where the time goes, a comparison of graphics-card software, and a tool that tests one changed setting. Nothing in this guide needs it. To fetch it into the `physforge/` folder:
+
+```bash
+git submodule update --init
+```
+
 ## 7. Read the result
 
 ```bash
