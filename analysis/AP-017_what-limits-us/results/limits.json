@@ -1,0 +1,1182 @@
+{
+ "status": "estimate, not approved for any use",
+ "one_engine_kt_today": 130,
+ "albatross_empty_share": {
+  "case": "8,618 kg with the Albatross's empty share, 61%",
+  "strict": {
+   "load_kg": 184,
+   "cruise_kt": 120,
+   "fuel_kg": 3177
+  },
+  "sensible": {
+   "load_kg": 533,
+   "cruise_kt": 120,
+   "fuel_kg": 2828
+  },
+  "easy": {
+   "load_kg": 822,
+   "cruise_kt": 115,
+   "fuel_kg": 2539
+  }
+ },
+ "today": {
+  "case": "today",
+  "strict": {
+   "load_kg": -839,
+   "cruise_kt": 125,
+   "fuel_kg": 3257
+  },
+  "sensible": {
+   "load_kg": -484,
+   "cruise_kt": 120,
+   "fuel_kg": 2902
+  },
+  "easy": {
+   "load_kg": -185,
+   "cruise_kt": 120,
+   "fuel_kg": 2603
+  }
+ },
+ "alone": [
+  {
+   "kind": "our choice",
+   "limit": "Two booms and a rear door, not one body with a side door",
+   "load_kg": -340,
+   "gain_kg": 499
+  },
+  {
+   "kind": "our choice",
+   "limit": "Wheels as well as a hull",
+   "load_kg": -406,
+   "gain_kg": 433
+  },
+  {
+   "kind": "our choice",
+   "limit": "Metal hull and today's materials, not 2032 materials",
+   "load_kg": -438,
+   "gain_kg": 401
+  },
+  {
+   "kind": "our choice",
+   "limit": "Both engines on all the way, not one resting",
+   "load_kg": -223,
+   "gain_kg": 616
+  },
+  {
+   "kind": "our choice",
+   "limit": "Older engine design, not one that burns 10% less",
+   "load_kg": -613,
+   "gain_kg": 226
+  },
+  {
+   "kind": "our choice",
+   "limit": "Cruise at 3,000 m, not 6,000 m with crew oxygen",
+   "load_kg": -621,
+   "gain_kg": 218
+  },
+  {
+   "kind": "our choice",
+   "limit": "Engines sized for a hot day with one stopped: 783 kW, not 630 kW",
+   "load_kg": -492,
+   "gain_kg": 347
+  },
+  {
+   "kind": "our choice",
+   "limit": "Today's skin, not a smoother one",
+   "load_kg": -793,
+   "gain_kg": 46
+  },
+  {
+   "kind": "our choice",
+   "limit": "25 m wing, not 29 m",
+   "load_kg": -858,
+   "gain_kg": -19
+  },
+  {
+   "kind": "our caution",
+   "limit": "10% extra fuel, not 5%",
+   "load_kg": -714,
+   "gain_kg": 125
+  },
+  {
+   "kind": "our caution",
+   "limit": "Backup airfield 100 nm away, not 50",
+   "load_kg": -741,
+   "gain_kg": 98
+  },
+  {
+   "kind": "our caution",
+   "limit": "10-knot headwind both ways, not the measured average",
+   "load_kg": -701,
+   "gain_kg": 138
+  },
+  {
+   "kind": "our caution",
+   "limit": "5% added for weight growth",
+   "load_kg": -519,
+   "gain_kg": 320
+  },
+  {
+   "kind": "our caution",
+   "limit": "15% added to drag",
+   "load_kg": -670,
+   "gain_kg": 169
+  },
+  {
+   "kind": "unknown",
+   "limit": "Empty weight at the light end of our range",
+   "load_kg": -134,
+   "gain_kg": 705
+  },
+  {
+   "kind": "unknown",
+   "limit": "Empty weight at the heavy end of our range",
+   "load_kg": -1548,
+   "gain_kg": -709
+  }
+ ],
+ "small": [
+  {
+   "case": "8,618 kg, keeps booms, rear door and wheels, everything else lifted",
+   "strict": {
+    "load_kg": 271,
+    "cruise_kt": 130,
+    "fuel_kg": 2469
+   },
+   "sensible": {
+    "load_kg": 524,
+    "cruise_kt": 130,
+    "fuel_kg": 2216
+   },
+   "easy": {
+    "load_kg": 735,
+    "cruise_kt": 130,
+    "fuel_kg": 2005
+   }
+  },
+  {
+   "case": "8,618 kg, one engine rests at 3,000 m",
+   "strict": {
+    "load_kg": 359,
+    "cruise_kt": 115,
+    "fuel_kg": 2309
+   },
+   "sensible": {
+    "load_kg": 616,
+    "cruise_kt": 110,
+    "fuel_kg": 2052
+   },
+   "easy": {
+    "load_kg": 825,
+    "cruise_kt": 110,
+    "fuel_kg": 1843
+   }
+  },
+  {
+   "case": "8,618 kg, one body, water only, everything lifted",
+   "strict": {
+    "load_kg": 1214,
+    "cruise_kt": 130,
+    "fuel_kg": 2386
+   },
+   "sensible": {
+    "load_kg": 1459,
+    "cruise_kt": 125,
+    "fuel_kg": 2141
+   },
+   "easy": {
+    "load_kg": 1662,
+    "cruise_kt": 125,
+    "fuel_kg": 1938
+   }
+  }
+ ],
+ "albatross": [
+  {
+   "case": "600 kg lighter, 4.1 m2",
+   "strict": {
+    "load_kg": 1655,
+    "cruise_kt": 130,
+    "fuel_kg": 5575
+   },
+   "sensible": {
+    "load_kg": 2245,
+    "cruise_kt": 130,
+    "fuel_kg": 4985
+   },
+   "easy": {
+    "load_kg": 2735,
+    "cruise_kt": 125,
+    "fuel_kg": 4495
+   }
+  },
+  {
+   "case": "900 kg lighter, 3.0 m2",
+   "strict": {
+    "load_kg": 2623,
+    "cruise_kt": 140,
+    "fuel_kg": 4907
+   },
+   "sensible": {
+    "load_kg": 3122,
+    "cruise_kt": 140,
+    "fuel_kg": 4408
+   },
+   "easy": {
+    "load_kg": 3535,
+    "cruise_kt": 135,
+    "fuel_kg": 3995
+   }
+  },
+  {
+   "case": "check: AP-016 inputs",
+   "strict": {
+    "load_kg": 561,
+    "cruise_kt": 135,
+    "fuel_kg": 6069
+   },
+   "sensible": {
+    "load_kg": 1197,
+    "cruise_kt": 130,
+    "fuel_kg": 5433
+   },
+   "easy": {
+    "load_kg": 1732,
+    "cruise_kt": 130,
+    "fuel_kg": 4898
+   }
+  }
+ ],
+ "bigger": [
+  {
+   "takeoff_kg": 10500,
+   "weights": "cautious",
+   "kit": "today",
+   "empty_kg": 7047,
+   "empty_share": 0.671,
+   "span_m": 27.6,
+   "engine_kw": 954,
+   "drag_m2": 2.76,
+   "one_engine_kt": 137,
+   "guayaquil_589_nm": {
+    "load_kg": 400,
+    "cruise_kt": 125,
+    "fuel_kg": 3053
+   },
+   "strict": {
+    "load_kg": -268,
+    "cruise_kt": 125,
+    "fuel_kg": 3721
+   },
+   "sensible": {
+    "load_kg": 132,
+    "cruise_kt": 125,
+    "fuel_kg": 3321
+   },
+   "easy": {
+    "load_kg": 466,
+    "cruise_kt": 125,
+    "fuel_kg": 2987
+   }
+  },
+  {
+   "takeoff_kg": 12000,
+   "weights": "cautious",
+   "kit": "today",
+   "empty_kg": 7722,
+   "empty_share": 0.643,
+   "span_m": 29.5,
+   "engine_kw": 1090,
+   "drag_m2": 2.9,
+   "one_engine_kt": 141,
+   "guayaquil_589_nm": {
+    "load_kg": 915,
+    "cruise_kt": 125,
+    "fuel_kg": 3363
+   },
+   "strict": {
+    "load_kg": 186,
+    "cruise_kt": 130,
+    "fuel_kg": 4092
+   },
+   "sensible": {
+    "load_kg": 620,
+    "cruise_kt": 125,
+    "fuel_kg": 3658
+   },
+   "easy": {
+    "load_kg": 985,
+    "cruise_kt": 125,
+    "fuel_kg": 3293
+   }
+  },
+  {
+   "takeoff_kg": 13500,
+   "weights": "cautious",
+   "kit": "today",
+   "empty_kg": 8397,
+   "empty_share": 0.622,
+   "span_m": 31.3,
+   "engine_kw": 1227,
+   "drag_m2": 3.03,
+   "one_engine_kt": 145,
+   "guayaquil_589_nm": {
+    "load_kg": 1435,
+    "cruise_kt": 130,
+    "fuel_kg": 3668
+   },
+   "strict": {
+    "load_kg": 644,
+    "cruise_kt": 130,
+    "fuel_kg": 4459
+   },
+   "sensible": {
+    "load_kg": 1115,
+    "cruise_kt": 130,
+    "fuel_kg": 3988
+   },
+   "easy": {
+    "load_kg": 1507,
+    "cruise_kt": 125,
+    "fuel_kg": 3596
+   }
+  },
+  {
+   "takeoff_kg": 15000,
+   "weights": "cautious",
+   "kit": "today",
+   "empty_kg": 9072,
+   "empty_share": 0.605,
+   "span_m": 33.0,
+   "engine_kw": 1363,
+   "drag_m2": 3.16,
+   "one_engine_kt": 148,
+   "guayaquil_589_nm": {
+    "load_kg": 1959,
+    "cruise_kt": 130,
+    "fuel_kg": 3969
+   },
+   "strict": {
+    "load_kg": 1109,
+    "cruise_kt": 135,
+    "fuel_kg": 4819
+   },
+   "sensible": {
+    "load_kg": 1613,
+    "cruise_kt": 130,
+    "fuel_kg": 4315
+   },
+   "easy": {
+    "load_kg": 2035,
+    "cruise_kt": 130,
+    "fuel_kg": 3893
+   }
+  },
+  {
+   "takeoff_kg": 17000,
+   "weights": "cautious",
+   "kit": "today",
+   "empty_kg": 9972,
+   "empty_share": 0.587,
+   "span_m": 35.1,
+   "engine_kw": 1545,
+   "drag_m2": 3.34,
+   "one_engine_kt": 152,
+   "guayaquil_589_nm": {
+    "load_kg": 2654,
+    "cruise_kt": 135,
+    "fuel_kg": 4374
+   },
+   "strict": {
+    "load_kg": 1724,
+    "cruise_kt": 135,
+    "fuel_kg": 5304
+   },
+   "sensible": {
+    "load_kg": 2274,
+    "cruise_kt": 135,
+    "fuel_kg": 4754
+   },
+   "easy": {
+    "load_kg": 2734,
+    "cruise_kt": 130,
+    "fuel_kg": 4294
+   }
+  },
+  {
+   "takeoff_kg": 10500,
+   "weights": "own",
+   "kit": "today",
+   "empty_kg": 6797,
+   "empty_share": 0.647,
+   "span_m": 27.6,
+   "engine_kw": 954,
+   "drag_m2": 2.76,
+   "one_engine_kt": 137,
+   "guayaquil_589_nm": {
+    "load_kg": 667,
+    "cruise_kt": 125,
+    "fuel_kg": 3036
+   },
+   "strict": {
+    "load_kg": 2,
+    "cruise_kt": 125,
+    "fuel_kg": 3701
+   },
+   "sensible": {
+    "load_kg": 400,
+    "cruise_kt": 125,
+    "fuel_kg": 3303
+   },
+   "easy": {
+    "load_kg": 732,
+    "cruise_kt": 120,
+    "fuel_kg": 2971
+   }
+  },
+  {
+   "takeoff_kg": 12000,
+   "weights": "own",
+   "kit": "today",
+   "empty_kg": 7275,
+   "empty_share": 0.606,
+   "span_m": 29.5,
+   "engine_kw": 1090,
+   "drag_m2": 2.9,
+   "one_engine_kt": 141,
+   "guayaquil_589_nm": {
+    "load_kg": 1390,
+    "cruise_kt": 125,
+    "fuel_kg": 3335
+   },
+   "strict": {
+    "load_kg": 664,
+    "cruise_kt": 130,
+    "fuel_kg": 4061
+   },
+   "sensible": {
+    "load_kg": 1097,
+    "cruise_kt": 125,
+    "fuel_kg": 3628
+   },
+   "easy": {
+    "load_kg": 1458,
+    "cruise_kt": 125,
+    "fuel_kg": 3267
+   }
+  },
+  {
+   "takeoff_kg": 13500,
+   "weights": "own",
+   "kit": "today",
+   "empty_kg": 7753,
+   "empty_share": 0.574,
+   "span_m": 31.3,
+   "engine_kw": 1227,
+   "drag_m2": 3.03,
+   "one_engine_kt": 145,
+   "guayaquil_589_nm": {
+    "load_kg": 2116,
+    "cruise_kt": 130,
+    "fuel_kg": 3631
+   },
+   "strict": {
+    "load_kg": 1332,
+    "cruise_kt": 130,
+    "fuel_kg": 4415
+   },
+   "sensible": {
+    "load_kg": 1799,
+    "cruise_kt": 130,
+    "fuel_kg": 3948
+   },
+   "easy": {
+    "load_kg": 2187,
+    "cruise_kt": 125,
+    "fuel_kg": 3560
+   }
+  },
+  {
+   "takeoff_kg": 15000,
+   "weights": "own",
+   "kit": "today",
+   "empty_kg": 8274,
+   "empty_share": 0.552,
+   "span_m": 33.0,
+   "engine_kw": 1363,
+   "drag_m2": 3.16,
+   "one_engine_kt": 148,
+   "guayaquil_589_nm": {
+    "load_kg": 2801,
+    "cruise_kt": 130,
+    "fuel_kg": 3925
+   },
+   "strict": {
+    "load_kg": 1956,
+    "cruise_kt": 135,
+    "fuel_kg": 4770
+   },
+   "sensible": {
+    "load_kg": 2458,
+    "cruise_kt": 130,
+    "fuel_kg": 4268
+   },
+   "easy": {
+    "load_kg": 2874,
+    "cruise_kt": 130,
+    "fuel_kg": 3852
+   }
+  },
+  {
+   "takeoff_kg": 17000,
+   "weights": "own",
+   "kit": "today",
+   "empty_kg": 8995,
+   "empty_share": 0.529,
+   "span_m": 35.1,
+   "engine_kw": 1545,
+   "drag_m2": 3.34,
+   "one_engine_kt": 152,
+   "guayaquil_589_nm": {
+    "load_kg": 3681,
+    "cruise_kt": 130,
+    "fuel_kg": 4324
+   },
+   "strict": {
+    "load_kg": 2760,
+    "cruise_kt": 135,
+    "fuel_kg": 5245
+   },
+   "sensible": {
+    "load_kg": 3304,
+    "cruise_kt": 135,
+    "fuel_kg": 4701
+   },
+   "easy": {
+    "load_kg": 3759,
+    "cruise_kt": 130,
+    "fuel_kg": 4246
+   }
+  },
+  {
+   "takeoff_kg": 10500,
+   "weights": "cautious",
+   "kit": "better",
+   "empty_kg": 7143,
+   "empty_share": 0.68,
+   "span_m": 27.6,
+   "engine_kw": 782,
+   "drag_m2": 2.59,
+   "one_engine_kt": 127,
+   "guayaquil_589_nm": {
+    "load_kg": 859,
+    "cruise_kt": 125,
+    "fuel_kg": 2498
+   },
+   "strict": {
+    "load_kg": 319,
+    "cruise_kt": 125,
+    "fuel_kg": 3038
+   },
+   "sensible": {
+    "load_kg": 643,
+    "cruise_kt": 125,
+    "fuel_kg": 2715
+   },
+   "easy": {
+    "load_kg": 913,
+    "cruise_kt": 120,
+    "fuel_kg": 2444
+   }
+  },
+  {
+   "takeoff_kg": 12000,
+   "weights": "cautious",
+   "kit": "better",
+   "empty_kg": 7826,
+   "empty_share": 0.652,
+   "span_m": 29.5,
+   "engine_kw": 894,
+   "drag_m2": 2.72,
+   "one_engine_kt": 131,
+   "guayaquil_589_nm": {
+    "load_kg": 1428,
+    "cruise_kt": 125,
+    "fuel_kg": 2746
+   },
+   "strict": {
+    "load_kg": 837,
+    "cruise_kt": 130,
+    "fuel_kg": 3337
+   },
+   "sensible": {
+    "load_kg": 1191,
+    "cruise_kt": 125,
+    "fuel_kg": 2984
+   },
+   "easy": {
+    "load_kg": 1483,
+    "cruise_kt": 125,
+    "fuel_kg": 2691
+   }
+  },
+  {
+   "takeoff_kg": 13500,
+   "weights": "cautious",
+   "kit": "better",
+   "empty_kg": 8509,
+   "empty_share": 0.63,
+   "span_m": 31.3,
+   "engine_kw": 1006,
+   "drag_m2": 2.84,
+   "one_engine_kt": 135,
+   "guayaquil_589_nm": {
+    "load_kg": 1999,
+    "cruise_kt": 125,
+    "fuel_kg": 2992
+   },
+   "strict": {
+    "load_kg": 1362,
+    "cruise_kt": 130,
+    "fuel_kg": 3629
+   },
+   "sensible": {
+    "load_kg": 1741,
+    "cruise_kt": 130,
+    "fuel_kg": 3250
+   },
+   "easy": {
+    "load_kg": 2057,
+    "cruise_kt": 125,
+    "fuel_kg": 2934
+   }
+  },
+  {
+   "takeoff_kg": 15000,
+   "weights": "cautious",
+   "kit": "better",
+   "empty_kg": 9170,
+   "empty_share": 0.611,
+   "span_m": 33.0,
+   "engine_kw": 1118,
+   "drag_m2": 2.96,
+   "one_engine_kt": 138,
+   "guayaquil_589_nm": {
+    "load_kg": 2598,
+    "cruise_kt": 130,
+    "fuel_kg": 3232
+   },
+   "strict": {
+    "load_kg": 1912,
+    "cruise_kt": 130,
+    "fuel_kg": 3918
+   },
+   "sensible": {
+    "load_kg": 2320,
+    "cruise_kt": 130,
+    "fuel_kg": 3510
+   },
+   "easy": {
+    "load_kg": 2657,
+    "cruise_kt": 130,
+    "fuel_kg": 3174
+   }
+  },
+  {
+   "takeoff_kg": 17000,
+   "weights": "cautious",
+   "kit": "better",
+   "empty_kg": 10036,
+   "empty_share": 0.59,
+   "span_m": 35.1,
+   "engine_kw": 1267,
+   "drag_m2": 3.13,
+   "one_engine_kt": 142,
+   "guayaquil_589_nm": {
+    "load_kg": 3408,
+    "cruise_kt": 130,
+    "fuel_kg": 3557
+   },
+   "strict": {
+    "load_kg": 2659,
+    "cruise_kt": 135,
+    "fuel_kg": 4305
+   },
+   "sensible": {
+    "load_kg": 3103,
+    "cruise_kt": 130,
+    "fuel_kg": 3862
+   },
+   "easy": {
+    "load_kg": 3471,
+    "cruise_kt": 130,
+    "fuel_kg": 3494
+   }
+  },
+  {
+   "takeoff_kg": 10500,
+   "weights": "own",
+   "kit": "better",
+   "empty_kg": 6893,
+   "empty_share": 0.656,
+   "span_m": 27.6,
+   "engine_kw": 782,
+   "drag_m2": 2.59,
+   "one_engine_kt": 127,
+   "guayaquil_589_nm": {
+    "load_kg": 1124,
+    "cruise_kt": 120,
+    "fuel_kg": 2483
+   },
+   "strict": {
+    "load_kg": 587,
+    "cruise_kt": 125,
+    "fuel_kg": 3020
+   },
+   "sensible": {
+    "load_kg": 909,
+    "cruise_kt": 125,
+    "fuel_kg": 2698
+   },
+   "easy": {
+    "load_kg": 1178,
+    "cruise_kt": 120,
+    "fuel_kg": 2429
+   }
+  },
+  {
+   "takeoff_kg": 12000,
+   "weights": "own",
+   "kit": "better",
+   "empty_kg": 7379,
+   "empty_share": 0.615,
+   "span_m": 29.5,
+   "engine_kw": 894,
+   "drag_m2": 2.72,
+   "one_engine_kt": 131,
+   "guayaquil_589_nm": {
+    "load_kg": 1901,
+    "cruise_kt": 125,
+    "fuel_kg": 2721
+   },
+   "strict": {
+    "load_kg": 1314,
+    "cruise_kt": 125,
+    "fuel_kg": 3307
+   },
+   "sensible": {
+    "load_kg": 1665,
+    "cruise_kt": 125,
+    "fuel_kg": 2956
+   },
+   "easy": {
+    "load_kg": 1954,
+    "cruise_kt": 125,
+    "fuel_kg": 2667
+   }
+  },
+  {
+   "takeoff_kg": 13500,
+   "weights": "own",
+   "kit": "better",
+   "empty_kg": 7865,
+   "empty_share": 0.583,
+   "span_m": 31.3,
+   "engine_kw": 1006,
+   "drag_m2": 2.84,
+   "one_engine_kt": 135,
+   "guayaquil_589_nm": {
+    "load_kg": 2678,
+    "cruise_kt": 125,
+    "fuel_kg": 2957
+   },
+   "strict": {
+    "load_kg": 2046,
+    "cruise_kt": 130,
+    "fuel_kg": 3589
+   },
+   "sensible": {
+    "load_kg": 2423,
+    "cruise_kt": 125,
+    "fuel_kg": 3212
+   },
+   "easy": {
+    "load_kg": 2734,
+    "cruise_kt": 125,
+    "fuel_kg": 2901
+   }
+  },
+  {
+   "takeoff_kg": 15000,
+   "weights": "own",
+   "kit": "better",
+   "empty_kg": 8372,
+   "empty_share": 0.558,
+   "span_m": 33.0,
+   "engine_kw": 1118,
+   "drag_m2": 2.96,
+   "one_engine_kt": 138,
+   "guayaquil_589_nm": {
+    "load_kg": 3436,
+    "cruise_kt": 130,
+    "fuel_kg": 3192
+   },
+   "strict": {
+    "load_kg": 2758,
+    "cruise_kt": 130,
+    "fuel_kg": 3871
+   },
+   "sensible": {
+    "load_kg": 3161,
+    "cruise_kt": 130,
+    "fuel_kg": 3467
+   },
+   "easy": {
+    "load_kg": 3494,
+    "cruise_kt": 125,
+    "fuel_kg": 3135
+   }
+  },
+  {
+   "takeoff_kg": 17000,
+   "weights": "own",
+   "kit": "better",
+   "empty_kg": 9059,
+   "empty_share": 0.533,
+   "span_m": 35.1,
+   "engine_kw": 1267,
+   "drag_m2": 3.13,
+   "one_engine_kt": 142,
+   "guayaquil_589_nm": {
+    "load_kg": 4432,
+    "cruise_kt": 130,
+    "fuel_kg": 3509
+   },
+   "strict": {
+    "load_kg": 3689,
+    "cruise_kt": 135,
+    "fuel_kg": 4252
+   },
+   "sensible": {
+    "load_kg": 4130,
+    "cruise_kt": 130,
+    "fuel_kg": 3811
+   },
+   "easy": {
+    "load_kg": 4492,
+    "cruise_kt": 130,
+    "fuel_kg": 3449
+   }
+  },
+  {
+   "takeoff_kg": 10500,
+   "weights": "cautious",
+   "kit": "pushed",
+   "empty_kg": 6692,
+   "empty_share": 0.637,
+   "span_m": 27.6,
+   "engine_kw": 782,
+   "drag_m2": 2.59,
+   "one_engine_kt": 127,
+   "guayaquil_589_nm": {
+    "load_kg": 1471,
+    "cruise_kt": 135,
+    "fuel_kg": 2337
+   },
+   "strict": {
+    "load_kg": 991,
+    "cruise_kt": 135,
+    "fuel_kg": 2817
+   },
+   "sensible": {
+    "load_kg": 1275,
+    "cruise_kt": 135,
+    "fuel_kg": 2533
+   },
+   "easy": {
+    "load_kg": 1510,
+    "cruise_kt": 130,
+    "fuel_kg": 2298
+   }
+  },
+  {
+   "takeoff_kg": 12000,
+   "weights": "cautious",
+   "kit": "pushed",
+   "empty_kg": 7310,
+   "empty_share": 0.609,
+   "span_m": 29.5,
+   "engine_kw": 894,
+   "drag_m2": 2.72,
+   "one_engine_kt": 131,
+   "guayaquil_589_nm": {
+    "load_kg": 2127,
+    "cruise_kt": 135,
+    "fuel_kg": 2563
+   },
+   "strict": {
+    "load_kg": 1605,
+    "cruise_kt": 140,
+    "fuel_kg": 3085
+   },
+   "sensible": {
+    "load_kg": 1913,
+    "cruise_kt": 135,
+    "fuel_kg": 2777
+   },
+   "easy": {
+    "load_kg": 2167,
+    "cruise_kt": 135,
+    "fuel_kg": 2522
+   }
+  },
+  {
+   "takeoff_kg": 13500,
+   "weights": "cautious",
+   "kit": "pushed",
+   "empty_kg": 7930,
+   "empty_share": 0.587,
+   "span_m": 31.3,
+   "engine_kw": 1006,
+   "drag_m2": 2.84,
+   "one_engine_kt": 135,
+   "guayaquil_589_nm": {
+    "load_kg": 2785,
+    "cruise_kt": 140,
+    "fuel_kg": 2785
+   },
+   "strict": {
+    "load_kg": 2224,
+    "cruise_kt": 140,
+    "fuel_kg": 3347
+   },
+   "sensible": {
+    "load_kg": 2554,
+    "cruise_kt": 140,
+    "fuel_kg": 3017
+   },
+   "easy": {
+    "load_kg": 2826,
+    "cruise_kt": 135,
+    "fuel_kg": 2744
+   }
+  },
+  {
+   "takeoff_kg": 15000,
+   "weights": "cautious",
+   "kit": "pushed",
+   "empty_kg": 8526,
+   "empty_share": 0.568,
+   "span_m": 33.0,
+   "engine_kw": 1118,
+   "drag_m2": 2.96,
+   "one_engine_kt": 138,
+   "guayaquil_589_nm": {
+    "load_kg": 3471,
+    "cruise_kt": 140,
+    "fuel_kg": 3003
+   },
+   "strict": {
+    "load_kg": 2867,
+    "cruise_kt": 140,
+    "fuel_kg": 3607
+   },
+   "sensible": {
+    "load_kg": 3222,
+    "cruise_kt": 140,
+    "fuel_kg": 3252
+   },
+   "easy": {
+    "load_kg": 3513,
+    "cruise_kt": 140,
+    "fuel_kg": 2962
+   }
+  },
+  {
+   "takeoff_kg": 17000,
+   "weights": "cautious",
+   "kit": "pushed",
+   "empty_kg": 9306,
+   "empty_share": 0.547,
+   "span_m": 35.1,
+   "engine_kw": 1267,
+   "drag_m2": 3.13,
+   "one_engine_kt": 142,
+   "guayaquil_589_nm": {
+    "load_kg": 4396,
+    "cruise_kt": 140,
+    "fuel_kg": 3298
+   },
+   "strict": {
+    "load_kg": 3739,
+    "cruise_kt": 145,
+    "fuel_kg": 3955
+   },
+   "sensible": {
+    "load_kg": 4123,
+    "cruise_kt": 140,
+    "fuel_kg": 3572
+   },
+   "easy": {
+    "load_kg": 4440,
+    "cruise_kt": 140,
+    "fuel_kg": 3255
+   }
+  },
+  {
+   "takeoff_kg": 10500,
+   "weights": "own",
+   "kit": "pushed",
+   "empty_kg": 6442,
+   "empty_share": 0.614,
+   "span_m": 27.6,
+   "engine_kw": 782,
+   "drag_m2": 2.59,
+   "one_engine_kt": 127,
+   "guayaquil_589_nm": {
+    "load_kg": 1739,
+    "cruise_kt": 135,
+    "fuel_kg": 2319
+   },
+   "strict": {
+    "load_kg": 1264,
+    "cruise_kt": 135,
+    "fuel_kg": 2794
+   },
+   "sensible": {
+    "load_kg": 1545,
+    "cruise_kt": 135,
+    "fuel_kg": 2513
+   },
+   "easy": {
+    "load_kg": 1778,
+    "cruise_kt": 130,
+    "fuel_kg": 2280
+   }
+  },
+  {
+   "takeoff_kg": 12000,
+   "weights": "own",
+   "kit": "pushed",
+   "empty_kg": 6863,
+   "empty_share": 0.572,
+   "span_m": 29.5,
+   "engine_kw": 894,
+   "drag_m2": 2.72,
+   "one_engine_kt": 131,
+   "guayaquil_589_nm": {
+    "load_kg": 2605,
+    "cruise_kt": 135,
+    "fuel_kg": 2531
+   },
+   "strict": {
+    "load_kg": 2088,
+    "cruise_kt": 135,
+    "fuel_kg": 3049
+   },
+   "sensible": {
+    "load_kg": 2394,
+    "cruise_kt": 135,
+    "fuel_kg": 2743
+   },
+   "easy": {
+    "load_kg": 2644,
+    "cruise_kt": 135,
+    "fuel_kg": 2493
+   }
+  },
+  {
+   "takeoff_kg": 13500,
+   "weights": "own",
+   "kit": "pushed",
+   "empty_kg": 7286,
+   "empty_share": 0.54,
+   "span_m": 31.3,
+   "engine_kw": 1006,
+   "drag_m2": 2.84,
+   "one_engine_kt": 135,
+   "guayaquil_589_nm": {
+    "load_kg": 3472,
+    "cruise_kt": 135,
+    "fuel_kg": 2742
+   },
+   "strict": {
+    "load_kg": 2916,
+    "cruise_kt": 140,
+    "fuel_kg": 3298
+   },
+   "sensible": {
+    "load_kg": 3243,
+    "cruise_kt": 135,
+    "fuel_kg": 2971
+   },
+   "easy": {
+    "load_kg": 3511,
+    "cruise_kt": 135,
+    "fuel_kg": 2703
+   }
+  },
+  {
+   "takeoff_kg": 15000,
+   "weights": "own",
+   "kit": "pushed",
+   "empty_kg": 7728,
+   "empty_share": 0.515,
+   "span_m": 33.0,
+   "engine_kw": 1118,
+   "drag_m2": 2.96,
+   "one_engine_kt": 138,
+   "guayaquil_589_nm": {
+    "load_kg": 4319,
+    "cruise_kt": 140,
+    "fuel_kg": 2954
+   },
+   "strict": {
+    "load_kg": 3723,
+    "cruise_kt": 140,
+    "fuel_kg": 3549
+   },
+   "sensible": {
+    "load_kg": 4073,
+    "cruise_kt": 140,
+    "fuel_kg": 3200
+   },
+   "easy": {
+    "load_kg": 4357,
+    "cruise_kt": 135,
+    "fuel_kg": 2915
+   }
+  },
+  {
+   "takeoff_kg": 17000,
+   "weights": "own",
+   "kit": "pushed",
+   "empty_kg": 8329,
+   "empty_share": 0.49,
+   "span_m": 35.1,
+   "engine_kw": 1267,
+   "drag_m2": 3.13,
+   "one_engine_kt": 142,
+   "guayaquil_589_nm": {
+    "load_kg": 5431,
+    "cruise_kt": 140,
+    "fuel_kg": 3240
+   },
+   "strict": {
+    "load_kg": 4781,
+    "cruise_kt": 145,
+    "fuel_kg": 3890
+   },
+   "sensible": {
+    "load_kg": 5162,
+    "cruise_kt": 140,
+    "fuel_kg": 3509
+   },
+   "easy": {
+    "load_kg": 5471,
+    "cruise_kt": 140,
+    "fuel_kg": 3200
+   }
+  }
+ ]
+}

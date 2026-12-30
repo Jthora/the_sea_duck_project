@@ -6,6 +6,7 @@ What has been settled, what is still open, and what earlier reports got wrong. N
 
 | Date | Decision |
 |---|---|
+| 2026-12-29 | **The benchmark trip:** carry cargo from an airport in mainland Ecuador to the Galápagos, about 1,200 km (650 nm), drop it off and fly back. Ideally the aircraft returns without refuelling. An aircraft that cannot make this trip does not meet the goal. [First check](../analysis/AP-016_galapagos-benchmark/README.md) |
 | 2026-12-29 | **Cargo comes first** for the first Sea Duck. Pilots check the waves before takeoff and wait for calm water, so the aircraft carries no extra equipment for rough water. It works in sheltered water, [not in open channels](../analysis/AP-014_cargo-first/README.md) |
 | 2026-12-29 | Whoever looks after an NVIDIA computer can now run and develop the simulation work from written instructions, the [handoff guide](https://github.com/Jthora/PhysForge/blob/main/docs/handoff.md). A processor result never counts as a graphics-card result, and first-session reports are private unless someone chooses to share them |
 | 2026-12-29 | When a technology has a big drawback, we ask whether the same feature helps somewhere else, then count both sides. First use: [hydrogen tanks as floats](../analysis/AP-012_hydrogen-flotation/README.md) |
@@ -23,16 +24,16 @@ What has been settled, what is still open, and what earlier reports got wrong. N
 | 2026-12-29 | Newcomers get a small, easy start. The README is visual and fun, and documents follow the project's writing guide |
 | 2026-12-29 | Every research effort is documented, with timestamps |
 | 2026-12-29 | Install the first batch of engineering tools and set up this workspace |
-| 2026-12-29 | The first Sea Duck broadly matches the show and works practically. It does not need to fly the longest missions |
+| 2026-12-29 | The first Sea Duck broadly matches the show and works practically. It does not need to fly the longest missions, but it must make the benchmark trip above |
 | 2026-12-29 | Designs are digitized, resized and refitted into one new aircraft. Parts of real aircraft are not joined together |
 | 2026-12-29 | Sections are made by many smaller printers and then assembled |
-| 2026-12-29 | Purpose: a real, certifiable Sea Duck, then a family of aircraft. The Galapagos route is an example mission |
+| 2026-12-29 | Purpose: a real, certifiable Sea Duck, then a family of aircraft. The Galapagos route was first an example mission and is now the benchmark (above) |
 
 ## Open: needs the project owner
 
 | Question | Suggested answer | Why it matters |
 |---|---|---|
-| Cargo comes first, but how much and how far? | Promise 500 kg over 200 nm, aim for 1,000 kg over 300 nm, and leave 600 nm for a later aircraft | The next redesign needs a fixed target. See the [airframe summary](research/airframe-think-tank/README.md) |
+| May the Sea Duck go above 19,000 lb (8,618 kg), to about 15 tonnes? | Yes. Aim for the benchmark trip without refuelling, with at least 2,200 kg of cargo and people. Keep the two booms, the rear door and the wheels | It is [the limit that costs us the most](../analysis/AP-017_what-limits-us/README.md). Above it, stricter and costlier rules apply. The fallback is a small aircraft that refuels on the islands, where [fuel is uncertain](../analysis/AP-016_galapagos-benchmark/README.md) |
 | Do we give up the wide military pallet, the heated hold and flight in ice? | Yes, for the first aircraft | The pallet alone costs about 370 kg of cargo over 200 nm |
 | Do we also draw a rival with one body and a side door? | Yes, as a fair comparison | It might carry 450 kg more, but looks less like the Sea Duck |
 | Do we adopt three products: the aircraft, the engineering tools, and the workshop and laboratory? | Yes, with the aircraft leading | It changes what we build first. See the [engineering capability plan](research/engineering-capability-plan.md) |
@@ -47,7 +48,7 @@ What has been settled, what is still open, and what earlier reports got wrong. N
 | Topic | Value | Source |
 |---|---|---|
 | Size | Span 22.9 m (75 ft), length 19.9 m (65 ft), wing area 61 m² | [Dimensions](research/sea-duck-dimensions.md) |
-| Weight | 8,618 kg (19,000 lb) limit; 7,938 kg (17,500 lb) target | [Certification](research/certification-path.md) |
+| Weight | 8,618 kg (19,000 lb) limit; 7,938 kg (17,500 lb) target. **Under review:** this limit is our choice, and about 15 tonnes is proposed | [Certification](research/certification-path.md), [AP-017](../analysis/AP-017_what-limits-us/README.md) |
 | Cargo | Goal of 1,000 kg over about 600 nm. **No design meets it yet;** the best trial carries about 500 kg over 200 nm | [Closure check](../analysis/AP-005_closure/README.md) |
 | Empty weight | 7,220 kg for the concept. A slimmer redesign might reach 6,200 kg (5,550 to 6,850), not yet drawn | [Airframe summary](research/airframe-think-tank/README.md) |
 | Drag area | 3.2 m² for the concept and 2.6 m² for the slimmer redesign. Calculated, not measured | [Drag report](research/airframe-think-tank/2-drag.md) |
