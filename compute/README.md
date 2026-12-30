@@ -7,7 +7,7 @@ This folder takes a copy of the project to a Linux computer, sets up free softwa
 
 | File | What it does |
 |---|---|
-| `first_run.py` | Tests everything that is installed, in one go, and saves a result to share |
+| `first_run.py` | Tests everything that is installed, in one go, and saves a private result |
 | `check_computer.py` | Shows what your computer can run. Changes nothing |
 | `install_linux.sh` | Installs OpenFOAM or the graphics test, and asks before using administrator rights |
 | `flow.py` | Builds, times, runs, pauses and reports a simulation |
@@ -25,13 +25,15 @@ Do this once by hand, because the second line asks before it uses administrator 
 ```bash
 git clone --recurse-submodules https://github.com/Jthora/the_sea_duck_project.git && cd the_sea_duck_project
 bash compute/install_linux.sh openfoam
-bash compute/install_linux.sh gpu          # only with an NVIDIA card and Ubuntu 22.04 or newer
+bash compute/install_linux.sh gpu          # only with an NVIDIA card. Meant for JetPack 5 and 6, not tried there yet
 python3 compute/first_run.py
 ```
 
-The last line takes about five minutes. It tests the memory, the graphics card and OpenFOAM, skips whatever is missing, and saves one small file in `compute/results/` to share. It uses a quarter of the cores. After that, [a scheduler can carry on by itself](#let-the-computer-choose-its-own-moments).
+The last line takes about ten minutes. It tests the memory, the graphics card and OpenFOAM, and lists whatever it had to skip. It uses a quarter of the cores. The result stays private in `output/compute/`. Add `--share` to put a copy without private details in `compute/results/`. After that, [a scheduler can carry on by itself](#let-the-computer-choose-its-own-moments).
 
-**Which part uses the graphics card?** Only the memory test and the graphics flow test. The OpenFOAM hull runs use the ordinary processor cores.
+**Handing the work to someone else, or to an AI agent that looks after the computer?** Give them [the handoff guide](https://github.com/Jthora/PhysForge/blob/main/docs/handoff.md). It covers the first session, daily running, limits, and the next development tasks.
+
+**Which part uses the graphics card?** The memory test, the CUDA loops, the water solver and the graphics flow test. The OpenFOAM hull runs use the ordinary processor cores.
 
 The steps below explain each part.
 
@@ -112,16 +114,16 @@ python3 compute/flow.py trial dtc-coarse --cores 2 --gentle
 A scheduler, or an AI agent that looks after the computer, can call this as often as it likes:
 
 ```bash
-python3 compute/flow.py next --minutes 30 --keep-free 4 --max-load 0.7 --max-hours 12
+python3 compute/flow.py next --minutes 30 --keep-free 4 --max-load 0.7 --max-hours 12 --max-temp 85
 ```
 
-Each call does one polite session on the next unfinished job, saves and exits. It uses a quarter of the cores unless you set `--cores`. It refuses to start if less than 4 GB of memory would be left for other programs, or if more than 70% of the processor is in use. It skips any job that needs more than 12 hours in total at the measured speed. When a job finishes, its result is copied to `compute/results/`.
+Each call does one polite session on the next unfinished job, saves and exits. It uses a quarter of the cores unless you set `--cores`. It refuses to start if less than 4 GB of memory would be left for other programs, or if more than 70% of the processor is in use. It skips any job with more than 12 hours left at the measured speed. `--max-temp 85` saves and stops at 85 °C, on Linux only. When a job finishes, its result is copied to `compute/results/`.
 
 | Exit code | Meaning | What the scheduler should do |
 |---|---|---|
 | 0 | One session finished | Call again when convenient |
 | 3 | Nothing left to do | Stop calling |
-| 75 | The computer is busy | Try again later |
+| 75 | The computer is busy, or under 5 GB of disk is free | Try again later |
 | Anything else | A fault, which marks that job as failed | Read the message. Later calls move on to the next job |
 
 To make it give way at once, send the process a normal stop signal (`kill`, not `kill -9`). It saves within a step or two. Do steps 2 to 4 by hand first, because installing needs a person to agree.
@@ -148,17 +150,19 @@ bash compute/install_linux.sh gpu
 output/compute/gpu-env/bin/python compute/gpu_speed.py
 ```
 
-This needs [uv](https://docs.astral.sh/uv/getting-started/installation/), Ubuntu 22.04 or newer, and CUDA 12 or 13. NVIDIA lists its small ARM computers as supported by Warp, the library we use. Nine sizes run in turn, from 33,000 to 20 million cells, for about 3 seconds each, and the script stops before memory gets short.
+This needs [uv](https://docs.astral.sh/uv/getting-started/installation/) and an NVIDIA driver with CUDA 11 or newer. The installer picks a version of Warp, the library we use, that fits your system. For JetPack 5 that is Warp 1.8.1. Add `--require-cuda` to the second line to stop with an error if no card is used. NVIDIA lists its small ARM computers as supported by Warp. Nine sizes run in turn, from 33,000 to 20 million cells, for about 3 seconds each, and the script stops before memory gets short.
 
 **It does not speed up the hull runs.** The installed OpenFOAM uses the processor only. OpenFOAM v2612, released in December 2026, can move some work to a graphics card. Its release notes do not mention the water-surface solver we use or small ARM computers, so we treat that as unproven. The test tells us whether writing or adopting a graphics-card solver would be worth the effort.
 
 ### Making the hull runs faster
 
-That work has its own repository, [PhysForge](https://github.com/Jthora/PhysForge). It holds a profile of where the time goes, a comparison of graphics-card software, and a tool that tests one changed setting. Nothing in this guide needs it. To fetch it into the `physforge/` folder:
+That work has its own repository, [PhysForge](https://github.com/Jthora/PhysForge). It holds a profile of where the time goes, a comparison of graphics-card software, and a tool that tests one changed setting. Most of this guide works without it. The memory test, the CUDA loops and the water solver need it. To fetch it into the `physforge/` folder:
 
 ```bash
 git submodule update --init
 ```
+
+Its changed solver runs with `--backend fast`, in a folder of its own. `python3 compute/flow.py compare dtc-coarse` then puts both results side by side, and fails if the drag differs by more than 1%.
 
 ## 7. Read the result
 
@@ -209,7 +213,7 @@ The rule for small aircraft, [14 CFR 23.2010](https://www.ecfr.gov/current/title
 | "OpenFOAM was not found" | Open a new terminal, or go back to step 3 |
 | "The installed tutorial is different" | You have an untested OpenFOAM version. Use 2606, 2512 or 2206 |
 | "An earlier build did not finish" | Repeat the command with `--fresh`, which deletes that case and starts again |
-| "Is already running" after a power cut | Delete the `RUNNING` file named in the message. At most 100 steps are lost |
+| "Another simulation is running" | Only one runs at a time. If you see none, look for `interFoam` in the process list. After a power cut the lock is gone, and the run continues from its last save |
 | The solver stops with a floating-point fault | Keep `log.solver.*` and `log.checkMesh`, and report it. Do not change settings until it passes |
 | It is much slower than the trial said | Other work has started, or the computer is hot. Use fewer cores |
 | "There are not enough slots" | You asked for more cores than exist. Use `--fresh --cores` with a smaller number |

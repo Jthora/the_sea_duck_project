@@ -1,14 +1,17 @@
 #!/usr/bin/env python3
 """Measures how fast a graphics card moves fluid, and checks that the answer is right.
 
-    python compute/gpu_speed.py              # graphics card if there is one, otherwise the processor
-    python compute/gpu_speed.py --largest 64 # stop at 64 x 64 x 64 cells
+    python compute/gpu_speed.py                  # graphics card if there is one, otherwise the processor
+    python compute/gpu_speed.py --require-cuda   # stops with exit code 4 if there is no card, instead of using the processor
+    python compute/gpu_speed.py --largest 64     # stop at 64 x 64 x 64 cells
+
+Exit codes: 0 every answer was right, 2 an answer was wrong, 4 no card although one was required, 6 not enough memory.
 
 Each test solves a decaying swirl with a known exact answer (Taylor-Green), using the lattice Boltzmann method in
 NVIDIA Warp. It shows speed and memory only for this kind of solver: air or water filling the whole space, with no
 hull and no water surface. It says nothing about OpenFOAM's speed.
 """
-import argparse, json, math, pathlib, platform, time
+import argparse, json, math, pathlib, platform, sys, time
 import numpy as np
 import warp as wp
 
@@ -76,8 +79,9 @@ def test(n, device, seconds):
 
 def main():
     a = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    a.add_argument("--largest", type=int, default=0); a.add_argument("--seconds", type=float, default=3); a.add_argument("--processor", action="store_true"); a = a.parse_args()
-    wp.init(); card = wp.is_cuda_available() and not a.processor; device = "cuda:0" if card else "cpu"
+    a.add_argument("--largest", type=int, default=0); a.add_argument("--seconds", type=float, default=3); a.add_argument("--device", choices=["auto", "cuda", "cpu"], default="auto"); a.add_argument("--require-cuda", action="store_true"); a = a.parse_args()
+    wp.init(); card = wp.is_cuda_available() and a.device != "cpu"; device = "cuda:0" if card else "cpu"
+    if not card and (a.require_cuda or a.device == "cuda"): print("No CUDA card was used, and this run requires one"); sys.exit(4)
     limit = a.largest or (272 if card else 64); rows = []
     print("Warp %s on %s" % (wp.config.version, "the graphics card" if card else "the processor (no graphics card used)"))
     for n in (32, 48, 64, 96, 128, 160, 192, 256, 272):
@@ -90,7 +94,8 @@ def main():
     OUT.mkdir(parents=True, exist_ok=True)
     (OUT / "gpu_speed.json").write_text(json.dumps(dict(warp=wp.config.version, device="graphics card" if card else "processor", architecture=platform.machine(),
         date=time.strftime("%Y-%m-%d %H:%M %Z"), passed=good, tests=rows), indent=1) + "\n")
-    print("PASS: every answer is within 2% of the exact one" if good else "FAIL: do not trust this set-up")
+    print("PASS: every answer is within 2% of the exact one" if good else "FAIL: do not trust this set-up" if rows else "No test ran: not enough free memory")
+    sys.exit(0 if good else 2 if rows else 6)
 
 
 if __name__ == "__main__": main()

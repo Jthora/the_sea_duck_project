@@ -6,6 +6,7 @@ What has been settled, what is still open, and what earlier reports got wrong. N
 
 | Date | Decision |
 |---|---|
+| 2026-12-29 | Whoever looks after an NVIDIA computer can now run and develop the simulation work from written instructions, the [handoff guide](https://github.com/Jthora/PhysForge/blob/main/docs/handoff.md). A processor result never counts as a graphics-card result, and first-session reports are private unless someone chooses to share them |
 | 2026-12-29 | PhysForge may change simulation software, including OpenFOAM itself, not only use it. It runs three programs side by side: faster OpenFOAM on any computer, OpenFOAM on graphics cards, and our own solver. A failed attempt leads to a review of what is missing. [Roadmap](https://github.com/Jthora/PhysForge/blob/main/docs/roadmap.md) |
 | 2026-12-29 | General work on faster simulation lives in its own repository, [PhysForge](https://github.com/Jthora/PhysForge), linked here as a submodule. The hull runs keep working without it, on the processor |
 | 2026-12-29 | All files stay in plain Git, not Git LFS, because LFS has a storage budget that can block a push. Files over 5 MB are rebuilt from scripts instead |
