@@ -1,0 +1,122 @@
+{
+ "status": "estimate, not approved for any use",
+ "wing": {
+  "pull_up_g": 2.61,
+  "gust_g": 2.54,
+  "F2_nacelle_heavier_each_kg": 120,
+  "metal": {
+   "kerosene_only_kg": 2414,
+   "both_kg": 2466,
+   "extra_kg": 52,
+   "both_with_F2_nacelle_weight_kg": 2465,
+   "bending_at_strut_kNm": [
+    475,
+    475
+   ],
+   "pull_in_strut_kN": [
+    600,
+    683
+   ]
+  },
+  "carbon 2026": {
+   "kerosene_only_kg": 1629,
+   "both_kg": 1661,
+   "extra_kg": 32,
+   "both_with_F2_nacelle_weight_kg": 1660,
+   "bending_at_strut_kNm": [
+    500,
+    500
+   ],
+   "pull_in_strut_kN": [
+    638,
+    721
+   ]
+  }
+ },
+ "mounts": {
+  "F2": {
+   "mass_kg": 1458,
+   "forward_kN": 129,
+   "up_and_down_pair_from_forward_kN": 64,
+   "down_on_front_and_rear_kN": [
+    37,
+    49
+   ],
+   "share_on_rear_mount": 0.57
+  },
+  "H1": {
+   "mass_kg": 2542,
+   "forward_kN": 224,
+   "up_and_down_pair_from_forward_kN": 145,
+   "down_on_front_and_rear_kN": [
+    -5,
+    155
+   ],
+   "share_on_rear_mount": 1.03
+  }
+ },
+ "carry_from_the_start": {
+  "Wing strong enough with nothing inside it": {
+   "kg": 32,
+   "low": 0,
+   "high": 100,
+   "basis": "our load sum, 2026 carbon. High: AP-025's 100 kg, or the same sum in metal",
+   "already_counted_in_AP026_hydrogen": true
+  },
+  "Four mounts and local strengthening of two hull frames and the front wing beam": {
+   "kg": 36,
+   "low": 20,
+   "high": 60,
+   "basis": "est, for the mount forces below",
+   "already_counted_in_AP026_hydrogen": false
+  },
+  "Wheels 0.10 m further apart and 0.29 m further back": {
+   "kg": 5,
+   "low": 0,
+   "high": 15,
+   "basis": "est, longer swing arms",
+   "already_counted_in_AP026_hydrogen": false
+  },
+  "Nacelle front that takes either an engine or a motor, with a closed opening for the radiator duct": {
+   "kg": 10,
+   "low": 5,
+   "high": 20,
+   "basis": "est",
+   "already_counted_in_AP026_hydrogen": false
+  },
+  "Sleeves for pipes, cables and a vent, and a gas-tight roof over the hold": {
+   "kg": 10,
+   "low": 5,
+   "high": 20,
+   "basis": "est",
+   "already_counted_in_AP026_hydrogen": false
+  }
+ },
+ "total_kg": [
+  93,
+  30,
+  215
+ ],
+ "total_new_for_hydrogen_kg": [
+  61,
+  30,
+  115
+ ],
+ "cargo_kg": {
+  "K1 likely": 2210,
+  "K1 likely + mid": 2113,
+  "K1 likely + high": 1984,
+  "F2 likely": 3886,
+  "F2 likely + mid": 3823,
+  "F2 likely + high": 3767,
+  "K1 planning": 1075,
+  "K1 planning + mid": 977,
+  "K1 planning + high": 848,
+  "F2 planning": 2770,
+  "F2 planning + mid": 2707,
+  "F2 planning + high": 2651,
+  "H1 likely": 3028,
+  "H1 likely, fat tank and new parts": 2806
+ },
+ "seconds": 8
+}

@@ -17,6 +17,22 @@ python models/large/large.py --checks-only    # numbers only, 4 s
 python models/large/pictures.py               # both pictures, about 12 s, no Blender needed
 ```
 
+## Kerosene and hydrogen versions
+
+![Side and front views of three aircraft with the same hull and wing. The first has no pod, the second a slim pale blue pod above the wing, and the third a much fatter and longer one.](../../analysis/AP-030_two-versions-one-airframe/results/versions.png)
+
+```bash
+python models/large/large.py --version fuel_cell          # F2: 821 kg of hydrogen, fuel cells and motors, 25 s
+python models/large/large.py --version hydrogen_turbine   # H1: 1,431 kg of hydrogen burned in turboprops, 25 s
+python models/large/large.py --shared                     # kerosene, with the wing and wheels where F2 also balances
+```
+
+Kerosene is the default, and it gives exactly the same numbers and solids as before the hydrogen versions were added. [AP-030](../../analysis/AP-030_two-versions-one-airframe/README.md) checks this and explains what fits. The hydrogen parts are in [versions.py](versions.py). H1 is drawn to show its problem: it does not balance with its engines in this place.
+
+The wing in the hydrogen and `--shared` drawings sits 0.20 m further back than in the standard one, and the wheels 0.29 m further back.
+
+## Other settings
+
 Sizes other than 17 tonnes still come from the [first generator](../../analysis/AP-018_aircraft-generator/README.md). They have older engine figures and weights.
 
 Two more settings are for scripts: `engine_up` raises the engines above the booms, and `strip` sets the depth of the spray strips under the front of the hull. For example, `large.current("long", engine_up=0.3, strip=0)`.

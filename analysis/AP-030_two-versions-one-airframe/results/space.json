@@ -1,0 +1,440 @@
+{
+ "status": "estimate, not approved for any use",
+ "lifting_cover": {
+  "opening_for_a_1_65_m_load_deg": 23,
+  "clear_height_at_55_deg_m": 2.05
+ },
+ "F2": {
+  "parts": 90,
+  "invalid": [],
+  "pod": {
+   "tank_x": [
+    7.42,
+    13.34
+   ],
+   "pod_x": [
+    6.54,
+    14.78
+   ],
+   "tank_diameter_m": 1.96,
+   "pod_diameter_m": 2.06,
+   "middle_z": 5.5,
+   "tank_solid_m3": 15.89,
+   "pod_solid_m3": 21.94,
+   "mounts_x": [
+    8.86,
+    11.54
+   ],
+   "tank_inside_pod": 1.0
+  },
+  "todays_cover_opens_only_deg": 47.3,
+  "clear_height_then_m": 2.04,
+  "cover_at_its_stop": {
+   "deg": 45.0,
+   "clear_height_m": 2.04,
+   "gap_to_pod_m": 0.19,
+   "gap_to_tailplane_m": 4.01,
+   "gap_to_booms_m": 2.56,
+   "gap_to_wing_m": 0.22,
+   "gap_to_rear_mount_m": 0.18
+  },
+  "gaps_m": {
+   "pod_to_wing": 0.27,
+   "pod_to_blades": 2.168,
+   "pod_to_tailplane": 5.258,
+   "pod_to_fins": 6.379,
+   "pod_to_booms": 2.83,
+   "pod_to_nacelles": 2.806,
+   "pod_to_pilots": 4.72,
+   "radiator_to_blades": 0.448,
+   "radiator_to_hull": 2.391,
+   "radiator_to_strut": 0.851,
+   "radiator_above_ground": 3.03
+  },
+  "zones": {
+   "propeller_right 5 deg": {
+    "share_inside": {
+     "load_motor_right": 0.038,
+     "load_motor_left": 0.839
+    },
+    "tank_gap_m": 0.82,
+    "pilots_gap_m": 2.88
+   },
+   "propeller_right 15 deg": {
+    "share_inside": {
+     "pod": 0.049,
+     "load_motor_right": 0.072,
+     "load_cells_left": 0.822,
+     "load_motor_left": 1.0
+    },
+    "tank_gap_m": 0.0,
+    "pilots_gap_m": 1.87
+   },
+   "propeller_left 5 deg": {
+    "share_inside": {
+     "load_motor_right": 0.839,
+     "load_motor_left": 0.038
+    },
+    "tank_gap_m": 0.82,
+    "pilots_gap_m": 2.88
+   },
+   "propeller_left 15 deg": {
+    "share_inside": {
+     "pod": 0.049,
+     "load_cells_right": 0.822,
+     "load_motor_right": 1.0,
+     "load_motor_left": 0.072
+    },
+    "tank_gap_m": 0.0,
+    "pilots_gap_m": 1.87
+   }
+  },
+  "zones_by_points": {
+   "propeller_right 5 deg": 0.83,
+   "propeller_right 15 deg": 0.0,
+   "propeller_left 5 deg": 0.83,
+   "propeller_left 15 deg": 0.0
+  },
+  "exits": {
+   "roof_hatch_x": [
+    2.91,
+    3.82
+   ],
+   "pod_nose_behind_hatch_m": 2.71,
+   "tank_behind_hatch_m": 3.6,
+   "side_door_x": [
+    6.18,
+    7.45
+   ],
+   "side_door_to_pod_m": 1.46,
+   "rear_deck_under_pod_m": 3.94
+  },
+  "lifting_the_tank_out": {
+   "pod_top_above_ground_m": 6.78,
+   "hook_needed_m": 9.1,
+   "gap_to_each_propeller_circle_m": 1.38,
+   "note": "0.3 m of lift and 2.0 m of slings, est"
+  },
+  "wake": {
+   "pod_tail_to_tailplane_m": 5.14,
+   "pod_middle_above_tailplane_m": 1.08,
+   "flow_angle_down_that_puts_its_middle_on_the_tailplane_deg": 11.8,
+   "the_same_for_a_wake_as_wide_as_the_pod_deg": -0.6,
+   "sideslip_that_puts_that_wake_on_a_fin_deg": 33.1
+  },
+  "vent": {
+   "outlet": [
+    13.98,
+    0.0,
+    6.46
+   ],
+   "fin_tips_above_outlet_m": 1.08,
+   "to_propeller_circle_m": 7.5,
+   "to_engine_or_radiator_outlet_m": 7.6,
+   "to_pilots_m": 12.2,
+   "ball_positions_that_reach_it": 0,
+   "ball_positions_tried": 660
+  },
+  "nacelle": {
+   "room_for_cells_m3_each": 1.11,
+   "power_kw_each": 1154,
+   "power_per_litre_needed_kw": 1.04,
+   "toyota_module_kw_per_litre": [
+    0.21,
+    0.24
+   ],
+   "cells_kg_each": 384,
+   "density_if_it_fills_the_room_kg_m3": 346,
+   "toyota_module_density_kg_m3": [
+    646,
+    732
+   ],
+   "room_with_a_0_75_m_nacelle_m3": 1.93,
+   "radiator_face_m2_each": {
+    "160 C coolant": [
+     0.56,
+     0.87,
+     1.57
+    ],
+    "90 C coolant": [
+     1.22,
+     1.89,
+     3.41
+    ]
+   },
+   "drawn_core_m": [
+    1.16,
+    0.76
+   ],
+   "nacelle_front_m2": 1.09,
+   "heat_kw_each": 958
+  }
+ },
+ "H1": {
+  "parts": 84,
+  "invalid": [],
+  "pod": {
+   "tank_x": [
+    8.96,
+    14.3
+   ],
+   "pod_x": [
+    6.65,
+    18.09
+   ],
+   "tank_diameter_m": 2.76,
+   "pod_diameter_m": 2.86,
+   "middle_z": 5.9,
+   "tank_solid_m3": 26.44,
+   "pod_solid_m3": 51.65,
+   "mounts_x": [
+    8.86,
+    11.54
+   ],
+   "tank_inside_pod": 1.0
+  },
+  "todays_cover_opens_only_deg": 37.4,
+  "clear_height_then_m": 2.03,
+  "cover_at_its_stop": {
+   "deg": 35.0,
+   "clear_height_m": 2.03,
+   "gap_to_pod_m": 0.26,
+   "gap_to_tailplane_m": 3.75,
+   "gap_to_booms_m": 2.58,
+   "gap_to_wing_m": 0.22,
+   "gap_to_rear_mount_m": 0.17
+  },
+  "gaps_m": {
+   "pod_to_wing": 0.305,
+   "pod_to_blades": 2.329,
+   "pod_to_tailplane": 2.337,
+   "pod_to_fins": 4.396,
+   "pod_to_booms": 2.572,
+   "pod_to_nacelles": 2.548,
+   "pod_to_pilots": 5.029
+  },
+  "zones": {
+   "propeller_right 5 deg": {
+    "share_inside": {},
+    "tank_gap_m": 2.35,
+    "pilots_gap_m": 2.88
+   },
+   "propeller_right 15 deg": {
+    "share_inside": {
+     "pod": 0.018
+    },
+    "tank_gap_m": 1.44,
+    "pilots_gap_m": 1.87
+   },
+   "compressor_right 3 deg": {
+    "share_inside": {
+     "pod": 0.059
+    },
+    "tank_gap_m": 0.6,
+    "pilots_gap_m": 4.98
+   },
+   "compressor_right 5 deg": {
+    "share_inside": {
+     "pod": 0.081
+    },
+    "tank_gap_m": 0.43,
+    "pilots_gap_m": 4.78
+   },
+   "compressor_right 15 deg": {
+    "share_inside": {
+     "pod": 0.184,
+     "load_tank": 0.026
+    },
+    "tank_gap_m": 0.0,
+    "pilots_gap_m": 3.72
+   },
+   "gas_generator_turbine_right 3 deg": {
+    "share_inside": {
+     "pod": 0.057
+    },
+    "tank_gap_m": 0.33,
+    "pilots_gap_m": 5.42
+   },
+   "gas_generator_turbine_right 5 deg": {
+    "share_inside": {
+     "pod": 0.085
+    },
+    "tank_gap_m": 0.16,
+    "pilots_gap_m": 5.22
+   },
+   "gas_generator_turbine_right 15 deg": {
+    "share_inside": {
+     "pod": 0.214,
+     "load_tank": 0.065
+    },
+    "tank_gap_m": 0.0,
+    "pilots_gap_m": 4.14
+   },
+   "power_turbine_right 3 deg": {
+    "share_inside": {
+     "pod": 0.062
+    },
+    "tank_gap_m": 0.16,
+    "pilots_gap_m": 5.57
+   },
+   "power_turbine_right 5 deg": {
+    "share_inside": {
+     "pod": 0.092
+    },
+    "tank_gap_m": 0.0,
+    "pilots_gap_m": 5.38
+   },
+   "power_turbine_right 15 deg": {
+    "share_inside": {
+     "pod": 0.23,
+     "load_tank": 0.095
+    },
+    "tank_gap_m": 0.0,
+    "pilots_gap_m": 4.29
+   },
+   "propeller_left 5 deg": {
+    "share_inside": {},
+    "tank_gap_m": 2.35,
+    "pilots_gap_m": 2.88
+   },
+   "propeller_left 15 deg": {
+    "share_inside": {
+     "pod": 0.018
+    },
+    "tank_gap_m": 1.44,
+    "pilots_gap_m": 1.87
+   },
+   "compressor_left 3 deg": {
+    "share_inside": {
+     "pod": 0.059
+    },
+    "tank_gap_m": 0.6,
+    "pilots_gap_m": 4.98
+   },
+   "compressor_left 5 deg": {
+    "share_inside": {
+     "pod": 0.081
+    },
+    "tank_gap_m": 0.43,
+    "pilots_gap_m": 4.78
+   },
+   "compressor_left 15 deg": {
+    "share_inside": {
+     "pod": 0.184,
+     "load_tank": 0.026
+    },
+    "tank_gap_m": 0.0,
+    "pilots_gap_m": 3.72
+   },
+   "gas_generator_turbine_left 3 deg": {
+    "share_inside": {
+     "pod": 0.057
+    },
+    "tank_gap_m": 0.33,
+    "pilots_gap_m": 5.42
+   },
+   "gas_generator_turbine_left 5 deg": {
+    "share_inside": {
+     "pod": 0.085
+    },
+    "tank_gap_m": 0.16,
+    "pilots_gap_m": 5.22
+   },
+   "gas_generator_turbine_left 15 deg": {
+    "share_inside": {
+     "pod": 0.214,
+     "load_tank": 0.065
+    },
+    "tank_gap_m": 0.0,
+    "pilots_gap_m": 4.14
+   },
+   "power_turbine_left 3 deg": {
+    "share_inside": {
+     "pod": 0.062
+    },
+    "tank_gap_m": 0.16,
+    "pilots_gap_m": 5.57
+   },
+   "power_turbine_left 5 deg": {
+    "share_inside": {
+     "pod": 0.092
+    },
+    "tank_gap_m": 0.0,
+    "pilots_gap_m": 5.38
+   },
+   "power_turbine_left 15 deg": {
+    "share_inside": {
+     "pod": 0.23,
+     "load_tank": 0.095
+    },
+    "tank_gap_m": 0.0,
+    "pilots_gap_m": 4.29
+   }
+  },
+  "zones_by_points": {
+   "propeller_right 5 deg": 2.36,
+   "propeller_right 15 deg": 1.49,
+   "compressor_right 3 deg": 0.6,
+   "compressor_right 5 deg": 0.44,
+   "compressor_right 15 deg": -0.43,
+   "gas_generator_turbine_right 3 deg": 0.33,
+   "gas_generator_turbine_right 5 deg": 0.17,
+   "gas_generator_turbine_right 15 deg": -0.71,
+   "power_turbine_right 3 deg": 0.16,
+   "power_turbine_right 5 deg": -0.0,
+   "power_turbine_right 15 deg": -0.87,
+   "propeller_left 5 deg": 2.36,
+   "propeller_left 15 deg": 1.49,
+   "compressor_left 3 deg": 0.6,
+   "compressor_left 5 deg": 0.44,
+   "compressor_left 15 deg": -0.43,
+   "gas_generator_turbine_left 3 deg": 0.33,
+   "gas_generator_turbine_left 5 deg": 0.17,
+   "gas_generator_turbine_left 15 deg": -0.71,
+   "power_turbine_left 3 deg": 0.16,
+   "power_turbine_left 5 deg": -0.0,
+   "power_turbine_left 15 deg": -0.87
+  },
+  "exits": {
+   "roof_hatch_x": [
+    2.91,
+    3.82
+   ],
+   "pod_nose_behind_hatch_m": 2.82,
+   "tank_behind_hatch_m": 5.14,
+   "side_door_x": [
+    6.18,
+    7.45
+   ],
+   "side_door_to_pod_m": 1.46,
+   "rear_deck_under_pod_m": 7.25
+  },
+  "lifting_the_tank_out": {
+   "pod_top_above_ground_m": 7.58,
+   "hook_needed_m": 9.9,
+   "gap_to_each_propeller_circle_m": 0.98,
+   "note": "0.3 m of lift and 2.0 m of slings, est"
+  },
+  "wake": {
+   "pod_tail_to_tailplane_m": 1.83,
+   "pod_middle_above_tailplane_m": 1.48,
+   "flow_angle_down_that_puts_its_middle_on_the_tailplane_deg": 39.0,
+   "the_same_for_a_wake_as_wide_as_the_pod_deg": -1.6,
+   "sideslip_that_puts_that_wake_on_a_fin_deg": 63.2
+  },
+  "vent": {
+   "outlet": [
+    17.29,
+    0.0,
+    6.76
+   ],
+   "fin_tips_above_outlet_m": 0.78,
+   "to_propeller_circle_m": 10.5,
+   "to_engine_or_radiator_outlet_m": 7.9,
+   "to_pilots_m": 15.4,
+   "ball_positions_that_reach_it": 0,
+   "ball_positions_tried": 660
+  }
+ },
+ "seconds": 48
+}

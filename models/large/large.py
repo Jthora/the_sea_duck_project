@@ -6,6 +6,7 @@
     python models/large/large.py --tonnes 14          another size, from the first generator
     python models/large/large.py --checks-only        numbers only, no 3D
     python models/large/large.py --open 55            rear cover raised
+    python models/large/large.py --version fuel_cell  hydrogen version F2 of AP-026, or hydrogen_turbine for H1 (versions.py)
 
 The 17-tonne sizes, engine and propeller come from the second generator (analysis/AP-022), frozen in analysis/AP-024_long-wing/inputs/generator2.json.
 Other sizes, and the 17-tonne aircraft exactly as AP-019 checked it (--wing ap019), come from the first one: analysis/AP-019_large-aircraft/inputs/generator.json.
@@ -61,6 +62,7 @@ class Large:
     """One aircraft. wing_forward and wheel_pct move the wing and the main wheels; hull_width overrides the generator.
 
     engine_up raises the engines and propellers above the booms, engine_forward moves them ahead, strip is the depth of the spray strips. All in metres."""
+    version = "kerosene"                                             # hydrogen versions are added afterwards by versions.py
     def __init__(s, kg=17000, wing_forward=0., wheel_pct=36., track=4.1, hull_width=None, step_back=0., roof_back=False, lip=.20, wing=None, engine_up=0., engine_forward=0., strip=0.):
         q = s.q = inputs(kg, wing); s.kg = kg; L = s.L = q["length_scale"]; s.width = hull_width or q["hull_width_m"]; wide = s.width / SLIM_W
         s.st = SLIM * np.array([L, L, wide, L, wide, L, L]); s.step, s.door, s.tail = SLIM_STEP * L, SLIM_DOOR * L, SLIM_TAIL * L; s.top = float(s.st[:, 6].max()); s.ground = -.25
@@ -252,6 +254,10 @@ def build(s, open_deg=0., wheels="down", inside=True):
         for i, y in enumerate((-.16, .16)): P[f"leg_nosefork{i}"] = rod((N["x"], y, .44), (N["x"], y, s.axle), .05)
         P["leg_nosetop"] = rod((N["x"], -.16, .44), (N["x"], .16, .44), .07)
     t = lambda y, c: foil(s.tx - .25 * c, y, s.tz, c, .11); P["tailplane"] = loft([t(-s.th, s.tc * .8), t(-s.by, s.tc * 1.05), t(s.by, s.tc * 1.05), t(s.th, s.tc * .8)])
+    if s.version != "kerosene":                                      # pod, pylon and radiators
+        import versions as V
+        if open_deg > V.COVER_STOP[s.version]: raise SystemExit(f"The rear cover would touch the pod. Open it no further than {V.COVER_STOP[s.version]:g} degrees.")
+        P.update(V.parts(s, inside))
     if inside:
         def box(x0, x1, y0, y1, z0, z1): return Pos((x0 + x1) / 2, (y0 + y1) / 2, (z0 + z1) / 2) * Box(x1 - x0, y1 - y0, z1 - z0)
         for i, (x, y, l, wd) in enumerate(s.pallets()): P[f"load_pallet{i}"] = box(x, x + l, y, y + wd, s.floor, s.floor + 1.3)
@@ -280,9 +286,13 @@ def chosen(kg=17000, **over):
 STRIP_FROM = .10                                                     # the spray strips start this share of the way from the nose to the step, est
 
 
-def current(wing="long", **over):
-    """The 17-tonne aircraft of AP-022, laid out by AP-024. wing: "long" (35.2 m) or "short" (32.5 m)."""
-    return chosen(17000, **{**CURRENT, "wing": wing, **over})
+def current(wing="long", version="kerosene", shared=False, pod=None, **over):
+    """The 17-tonne aircraft of AP-022, laid out by AP-024. wing: "long" (35.2 m) or "short" (32.5 m).
+
+    version: "kerosene", or "fuel_cell" and "hydrogen_turbine" from versions.py. shared=True puts the wing and wheels of the kerosene aircraft where all versions balance; hydrogen versions always use those places."""
+    if version == "kerosene" and not shared: return chosen(17000, **{**CURRENT, "wing": wing, **over})
+    import versions as V
+    s = chosen(17000, **{**CURRENT, **V.SHARED, "wing": wing, **over}); return s if version == "kerosene" else V.fit(s, version, **(pod or {}))
 CURRENT = dict(engine_forward=.25, wheel_pct=37., strip=.076)      # the CT7-9C is 0.3 m longer than the engine of AP-019. Spray strips 0.032 of the hull width deep, as in NACA ACR L5F07
 CHOICE = dict(wing_forward=0., wheel_pct=35., track=4.3, step_back=.25, roof_back=True); FLOAT_GROW = .85; FOAM_SHARE, FOAM_KG_M3 = .5, 30.      # half of each space behind the wheels is sealed with closed-cell foam, est weight
 
@@ -313,13 +323,16 @@ def measure(s, P):
     hand = sum(2 * s.half(x, z) for x in xm for z in zm if x < s.door or z < s.deck_z(x)) * (xs[1] - xs[0]) * (zs[1] - zs[0]); near = lambda a, b: round(min(P[i].distance_to(P[j]) for i in P for j in P if i.startswith(a) and j.startswith(b) and i.endswith("right")), 3)
     up = build(s, 0, "up", False); fold = [k for k in up if k.startswith("wheel") and k.endswith("right") or k == "wheel_nose"]; hull = [up["hull_front"], up["hull_rear"], up["hull_stern"]]
     sticks = {k: round(1 - sum((lambda c: 0 if c is None else sum(o.volume for o in c) if isinstance(c, (list, tuple)) else c.volume)(h & up[k]) for h in hull) / up[k].volume, 3) for k in fold}
-    raised = build(s, 55, "down", False)["cover"]
+    raised = build(s, 55 if s.version == "kerosene" else __import__("versions").COVER_STOP[s.version], "down", False)["cover"]
     return round(vol, 2), round(float(hand), 2), dict(propeller_to_wing=near("blade", "wing"), wheel_down_to_hull=near("wheel", "hull"), strut_to_wheel=near("wing_strut", "wheel"), strut_to_nacelle=near("wing_strut", "nacelle"), raised_cover_to_wing=round(raised.distance_to(P["wing_centre"]), 3), raised_cover_to_tailplane=round(raised.distance_to(P["tailplane"]), 3), raised_cover_to_boom=round(raised.distance_to(P["boom_right"]), 3), share_of_folded_wheel_outside_hull=sticks)
 
 
 if __name__ == "__main__":
-    a = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter); a.add_argument("--tonnes", type=float, default=17); a.add_argument("--wing", choices=("long", "short", "ap019"), default="long"); a.add_argument("--open", type=float, default=0); a.add_argument("--checks-only", action="store_true"); a = a.parse_args()
-    old = a.wing == "ap019" or a.tonnes != 17; s = chosen(round(a.tonnes * 1000)) if old else current(a.wing); tag = f"{a.tonnes:g}t" + ("" if old else "_" + a.wing); r = report(s); print(json.dumps(r, indent=1))
+    a = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter); a.add_argument("--tonnes", type=float, default=17); a.add_argument("--wing", choices=("long", "short", "ap019"), default="long"); a.add_argument("--open", type=float, default=0); a.add_argument("--checks-only", action="store_true"); a.add_argument("--version", choices=("kerosene", "fuel_cell", "hydrogen_turbine"), default="kerosene"); a.add_argument("--shared", action="store_true", help="kerosene aircraft with the wing and wheels placed for all versions"); a = a.parse_args()
+    old = a.wing == "ap019" or a.tonnes != 17; s = chosen(round(a.tonnes * 1000)) if old else current(a.wing, a.version, a.shared); tag = f"{a.tonnes:g}t" + ("" if old else "_" + a.wing) + ("" if a.version == "kerosene" else "_" + a.version) + ("_shared" if a.shared and a.version == "kerosene" else ""); r = report(s)
+    if old and (a.version != "kerosene" or a.shared): raise SystemExit("Hydrogen versions exist only for the 17-tonne aircraft with the long or short wing.")
+    if a.version != "kerosene": r.update(version=a.version, pod=dict(tank_x=[round(s.pod.x0, 2), round(s.pod.x1, 2)], pod_x=[round(s.pod.nose, 2), round(s.pod.tail, 2)], outside_diameter_m=round(2 * s.pod.R, 2), middle_z=round(s.pod.z, 2), hydrogen_kg=s.pod.h2, tank_system_kg=s.pod.kg))
+    print(json.dumps(r, indent=1))
     if not a.checks_only:
         from build123d import Compound, export_step
         P = build(s, a.open); bad = [n for n, p in P.items() if not p.is_valid or p.volume <= 0]; print(len(P), "parts, invalid:", bad)

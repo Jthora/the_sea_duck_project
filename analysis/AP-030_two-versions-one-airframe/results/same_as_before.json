@@ -1,0 +1,29 @@
+{
+ "old_version": "99359e0",
+ "numbers": {
+  "long wing": {
+   "same": true,
+   "figures": 261
+  },
+  "short wing": {
+   "same": true,
+   "figures": 261
+  },
+  "AP-019's aircraft": {
+   "same": true,
+   "figures": 260
+  },
+  "14 tonnes": {
+   "same": true,
+   "figures": 260
+  }
+ },
+ "solids": {
+  "count": 78,
+  "same_names": true,
+  "same_volumes_places_and_sizes": true,
+  "step_file_same_except_its_time_stamp": true,
+  "step_sha256_without_time": "9d2ad794e37b168f14c4a7bf304c09c3b2f410560be8e871d44dd5842cc5bb5b"
+ },
+ "all_the_same": true
+}
