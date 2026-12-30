@@ -1,0 +1,203 @@
+{
+ "tank_4_89_m3": {
+  "average_miss_pct": 17.8,
+  "lean_pct": -8.6,
+  "worst_factor": 1.48,
+  "passed": true
+ },
+ "well_mixed_sum_same_tests": {
+  "average_miss_pct": 40.0,
+  "lean_pct": -40.0,
+  "worst_factor": 3.12,
+  "passed": false
+ },
+ "small_spheres": {
+  "average_miss_pct": 28.3,
+  "lean_pct": -28.3,
+  "worst_factor": 1.69,
+  "passed": false
+ },
+ "rows_4_89_m3_kPa_per_h": [
+  {
+   "heat_flux_W_m2": 0.35,
+   "fill": 0.83,
+   "predicted": 0.282,
+   "measured": 0.223,
+   "miss_pct": 26.5,
+   "mixed_sum": 0.209,
+   "mixed_miss_pct": -6.3
+  },
+  {
+   "heat_flux_W_m2": 2.0,
+   "fill": 0.83,
+   "predicted": 2.614,
+   "measured": 3.47,
+   "miss_pct": -24.7,
+   "mixed_sum": 1.384,
+   "mixed_miss_pct": -60.1
+  },
+  {
+   "heat_flux_W_m2": 3.5,
+   "fill": 0.83,
+   "predicted": 5.493,
+   "measured": 8.14,
+   "miss_pct": -32.5,
+   "mixed_sum": 2.609,
+   "mixed_miss_pct": -67.9
+  },
+  {
+   "heat_flux_W_m2": 2.0,
+   "fill": 0.49,
+   "predicted": 2.872,
+   "measured": 2.72,
+   "miss_pct": 5.6,
+   "mixed_sum": 1.874,
+   "mixed_miss_pct": -31.1
+  },
+  {
+   "heat_flux_W_m2": 3.5,
+   "fill": 0.49,
+   "predicted": 5.694,
+   "measured": 6.07,
+   "miss_pct": -6.2,
+   "mixed_sum": 3.649,
+   "mixed_miss_pct": -39.9
+  },
+  {
+   "heat_flux_W_m2": 2.0,
+   "fill": 0.29,
+   "predicted": 3.402,
+   "measured": 3.82,
+   "miss_pct": -10.9,
+   "mixed_sum": 2.578,
+   "mixed_miss_pct": -32.5
+  },
+  {
+   "heat_flux_W_m2": 3.5,
+   "fill": 0.29,
+   "predicted": 6.725,
+   "measured": 8.21,
+   "miss_pct": -18.1,
+   "mixed_sum": 4.767,
+   "mixed_miss_pct": -41.9
+  }
+ ],
+ "rows_small_spheres_kPa_per_min": [
+  {
+   "diameter_m": 0.559,
+   "test": 1,
+   "fill": 0.316,
+   "wet_W_m2": 70,
+   "predicted": 5.85,
+   "measured": 8.5,
+   "miss_pct": -31.0
+  },
+  {
+   "diameter_m": 0.559,
+   "test": 3,
+   "fill": 0.798,
+   "wet_W_m2": 71,
+   "predicted": 13.17,
+   "measured": 14.1,
+   "miss_pct": -6.4
+  },
+  {
+   "diameter_m": 0.559,
+   "test": 4,
+   "fill": 0.542,
+   "wet_W_m2": 264,
+   "predicted": 22.71,
+   "measured": 33.0,
+   "miss_pct": -31.1
+  },
+  {
+   "diameter_m": 0.229,
+   "test": 1,
+   "fill": 0.346,
+   "wet_W_m2": 63,
+   "predicted": 17.93,
+   "measured": 24.1,
+   "miss_pct": -25.7
+  },
+  {
+   "diameter_m": 0.229,
+   "test": 2,
+   "fill": 0.514,
+   "wet_W_m2": 63,
+   "predicted": 19.23,
+   "measured": 24.8,
+   "miss_pct": -22.5
+  },
+  {
+   "diameter_m": 0.229,
+   "test": 3,
+   "fill": 0.349,
+   "wet_W_m2": 253,
+   "predicted": 51.31,
+   "measured": 77.9,
+   "miss_pct": -34.1
+  },
+  {
+   "diameter_m": 0.229,
+   "test": 4,
+   "fill": 0.489,
+   "wet_W_m2": 254,
+   "predicted": 58.05,
+   "measured": 93.1,
+   "miss_pct": -37.6
+  },
+  {
+   "diameter_m": 0.229,
+   "test": 5,
+   "fill": 0.765,
+   "wet_W_m2": 254,
+   "predicted": 87.78,
+   "measured": 117.2,
+   "miss_pct": -25.1
+  },
+  {
+   "diameter_m": 0.229,
+   "test": 6,
+   "fill": 0.368,
+   "wet_W_m2": 466,
+   "predicted": 86.04,
+   "measured": 133.1,
+   "miss_pct": -35.3
+  },
+  {
+   "diameter_m": 0.229,
+   "test": 7,
+   "fill": 0.507,
+   "wet_W_m2": 450,
+   "predicted": 96.47,
+   "measured": 162.7,
+   "miss_pct": -40.7
+  },
+  {
+   "diameter_m": 0.229,
+   "test": 8,
+   "fill": 0.772,
+   "wet_W_m2": 447,
+   "predicted": 163.63,
+   "measured": 208.9,
+   "miss_pct": -21.7
+  }
+ ],
+ "minutes_to_300_kPa_55_9_cm_sphere": {
+  "1": {
+   "predicted_min": 33.8,
+   "measured_min": 25.2,
+   "measured_over_predicted": 0.75
+  },
+  "3": {
+   "predicted_min": 17.8,
+   "measured_min": 15.7,
+   "measured_over_predicted": 0.88
+  },
+  "4": {
+   "predicted_min": 8.2,
+   "measured_min": 5.7,
+   "measured_over_predicted": 0.7
+  }
+ }
+}
