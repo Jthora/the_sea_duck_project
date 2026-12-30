@@ -1,0 +1,1975 @@
+[
+ {
+  "id": "SC-001",
+  "name": "Palladium-gold coated fibre gratings along every hydrogen line",
+  "breakthrough": "One glass fibre carrying dozens of palladium-alloy-coated gratings senses hydrogen at every joint from the pod to the power units, with no electric current inside any hydrogen zone.",
+  "serves": [
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "safety",
+  "today_limit": "Electronic hydrogen sensors need power and wires in the zone they watch, and catalytic types also need oxygen. Each point needs its own sensor and cable, so a pod with perhaps 30 to 60 joints and valves (est) gets only a few sensors. HF-037 names palladium or fibre sensors but leaves their working out.",
+  "mechanism": "Palladium soaks hydrogen into its crystal lattice, and the amount dissolved grows with the square root of the hydrogen pressure around it (Sieverts' law), so the metal swells a little more as the gas gets richer. A palladium film on a fibre Bragg grating (a short length of fibre with a regular pattern written into the glass that reflects one narrow colour of light) stretches the grating as it swells, and the reflected colour shifts. Pure palladium changes crystal phase at a few percent hydrogen, which cracks thin films and makes the reading depend on its history; alloying with gold or silver suppresses that phase change. Gratings with different base colours sit in a row on one fibre and are read by one instrument, so each joint gets its own sensing point.",
+  "how": "Gratings spaced about 2 to 5 nm apart in wavelength on one fibre (est), each coated with 50 to 200 nm of palladium-gold or palladium-silver (est) under a thin porous fluoropolymer layer that passes hydrogen but keeps out water and salt. A bare reference grating beside each one cancels temperature and strain. The fibre runs inside the jackets of HF-036 lines and the HF-037 space, with the reading instrument in the hull, outside hydrogen zones. Target: alarm at 1% hydrogen, a quarter of the lowest burnable share, within 10 s (est target).",
+  "depends_on": [
+   "HF-036 watched jackets",
+   "HF-037 watched vessel space",
+   "A reference grating at every point",
+   "Warming of sensing points in cold zones, because palladium reacts slowly when cold (est)"
+  ],
+  "status": "Laboratory sensors only. A 1999 SPIE paper reported a palladium-tube fibre grating sensor meant for hydrogen leaks on aerospace vehicles, a 2004 SPIE paper used palladium foil on fibre for cryogenic spacecraft tanks, and a 2025 Journal of Lightwave Technology paper compared palladium, palladium-gold, tantalum and tantalum-palladium coatings (search summaries). No flight system found.",
+  "evidence": "measured, source not read",
+  "gain": "Perhaps 40 to 100 sensing points on two fibres, against a handful of powered sensors (est).",
+  "cargo_effect_kg": null,
+  "limits": "Palladium films slow down in the cold and are poisoned by carbon monoxide, sulfur and silicone vapour. Salt films block them. The swelling is tiny, so structure strain or temperature can look like a leak unless the reference grating cancels it. Fibres break at tight bends and connectors.",
+  "conflicts": "Rival to SC-002 in the purge spaces. Adds a powered reading instrument in the hull.",
+  "our_side": "piggyback",
+  "prepare_now": "Reserve fibre routes along every hydrogen line and a connector panel in the hull. List the sensing points from the leak-source list.",
+  "free_test": "Predict the wavelength shift of a published palladium-coated grating from its film thickness, Sieverts' law and the film's stiffness, then compare with its measured calibration curve and record the miss.",
+  "later_test": "Optional: have a coating lab sputter a grating, then test it in 0.5 to 4% hydrogen at -20 to 60 C with salt fog.",
+  "kill": "Response slower than 60 s at 1% hydrogen and 0 C, or temperature-driven false readings that the reference grating cannot remove.",
+  "rights": "unknown",
+  "rights_note": "Palladium's hydrogen uptake and fibre gratings are old public knowledge. Many fibre hydrogen sensor designs are patented; one, US 10845303, appeared in our search and was not read. Needs a patent lawyer's check.",
+  "maturity": "lab",
+  "earliest_year": 2030,
+  "sources": [
+   {
+    "title": "Characterization of a fiber Bragg grating based palladium tube hydrogen sensor, SPIE 3670 (1999)",
+    "url": "https://medicalimaging.spiedigitallibrary.org/conference-proceedings-of-spie/3670/0000/Characterization-of-a-fiber-Bragg-grating-FBG-based-palladium-tube/10.1117/12.349766.full",
+    "opened": false
+   },
+   {
+    "title": "Fiber optic sensors for the monitoring of cryogenic spacecraft tank structures, SPIE 5579 (2004)",
+    "url": "https://neurophotonics.spiedigitallibrary.org/conference-proceedings-of-spie/5579/0000/Fiber-optic-sensors-for-the-monitoring-of-cryogenic-spacecraft-tank/10.1117/12.567353.full",
+    "opened": false
+   },
+   {
+    "title": "Palladium-based hydrogen sensors using fiber Bragg gratings, IEEE",
+    "url": "https://ieeexplore.ieee.org/abstract/document/7941986",
+    "opened": false
+   },
+   {
+    "title": "Tilted fiber Bragg grating sensor with a chemically plated palladium membrane",
+    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6308443/",
+    "opened": false
+   }
+  ]
+ },
+ {
+  "id": "SC-002",
+  "name": "Heated-chip gas sensors that work without oxygen",
+  "breakthrough": "A small heated chip that measures how quickly the surrounding gas carries heat away detects hydrogen in the pod's nitrogen-filled spaces, where sensors that burn the hydrogen cannot work.",
+  "serves": [
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "safety",
+  "today_limit": "Catalytic bead sensors burn hydrogen on a hot catalyst and need oxygen, so they read nothing in an inert space. Many electrochemical cells also need oxygen (est).",
+  "mechanism": "Hydrogen conducts heat about seven times better than nitrogen: roughly 0.18 against 0.026 W per metre per kelvin at room temperature (handbook values). A tiny heater held at a fixed temperature needs more power when hydrogen surrounds it, and at low shares the extra power rises almost in step with the hydrogen share. Nothing reacts, so the chip works with no oxygen, reads all the way to pure hydrogen and is not worn out by poisons. Helium also carries heat well, so a space watched this way must not be filled with helium.",
+  "how": "Micro-machined thermal-conductivity chips in a small sample line that a pump in the pylon draws from several points of the pod gap and fairing. Range 0 to 4% hydrogen with 0.1% resolution (est). An oxygen sensor in the same line checks that the space is still inert, and the same chip type watches the nitrogen supply of SC-009.",
+  "depends_on": [
+   "HF-037 watched vessel space",
+   "SC-009 or HS-020 dry nitrogen",
+   "Correction for water vapour and temperature"
+  ],
+  "status": "Thermal conductivity detection is long established in gas analysers and laboratory gas chromatographs (general knowledge; no product source checked in this session). No aircraft use found.",
+  "evidence": "measured, source not read",
+  "gain": "Detection from about 0.1% hydrogen in inert spaces, with no oxygen needed (est).",
+  "cargo_effect_kg": null,
+  "limits": "It cannot tell hydrogen from helium, and water vapour and temperature shift the reading. A long sample line slows the response, and the pump is one more part that can fail.",
+  "conflicts": "Rival to SC-001 in the same spaces. Clashes with a helium purge (SC-007) unless the reading is corrected.",
+  "our_side": "both",
+  "prepare_now": "Choose nitrogen, not helium, as the fill gas for closed hydrogen spaces, and route the sample lines in the pod drawing.",
+  "free_test": "Calculate the chip's reading for 1% hydrogen in nitrogen from a published rule for the conductivity of gas mixtures (the Wassiljewa equation), then compare with a sensor maker's published response curve.",
+  "later_test": "Optional bench test of one chip with certified 1% and 4% hydrogen-in-nitrogen gas.",
+  "kill": "Water vapour or temperature drift in a realistic pod gap causes errors above 0.5% hydrogen.",
+  "rights": "expired",
+  "rights_note": "Thermal conductivity gas detection is decades old. Specific chip designs may be patented. Needs a patent lawyer's check.",
+  "maturity": "in service",
+  "earliest_year": 2029,
+  "sources": []
+ },
+ {
+  "id": "SC-003",
+  "name": "Ultrasound camera for the walk-round leak check",
+  "breakthrough": "A grid of small microphones that sees ultrasound shows a hydrogen leak at a joint as a coloured spot on a video image from a few metres away, without touching the joint or waiting for gas to reach a sensor.",
+  "serves": [
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "operations",
+  "today_limit": "Fixed gas sensors only notice a leak once gas drifts to them, which depends on the wind. Soap-bubble checks need hands on every joint and do not work on cold, frosted surfaces (est).",
+  "mechanism": "Gas escaping through a small hole with more than about twice the pressure on one side leaves at the speed of sound (choked flow), and the turbulent jet hisses well into the ultrasound range, above 20 kHz (est). Ultrasound travels in nearly straight lines and fades within metres, so distant machinery adds little and the source can be located. Recording the same sound on many microphones and adding the signals with small time shifts (beamforming) points to where it came from.",
+  "how": "64 to 128 micro-machined microphones on a printed board about 0.3 m across (est), a small computer, and an open beamforming library such as Acoular. Scans are done with the tank at its normal holding pressure and fans and propellers stopped. The alarm threshold is set with a calibrated leak, a known small hole.",
+  "depends_on": [
+   "Tank under pressure during the check",
+   "A quiet apron",
+   "SC-016 ramp procedure"
+  ],
+  "status": "Acoustic imaging cameras are sold for compressed-air and gas leak surveys (general knowledge; no product checked). Acoular is an open-source Python beamforming library (from memory; not opened).",
+  "evidence": "maker's claim",
+  "gain": "Leaks located from a few metres away during the walk-round (est). We found no figure for the smallest hydrogen leak such a camera sees.",
+  "cargo_effect_kg": null,
+  "limits": "Below the choking pressure ratio the leak is much quieter, and our tank may hold only 1.5 to 4 bar (est), so the smallest leaks may be missed. Fairings and foam block the sound, and wind adds noise.",
+  "conflicts": "None in hardware. It adds to fixed sensors (SC-001, SC-002) and does not replace them.",
+  "our_side": "ours",
+  "prepare_now": "Leave inspection openings with a straight view of valves and joints, and test ports that can raise line pressure briefly for a check.",
+  "free_test": "Run the library's published example recordings on a laptop and check that it finds the known source. Then estimate the sound of a 1 mm hydrogen leak from published jet-noise scaling and compare with a published leak-noise measurement.",
+  "later_test": "Optional: build the board and find a compressed-air leak at 2 m.",
+  "kill": "A hydrogen leak of about 1 g per minute (est) at tank pressure cannot be seen from 2 m.",
+  "rights": "open",
+  "rights_note": "Beamforming is old public knowledge, and the library is open source (licence to be checked).",
+  "maturity": "in service",
+  "earliest_year": 2028,
+  "sources": [
+   {
+    "title": "Acoular, open-source acoustic beamforming library",
+    "url": "https://github.com/acoular/acoular",
+    "opened": false
+   }
+  ]
+ },
+ {
+  "id": "SC-004",
+  "name": "Two-band flame detectors for invisible hydrogen fires",
+  "breakthrough": "Detectors that watch both the ultraviolet glow of the hydroxyl radical and the infrared glow of hot water vapour see a hydrogen fire that people cannot see in daylight, while ignoring the sun.",
+  "serves": [
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "safety",
+  "today_limit": "Engine fire detection uses heat-sensing loops that hot gas must touch, which a small hydrogen jet flame may miss. Hydrogen flames make almost no soot, so they are nearly invisible in daylight. Hydrocarbon flame detectors often look for carbon dioxide's infrared band near 4.3 micrometres, which a hydrogen flame does not produce.",
+  "mechanism": "A hydrogen flame makes excited hydroxyl (OH) radicals whose strongest ultraviolet glow is near 306 to 310 nm, but sunlight at those wavelengths still reaches the ground. Outside sensors therefore work between about 185 and 260 nm, where ozone high in the atmosphere absorbs almost all sunlight (the solar-blind band) and where hydrogen flames still give a weaker ultraviolet signal, the band that commercial ultraviolet flame detectors use (signal strength not checked against a measured spectrum here). The flame's hot water vapour also glows near 2.7 to 3 micrometres in the infrared. Requiring both bands, plus the flicker typical of flames, rejects electric arcs, lightning and hot surfaces.",
+  "how": "A solar-blind ultraviolet photodiode (silicon carbide or aluminium gallium nitride) and a 2.7 micrometre infrared detector in each fire zone: pod pylon, fuel cell bays and nacelles. Two units per zone so each can check the other. Sapphire or fused silica windows with a small heater against ice and salt film.",
+  "depends_on": [
+   "SC-010 zone map",
+   "SC-024 zone layout",
+   "Window cleaning in salt air"
+  ],
+  "status": "Ultraviolet and combined ultraviolet-infrared flame detectors are used at industrial hydrogen sites (general knowledge; no source opened). No aircraft use found.",
+  "evidence": "maker's claim",
+  "gain": "A small hydrogen flame seen within seconds, where heat loops may react late or not at all (est).",
+  "cargo_effect_kg": null,
+  "limits": "Salt, oil and ice on the windows block ultraviolet. Electric arcs also emit ultraviolet, so the infrared check is needed. At cruise height there is more ultraviolet sunlight than at the ground, so the solar-blind margin is smaller (to be calculated).",
+  "conflicts": "Adds windows and wires inside fire zones.",
+  "our_side": "piggyback",
+  "prepare_now": "Check in the 3D model that each fire zone has a clear line of sight from two detector positions.",
+  "free_test": "From published solar spectra, calculate the sunlight in the 185 to 260 nm band and at 306 nm, at sea level and at 5,400 m, and compare each with the estimated glow of a small hydrogen flame at 2 m. Check the method first against a published detector test.",
+  "later_test": "Optional: a small hydrogen torch at 1 to 10 m from a low-cost ultraviolet sensor in daylight.",
+  "kill": "False alarms in sun and salt that cannot be brought below a few per aircraft per year (est), or detection slower than the 5 s a zone needs (est).",
+  "rights": "expired",
+  "rights_note": "Ultraviolet flame detection is decades old. Particular products are patented. Needs a patent lawyer's check.",
+  "maturity": "in service",
+  "earliest_year": 2029,
+  "sources": [],
+  "checker_note": "Physics corrected: the 306 to 310 nm OH band is not solar-blind, since sunlight there reaches the ground. Outside detectors use 185 to 260 nm. TP-008 now covers only the combustor, so the two cards no longer overlap."
+ },
+ {
+  "id": "SC-005",
+  "name": "Leak tests with 5% hydrogen in nitrogen instead of helium",
+  "breakthrough": "Factory and maintenance leak tests use an unburnable mix of 5% hydrogen in nitrogen and a cheap handheld hydrogen sniffer, in place of scarce helium and a mass spectrometer.",
+  "serves": [
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "certification",
+  "today_limit": "Leak tests of cryogenic systems usually use helium and a mass spectrometer, which need costly instruments and a gas that is scarce and expensive (general knowledge).",
+  "mechanism": "Hydrogen is the smallest molecule, so it finds a leak path faster than any other tracer, and hydrogen sniffers detect it at parts per million. At 5% in nitrogen the mix cannot burn even if it all escapes, because once it mixes with air its hydrogen share falls further below the 4% needed to burn. The tracer is the same molecule as the fuel, so a joint that passes has been tested against the gas it will carry.",
+  "how": "Fill the line or vessel to working pressure with 95/5 nitrogen-hydrogen, sold as 'forming gas' for welding and electronics. Sniff each joint, or bag a joint and measure how fast hydrogen builds up inside over a minute. Accept against a leak budget per joint taken from SC-006. Joints that work at 20 K still need a cold test with helium or pure hydrogen, because nitrogen turns liquid at 77 K.",
+  "depends_on": [
+   "SC-006 leak budget",
+   "A separate cold test for joints that run at 20 K"
+  ],
+  "status": "Leak testing with forming gas is used in industry, for example on air-conditioning parts and heat exchangers (general knowledge; no source opened).",
+  "evidence": "maker's claim",
+  "gain": "Warm leak tests without helium or a mass spectrometer.",
+  "cargo_effect_kg": null,
+  "limits": "A warm test misses leaks that open only when the joint shrinks in the cold. Some solvent vapours fool hydrogen sniffers.",
+  "conflicts": "Hydrogen left after the test can trip SC-002 sensors if the purge is incomplete.",
+  "our_side": "ours",
+  "prepare_now": "Put test ports and bagging points in the design, and write a leak budget per joint.",
+  "free_test": "From the choked-flow equation, calculate the leak of a 10 micrometre hole with 5% hydrogen at 4 bar and the concentration inside a 1 litre bag after one minute. Compare with the detection limit in a published sniffer datasheet.",
+  "later_test": "Optional bench test of a printed manifold.",
+  "kill": "Published cryogenic service data show that warm tests miss most leaks that later appear cold.",
+  "rights": "expired",
+  "rights_note": "Tracer-gas leak testing with hydrogen mixes is old public practice. Needs a patent lawyer's check.",
+  "maturity": "in service",
+  "earliest_year": 2027,
+  "sources": []
+ },
+ {
+  "id": "SC-006",
+  "name": "Ram-air ventilation sized for the largest credible leak",
+  "breakthrough": "A measured flow of outside air through every hydrogen compartment keeps the largest credible leak below a quarter of the leanest burnable mixture, so a leak never builds a burnable cloud there.",
+  "serves": [
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "safety",
+  "today_limit": "Kerosene nacelles are ventilated against heavy vapour and liquid leaks. Hydrogen burns anywhere between 4% and 75% in air (handbook) and collects at high points, so the vents must be placed and sized differently.",
+  "mechanism": "In steady flow the average hydrogen share equals the leak's flow divided by the air flow. Holding it below 1%, a quarter of the 4% lower limit, needs about 100 times as many molecules of air as of hydrogen. Hydrogen rises quickly, so inlets low and outlets at the very top stop pockets forming. In flight ram pressure drives the air, and on the ground buoyancy (a chimney effect) and a small fan do.",
+  "how": "For a design leak of 0.1 to 1 g/s (est), air needed is 0.14 to 1.4 kg/s. At 5,400 m (air 0.70 kg/m3, standard atmosphere) that is 0.2 to 2.0 m3/s, through inlets of about 0.003 to 0.034 m2 if air enters at 60 m/s (our sums). Outlet louvres at the highest point of the pod fairing and each fuel cell bay. A leak larger than the design leak trips automatic shut-off (HF-039 excess-flow valves). In H1 nacelles, which hold hot surfaces and electrical parts, run hydrogen in double-walled lines whose gap is swept to a sensor (HF-036), with an automatic shut-off valve at the pylon, and size ram air plus a fan for the nacelle's own design leak.",
+  "depends_on": [
+   "HF-039 shut-off",
+   "SC-019 checked CFD to find pockets",
+   "SC-010 zone map",
+   "HF-036 double-walled lines"
+  ],
+  "status": "Ventilation against gas leaks is standard in hydrogen ground installations and in the engine rooms of gas-fuelled ships under IMO's IGF Code (general knowledge; not opened). We found no published sizing for an aircraft hydrogen bay.",
+  "evidence": "idea",
+  "gain": "Average share kept below 1% for leaks up to 0.1 to 1 g/s (est).",
+  "cargo_effect_kg": [
+   -21,
+   -2
+  ],
+  "limits": "An average hides the rich jet right at the leak, which can burn whatever the ventilation. In still air on the ground, if the fan fails, the compartment must still vent upward by itself. Ventilation is weakest on the water at idle with the propeller feathered.",
+  "conflicts": "Rival to SC-009 (inerting). Its drag is 7 to 68 N, assuming air leaves at half flight speed, which is 0.05 to 0.5% of about 13 kN cruise drag at 140 kt equivalent airspeed (our sums).",
+  "our_side": "ours",
+  "prepare_now": "Choose design leak sizes from the leak-source list, and draw low inlets and high outlets in every hydrogen compartment of the 3D model.",
+  "free_test": "First prove the CFD setup on the SBEP-V3 benchmark (SC-019). Then run the pod fairing with a 1 g/s leak and the planned vents on a laptop-sized mesh.",
+  "later_test": "Optional helium or smoke test on a printed scale model of the fairing.",
+  "kill": "A pocket above 4% hydrogen that lasts more than a few seconds at the design leak, with every vent layout that fits.",
+  "rights": "expired",
+  "rights_note": "Dilution ventilation is old public practice.",
+  "maturity": "in service",
+  "earliest_year": 2030,
+  "sources": [
+   {
+    "title": "AP-026: a hydrogen Sea Duck designed for the breakthroughs",
+    "url": "analysis/AP-026_breakthrough-sea-duck/README.md",
+    "opened": true
+   },
+   {
+    "title": "Turns, An Introduction to Combustion (textbook)",
+    "url": "",
+    "opened": false
+   }
+  ],
+  "checker_note": "Took in the nacelle points from TP-019, which was deleted because it repeated HF-036 and this card."
+ },
+ {
+  "id": "SC-007",
+  "name": "Fixed purge order: air, nitrogen, warm hydrogen, then liquid",
+  "breakthrough": "A fixed purge sequence with gas samples at each step lets the tank and lines be opened for maintenance and refilled without ever holding a burnable mixture or freezing air inside a valve.",
+  "serves": [
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "operations",
+  "today_limit": "A kerosene tank can be opened to air. A hydrogen system cannot: air with hydrogen burns from 4% to 75%, and air or nitrogen left in a line freezes at 20 K (nitrogen freezes at 63 K and oxygen at 54 K, handbook) and plugs valves. Solid oxygen in hydrogen is an explosion hazard.",
+  "mechanism": "Each purge cycle fills the space with the next gas and vents it, so the old gas falls by the pressure ratio every cycle: after n cycles to ratio r, the share left is (1/r) to the power n. Air is first replaced by nitrogen until oxygen is below about 1% (est), well under the roughly 5% oxygen that hydrogen needs to burn (handbook). Nitrogen is then replaced by warm hydrogen gas, or helium, until almost none is left, because any nitrogen would freeze during chill-down. Only then is liquid admitted.",
+  "how": "Five cycles between 1 and 4 bar leave about 0.1% (our sum). The hydrogen purge needs more cycles, perhaps 8 to 10 (est), to reach parts per million. Vented hydrogen on the ground goes to a flare or catalytic burner. Samples are taken at the far end of each line with SC-002 sensors and an oxygen sensor. The fill valve is interlocked so it cannot open until the samples read clean.",
+  "depends_on": [
+   "HF-031 coupling",
+   "SC-002 sensors",
+   "HF-032 sealed for life (makes purging rarer)"
+  ],
+  "status": "Standard practice at rocket launch sites and hydrogen plants (general knowledge; NASA's hydrogen safety standard NSS 1740.16 covers purging, not opened).",
+  "evidence": "measured, source not read",
+  "gain": "No burnable mixture during maintenance, and no frozen air in valves.",
+  "cargo_effect_kg": null,
+  "limits": "Dead-end pockets purge slowly. Each hydrogen cycle vents gas that costs money. Helium is scarce.",
+  "conflicts": "Helium purges confuse SC-002 sensors. Purging adds ground time.",
+  "our_side": "ours",
+  "prepare_now": "Draw lines without dead ends, put purge ports at the far ends, and write the checklist.",
+  "free_test": "Script the purge sum for the real line volumes, treating each dead end as a small mixed volume joined by a narrow passage. Compare with a published purge-time measurement for a pipe system.",
+  "later_test": "Optional purge of a printed manifold with nitrogen and an oxygen meter.",
+  "kill": "The modelled purge of the full system takes longer than the planned turnaround of about 2 hours (est).",
+  "rights": "expired",
+  "rights_note": "Purging practice is old public knowledge.",
+  "maturity": "in service",
+  "earliest_year": 2028,
+  "sources": []
+ },
+ {
+  "id": "SC-008",
+  "name": "Blow-out panels in the pod fairing",
+  "breakthrough": "Light panels in the pod fairing that open at a small overpressure let a gas explosion inside the fairing escape outward before it can burst the fairing or damage the wing.",
+  "serves": [
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "safety",
+  "today_limit": "A closed fairing around a hydrogen tank can trap leaked gas. Ignited in a closed space, a near-ideal hydrogen-air mixture can raise the pressure to roughly eight times its starting value (handbook-level estimate), far more than a light fairing holds.",
+  "mechanism": "A deflagration is a flame that travels slower than sound, and it raises pressure because the burnt gas expands. If vents of enough area open early, gas escapes faster than the flame produces it and the peak stays low. The area needed grows with the volume and with the flame's speed, and hydrogen's fast flame needs larger vents than hydrocarbons. A detonation, a flame driven by a shock, cannot be vented this way, so the vents must work while the flame is still slow.",
+  "how": "Panels held by breakaway fasteners or magnetic latches set to open at about 5 to 10 kPa (est), sized with the standard industrial vent-area method. Hinged on the upwind edge and tethered so they cannot hit the tail or the propellers. The fairing is about 8.2 m long and 2.1 m across (AP-026), so the gas space around the tank is a few cubic metres (est).",
+  "depends_on": [
+   "SC-006 or SC-009 to make ignition unlikely in the first place",
+   "Tether design",
+   "HS-030 pylon"
+  ],
+  "status": "Explosion venting is standard industrial practice, with sizing methods in NFPA 68 (not opened). No aircraft fairing case found.",
+  "evidence": "idea",
+  "gain": "Peak pressure held to tens of kPa instead of several hundred (est).",
+  "cargo_effect_kg": null,
+  "limits": "In long, narrow gaps a flame can speed up until it detonates, and vents cannot stop that. Panels set too low may open in a gust or bird strike.",
+  "conflicts": "Rival to SC-009, which needs a sealed fairing. Panels must also keep HS-020's dry space sealed.",
+  "our_side": "ours",
+  "prepare_now": "Keep the fairing gap open and wide rather than long and narrow, and place panels away from the propeller plane and tail.",
+  "free_test": "Predict a published vented hydrogen deflagration test with a published vent correlation before reading its result. Then compute the fairing's peak pressure with and without vents.",
+  "later_test": "None needed early.",
+  "kill": "The realistic gap shape is predicted to let the flame reach detonation within the fairing length.",
+  "rights": "expired",
+  "rights_note": "Explosion venting is old public practice. Needs a patent lawyer's check.",
+  "maturity": "in service",
+  "earliest_year": 2031,
+  "sources": [
+   {
+    "title": "AP-026: a hydrogen Sea Duck designed for the breakthroughs",
+    "url": "analysis/AP-026_breakthrough-sea-duck/README.md",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "SC-009",
+  "name": "Nitrogen-filled pod fairing from a membrane generator",
+  "breakthrough": "Filling the pod fairing with nitrogen-rich air from a bundle of hollow fibres keeps oxygen below about 5%, so leaked hydrogen inside the fairing cannot burn at all.",
+  "serves": [
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "safety",
+  "today_limit": "Ventilation (SC-006) dilutes leaks but costs drag, and cannot stop the rich jet near the leak from burning.",
+  "mechanism": "Hollow polymer fibres let oxygen, water and carbon dioxide pass through their walls faster than nitrogen, so compressed air fed through a bundle comes out rich in nitrogen. Diluted with nitrogen, hydrogen needs about 5% oxygen to burn (limiting oxygen concentration, handbook), so a space held at 2 to 3% oxygen (est) cannot burn whatever the hydrogen share. Transport aircraft use the same membranes to inert their centre fuel tanks under the FAA's 2008 flammability rule (general knowledge).",
+  "how": "Air from the fuel cell compressor (F versions) or the engine (H1) through a membrane module. Flow of about 1 to 5 g/s to make up the leakage of a sealed fairing (est), held at a small overpressure of 0.5 to 2 kPa (est) so outside air stays out, and checked by an oxygen sensor. The same gas keeps the foam dry (HS-020).",
+  "depends_on": [
+   "HS-020 dry space",
+   "SC-002 sensors",
+   "Sealed fairing panels",
+   "A source of compressed air"
+  ],
+  "status": "Membrane nitrogen generators are in service on airliner fuel tanks (general knowledge; not opened). Not used for hydrogen fairings, as far as we found.",
+  "evidence": "measured, source not read",
+  "gain": "No burnable mixture in the fairing at any leak rate while oxygen stays low.",
+  "cargo_effect_kg": [
+   -40,
+   -10
+  ],
+  "limits": "A large leak still escapes the fairing to the open air, where it can burn. A torn fairing lets air in. Nitrogen-rich air can suffocate a mechanic who opens a panel.",
+  "conflicts": "Rival to SC-006 and SC-008. Draws air from the fuel cell compressor (FB cards). The module and ducts weigh about 10 to 40 kg (est).",
+  "our_side": "both",
+  "prepare_now": "Decide early between a sealed and a ventilated fairing, because it changes the panel design.",
+  "free_test": "From a published membrane module curve, size the flow for the fairing's leakage area and the time for oxygen to fall from 21% to 3%. Check the method first by predicting a published FAA inerting test before reading it.",
+  "later_test": "Optional: a small membrane module on a sealed printed box with an oxygen meter.",
+  "kill": "The fairing cannot be sealed well enough for a module under 30 kg (est) to hold oxygen below 5% in cruise.",
+  "rights": "unknown",
+  "rights_note": "Membrane air separation is old public art. Aircraft inerting systems carry many patents; owners not checked. Needs a patent lawyer's check.",
+  "maturity": "in service",
+  "earliest_year": 2031,
+  "sources": []
+ },
+ {
+  "id": "SC-010",
+  "name": "Hazard zones and spark-free equipment inside the aircraft",
+  "breakthrough": "Classing every hydrogen compartment by how often a burnable mixture could be present, and fitting only equipment rated for that class, makes ignition unlikely even though hydrogen ignites from sparks about fourteen times weaker than kerosene vapour needs.",
+  "serves": [
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "safety",
+  "today_limit": "The aircraft rules on tank ignition and flammable fluid zones were written for kerosene. Hydrogen's minimum ignition energy is about 0.017 mJ, against about 0.24 mJ for hydrocarbon vapours (handbook values), so a static spark from a person or a plastic part can light it.",
+  "mechanism": "Industry sorts spaces into zones: burnable gas present continuously, present sometimes in normal running, or present only after a fault. Equipment for each zone keeps its surface temperature and any sparks below what lights the gas; hydrogen is in the most demanding gas group (IIC) and lights by itself at about 585 C (handbook). Static charge cannot build up on a part that conducts it away, so every metal part is bonded and plastics are made conductive. Combined with SC-006 or SC-009, the chance that a mixture and a spark meet becomes very small. Two old industrial methods add to it: pressurisation, where a box held slightly above outside pressure by a small flow of clean gas cannot let hydrogen in, and intrinsic safety, where barriers limit a circuit's voltage and current so that even a short cannot release enough energy to light the gas.",
+  "how": "A zone map in the 3D model: tank valve box and vent zone 1, fuel cell bays zone 2 (est classes). Sensors and valves rated for gas group IIC, carbon-filled printed plastics with surface resistance below about 10^9 ohm (est), bonding straps across every joint, and no brushed motors in the zones. Contactors and breakers near hydrogen in sealed boxes kept slightly above outside pressure with clean gas from the fuel cell compressor or oxygen-poor exhaust (EN-038). Hydrogen and valve sensors on intrinsically safe barriers.",
+  "depends_on": [
+   "SC-006 or SC-009",
+   "HS-032 lightning path",
+   "EM-026 bearing sparks for motors in zones",
+   "EN-038",
+   "EN-021",
+   "HF-039",
+   "HS-033",
+   "FB-019"
+  ],
+  "status": "Hazardous-area zoning under the IEC 60079 series is in service in chemical plants and hydrogen stations (standard not opened, it is paid). Not applied to aircraft that we found.",
+  "evidence": "idea",
+  "gain": "Fewer credible ignition sources, to be counted in the SC-021 fault tree.",
+  "cargo_effect_kg": null,
+  "limits": "The SH2IFT tests (HYD-034, via the old card, not opened) saw releases ignite in 60 of 75 cases with no known spark, so for large, forceful releases ignition control cannot be the only barrier. Rated equipment weighs more. Pressurisation needs a reliable gas supply in every phase, including on the water with the fuel cells off. Hot surfaces also ignite hydrogen (autoignition about 500 to 585 C; handbook values differ), so resistors and exhausts need care.",
+  "conflicts": "Conductive carbon-filled printed parts may be weaker than plain ones (PRT cards). Pressurised boxes add weight and gas flow. Hydrogen-filled contactors (EN-021) hold small sealed volumes of hydrogen themselves.",
+  "our_side": "ours",
+  "prepare_now": "Draw the zone map and add gas-group ratings to the parts lists.",
+  "free_test": "Estimate the charge a printed nylon part picks up from airflow and its spark energy against 0.017 mJ with textbook capacitance sums, after checking the method on a published static ignition test.",
+  "later_test": "None needed early.",
+  "kill": "Rated equipment for a zone is too heavy or too large to fit.",
+  "rights": "expired",
+  "rights_note": "Area zoning and bonding are old public practice.",
+  "maturity": "in service",
+  "earliest_year": 2030,
+  "sources": [
+   {
+    "title": "SH2IFT liquid hydrogen release experiments, Gexcon (via old card HYD-034)",
+    "url": "https://www.sintef.no/contentassets/0c6cc3afd7cc40bc9a3a7e9eca370a57/sh2ift-liquid-hydrogen-rpt-experiments-gexcon.pdf",
+    "opened": false
+   },
+   {
+    "title": "Wikipedia: Hydrogen safety",
+    "url": "https://en.wikipedia.org/wiki/Hydrogen_safety",
+    "opened": false
+   }
+  ],
+  "checker_note": "Merged EN-034 (pressurised boxes and intrinsic safety in hydrogen zones), which repeated this card."
+ },
+ {
+  "id": "SC-011",
+  "name": "A hydrogen jet test for firewalls, built like the FAA burner test",
+  "breakthrough": "A standard hydrogen jet flame test, set up like the FAA's kerosene burner test for firewalls, shows whether a firewall or pod fairing survives a hydrogen fire, so hydrogen firewalls can be approved.",
+  "serves": [
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "certification",
+  "today_limit": "A transport aircraft firewall counts as fireproof if it withstands a 2,000 F (1,093 C) flame from a kerosene burner for 15 minutes (general knowledge of the rule). A hydrogen jet flame is hotter at its core, about 2,100 C in air (handbook, est), thinner and less radiant, so the kerosene test may be too harsh in some ways and too mild in others.",
+  "mechanism": "A flame heats a wall by radiation and by hot gas sweeping over it. Kerosene flames carry soot that radiates strongly. Hydrogen flames carry almost none, so they heat mainly where the fast, hot jet strikes, scrubbing away the cooler gas layer next to the wall and locally melting aluminium or stripping coatings. A test that fixes the jet's heat flux and momentum at a set distance reproduces that mechanism.",
+  "how": "A hydrogen nozzle sized like a credible leak (for example 3 mm at 4 bar, est) at a fixed distance from the panel, with heat flux checked on a copper-slug gauge. Panels of titanium, steel and intumescent-coated composite (a coating that swells into an insulating char). Duration set by the hazard analysis, because the system must shut off within a set time.",
+  "depends_on": [
+   "SC-021 to set the jet size and duration",
+   "SC-026 to propose the method to the FAA"
+  ],
+  "status": "The FAA's December 2024 hydrogen roadmap lists fire and explosion among its hazard areas (search summary). A 2022 FAA fire safety conference presentation reviewed onboard hydrogen hazards (found in search, not opened). No hydrogen firewall test standard found.",
+  "evidence": "idea",
+  "gain": "Approval route for hydrogen firewalls, and possibly lighter walls if the jet test proves less severe than the kerosene one (unknown).",
+  "cargo_effect_kg": null,
+  "limits": "Jet flames change with leak size and direction, so one case cannot cover all. A hydrogen-air explosion is a separate hazard.",
+  "conflicts": "None.",
+  "our_side": "both",
+  "prepare_now": "Write the test proposal in the open, inside SC-026.",
+  "free_test": "Simulate a published hydrogen jet flame with measured flame length and heat flux in an open fire code (NIST FDS or OpenFOAM), predicting before reading, to see whether wall heating can be estimated.",
+  "later_test": "Optional, by a fire laboratory: one jet on one panel.",
+  "kill": "The heat flux of a credible hydrogen jet is more than any light firewall material survives for the shut-off time.",
+  "rights": "open",
+  "rights_note": "Test methods are not patentable in themselves in most cases; nozzle and rig designs could be. Needs a patent lawyer's check.",
+  "maturity": "idea",
+  "earliest_year": 2032,
+  "sources": [
+   {
+    "title": "FAA Hydrogen-Fueled Aircraft Safety and Certification Roadmap (page refused our reader; content from search summary)",
+    "url": "https://www.faa.gov/aircraft/air_cert/step/disciplines/propulsion_systems/hydrogen-fueled_aircraft_roadmap",
+    "opened": false
+   },
+   {
+    "title": "Damazo, Onboard hydrogen, FAA Fire Safety conference 2022 (presentation)",
+    "url": "https://www.fire.tc.faa.gov/2022Conference/files/Powerplant_Propulsion_Fire_Protection_III/DamazoOnboardHydrogen/Damazo_OnboardHydrogen_Pres.pdf",
+    "opened": false
+   }
+  ]
+ },
+ {
+  "id": "SC-012",
+  "name": "Kerosene tank flammability shown with the FAA's Monte Carlo model",
+  "breakthrough": "Running the FAA's public flammability model on our wing tanks shows whether the kerosene Sea Duck meets the fuel tank flammability rule without a nitrogen system.",
+  "serves": [
+   "K1",
+   "K2"
+  ],
+  "parameter": "safety",
+  "today_limit": "Part 25 (25.981) limits how much of the fleet's flight time a tank's vapour space may be burnable. Tanks warmed by nearby equipment often need inerting, which adds weight. Our tanks have not been checked.",
+  "mechanism": "Kerosene vapour above the liquid burns only in a band of fuel temperatures, starting near the fuel's flash point (at least 38 C by specification, general knowledge) and ending some tens of degrees higher, with the band shifting down as height rises. A Monte Carlo model draws thousands of flights with random ground temperatures, flash points and flight lengths, follows the fuel temperature through each, and counts the share of time inside the band. Wing tanks lose heat quickly through their large skins in cold air, so they usually score low.",
+  "how": "Enter our tank shape, skin area, heat sources (none near the wing tanks if engines and power units are away), fuel load, the benchmark trip, and ground temperatures for the Ecuadorian departure airport. Compare the result with the rule's limit.",
+  "depends_on": [
+   "HS-042 wing tanks",
+   "HS-043 fuel bags if any kerosene goes in the hull"
+  ],
+  "status": "The FAA has published a Fuel Tank Flammability Assessment Method and user's manual (general knowledge; not opened, and its current download was not checked).",
+  "evidence": "study",
+  "gain": "May avoid a nitrogen system of tens of kg (est).",
+  "cargo_effect_kg": [
+   0,
+   40
+  ],
+  "limits": "Hot tropical ramps warm the fuel before takeoff, and fleet statistics may not fit one route.",
+  "conflicts": "Kerosene bags in a warm hull (HS-043) raise flammability.",
+  "our_side": "ours",
+  "prepare_now": "Keep heat sources away from kerosene tanks, and add fuel temperature to the tank model.",
+  "free_test": "Run the model's reference case and check it matches the answer in its manual, then run our tanks.",
+  "later_test": "None needed.",
+  "kill": "The wing tanks exceed the limit even with cooling on the ground, so inerting is required.",
+  "rights": "open",
+  "rights_note": "US government method; terms of use to be checked.",
+  "maturity": "in service",
+  "earliest_year": 2028,
+  "sources": []
+ },
+ {
+  "id": "SC-013",
+  "name": "Crash safety case built on hydrogen's short, rising fire",
+  "breakthrough": "A survivable-crash safety case can count on spilled liquid hydrogen boiling off, rising and burning out within tens of seconds, as Lockheed's 1981 study for NASA calculated, instead of the minutes-long pool fire of kerosene.",
+  "serves": [
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "safety",
+  "today_limit": "Post-crash fire protection and the 90-second evacuation demonstration (general knowledge) were set for kerosene pool fires, which spread widely and burn for minutes. No rule gives credit for a fuel that leaves the scene quickly.",
+  "mechanism": "Liquid hydrogen boils at 20 K, so ground or water at about 290 K boils it within seconds, and the vapour becomes lighter than air once it warms a few kelvin. The burnable cloud therefore rises instead of spreading along the ground, and any fire is short because its fuel leaves. Hydrogen flames carry almost no soot, so they radiate less heat sideways to the hull and to people. Kerosene instead spreads as a pool that burns for as long as fuel remains.",
+  "how": "Apply the study's method to our aircraft: spill size equal to the pod contents at the time of the crash, then spread, boil-off, cloud rise and fire duration. Keep the pod above and behind the cabin so a rising fire moves away from the exits, and show that the cabin wall and windows last through the fire.",
+  "depends_on": [
+   "HS-028 crash mounts",
+   "HF-039 breakaway valves",
+   "SC-014 checked spill model"
+  ],
+  "status": "NASA CR-165525 (Brewer and others, Lockheed-California, December 1981) judged liquid hydrogen safer than liquid methane, Jet A and JP-4 in the crash cases it studied. For a survivable crash spilling about half the fuel of a 400-passenger aircraft (12,600 kg of hydrogen), it calculated a spread radius of 35 m, boil-off in 32 s and a fire that burns itself out in about 22 s, against about 63 s for liquid methane and more than 10 minutes for JP-4. The authors call the work preliminary and ask for experiments to validate it (read from the scanned report's summary; on our check of its machine-read text, 12,600 kg, 35 m, about 63 s for methane, more than 10 minutes for JP-4 and the word 'preliminary' are legible, while the hydrogen times are garbled).",
+  "evidence": "study",
+  "gain": "Fire duration near the hull of tens of seconds rather than minutes (study estimate for a large aircraft; not yet calculated for ours).",
+  "cargo_effect_kg": null,
+  "limits": "Hydrogen-air clouds can explode if partly confined, for example between pod, wing and hull, which a kerosene pool fire does not do. On water, the SH2IFT tests (HYD-034) saw frequent ignition and pressure pulses. The 1981 results are calculations, and they assumed tanks inside a fuselage rather than a pod above the wing.",
+  "conflicts": "A pod above the wing puts the rising cloud next to the wing and engines; trade with HS-028 placement.",
+  "our_side": "ours",
+  "prepare_now": "Place the pod and vents so a rising plume moves away from the exits, and add the spill cases to the hazard list.",
+  "free_test": "We have already read the report's main table, so reproducing it is not blind. Reproduce the 12,600 kg case with our own spill script (SC-014) and say so, then predict one of the report's other cases (the taxi collision or the liquid methane case) before reading its numbers.",
+  "later_test": "None needed early.",
+  "kill": "After SC-014's validation, our model shows a partly confined cloud between pod, wing and hull that can explode in a survivable crash.",
+  "rights": "open",
+  "rights_note": "Published 1981 government report; the layout choices are design, not patented methods.",
+  "maturity": "idea",
+  "earliest_year": 2032,
+  "sources": [
+   {
+    "title": "Brewer and others, Assessment of crash fire hazard of LH2 fueled aircraft, NASA CR-165525, Lockheed-California, December 1981",
+    "url": "https://ntrs.nasa.gov/citations/19830002825",
+    "opened": true
+   },
+   {
+    "title": "SH2IFT liquid hydrogen release experiments, Gexcon (via old card HYD-034)",
+    "url": "https://www.sintef.no/contentassets/0c6cc3afd7cc40bc9a3a7e9eca370a57/sh2ift-liquid-hydrogen-rpt-experiments-gexcon.pdf",
+    "opened": false
+   },
+   {
+    "title": "Damazo, Onboard hydrogen, FAA Fire Safety conference 2022 (presentation)",
+    "url": "https://www.fire.tc.faa.gov/2022Conference/files/Powerplant_Propulsion_Fire_Protection_III/DamazoOnboardHydrogen/Damazo_OnboardHydrogen_Pres.pdf",
+    "opened": false
+   }
+  ],
+  "checker_note": "Opened the NASA record and the scanned report. The abstract gives no figures; the summary table confirms most of the numbers, but the 32 s and 22 s for hydrogen could not be read in the machine text."
+ },
+ {
+  "id": "SC-014",
+  "name": "Blind predictions of published hydrogen spills with a small open model",
+  "breakthrough": "A short open script that predicts how a liquid hydrogen spill spreads, boils and rises, checked blind against published spills on land and water, gives evidence for crash and ramp cases without new experiments.",
+  "serves": [
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "certification",
+  "today_limit": "We have no checked spill model. Large codes exist but need large computers, and the project has no measure of how well any of them predicts liquid hydrogen spills.",
+  "mechanism": "The pool spreads under gravity like a thin current while heat from the ground or water boils it. On water a vapour layer forms under the liquid at first (film boiling, the effect that makes water drops dance on a hot pan) and limits the heat flow. On ground the heat flow falls as the ground chills, roughly with one over the square root of time. The vapour then mixes with air and warms, and once warmer than about 22 K (est) it rises. A model of these three steps with a few constants runs in seconds on a laptop, and its constants can be checked against tests.",
+  "how": "Python script: pool spread with a heat-flow law, then a puff or plume model that draws in air. Outputs: pool radius, time to boil off, burnable cloud size and height over time. Validation cases: Lockheed's 1981 case (SC-013, not blind), the SH2IFT releases on water (HYD-034), and any further published spill tests (SC-044). Each prediction file is hashed before its result is read, as in the project's validation cases.",
+  "depends_on": [
+   "SC-013",
+   "HYD-034",
+   "SC-044 library of old tests",
+   "validation/ case layout"
+  ],
+  "status": "Integral spill and boil-off models for liquid hydrogen have been published (general knowledge; none opened). The project has not run one.",
+  "evidence": "study",
+  "gain": "A checked spill tool for crash, ditching and ramp cases.",
+  "cargo_effect_kg": null,
+  "limits": "An integral model ignores terrain, gusts and the sudden boiling bursts on water seen in SH2IFT. It can bound the hazard, not map it in detail.",
+  "conflicts": "None.",
+  "our_side": "ours",
+  "prepare_now": "Set up a validation folder for the spill model with prediction-first files.",
+  "free_test": "This card is the free test: predict the SH2IFT pool and cloud measurements before reading them, then record the misses.",
+  "later_test": "None needed.",
+  "kill": "Misses larger than a factor of 2 on cloud size in the blind cases, with no physical fix that is not tuning.",
+  "rights": "open",
+  "rights_note": "Our own script, published under the project's licences.",
+  "maturity": "idea",
+  "earliest_year": 2027,
+  "sources": [
+   {
+    "title": "SH2IFT liquid hydrogen release experiments, Gexcon (via old card HYD-034)",
+    "url": "https://www.sintef.no/contentassets/0c6cc3afd7cc40bc9a3a7e9eca370a57/sh2ift-liquid-hydrogen-rpt-experiments-gexcon.pdf",
+    "opened": false
+   },
+   {
+    "title": "Brewer and others, Assessment of crash fire hazard of LH2 fueled aircraft, NASA CR-165525, Lockheed-California, December 1981",
+    "url": "https://ntrs.nasa.gov/citations/19830002825",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "SC-015",
+  "name": "Dump the liquid hydrogen through the vent mast before a forced landing",
+  "breakthrough": "Emptying most of the liquid hydrogen through a high, rearward mast in the minutes before a forced landing leaves little fuel to spill on impact, and brings the aircraft below its water landing weight.",
+  "serves": [
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "safety",
+  "today_limit": "Kerosene transports may jettison fuel to reach a safe landing weight (25.1001). F2 leaves with up to 821 kg of hydrogen in the pod, so a forced landing early in the flight finds most of it still aboard, and the water landing limit is 15,100 kg (AP-026).",
+  "mechanism": "Liquid released into a fast airstream breaks into droplets that boil almost at once, because the air is about 270 K warmer than the liquid. The gas warms, becomes lighter than air and trails behind and upward, so the burnable zone forms behind and above the aircraft and thins within a distance that can be calculated. Releasing at a high point behind the propellers and engines keeps the cloud away from ignition sources.",
+  "how": "A dump valve on the pod's fill and drain line, piped to a mast at the pod tail. Emptying 821 kg in about 8 minutes needs about 1.7 kg/s (our sum), pushed out by tank gas pressure (HF-018). Allowed only above a set height and speed, and in straight flight.",
+  "depends_on": [
+   "HS-032 vent mast",
+   "HF-018 tank pressurisation",
+   "SC-014 cloud sums"
+  ],
+  "status": "A 1970s Lockheed study for NASA on liquid hydrogen fuel systems for subsonic transports has a section titled Fuel Jettison; we saw only the heading in a search result, not its findings. No test found.",
+  "evidence": "idea",
+  "gain": "Fuel left to spill in a forced landing cut from up to 821 kg to a reserve amount (est).",
+  "cargo_effect_kg": null,
+  "limits": "Dumping takes minutes, so a sudden emergency leaves no time. The trailing cloud could reach the tail or an engine intake in a turn, and lightning or static at the mast could light it. Fuel needed to reach land is thrown away.",
+  "conflicts": "Reduces the fuel that SC-013's case has to handle. Adds loads on the HS-032 mast.",
+  "our_side": "ours",
+  "prepare_now": "Leave room for a dump line and valve in the pod tail, and add the dump case to the hazard list.",
+  "free_test": "Estimate droplet boil-off distance and cloud thinning behind the pod with a simple jet-mixing model on a laptop, after checking the model blind against a published cryogenic spray in a crossflow.",
+  "later_test": "Optional, much later: water or liquid nitrogen dump from a scale model in a wind tunnel.",
+  "kill": "The burnable cloud reaches the tail or the engine intakes in any normal flight attitude.",
+  "rights": "unknown",
+  "rights_note": "Fuel jettison is old public practice and liquid hydrogen jettison was discussed in a 1970s NASA contractor report. Needs a patent lawyer's check.",
+  "maturity": "idea",
+  "earliest_year": 2034,
+  "sources": [
+   {
+    "title": "Lockheed study for NASA of LH2 fuel systems for subsonic transports (found in search; contents list only)",
+    "url": "https://ntrs.nasa.gov/api/citations/19780023142/downloads/19780023142.pdf",
+    "opened": false
+   },
+   {
+    "title": "AP-026: a hydrogen Sea Duck designed for the breakthroughs",
+    "url": "analysis/AP-026_breakthrough-sea-duck/README.md",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "SC-016",
+  "name": "Island ramp plan: stop the flow, let it burn, cool around it",
+  "breakthrough": "A ground plan built on stopping the hydrogen supply rather than putting out a hydrogen flame, with safe distances calculated in HyRAM+, lets a small island fire service handle the aircraft without special agents.",
+  "serves": [
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "operations",
+  "today_limit": "Island fire crews are trained for kerosene, where foam smothers a burning pool. Putting out a hydrogen flame while gas still flows leaves an unburnt cloud that can explode when it finds a spark.",
+  "mechanism": "A hydrogen fire stops when its fuel stops, because there is no burning pool, so once the valves close the flame dies within seconds. Water spray cools nearby structure and soaks up radiant heat, but should not be aimed to put the flame out. Safe distances follow from the size of the burnable cloud and the heat at the edge of a jet fire for a stated leak, which HyRAM+ (HYD-035) calculates.",
+  "how": "Remote emergency shut-off from the cockpit and the dock. Ramp plan with a keep-out zone around vents sized in HyRAM+ for the 16 kg/h boil-off and for a 1 g/s leak, no smoking or phones in it, a wind sock, and thermal cameras for the fire crew because hydrogen flames are almost invisible by day. Separation distances also cross-checked against published ground codes such as NFPA 2 (not opened). Boil-off handled by HF-012 or vented through HF-011.",
+  "depends_on": [
+   "HYD-035 HyRAM+",
+   "HF-011 warmed vent",
+   "HF-012 boil-off use",
+   "SC-004 detectors",
+   "Agreement with the island's airport and fire service (contact needs a maintainer's approval)"
+  ],
+  "status": "'Isolate the supply, let it burn, cool around it' is standard hydrogen firefighting advice (general knowledge; not opened). The FAA has a page on hydrogen infrastructure at airports (found in search, not opened).",
+  "evidence": "study",
+  "gain": "An island stop with no special firefighting agents (est).",
+  "cargo_effect_kg": null,
+  "limits": "The shut-off must still work after damage. A fire fed by hundreds of kg left in the pod could last minutes.",
+  "conflicts": "Protected-area rules in the Galápagos may limit venting near wildlife. HF-011 vent placement.",
+  "our_side": "ours",
+  "prepare_now": "Draft the island ramp plan and compute the distances.",
+  "free_test": "Run HyRAM+ for the boil-off vent and a 1 g/s leak, after first reproducing one of its published validation cases.",
+  "later_test": "None needed.",
+  "kill": "The safe distances are larger than the island ramp allows.",
+  "rights": "open",
+  "rights_note": "Procedures and public software; plainly open.",
+  "maturity": "in service",
+  "earliest_year": 2031,
+  "sources": [
+   {
+    "title": "FAA: Hydrogen infrastructure at airports",
+    "url": "https://www.faa.gov/airports/new_entrants/hydrogen_infrastructure",
+    "opened": false
+   },
+   {
+    "title": "AP-026: a hydrogen Sea Duck designed for the breakthroughs",
+    "url": "analysis/AP-026_breakthrough-sea-duck/README.md",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "SC-017",
+  "name": "Blind prediction of the FAA's drop test of a whole ATR 42",
+  "breakthrough": "Predicting the FAA's 2003 drop test of a complete ATR 42 airliner before reading its measured accelerations shows whether an open crash model can stand in for a full-scale crash test of an aircraft our size.",
+  "serves": [
+   "K1",
+   "K2",
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "certification",
+  "today_limit": "Full-scale crash tests need a whole fuselage and a drop rig. We have no crash model checked against a real aircraft.",
+  "mechanism": "A crash model turns the falling structure's motion energy into crushing of the lower fuselage, seat legs and occupants. The deceleration people feel depends on how far the structure crushes and the force at which it gives way. Explicit finite-element codes step through tiny time steps to follow buckling, tearing and contact, and a well-documented test with known speed and weight checks the whole chain of material models, joints, mesh and contacts at once.",
+  "how": "Build a coarse model of the ATR 42-300 fuselage from public drawings. Test conditions from the summaries: a Part 25 commuter airliner at 33,200 lb (about 15,060 kg), dropped 14 ft onto concrete at 30 ft/s (9.1 m/s) on 30 July 2003, about 630 kJ of motion energy (our sum). Predict floor and seat accelerations and crush depth, hash the prediction, then read the FAA and NASA reports. Its weight is close to our 17,000 kg aircraft.",
+  "depends_on": [
+   "STR-041 open explicit solver, or another",
+   "Public ATR 42 frame geometry",
+   "A coarse mesh that fits an 8 GB laptop (est 200,000 elements, several hours)"
+  ],
+  "status": "The FAA ran a 30 ft/s vertical drop of an ATR 42-300 at its Technical Center on 30 July 2003, and NASA and Army researchers later correlated a finite-element model with the data (search summaries; reports not opened).",
+  "evidence": "measured, source not read",
+  "gain": "A checked crash model for hull floors, seats and pod mounting loads.",
+  "cargo_effect_kg": null,
+  "limits": "A drop onto concrete is not a water impact, so water loads need separate checks. Public fuselage details may be too thin for a fair model, and the test counts as blind only if we predict before reading NASA's correlation.",
+  "conflicts": "Laptop time; the model must stay coarse.",
+  "our_side": "ours",
+  "prepare_now": "Collect public ATR 42 geometry and set up the prediction file.",
+  "free_test": "This card is the free test.",
+  "later_test": "None needed.",
+  "kill": "Floor acceleration missed by more than 50% with a coarse model that cannot be refined within laptop limits.",
+  "rights": "open",
+  "rights_note": "Published government test data and open software.",
+  "maturity": "in service",
+  "earliest_year": 2027,
+  "sources": [
+   {
+    "title": "Abramowitz, FAA commuter aircraft crash test program, FAA fire and cabin safety conference 2007",
+    "url": "https://www.fire.tc.faa.gov/2007Conference/files/Crashworthiness/WedAM/AbramowitzCommuter/AbramowitzCommuterPaper.pdf",
+    "opened": false
+   },
+   {
+    "title": "NASA report on ATR42 drop test analysis (found in search)",
+    "url": "https://ntrs.nasa.gov/api/citations/20040086484/downloads/20040086484.pdf",
+    "opened": false
+   },
+   {
+    "title": "DOT/FAA/AR-08/20 (found in search)",
+    "url": "https://files.library.northwestern.edu/transportation/online/unrestricted/2008/DOT-FAA-AR-08-20.pdf",
+    "opened": false
+   }
+  ]
+ },
+ {
+  "id": "SC-018",
+  "name": "Uncertainty carried up the test pyramid by Bayesian calibration",
+  "breakthrough": "Each level of the test pyramid (test bar, element, sub-assembly) updates a probability model of the analysis error, so that published lower-level tests can replace some full-scale tests with a stated confidence.",
+  "serves": [
+   "K1",
+   "K2",
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "certification",
+  "today_limit": "Structures are approved through a building block of tests, many at large scale. Analysis replaces tests mainly where authorities already trust it, and the uncertainty passed from one level to the next is rarely stated.",
+  "mechanism": "Bayesian calibration, in the method of Kennedy and O'Hagan, treats each test result as the model's prediction plus a model-error term plus test scatter. Every test narrows the probability of the model's inputs and of its error term, and the next level's prediction then carries a calculated spread. If that spread is small at the full-scale level, and the earlier predictions passed blind checks, fewer full-scale tests are needed for the same confidence.",
+  "how": "Python with an open probability library such as PyMC, or a Gaussian-process model in scikit-learn. Start with the V-05 thin-web beam cases already in validation/, then published coupon-to-panel data. Report the predicted spread at each level and compare it with the next level's result.",
+  "depends_on": [
+   "SC-017",
+   "validation/ cases",
+   "SC-020 to carry results into the safety case"
+  ],
+  "status": "Kennedy and O'Hagan published the method in 2001 (not opened). The FAA accepts analysis backed by tests in some areas, such as seat crash analysis under AC 20-146A (our evidence packages report).",
+  "evidence": "study",
+  "gain": "Fewer full-scale tests; how many is unknown.",
+  "cargo_effect_kg": null,
+  "limits": "The error term covers only what lower levels can show. New failure modes that appear only at full scale stay hidden until tested. The authority decides how much credit to give.",
+  "conflicts": "None.",
+  "our_side": "ours",
+  "prepare_now": "Store every test prediction with its uncertainty in one common file format.",
+  "free_test": "Calibrate on the V-05 practice cases, predict the held-back cases with a 90% band, and check that the measurements fall inside it about 90% of the time.",
+  "later_test": "None needed.",
+  "kill": "Across several cases, results fall outside the 90% band far more than 10% of the time.",
+  "rights": "open",
+  "rights_note": "Published statistical method; open software.",
+  "maturity": "lab",
+  "earliest_year": 2028,
+  "sources": [
+   {
+    "title": "Kennedy and O'Hagan, Bayesian calibration of computer models, J. Royal Statistical Society B (2001)",
+    "url": "https://doi.org/10.1111/1467-9868.00294",
+    "opened": false
+   },
+   {
+    "title": "Evidence packages: what to hand over at each step",
+    "url": "docs/research/toolchain/1-evidence-packages.md",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "SC-019",
+  "name": "Hydrogen ventilation CFD checked against the HySafe blind benchmarks",
+  "breakthrough": "Running an open CFD code on the HySafe blind benchmarks of hydrogen releases in a garage-sized room shows whether the tool can be trusted to size vents and find gas pockets in our pod and fuel cell bays.",
+  "serves": [
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "safety",
+  "today_limit": "SC-006's vents depend on simulated gas flow. In early rounds of the blind benchmarks the codes disagreed widely, mostly because of turbulence models and numerical settings (search summary).",
+  "mechanism": "A hydrogen jet draws in air and rises, and in a closed space it builds a layer under the ceiling whose richness depends on how the jet mixes and how vents swap air. CFD solves the flow and the mixing of two gases of very different density, and the answer is sensitive to the turbulence model near walls and to mesh size. A blind case with measured concentrations shows the error of one setup, which can then be reused for our compartments.",
+  "how": "OpenFOAM, already in the project's compute kit, with a buoyant multi-gas solver. Cases: SBEP-V3 (a 1 g/s hydrogen release in a garage, INERIS) and SBEP-V21 (a low-rate helium release in CEA's GARAGE facility, about 0.027 g/s hydrogen equivalent). Mesh sized for 8 GB (est 1 to 2 million cells, several hours).",
+  "depends_on": [
+   "compute/ kit",
+   "SC-006"
+  ],
+  "status": "The HySafe benchmarks are published with measurements. One comparison paper had twelve organisations, ten codes and eight turbulence models, and the spread narrowed in a second phase. An OpenFOAM-based tool, containmentFOAM, has been validated against such cases (search summaries; not opened).",
+  "evidence": "measured, source not read",
+  "gain": "A checked tool for vent sizing and sensor placement.",
+  "cargo_effect_kg": null,
+  "limits": "Garage cases are slow and driven by buoyancy. A pod in flight has fast crossflow, so a forced-ventilation case is needed too.",
+  "conflicts": "Laptop time.",
+  "our_side": "ours",
+  "prepare_now": "Prepare the case files in compute/.",
+  "free_test": "This card is the free test: predict SBEP-V3 sensor readings before reading them.",
+  "later_test": "None needed.",
+  "kill": "Errors over a factor of 2 at the sensors that mesh refinement within laptop limits cannot fix.",
+  "rights": "open",
+  "rights_note": "Published data and open software.",
+  "maturity": "in service",
+  "earliest_year": 2027,
+  "sources": [
+   {
+    "title": "JRC publication repository, HySafe benchmark records",
+    "url": "https://publications.jrc.ec.europa.eu/repository/handle/JRC55564",
+    "opened": false
+   },
+   {
+    "title": "Validation and verification of containmentFOAM CFD simulations in hydrogen safety, Energies 2023",
+    "url": "https://www.mdpi.com/1996-1073/16/16/5993",
+    "opened": false
+   },
+   {
+    "title": "An inter-comparison exercise on the capabilities of CFD models (Ulster)",
+    "url": "https://pure.ulster.ac.uk/en/publications/an-inter-comparison-exercise-on-the-capabilities-of-cfd-models-to-6/",
+    "opened": false
+   }
+  ]
+ },
+ {
+  "id": "SC-020",
+  "name": "A safety case in Git that fails its own check when evidence goes stale",
+  "breakthrough": "Writing the safety case as a linked argument of claims and evidence, stored beside the analyses with a script that fails whenever a claim points to missing, changed or failed evidence, keeps a volunteer-built safety case in step with the design as it changes.",
+  "serves": [
+   "K1",
+   "K2",
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "certification",
+  "today_limit": "Safety cases usually live in documents that drift away from the analyses, so when a result changes nobody sees which claims rested on it.",
+  "mechanism": "Goal Structuring Notation (GSN, a published way to draw safety arguments) breaks a top claim, such as 'one fault never stops both propellers', into smaller claims, each backed by named evidence. If every piece of evidence is a file with a hash and a pass or fail status, as the project's validation cases already are, a script can walk the argument and flag every claim whose evidence has changed or failed. It is the same idea as software tests that run on every change.",
+  "how": "The argument in StrictDoc, already used for requirements, or plain YAML. Links point to validation/ result files and their hashes. A check in the style of tools/check_docs.py lists claims with broken support, and argument diagrams are drawn for reviewers.",
+  "depends_on": [
+   "requirements/*.sdoc",
+   "validation/ cases",
+   "SC-018",
+   "SC-021"
+  ],
+  "status": "GSN has a freely available community standard from the Assurance Case Working Group, and 'dynamic' safety cases updated through a product's life are discussed in research papers (from memory; not opened).",
+  "evidence": "idea",
+  "gain": "Fewer stale claims and quicker reviews.",
+  "cargo_effect_kg": null,
+  "limits": "A script checks links, not whether the reasoning is sound, so people must still review it. Authorities may want their own format.",
+  "conflicts": "None.",
+  "our_side": "ours",
+  "prepare_now": "Choose the format and write the first top claims for the shared power system.",
+  "free_test": "Build the argument for the V-05 validation case, then change its result file and confirm that the check fails.",
+  "later_test": "None needed.",
+  "kill": "Reviewers find the linked format slower to read than a plain report.",
+  "rights": "open",
+  "rights_note": "Published notation and our own scripts.",
+  "maturity": "idea",
+  "earliest_year": 2027,
+  "sources": []
+ },
+ {
+  "id": "SC-021",
+  "name": "Fault tree for 'both propellers lose power', with common causes",
+  "breakthrough": "An open fault tree shows with numbers whether shared fuel cells, one tank and shared cooling can meet the transport rule that a catastrophic failure must be extremely improbable.",
+  "serves": [
+   "K1",
+   "K2",
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "safety",
+  "today_limit": "AP-026 requires that one fault never stops both propellers, but no fault tree exists. Shared parts (one tank, one hydrogen feed, pooled stacks, shared cooling and software) create common causes that a simple two-halves picture hides. FAA guidance for 25.1309 treats catastrophic failures as needing about one in a billion per flight hour (general knowledge).",
+  "mechanism": "A fault tree breaks the top event into AND and OR gates down to basic failures with rates. The minimal cut sets, the smallest combinations that cause the top event, show any single point of failure at once. Common-cause failures, where one root such as dirty hydrogen, a software bug or salt in both air filters hits both halves, are added with a beta factor, a share of each part's failure rate that strikes all copies at once. In a well-separated system these usually dominate the answer. Failure modes and effects analysis (FMEA), a list of what each part can do wrong, supplies the tree's basic events.",
+  "how": "An open fault tree tool such as SCRAM, or a short Python script. Inputs from free failure-rate handbooks where they exist, marked as estimates for new parts. Top events: loss of all thrust, loss of one side's thrust at takeoff, uncontained hydrogen fire. Output: cut sets and probability per flight hour, as ranges. A Python script reads the network as a graph of sources, sections, feeds and motors, removes each part in turn, computes the propeller power left within the converters' limits, and writes the fault tree, so the list is recomputed whenever the design changes. A zonal check makes sure parts that share a place (fire, blade release, water) are not counted as independent.",
+  "depends_on": [
+   "SC-024 zones",
+   "SC-025 two outlets",
+   "FB-036 many modules",
+   "FB-039 battery bridge",
+   "TM-033 separate cooling",
+   "EM-023 split windings",
+   "EN-025",
+   "EN-026",
+   "EN-028",
+   "AVI-006"
+  ],
+  "status": "NASA's Fault Tree Handbook with Aerospace Applications (2002) is public, and SCRAM is an open-source tool (from memory; neither opened).",
+  "evidence": "study",
+  "gain": "Shows which parts must be doubled and which need not be.",
+  "cargo_effect_kg": null,
+  "limits": "Failure rates for new parts such as stacks and cold valves are unknown, so results are ranges. Fault trees miss hazards that come from interactions rather than failures, which STPA (AIE-027) covers.",
+  "conflicts": "May show that pooled fuel cells need more duplication, which costs weight.",
+  "our_side": "ours",
+  "prepare_now": "List every shared part in F2, write its network as a graph with each part's failure modes, and draw the tree.",
+  "free_test": "Reproduce a worked example from the NASA handbook in the tool, working the answer by hand first, then run F2's tree with ranges. Also run the graph script on a published aircraft electrical system with known redundancy, and check that it finds the failure cases the publication lists.",
+  "later_test": "None needed.",
+  "kill": "The common-cause share of the single hydrogen feed alone exceeds the budget for any plausible beta factor, which would force two tanks.",
+  "rights": "open",
+  "rights_note": "Published method and open tools.",
+  "maturity": "in service",
+  "earliest_year": 2027,
+  "sources": [
+   {
+    "title": "AP-026: a hydrogen Sea Duck designed for the breakthroughs",
+    "url": "analysis/AP-026_breakthrough-sea-duck/README.md",
+    "opened": true
+   }
+  ],
+  "checker_note": "Merged EN-031 (single-failure list from a network graph), which repeated this card; serves now includes the kerosene versions."
+ },
+ {
+  "id": "SC-022",
+  "name": "Proof by model checking that no single fault switches off both halves",
+  "breakthrough": "A model checker proves, for every possible combination of inputs, that the power-management software cannot command both halves of the shared power system off after any single sensor or message fault.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "safety",
+  "today_limit": "Software is tested with chosen cases. Rare combinations, such as a stuck sensor during a mode change, go untested, and these are exactly the common causes a shared system has to rule out.",
+  "mechanism": "A model checker explores every reachable state of a logic model rather than a sample. Properties are written as statements that must always hold, for example 'if one half reports a fault, the other half's power command never drops'. The tool either proves the statement or returns a counterexample, a step-by-step trace that breaks it. Faults are modelled as inputs that may take any value, so all single faults are covered at once.",
+  "how": "Write the mode logic (start-up, takeoff, one half failed, ground) in Lustre, a dataflow language, and check it with JKind or Kind 2, open-source model checkers from avionics research. Generate the flight code from the checked model, or compare the two.",
+  "depends_on": [
+   "AVI-007 runtime monitors",
+   "AVI-006 voting computers",
+   "SC-021 to choose the properties"
+  ],
+  "status": "JKind came from Rockwell Collins and the University of Minnesota and is open source (from memory; not opened). Model checking of flight-control mode logic is used in research and industry (general knowledge).",
+  "evidence": "study",
+  "gain": "Removes a class of software common-cause faults.",
+  "cargo_effect_kg": null,
+  "limits": "It proves the model, not the physics or the compiled code. Large models exhaust memory, and a badly chosen property proves the wrong thing.",
+  "conflicts": "None.",
+  "our_side": "ours",
+  "prepare_now": "Write the mode logic as a small state table in the design files.",
+  "free_test": "Model a published two-channel mode logic example in Lustre, plant a known bug, and check that the tool finds it.",
+  "later_test": "None needed.",
+  "kill": "The real logic cannot be expressed or checked within laptop memory.",
+  "rights": "open",
+  "rights_note": "Open-source tools; licences to be checked.",
+  "maturity": "in service",
+  "earliest_year": 2028,
+  "sources": []
+ },
+ {
+  "id": "SC-023",
+  "name": "Fault injection in an open model of the shared power system",
+  "breakthrough": "An open physics model of the fuel cells, converters, power lines and breakers, run with every short and open circuit in turn, shows that protection opens only the faulty part and the other half keeps its propeller turning.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "safety",
+  "today_limit": "Electrical protection is usually tuned on test rigs, and we have none. In DC systems fed by power electronics the converters limit fault current, so a breaker may not trip, or the wrong one trips, unlike older aircraft AC systems.",
+  "mechanism": "When a DC line shorts, the converters cap their current within microseconds while capacitors dump their charge into the fault. Protection must tell a fault from a normal load change using the current, how fast it rises and its direction. A time-based model built from each part's equations shows what every protective device sees, so settings can be checked for selectivity: the device nearest the fault opens first.",
+  "how": "OpenModelica with an electrical library, or a simple circuit solver in Python. Parts: two fuel cell halves with published voltage-current curves, averaged boost converters, the DC lines, solid-state breakers and motor drives. Fault list from SC-021.",
+  "depends_on": [
+   "FB-032 converters",
+   "FB-034 direct wiring option",
+   "EM-023",
+   "EM-024",
+   "SC-021"
+  ],
+  "status": "OpenModelica is an open-source modelling tool (general knowledge). We found no published model of a shared fuel cell aircraft power system.",
+  "evidence": "idea",
+  "gain": "Protection settings checked before any hardware exists.",
+  "cargo_effect_kg": null,
+  "limits": "Averaged converter models miss switching detail, and arcing faults are hard to model.",
+  "conflicts": "None.",
+  "our_side": "ours",
+  "prepare_now": "Draw F2's single-line electrical diagram.",
+  "free_test": "Model a published DC microgrid fault test and predict its peak fault current before reading it.",
+  "later_test": "None needed.",
+  "kill": "The model cannot match a published fault case within 30% of its peak current.",
+  "rights": "open",
+  "rights_note": "Open software and our own models.",
+  "maturity": "idea",
+  "earliest_year": 2028,
+  "sources": []
+ },
+ {
+  "id": "SC-024",
+  "name": "Each half of the power system in its own fire and fragment zone",
+  "breakthrough": "Placing each half of the fuel cells, converters and hydrogen feed in its own zone, outside the paths of engine and propeller fragments and behind its own firewall, means one fire, leak or burst cannot reach both halves.",
+  "serves": [
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "safety",
+  "today_limit": "Pooled fuel cells save weight, but if both halves share one bay, one fire or one fragment hits both, and electrical independence counts for nothing.",
+  "mechanism": "Zonal safety analysis asks what sits physically near what: heat, fluids, vibration and fragments. Rotor-burst guidance (FAA AC 20-128A, not read here) gives fragment paths as zones fanning out from the rotor's plane, and AP-026 already uses 15 degrees each side of the propellers. Two zones split by a firewall and by distance mean one event must cross a barrier to stop both halves.",
+  "how": "One fuel cell half in each nacelle, or each side of the hull, joined only at the DC lines through breakers. Separate hydrogen routes to each half (SC-025). Fragment zones of the propellers and, for H1, the turbine discs drawn on the 3D model, and hull floor zones checked for water-impact damage.",
+  "depends_on": [
+   "SC-025",
+   "TM-033",
+   "HS-031",
+   "AP-026 layout"
+  ],
+  "status": "Zonal and rotor-burst analyses are standard for transport aircraft (general knowledge).",
+  "evidence": "study",
+  "gain": "Removes physical common causes; the size of the benefit comes from SC-021.",
+  "cargo_effect_kg": [
+   -30,
+   0
+  ],
+  "limits": "Some parts stay shared, such as the tank and pod, so they must be shown not to fail, as a structure is.",
+  "conflicts": "Clashes with FB-024 (one air supply for two stacks) if those stacks end up in different halves, and with balance if stacks move. Longer cables and lines cost weight (est up to 30 kg).",
+  "our_side": "ours",
+  "prepare_now": "Draw the zones on the 17-tonne model.",
+  "free_test": "Overlay published fragment-zone angles on the layout and list every part inside each zone.",
+  "later_test": "None needed.",
+  "kill": "No layout keeps each half out of the other's zones for less than about 200 kg (est).",
+  "rights": "open",
+  "rights_note": "Standard practice.",
+  "maturity": "in service",
+  "earliest_year": 2028,
+  "sources": [
+   {
+    "title": "AP-026: a hydrogen Sea Duck designed for the breakthroughs",
+    "url": "analysis/AP-026_breakthrough-sea-duck/README.md",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "SC-025",
+  "name": "One tank, two outlets, two feed lines",
+  "breakthrough": "Two separate outlets on the single pod tank, each with its own shut-off valve, line and route, mean no single valve, line or blockage can starve both halves of the power system.",
+  "serves": [
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "safety",
+  "today_limit": "AP-026 uses one tank. One outlet and one feed line would be a single point of failure, for example a stuck valve or a plug of frozen air.",
+  "mechanism": "Doubling helps only if the failures are independent. Two outlets at separate points, each with its own sump (HF-044), avoid one blockage stopping both. Two lines on different routes avoid one impact or fire cutting both. A normally closed cross-connect lets either line feed both halves, and excess-flow valves on each line (HF-039) close only a broken line.",
+  "how": "Two outlet sumps at the tank bottom about 1 m apart (est), each with a bellows-sealed valve (HF-035). Lines through separate paths in the pylon and separate wing ducts, with the cross-connect in the hull. Extra weight about 10 to 25 kg (est).",
+  "depends_on": [
+   "HF-044 sump",
+   "HF-035 valves",
+   "HF-039 excess-flow valves",
+   "SC-024 zones"
+  ],
+  "status": "Separate feeds with a cross-feed are standard in kerosene twin aircraft (general knowledge). We did not search for a liquid hydrogen design with two outlets.",
+  "evidence": "idea",
+  "gain": "Removes a single point of failure in the feed.",
+  "cargo_effect_kg": [
+   -25,
+   -10
+  ],
+  "limits": "The tank itself stays shared, so a rupture or dirty fuel affects both halves.",
+  "conflicts": "More cold joints mean more leak points (SC-001) and more heat leak.",
+  "our_side": "ours",
+  "prepare_now": "Add the second outlet to the tank model and the pod layout.",
+  "free_test": "In the SC-021 fault tree, compare loss-of-feed probability with one and two outlets, including a common-cause factor.",
+  "later_test": "None needed.",
+  "kill": "The fault tree shows common causes such as dirty fuel or lost tank pressure dominate, so the second outlet buys almost nothing.",
+  "rights": "expired",
+  "rights_note": "Doubled fuel feeds are old public practice. Needs a patent lawyer's check.",
+  "maturity": "in service",
+  "earliest_year": 2030,
+  "sources": [
+   {
+    "title": "AP-026: a hydrogen Sea Duck designed for the breakthroughs",
+    "url": "analysis/AP-026_breakthrough-sea-duck/README.md",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "SC-026",
+  "name": "Draft hydrogen special conditions written in the open",
+  "breakthrough": "A public, rule-by-rule draft of how each Part 25 fuel, fire and powerplant rule should read for liquid hydrogen and fuel cells gives the FAA a ready starting text, and lets our design meet it from the start.",
+  "serves": [
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "certification",
+  "today_limit": "The FAA's hydrogen roadmap (December 2024) says existing airworthiness standards did not envision fuel cells or hydrogen engines (search summary). Each applicant waits for special conditions: ZeroAvia's electric engine took 22 months from application to final special conditions (our certification report).",
+  "mechanism": "Under 14 CFR 21.16 the FAA writes special conditions when the rules do not cover a novel feature, and they must give a level of safety equal to the existing rules. Asking of each existing rule which hazard it controls (for example 25.963 tank crash loads, 25.981 ignition in tanks, 25.863 flammable fluid fire zones, 25.1189 shut-off) lets a hydrogen version keep the same safety goal with hydrogen's properties. A complete public draft with its reasons shortens the authority's work and shows gaps early.",
+  "how": "A table per rule: the hazard it addresses, why the kerosene wording fails for hydrogen, proposed text, means of showing compliance, and our evidence. Published as dated prior art, and including SC-011's firewall test and SC-013's crash fire case.",
+  "depends_on": [
+   "SC-011",
+   "SC-013",
+   "SC-021",
+   "docs/research/certification-path.md",
+   "A maintainer's approval before any contact with the FAA"
+  ],
+  "status": "The FAA published its roadmap in December 2024 (search summary; the page refused our reader). Universal Hydrogen announced an FAA G-1 issue paper, the document that sets out a certification basis, for its fuel cell powertrain in September 2023 (press release found in search, not opened).",
+  "evidence": "idea",
+  "gain": "Months saved in certification (unknown).",
+  "cargo_effect_kg": null,
+  "limits": "The FAA writes its own conditions, so ours is only a proposal.",
+  "conflicts": "None.",
+  "our_side": "ours",
+  "prepare_now": "Start the table with the twenty most relevant rules.",
+  "free_test": "Write our method's topic list for an electric engine first, then compare it with the FAA's published final special conditions for ZeroAvia's ZA601 (March 2026) to see whether the method finds the topics the FAA covered.",
+  "later_test": "None needed.",
+  "kill": "The FAA's later hydrogen conditions differ from our draft on most topics, which would show the method does not predict them.",
+  "rights": "open",
+  "rights_note": "Regulatory text proposals are not patentable.",
+  "maturity": "idea",
+  "earliest_year": 2027,
+  "sources": [
+   {
+    "title": "FAA Hydrogen-Fueled Aircraft Safety and Certification Roadmap (page refused our reader; content from search summary)",
+    "url": "https://www.faa.gov/aircraft/air_cert/step/disciplines/propulsion_systems/hydrogen-fueled_aircraft_roadmap",
+    "opened": false
+   },
+   {
+    "title": "Universal Hydrogen receives G-1 from the FAA (press release)",
+    "url": "https://www.businesswire.com/news/home/20230914922228/en/Universal-Hydrogen-Receives-G-1-from-the-FAA-Marking-Key-Step-in-Establishing-the-Certification-Standards-for-Hydrogen-Powered-Flight",
+    "opened": false
+   },
+   {
+    "title": "Certification path",
+    "url": "docs/research/certification-path.md",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "SC-027",
+  "name": "Kerosene type certificate first, hydrogen later as a changed product",
+  "breakthrough": "Certifying the kerosene Sea Duck first, and then the hydrogen versions as a major change under the changed-product rule, lets the hydrogen work reuse the findings for the unchanged hull, wing and systems.",
+  "serves": [
+   "K1",
+   "K2",
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "certification",
+  "today_limit": "Certifying a new airframe and a new fuel together doubles the unknowns, and a delay in hydrogen rules would hold up the whole aircraft.",
+  "mechanism": "Under 14 CFR 21.101, the changed-product rule, a changed design must meet the latest rules in the areas that change, while unchanged areas may in many cases keep the original basis. If the airframe is built from the start with the hydrogen version's pod mounts, wing-top structure and nacelle space, as AP-026 keeps them, the change is mainly the pod and the power system, and most structural and water-handling evidence carries over.",
+  "how": "Design the airframe with the hydrogen loads included, such as the pod mountings for 9 g forward. Certify K1, then prepare H1 or F2 as an amended type certificate.",
+  "depends_on": [
+   "AP-026 airframe provisions",
+   "SC-026"
+  ],
+  "status": "Hydrogen and electric conversions of existing aircraft by supplemental type certificate are being pursued, for example by ZeroAvia (general knowledge; not opened).",
+  "evidence": "idea",
+  "gain": "An earlier certified product, and evidence on the kerosene aircraft that the hydrogen versions reuse.",
+  "cargo_effect_kg": null,
+  "limits": "If the change is large, for example a new balance range, the authority may treat it as a new type. K1 carries mounting provisions it does not use, estimated at 20 to 100 kg.",
+  "conflicts": "Costs K1 some empty weight.",
+  "our_side": "ours",
+  "prepare_now": "Keep a list of hydrogen provisions on K1 and their weight.",
+  "free_test": "Read 21.101 on the free eCFR and sort each F2 change into changed or unchanged areas, then count how many airframe findings would carry over.",
+  "later_test": "None needed.",
+  "kill": "The sort shows most airframe areas count as changed.",
+  "rights": "open",
+  "rights_note": "Regulatory strategy; nothing to patent.",
+  "maturity": "in service",
+  "earliest_year": 2030,
+  "sources": [
+   {
+    "title": "14 CFR 21.101, Designation of applicable regulations (eCFR)",
+    "url": "https://www.ecfr.gov/current/title-14/section-21.101",
+    "opened": false
+   },
+   {
+    "title": "AP-026: a hydrogen Sea Duck designed for the breakthroughs",
+    "url": "analysis/AP-026_breakthrough-sea-duck/README.md",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "SC-028",
+  "name": "Test bars printed beside every part, with the print file locked by its hash",
+  "breakthrough": "Every printed flight part is printed beside small test bars from the same file, filament reel and printer, and the file's fingerprint is stored with the part's serial number, so each part carries its own proof that the process stayed in control.",
+  "serves": [
+   "K1",
+   "K2",
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "certification",
+  "today_limit": "Printed plastics and composites vary with the printer, filament batch, room humidity and nozzle wear. Testing finished parts destroys them, and design values cover only the process that made them.",
+  "mechanism": "Most of a printed part's variation comes from conditions shared by everything on the same plate at the same time: wet filament, chamber and nozzle temperature, and layer time. Bars printed in the same job see the same conditions, so their strength tracks the part's. A cryptographic hash is a fingerprint of the file that changes if anything in it changes, so it proves the part came from the approved file without edits. The printer's logs of temperatures and layer times are stored under the same serial number.",
+  "how": "Each job adds 3 to 5 bars at the plate corners, for pulling and for between-layer strength (est). Bars are pulled on a low-cost tester (PRT-041) and judged against the shared design values. The part carries a QR code linking to its record in Git: file hash, reel batch, dryer log, printer serial, logs and bar results.",
+  "depends_on": [
+   "PRT-035 shared design values",
+   "PRT-039 rulebooks",
+   "PRT-041 tester",
+   "SC-029",
+   "SC-030"
+  ],
+  "status": "Witness specimens are a usual process control in printed-metal rules such as NASA-STD-6030 (PRT-039; standard not opened in this session). We found no plastic print network that records file hashes for flight parts.",
+  "evidence": "idea",
+  "gain": "Each part's process checked and bad batches caught.",
+  "cargo_effect_kg": null,
+  "limits": "Corner bars may run cooler or warmer than the part's centre, and thick parts cool differently. Bars do not find a void inside the part.",
+  "conflicts": "Uses printer time.",
+  "our_side": "ours",
+  "prepare_now": "Define the record format and the bar shapes.",
+  "free_test": "Using a published data set of printed bar strengths with their build positions, check whether corner bars predict centre bars within the scatter.",
+  "later_test": "Optional: print a part with bars on a home printer and compare.",
+  "kill": "Data show bar strength tracks part strength only weakly (correlation below about 0.5, est).",
+  "rights": "open",
+  "rights_note": "Witness testing is old public practice; hashing is public. Published as our prior art.",
+  "maturity": "idea",
+  "earliest_year": 2027,
+  "sources": []
+ },
+ {
+  "id": "SC-029",
+  "name": "Design values set by the weakest printer, not the average",
+  "breakthrough": "Pooling test data from many printers with statistics that keep the difference between printers as its own term gives design values that hold for every printer in the network, and shows which printers to stop using.",
+  "serves": [
+   "K1",
+   "K2",
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "empty weight",
+  "today_limit": "Design values assume one process. Treating many small printers as if they were one hides a weak printer and makes the statistics misleading.",
+  "mechanism": "Analysis of variance splits the scatter into a within-printer and a between-printer part. A B-basis value, the strength that 90% of parts exceed with 95% confidence, computed with a between-printer term falls when printers differ, so the whole network has a reason to tighten its process. A printer whose average falls outside the network's limits fails an equivalence check and stops making flight parts until fixed. Composite material handbooks treat material batches the same way (general knowledge).",
+  "how": "Each new printer prints a qualification set (for example 18 bars per property, est) and must pass equivalence tests on the mean and the lowest value against the shared database. After that, SC-028 bars feed a control chart for each printer. Published as a small script with tests.",
+  "depends_on": [
+   "STR-042 NCAMP shared data",
+   "PRT-035",
+   "SC-028"
+  ],
+  "status": "NCAMP shared databases with equivalence testing are accepted by the FAA for composites (STR-042). Machine-to-machine scatter in printed metals is widely reported (general knowledge). We know of no network of small printers qualified this way.",
+  "evidence": "idea",
+  "gain": "Design values valid for every approved printer.",
+  "cargo_effect_kg": null,
+  "limits": "Needs many tests, and low-cost printers may never meet tight limits.",
+  "conflicts": "If printers differ widely, the lower design values add weight.",
+  "our_side": "ours",
+  "prepare_now": "Write the statistics as a small tested script.",
+  "free_test": "Apply the method to a published multi-laboratory data set of printed specimens and calculate how far the basis value drops compared with pooling everything as one.",
+  "later_test": "None needed early.",
+  "kill": "Between-printer scatter is so large that the design values fall below what the parts need.",
+  "rights": "open",
+  "rights_note": "Published statistics.",
+  "maturity": "idea",
+  "earliest_year": 2027,
+  "sources": []
+ },
+ {
+  "id": "SC-030",
+  "name": "Layer bond strength predicted from each layer's temperature history",
+  "breakthrough": "A healing model that turns each layer's temperature history into a predicted bond strength lets the printer flag, while printing, any region where layers did not fuse well enough.",
+  "serves": [
+   "K1",
+   "K2",
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "empty weight",
+  "today_limit": "Printed plastic is weakest between layers. The bond depends on how long the interface stayed hot enough for polymer chains to cross it, which changes with part size, layer time and draughts, and is checked today only by breaking bars afterwards.",
+  "mechanism": "When a hot new layer lands on a cooler one, the long polymer chains near the boundary wriggle across it in a snake-like motion called reptation. Bond strength grows with the time spent above the glass transition temperature, roughly as the fourth root of that time until full strength is reached (Wool's healing theory, general knowledge). Adding up the healing rate over the temperature history of each layer gives a predicted degree of bonding.",
+  "how": "A fast one-dimensional heat model of each layer from the G-code timing, plus chamber and bed temperatures, and optionally an infrared thermometer on the print head. Layers below a set degree of healing are flagged, and the slicer slows down or preheats (PRT-009). Calibrated with SC-028 bars.",
+  "depends_on": [
+   "PRT-009 heating the last layer",
+   "SC-028 bars",
+   "Material data for the filament"
+  ],
+  "status": "Published models of between-layer bonding in extrusion printing exist (general knowledge; none opened).",
+  "evidence": "study",
+  "gain": "Fewer weak parts, and confidence in thicker parts.",
+  "cargo_effect_kg": null,
+  "limits": "Nylons crystallise, which the simple theory fits less well, and the fibres in composite filaments change the healing.",
+  "conflicts": "None.",
+  "our_side": "ours",
+  "prepare_now": "Log layer times and temperatures on every print.",
+  "free_test": "Predict the trend of between-layer strength against nozzle temperature in a published study before reading its curve.",
+  "later_test": "Optional prints at three nozzle temperatures on a home printer.",
+  "kill": "Predicted and measured trends go in opposite directions for carbon-filled nylon.",
+  "rights": "open",
+  "rights_note": "Published physics; our code is open.",
+  "maturity": "lab",
+  "earliest_year": 2028,
+  "sources": []
+ },
+ {
+  "id": "SC-031",
+  "name": "Photo measurement with coded targets to prove sections match the drawing",
+  "breakthrough": "Photographs from an ordinary camera, with printed coded targets stuck on each assembled section, measure it in 3D to a fraction of a millimetre per metre (est) and show that it matches the design before it is joined.",
+  "serves": [
+   "K1",
+   "K2",
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "certification",
+  "today_limit": "Many small printed parts joined into large sections stack up small errors. Checking a 3 m section normally needs a measuring machine or laser tracker that small workshops do not have.",
+  "mechanism": "Photogrammetry finds the same points in many photos taken from different angles and solves for their 3D positions by triangulation, adjusting all cameras and points together (bundle adjustment). Coded targets, printed patterns each carrying a unique code, are found automatically to a fraction of a pixel. A measured scale bar fixes the size. Accuracy improves with the number of photos and the spread of angles.",
+  "how": "Paper coded targets, a carbon-fibre scale bar checked against a reference, and 100 to 200 photos per section (est). Open software such as OpenCV for the targets and COLMAP or AliceVision for the adjustment. Deviations from the CAD go into the part record (SC-028).",
+  "depends_on": [
+   "SC-028 part records",
+   "A calibrated scale bar"
+  ],
+  "status": "Industrial photogrammetry is used in aircraft assembly (general knowledge; no source opened). The accuracy of the open software was not checked.",
+  "evidence": "maker's claim",
+  "gain": "Shape checks of large sections without costly machines.",
+  "cargo_effect_kg": null,
+  "limits": "Shiny or dark surfaces, poor light and few angles reduce accuracy. Plastic parts grow and shrink with temperature during the measurement.",
+  "conflicts": "None.",
+  "our_side": "ours",
+  "prepare_now": "Add target positions to the CAD of each section.",
+  "free_test": "Photograph a printed frame of known size and compare the measured lengths with a caliper.",
+  "later_test": "Optional: measure a printed section and repeat to see the scatter.",
+  "kill": "Repeat measurements of the same section differ by more than its tolerance, for example 1 mm over 3 m (est).",
+  "rights": "open",
+  "rights_note": "Old public method and open software.",
+  "maturity": "in service",
+  "earliest_year": 2027,
+  "sources": []
+ },
+ {
+  "id": "SC-032",
+  "name": "One production approval for many printing sites",
+  "breakthrough": "One quality system that controls every printing site as a supplier, with the same files, checks and records, would let many small printers make parts for a certified aircraft.",
+  "serves": [
+   "K1",
+   "K2",
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "certification",
+  "today_limit": "Production approval is granted to a company with a quality system. A loose network of small printers has none, so its parts cannot go on a certified aircraft.",
+  "mechanism": "Under 14 CFR 21.137, a production approval holder's quality system must include supplier control, so that every supplier's parts conform to the approved design and the holder checks them. If each printer is a controlled supplier, with a qualified process (SC-029), test bars (SC-028), file hashes and audits, the holder can show conformity for each part. Aircraft makers already buy parts from hundreds of shops in this way.",
+  "how": "A small company or foundation holds the approval, and sites sign supplier agreements. Audits run remotely through printer logs and cameras (PRT-029), plus visits. Parts go to one inspection point for final checks (SC-031).",
+  "depends_on": [
+   "SC-028",
+   "SC-029",
+   "SC-031",
+   "A legal entity, which is a maintainer decision"
+  ],
+  "status": "Supplier control under a production approval is standard (general knowledge). We know of no network of small printers under one approval.",
+  "evidence": "idea",
+  "gain": "Low-cost manufacture for the aircraft family.",
+  "cargo_effect_kg": null,
+  "limits": "Audits and records take effort, and the authority may limit which parts suppliers may make.",
+  "conflicts": "The effort falls on volunteers, and a legal entity is needed.",
+  "our_side": "ours",
+  "prepare_now": "Outline the quality system in the project files.",
+  "free_test": "Read 21.137 on the free eCFR, map each required element to a project file or script, and list the gaps.",
+  "later_test": "None needed.",
+  "kill": "The authority requires supplier audits that a volunteer network cannot meet.",
+  "rights": "open",
+  "rights_note": "Regulatory process; nothing to patent.",
+  "maturity": "idea",
+  "earliest_year": 2032,
+  "sources": [
+   {
+    "title": "14 CFR 21.137, Quality system (eCFR)",
+    "url": "https://www.ecfr.gov/current/title-14/section-21.137",
+    "opened": false
+   }
+  ]
+ },
+ {
+  "id": "SC-033",
+  "name": "Alkaline electrolysis on Ecuador's surplus hydroelectric power",
+  "breakthrough": "Alkaline electrolysers near the departure airport, run on Ecuador's surplus hydroelectric power, make the roughly 820 kg of hydrogen an F2 round trip needs from low-carbon electricity.",
+  "serves": [
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "supply",
+  "today_limit": "Ecuador has no hydrogen supply for aviation. Electrolysis needs about 55 kWh per kg in the US DOE status figure, and a small remote solar plant at Denham measured 69.6 (our future energy report).",
+  "mechanism": "An alkaline electrolyser passes current through potassium hydroxide solution between nickel electrodes, and water splits into hydrogen at one electrode and oxygen at the other, kept apart by a porous diaphragm. A cell needs at least 1.23 V in theory, or 1.48 V counting the heat the reaction absorbs, and real cells run near 1.8 to 2.0 V (est), so the extra voltage becomes heat and sets the electricity per kg. Nickel electrodes need no platinum or iridium.",
+  "how": "One F2 round trip a day: 821 kg at 55 kWh/kg is about 45 MWh a day, or 1.9 MW on average (our sum), before liquefaction. H1 needs 1,431 kg, about 79 MWh a day. Water about 10 to 15 litres per kg (our water report), so 8 to 12 m3 a day for F2. Run when hydro power is surplus and store the hydrogen as liquid.",
+  "depends_on": [
+   "SC-034, SC-036 or SC-037 for liquid",
+   "A grid supply agreement (others' work)",
+   "Ecuador's hydrogen roadmap"
+  ],
+  "status": "Ecuador published a green hydrogen roadmap in July 2023 that draws on excess hydropower, and hydro supplied about 78% of generation in 2021 (search summary of a Climate Laws page). A December 2024 study in Energies projects a surplus of about 3,445 to 7,475 GWh a year over five years, with a falling trend (search summary). With 55 kWh/kg for electrolysis and 12 kWh/kg for liquefaction (est), one F2 flight a day uses about 20 GWh a year, 0.3 to 0.6% of that surplus (our sums).",
+  "evidence": "study",
+  "gain": "Low-carbon hydrogen for daily flights from a small share of the projected surplus.",
+  "cargo_effect_kg": null,
+  "limits": "Dry years shrink the hydro surplus. Alkaline cells wear and lose efficiency if switched on and off often (general knowledge).",
+  "conflicts": "Competes with other uses of surplus power.",
+  "our_side": "piggyback",
+  "prepare_now": "Write the airport supply requirement: kg a day, purity, energy, water.",
+  "free_test": "Compute daily electricity and water for each hydrogen version and compare with the published surplus range.",
+  "later_test": "None.",
+  "kill": "Published data show the surplus falls to near zero in dry years with no storage to cover it.",
+  "rights": "expired",
+  "rights_note": "Alkaline electrolysis is over a century old; particular stack designs are patented.",
+  "maturity": "in service",
+  "earliest_year": 2032,
+  "sources": [
+   {
+    "title": "Hoja de ruta del hidrógeno verde, Ecuador (2023)",
+    "url": "https://www.recursosyenergia.gob.ec/wp-content/uploads/2023/11/hoja_de_ruta_hidrogeno_verde_Modificado.pdf",
+    "opened": false
+   },
+   {
+    "title": "Green hydrogen roadmap for Ecuador (Climate Laws of the World)",
+    "url": "https://climate-laws.org/document/green-hydrogen-roadmap-for-ecuador_c8b1",
+    "opened": false
+   },
+   {
+    "title": "Energies 17(23) 6051 (December 2024), Ecuador hydropower surplus study",
+    "url": "https://www.mdpi.com/1996-1073/17/23/6051",
+    "opened": false
+   },
+   {
+    "title": "Future energy report 1: hydrogen",
+    "url": "docs/research/future-energy/1-hydrogen.md",
+    "opened": true
+   },
+   {
+    "title": "AP-026: a hydrogen Sea Duck designed for the breakthroughs",
+    "url": "analysis/AP-026_breakthrough-sea-duck/README.md",
+    "opened": true
+   }
+  ],
+  "checker_note": "The 20 GWh a year includes electrolysis as well as liquefaction; the sentence now says so (sum rechecked)."
+ },
+ {
+  "id": "SC-034",
+  "name": "Liquid nitrogen precooling for a small airport liquefier",
+  "breakthrough": "Precooling the hydrogen with liquid nitrogen from an industrial gas supplier makes a small, simple liquefier practical at an airport, because its own machinery then only has to cool from about 80 K to 20 K.",
+  "serves": [
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "supply",
+  "today_limit": "Large liquefiers use about 10 to 12 kWh/kg (EU call text) against a theoretical minimum of about 3.9 kWh/kg (TU Delft study), both from search summaries. Small units are far worse: our earlier report cites a 2024 design study of 45 kWh/kg at 8.4 kg a day, and 80 to 155 kWh/kg in report 7.",
+  "mechanism": "Cooling hydrogen from 300 K to 80 K removes most of its heat, roughly 3,000 kJ/kg (est), but at temperatures where refrigeration is cheap. Each joule removed costs at least (300/T minus 1) joules of work: 2.75 at 80 K and 14 at 20 K. Liquid nitrogen, made in large efficient air separation plants, absorbs the warm part, and the hydrogen stage then needs only a throttle valve or a small expander, as in the classic precooled Linde-Hampson cycle with few cold moving parts.",
+  "how": "Heat exchangers from room temperature to a liquid nitrogen bath at 77 to 80 K, with ortho-para catalyst (SC-035), then an expander or throttle to liquid. Liquid nitrogen use is roughly 7 to 12 kg per kg of hydrogen (rough estimate, to be checked with a cycle sum), so about 6 to 11 tonnes a day for 900 kg of hydrogen.",
+  "depends_on": [
+   "SC-035 catalyst",
+   "A daily liquid nitrogen supply"
+  ],
+  "status": "A 2025 paper (IIR Cryogenics conference) describes a precooled Linde-Hampson liquefier producing up to 0.36 kg/h (search summary, not opened). Precooled cycles are textbook.",
+  "evidence": "study",
+  "gain": "A simpler, cheaper plant. Total energy including the nitrogen's production is probably no better than a well-designed large cycle (est).",
+  "cargo_effect_kg": null,
+  "limits": "The nitrogen must arrive every day, which may be several truckloads, and total energy is not lower.",
+  "conflicts": "Rival to SC-036 and SC-037.",
+  "our_side": "piggyback",
+  "prepare_now": "Do the cycle sum and record the nitrogen need.",
+  "free_test": "With CoolProp, an open property library, calculate the liquid nitrogen needed per kg of hydrogen and the minimum work below 80 K. Compare with a published small-plant figure, predicting first.",
+  "later_test": "None.",
+  "kill": "The sum gives more than about 15 kg of liquid nitrogen per kg of hydrogen (est), making the nitrogen trucking larger than the hydrogen job.",
+  "rights": "expired",
+  "rights_note": "Precooled Linde-Hampson and Claude cycles are over a century old. Needs a patent lawyer's check.",
+  "maturity": "lab",
+  "earliest_year": 2030,
+  "sources": [
+   {
+    "title": "Clean Hydrogen Partnership call text on CORDIS, source of the 10 to 12 kWh/kg figure (search summary)",
+    "url": "https://cordis.europa.eu/programme/id/HORIZON_HORIZON-JTI-CLEANH2-2022-02-03",
+    "opened": false
+   },
+   {
+    "title": "Design and technical implementation of a small-scale hydrogen liquefier (IIR)",
+    "url": "https://iifiir.org/en/fridoc/design-and-technical-implementation-of-a-small-scale-hydrogen-150599",
+    "opened": false
+   },
+   {
+    "title": "TU Delft repository study on liquefier energy use (found in search)",
+    "url": "https://repository.tudelft.nl/file/File_33afbb05-417a-4605-9b96-e4cab6585bc3",
+    "opened": false
+   },
+   {
+    "title": "Propulsion think tank 1: storage and carriers",
+    "url": "docs/research/propulsion-think-tank/1-storage-and-carriers.md",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "SC-035",
+  "name": "Catalyst-packed heat exchangers that turn hydrogen to its para form as it cools",
+  "breakthrough": "Packing the liquefier's heat exchanger passages with an iron oxide catalyst converts hydrogen to its low-energy para form continuously as it cools, so the stored liquid does not boil itself away and the conversion costs less work.",
+  "serves": [
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "supply",
+  "today_limit": "Room-temperature hydrogen is 75% ortho (both nuclei spinning the same way) and 25% para. At 20 K the settled mix is about 99.8% para (handbook). The change releases about 527 kJ/kg, more than the 446 kJ/kg needed to boil the liquid (handbook), so unconverted liquid slowly boils itself away. HF-014 checks the para share at the fill point; this card produces it at the plant.",
+  "mechanism": "On its own the ortho-to-para change is slow, because it needs the nuclear spins to flip, but magnetic surfaces such as hydrous iron oxide speed it up greatly. Converting in a few steps at fixed temperatures wastes work, because heat is taken out at the coldest point. Converting continuously inside the heat exchanger keeps the gas near its settled mix at every temperature, so most of the conversion heat is removed where refrigeration is cheapest.",
+  "how": "Plate-fin or printed heat exchanger passages filled with granular hydrous iron oxide catalyst in the liquid nitrogen stage and the colder stages. A para analyser at the outlet, using the small difference in heat conduction between the two forms.",
+  "depends_on": [
+   "SC-034 or SC-036",
+   "HF-014 check at the fill point"
+  ],
+  "status": "Catalysed conversion is used in industrial hydrogen liquefiers (general knowledge; no source opened in this session).",
+  "evidence": "measured, source not read",
+  "gain": "Conversion boil-off in storage close to zero. Saving in liquefier work compared with stepwise conversion is a few percent or more (est; not checked).",
+  "cargo_effect_kg": null,
+  "limits": "The catalyst can be poisoned and must stay dry, and it adds pressure loss.",
+  "conflicts": "None. TM-022 runs the reverse reaction on board to gain cooling.",
+  "our_side": "piggyback",
+  "prepare_now": "Add the para share to the fuel specification.",
+  "free_test": "From published settled para shares, calculate the extra boil-off per day of unconverted liquid in a 10 m3 airport tank, then compare with a published measurement of self-boiling.",
+  "later_test": "None.",
+  "kill": "None expected; the method is established.",
+  "rights": "expired",
+  "rights_note": "Catalysed ortho-para conversion is decades old. Particular exchanger designs may be patented. Needs a patent lawyer's check.",
+  "maturity": "in service",
+  "earliest_year": 2030,
+  "sources": []
+ },
+ {
+  "id": "SC-036",
+  "name": "Magnetic-cooling liquefier",
+  "breakthrough": "A liquefier that cools by magnetising and demagnetising special alloys, instead of squeezing and expanding gas, aims at about 8 kWh/kg even at around 100 kg a day, a size where gas machines are inefficient.",
+  "serves": [
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "supply",
+  "today_limit": "Gas-cycle liquefiers lose efficiency at small sizes because small compressors and expanders are less efficient (general knowledge). Small units use 25 to 45 kWh/kg or more (our earlier reports).",
+  "mechanism": "Some alloys warm up when magnetised and cool when the field is removed, because lining up their atoms' magnetic moments changes their entropy (the magnetocaloric effect). An active magnetic regenerator pushes a gas back and forth through a bed of such alloy while the field switches, building a temperature span far larger than one alloy's own effect. Layers of alloys, each strongest near its own Curie temperature, cover the span from 120 K to 20 K. Magnetising loses little energy, so efficiency need not fall at small sizes.",
+  "how": "Layered alloy beds in a helium flow, with superconducting or permanent magnets, and precooling to 120 K or below by another stage such as liquid nitrogen (SC-034).",
+  "depends_on": [
+   "SC-034 precooling",
+   "SC-035 catalyst",
+   "Magnet and alloy supply"
+  ],
+  "status": "HyLICAL, an EU-funded project from 1 January 2023 to 31 December 2027 (EUR 4.68 million, based in Kjeller, Norway), aims to validate a magnetocaloric liquefier prototype below 120 K, raise capacity from under 1 kg a day to close to 100 kg a day, and move from technology readiness 3 to 5, with targets of 8 kWh/kg and under EUR 1.5/kg. The page reports no results yet.",
+  "evidence": "target",
+  "gain": "From 25 to 45 kWh/kg for small gas-cycle plants (est) to a target of 8 kWh/kg.",
+  "cargo_effect_kg": null,
+  "limits": "Magnet and alloy cost and rare-earth supply. Only readiness 5 is planned by 2027, and 100 kg a day is about an eighth of one F2 flight a day.",
+  "conflicts": "Rival to SC-034 and SC-037.",
+  "our_side": "piggyback",
+  "prepare_now": "Nothing on the aircraft. Follow the project's results.",
+  "free_test": "With CoolProp, compute the minimum work to liquefy hydrogen precooled to 120 K, and see what share of that ideal the 8 kWh/kg target implies.",
+  "later_test": "None.",
+  "kill": "The final report shows more than 20 kWh/kg at 100 kg a day.",
+  "rights": "unknown",
+  "rights_note": "The project may hold patents; magnetic refrigeration itself is old public physics. Needs a patent lawyer's check.",
+  "maturity": "lab",
+  "earliest_year": 2035,
+  "sources": [
+   {
+    "title": "HyLICAL project page, Clean Hydrogen Partnership",
+    "url": "https://www.clean-hydrogen.europa.eu/projects-repository/hylical_en",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "SC-037",
+  "name": "Liquid hydrogen shipped in from a large plant in 40-foot containers",
+  "breakthrough": "Liquid hydrogen made at a large, efficient plant abroad and shipped in 40-foot containers that hold about 3 tonnes for up to a month without venting could fuel the first flights before any plant exists in Ecuador.",
+  "serves": [
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "supply",
+  "today_limit": "A local plant takes years and investment, and small plants waste energy (SC-034).",
+  "mechanism": "Large liquefiers reach 10 to 12 kWh/kg because big compressors and turbines are efficient. A vacuum-insulated container with many layers of reflective foil lets in so little heat that the liquid warms slowly. Because the pressure is allowed to rise to the container's rating instead of venting, it can hold for weeks. The aircraft then fills from the container through a transfer line.",
+  "how": "Linde's 40-foot container carries 3,040 kg at 10% empty space (48.4 m3) at up to 12.75 bar and holds up to 30 days at a site without losses (maker's figures, search summary). One container covers about three F2 round trips (3,040 / 821 is 3.7 before transfer losses, our sum), or about two H1 trips. The nearest source plant is not known to us.",
+  "depends_on": [
+   "A source plant within a few weeks' shipping (est)",
+   "Port rules for cryogenic cargo",
+   "HF-016 and HF-030 transfer methods",
+   "HF-031 coupling"
+  ],
+  "status": "Linde markets the container, and Kawasaki's 40-foot unit holds about 2.8 tonnes (search summaries). The Suiso Frontier ship carried liquid hydrogen from Australia to Japan in 2022 (general knowledge; not opened).",
+  "evidence": "maker's claim",
+  "gain": "Supply without a local plant.",
+  "cargo_effect_kg": null,
+  "limits": "After weeks at sea the liquid is warmer and at higher pressure, so part of it flashes to gas when moved into the aircraft's low-pressure tank; the share is unknown. Cost and port handling are unknown.",
+  "conflicts": "Rival to SC-033 to SC-036 in the early years.",
+  "our_side": "piggyback",
+  "prepare_now": "Make the fill coupling and procedure compatible with container pressures.",
+  "free_test": "With CoolProp, calculate the warming and pressure rise of 3,040 kg over 30 days for a stated heat leak, and the flash loss when moving it into a tank at 1.5 to 2 bar (est).",
+  "later_test": "None.",
+  "kill": "Flash losses on transfer above about 25% (est) after the shipping time.",
+  "rights": "unknown",
+  "rights_note": "Container products may be patented; shipping liquid hydrogen is public practice.",
+  "maturity": "in service",
+  "earliest_year": 2030,
+  "sources": [
+   {
+    "title": "Linde Engineering: liquefied hydrogen tank solutions",
+    "url": "https://linde-engineering.com/products-and-services/plant-components/liquefied-hydrogen-tank-solutions",
+    "opened": false
+   },
+   {
+    "title": "Liquid-hydrogen tanktainer (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Liquid-hydrogen_tanktainer",
+    "opened": false
+   }
+  ]
+ },
+ {
+  "id": "SC-038",
+  "name": "The liquefier as the purifier",
+  "breakthrough": "Because nearly every impurity freezes solid well above 20 K, a liquefier with cold adsorbers turns hydrogen from any source, such as electrolysis, biomass or industrial by-product gas, into fuel fit for fuel cells.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3",
+   "H1"
+  ],
+  "parameter": "supply",
+  "today_limit": "Low-temperature fuel cells are poisoned by carbon monoxide at fractions of a part per million and by sulfur. Fuel cell hydrogen limits are about 0.2 ppm of carbon monoxide (SAE J2719 and ISO 14687, from memory, not opened). Hydrogen from biomass or industry contains carbon monoxide, carbon dioxide, nitrogen, methane and water.",
+  "mechanism": "At 20 K every other gas except helium is solid: nitrogen freezes at 63 K, carbon monoxide at 68 K and methane at 91 K (handbook). Beds of activated carbon or molecular sieve near 80 K catch them first, before they can plug the cold heat exchangers. The resulting liquid carries impurities far below fuel cell limits, so the liquefier doubles as the purifier and dirtier sources become usable.",
+  "how": "Pressure-swing adsorption at the source to about 99.9% (est), then 80 K adsorber beds in the liquefier, used in turn and cleaned with warm gas. Helium passes through but does not poison the cells.",
+  "depends_on": [
+   "SC-034 or SC-036",
+   "HF-014 analyser at the fill point",
+   "A purity check on every delivery"
+  ],
+  "status": "Liquefiers already need cold adsorbers to stop impurities plugging their heat exchangers (general knowledge; no source opened).",
+  "evidence": "measured, source not read",
+  "gain": "More hydrogen sources become usable, for example by-product hydrogen from refineries or chlorine plants (est; Ecuadorian sources unknown).",
+  "cargo_effect_kg": null,
+  "limits": "Adsorbers fill up, and carbon monoxide slipping into the liquid would poison every aircraft fuelled from it, so quality checks must be continuous.",
+  "conflicts": "None.",
+  "our_side": "piggyback",
+  "prepare_now": "Put the fuel purity limits and sampling into the airport requirement.",
+  "free_test": "From published vapour pressures, calculate the carbon monoxide left in hydrogen gas leaving an 80 K bed and in the liquid at 20 K, then compare with 0.2 ppm.",
+  "later_test": "None.",
+  "kill": "The carbon monoxide left at practical adsorber temperatures exceeds the fuel cell limit.",
+  "rights": "expired",
+  "rights_note": "Cryogenic purification is decades old. Needs a patent lawyer's check.",
+  "maturity": "in service",
+  "earliest_year": 2030,
+  "sources": []
+ },
+ {
+  "id": "SC-039",
+  "name": "Plant oil co-processed in an existing refinery's hydrotreater",
+  "breakthrough": "Feeding a small share of plant oil into an existing refinery hydrotreater makes partly renewable jet fuel with no new plant.",
+  "serves": [
+   "K1",
+   "K2"
+  ],
+  "parameter": "supply",
+  "today_limit": "Ecuador's jet fuel is fossil. A dedicated renewable jet plant costs hundreds of millions of dollars; LanzaJet's US plant cost about $300 million (search summary).",
+  "mechanism": "Plant oils are triglycerides: three long carbon chains held together by oxygen-bearing groups. Over a sulfided nickel-molybdenum catalyst with hydrogen at a few hundred degrees C (est), the oxygen leaves as water or carbon dioxide and the chains become straight paraffins, ordinary diesel and jet molecules. In a small share the existing unit absorbs the extra heat and hydrogen demand, and the product is chemically like fossil kerosene, so engines and seals see no difference.",
+  "how": "Jatropha oil (SC-040) or used cooking oil blended into a refinery's kerosene or diesel hydrotreater feed. The renewable share is measured by radiocarbon (carbon-14) in the product, which tells new carbon from fossil carbon.",
+  "depends_on": [
+   "SC-040 oil supply",
+   "A refinery's decision (others' work; contact needs a maintainer's approval)"
+  ],
+  "status": "Jet fuel specifications allow a small share of co-processed fats and oils; we recall 5% by volume but did not check it, and the ASTM text must not be loaded by AI. We found nothing on co-processing in Ecuador.",
+  "evidence": "idea",
+  "gain": "A few percent renewable share and a matching small cut in fossil CO2 (est).",
+  "cargo_effect_kg": null,
+  "limits": "The share is small, and the refinery's hydrogen usually comes from natural gas.",
+  "conflicts": "None.",
+  "our_side": "piggyback",
+  "prepare_now": "Nothing on the aircraft.",
+  "free_test": "From a typical jatropha fatty-acid makeup, compute the hydrogen used and product yield per tonne of oil by reaction balance, and compare with a published HEFA yield.",
+  "later_test": "None.",
+  "kill": "No Ecuadorian refinery unit suits co-processing (others to judge).",
+  "rights": "unknown",
+  "rights_note": "Hydrotreating is old public chemistry; specific co-processing methods may be patented. Needs a patent lawyer's check.",
+  "maturity": "in service",
+  "earliest_year": 2029,
+  "sources": []
+ },
+ {
+  "id": "SC-040",
+  "name": "Jet fuel from Ecuadorian jatropha oil",
+  "breakthrough": "Hydroprocessing jatropha oil from Manabí smallholders into synthetic paraffinic kerosene would give the kerosene Sea Duck a local, non-food renewable fuel, following the supply chain that already powers Floreana's generators.",
+  "serves": [
+   "K1",
+   "K2"
+  ],
+  "parameter": "supply",
+  "today_limit": "Most renewable jet fuel comes from used cooking oil and tallow made in a few countries, and Ecuador makes none. Palm oil is available but linked to forest loss (general knowledge).",
+  "mechanism": "The HEFA process first strips the oxygen as in SC-039. It then rearranges the straight chains into branched ones over a platinum-zeolite catalyst (hydroisomerisation), so the fuel stays liquid down to jet fuel's freezing limit, and cracks long chains to jet length. Jatropha seeds are poisonous, so the oil does not compete with food oils, and the shrub grows on dry land and as hedges.",
+  "how": "Press oil locally, then refine to HEFA in a dedicated unit or by co-processing. Blend up to the allowed share, or use it unblended with SC-041 seals. K1 burns 3,844 kg per round trip (AP-026), about 4.8 m3 of fossil kerosene at 0.80 kg/L, or about 5.1 m3 at an assumed 0.76 kg/L for HEFA (our sums).",
+  "depends_on": [
+   "SC-039 or a HEFA plant",
+   "SC-041 seals for high blends",
+   "ENG-046 engine approval for unblended fuel"
+  ],
+  "status": "Two converted generators on Floreana have run on jatropha oil since February 2011, together with solar panels, giving up to 100% renewable electricity. The oil comes from smallholders in Manabí, a mobile press began work in Portoviejo in 2012, and the 2012/13 harvest covered Floreana's demand and supplied new generators on Isabela (GIZ project page, opened). We found no jet fuel made from it.",
+  "evidence": "idea",
+  "gain": "A local renewable kerosene. Its slightly higher energy per kg, about 2% less fuel mass for the same trip, is counted once, in TP-035.",
+  "cargo_effect_kg": null,
+  "limits": "Jatropha yields have disappointed in many places (general knowledge). One daily K1 round trip needs about 1,400 tonnes of fuel a year (our sum), probably far more than the Floreana chain supplies (scale not checked).",
+  "conflicts": "HEFA's lower density needs about 5% more tank volume (est).",
+  "our_side": "piggyback",
+  "prepare_now": "Check that the wing tanks hold 3,844 kg at 0.75 kg/L.",
+  "free_test": "Compute the fuel mass and volume per round trip at HEFA's heating value and density, then check K1's tank volume. The cargo gain is counted in TP-035.",
+  "later_test": "None.",
+  "kill": "Jatropha supply covers only a few percent of one daily flight.",
+  "rights": "unknown",
+  "rights_note": "Hydroprocessing of plant oils dates from the 2000s and parts may still be patented. Pressing jatropha oil is public practice. Needs a patent lawyer's check.",
+  "maturity": "in service",
+  "earliest_year": 2032,
+  "sources": [
+   {
+    "title": "GIZ: Renewable energies on the Galápagos Islands, including jatropha oil electricity generators",
+    "url": "https://www.giz.de/en/projects/renewable-energies-galapagos-including-jatropha-oil-electricity-generators",
+    "opened": true
+   },
+   {
+    "title": "International Climate Initiative: switching from fossil fuels to biofuels on the Galápagos Islands",
+    "url": "https://www.international-climate-initiative.com/en/project/switching-from-fossil-fuels-to-biofuels-on-the-galapagos-islands-08-i-057-ec-a-biokraftstoffe/",
+    "opened": false
+   },
+   {
+    "title": "AP-026: a hydrogen Sea Duck designed for the breakthroughs",
+    "url": "analysis/AP-026_breakthrough-sea-duck/README.md",
+    "opened": true
+   }
+  ],
+  "checker_note": "Cargo set to null: the 2% energy-per-kg gain belongs to any paraffinic fuel and is already counted in TP-035, so counting it here too would add it twice."
+ },
+ {
+  "id": "SC-041",
+  "name": "Fluorocarbon seals so the kerosene versions can run on fully synthetic fuel",
+  "breakthrough": "Using fluorocarbon and fluorosilicone seals throughout the fuel system we design lets K1 and K2 run on fuel with no aromatics, because these rubbers do not rely on aromatics to keep their grip.",
+  "serves": [
+   "K1",
+   "K2"
+  ],
+  "parameter": "supply",
+  "today_limit": "Fully and semi-synthetic jet fuels must contain at least 8% aromatics by volume so that nitrile seals do not shrink when fuels are switched (University of Cape Town dissertation, search summary). Aromatics are what make most of the soot.",
+  "mechanism": "Nitrile rubber soaks up aromatic molecules, which swell it so it presses into its groove. If a seal swollen in fossil fuel then meets aromatic-free fuel, the aromatics diffuse out, the seal shrinks and it can leak. Fluorocarbon rubber absorbs very little of either fuel, so its size barely changes, and fluorosilicone swells moderately and almost regardless of aromatics. With such seals, the fuel's aromatic content no longer matters to sealing.",
+  "how": "Fluorocarbon O-rings and gaskets in all pumps, valves, couplings and tank access panels we design, and fluorosilicone where flexibility in the cold matters (fluorocarbon stiffens in deep cold, est). Polythioether and polysulfide tank sealants checked separately, since tests found them affected. The engine and its fuel control remain the engine maker's responsibility. Where the engine's own seals cannot change, a second route is a small share of synthetic aromatics or cycloalkanes in the fuel, which restores some swelling.",
+  "depends_on": [
+   "ENG-046 (an ATR 72 flew on unblended sustainable fuel in both engines in 2022)",
+   "Engine maker approval"
+  ],
+  "status": "Laboratory tests by Boeing and the University of Dayton Research Institute for the FAA found nitrile, a polythioether and a polysulfide sealant the most affected by aromatics, a fluorocarbon O-ring largely inert, and fluorosilicone moderately swollen with little dependence on aromatics (search summaries; reports not opened).",
+  "evidence": "measured, source not read",
+  "gain": "Lets the aircraft side accept unblended synthetic fuel; the fuel's own benefit is counted in TP-035.",
+  "cargo_effect_kg": null,
+  "limits": "Fluorocarbon rubber loses flexibility in deep cold and costs more than nitrile. The engine's own seals need its maker's approval.",
+  "conflicts": "None.",
+  "our_side": "ours",
+  "prepare_now": "Make fluorocarbon the default in the fuel system seal list.",
+  "free_test": "Predict the volume change of nitrile and fluorocarbon O-rings when switching from fuel with 18% aromatics to none, from a published swell model, before reading the Boeing/UDRI tables. Alternatively, predict nitrile swelling with a solubility parameter model and compare with Graham and co-workers' measurements.",
+  "later_test": "Optional soak of O-rings in two fuels, measured with calipers.",
+  "kill": "The engine maker will not approve unblended synthetic fuel for the CT7 or PW120 class.",
+  "rights": "expired",
+  "rights_note": "Fluorocarbon elastomers date from the 1950s.",
+  "maturity": "in service",
+  "earliest_year": 2028,
+  "sources": [
+   {
+    "title": "Boeing SAF UDRI Phase 1 lab test report (FAA CLEEN)",
+    "url": "https://www.faa.gov/about/office_org/headquarters_offices/apl/eee/technology_saf_operations/cleen/Boeing-SAF-UDRI-Phase-1-Lab-Test-Report.pdf",
+    "opened": false
+   },
+   {
+    "title": "Impact of alternative jet fuel and fuel blends (FAA)",
+    "url": "https://www.faa.gov/sites/faa.gov/files/about/office_org/headquarters_offices/apl/Impact_of_Alternative_Jet_Fuel_and_Fuel_Blends.pdf",
+    "opened": false
+   },
+   {
+    "title": "The effect of different chemical classes on the swelling of NBR O-rings in blends with synthetic paraffinic kerosene (UCT)",
+    "url": "https://open.uct.ac.za/items/2624cf94-9f10-4878-b8be-19d07b531524",
+    "opened": false
+   },
+   {
+    "title": "Effect of fuel aromatics and preparation methods on seal swell, Aeronautical Journal",
+    "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/CF929FF16F530C8ECBB1D454872E9EA4/S0001924021000257a.pdf/effect-of-fuels-aromatics-and-preparation-methods-on-seal-swell.pdf",
+    "opened": false
+   },
+   {
+    "title": "Graham and co-workers, Swelling of nitrile rubber by selected aromatics blended in a synthetic jet fuel, Energy and Fuels (2006)",
+    "url": "",
+    "opened": false
+   }
+  ],
+  "checker_note": "Merged TP-036 (same seal problem and fix) into this card, including its second route and source."
+ },
+ {
+  "id": "SC-042",
+  "name": "Jet fuel from Ecuadorian sugarcane ethanol",
+  "breakthrough": "Turning sugarcane ethanol into jet fuel, by removing water, joining the molecules and adding hydrogen, gives a second local renewable kerosene route that scales with an existing crop.",
+  "serves": [
+   "K1",
+   "K2"
+  ],
+  "parameter": "supply",
+  "today_limit": "Ethanol cannot go into turbine aircraft fuel as it is: it holds too little energy and takes up water.",
+  "mechanism": "Over an acid catalyst such as alumina at a few hundred degrees C (est), ethanol loses a water molecule and becomes ethylene. Ethylene molecules are then joined on a catalyst into chains of about 8 to 16 carbons (oligomerisation) and saturated with hydrogen into paraffins like those in jet fuel, with branches that keep the freezing point low. Like HEFA, the product has no aromatics, so SC-041 matters.",
+  "how": "A plant near the sugar mills, with hydrogen for the last step from SC-033. At most about 61% of the ethanol's mass can become ethylene (our sum from C2H5OH to C2H4 plus water), so a K1 round trip of 3,844 kg needs at least about 6.3 tonnes of ethanol before other losses (our sum).",
+  "depends_on": [
+   "SC-041 seals",
+   "Ethanol supply",
+   "SC-033 hydrogen"
+  ],
+  "status": "LanzaJet's Freedom Pines Fuels plant in Soperton, Georgia, USA, had its ribbon-cutting in January 2024 and announced in November 2025 that it had fully operated and made jet fuel from ethanol, with a stated capacity of about 10 million gallons a year of jet fuel and renewable diesel and a cost of about $300 million (search summaries; not opened).",
+  "evidence": "maker's claim",
+  "gain": "Renewable kerosene from a crop Ecuador already grows.",
+  "cargo_effect_kg": null,
+  "limits": "Competes with ethanol for petrol blending and with land and water for food. Plant cost is high.",
+  "conflicts": "Land and water use.",
+  "our_side": "piggyback",
+  "prepare_now": "Nothing on the aircraft.",
+  "free_test": "Compute the ethanol needed per kg of jet fuel from the reaction balances and per K1 round trip, then compare with a published plant yield.",
+  "later_test": "None.",
+  "kill": "Ethanol available for jet fuel in Ecuador is less than one daily flight's need.",
+  "rights": "patented",
+  "rights_note": "LanzaJet's process is likely patented (owner's patent numbers not checked). Open route: ethanol dehydration and ethylene joining are decades-old public chemistry, so a route built only from older published steps may be free. Needs a patent lawyer's check.",
+  "maturity": "in service",
+  "earliest_year": 2033,
+  "sources": [
+   {
+    "title": "Sustainable aviation fuel production takes off at LanzaJet's $300M Georgia plant",
+    "url": "https://www.energytech.com/emobility/news/55330585/sustainable-aviation-fuel-production-takes-off-at-lanzajets-300m-georgia-plant",
+    "opened": false
+   },
+   {
+    "title": "US DOE page on LanzaJet Freedom Pines (found in search)",
+    "url": "https://www.energy.gov/node/4837246",
+    "opened": false
+   }
+  ]
+ },
+ {
+  "id": "SC-043",
+  "name": "Keeping microbes out of kerosene stored in the tropics",
+  "breakthrough": "Fuel tanks and storage designed so that free water never collects, with a drain at every low point, routine draining and a biocide kept for when tests show growth, prevent the microbes that block filters and corrode aluminium in hot, humid places.",
+  "serves": [
+   "K1",
+   "K2"
+  ],
+  "parameter": "safety",
+  "today_limit": "Microbes grow where fuel meets free water. Warm, humid coasts favour them, and mats of fungus such as the 'kerosene fungus' (Amorphotheca resinae) block filters while their acids pit aluminium (general knowledge). A seaplane also takes in water through vents and seals.",
+  "mechanism": "The microbes live in the water layer and feed on the fuel at its surface, so without free water they cannot grow. Fuel holds some dissolved water, which comes out as droplets when the fuel cools in flight and sinks to the lowest points. Sloped tank floors, drains at every low point and regular draining remove it, and a biocide kills what does grow.",
+  "how": "Wing tank floors sloped to drain valves at each rib bay's low point, vents with water traps against spray, monthly microbe tests (ATP or culture kits), and biocide only when a test shows growth. The kerosene versions do not refuel on the island on the benchmark trip, so mainland storage matters most.",
+  "depends_on": [
+   "HS-042 wing tanks"
+  ],
+  "status": "Microbial contamination of jet fuel and its control are established knowledge in aviation (general knowledge; no source opened).",
+  "evidence": "measured",
+  "gain": "Avoids filter blockage, a cause of engine power loss.",
+  "cargo_effect_kg": null,
+  "limits": "Biocides are toxic and must not reach the sea, and tests take days.",
+  "conflicts": "Environmental rules in the Galápagos on biocides and fuel water disposal.",
+  "our_side": "ours",
+  "prepare_now": "Put drain points in the wing tank design.",
+  "free_test": "From published water solubility data, compute how much water comes out of kerosene saturated at 30 C on the ground as it cools to -20 C in cruise, per round trip.",
+  "later_test": "None.",
+  "kill": "None expected; the method is established.",
+  "rights": "expired",
+  "rights_note": "Old public practice.",
+  "maturity": "in service",
+  "earliest_year": 2028,
+  "sources": [
+   {
+    "title": "AP-026: a hydrogen Sea Duck designed for the breakthroughs",
+    "url": "analysis/AP-026_breakthrough-sea-duck/README.md",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "SC-044",
+  "name": "A library of old hydrogen tests turned into blind validation cases",
+  "breakthrough": "Reading the hydrogen spill, fire, leak and tank tests in old NASA and contractor reports with text recognition, and turning each into a prediction-first case, gives the project dozens of free full-scale tests to check its tools against.",
+  "serves": [
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "certification",
+  "today_limit": "The project's checks of hydrogen tools are few: AP-026's tank method has two known-answer cases, both missed. Many measured hydrogen tests from the 1950s to the 1980s sit in scanned reports that search engines barely read.",
+  "mechanism": "Scanned reports often carry a rough layer of machine-read text, good enough to find tables and test conditions, as with the 1981 crash fire report read for SC-013. A person then checks the numbers against the page images. Each test becomes a case with its inputs in one file and its results in another, unopened until the prediction is saved and hashed, so the match cannot be tuned.",
+  "how": "Search NTRS for liquid hydrogen spills, vents, fires, tank heat leak and tank weights. Extract text with open tools (pdftotext, Tesseract, or the olmOCR tool of AIE-029). One person splits inputs from results before anyone predicts. Store in validation/ with a short note on what each match does not prove.",
+  "depends_on": [
+   "AIE-029 olmOCR",
+   "validation/ structure",
+   "data/source-log.csv entries for each report"
+  ],
+  "status": "NASA CR-165525 (1981) carries a machine-readable text layer that we used to read its summary in this session. The tank-weight checks in AP-026 already follow the known-answer method.",
+  "evidence": "idea",
+  "gain": "Many more checks for SC-014, SC-019 and the tank method, at no cost.",
+  "cargo_effect_kg": null,
+  "limits": "Old reports may lack details needed to set up a model. Text recognition errors in numbers must be caught by a person. Cases we have already read cannot be blind.",
+  "conflicts": "Reading reports costs AI tokens, so the work should be done in small batches.",
+  "our_side": "ours",
+  "prepare_now": "List candidate reports and log them in the source log.",
+  "free_test": "Choose one unread report with a third flight tank's weight, split its inputs from its result, and predict the weight with AP-026's tank method before reading it.",
+  "later_test": "None.",
+  "kill": "Fewer than five usable cases in the first twenty reports read.",
+  "rights": "open",
+  "rights_note": "US government reports are generally free of copyright; check each report's terms.",
+  "maturity": "idea",
+  "earliest_year": 2027,
+  "sources": [
+   {
+    "title": "Brewer and others, Assessment of crash fire hazard of LH2 fueled aircraft, NASA CR-165525, Lockheed-California, December 1981",
+    "url": "https://ntrs.nasa.gov/citations/19830002825",
+    "opened": true
+   },
+   {
+    "title": "AP-026: a hydrogen Sea Duck designed for the breakthroughs",
+    "url": "analysis/AP-026_breakthrough-sea-duck/README.md",
+    "opened": true
+   }
+  ]
+ }
+]

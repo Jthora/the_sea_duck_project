@@ -1,0 +1,1894 @@
+[
+ {
+  "id": "TM-001",
+  "name": "Flat-tube radiator with louvred fins, built for flight",
+  "breakthrough": "A complete aircraft radiator that weighs 5 to 6 kg for every kW it sheds per degree C of difference between coolant and air, using car-style flat tubes and louvred fins thinned for flight.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3",
+   "K1",
+   "K2"
+  ],
+  "parameter": "radiator",
+  "today_limit": "AP-025 uses 8 kg per kW/K for today (range 5 to 12, our estimate). Aircraft radiators are built heavier than car cores for vibration, pressure and damage, and the figure includes headers, mounts and the coolant held inside. We found no weighed complete aircraft fuel-cell radiator.",
+  "mechanism": "Heat leaves a fin through its boundary layer, the slow film of air next to the metal, and a thinner film passes more heat. Louvres are small angled slits cut across each fin, so the air keeps meeting fresh leading edges and the film restarts about every millimetre instead of thickening along the fin. Flat tubes with narrow passages give the coolant side a high heat transfer coefficient and present a thin edge to the air, so they block less flow than round tubes. A short, thin aluminium fin stays nearly at tube temperature because its fin efficiency, set by height, thickness and metal conductivity, stays high, so metal can be removed without losing much heat transfer.",
+  "how": "Brazed aluminium: tubes 0.5 to 0.8 mm wall, fins 0.06 to 0.08 mm thick and 3 to 5 mm high, louvre pitch about 1 mm, 16 to 24 fins per inch, core 50 to 150 mm deep (all est). Headers and tubes rated for 160 C and the loop pressure (TM-008). Count core, headers, coolant inside and mounts in the kg per kW/K figure, as crossover.py does.",
+  "depends_on": [
+   "TM-008 (coolant and pressure)",
+   "TM-034 (salt protection)",
+   "TM-009 (deeper core)"
+  ],
+  "status": "Car radiators are built this way in millions. In ORNL's 2002 comparison a louvred aluminium core of 12 x 3 x 1.5 inches shed 6 kW (Klett). The Chalmers study models radiators for an ATR 72-size fuel-cell aircraft. No aircraft radiator of this kind has been weighed in public that we found.",
+  "evidence": "measured",
+  "gain": "Radiator from 8 (today) or 7 (2032 target) to 5 to 6 kg per kW/K (est). F2 already assumes 6. The cargo range is for F1, at about 36 kg per unit of kg/(kW/K) (est, from the 250 kg radiator at 7 kg per kW/K in AP-025's check run).",
+  "cargo_effect_kg": [
+   36,
+   72
+  ],
+  "limits": "Fins thinner than about 0.05 mm (est) tear, bend under hail and pressure washing, and corrode through. Higher loop pressure needs thicker tubes. More fins per inch raise the air pressure loss, which costs drag.",
+  "conflicts": "Thin fins against salt air (TM-034). Dense fins raise the duct pressure loss (TM-009, TM-010).",
+  "our_side": "both",
+  "prepare_now": "Reserve nacelle volume for a radiator at 6 kg per kW/K with a deep duct. Write the radiator weight formula so that it includes headers, mounts and coolant.",
+  "free_test": "Predict the heat rejection and air pressure loss of a published louvred-fin core from its fin geometry, using textbook louvre correlations, save the prediction, then compare.",
+  "later_test": "Weigh a car radiator and measure its heat rejection on a fan and warm-water rig.",
+  "kill": "A radiator built to aircraft strength and pressure, weighed complete, cannot get below about 8 kg per kW/K.",
+  "rights": "open",
+  "rights_note": "Brazed louvred-fin radiators are decades-old public practice. Particular fin shapes may be patented. Needs a patent lawyer's check.",
+  "maturity": "in service",
+  "earliest_year": 2028,
+  "sources": [
+   {
+    "title": "Klett, ORNL, 9 May 2002: High Thermal Conductivity Graphite Foams for Compact Lightweight Radiators",
+    "url": "https://www1.eere.energy.gov/hydrogenandfuelcells/pdfs/nn0123v.pdf",
+    "opened": true
+   },
+   {
+    "title": "Chalmers study of fuel-cell cooling for an ATR 72-size aircraft",
+    "url": "https://research.chalmers.se/publication/554837/file/554837_Fulltext.pdf",
+    "opened": false
+   },
+   {
+    "title": "AP-025: when would hydrogen beat kerosene? (this project)",
+    "url": "analysis/AP-025_propulsion-crossover/README.md",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "TM-002",
+  "name": "Manifold-microchannel radiator core",
+  "breakthrough": "A radiator in which air and coolant each travel only a few millimetres through tiny channels fed from interleaved manifolds, so heat transfer per kg is high while the pressure loss stays low.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "radiator",
+  "today_limit": "In an ordinary compact core, smaller channels raise heat transfer but make long, narrow paths, and pressure loss climbs steeply. Designers stop at the channel size their duct pressure can drive.",
+  "mechanism": "Heat transfer is highest near a channel's entrance, where the boundary layer is still thin, while pressure loss grows with channel length. A manifold splits the flow into thousands of short parallel paths, so each fluid stays in the high heat transfer entry region and the pressure loss per path stays small. This loosens the usual tie between more heat transfer and more pressure loss.",
+  "how": "Stacked laminated aluminium sheets, or a printed aluminium alloy such as AlSi10Mg. Channels 0.2 to 0.5 mm wide with 2 to 5 mm flow length, inlet and outlet manifold fingers side by side on both the air and coolant sides (est). Modules of 50 to 100 kW (est), each able to be shut off if damaged.",
+  "depends_on": [
+   "leak-free brazing or printing of fine features",
+   "filtered clean coolant",
+   "TM-034"
+  ],
+  "status": "Liquid-cooled manifold microchannel cold plates for electronics reach very high heat fluxes in the lab. A University of Illinois thesis reports air-cooled ultra-compact condensers above 100 W/cm3 (abstract only). NASA's TFAWS 2024 paper is a model. We found no air-cooled aircraft radiator built this way.",
+  "evidence": "study",
+  "gain": "Radiator from 6 to 3 to 4 kg per kW/K (est, idea level). The cargo range is for F1, at about 36 kg per unit of kg/(kW/K) (est).",
+  "cargo_effect_kg": [
+   70,
+   140
+  ],
+  "limits": "Tiny air channels clog with dust, salt crystals, insects and ice much sooner than open fins. Making thousands of tight passages without leaks is hard. Short air paths need a large face area or many layers.",
+  "conflicts": "Salt clogging (TM-034). Wetted fins would leave scale in tiny channels (TM-016).",
+  "our_side": "both",
+  "prepare_now": "Keep radiator modules replaceable and state the allowed air-side pressure loss per module.",
+  "free_test": "Write a 1-D model of a manifold core and a straight-channel core with published laminar entry-length correlations, then predict a published manifold microchannel measurement before reading its result.",
+  "later_test": "Print a small module and test it on a fan rig with warm water.",
+  "kill": "Salt-mist fouling halves its heat transfer within about 100 hours in a published or rig test (threshold est).",
+  "rights": "patented",
+  "rights_note": "US 8,726,976 covers a laminated sheet manifold for a microchannel exchanger. Owner not checked. Open route: earlier academic manifold work and a manifold layout that leaves out an element every independent claim needs. Needs a patent lawyer's check.",
+  "maturity": "lab",
+  "earliest_year": 2033,
+  "sources": [
+   {
+    "title": "University of Illinois thesis: ultra-compact air-cooled condensers above 100 W/cm3 (abstract seen in search results)",
+    "url": "https://ideals.illinois.edu/items/50450",
+    "opened": false
+   },
+   {
+    "title": "NASA TFAWS 2024 paper AT-08: manifold microchannel heat sink model",
+    "url": "https://tfaws.nasa.gov/wp-content/uploads/TFAWS2024-AT-08-Paper.pdf",
+    "opened": false
+   },
+   {
+    "title": "US 8,726,976: Laminated sheet manifold for microchannel heat exchanger",
+    "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/8726976",
+    "opened": false
+   }
+  ]
+ },
+ {
+  "id": "TM-003",
+  "name": "Graphite-foam radiator core",
+  "breakthrough": "Radiator fins made of open-cell graphite foam, which conducts heat about as well as aluminium in bulk while offering far more surface, so a core a third the size sheds the same heat.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3",
+   "K1",
+   "K2"
+  ],
+  "parameter": "radiator",
+  "today_limit": "Aluminium fins must be thin and spaced apart, which limits the surface area per litre of core.",
+  "mechanism": "ORNL's foam is a web of graphite ligaments that conduct over 1,700 W/m K along their length, with a bulk conductivity above 180 W/m K, close to aluminium. The open cells give a large internal area, and the winding air path stirs the flow, raising the heat transfer coefficient. In a flow-by design air passes over machined foam fins. In a flow-through design it passes through the pores, which transfers more heat but loses much more pressure.",
+  "how": "Foam of 0.2 to 0.6 g/cm3 machined into fins and brazed or bonded to aluminium coolant tubes, inside a sealed frame with a protective coating.",
+  "depends_on": [
+   "a bond between foam and tube with low thermal resistance",
+   "a coating that keeps salt water out (TM-034)"
+  ],
+  "status": "ORNL (Klett, 2002): same-size cores of 12 x 3 x 1.5 inches shed 6 kW (louvred aluminium) and 8 kW (graphite foam, with 60% of the fin area). On a modified 1.9 L engine the standard core gave 23 W/in3 and the graphite core 81 W/in3. Durability testing was under way in 2002. We found no later result.",
+  "evidence": "measured",
+  "gain": "Core volume about one third (measured, lab). Weight from 6 to 4 to 5 kg per kW/K (est), less than the volume gain because foam is denser than an aluminium fin pack. The cargo range is for F1, at about 36 kg per unit of kg/(kW/K) (est).",
+  "cargo_effect_kg": [
+   36,
+   72
+  ],
+  "limits": "Graphite is brittle, holds water in its pores and clogs with salt. Graphite touching aluminium in salt water makes a strong galvanic cell that eats the aluminium, a serious risk on a seaplane. The foam-to-tube joint adds thermal resistance.",
+  "conflicts": "Salt and spray (TM-034, TM-016).",
+  "our_side": "piggyback",
+  "prepare_now": "List it as a radiator option in the trade study. No space is needed beyond TM-001's.",
+  "free_test": "Find a second published graphite-foam exchanger test (for example ORNL/TM-2007/008) and predict its heat rejection with a textbook fin model before reading it.",
+  "later_test": "Salt-fog exposure of a coated foam-to-aluminium joint.",
+  "kill": "No coating keeps a foam-to-aluminium joint intact in salt fog, or fouling cuts heat transfer by more than 30% (threshold est).",
+  "rights": "patented",
+  "rights_note": "ORNL reports 29 US patents on graphite foam, including a heat exchanger patent. The earliest date from about 1998 to 2001 and may have expired. Open route: louvred aluminium cores (TM-001), or foam made by the methods of the earliest patents once their expiry is confirmed. Needs a patent lawyer's check.",
+  "maturity": "lab",
+  "earliest_year": 2032,
+  "sources": [
+   {
+    "title": "Klett, ORNL, 9 May 2002: High Thermal Conductivity Graphite Foams for Compact Lightweight Radiators",
+    "url": "https://www1.eere.energy.gov/hydrogenandfuelcells/pdfs/nn0123v.pdf",
+    "opened": true
+   },
+   {
+    "title": "OSTI: Heat exchanger using graphite foam (ORNL patent record)",
+    "url": "https://www.osti.gov/doepatents/biblio/1078134",
+    "opened": false
+   },
+   {
+    "title": "ORNL news: Curiosity pays off for ORNL materials scientist",
+    "url": "https://ornl.gov/news/unexpected-success",
+    "opened": false
+   }
+  ],
+  "checker_note": "Status checked against the 2002 ORNL slides (6 against 8 kW, 23 against 81 W/in3, durability testing under way). Open route added for the patented item."
+ },
+ {
+  "id": "TM-004",
+  "name": "High-temperature polymer hollow-fibre radiator",
+  "breakthrough": "A radiator of thousands of hair-thin polymer tubes that does not corrode in salt air, weighs less than aluminium and works with 160 C coolant.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3",
+   "K1",
+   "K2"
+  ],
+  "parameter": "radiator",
+  "today_limit": "Aluminium radiators corrode in salt air and need coatings. Existing polymer fibre radiators were built for car coolant temperatures. We did not check their temperature limit.",
+  "mechanism": "Polymer conducts heat about 1,000 times worse than aluminium (about 0.25 against 200 W/m K, textbook), but a 0.1 mm wall adds only about 0.0004 m2 K/W of resistance, small next to the air side's 0.005 to 0.01 (our sum, est). Thin fibres give a high air-side heat transfer coefficient because, roughly, it scales with air's conductivity divided by the fibre diameter. Polymer surfaces are smooth and do not corrode, so fouling and salt attack are slower.",
+  "how": "Fibres under 1 mm outside diameter (est) with about 0.1 mm walls, potted into headers and arranged as mats across the air stream. For 160 C the polymer must be a high-temperature one such as PEEK, PPS or polyimide (our suggestion). A grille protects the mats from birds and hail.",
+  "depends_on": [
+   "fibre polymer rated for 160 C at the loop pressure",
+   "TM-007 or a low-pressure loop if the polymer cannot hold 6 to 8 bar"
+  ],
+  "status": "Brno University of Technology (Polymers, 2021): a lab prototype shed about 20% more heat than a commercial aluminium car radiator at the same airflow and weighed about 30% less, with higher air pressure loss (from search results, page not opened).",
+  "evidence": "measured, source not read",
+  "gain": "Radiator from 6 to 4 to 5 kg per kW/K (est), plus no fin corrosion. The cargo range is for F1, at about 36 kg per unit of kg/(kW/K) (est).",
+  "cargo_effect_kg": [
+   36,
+   72
+  ],
+  "limits": "Creep and bursting of thin polymer at 160 C and several bar. Some polymers hydrolyse in hot water. Higher air pressure loss costs drag. Fire and hail resistance not known.",
+  "conflicts": "Pressurised hot water (TM-008) is the hardest case for polymers. Rival to TM-001.",
+  "our_side": "piggyback",
+  "prepare_now": "Keep the radiator mounting able to take a fibre-mat core as well as a metal one.",
+  "free_test": "Predict the Brno prototype's heat transfer from its fibre size and airflow with a textbook cross-flow cylinder correlation, save it, then read the paper.",
+  "later_test": "Creep test of printed or bought PEEK tubing held at 160 C and 8 bar.",
+  "kill": "No fibre polymer survives 5,000 hours at the loop temperature and pressure in published creep data.",
+  "rights": "unknown",
+  "rights_note": "Hollow-fibre apparatus patents exist (US 8,747,980 and US 9,623,369 seen in search results). The Brno design was not checked. Needs a patent lawyer's check.",
+  "maturity": "lab",
+  "earliest_year": 2034,
+  "sources": [
+   {
+    "title": "Polymers 2021, 13(7):1175: Comparison of a Novel Polymeric Hollow Fiber Heat Exchanger and a Commercially Available Metal Automotive Radiator",
+    "url": "https://mdpi.com/2073-4360/13/7/1175/htm",
+    "opened": false
+   }
+  ]
+ },
+ {
+  "id": "TM-005",
+  "name": "Heat-pipe radiator with independent pipes",
+  "breakthrough": "A radiator in which hundreds of sealed heat pipes carry heat from a small coolant manifold out into long fins, so every fin works near coolant temperature and a puncture loses one pipe, not the coolant loop.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "safety",
+  "today_limit": "In a liquid radiator one hole drains the loop, and the fuel cells on it must shut down. Long fins lose temperature along their length.",
+  "mechanism": "A heat pipe is a sealed tube holding a little liquid under its own vapour. Heat at one end boils the liquid, the vapour flows to the cold end, condenses there and gives up its latent heat, and a wick or gravity returns the liquid. Because heat travels as vapour, the pipe behaves like a conductor hundreds of times better than solid copper (textbook), so the whole fin length stays near coolant temperature. Each pipe is sealed on its own, so damage stays local.",
+  "how": "Water works from about 30 to 200 C (textbook) and suits 160 C coolant. Water attacks aluminium and makes hydrogen gas, so pipes are copper, titanium or a coated alloy. Evaporator ends sit in a coolant manifold. Condenser ends 0.3 to 0.6 m long carry aluminium fins (est), tilted so gravity helps the return.",
+  "depends_on": [
+   "TM-033 (split loops)",
+   "freeze-safe start-up"
+  ],
+  "status": "Heat pipes are in service in laptops, spacecraft and industrial heat recovery. DLR has modelled pulsating heat pipes in fuel cell plates (TM-006). We found no megawatt aircraft heat-pipe radiator.",
+  "evidence": "measured",
+  "gain": "Damage tolerance. Weight from 6 to 6 to 8 kg per kW/K (est, heavier). Cargo range for F2 at 16 kg per unit (AP-026 sensitivity).",
+  "cargo_effect_kg": [
+   -32,
+   0
+  ],
+  "limits": "Water pipes freeze if the coolant side stops at altitude. Each pipe has limits on heat flow (wick, boiling and vapour speed). Copper is heavy. Manoeuvre loads affect gravity return.",
+  "conflicts": "Heavier than TM-001. Helps TM-033.",
+  "our_side": "ours",
+  "prepare_now": "Include damage tolerance in the radiator trade study so this option is scored fairly.",
+  "free_test": "Compute the capillary and vapour-speed limits of a 160 C water heat pipe with textbook formulas, then predict a published heat-pipe test before reading it.",
+  "later_test": "Buy laptop heat pipes and measure them in a warm-water and fan rig.",
+  "kill": "A complete heat-pipe radiator weighs more than about 10 kg per kW/K (est).",
+  "rights": "open",
+  "rights_note": "Heat pipes date from the 1960s (not checked here). Specific radiator layouts may be patented. Needs a patent lawyer's check.",
+  "maturity": "in service",
+  "earliest_year": 2032,
+  "sources": [
+   {
+    "title": "Franke, Kramer, Kober and Kazula (DLR): Heat Pipe-Assisted Air Cooling for Fuel Cells in Aviation, EASN 2025, Eng. Proc. 2026",
+    "url": "https://elib.dlr.de/224207/1/MDPI_Reviewed_upload_version.pdf",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "TM-006",
+  "name": "Pulsating heat pipes inside the fuel cell plates",
+  "breakthrough": "A high-temperature fuel cell stack whose plates carry pulsating heat pipes to finned ends in the airflow, removing the liquid coolant loop, its pumps and most of its pipes.",
+  "serves": [
+   "F2",
+   "F3"
+  ],
+  "parameter": "cooling",
+  "today_limit": "A liquid loop needs pumps, coolant, deionising filters and many joints that can leak. Pump power is about 0.5 to 1% of output (est).",
+  "mechanism": "A pulsating heat pipe is a thin winding channel part-filled with liquid that breaks into slugs of liquid and bubbles of vapour. Heat in one region makes vapour expand and push the slugs. Cooling elsewhere collapses it. The slugs oscillate and move heat by both warming and boiling, with no wick and no pump. Built into each bipolar plate (the plates between cells), they carry stack heat to a condenser section that sticks out into cooling air.",
+  "how": "DLR's concept uses hexagonal channels in the bipolar plates of an HT-PEM stack (high-temperature proton exchange membrane fuel cell, about 160 C), with condenser fins in the air. DLR varied the lengths of the winding channels to even out plate temperatures.",
+  "depends_on": [
+   "fc_temp_c near 160 C",
+   "stack layout that puts plate edges in the airflow"
+  ],
+  "status": "DLR (Franke et al., EASN 2025, published 2026): 1-D model plus 2-D flow simulation. The earlier hand calculation slightly overestimated heat transfer, so more airflow, longer condensers or cooler inlet air are needed. The authors judge it still theoretically feasible. Model only, nothing built.",
+  "evidence": "study",
+  "gain": "Cooling power down 0.5 to 1 point (est) and the coolant loop's weight removed (not quantified by DLR).",
+  "cargo_effect_kg": [
+   10,
+   60
+  ],
+  "limits": "The stack becomes wide because plates reach into the air. Pulsating heat pipes depend on orientation and acceleration. Temperature evenness over large plates is hard. The working fluid may freeze when idle.",
+  "conflicts": "Rival to TM-007. Changes the duct design (TM-009).",
+  "our_side": "piggyback",
+  "prepare_now": "Keep a nacelle layout option where the stack sits in the cooling duct.",
+  "free_test": "Rebuild DLR's 1-D model from the paper, then predict a published pulsating heat pipe bench test (heat against temperature difference) before reading it.",
+  "later_test": "A small copper pulsating heat pipe on a heated block, tested at several tilt angles.",
+  "kill": "Published tests at 160 C cannot move the heat flux a 3 kW/kg stack needs per plate under expected aircraft accelerations.",
+  "rights": "unknown",
+  "rights_note": "The DLR paper is CC BY. Patents were not checked. Needs a patent lawyer's check.",
+  "maturity": "idea",
+  "earliest_year": 2035,
+  "sources": [
+   {
+    "title": "Franke, Kramer, Kober and Kazula (DLR): Heat Pipe-Assisted Air Cooling for Fuel Cells in Aviation, EASN 2025, Eng. Proc. 2026",
+    "url": "https://elib.dlr.de/224207/1/MDPI_Reviewed_upload_version.pdf",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "TM-007",
+  "name": "Pumped two-phase loop from stack to radiator",
+  "breakthrough": "Coolant that boils in the fuel cell plates and condenses in the radiator, carrying heat as latent heat, so flow, pump power and pipe size fall by tens of times and the whole radiator works at the stack temperature.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "cooling",
+  "today_limit": "A liquid loop with a 10 K rise carries only about 35 to 43 kJ per kg of coolant, so 1,917 kW needs about 45 kg/s of flow (our sum, est), large pipes and 10 to 20 kW of pumping (est). The coolant also cools down along the radiator, so its average difference to the air is lower than the stack temperature.",
+  "mechanism": "At fixed pressure a liquid boils at a fixed temperature. Water boils at 160 C at about 6.1 bar (our sum, est) and absorbs about 2,080 kJ/kg (textbook), around 50 times what it carries in a 10 K liquid loop. In the condenser the vapour stays at saturation temperature until it has condensed, so every tube is near 160 C, which raises the mean temperature difference to the air, and condensing films transfer heat well. The stack plates sit at one temperature set by loop pressure, which may also reduce wear from hot spots.",
+  "how": "Pump, boiling channels in the bipolar plates, vapour line, condenser that is also the radiator, and an accumulator that sets the pressure. Fluid choices: deionised water at about 6 bar for 160 C, methanol (lowest mass in a 2 MW comparison seen in search results) for cooler cells, or dielectric refrigerants. One loop per fuel cell half (TM-033).",
+  "depends_on": [
+   "TM-033",
+   "stable boiling across hundreds of parallel cell channels",
+   "fast pressure control during power changes"
+  ],
+  "status": "The EU BRAVA project tested a 20 kW pumped two-phase system (Aerospace, February 2025, from search results). A 2 MW comparison (Energies, 2025, from search results) found methanol gave the lowest mass and reported a 200 kW methanol demonstrator being built. A TU Delft thesis favours pumped multi-phase cooling.",
+  "evidence": "measured, source not read",
+  "gain": "Cooling power from 3% to 2 to 2.5% (est), radiator from 6 to about 5 kg per kW/K (est), coolant mass roughly halved (est). Cargo: 0.5 to 1 point of cooling at 22 kg each plus 16 kg per radiator unit (AP-026 sensitivities).",
+  "cargo_effect_kg": [
+   25,
+   60
+  ],
+  "limits": "Boiling instabilities and uneven flow between parallel channels. Dry-out at high heat flux. Pressure swings when power changes quickly. Water freezes in a stopped loop at altitude. A punctured line releases steam at about 6 bar.",
+  "conflicts": "Rival to TM-008 and TM-006. Pressure makes polymer radiators harder (TM-004).",
+  "our_side": "both",
+  "prepare_now": "Route vapour and liquid lines in the nacelle drawing and keep the condenser above the stack where gravity helps the return.",
+  "free_test": "Write a steady two-phase loop model (pressure drop, vapour fraction, condenser length) and predict the BRAVA 20 kW test before reading its results.",
+  "later_test": "A small water two-phase loop with an electric heater and a car radiator as condenser.",
+  "kill": "Published tests cannot hold the stack within its temperature band (for example plus or minus 5 K, est) across many parallel channels during power steps.",
+  "rights": "patented",
+  "rights_note": "US 12,347,896 (pumped two-phase fuel cell cooling) and US 12,687,344 (aircraft electronics) seen in search results. Owners not checked. EP 2,225,789 B1 boils coolant inside the fuel cell under pressure control (as summarised in the project disclosure INV-E07). Open route: pumped two-phase loops published in older spacecraft and industrial work, arranged so that an element each independent claim needs is left out. Needs a patent lawyer's check.",
+  "maturity": "ground demo",
+  "earliest_year": 2032,
+  "sources": [
+   {
+    "title": "Aerospace, February 2025: test of a 20 kW two-phase pumped cooling system in the BRAVA project (seen in search results only)",
+    "url": "https://doaj.org/article/3f41dea9e67841d5b727db26f0053773",
+    "opened": false
+   },
+   {
+    "title": "US 12,347,896: Pumped two-phase fuel cell cooling",
+    "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12347896",
+    "opened": false
+   },
+   {
+    "title": "US 12,687,344: Pumped two-phase cooling of aircraft electronics",
+    "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12687344",
+    "opened": false
+   },
+   {
+    "title": "EP 2,225,789 B1: evaporation-cooled fuel cell system (as summarised in INV-E07)",
+    "url": "https://data.epo.org/publication-server/rest/v1.0/patents/EP2225789NWB1/document.html",
+    "opened": false
+   },
+   {
+    "title": "TU Delft thesis: fuel cell waste heat used to warm liquid hydrogen",
+    "url": "https://repository.tudelft.nl/islandora/object/uuid:61c71c50-f77e-42d0-b37b-e00c7747e414",
+    "opened": false
+   }
+  ]
+ },
+ {
+  "id": "TM-008",
+  "name": "Pressurised deionised water at 160 C",
+  "breakthrough": "A single-phase water loop held at about 7 to 8 bar so it stays liquid at 160 C, keeping water's heat transport, with a side-stream ion-exchange filter so it does not conduct electricity.",
+  "serves": [
+   "F2",
+   "F3"
+  ],
+  "parameter": "fc_temp_c",
+  "today_limit": "Water-glycol boils near 105 to 110 C at normal pressure (textbook range). Thermal oils go hotter but carry about half as much heat per kg per degree and conduct heat several times worse, so they need more flow, more pumping and bigger exchangers.",
+  "mechanism": "Water has the highest specific heat (about 4.3 kJ/kg K at 160 C) and conductivity (about 0.68 W/m K) of common liquids (textbook), so it needs the least flow and gives the highest heat transfer coefficients. Above 100 C it stays liquid if the pressure is above saturation, about 6.1 bar at 160 C (our sum, est). A margin to 7 to 8 bar prevents boiling at hot spots. The coolant touches live bipolar plates, so it must stay deionised, or stray currents flow through it and corrode the plates.",
+  "how": "A pressuriser (accumulator with a gas spring), tubes rated with margin, an ion-exchange cartridge in a cooled side stream because many resins degrade when hot (not checked), and a drain or keep-warm system for a stopped half so it cannot freeze.",
+  "depends_on": [
+   "TM-033",
+   "freeze protection",
+   "stack maker's coolant conductivity limit"
+  ],
+  "status": "Pressurised hot-water loops are normal in heating plants and power stations (textbook). We did not check which coolant published HT-PEM aircraft stacks use.",
+  "evidence": "measured",
+  "gain": "Makes 160 C coolant possible without the penalty of oil. Against thermal oil: cooling power down 0.5 to 1 point and lighter exchangers (est).",
+  "cargo_effect_kg": [
+   10,
+   40
+  ],
+  "limits": "A burst line flashes to steam, which scalds and can damage nearby parts. A stopped loop freezes at altitude. Metal corrosion products raise conductivity. Pressure cycling causes fatigue.",
+  "conflicts": "Hard on polymer radiators (TM-004). Rivals: a two-phase loop (TM-007), and a non-conducting oil, which needs no pressure but more flow and pump power.",
+  "our_side": "ours",
+  "prepare_now": "Size pipes and the pressuriser for 8 bar and 160 C in the nacelle layout.",
+  "free_test": "Compute flow, pump power and pipe weight for 1,917 kW with oil, pressurised water and two-phase water using textbook properties, and check one value against a published coolant loop design.",
+  "later_test": "None needed before a stack exists.",
+  "kill": "The sum shows a dielectric oil loop lighter in total, or ion exchange cannot hold conductivity below the stack maker's limit at loop temperature.",
+  "rights": "open",
+  "rights_note": "Old industrial practice. Needs a patent lawyer's check for any fuel-cell-specific claims.",
+  "maturity": "in service",
+  "earliest_year": 2030,
+  "sources": [
+   {
+    "title": "AP-026: a hydrogen Sea Duck designed for the breakthroughs (this project)",
+    "url": "analysis/AP-026_breakthrough-sea-duck/README.md",
+    "opened": true
+   }
+  ],
+  "checker_note": "Merged FB-031 (the same 160 C coolant choice); its oil option is now listed as a rival."
+ },
+ {
+  "id": "TM-009",
+  "name": "Hot, slow, deep core: heat the air almost to coolant temperature",
+  "breakthrough": "A radiator core deep enough, with air moving slowly enough, that the air leaves about 120 K warmer, so each kg of air takes two to three times more heat and the duct needs far less air.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3",
+   "K1",
+   "K2"
+  ],
+  "parameter": "cooling",
+  "today_limit": "Shallow cores in fast air warm it by only 30 to 60 K, so a lot of air must be slowed and pushed through, and every kg of air costs drag.",
+  "mechanism": "Air needed is heat divided by air specific heat times its temperature rise: about 17 kg/s at a 60 K rise and 8 kg/s at 120 K for 1,000 kW of cruise heat (our sum, est). With coolant at nearly constant temperature, the share of the possible temperature rise the air reaches is 1 - exp(-NTU), where NTU (number of transfer units) grows with core depth and falls with air speed. Slow air also cuts the core's pressure loss, which goes with the square of speed. In our 1-D duct sum, with a core loss of 8 velocity heads, going from a 60 K rise at 18 m/s through the core to 120 K at 12 m/s takes the duct from about 23 kW of drag power to about zero at cruise.",
+  "how": "Large face area, core 0.15 to 0.3 m deep, face speed 10 to 15 m/s at cruise, diffuser area ratio 4 to 6 (all est). Hot coolant makes a 120 K rise possible. At 90 C the most is about 60 to 90 K.",
+  "depends_on": [
+   "TM-010",
+   "TM-011",
+   "fc_temp_c 160 C"
+  ],
+  "status": "Large slowing ducts in front of the core were 1940s practice (P-51). Popular sources give widely different P-51 numbers and none is a flight measurement (Kitplanes). Our figures come from a 1-D sum.",
+  "evidence": "study",
+  "gain": "Cooling power at cruise from 3% to 1 to 2% of shaft power (est). Cargo at 22 kg per point (AP-026 sensitivity).",
+  "cargo_effect_kg": [
+   22,
+   44
+  ],
+  "limits": "Large face area and nacelle volume. The diffuser must slow air without the flow separating (half-angle under about 7 degrees, textbook). At takeoff there is too little ram pressure, so a fan or slipstream is needed. Deep cores collect dirt.",
+  "conflicts": "Depth adds core weight (TM-001). Competes for leading-edge volume (TM-013).",
+  "our_side": "ours",
+  "prepare_now": "Reserve duct length and nacelle volume for a diffuser of area ratio 4 to 6.",
+  "free_test": "Turn our 1-D duct sum into an analysis package and predict a published NACA ducted-radiator wind-tunnel test before reading its result.",
+  "later_test": "A model duct with a car heater core in front of a fan.",
+  "kill": "With realistic diffuser losses and nacelle outside drag, checked against a NACA test, the duct cannot get below 2% of shaft power.",
+  "rights": "open",
+  "rights_note": "Textbook and 1930s to 1940s public practice.",
+  "maturity": "flown",
+  "earliest_year": 2030,
+  "sources": [
+   {
+    "title": "Kitplanes: The Meredith Effect - Fact or Fiction?",
+    "url": "https://www.kitplanes.com/the-meredith-effect-fact-or-fiction/",
+    "opened": false
+   },
+   {
+    "title": "Wikipedia: Meredith effect",
+    "url": "https://en.wikipedia.org/wiki/Meredith_effect",
+    "opened": true
+   },
+   {
+    "title": "Chalmers study of fuel-cell cooling for an ATR 72-size aircraft",
+    "url": "https://research.chalmers.se/publication/554837/file/554837_Fulltext.pdf",
+    "opened": false
+   }
+  ]
+ },
+ {
+  "id": "TM-010",
+  "name": "Meredith-effect duct matched to 78 m/s",
+  "breakthrough": "A radiator duct whose diffuser, core and nozzle are matched so the added heat speeds up the leaving air enough to cancel most of the radiator's internal drag in cruise.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3",
+   "K1",
+   "K2",
+   "H1"
+  ],
+  "parameter": "cooling",
+  "today_limit": "A radiator in open air or in a poorly shaped scoop wastes the air's dynamic pressure as turbulence, and its air leaves slower than it came.",
+  "mechanism": "Ram air is slowed in a diffuser, which raises its pressure. Heat is added at that pressure, the air expands, and a converging nozzle speeds it out. It is a weak ramjet (an open Brayton cycle), and the share of the heat that can become thrust work is at most 1 - (p0/pt)^0.286, where pt is the pressure after ram compression. At our cruise Mach number of about 0.24 that is only about 1.1% (our sum, est), so 1,000 kW of heat can return at most about 11 kW of thrust power: enough to cancel the core's pressure loss, not to give large net thrust. At takeoff (Mach about 0.13) it is about 0.3%.",
+  "how": "Smooth internal diffuser, core (TM-009), converging nozzle with an adjustable exit (TM-011), inlet clear of the hull and nacelle boundary layer as on the P-51, exit pointed straight aft. For the kerosene versions the same duct serves the oil cooler.",
+  "depends_on": [
+   "TM-009",
+   "TM-011"
+  ],
+  "status": "Meredith published the idea in 1935. The Spitfire prototype (first flight 5 March 1936) and the P-51 used it (Wikipedia). There is no authoritative flight-measured net thrust for the P-51. Popular claims run from offsetting 90% of cooling drag to 250 to 400 lb of net thrust (Kitplanes, not opened). We fly at about half a P-51's speed, so the effect is weaker.",
+  "evidence": "study",
+  "gain": "Cooling power at cruise from 3% to 1.5 to 2.5% (est). Cargo at 22 kg per point (AP-026 sensitivity).",
+  "cargo_effect_kg": [
+   11,
+   33
+  ],
+  "limits": "The thermodynamic ceiling above is fixed by flight speed. Separation in the diffuser or leaks around the core destroy the benefit. A duct weighs more than a bare radiator.",
+  "conflicts": "A slipstream radiator (TM-012) sees different flow. Rival to skin cooling (TM-036).",
+  "our_side": "ours",
+  "prepare_now": "Draw the nacelle with a straight internal duct and an exit flap.",
+  "free_test": "Compute the ideal recovery and the net internal drag for a NACA ducted-radiator test with our 1-D sum before reading the measured drag.",
+  "later_test": "Heated model duct in a home-built wind tunnel.",
+  "kill": "Checked against a NACA test, the model shows net internal drag above 1% of shaft power at 78 m/s for every realistic core.",
+  "rights": "expired",
+  "rights_note": "Meredith's 1935 work and the 1930s to 1940s aircraft are public. US 12,716,394 claims a nacelle heat exchanger integration for fuel-cell aircraft (seen in search results). A design should avoid its claim elements. Needs a patent lawyer's check.",
+  "maturity": "flown",
+  "earliest_year": 2030,
+  "sources": [
+   {
+    "title": "Wikipedia: Meredith effect",
+    "url": "https://en.wikipedia.org/wiki/Meredith_effect",
+    "opened": true
+   },
+   {
+    "title": "Kitplanes: The Meredith Effect - Fact or Fiction?",
+    "url": "https://www.kitplanes.com/the-meredith-effect-fact-or-fiction/",
+    "opened": false
+   },
+   {
+    "title": "US 12,716,394: Method of nacelle air heat exchanger integration for a hydrogen fueled fuel cell powered aircraft",
+    "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12716394",
+    "opened": false
+   }
+  ]
+ },
+ {
+  "id": "TM-011",
+  "name": "Controlled exit flap plus a fan for ground and slow flight",
+  "breakthrough": "The duct passes only the air the heat needs at each moment: a computer-controlled exit flap closes in cruise and opens in the climb, and a fan moves air while the aircraft stands or taxis.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3",
+   "K1",
+   "K2",
+   "H1"
+  ],
+  "parameter": "cooling",
+  "today_limit": "A fixed duct sized for a hot-day climb passes too much air in cruise and wastes drag. With no forward speed there is no airflow at all.",
+  "mechanism": "The exit area sets the duct's mass flow: a smaller exit raises the internal pressure and slows the core flow. Cooling drag falls roughly with the air mass flow times the speed it loses. A controller moves the flap to hold coolant temperature, so the duct runs at the least flow that does the job. On the ground a fan supplies the pressure rise. Our sum gives 18 to 37 kW of fan power to move 16 to 32 kg/s through 800 Pa (est).",
+  "how": "Exit flap actuators, coolant temperature sensors and a controller with limits. A fan in the duct with a bypass door so it adds little drag in cruise, powered from the fuel cell bus.",
+  "depends_on": [
+   "TM-009",
+   "TM-010"
+  ],
+  "status": "Exit flaps and cowl flaps were usual on 1930s and 1940s aircraft, and electric radiator fans are standard in cars (general practice, not checked here).",
+  "evidence": "measured, source not read",
+  "gain": "Cooling power at cruise from 3% to 2 to 2.5% compared with a fixed duct (est). Makes ground running possible. Cargo at 22 kg per point (AP-026 sensitivity).",
+  "cargo_effect_kg": [
+   11,
+   22
+  ],
+  "limits": "Fan weight of 10 to 30 kg (est) and some blockage in cruise. A flap failure must leave it open, which is safe but draggy. A fan failure on the ground stops cooling at idle.",
+  "conflicts": "The propeller slipstream (TM-012) or sea water (TM-014, TM-015) could replace the fan.",
+  "our_side": "ours",
+  "prepare_now": "Leave room for a fan and flap actuators in the duct drawing.",
+  "free_test": "Simulate taxi, takeoff, climb and cruise with a simple control law in Python and size flap travel and fan power.",
+  "later_test": "Fan and flap on the same model duct as TM-010.",
+  "kill": "Fan and flap weigh more than the cargo they save in cruise.",
+  "rights": "open",
+  "rights_note": "Old public practice. Needs a patent lawyer's check for control-law claims.",
+  "maturity": "in service",
+  "earliest_year": 2028,
+  "sources": [
+   {
+    "title": "Chalmers study of fuel-cell cooling for an ATR 72-size aircraft",
+    "url": "https://research.chalmers.se/publication/554837/file/554837_Fulltext.pdf",
+    "opened": false
+   }
+  ]
+ },
+ {
+  "id": "TM-012",
+  "name": "Radiator in the propeller slipstream",
+  "breakthrough": "Place the radiator behind the propeller so the propeller's own wash drives the cooling air at takeoff, when heat is highest and flight speed lowest.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3",
+   "K1",
+   "K2",
+   "H1"
+  ],
+  "parameter": "cooling",
+  "today_limit": "At takeoff the ram pressure is low (about 1.2 kPa at 45 m/s, our sum) while heat is at its peak, so a radiator outside the slipstream needs fans or a larger core.",
+  "mechanism": "A propeller making thrust speeds up the air passing through its disc. By simple momentum theory, a 3.59 m propeller giving 20 to 30 kN of static thrust (est) speeds the air to about 29 to 36 m/s at the disc and 58 to 72 m/s far behind, a dynamic pressure of 0.5 to 3 kPa with the aircraft standing still (our sums, est). So a radiator in the wash gets strong airflow exactly at the hot takeoff. In cruise the propeller adds little speed, and the radiator behaves almost like one in free air.",
+  "how": "An annular radiator behind the spinner, as on some 1940s inline engines, or a chin radiator in the wash. A shaft-driven fan behind the spinner is a rival to the electric fan (TM-011). The BMW 801 radial engine used one (not checked here).",
+  "depends_on": [
+   "TM-033 (engine-out cooling)",
+   "propeller model from V-13"
+  ],
+  "status": "Annular and chin radiators behind propellers flew in the 1940s (general aviation history, not checked in this round).",
+  "evidence": "study",
+  "gain": "Removes most of the radiator oversizing needed for a hot-day takeoff (est). Cruise cooling about unchanged. Cargo at 22 kg per point (AP-026 sensitivity).",
+  "cargo_effect_kg": [
+   0,
+   44
+  ],
+  "limits": "With one propeller feathered its wash is gone, but shared fuel cells still need cooling for the remaining power, so the other side must cope. The wash swirls, and blade pressure pulses can fatigue fins. Wash drag on the nacelle is higher than free-stream drag.",
+  "conflicts": "Engine-out case (TM-033). Cruise efficiency lower than a clean Meredith duct (TM-010).",
+  "our_side": "ours",
+  "prepare_now": "Keep the nacelle behind each propeller deep enough for a radiator and duct.",
+  "free_test": "Use the V-13 propeller method to predict slipstream speed behind a propeller in a published NACA slipstream survey, save it, then compare.",
+  "later_test": "Measure wash speed behind a radio-controlled model propeller.",
+  "kill": "A one-engine-out takeoff cannot be cooled by one slipstream radiator plus fans.",
+  "rights": "expired",
+  "rights_note": "1940s designs are public. Check US 12,716,394 on nacelle heat exchangers for fuel-cell aircraft. Needs a patent lawyer's check.",
+  "maturity": "flown",
+  "earliest_year": 2030,
+  "sources": [
+   {
+    "title": "US 12,716,394: Method of nacelle air heat exchanger integration for a hydrogen fueled fuel cell powered aircraft",
+    "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12716394",
+    "opened": false
+   }
+  ]
+ },
+ {
+  "id": "TM-013",
+  "name": "Radiator in the inboard wing leading edge",
+  "breakthrough": "Radiators inside the inboard wing, fed from a slot in the leading edge and exhausting on the wing surface, so no scoop or fairing adds frontal area.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "cooling",
+  "today_limit": "Scoops and radiator fairings add wetted and frontal area to the nacelles.",
+  "mechanism": "At the leading edge the air comes to rest, so a slot there sees nearly the full ram pressure. The exit on the wing surface sits where the pressure is lower than at the stagnation point, so the difference drives air through the core without a scoop. The core sits in volume the wing already has.",
+  "how": "Wing section between nacelle and hull or boom, cores ahead of the main spar, an exit flap (TM-011). The leading-edge heat also keeps that part of the wing warm (TM-030).",
+  "depends_on": [
+   "TM-011",
+   "wing structure layout"
+  ],
+  "status": "The de Havilland Mosquito carried its engine radiators in the inboard wing leading edges (general aviation history, not checked in this round).",
+  "evidence": "study",
+  "gain": "Cooling power from 3% to 2 to 2.5% by removing radiator fairings (est). Cargo at 22 kg per point (AP-026 sensitivity).",
+  "cargo_effect_kg": [
+   11,
+   33
+  ],
+  "limits": "Limited wing volume. Clashes with spars, struts, flaps and, on kerosene versions, fuel tanks. A bird strike on the leading edge hits the radiator. It changes the wing's pressure distribution.",
+  "conflicts": "Kerosene wing fuel (K1, K2). Leading-edge anti-icing is a help (TM-030).",
+  "our_side": "ours",
+  "prepare_now": "Check inboard wing volume ahead of the spar in the 17-tonne model.",
+  "free_test": "Use a free panel code for our wing section to find the pressure difference between the leading-edge slot and a lower-surface exit, then size a core for 500 kW.",
+  "later_test": "None needed early.",
+  "kill": "The wing volume available holds less than about a quarter of cruise heat (threshold est).",
+  "rights": "expired",
+  "rights_note": "1940s layout. Needs a patent lawyer's check.",
+  "maturity": "flown",
+  "earliest_year": 2032,
+  "sources": []
+ },
+ {
+  "id": "TM-014",
+  "name": "Sea-water panel in the hull bottom just ahead of the step",
+  "breakthrough": "A flush double-skin panel in the hull bottom just ahead of the step, where the hull stays in the water longest, sheds fuel cell heat into the sea during taxi and the water run, at roughly 400 to 800 kW per square metre.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "cooling",
+  "today_limit": "On the water the aircraft moves slowly, so air radiators get little airflow just when power and heat peak. The old card ELE-042 covers the S.6's skin and float cooling in general.",
+  "mechanism": "Water conducts heat about 25 times better than air and is about 800 times denser (textbook), so a hull moving at 5 to 20 m/s has a water-side heat transfer coefficient of about 8 to 30 kW/m2 K (our flat-plate sum, est), around a hundred times the air value. With the coolant side limiting, the overall value is about 3 to 6 kW/m2 K, so 160 C coolant against 28 C sea passes 400 to 800 kW/m2, and 1.3 to 2.4 m2 in firm contact carries 1,000 kW (our sums, est). The water side pulls heat away so fast that the outer wall stays near 55 C (our sum, est), far from boiling the sea water.",
+  "how": "Outer skin of 2 mm marine aluminium (5000-series), internal coolant channels, several separate panels, valves that shut the panel off before liftoff, drains, a thicker skin for slamming loads, and a fresh-water rinse.",
+  "depends_on": [
+   "INV-E07 (the project's disclosure of this panel, with a boil-off tank and contact sensing)",
+   "TM-033",
+   "hull wetted-area data against speed (AP-020)"
+  ],
+  "status": "The Supermarine S.6B of 1931 used its floats as radiators (ELE-042). Boats use keel coolers, closed coolant tubes outside the hull. Our propulsion report proposed this panel and named contact area during planing as the main unknown. The project disclosure INV-E07 describes it as clip-in cartridges of 0.3 to 0.8 m2 each.",
+  "evidence": "study",
+  "gain": "About 1,000 kW to the sea from 1.3 to 2.4 m2 of wetted panel during the water run (est). Nothing on a runway takeoff.",
+  "cargo_effect_kg": [
+   0,
+   40
+  ],
+  "limits": "As the hull rises onto the step the wetted area shrinks toward the step, and at liftoff it is zero. Behind the step the bottom runs dry once planing, so panels there would lose contact early. Runway departures, including the mainland benchmark start, get nothing. Slamming loads, marine growth, scale and corrosion. A leak drains coolant into the sea and empties that loop.",
+  "conflicts": "Rival to TM-015. Adds weight to the hull bottom.",
+  "our_side": "ours",
+  "prepare_now": "Mark candidate panel areas just ahead of the step in the hull drawing and keep structure there able to take internal channels.",
+  "free_test": "From AP-020 or our hull flow runs, estimate wetted area just ahead of the step against speed, then compute heat shed through the run. Check our flat-plate water formula against a published heat transfer measurement in water before using it.",
+  "later_test": "A heated panel under a towed model hull on a lake.",
+  "kill": "Wetted area ahead of the step at 20 to 35 m/s is below about 1 m2 (est), so the panel gives under about 500 kW when needed.",
+  "rights": "expired",
+  "rights_note": "The 1931 float-radiator principle is public. INV-E07 lists US 2006/0009092 A1 (fuel cell heat into a boat hull) and EP 3,209,510 A1 (amphibious vehicle radiators water-cooled afloat) as the closest earlier work. Needs a patent lawyer's check.",
+  "maturity": "flown",
+  "earliest_year": 2032,
+  "sources": [
+   {
+    "title": "Project disclosure INV-E07: clip-in hull cooling panel with a boil-off tank and water-contact sensing",
+    "url": "docs/prior-art/ideas-power.md",
+    "opened": true
+   },
+   {
+    "title": "Propulsion think tank, file 2: power conversion and motors (this project)",
+    "url": "docs/research/propulsion-think-tank/2-power-conversion-and-motors.md",
+    "opened": true
+   },
+   {
+    "title": "Wikipedia: Supermarine S.6B",
+    "url": "https://en.wikipedia.org/wiki/Supermarine_S.6B",
+    "opened": false
+   },
+   {
+    "title": "Wikipedia: Keel cooler",
+    "url": "https://en.wikipedia.org/wiki/Keel_cooler",
+    "opened": false
+   },
+   {
+    "title": "US 2006/0009092 A1: electric water crafts (as summarised in INV-E07)",
+    "url": "https://patents.google.com/patent/US20060009092A1/en",
+    "opened": false
+   },
+   {
+    "title": "EP 3,209,510 A1: amphibious vehicle with radiators water-cooled afloat (as summarised in INV-E07)",
+    "url": "https://patents.google.com/patent/EP3209510A1/en",
+    "opened": false
+   }
+  ]
+ },
+ {
+  "id": "TM-015",
+  "name": "Ram sea-water intake through a titanium plate exchanger",
+  "breakthrough": "A small scoop in the hull bottom forces sea water through a compact titanium plate heat exchanger while on the water, as boats do, so the fuel cells can run at high power during taxi and the water run without large airflow.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3",
+   "K1",
+   "K2"
+  ],
+  "parameter": "cooling",
+  "today_limit": "Water taxiing at low airspeed needs fans. A seaplane has never, as far as we found, cooled its power plant from the sea it floats on.",
+  "mechanism": "Ram pressure of water is half its density times speed squared, about 200 kPa at 20 m/s (our sum, est), over a hundred times the air value at the same speed, so plenty of water flows without a pump above a few metres per second. Titanium does not corrode in sea water (textbook). Plate exchangers between two liquids reach very high overall heat transfer coefficients, so a 1 MW unit is small.",
+  "how": "Flush scoop with a grid, shut-off valve, plate exchanger inside the hull, outlet aft. Fresh-water flush after flight. Scoop closed in flight.",
+  "depends_on": [
+   "TM-033",
+   "hull structure for a through-hull fitting"
+  ],
+  "status": "Boats use raw-water intakes and keel coolers in service. We found no aircraft use.",
+  "evidence": "measured, source not read",
+  "gain": "Removes the need for cooling fans during water taxi and gives 1 MW or more during the water run (est).",
+  "cargo_effect_kg": [
+   0,
+   30
+  ],
+  "limits": "A scoop in water at 20 m/s has high drag, which lengthens the takeoff run. Weed and sand clog the intake. A valve failure could let water into the hull. The exchanger and the water inside it add weight.",
+  "conflicts": "Rival to TM-014. Adds hull drag at the hump speed, when drag is highest.",
+  "our_side": "ours",
+  "prepare_now": "Find a hull position for a scoop that stays wet until the hump and does not disturb the step.",
+  "free_test": "Compute scoop drag and flow from ram pressure with textbook loss factors and compare with hull resistance from AP-020. The scoop should cost under 1% of hull resistance at the hump.",
+  "later_test": "A scoop on a radio-controlled boat hull.",
+  "kill": "The scoop's drag at the hump costs more takeoff distance than its cooling saves.",
+  "rights": "open",
+  "rights_note": "Old marine practice. Check EP 3,209,510 A1 (amphibious vehicle with radiators water-cooled afloat) and US 2006/0009092 A1. Needs a patent lawyer's check.",
+  "maturity": "in service",
+  "earliest_year": 2032,
+  "sources": [
+   {
+    "title": "Wikipedia: Keel cooler",
+    "url": "https://en.wikipedia.org/wiki/Keel_cooler",
+    "opened": false
+   },
+   {
+    "title": "EP 3,209,510 A1: amphibious vehicle with radiators water-cooled afloat (as summarised in INV-E07)",
+    "url": "https://patents.google.com/patent/EP3209510A1/en",
+    "opened": false
+   },
+   {
+    "title": "US 2006/0009092 A1: electric water crafts (as summarised in INV-E07)",
+    "url": "https://patents.google.com/patent/US20060009092A1/en",
+    "opened": false
+   }
+  ]
+ },
+ {
+  "id": "TM-016",
+  "name": "Wetted radiator fins for the hot-day takeoff and climb",
+  "breakthrough": "Spraying deionised water onto the radiator fins for the first few minutes lets a radiator sized for cruise handle a hot-day takeoff and climb, using about 65 to 105 kg of water.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "cooling",
+  "today_limit": "A radiator sized for a hot-day takeoff is much larger than cruise needs. The Chalmers study gives 4.3% of fuel cell output for cooling with a cruise-sized radiator, and 11.3% when the radiator must also handle a hot takeoff.",
+  "mechanism": "Evaporating water absorbs about 2.3 MJ per kg, about 50 times what the same kg of air takes when warmed by 45 K. On a fin at 100 to 160 C the water's vapour pressure is far above that of tropical air, so it evaporates quickly even on a humid day. Spraying water into the incoming air instead would only cool the air to its wet-bulb temperature, which in humid tropics is a few degrees, so wetting the fin is the method that works there. For 500 to 800 kW above the cruise radiator's capacity over 300 s, our sum gives 65 to 105 kg of water.",
+  "how": "Spray bars ahead of the core, a tank of deionised water (loaded on the ground or recovered from the fuel cells, TM-032), fin coatings that resist hot water, control by coolant temperature, and a drain so nothing freezes in cruise.",
+  "depends_on": [
+   "TM-032 (water for the return leg)",
+   "TM-034 (fin coating)",
+   "TM-017"
+  ],
+  "status": "DLR's proceeding uses about 0.67 kWh per kg for boiling stored water (as cited in our propulsion report). Our propulsion report proposed 40 to 55 kg for the climb. No aircraft fuel-cell test found.",
+  "evidence": "study",
+  "gain": "Keeps cooling power near 3% instead of 5 to 11% (est, from Chalmers' 4.3% and 11.3%), and keeps the radiator at its cruise size. Cargo range: 2 to 8 points of cooling at 22 kg each plus radiator weight saved, minus the water (est).",
+  "cargo_effect_kg": [
+   30,
+   150
+  ],
+  "limits": "Scale from impure water. Hot water attacks bare aluminium. The water is used up, so a go-around needs a reserve. Spray carried down the duct can reach electrical parts. Certification may require a safe takeoff with the spray failed, which could force a reduced-power procedure on hot days.",
+  "conflicts": "Clogs very fine cores (TM-002, TM-003). Corrosion (TM-034). Adds takeoff weight.",
+  "our_side": "ours",
+  "prepare_now": "Reserve space for spray bars and a 100 kg water tank near the nacelles.",
+  "free_test": "Predict the extra heat rejection in a published wetted-fin or spray-cooled heat exchanger test with a textbook evaporation model, save it, then compare.",
+  "later_test": "Spray water on a car radiator in front of a fan and measure the extra heat shed.",
+  "kill": "A failure analysis shows the radiator must still be sized for a hot takeoff without spray.",
+  "rights": "patented",
+  "rights_note": "US 11,909,078 B2 sprays fuel cell product water on an air radiator (as summarised in INV-E07). Open route to check: spray only water loaded on the ground, or boil stored water in a separate vessel as in INV-E07. Evaporative cooling itself is old. Needs a patent lawyer's check.",
+  "maturity": "idea",
+  "earliest_year": 2031,
+  "sources": [
+   {
+    "title": "Chalmers study of fuel-cell cooling for an ATR 72-size aircraft",
+    "url": "https://research.chalmers.se/publication/554837/file/554837_Fulltext.pdf",
+    "opened": false
+   },
+   {
+    "title": "DLR proceeding on fuel-cell cooling drag and boiling stored water (Eng. Proc. 133-00145)",
+    "url": "https://elib.dlr.de/224520/1/engproc-133-00145.pdf",
+    "opened": false
+   },
+   {
+    "title": "Propulsion think tank, file 2: power conversion and motors (this project)",
+    "url": "docs/research/propulsion-think-tank/2-power-conversion-and-motors.md",
+    "opened": true
+   },
+   {
+    "title": "US 11,909,078 B2: fuel cell water used to cool radiators (as summarised in INV-E07)",
+    "url": "https://patents.google.com/patent/US11909078B2/en",
+    "opened": false
+   },
+   {
+    "title": "Project disclosure INV-E07: clip-in hull cooling panel with a boil-off tank and water-contact sensing",
+    "url": "docs/prior-art/ideas-power.md",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "TM-017",
+  "name": "Takeoff and climb flown to the radiator's limit",
+  "breakthrough": "Fly the takeoff and climb so the heat stays within a cruise-sized radiator: reduced power when the runway allows, a faster and shallower climb for more airflow, and coolant cooled before brake release.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3",
+   "K1",
+   "K2",
+   "H1"
+  ],
+  "parameter": "operations",
+  "today_limit": "Radiators are sized for the worst case of full power, a hot day and a slow climb. Pilots of air-cooled piston aircraft already climb faster and shallower to keep engines cool (common practice, not checked here).",
+  "mechanism": "Fuel cell heat rises with power, and faster than power near full load because efficiency falls. A radiator's capacity grows with the mass of air through it, roughly air density times speed. A climb at higher speed and lower rate needs less excess power and gives more ram air. The stack and coolant hold little heat: about 769 kg of stack at roughly 0.9 kJ/kg K warms 10 K in about 4 s at full heat (our sum, est), so the gain comes from the flight path, not from stored heat.",
+  "how": "Add a heat limit to the climb in our performance model and find the best climb speed. Give the crew a climb schedule. Run the fan or sea-water cooling (TM-011, TM-014) before takeoff.",
+  "depends_on": [
+   "TM-011",
+   "performance model in AP-025"
+  ],
+  "status": "Not yet in our model. Climbing faster for engine cooling is standard piston-aircraft practice (not checked here).",
+  "evidence": "study",
+  "gain": "Radiator capacity needed in the climb down 10 to 30% (est).",
+  "cargo_effect_kg": [
+   10,
+   50
+  ],
+  "limits": "Part 25 requires a minimum climb gradient with one engine out, and obstacles may need a steep climb. A longer climb burns more fuel. Air traffic control may not allow the profile.",
+  "conflicts": "Works with TM-016, and is a rival for part of its job.",
+  "our_side": "ours",
+  "prepare_now": "Add heat rejection as a constraint in the climb part of the performance model.",
+  "free_test": "In a copy of crossover.py, cap fuel cell heat at the cruise radiator's capacity and find the cargo-optimal climb speed on a 30 C day.",
+  "later_test": "None.",
+  "kill": "The one-engine-out climb segment alone needs the full hot-day radiator.",
+  "rights": "open",
+  "rights_note": "Flight procedure, no patent concern found.",
+  "maturity": "idea",
+  "earliest_year": 2028,
+  "sources": [
+   {
+    "title": "AP-025: when would hydrogen beat kerosene? (this project)",
+    "url": "analysis/AP-025_propulsion-crossover/README.md",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "TM-018",
+  "name": "Phase-change heat store for short peaks",
+  "breakthrough": "A sealed block of material that melts just below coolant temperature soaks up a go-around's extra heat for 30 to 60 s and refreezes in cruise, without using water.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "safety",
+  "today_limit": "Evaporated water is used up. After a go-around the spray water (TM-016) may be gone.",
+  "mechanism": "A melting material absorbs its latent heat at a fixed temperature. Sugar alcohols, some salts and waxes melt between about 50 and 200 C and absorb roughly 150 to 350 kJ/kg (typical range, not checked here), 7 to 15 times less per kg than evaporating water. For the whole takeoff excess our sum gives 600 to 960 kg at 250 kJ/kg, far too heavy, but a 30 s peak of 500 kW (15 MJ) needs only about 60 kg (est).",
+  "how": "Material sealed in finned aluminium containers in the coolant line, melting at about 140 to 155 C for a 160 C loop (material not chosen), refrozen by the radiator in cruise.",
+  "depends_on": [
+   "a material with the right melting point that survives thousands of cycles"
+  ],
+  "status": "Phase-change stores are used in buildings and electronics (not checked here). The project disclosure INV-E07 lists a wax or salt store as a variation of its boiler. No aircraft fuel-cell use found in this round.",
+  "evidence": "idea",
+  "gain": "Covers 30 to 60 s peaks such as a go-around (est).",
+  "cargo_effect_kg": null,
+  "limits": "Low conductivity needs many fins. Volume change on melting. Some materials stay liquid below their freezing point and fail to refreeze, and some degrade with cycling. Heavier than water for long peaks.",
+  "conflicts": "Rival to TM-016 for long peaks.",
+  "our_side": "ours",
+  "prepare_now": "Include a go-around case in the thermal requirements.",
+  "free_test": "Compare phase-change store, water and a larger radiator for a go-around in a short Python sum.",
+  "later_test": "Melt and refreeze a candidate material 1,000 times on a hot plate.",
+  "kill": "No material melting between 140 and 155 C survives 5,000 cycles in published data.",
+  "rights": "unknown",
+  "rights_note": "Many phase-change material patents exist. Needs a patent lawyer's check.",
+  "maturity": "in service",
+  "earliest_year": 2032,
+  "sources": []
+ },
+ {
+  "id": "TM-019",
+  "name": "Exhaust ejector that pulls cooling air",
+  "breakthrough": "Use the turboprop's exhaust jet, or the fuel cells' exhaust, to suck cooling air through the oil cooler or radiator at low speed, with no fan.",
+  "serves": [
+   "K1",
+   "K2",
+   "H1",
+   "F2"
+  ],
+  "parameter": "cooling",
+  "today_limit": "At low speed, coolers need fans or large scoops.",
+  "mechanism": "A fast jet inside a mixing tube drags the slower surrounding air along by mixing, which lowers the pressure at the tube's entrance. That low pressure pulls air through a cooler placed in front of it. A turboprop exhaust has plenty of momentum for this. F2's cathode exhaust (the air leaving the fuel cells) is weaker, especially if a turbine recovers its energy first.",
+  "how": "Exhaust stack inside a mixing tube 3 to 6 diameters long (est), with the oil cooler at the tube's inlet.",
+  "depends_on": [
+   "nacelle layout with room for a mixing tube"
+  ],
+  "status": "1940s patents describe it: US 2,488,174 (air flow inducing system for air-cooled engines) and US 2,653,585 (engine cooling and exhaust arrangement). NACA tested exhaust ejectors in the 1940s (search results). Some 1950s airliners used augmenter cooling (forum source only).",
+  "evidence": "study",
+  "gain": "No fan for the oil cooler. Oil cooler drag down by about 0.2 to 0.5% of aircraft drag (est). Cargo at 35 to 40 kg per 1% of drag (AP-026 sensitivity).",
+  "cargo_effect_kg": [
+   0,
+   20
+  ],
+  "limits": "A hot mixing tube near structure. Some exhaust thrust is lost. Noise. Weak for fuel cell exhaust.",
+  "conflicts": "ENG-019 (rearward exhaust stacks for thrust) uses the same jet momentum.",
+  "our_side": "ours",
+  "prepare_now": "Keep a straight run behind each exhaust outlet in the nacelle drawing.",
+  "free_test": "Model an ejector with a textbook momentum balance and predict a NACA ejector test before reading it.",
+  "later_test": "An ejector driven by a hair dryer pulling air through a small radiator.",
+  "kill": "At takeoff the ejector moves less than half the oil cooler's air need.",
+  "rights": "expired",
+  "rights_note": "1940s and 1950s patents have expired. Needs a patent lawyer's check for any modern layout.",
+  "maturity": "flown",
+  "earliest_year": 2029,
+  "sources": [
+   {
+    "title": "US 2,488,174: Air flow inducing system for aircooled internal-combustion engines",
+    "url": "https://patents.google.com/patent/US2488174",
+    "opened": false
+   },
+   {
+    "title": "US 2,653,585: Engine cooling and exhaust arrangement",
+    "url": "https://patents.google.com/patent/US2653585",
+    "opened": false
+   }
+  ]
+ },
+ {
+  "id": "TM-020",
+  "name": "Hydrogen warmed in steps, coldest loads first",
+  "breakthrough": "Warm the liquid hydrogen in stages, coldest loads first: superconducting parts, then inverters and cables, then motors and oil, then the fuel cell coolant, so the hydrogen absorbs about 94 to 230 kW and the motors and electronics need no radiator of their own.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "cooling",
+  "today_limit": "Fuel cells need hydrogen at or above 0 C (TU Delft thesis). A single warmer on the main coolant, or an electric heater, wastes the cold, and the motors and inverters get their own radiator.",
+  "mechanism": "Each kg of liquid hydrogen warmed from 20 K to 300 K absorbs about 4.45 MJ (from the 71 kW at 57 kg/h in our propulsion report, which uses NIST data), and about 6.2 MJ if warmed on to 150 C by the fuel cell coolant. At F2's flows that is about 94 kW in cruise and 165 kW at full power to 300 K, or 132 to 231 kW to 150 C (our sums, est). The motors at about 97% efficiency and the inverters shed about 70 kW at full power (est), which fits. Ordering loads by temperature (pinch analysis, textbook) gives each kelvin of cold to the load that needs it most: a 20 to 80 K load can only use the cold end, while fuel cell coolant can use the warm end.",
+  "how": "Plate-fin or printed exchangers in series on the hydrogen line, each feeding a closed secondary loop (TM-021). Bypass valves for part power. Motors and inverters on a glycol or helium loop at about -40 to +60 C (est).",
+  "depends_on": [
+   "TM-021",
+   "CoolProp or NIST hydrogen data for design"
+  ],
+  "status": "A TU Delft thesis finds that warming hydrogen with fuel cell waste heat substantially improves shaft efficiency (search summary). Penn State studied megawatt-scale low-grade heat in a fuel-cell transport aircraft. Our propulsion report judged that hydrogen can take all motor and inverter heat.",
+  "evidence": "study",
+  "gain": "Removes a second radiator (20 to 40 kg, est) and 0.5 to 1 point of cooling power (est). Cargo: 0.5 to 1 point at 22 kg plus radiator weight (AP-026 sensitivity).",
+  "cargo_effect_kg": [
+   30,
+   60
+  ],
+  "limits": "The hydrogen takes only 5 to 12% of fuel cell heat (our sums, est). At low power less hydrogen flows, while motor losses fall more slowly. Every exchanger is a possible hydrogen leak. A power change also changes the cooling.",
+  "conflicts": "TM-022 and TM-023 use the same cold. TM-038 is a rival way to cool motors.",
+  "our_side": "ours",
+  "prepare_now": "Draw the hydrogen line from the pod past the motor and inverter bays before it reaches the fuel cells. Also count the hydrogen's cold as radiator capacity in the sizing model: AP-025's code appears not to, and at F2's full power it is about 236 kW to 160 C, about 12% of the fuel cell heat (our sums).",
+  "free_test": "Do a pinch analysis in Python with CoolProp hydrogen data for F2's cruise and takeoff flows, after checking CoolProp's enthalpy against NIST at three points.",
+  "later_test": "Liquid-nitrogen stand-in: warm nitrogen through a small exchanger cooling a hot inverter plate.",
+  "kill": "In descent the motors and inverters shed more heat than the small hydrogen flow can take, so they still need a full radiator.",
+  "rights": "unknown",
+  "rights_note": "Many hydrogen aircraft heat-management patents exist and were not searched one by one. Needs a patent lawyer's check.",
+  "maturity": "lab",
+  "earliest_year": 2033,
+  "sources": [
+   {
+    "title": "TU Delft thesis: fuel cell waste heat used to warm liquid hydrogen",
+    "url": "https://repository.tudelft.nl/islandora/object/uuid:61c71c50-f77e-42d0-b37b-e00c7747e414",
+    "opened": false
+   },
+   {
+    "title": "Penn State: system level utilization of low grade MW scale thermal loads in a fuel-cell transport aircraft",
+    "url": "https://pure.psu.edu/en/publications/system-level-utilization-of-low-grade-mw-scale-thermal-loads-for-/",
+    "opened": false
+   },
+   {
+    "title": "Propulsion think tank, file 2: power conversion and motors (this project)",
+    "url": "docs/research/propulsion-think-tank/2-power-conversion-and-motors.md",
+    "opened": true
+   },
+   {
+    "title": "NIST Chemistry WebBook: thermophysical properties of fluids",
+    "url": "https://webbook.nist.gov/chemistry/fluid/",
+    "opened": false
+   },
+   {
+    "title": "AP-025 crossover model, crossover.py (this repository)",
+    "url": "analysis/AP-025_propulsion-crossover/crossover.py",
+    "opened": true
+   }
+  ],
+  "checker_note": "Merged HF-041 (counting the hydrogen's cold as radiator capacity)."
+ },
+ {
+  "id": "TM-021",
+  "name": "Helium middle loop with warm hydrogen mixed back in",
+  "breakthrough": "Air and water never touch a surface colder than about 0 C, and hydrogen never enters the motors: a closed helium loop carries the cold, and warm hydrogen mixed back into the warmer keeps its walls above the danger points.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3",
+   "H1"
+  ],
+  "parameter": "safety",
+  "today_limit": "A direct exchanger between liquid hydrogen and air or a water-based coolant freezes the coolant, ices up from humid air, and can condense liquid air rich in oxygen below about 80 to 90 K (textbook), which is a fire hazard.",
+  "mechanism": "Helium stays a gas down to about 4 K (textbook), so it cannot freeze in the loop, and its flow sets the wall temperatures. Mixing part of the already-warm hydrogen back into the warmer inlet raises the entry temperature. The PW127 model cited in our propulsion report uses about 117 K, above the liquid-air range. Keeping the fluids apart also means a hydrogen leak cannot travel into a motor or the cabin. The wall that meets the coolant must stay above the coolant's own freezing point, 0 C for deionised water, not just above liquid-air temperatures; the helium flow, or a first exchanger from 20 K to about 150 K followed by a second from 150 K to stack temperature, sets this.",
+  "how": "Helium loop at 10 to 20 bar with a small circulator (est), an ejector for hydrogen recirculation, exchangers in a box purged with nitrogen, and hydrogen sensors in the helium loop.",
+  "depends_on": [
+   "helium seals",
+   "hydrogen detection"
+  ],
+  "status": "A Hefei study uses a helium closed Brayton loop between liquid hydrogen and exhaust heat to avoid frost (search summary). Our propulsion report proposed a helium or nitrogen loop. Nothing flown. Terminals that warm liquefied natural gas use the same idea, with propane between sea water and the cold gas (our understanding, not backed by a source).",
+  "evidence": "study",
+  "gain": "Makes TM-020, TM-022, TM-023 and TM-025 safe to use, and lets fuel cell heat go into the fuel (about 94 to 165 kW, TM-020). Weight cost about 10 to 30 kg (est).",
+  "cargo_effect_kg": null,
+  "limits": "Helium leaks through seals because its atoms are small. One more exchanger means more weight and a temperature loss. Helium supply at remote airports.",
+  "conflicts": "Adds weight to TM-020.",
+  "our_side": "ours",
+  "prepare_now": "Put a nitrogen-purged box for the hydrogen exchangers into the nacelle layout.",
+  "free_test": "With CoolProp, compute wall temperatures along a counterflow warmer with and without recirculation, and check that no wall facing air or water is below 0 C and none anywhere is below 90 K.",
+  "later_test": "Liquid-nitrogen stand-in rig with a helium or dry-air middle loop.",
+  "kill": "The helium loop weighs more than the radiator weight it saves.",
+  "rights": "unknown",
+  "rights_note": "Needs a patent lawyer's check.",
+  "maturity": "idea",
+  "earliest_year": 2033,
+  "sources": [
+   {
+    "title": "Hefei University of Technology: thermodynamic and exergetic analysis of a hydrogen-fuelled intercooled engine with a helium closed Brayton cycle",
+    "url": "https://scholar.hit.edu.cn/en/publications/thermodynamic-and-exergetic-analysis-of-hydrogen-fueled-intercool/",
+    "opened": false
+   },
+   {
+    "title": "Propulsion think tank, file 2: power conversion and motors (this project)",
+    "url": "docs/research/propulsion-think-tank/2-power-conversion-and-motors.md",
+    "opened": true
+   },
+   {
+    "title": "MDPI Hydrogen 7(2):74: hydrogen PW127 turboprop model with recuperation and intercooling",
+    "url": "https://www.mdpi.com/2673-4141/7/2/74",
+    "opened": false
+   }
+  ],
+  "checker_note": "Merged HF-040 and FB-017, which described the same in-between loop. Added that the coolant-side wall must stay above the coolant's freezing point (0 C for deionised water), which is stricter than the 117 K liquid-air limit."
+ },
+ {
+  "id": "TM-022",
+  "name": "Catalyst that turns para-hydrogen back to ortho in the warmer",
+  "breakthrough": "A catalyst lining the cold end of the hydrogen warmer lets stored para-hydrogen turn back into ortho-hydrogen, which absorbs extra heat, adding up to about 11% to the hydrogen's cooling in the 50 to 200 K range that cold motors and electronics need (our est).",
+  "serves": [
+   "F3",
+   "F2",
+   "H1"
+  ],
+  "parameter": "cold_motor",
+  "today_limit": "The hydrogen warms only through its latent and sensible heat. Without a catalyst its return to the room-temperature mix of forms takes hundreds of hours (US 4,393,039).",
+  "mechanism": "Hydrogen molecules come in two forms: ortho, with the two nuclear spins aligned, and para, with them opposed. At room temperature the mix is about 75% ortho. At 20 K it is almost all para, and liquefiers convert the hydrogen to para so that slow conversion does not release heat and boil the tank. Warming the gas over a catalyst lets it convert back to ortho, which absorbs heat. The extra cooling is up to about 0.5 MJ/kg (our estimate from the textbook heat of conversion), about 11% of the 4.45 MJ/kg to 300 K. For F2 that is about 11 kW in cruise and 18 kW at full power (our sums, est).",
+  "how": "Catalyst coated on the warmer's fins between about 50 and 200 K. The 1983 patent names nickel, copper, iron and metal hydride films. A filter keeps catalyst dust out of the fuel cells.",
+  "depends_on": [
+   "TM-020",
+   "TM-021"
+  ],
+  "status": "US 4,393,039 (1983) describes adding cooling capacity by exposing hydrogen vapour to a catalyst. A 2015 CERN abstract reports a vortex-tube test of para-ortho cooling below 77 K. US 10,435,294 covers a vortex-tube method. Not used in an aircraft. Washington State University measured up to 35% more cooling from vented vapour with a catalyst-loaded fabric (old card HYD-004).",
+  "evidence": "measured, source not read",
+  "gain": "Hydrogen cooling up 5 to 11% (est), concentrated at the cold end.",
+  "cargo_effect_kg": [
+   5,
+   20
+  ],
+  "limits": "The gain is capped by thermodynamics at the heat of conversion. The rate depends on catalyst contact and temperature. Dust and poisoning of the catalyst.",
+  "conflicts": "Shares hardware with TM-020.",
+  "our_side": "both",
+  "prepare_now": "Allow catalyst-coated fins in the warmer specification.",
+  "free_test": "Compute the ortho-para equilibrium against temperature, and the heat absorbed, from the textbook rotational energy levels in Python, then compare with NIST's normal and para hydrogen tables.",
+  "later_test": "None without liquid hydrogen.",
+  "kill": "The computed extra heat between 20 and 300 K is below 5% of the total, or catalysts at aircraft flow rates reach less than half of equilibrium.",
+  "rights": "expired",
+  "rights_note": "US 4,393,039 was filed in the early 1980s and should have expired. US 10,435,294 (vortex tube) and newer tank patents are recent, so the open route is a catalyst in a plain exchanger without a vortex tube. US 10,422,478, cited by old card HYD-004 for catalyst-based cooling, was not read. Needs a patent lawyer's check.",
+  "maturity": "lab",
+  "earliest_year": 2034,
+  "sources": [
+   {
+    "title": "US 4,393,039: Cooling by conversion of para to ortho-hydrogen",
+    "url": "https://patents.google.com/patent/US4393039",
+    "opened": false
+   },
+   {
+    "title": "NASA NTRS record 19830021053 (para to ortho conversion cooling)",
+    "url": "https://ntrs.nasa.gov/citations/19830021053",
+    "opened": false
+   },
+   {
+    "title": "CERN Indico, 2015: para-ortho conversion for refrigeration in a vortex tube (abstract)",
+    "url": "https://indico.cern.ch/event/344330/contributions/806475/contribution.pdf",
+    "opened": false
+   },
+   {
+    "title": "US 10,435,294: Para-orthohydrogen conversion using a vortex tube",
+    "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/10435294",
+    "opened": false
+   },
+   {
+    "title": "US 10,422,478, cited by old card HYD-004",
+    "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/10422478",
+    "opened": false
+   }
+  ],
+  "checker_note": "Merged HF-015 (the same para-to-ortho catalyst in the warmer), with its Washington State result and patent pointer."
+ },
+ {
+  "id": "TM-023",
+  "name": "Helium turbine loop between fuel cell heat and hydrogen cold",
+  "breakthrough": "A small closed helium gas-turbine loop takes heat from the 160 C coolant, turns part of it into electricity and dumps the rest into the cold hydrogen, giving about 3 to 8% extra power in cruise while taking that much heat off the radiator (our est).",
+  "serves": [
+   "F2",
+   "F3",
+   "F1"
+  ],
+  "parameter": "fc_eff_full",
+  "today_limit": "A plain warmer throws away the hydrogen's cold, which can do a lot of work because it is so far below air temperature.",
+  "mechanism": "A heat engine between a hot source at Th and a cold sink at Tc can make at most Qc x (Th/Tc - 1) of work for each unit of heat Qc it puts into the sink. With 433 K coolant and hydrogen absorbing heat at an average of 100 to 200 K, the ideal is 1.2 to 3.3 times Qc (our sum, est). A real recuperated helium loop might give 0.5 to 0.9 times Qc (est), so the 94 to 132 kW of cruise hydrogen cooling would make about 47 to 119 kW, 3 to 8% of cruise power (our sums, est). The heat it draws from the coolant, Qc plus the work, also leaves the radiator.",
+  "how": "Helium turbine and compressor on one shaft with a high-speed generator of tens of kW, a recuperator, a hot exchanger on the coolant, and a cold exchanger on the hydrogen line that also serves as TM-021.",
+  "depends_on": [
+   "TM-021",
+   "small efficient turbomachines",
+   "TM-008 or TM-007 hot loop"
+  ],
+  "status": "Hefei studies analyse closed Brayton loops on hydrogen aeroengines, one optimised to 710.5 kW net for a larger engine (search summary). US 11,511,872 describes a supercritical CO2 loop cooled by hydrogen. US 8,015,808 recovers energy from fuel storage. A 2026 Strathclyde study covers ships. No aircraft hardware found.",
+  "evidence": "study",
+  "gain": "System efficiency up about 1.5 to 4 points in cruise and radiator heat down 5 to 10% (est). Cargo: 23.5 kg per point of efficiency (AP-026), minus machine weight.",
+  "cargo_effect_kg": [
+   -40,
+   100
+  ],
+  "limits": "Small turbines and compressors are inefficient. The machine weighs 50 to 120 kg (est). It shares the limited hydrogen cold with TM-020, so motors may then need another sink. Less hydrogen flows at low power.",
+  "conflicts": "TM-020 and TM-022 use the same cold. TM-024 is the opposite trade.",
+  "our_side": "piggyback",
+  "prepare_now": "Leave space next to the hydrogen warmer for a machine of about 0.5 m by 0.3 m (est).",
+  "free_test": "Model the loop in Python with CoolProp helium and hydrogen, after checking the code on a textbook Brayton example.",
+  "later_test": "None early.",
+  "kill": "With turbine 0.85, compressor 0.80 and recuperator 0.90 efficiency (est), the net gain is worth less cargo than the machine weighs.",
+  "rights": "patented",
+  "rights_note": "Parts are patented (US 11,511,872, US 8,015,808). Closed Brayton cycles themselves are old public work (not checked). Open route: a closed helium Brayton loop from old public cycle work, leaving out the supercritical carbon dioxide loop of US 11,511,872 and the arrangement of US 8,015,808, once their claims are read. Needs a patent lawyer's check.",
+  "maturity": "idea",
+  "earliest_year": 2036,
+  "sources": [
+   {
+    "title": "Hefei University of Technology: performance analysis and optimization of a closed Brayton cycle for hydrogen aeroengines",
+    "url": "https://scholar.hit.edu.cn/en/publications/comprehensive-performance-analysis-and-optimization-of-the-closed/",
+    "opened": false
+   },
+   {
+    "title": "US 11,511,872: Hydrogen propulsion systems for aircraft",
+    "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/11511872",
+    "opened": false
+   },
+   {
+    "title": "US 8,015,808: Power plant with energy recovery from fuel storage",
+    "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/8015808",
+    "opened": false
+   },
+   {
+    "title": "Liu et al., Applied Thermal Engineering 2026: liquid hydrogen cold energy and low-grade heat recovery (marine)",
+    "url": "https://strathprints.strath.ac.uk/97945/",
+    "opened": false
+   }
+  ],
+  "checker_note": "Open route added for the patented item."
+ },
+ {
+  "id": "TM-024",
+  "name": "Heat pump that lifts low-temperature fuel cell heat on hot days",
+  "breakthrough": "A compressor lifts part of an 80 to 90 C stack's heat to 120 to 130 C, so low-temperature fuel cells (F1) can shed heat to hot air with a smaller radiator.",
+  "serves": [
+   "F1"
+  ],
+  "parameter": "radiator",
+  "today_limit": "At 90 C coolant and 30 C air there is only 60 K of difference, and AP-025's check run gives about 250 kg of radiator at the 2032 values.",
+  "mechanism": "A heat pump spends work to move heat from a cool to a hot temperature. The best possible ratio of heat delivered to work is Th/(Th - Tc): about 10 for lifting from 90 to 130 C, and perhaps 4 to 5 in practice (est). Lifting all 2,100 kW would cost 400 to 500 kW of electricity, far too much. Lifting only part of the heat on the hottest minutes can still shrink a radiator sized for 30 C.",
+  "how": "A steam or refrigerant compressor on a small share of the coolant, switched on only above a set air temperature.",
+  "depends_on": [
+   "efficient small compressors"
+  ],
+  "status": "A patent seen in search results proposes a heat pump that moves stack heat into the cathode exhaust for ice protection (number not confirmed). INV-E07 lists a heat pump for cool fuel cells as a variation. No flight hardware found.",
+  "evidence": "idea",
+  "gain": "F1 radiator down 10 to 20% on hot days (est), at 1 to 3% of power (est). Cargo at about 36 kg per radiator unit for F1 (est).",
+  "cargo_effect_kg": [
+   -50,
+   30
+  ],
+  "limits": "Power cost, compressor weight, and it works against the efficiency goal.",
+  "conflicts": "Unneeded with 160 C coolant (TM-008). Costs fuel cell efficiency.",
+  "our_side": "piggyback",
+  "prepare_now": "Nothing beyond keeping F1 in the comparison.",
+  "free_test": "Sum heat-pump power against lift with a real compressor efficiency and find the share of heat where it breaks even.",
+  "later_test": "None.",
+  "kill": "Break-even needs a heat-delivery ratio above 6 at the required lift.",
+  "rights": "unknown",
+  "rights_note": "Needs a patent lawyer's check.",
+  "maturity": "idea",
+  "earliest_year": 2035,
+  "sources": [
+   {
+    "title": "AP-025: when would hydrogen beat kerosene? (this project)",
+    "url": "analysis/AP-025_propulsion-crossover/README.md",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "TM-025",
+  "name": "Hydrogen warmed by exhaust before the burner (hydrogen turboprop)",
+  "breakthrough": "Warm the hydrogen to about 600 K with exhaust heat before it enters the burner, so the hydrogen turboprop needs about 5 to 7% less fuel energy.",
+  "serves": [
+   "H1"
+  ],
+  "parameter": "turbine_fuel",
+  "today_limit": "A simple turboprop throws most of its fuel energy away in hot exhaust, and a hydrogen turboprop also needs heat to vaporise its fuel.",
+  "mechanism": "Hydrogen has a very high specific heat, about 14.3 kJ/kg K (NIST). Warming H1's flow of about 0.044 kg/s for both engines in cruise (our sum, from 1,431 kg over about 9 h) from 20 K to 600 K absorbs about 390 kW, 7.3% of its fuel power (our sum). That heat comes from exhaust that would otherwise be lost and returns as fuel energy, so the burner needs less fuel for the same turbine temperature.",
+  "how": "A compact exchanger in the exhaust duct with a helium or nitrogen middle loop (TM-021) so hydrogen never meets the exhaust directly. Hydrogen exhaust is rich in water vapour, so cold surfaces must stay above freezing.",
+  "depends_on": [
+   "TM-021",
+   "engine maker's fuel system changes"
+  ],
+  "status": "An MDPI model of a hydrogen PW127 turboprop found recuperation the best option, 14% better than heating the fuel electrically; our propulsion report read its tables as 5 to 9% against kerosene.",
+  "evidence": "study",
+  "gain": "turbine_fuel down 5 to 7% (est).",
+  "cargo_effect_kg": [
+   150,
+   210
+  ],
+  "limits": "The exchanger adds exhaust back pressure, which lowers power, and weighs 20 to 60 kg per engine (est). Ice from exhaust water vapour on cold surfaces. A hydrogen leak near the exhaust is a fire hazard.",
+  "conflicts": "FS-028 and TP-013 want the same cold.",
+  "our_side": "piggyback",
+  "prepare_now": "Leave space behind each turbine exhaust for an exchanger in the hydrogen nacelle drawing.",
+  "free_test": "Build a cycle model with pyCycle (ENG-051) or a simple Brayton sum, check it first against the CT7-9C data in AP-021, then add fuel heating. Cargo at 30 kg per percent (AP-026: 300 kg for 10% in H1).",
+  "later_test": "None.",
+  "kill": "The exhaust exchanger's pressure loss cancels more than half the fuel saving.",
+  "rights": "unknown",
+  "rights_note": "Hydrogen engine heat-exchanger patents were not searched. Needs a patent lawyer's check.",
+  "maturity": "idea",
+  "earliest_year": 2034,
+  "sources": [
+   {
+    "title": "MDPI Hydrogen 7(2):74: hydrogen PW127 turboprop model with recuperation and intercooling",
+    "url": "https://www.mdpi.com/2673-4141/7/2/74",
+    "opened": false
+   },
+   {
+    "title": "Propulsion think tank, file 2: power conversion and motors (this project)",
+    "url": "docs/research/propulsion-think-tank/2-power-conversion-and-motors.md",
+    "opened": true
+   },
+   {
+    "title": "NIST Chemistry WebBook: thermophysical properties of fluids",
+    "url": "https://webbook.nist.gov/chemistry/fluid/",
+    "opened": false
+   }
+  ],
+  "checker_note": "Restored on 2026-12-30: both checkers had deleted their own copy in favour of the other."
+ },
+ {
+  "id": "TM-028",
+  "name": "Fuel-cooled oil with fuel returned to the wing tanks",
+  "breakthrough": "Cool the turboprop oil with the fuel and send the warmed fuel back to the wing tanks, so the whole fuel load and the wing skin become the oil cooler and the air-oil cooler shrinks or goes.",
+  "serves": [
+   "K1",
+   "K2"
+  ],
+  "parameter": "drag",
+  "today_limit": "Fuel flowing to one engine in cruise, about 0.06 kg/s (our est from 3,844 kg over about 9 h), can take only about 6 kW for a 50 K rise, against 21 to 42 kW of oil heat (est), so turboprops use an air-oil cooler with its own scoop and drag.",
+  "mechanism": "Kerosene holds about 2 kJ per kg per K (textbook). Returning warm fuel to the tank uses the whole load: 3,844 kg can take about 154 MJ for a 20 K rise (our sum, est). The tank's lower skin is cooled by cruise air at about -5 C on a hot day at 5,400 m (ISA plus 15, our sum), so the wing keeps shedding the heat with no added wetted area.",
+  "how": "Fuel-oil exchanger on each engine, a return line to the same side's wing tank with a temperature limit, fuel temperature sensors, and a small air-oil cooler kept for the last part of the flight and for ground running.",
+  "depends_on": [
+   "fuel system temperature limits from the engine and airframe makers"
+  ],
+  "status": "Fuel-cooled oil and fuel return to tanks are used on jet aircraft (common practice, not checked here). Not checked for the CT7-9C installation.",
+  "evidence": "study",
+  "gain": "Aircraft drag down about 0.5 to 1.5% by shrinking the air-oil cooler (est, no source found for turboprop oil cooler drag). Cargo at 35 to 40 kg per 1% of drag (AP-026 sensitivity).",
+  "cargo_effect_kg": [
+   17,
+   60
+  ],
+  "limits": "Fuel has a temperature limit (value not checked). Near the end of the return leg little fuel is left to take heat. On a hot ramp the fuel starts at about 30 C. Each engine must return fuel to its own side to keep the balance.",
+  "conflicts": "TM-029 is a rival. Wing tank layout on K1 and K2.",
+  "our_side": "ours",
+  "prepare_now": "Keep a return line route from each nacelle to its wing tank in the kerosene drawing.",
+  "free_test": "Model wing tank temperature against time over the round trip with fuel mass, wetted skin area and a flat-plate heat transfer coefficient, and find when the small air cooler must take over.",
+  "later_test": "None.",
+  "kill": "The last hour of the return leg needs the full air-oil cooler anyway.",
+  "rights": "open",
+  "rights_note": "Old public practice. Needs a patent lawyer's check for any turboprop-specific claims.",
+  "maturity": "in service",
+  "earliest_year": 2029,
+  "sources": [
+   {
+    "title": "AP-026: a hydrogen Sea Duck designed for the breakthroughs (this project)",
+    "url": "analysis/AP-026_breakthrough-sea-duck/README.md",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "TM-029",
+  "name": "Surface oil cooler on the propeller-washed nacelle",
+  "breakthrough": "Replace the scooped oil cooler with oil channels under a patch of nacelle skin in the propeller wash, so the oil sheds heat through skin that is already in the airflow.",
+  "serves": [
+   "K1",
+   "K2",
+   "H1"
+  ],
+  "parameter": "drag",
+  "today_limit": "A scooped air-oil cooler adds an inlet, a duct and an exit, each with drag.",
+  "mechanism": "A surface cooler sheds heat through the same boundary layer as the skin. A turbulent skin at 78 m/s has a heat transfer coefficient of about 64 to 78 W/m2 K (our flat-plate sum, est). With oil at about 90 to 110 C (est) against -5 C air that is about 6 to 9 kW/m2, so 21 to 42 kW needs about 3 to 7 m2 (est). In the propeller wash at takeoff the air is faster, which helps when the engine is at full power.",
+  "how": "Oil channels bonded or machined under an aluminium skin patch on the nacelle sides, with or without low fins, behind the propeller.",
+  "depends_on": [
+   "nacelle area in the wash"
+  ],
+  "status": "Surface air-cooled oil coolers are used in turbofan bypass ducts, where designers trade wetted area against drag (review, Energies 2025, patents US 7,861,512, US 9,200,570, US 10,125,684). We found none on a turboprop nacelle.",
+  "evidence": "measured, source not read",
+  "gain": "Aircraft drag down about 0.3 to 1% compared with a scooped cooler (est). Cargo at 35 to 40 kg per 1% of drag (AP-026 sensitivity).",
+  "cargo_effect_kg": [
+   10,
+   40
+  ],
+  "limits": "Needs nacelle area. Weak at low speed without the wash. Dents and stones. Oil lines along the skin in a fire zone.",
+  "conflicts": "Rival to TM-028. Uses nacelle skin that TM-036 might also want.",
+  "our_side": "ours",
+  "prepare_now": "Note free nacelle skin area behind each propeller in the kerosene drawing.",
+  "free_test": "Predict a SACOC heat transfer result from the review with our flat-plate formula, save it, then compare.",
+  "later_test": "Heated skin patch behind a model propeller.",
+  "kill": "The nacelle area available is smaller than the area needed.",
+  "rights": "patented",
+  "rights_note": "The patents found cover turbofan bypass-duct installations. Open route: an outer nacelle skin on a propeller engine, with no bypass duct, following the 1920s and 1930s surface radiators (ELE-042). Needs a patent lawyer's check.",
+  "maturity": "in service",
+  "earliest_year": 2030,
+  "sources": [
+   {
+    "title": "Hoffmann and Joachimiak, Energies 2025, 18(15):4052: review of surface air-cooled oil coolers",
+    "url": "https://mdpi.com/1996-1073/18/15/4052",
+    "opened": false
+   },
+   {
+    "title": "US 7,861,512: Turbofan bypass duct air cooled fluid cooler installation",
+    "url": "https://patents.google.com/patent/US7861512",
+    "opened": false
+   },
+   {
+    "title": "US 9,200,570: Air-cooled oil cooler for turbofan engine",
+    "url": "https://patents.google.com/patent/US9200570",
+    "opened": false
+   },
+   {
+    "title": "US 10,125,684: Surface cooler for aero engine",
+    "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/10125684",
+    "opened": false
+   }
+  ]
+ },
+ {
+  "id": "TM-030",
+  "name": "Fuel cell waste heat keeps the wing and pod ice-free",
+  "breakthrough": "Send part of the 160 C coolant through channels behind the wing and pod leading edges in icing, so waste heat keeps them clear and the leading edges become extra radiator area.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "operations",
+  "today_limit": "Electric heating of the leading edges would draw a large share of F2's electricity, and pneumatic boots need air. The open decision is to leave flight in ice out of the first aircraft.",
+  "mechanism": "A leading edge kept above 0 C (running wet) needs heat to replace what the air and the freezing droplets take away. For a band about 0.2 m wide over 35 m of span (about 7 m2, est) at 10 to 30 kW/m2 (est) that is 70 to 210 kW. F2 rejects about 1,000 kW in cruise (our est), so the heat already exists, and sending it to the leading edge both protects it and relieves the radiator.",
+  "how": "Thin channel liners bonded behind the leading-edge skin, small separate loops per wing section, valves and temperature sensors. Water that runs back and freezes behind the heated band must be checked.",
+  "depends_on": [
+   "TM-033",
+   "decision on flight in ice"
+  ],
+  "status": "Patents cover fuel cell heat for ice protection (US 12,187,442, US 9,267,715) and fuel cell exhaust for de-icing (US 7,954,753). DLR's H2EAT project lists waste-heat de-icing as a design question. NACA's 1940s work on thermal ice protection with engine heat is a possible older public route (not checked).",
+  "evidence": "idea",
+  "gain": "Ice protection with almost no extra power, and 70 to 210 kW taken off the radiator in icing (est).",
+  "cargo_effect_kg": null,
+  "limits": "Ice that runs back behind the heated band. Leading-edge damage leaks coolant. Liner weight of 1 to 3 kg/m2 (est). Certification for flight in ice is a large job.",
+  "conflicts": "Shares the leading edge with TM-013. Needs split loops (TM-033).",
+  "our_side": "ours",
+  "prepare_now": "Keep leading-edge structure able to take a liner, so ice protection can be added later.",
+  "free_test": "Write the textbook Messinger heat balance for a heated leading edge in Python and predict a published NASA icing-tunnel test of a heated leading edge before reading it.",
+  "later_test": "None early.",
+  "kill": "The heat balance shows more than about 300 kW needed for our wing (est).",
+  "rights": "patented",
+  "rights_note": "Recent patents above. Open route through older public thermal anti-icing work. Needs a patent lawyer's check.",
+  "maturity": "idea",
+  "earliest_year": 2034,
+  "sources": [
+   {
+    "title": "US 12,187,442: System for providing protection from icing using a fuel cell",
+    "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12187442",
+    "opened": false
+   },
+   {
+    "title": "US 9,267,715: Icing protection system for an aircraft and method for operating an icing protection system",
+    "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/9267715",
+    "opened": false
+   },
+   {
+    "title": "US 7,954,753: Supply system for the energy supply in an aircraft",
+    "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/7954753",
+    "opened": false
+   },
+   {
+    "title": "DLR H2EAT project page",
+    "url": "https://www.dlr.de/en/el/research-and-transfer/projects/project-archive/h2eat",
+    "opened": false
+   }
+  ]
+ },
+ {
+  "id": "TM-031",
+  "name": "Engine heat for inlet anti-icing and a warm hold (kerosene)",
+  "breakthrough": "Use turboprop exhaust or oil heat, carried by a glycol loop or heat pipes, to keep the engine inlet lip ice-free and to warm the cargo hold, instead of compressor air or electric heaters.",
+  "serves": [
+   "K1",
+   "K2",
+   "H1"
+  ],
+  "parameter": "operations",
+  "today_limit": "Turboprops often protect inlets with hot compressor air or electric heaters (general practice, not checked), and taking compressor air raises fuel burn.",
+  "mechanism": "The exhaust leaves at several hundred degrees C and the oil at around 100 C (est), so heat can flow to an inlet lip or a hold without using compressor work. Heat pipes or a pumped glycol loop carry it a few metres. Taking no air from the compressor leaves the engine's cycle untouched.",
+  "how": "Small exhaust exchanger or oil-to-glycol exchanger, loop to the inlet lip and hold, valves for icing and cargo needs.",
+  "depends_on": [
+   "engine maker's approval for exhaust or oil taps",
+   "decision on the heated hold and flight in ice"
+  ],
+  "status": "NACA's 1940s thermal ice protection used engine heat (not checked in this round). No current turboprop with this layout checked.",
+  "evidence": "idea",
+  "gain": "Small fuel saving in icing only (est), and a heated hold without electric heaters.",
+  "cargo_effect_kg": null,
+  "limits": "Exhaust heat is low at idle in descent, when icing is common. Exchanger weight. Fire zone.",
+  "conflicts": "The open decision suggests giving up the heated hold and flight in ice for the first aircraft.",
+  "our_side": "ours",
+  "prepare_now": "Nothing until the owner decides on the heated hold and icing.",
+  "free_test": "Heat balance of an inlet lip in icing with the Messinger method, compared with the exhaust heat available at descent power.",
+  "later_test": "None.",
+  "kill": "Exhaust and oil heat at descent power are below the inlet lip's need.",
+  "rights": "unknown",
+  "rights_note": "Needs a patent lawyer's check.",
+  "maturity": "idea",
+  "earliest_year": 2031,
+  "sources": []
+ },
+ {
+  "id": "TM-032",
+  "name": "Product water condensed in cruise for the return takeoff",
+  "breakthrough": "Condense part of the fuel cells' product water in cruise and store it, so the island takeoff has its spray water (TM-016) without carrying it from the mainland or using island fresh water.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "operations",
+  "today_limit": "Water for the return takeoff would have to be carried outbound or bought on the island.",
+  "mechanism": "Fuel cells make 8.94 kg of water per kg of hydrogen. In cruise F2 makes about 680 kg/h, mostly as vapour (our sum, est). Cooling part of the exhaust below its dew point condenses water. 100 kg in an hour needs about 64 kW of extra cooling (latent heat about 2.3 MJ/kg, our sum), and cruise has spare radiator capacity and some hydrogen cold. The water then feeds the wetted-fin spray on the island takeoff.",
+  "how": "Condenser and water separator in the cathode exhaust, a small heated tank, a filter and ion exchange. HT-PEM exhaust may carry traces of phosphoric acid and low-temperature cells traces of fluoride from membrane wear, so the water must be cleaned before it touches aluminium fins (risk to check).",
+  "depends_on": [
+   "TM-016",
+   "TM-034"
+  ],
+  "status": "Our propulsion report computed that catching 10% for one hour refills the tank. Using fuel cell product water on board has a long history in spacecraft (not checked here).",
+  "evidence": "study",
+  "gain": "65 to 105 kg of takeoff water recovered on the outbound leg (est).",
+  "cargo_effect_kg": [
+   20,
+   90
+  ],
+  "limits": "Condenser weight and drag. Water quality. Freezing in the tank at altitude.",
+  "conflicts": "Uses some radiator capacity in cruise. Competes with FS-028 for water on F1.",
+  "our_side": "ours",
+  "prepare_now": "Reserve a small tank and condenser space near the fuel cells.",
+  "free_test": "Psychrometric sum for F2's cathode exhaust in cruise: dew point, water condensed per kW of cooling, and condenser size.",
+  "later_test": "None.",
+  "kill": "The condenser weighs more than the water it saves carrying.",
+  "rights": "patented",
+  "rights_note": "Spraying product water on an air radiator is described in US 11,909,078 B2 (as summarised in INV-E07), so this card together with TM-016 may fall inside it. Open route to check: use recovered water only to boil in a separate vessel (INV-E07) or for rinsing, and spray only ground-loaded water. Needs a patent lawyer's check.",
+  "maturity": "idea",
+  "earliest_year": 2032,
+  "sources": [
+   {
+    "title": "Propulsion think tank, file 2: power conversion and motors (this project)",
+    "url": "docs/research/propulsion-think-tank/2-power-conversion-and-motors.md",
+    "opened": true
+   },
+   {
+    "title": "US 11,909,078 B2: fuel cell water used to cool radiators (as summarised in INV-E07)",
+    "url": "https://patents.google.com/patent/US11909078B2/en",
+    "opened": false
+   },
+   {
+    "title": "Project disclosure INV-E07: clip-in hull cooling panel with a boil-off tank and water-contact sensing",
+    "url": "docs/prior-art/ideas-power.md",
+    "opened": true
+   }
+  ],
+  "checker_note": "References to merged cards changed to the cards that now hold them."
+ },
+ {
+  "id": "TM-033",
+  "name": "Separate cooling circuits for each half of the power system",
+  "breakthrough": "Two or more fully separate cooling circuits, each with its own pump, coolant and radiator sections, sized so that after losing one the remaining power can still climb. The cooling half of AP-025's separated power halves.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "safety",
+  "today_limit": "With fuel cells shared by both propellers, one coolant leak in a common loop would stop all fuel cells and both propellers.",
+  "mechanism": "Fuel cells must stop within seconds without cooling: at 1,900 kW of heat the stack's own heat capacity allows only about 4 s per 10 K of rise (our sum, est). Separate loops with no shared header turn a leak into a single failure. Each loop must carry the heat of the power needed for the one-engine-out climb.",
+  "how": "Separate pumps, pressurisers and radiator modules per loop. A normally closed cross-feed valve. Leak detection from level and pressure. Choose between interleaving radiator modules (a bird strike hits both loops a little) and separating them (a strike hits one loop hard).",
+  "depends_on": [
+   "AP-025's separated power halves",
+   "TM-011"
+  ],
+  "status": "No published failure analysis of a fuel cell aircraft cooling system was checked in this round. AP-025 recommends separated halves for power.",
+  "evidence": "idea",
+  "gain": "Makes certification possible. Cooling weight up about 5 to 10% (est).",
+  "cargo_effect_kg": [
+   -20,
+   0
+  ],
+  "limits": "More weight and parts. Common-mode faults such as contaminated coolant can still hit all loops.",
+  "conflicts": "Adds weight to every cooling option.",
+  "our_side": "ours",
+  "prepare_now": "Draw two loops from the start in the nacelle layout.",
+  "free_test": "Write a failure list for the cooling system and check with crossover.py that one loop can carry the one-engine-out climb heat.",
+  "later_test": "None.",
+  "kill": "One loop cannot carry the one-engine-out climb heat without doubling radiator weight.",
+  "rights": "open",
+  "rights_note": "Standard redundancy practice.",
+  "maturity": "idea",
+  "earliest_year": 2030,
+  "sources": [
+   {
+    "title": "AP-025: when would hydrogen beat kerosene? (this project)",
+    "url": "analysis/AP-025_propulsion-crossover/README.md",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "TM-034",
+  "name": "Radiator fins protected from salt air",
+  "breakthrough": "Radiator cores that keep their heat transfer through years of salt spray, by coated fins, a fresh-water rinse after water operations, and inlets placed above the spray.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3",
+   "K1",
+   "K2",
+   "H1"
+  ],
+  "parameter": "operations",
+  "today_limit": "Bare aluminium fins 0.06 to 0.1 mm thick (est) can be holed by pitting in salt air, and a seaplane's cooling inlets meet spray on every water run.",
+  "mechanism": "Chloride ions break aluminium's thin protective oxide in spots, starting pits that grow. Contact with copper, steel or graphite in salty water forms a galvanic cell that speeds this up. A coating separates the metal from the salt film. A coating a few tens of micrometres thick (est) adds a small thermal resistance compared with the air side. Rinsing with fresh water removes salt before it concentrates as it dries.",
+  "how": "Conversion coating plus a thin epoxy electro-coat on fins, one alloy family throughout the core (no copper), rinse ring in the duct fed from a ground hose, inlets on top of the nacelle or wing.",
+  "depends_on": [
+   "ENG-030 (daily fresh-water engine rinse)"
+  ],
+  "status": "Coastal air-conditioning coils are sold with protective coatings (not checked here). No aircraft radiator salt data found.",
+  "evidence": "idea",
+  "gain": "Keeps the radiator near its design value over its life (est).",
+  "cargo_effect_kg": null,
+  "limits": "Coatings chip and slightly reduce fin efficiency. Inlets cannot be closed on the water run unless heat goes elsewhere.",
+  "conflicts": "Thin fins (TM-001). Fine cores (TM-002, TM-003).",
+  "our_side": "both",
+  "prepare_now": "Choose one alloy family for every radiator part and place inlets above the spray line in the drawing.",
+  "free_test": "Compute the coating's thermal resistance against the air side's, and predict a published salt-fog result for coated aluminium fins before reading it.",
+  "later_test": "Salt-spray box test of coated and bare fin samples.",
+  "kill": "Published data show coated fins losing more than 20% of their heat transfer within 1,000 hours of salt fog.",
+  "rights": "open",
+  "rights_note": "Common coatings. Needs a patent lawyer's check for a specific product.",
+  "maturity": "in service",
+  "earliest_year": 2028,
+  "sources": []
+ },
+ {
+  "id": "TM-035",
+  "name": "Hydrogen-cooled pod skin to keep its flow laminar",
+  "breakthrough": "Use part of the hydrogen's cold to cool the pod's skin slightly below the air's own temperature, which steadies the thin laminar boundary layer and cuts the pod's skin friction.",
+  "serves": [
+   "F2",
+   "F3",
+   "H1"
+  ],
+  "parameter": "pod_drag",
+  "today_limit": "The pod's skin friction is mostly turbulent; laminar friction is several times lower, but laminar flow is easily lost.",
+  "mechanism": "In air, a wall cooler than the adiabatic wall temperature (the temperature the moving air would give it) makes the laminar boundary layer more stable, because air near the cold wall becomes denser and less viscous, which fills out the velocity profile. That delays the change to turbulent flow and lowers friction. For the pod, about 43 m2 of skin (est) cooled 20 to 30 K at 60 to 80 W/m2 K takes about 50 to 100 kW (our sums), close to the hydrogen cooling available in cruise.",
+  "how": "Thin channels under the pod skin carrying cold helium or gas from the hydrogen line (TM-021), controlled to stay above the frost point.",
+  "depends_on": [
+   "TM-021",
+   "smooth pod skin built for laminar flow"
+  ],
+  "status": "Cunnington and Parmley (SAE 801155, 1980) calculated about 20% fuel saving for a hydrogen-fuelled aircraft cooling wings and nacelles, and 28% with the fuselage, using gaseous nitrogen as coolant, and warned about the weight of exchangers and pumps (abstract via search). They cite Reshotko's 1978 ICAS paper on drag reduction by cooling in hydrogen-fuelled aircraft. US 4,807,831 combines suction with cryogenic wall cooling.",
+  "evidence": "study",
+  "gain": "Pod drag down 20 to 40% (est), if laminar flow holds.",
+  "cargo_effect_kg": [
+   0,
+   90
+  ],
+  "limits": "A wall below the dew point collects water, and below the frost point collects frost, which roughens it and trips transition; humid tropical air at low height is the worst case. Insects and rain also trip it. At our low speed the benefit per kelvin of cooling may be smaller than in the 1980 study. Takes cold away from TM-020.",
+  "conflicts": "TM-020, TM-022 and TM-023 use the same hydrogen cold.",
+  "our_side": "both",
+  "prepare_now": "Keep the pod nose and forward skin smooth enough for laminar flow in the pod drawing.",
+  "free_test": "Run a free boundary-layer stability code (or textbook transition criteria) on the pod shape with and without wall cooling at cruise, and check the method first against a published heated or cooled flat-plate transition test. Cargo: share of the 292 kg that doubling pod drag would cost (AP-026 sensitivity).",
+  "later_test": "None early.",
+  "kill": "Our stability calculation shows less than 10% delay in transition for 30 K of cooling at Mach 0.24.",
+  "rights": "expired",
+  "rights_note": "The 1978 and 1980 papers are public. US 4,807,831 dates from the 1980s and should have expired. Needs a patent lawyer's check.",
+  "maturity": "idea",
+  "earliest_year": 2036,
+  "sources": [
+   {
+    "title": "Cunnington and Parmley, SAE paper 801155 (1980): cryogenic-fuel cooling of aircraft surfaces for laminar flow (abstract seen in search results only)",
+    "url": "https://saemobilus.sae.org/content/801155",
+    "opened": false
+   },
+   {
+    "title": "US 4,807,831: suction combined with cryogenic wall cooling for laminar flow",
+    "url": "https://patentimages.storage.googleapis.com/de/04/64/03393f102a0f75/US4807831.pdf",
+    "opened": false
+   }
+  ],
+  "checker_note": "Restored on 2026-12-30: both checkers had deleted their own copy in favour of the other."
+ },
+ {
+  "id": "TM-036",
+  "name": "Hot skin radiators on surfaces already turbulent",
+  "breakthrough": "With coolant at 160 C, the skin of the booms behind the propellers can shed about 11 to 13 kW per m2 in cruise (our sum, est), so about 60 m2 of skin already in the airflow can take a large share of the cruise heat with almost no added drag.",
+  "serves": [
+   "F2",
+   "F3"
+  ],
+  "parameter": "cooling",
+  "today_limit": "At 80 to 90 C skin cooling gives only about 6 to 7 kW/m2 (our sum, est) and needs over 100 m2. Heating a laminar surface in air makes it turn turbulent sooner, which adds drag. Old card ELE-042 covers the S.6's skin cooling.",
+  "mechanism": "A turbulent boundary layer at 78 m/s takes heat from a wall at about 64 to 78 W/m2 K (flat-plate formula, our sum). The heat flux is that times the wall-to-air difference, and a 160 C wall in -5 C air has 165 K, about twice the difference at 90 C. On a surface that is already turbulent, such as a boom in the propeller wash or the hull behind the step, heating changes friction very little, so the heat leaves at almost no extra drag. Two booms 12 m long and 0.9 m across would have up to about 68 m2 of wetted skin if round (our sum: 2 x pi x 0.9 m x 12 m); taper makes it less (est).",
+  "how": "Thin channel tubes bonded under the skin, or a double skin, in separate loops (TM-033), with insulation between the hot channels and load-carrying structure.",
+  "depends_on": [
+   "ELE-042",
+   "TM-033",
+   "fc_temp_c 160 C"
+  ],
+  "status": "The Supermarine S.6 and S.6B used skin and float radiators (ELE-042), and the He 100 used skin condensers (TM-037). No 160 C skin radiator has flown that we found.",
+  "evidence": "study",
+  "gain": "Cruise cooling power from 3% to 1 to 2% (est), with the ducted radiator sized for the climb.",
+  "cargo_effect_kg": [
+   0,
+   60
+  ],
+  "limits": "Weak at low speed. Damage to skin channels leaks coolant. Structure at 160 C weakens: aluminium alloys lose strength with long exposure at such temperatures and many epoxy composites soften near their glass-transition temperature (general knowledge, values not checked), so hot channels need a separate outer layer and insulation. Channel weight of about 1 to 1.5 kg/m2 (est).",
+  "conflicts": "Adds empty weight. Must stay off laminar surfaces. Uses skin that TM-029 might want on kerosene versions.",
+  "our_side": "ours",
+  "prepare_now": "Mark turbulent, prop-washed skin areas on the booms and hull afterbody in the model.",
+  "free_test": "Compute skin heat flux along the booms with flat-plate correlations, after checking the formula against a published heated flat-plate test in air.",
+  "later_test": "Heated aluminium panel in the wash of a model propeller.",
+  "kill": "Structural insulation makes the skin radiator heavier than about 10 kg per kW/K equivalent.",
+  "rights": "expired",
+  "rights_note": "The 1929 to 1931 principle is public. Modern skin-cooler patents were not searched. Needs a patent lawyer's check.",
+  "maturity": "flown",
+  "earliest_year": 2033,
+  "sources": [
+   {
+    "title": "Wikipedia: Supermarine S.6B",
+    "url": "https://en.wikipedia.org/wiki/Supermarine_S.6B",
+    "opened": false
+   },
+   {
+    "title": "Wikipedia: Heinkel He 100",
+    "url": "https://en.wikipedia.org/wiki/Heinkel_He_100",
+    "opened": true
+   }
+  ],
+  "checker_note": "Boom wetted area corrected: 12 m by 0.9 m round booms give about 68 m2, not 58."
+ },
+ {
+  "id": "TM-037",
+  "name": "Closed steam cooling with skin condensers (He 100 method)",
+  "breakthrough": "Let the coolant boil in the stack and condense in thin skin panels, so large skin areas work at the full 160 C and no radiator duct is needed in cruise.",
+  "serves": [
+   "F2",
+   "F3"
+  ],
+  "parameter": "cooling",
+  "today_limit": "Liquid skin radiators lose temperature along the panel. Ducted radiators cost drag.",
+  "mechanism": "Coolant boils in the stack at a pressure that sets its temperature, the steam flows to panels formed in the skin, and it condenses there at nearly constant temperature, so the whole panel is at the hottest possible temperature. A pump returns the condensate. It combines the latent heat transport of TM-007 with the skin surfaces of TM-036.",
+  "how": "Double-skin condenser panels on turbulent surfaces, vapour and condensate lines, condensate pump, accumulator for pressure, all split per loop (TM-033).",
+  "depends_on": [
+   "TM-007",
+   "TM-036",
+   "TM-033"
+  ],
+  "status": "The Heinkel He 100 (1938 to 1939) used surface evaporative cooling meant to be drag-free. Overheating and failures of the cooling pumps continued, and the system was dropped for production as too complex and failure-prone (Wikipedia). No detailed plans survive.",
+  "evidence": "study",
+  "gain": "Cruise cooling power from 3% to 1 to 2% (est).",
+  "cargo_effect_kg": [
+   0,
+   60
+  ],
+  "limits": "Complexity, as on the He 100. Leaks across large panel areas. Vapour lock and pump failure. Freezing at altitude. Certification of large pressurised skin panels.",
+  "conflicts": "Same structural heat concern as TM-036.",
+  "our_side": "ours",
+  "prepare_now": "Nothing beyond TM-036's areas.",
+  "free_test": "Size condenser panel area for 800 kW from condensing and air-side coefficients, and compare its weight with the ducted radiator.",
+  "later_test": "None early.",
+  "kill": "Condenser panels weigh more than a ducted radiator of the same capacity.",
+  "rights": "expired",
+  "rights_note": "1930s method. Needs a patent lawyer's check for modern variants.",
+  "maturity": "flown",
+  "earliest_year": 2035,
+  "sources": [
+   {
+    "title": "Wikipedia: Heinkel He 100",
+    "url": "https://en.wikipedia.org/wiki/Heinkel_He_100",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "TM-038",
+  "name": "Motors on the hot coolant loop",
+  "breakthrough": "Motors with windings and magnets that tolerate coolant at 120 to 150 C, so their heat goes into the same hot radiator with a large temperature difference, without a separate cool radiator.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "radiator",
+  "today_limit": "Motors are usually cooled with coolant near 60 to 80 C (est), which needs its own radiator or the hydrogen cold.",
+  "mechanism": "A motor's radiator shrinks with a larger difference between coolant and air. Hot running costs something: copper's resistance rises about 0.39% per K (textbook), so winding losses grow, and insulation life roughly halves for each 10 K or so of extra temperature (rule of thumb). Neodymium magnets weaken as they heat, while samarium-cobalt magnets hold to much higher temperatures (textbook). Inverter semiconductors have tighter limits, so they stay on a cooler loop or the hydrogen.",
+  "how": "Class H or higher insulation, high-temperature magnet grades or samarium-cobalt, oil or direct cooling of windings, coolant from the hot loop after a mixing valve.",
+  "depends_on": [
+   "motor maker",
+   "TM-020 for the inverters"
+  ],
+  "status": "MIT's air-cooled 1 MW motor model predicts windings at 146 C at full power (ELE-001). Class H (180 C) insulation is a standard industrial rating (not checked here).",
+  "evidence": "study",
+  "gain": "Removes a separate motor radiator of about 10 to 30 kg (est) where no hydrogen cold is available.",
+  "cargo_effect_kg": [
+   0,
+   30
+  ],
+  "limits": "Motor efficiency falls by an estimated 0.3 to 1 point. Insulation and magnet life. Inverters cannot share the loop.",
+  "conflicts": "Costs chain efficiency (22 kg per point of electrical loss, AP-026). Rival to TM-020 for motor cooling.",
+  "our_side": "piggyback",
+  "prepare_now": "Ask motor suppliers for losses and life at 120, 140 and 160 C coolant.",
+  "free_test": "Weigh the trade in Python: extra copper loss against radiator weight saved, using the AP-026 sensitivities.",
+  "later_test": "None.",
+  "kill": "The loss in efficiency costs more cargo than the radiator saves.",
+  "rights": "open",
+  "rights_note": "Standard materials. Needs a patent lawyer's check for specific motor designs.",
+  "maturity": "lab",
+  "earliest_year": 2032,
+  "sources": [
+   {
+    "title": "MIT, 2026: Thermal Performance Assessment of an All-Air-Cooled 1 MW Electric Machine",
+    "url": "https://dspace.mit.edu/handle/1721.1/178869",
+    "opened": false
+   },
+   {
+    "title": "AP-026: a hydrogen Sea Duck designed for the breakthroughs (this project)",
+    "url": "analysis/AP-026_breakthrough-sea-duck/README.md",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "TM-039",
+  "name": "An open cooling-drag model checked against NACA tests",
+  "breakthrough": "A free model of ducted radiators that predicts cooling drag within about 20% of published wind-tunnel tests, so the 3% assumed in F2 can be checked instead of guessed.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3",
+   "K1",
+   "K2",
+   "H1"
+  ],
+  "parameter": "cooling",
+  "today_limit": "F2's 3% cooling power is an estimate. Chalmers gives 4.3 to 11.3% for an ATR 72-size aircraft and DLR gives 20 to 25% of total drag in typical concepts. We have no checked method of our own.",
+  "mechanism": "A ducted radiator obeys momentum and energy balances: the drag is the air mass flow times the speed it loses, minus what the added heat gives back (TM-010). With core heat transfer and friction data, diffuser and nozzle loss factors and the nacelle's outside drag, the balance predicts net cooling drag. Our first 1-D sum in this round already shows the drag can be near zero in cruise and large at takeoff.",
+  "how": "Python module in an analysis package, validation case in validation/ against one or more NACA ducted-radiator reports, then used in crossover.py instead of the fixed cooling share.",
+  "depends_on": [
+   "published NACA radiator tests on NTRS (to be chosen)"
+  ],
+  "status": "Only our scratch sum exists. Chalmers and DLR published models, not open code that we found.",
+  "evidence": "idea",
+  "gain": "Replaces an estimate with a checked number.",
+  "cargo_effect_kg": null,
+  "limits": "1-D models miss separation and installation effects. NACA tests are at their own sizes and speeds.",
+  "conflicts": "None.",
+  "our_side": "ours",
+  "prepare_now": "Choose two NACA ducted-radiator reports and save their test conditions before reading results.",
+  "free_test": "The model's own validation case: predict two NACA tests before reading their drag.",
+  "later_test": "Model duct in a small wind tunnel.",
+  "kill": "The model misses NACA tests by more than 30% after honest fixes. Then it is not used for design.",
+  "rights": "open",
+  "rights_note": "Our own code, to be published as dated prior art under the project's rules.",
+  "maturity": "idea",
+  "earliest_year": 2027,
+  "sources": [
+   {
+    "title": "Chalmers study of fuel-cell cooling for an ATR 72-size aircraft",
+    "url": "https://research.chalmers.se/publication/554837/file/554837_Fulltext.pdf",
+    "opened": false
+   },
+   {
+    "title": "DLR proceeding on fuel-cell cooling drag and boiling stored water (Eng. Proc. 133-00145)",
+    "url": "https://elib.dlr.de/224520/1/engproc-133-00145.pdf",
+    "opened": false
+   }
+  ]
+ },
+ {
+  "id": "TM-040",
+  "name": "Radiators inside the wing struts and pod pylon",
+  "breakthrough": "Put radiator cores inside the wing struts and the pod pylon, shaped as airfoils, so the pressure difference around each airfoil drives air through the core and no separate duct sticks into the flow.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "cooling",
+  "today_limit": "A separate radiator duct adds its own wetted and frontal area. The Sea Duck already has wing struts and a pod pylon in the airflow.",
+  "mechanism": "Around an airfoil the pressure is highest near the leading edge and lower further back, so an inlet near the front and an exit further aft give a pressure difference that pushes air through a core inside. ORNL's 2002 presentation shows a Georgia Tech design that builds the heat exchanger into an airfoil for this reason, needing extra airflow only at low speed. The strut or pylon then works as both structure fairing and radiator duct.",
+  "how": "Cores in the strut fairings and pylon, inlet slots near the leading edge, exits on the aft surface, coolant lines along the strut. A fan or the slipstream (TM-011, TM-012) for low speed.",
+  "depends_on": [
+   "AP-024 strut layout",
+   "TM-011",
+   "TM-033"
+  ],
+  "status": "Georgia Tech airfoil exchanger concept shown in ORNL's 2002 presentation (Klett). We found no flown example.",
+  "evidence": "study",
+  "gain": "Cooling power from 3% to 2 to 2.5% where struts carry part of the heat (est). Cargo at 22 kg per point (AP-026 sensitivity).",
+  "cargo_effect_kg": [
+   0,
+   33
+  ],
+  "limits": "Struts are thin, so they hold little core. Coolant lines run through a structural member that must not lose stiffness (AP-024 needs 90% of the twist stiffness). The pylon is next to the hydrogen tank, so hot surfaces and leaks there need care.",
+  "conflicts": "Strut stiffness and flutter (AP-024). Pod safety zone.",
+  "our_side": "ours",
+  "prepare_now": "Check strut and pylon thickness and internal volume in the 17-tonne model.",
+  "free_test": "Use a free panel code for the strut section to find the inlet-to-exit pressure difference at cruise and size the core it can drive.",
+  "later_test": "None early.",
+  "kill": "Struts and pylon together hold less than about 10% of cruise heat (est).",
+  "rights": "unknown",
+  "rights_note": "Georgia Tech and ORNL rights were not checked. Needs a patent lawyer's check.",
+  "maturity": "idea",
+  "earliest_year": 2034,
+  "sources": [
+   {
+    "title": "Klett, ORNL, 9 May 2002: High Thermal Conductivity Graphite Foams for Compact Lightweight Radiators",
+    "url": "https://www1.eere.energy.gov/hydrogenandfuelcells/pdfs/nn0123v.pdf",
+    "opened": true
+   }
+  ]
+ }
+]

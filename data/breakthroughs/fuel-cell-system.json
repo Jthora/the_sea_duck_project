@@ -1,0 +1,1707 @@
+[
+ {
+  "id": "FB-001",
+  "name": "Two-stage air compressor with a cooler between stages",
+  "breakthrough": "The stacks get air at about 2 bar at 5,400 m, where the outside air is at 0.51 bar, for less compressor power than a single stage would need.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "fc_eff_full",
+  "today_limit": "At 5,400 m in the standard atmosphere the air is at 51 kPa and -20 C (our sums). To feed stacks at 2.0 bar through a filter and ducts, the compressor needs a pressure ratio of about 4.3 (est), against about 2.2 for the same stacks at sea level. Car fuel cell compressors are single stages built for ratios nearer 2 to 3 (est). Pushing one stage to 4.3 needs a very fast wheel and narrows the safe band between surge (flow breaking down and reversing) and choke (the wheel passing no more air). At cruise our sums give about 300 kW of compressor power for 1.6 kg/s of air at 75% compressor efficiency, before any energy is recovered.",
+  "mechanism": "The work to compress each kilogram of air is its specific heat times the inlet temperature times (pressure ratio to the power 0.286, minus 1), divided by the compressor efficiency. Splitting a ratio of 4.3 into two stages of about 2.1 lets each wheel run near its best efficiency at a moderate tip speed. Cooling the air between the stages lowers the second stage's inlet temperature, so it needs less work for the same ratio. A low-temperature stack needs its air cooled before entry anyway, so the cooler does a job that must be done somewhere.",
+  "how": "Two centrifugal wheels with a ratio of about 2.1 each, on one shaft or on two motor-driven shafts at roughly 100,000 to 150,000 rpm (est). A compact air-to-coolant intercooler sits between them. A bypass valve lets the first stage run alone at sea level, where a ratio of about 2.2 is enough. Design flows are about 2.3 kg/s at takeoff and 1.6 kg/s at cruise, with 1.8 times the oxygen the cells use (our sums). A 2.3 MW system would use about four to eight air modules, one per stack or pair of stacks (est).",
+  "depends_on": [
+   "FB-002 turbine to recover exhaust energy",
+   "FB-007 oil-free bearings",
+   "FB-006 choice of stack pressure",
+   "Motor drives of about 50 to 150 kW each (est)",
+   "FB-020 control that keeps both stages out of surge during load changes"
+  ],
+  "status": "In a thermodynamic model, DLR found that two-stage compression gives a 10.9% efficiency gain in cruise for fuel cells supplying auxiliary power on larger aircraft, not propulsion (Schroeder, Gentner and Ansar, Energy Conversion and Management, December 2025; abstract read). Airbus's 1.2 MW fuel cell test of 2023 used an air supply built by Liebherr (Airbus, via search); we found no public details of its stages. We found no public altitude test of a two-stage fuel cell compressor.",
+  "evidence": "study",
+  "gain": "About 5 to 10% less compression work than one stage of the same overall ratio (est), or about 15 to 40 kW at cruise.",
+  "cargo_effect_kg": [
+   10,
+   50
+  ],
+  "limits": "Cooling between stages helps less when the inlet air is already at -20 C, as it is in cruise. The second stage adds roughly 10 to 20 kg per 2.3 MW system (est) and another fast-spinning part that can fail. If either stage surges, air flow to the stacks drops within a fraction of a second and the cells can starve.",
+  "conflicts": "With 160 C stacks (F2, F3) the intercooler throws away heat the stack would accept, and FB-013 removes it. Adds mass, against FB-024 and FB-025.",
+  "our_side": "both",
+  "prepare_now": "Write the air supply requirement as two design points, takeoff at sea level on a 30 C day and cruise at 5,400 m, each with flow, pressure and allowed power. Keep room in the nacelles for two stages per air module.",
+  "free_test": "Before reading the full text of the 2025 Sustainability paper that models a PEM stack and compressor from 0 to 3,000 m, save our formula's prediction of how its compressor power rises with height. Then read the paper and compare.",
+  "later_test": "Run a used automotive electric compressor in a university low-pressure chamber with a 51 kPa inlet, and measure ratio, flow and power.",
+  "kill": "If a checked model shows one stage with a turbine (FB-002) within 2% of the two-stage net power at our cruise point, and lighter, drop the second stage.",
+  "rights": "unknown",
+  "rights_note": "Staged compression with cooling between stages is old public engineering practice. Particular fuel cell compressor designs may be patented by their makers; we did not search for them. Needs a patent lawyer's check.",
+  "maturity": "lab",
+  "earliest_year": 2030,
+  "sources": [
+   {
+    "title": "Schroeder, Gentner and Ansar: Advanced air supply system topologies for fuel cells in aircraft applications, Energy Conversion and Management 350 (2025), record and abstract",
+    "url": "https://elib.dlr.de/221308/",
+    "opened": true
+   },
+   {
+    "title": "The same DLR paper, full text (too large to open)",
+    "url": "https://elib.dlr.de/221308/1/1-s2.0-S0196890425014608-main.pdf",
+    "opened": false
+   },
+   {
+    "title": "Sustainability 17(13) 5817 (2025): PEM fuel cell with a dynamic compressor model from 0 to 3,000 m",
+    "url": "https://mdpi.com/2071-1050/17/13/5817",
+    "opened": false
+   },
+   {
+    "title": "Airbus: First ZEROe engine fuel cell successfully powers on (January 2024)",
+    "url": "https://www.airbus.com/en/newsroom/stories/2024-01-first-zeroe-engine-fuel-cell-successfully-powers-on",
+    "opened": false
+   },
+   {
+    "title": "Politecnico di Torino thesis: electric turbocharger and serial booster for a regional hybrid aircraft",
+    "url": "https://webthesis.biblio.polito.it/28741/1/tesi.pdf",
+    "opened": false
+   }
+  ],
+  "checker_note": "Status checked against the DLR abstract: the 10.9% is for auxiliary power units on larger aircraft."
+ },
+ {
+  "id": "FB-002",
+  "name": "Exhaust turbine on the compressor shaft",
+  "breakthrough": "A turbine driven by the stacks' spent air returns roughly 40 to 50% of the compression work at cruise, so the electric motor only makes up the difference.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "fc_eff_full",
+  "today_limit": "Many car systems let the cathode exhaust out through a pressure-holding valve and waste its pressure. At 5,400 m the exhaust leaves the stacks at about 1.8 bar into 0.51 bar outside air, a ratio of about 3.5, so more energy is thrown away than on the ground.",
+  "mechanism": "A turbine takes out work equal to the gas's specific heat times its inlet temperature times (1 minus one over the pressure ratio to the power 0.286), times the turbine efficiency. With 80 C exhaust and a ratio of about 3.5, our sums give about 75 to 130 kW back at cruise, depending on stack pressure and wheel efficiency. That turns a compressor load of about 180 to 300 kW into a net 85 to 185 kW. The turbine's nozzle also sets the stack back pressure, so it replaces the pressure-holding valve. A hot stack gives the turbine hotter gas for free: spent air leaving a 160 C stack (F2) at about 430 K gives about 21% more work than 80 C exhaust at the same ratio, and its outlet stays well above freezing (our sums: about 50 to 58 C against about 0 C), so no reheater is needed.",
+  "how": "A radial turbine on the same shaft as the compressor wheel and its motor, which together make an electric turbocharger. Adjustable nozzle vanes hold stack pressure as the flow changes. A water separator ahead of the turbine removes liquid drops. Wheel and housing in stainless steel or coated aluminium to resist wet, slightly acidic exhaust (est).",
+  "depends_on": [
+   "For 80 C stacks, warm ducts and a water separator so the turbine outlet near 0 C does not ice; for 160 C stacks the exhaust is hot enough on its own",
+   "FB-007 oil-free bearings",
+   "A water separator upstream",
+   "FB-020 control of stack pressure through the turbine nozzle"
+  ],
+  "status": "DLR's 2025 model found that an added turbine stage can reduce the mass of the fuel cell system and tank by 4.5% for regional aircraft (abstract read). SoftInWay modelled a hydrogen fuel cell aircraft with a turbocompressor and turboexpander (TFAWS 2024; not read). We found no public altitude test of such a unit.",
+  "evidence": "study",
+  "gain": "About 75 to 160 kW recovered at cruise (our sums for 1.2 to 2.0 bar stacks), roughly 4 to 9% of cruise output. Against a compressor alone; DLR's 4.5% of F2's fuel cells and tank (1,406 kg) would be about 63 kg. With 160 C exhaust about 20 to 30 kW more at cruise (our sums).",
+  "cargo_effect_kg": [
+   60,
+   150
+  ],
+  "limits": "With 80 C exhaust our sums put the turbine outlet near 0 C at cruise, so water left in the gas can freeze on the wheel and outlet duct. Drops erode the blades. At low power there is little pressure left to recover.",
+  "conflicts": "If purge hydrogen is diluted into the exhaust ahead of the turbine (FB-019), hydrogen passes through a fast-spinning part; FB-004 burns it first. Adds mass, against FB-025.",
+  "our_side": "piggyback",
+  "prepare_now": "Leave room in each air module for a turbine and a water separator, and route the exhaust ducts so they can be kept warm.",
+  "free_test": "Our cruise sums put the turbine outlet at about 0 C for 80 C exhaust. Save that prediction, then find a published fuel cell turbocharger test that reports turbine inlet and outlet temperatures, and compare.",
+  "later_test": "Fit a small automotive electric turbocharger to a ground test stack and measure recovered power with a throttled outlet that imitates altitude pressure.",
+  "kill": "If the turbine and separator weigh more than the cargo their recovered power is worth (about 0.7 to 1.4 kg of cargo per kW saved at cruise, est), drop the turbine.",
+  "rights": "unknown",
+  "rights_note": "Turbines on pressurised fuel cell exhaust appear in old patents. US 4,622,275 ('Fuel cell power plant') came up in our search; we did not read it, but a number this low was granted in the 1980s and has expired. US 8,623,566 ('Aircraft fuel cell system') may describe a turbine on cell exhaust; not read. US 7,604,883 (title and search summary only) passes fuel cell waste heat into the exhaust ahead of an expander; the hot-stack route needs no such exchanger, because the spent air already leaves at about stack temperature. Needs a patent lawyer's check.",
+  "maturity": "lab",
+  "earliest_year": 2030,
+  "sources": [
+   {
+    "title": "Schroeder, Gentner and Ansar: Advanced air supply system topologies for fuel cells in aircraft applications, Energy Conversion and Management 350 (2025), record and abstract",
+    "url": "https://elib.dlr.de/221308/",
+    "opened": true
+   },
+   {
+    "title": "SoftInWay, TFAWS 2024 paper ID 12: fuel cell aircraft with turbocompressor and turboexpander",
+    "url": "https://tfaws.nasa.gov/wp-content/uploads/TFAWS2024-ID-12_Paper.pdf",
+    "opened": false
+   },
+   {
+    "title": "US 4,622,275: Fuel cell power plant",
+    "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/4622275",
+    "opened": false
+   },
+   {
+    "title": "US 8,623,566: Aircraft fuel cell system",
+    "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/8623566",
+    "opened": false
+   },
+   {
+    "title": "US 7,604,883: Thermal integration of pressurized fuel cell systems with an expander",
+    "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/7604883",
+    "opened": false
+   }
+  ],
+  "checker_note": "Merged FB-003. FB-003 proposed heating the spent air to about 155 C with 160 C coolant, but in F2 the spent air already leaves a 160 C stack at about that temperature, and an 80 C stack has no 160 C coolant; the useful part, more turbine work from hot exhaust, is now in this card."
+ },
+ {
+  "id": "FB-004",
+  "name": "Burn purged hydrogen on a catalyst before the turbine",
+  "breakthrough": "Hydrogen let out of the anode during purges is burned on a catalyst in the exhaust, so no hydrogen leaves the aircraft and its heat helps drive the turbine.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "safety",
+  "today_limit": "The anode loop must be flushed now and then to remove nitrogen and water (FB-018). Each flush lets out some hydrogen. Today it is diluted into the exhaust air to stay below hydrogen's lower flammable limit of 4% by volume, which wastes the fuel and sends hydrogen along the ducts.",
+  "mechanism": "Platinum or palladium on a ceramic or metal honeycomb makes hydrogen and oxygen combine without a flame, at concentrations far below 4%, from about room temperature upwards; passive catalytic recombiners in nuclear plants work this way (not checked here). Each kilogram of hydrogen releases 120 MJ, so 1 kg/h of purged hydrogen gives about 33 kW of heat (our sums). Placed ahead of the turbine, that heat raises the turbine's work.",
+  "how": "A catalyst-coated metal honeycomb in the exhaust duct after the water separator. Purge pulses are mixed into the full exhaust flow so the local concentration stays below about 1% (est). A thermocouple downstream shows the burn, and a hydrogen sensor at the outlet shows that nothing is left.",
+  "depends_on": [
+   "FB-018 purge control",
+   "FB-002 turbine",
+   "FB-040 filter, because sulfur poisons the catalyst"
+  ],
+  "status": "Patents found in our search describe a combustor between the cathode exhaust and an expansion turbine, mainly for stationary systems with fuel reformers; US 7,659,015 and US 6,921,595 are among them. We did not read them, so we do not know which claims what. We found no aircraft test.",
+  "evidence": "idea",
+  "gain": "About 10 to 40 kW of heat at cruise depending on purge rate (est), of which the turbine turns roughly a fifth into work. Mainly it removes hydrogen from the exhaust.",
+  "cargo_effect_kg": [
+   0,
+   10
+  ],
+  "limits": "Sulfur dioxide and salt can poison the catalyst. A large slug of hydrogen could overheat it. It adds back pressure.",
+  "conflicts": "FB-019 is the simpler rival. Shares the turbine's inlet temperature limit with FB-002.",
+  "our_side": "both",
+  "prepare_now": "Reserve a duct section and sensor ports for a catalyst block in the exhaust layout.",
+  "free_test": "Predict the outlet temperature rise of a published catalytic recombiner test from its inlet hydrogen concentration and flow, save it, then read the measured value.",
+  "later_test": "Burn diluted hydrogen pulses on a catalyst block in a small duct on the ground.",
+  "kill": "If the catalyst loses its activity after salt and sulfur dioxide exposure faster than a yearly replacement, use dilution alone (FB-019).",
+  "rights": "unknown",
+  "rights_note": "Catalytic recombiners are old public work. US 6,921,595 has a number granted around 2005 and has likely expired (est). US 7,659,015 was granted around 2010 and may expire between about 2026 and 2030 (est). Needs a patent lawyer's check.",
+  "maturity": "idea",
+  "earliest_year": 2031,
+  "sources": [
+   {
+    "title": "US 7,659,015: Combined fuel cell system",
+    "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/7659015",
+    "opened": false
+   },
+   {
+    "title": "US 6,921,595: Joint-cycle high-efficiency fuel cell system with power generating turbine",
+    "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/6921595",
+    "opened": false
+   }
+  ],
+  "checker_note": "References to merged cards changed to the cards that now hold them."
+ },
+ {
+  "id": "FB-005",
+  "name": "Two compressors that switch from side by side to one after the other",
+  "breakthrough": "One pair of compressors gives high flow at a low pressure ratio for takeoff and a high ratio at lower flow for cruise, each near its best efficiency.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "fc",
+  "today_limit": "Our sums: takeoff needs about 2.3 kg/s of air at a ratio of about 2.2, and cruise about 1.6 kg/s at a ratio of about 4.3. Corrected to sea-level inlet conditions (the usual way to compare compressor duties), the cruise flow is about 3.0 kg/s, more than at takeoff. So altitude cruise, not takeoff, sizes the air system, and one machine sized for one point runs poorly at the other.",
+  "mechanism": "Two similar compressors side by side give twice the flow at one stage's ratio. One after the other, their ratios multiply: 2.1 times 2.1 is about 4.4. Three valves switch between the two arrangements during the climb. Piston engines with sequential turbochargers switch in a similar way (not checked here).",
+  "how": "Two electric compressors per air module with three valves. The switch happens during the climb at about 2,000 to 3,000 m (est), while the controls (FB-020) hold the stack current steady and a buffer (FB-038) or pre-spun compressors (FB-011) cover any dip.",
+  "depends_on": [
+   "FB-020 control",
+   "FB-011 or FB-038 to cover the switch",
+   "Fast, leak-tight air valves"
+  ],
+  "status": "We found no fuel cell example in our search. DLR's 2025 study compares several air supply layouts for aircraft (abstract read).",
+  "evidence": "idea",
+  "gain": "Keeps both design points within about 2 to 3 points of the best compressor efficiency (est) and avoids one oversized machine.",
+  "cargo_effect_kg": [
+   10,
+   40
+  ],
+  "limits": "A compressor may surge for a moment during the switch. The valves weigh something and can leak or stick.",
+  "conflicts": "FB-001 is the simpler fixed rival.",
+  "our_side": "both",
+  "prepare_now": "Run both design points through a simple compressor map model to see whether one fixed two-stage machine already covers them.",
+  "free_test": "Take published non-dimensional maps of a small centrifugal compressor and plot our two design points on them for one stage, two in series, and two that switch.",
+  "later_test": "Rig two small compressors with valves on the ground and record the switch.",
+  "kill": "If one fixed two-stage unit (FB-001) stays within 2 points of its best efficiency at both points, drop the switching.",
+  "rights": "unknown",
+  "rights_note": "Series and parallel switching of turbochargers on piston engines is older public work (not checked here). Needs a patent lawyer's check.",
+  "maturity": "idea",
+  "earliest_year": 2031,
+  "sources": [
+   {
+    "title": "Schroeder, Gentner and Ansar: Advanced air supply system topologies for fuel cells in aircraft applications, Energy Conversion and Management 350 (2025), record and abstract",
+    "url": "https://elib.dlr.de/221308/",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "FB-006",
+  "name": "Run the stacks at 1.2 to 1.5 bar instead of 2 bar",
+  "breakthrough": "If the cells lose little voltage at lower pressure, the air system needs roughly half the power at cruise.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "fc_eff_full",
+  "today_limit": "Car stacks run at roughly 2 to 2.5 bar at full power (est), because oxygen must reach the platinum through a thin film of ionomer (the proton-conducting polymer that coats the catalyst), and higher pressure pushes more oxygen through it. At altitude every extra bar of stack pressure costs far more compressor work than on the ground.",
+  "mechanism": "Our sums for cruise at 5,400 m, with a turbine and 80 C exhaust: net air power is about 145 to 185 kW at 2.0 bar, 105 to 140 kW at 1.5 bar and 85 to 105 kW at 1.2 bar. The cell voltage falls in return. The thermodynamic part is tiny, about 4 mV from 2.0 to 1.2 bar (Nernst equation), but slower reaction and oxygen transport may cost 15 to 40 mV at full current (est). In a low-temperature stack water vapour also takes up room: saturated gas at 80 C holds 47 kPa of steam, so at 1.2 bar the oxygen partial pressure is at most about 15 kPa.",
+  "how": "Treat stack pressure as a design choice in the sizing model. Run at about 1.3 to 1.5 bar in cruise, and allow higher pressure at sea level, where it costs less.",
+  "depends_on": [
+   "Catalyst layers with low local oxygen resistance, from the stack cards",
+   "FS-023 water balance, which is harder at low pressure",
+   "FB-002 turbine"
+  ],
+  "status": "We found no published best pressure for an aircraft at our cruise height.",
+  "evidence": "idea",
+  "gain": "About 40 to 80 kW less air power at cruise than a 2.0 bar design (our sums), minus 1 to 3% of cell voltage (est).",
+  "cargo_effect_kg": [
+   -20,
+   60
+  ],
+  "limits": "Below some pressure the voltage falls faster than the air power. Low pressure dries low-temperature membranes. Stacks at 160 C avoid the water problem but still lose voltage.",
+  "conflicts": "FS-023 (a stack without a humidifier needs pressure to hold its water). FB-010 goes the opposite way, with more oxygen.",
+  "our_side": "ours",
+  "prepare_now": "Add stack pressure as a variable in the AP-026 sizing, with a voltage-against-pressure curve taken from published tests.",
+  "free_test": "Run the free AlphaPEM simulator (HYD-048) on a laptop for a published cell at 1.2, 1.5 and 2.0 bar. Save the predicted voltage at high current, then compare with the published curves at those pressures.",
+  "later_test": "Single-cell tests at reduced pressure in a university laboratory.",
+  "kill": "If published curves show more than about 50 mV lost from 2.0 to 1.5 bar at full current, keep 2 bar.",
+  "rights": "open",
+  "rights_note": "Choosing an operating pressure is a design decision. A particular control method for it could be patented; we did not search. Needs a patent lawyer's check if one is used.",
+  "maturity": "lab",
+  "earliest_year": 2028,
+  "sources": [
+   {
+    "title": "AP-026 breakthrough Sea Duck (this repository)",
+    "url": "analysis/AP-026_breakthrough-sea-duck/README.md",
+    "opened": true
+   },
+   {
+    "title": "AP-025 technology.json (this repository)",
+    "url": "analysis/AP-025_propulsion-crossover/technology.json",
+    "opened": true
+   }
+  ],
+  "checker_note": "References to merged cards changed to the cards that now hold them."
+ },
+ {
+  "id": "FB-007",
+  "name": "Oil-free foil air bearings for the compressors",
+  "breakthrough": "Compressors spin above 100,000 rpm with no oil, so nothing can poison the catalyst and nothing needs topping up.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "fc",
+  "today_limit": "Oil-lubricated ball bearings can leak oil mist into the cathode air, and oil sticks to platinum. Grease-packed ceramic ball bearings last a limited time at these speeds.",
+  "mechanism": "In a foil bearing a thin metal top foil rests on springy corrugated bump foils. When the shaft spins it drags air into a wedge-shaped gap and builds a pressure film a few micrometres thick that lifts the shaft. Load capacity grows with speed and with the density of the gas in the film. At start and stop the foil rubs the shaft, so a solid lubricant coating carries those moments.",
+  "how": "Foil journal and thrust bearings sized for the cruise inlet pressure of 51 kPa, where the air film is thinner than at sea level (est). Coatings chosen for tens of thousands of starts and stops. A light rotor, with a titanium or aluminium wheel on a short shaft.",
+  "depends_on": [
+   "Rotor dynamics design",
+   "The number of starts and stops per year from operations (FB-021, FB-042)",
+   "Water landing shock limits for a spinning rotor"
+  ],
+  "status": "Toyota's second Mirai changed from a Roots compressor to a turbo compressor (JSME page, opened); the page does not name the bearing type. Foil bearings are reported in aircraft air cycle machines, the turbines that cool airliner cabins; we did not open a source for that here.",
+  "evidence": "maker's claim",
+  "gain": "Removes the risk of oil reaching the cells. Bearing losses are small (est under 1% of compressor power).",
+  "cargo_effect_kg": null,
+  "limits": "Load capacity falls at low ambient pressure, so the bearing must be larger for altitude (est). Each start wears the coating. A hard water landing could make the spinning rotor touch down.",
+  "conflicts": "The rival is active magnetic bearings, which need a controller, backup bearings and more weight.",
+  "our_side": "piggyback",
+  "prepare_now": "Count starts and stops per year for island hopping, and add the water landing shock to the compressor requirement.",
+  "free_test": "Use a published foil bearing load-capacity rule of thumb to predict the capacity of a published test bearing at reduced ambient pressure, save it, then compare with the measurement.",
+  "later_test": "Spin a small foil bearing rig in a vacuum chamber at 51 kPa.",
+  "kill": "If a bearing sized for 51 kPa and water landing shocks makes the compressor heavier than one with sealed ceramic ball bearings and an oil-free design, use those.",
+  "rights": "unknown",
+  "rights_note": "Foil bearings have been public for decades. Particular coatings and foil shapes may be patented. Needs a patent lawyer's check.",
+  "maturity": "ground demo",
+  "earliest_year": 2028,
+  "sources": [
+   {
+    "title": "The Second-Generation Toyota Fuel Cell System (JSME award page, system released December 2020)",
+    "url": "https://www.jsme.or.jp/english/about/awards/2021-2/award2021-nt2/",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "FB-008",
+  "name": "Water sprayed into the compressor",
+  "breakthrough": "Fine water drops that evaporate inside the compressor keep the air cooler as it is squeezed, so it takes less work and arrives already humid.",
+  "serves": [
+   "F1"
+  ],
+  "parameter": "fc_eff_full",
+  "today_limit": "Dry compression of -20 C air to a ratio of 4.3 heats it to about 150 C (our sums). That wastes work, and a low-temperature stack then needs an intercooler and a humidifier.",
+  "mechanism": "Compression work rises with the average temperature of the air while it is squeezed. Evaporating 1 g of water absorbs about 2.3 to 2.5 kJ, so about 2% water by mass can absorb around 50 kJ per kg of air (est), bringing compression closer to constant temperature. The vapour then humidifies the air for the stack.",
+  "how": "Atomising nozzles making drops under about 10 micrometres (est), at the compressor inlet or between stages. Water comes from the exhaust water separator, filtered and deionised. Heated lines stop it freezing at -20 C. A small electric pump.",
+  "depends_on": [
+   "FS-023 humidity design",
+   "A water separator on the exhaust",
+   "TM-008 deionised water"
+  ],
+  "status": "We found no flight or rig test in our search. Water injection is used in some industrial gas turbines (not checked here).",
+  "evidence": "idea",
+  "gain": "About 5 to 15% less compression work (est), or 15 to 45 kW at cruise, and a smaller humidifier.",
+  "cargo_effect_kg": [
+   10,
+   45
+  ],
+  "limits": "Drops erode the compressor wheel. Water can freeze in lines at -20 C. Some water must be carried for the start.",
+  "conflicts": "FB-013: a 160 C stack wants hot, dry air. FB-043: water is kept instead of thrown out.",
+  "our_side": "both",
+  "prepare_now": "Add a water-injected case to the compressor model and to the water balance of F1.",
+  "free_test": "Compute the work saving for 1%, 2% and 3% water with a textbook wet compression model in Python, then compare with a published industrial wet compression measurement chosen before reading it.",
+  "later_test": "Spray water into a small compressor inlet on the ground and measure delivery temperature and power.",
+  "kill": "If wheel erosion or icing needs heavier parts than the power saved is worth, drop it.",
+  "rights": "unknown",
+  "rights_note": "Patent literature found in our search mentions evaporating heated liquid into pressurised cathode air; not read. Needs a patent lawyer's check.",
+  "maturity": "idea",
+  "earliest_year": 2031,
+  "sources": [],
+  "checker_note": "References to merged cards changed to the cards that now hold them."
+ },
+ {
+  "id": "FB-009",
+  "name": "Low-loss air intake and filter",
+  "breakthrough": "Cathode air enters through a forward-facing intake and a filter that together lose less than about 2 kPa at cruise, so the compressor need not make up for them.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "fc_eff_full",
+  "today_limit": "Car filters are sized for road dust at sea level. At 5,400 m, where outside air is at 51 kPa, every 5 kPa lost before the compressor is about a tenth of the inlet pressure and costs about 25 kW at cruise (our sums).",
+  "mechanism": "A pressure loss at the inlet matters more at altitude, because it is a larger share of a small absolute pressure and the compressor ratio must rise to make up for it. A forward-facing (ram) intake recovers some of the flight speed as pressure. At about 130 kt (Mach 0.21) that is only about 3% (our sums), worth about 7 kW at cruise.",
+  "how": "A pitot-type intake with a gentle diffuser; a filter with a large pleated area, so the air passes slowly (est 1 to 2 m/s through the medium); a bypass door if it clogs; warm-air ice protection.",
+  "depends_on": [
+   "FB-040 filter chemistry",
+   "Intake ice protection"
+  ],
+  "status": "We found no aircraft fuel cell intake data in our search. The method is textbook intake design.",
+  "evidence": "idea",
+  "gain": "About 10 to 30 kW less compressor power at cruise (est).",
+  "cargo_effect_kg": [
+   7,
+   35
+  ],
+  "limits": "A larger filter area weighs more and is harder to fit. Spray during water takeoffs loads the filter.",
+  "conflicts": "FB-040: a chemical filter layer adds loss.",
+  "our_side": "ours",
+  "prepare_now": "Give the intake and filter a pressure-loss budget in the nacelle layout, stated in kPa at cruise.",
+  "free_test": "Predict the pressure loss of a published pleated filter at a stated flow, save it, then compare with the published value.",
+  "later_test": "Measure a printed intake and filter on a blower rig.",
+  "kill": "If the filter needed for salt and volcanic gas (FB-040) cannot be kept under about 3 kPa at cruise without a large weight, budget the loss and move on.",
+  "rights": "open",
+  "rights_note": "Ram intakes and pleated filters are old public practice.",
+  "maturity": "idea",
+  "earliest_year": 2029,
+  "sources": []
+ },
+ {
+  "id": "FB-010",
+  "name": "Extra oxygen from a bottle for the water takeoff",
+  "breakthrough": "For the minute or two of a water takeoff, oxygen from a bottle enriches the cathode air, so a smaller stack can give takeoff power.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "fc",
+  "today_limit": "Stacks are sized for takeoff power, though cruise needs only about 75% of it (our estimate from AP-025's cruise power at about 130 kt). Air holds 21% oxygen, and a cell's current is limited by how fast oxygen reaches its catalyst.",
+  "mechanism": "More oxygen at the catalyst speeds the reaction and raises the limiting current, so the cell gives more current at the same voltage. A patent found in our search claims that a fuel cell on oxygen instead of air makes 15 to 20% more power at sea level, and more at altitude.",
+  "how": "A composite gas bottle of oxygen fed into the compressor delivery for about 60 to 120 seconds. Our sums: at full power the cells use about 0.29 kg/s of oxygen, so supplying all of it for 2 minutes takes 35 kg; partial enrichment takes less. Oxygen-clean valves and lines, free of oil and of valves that close fast enough to heat the gas.",
+  "depends_on": [
+   "Oxygen fire safety design",
+   "Stacks rated for a higher current at takeoff",
+   "FB-023, since more power also means more heat"
+  ],
+  "status": "A TU Delft and DLR master's thesis (Gomes, 2025) modelled oxygen-enriched air for a regional aircraft and found no gain at aircraft level under its assumptions (search summary; not read). Patents US 11,365,012 and US 12,065,256 cover an aircraft fuel cell cathode switched between oxygen and air.",
+  "evidence": "study",
+  "gain": "Perhaps 10 to 15% less stack for the same takeoff power (est), minus the oxygen and its bottle.",
+  "cargo_effect_kg": [
+   -60,
+   50
+  ],
+  "limits": "Oxygen raises fire risk everywhere it flows. The bottle and lines can outweigh the stack saved. Takeoff heat rises. The cells' own current limit remains.",
+  "conflicts": "FB-006 goes the other way, with less oxygen pressure. FB-023 is a rival way to get takeoff power.",
+  "our_side": "both",
+  "prepare_now": "Add an oxygen boost option to the sizing model, with bottle mass per kg of oxygen, and see whether it ever pays.",
+  "free_test": "Before reading the 2025 thesis in full, predict its aircraft-level result with our sizing model and its stated assumptions, then compare.",
+  "later_test": "Single-cell test with enriched air at high current.",
+  "kill": "If the bottle and safety parts weigh more than the stack saved, as the 2025 thesis found for its aircraft, drop it.",
+  "rights": "patented",
+  "rights_note": "US 11,365,012 and US 12,065,256 (owner not read) claim aircraft fuel cells whose cathode switches between oxygen and air. An open route needs their independent claims read; candidates are a fixed enrichment that never switches, or older public oxygen-fed fuel cells in spacecraft. Needs a patent lawyer's check.",
+  "maturity": "lab",
+  "earliest_year": 2032,
+  "sources": [
+   {
+    "title": "Gomes (2025): Oxygen-enriched fuel cell propulsion in regional aircraft, TU Delft and DLR thesis",
+    "url": "https://elib.dlr.de/217967/1/Gomes-2025_OxygenEnrichedFuelCellPropulsioninRegionalAircraft.pdf",
+    "opened": false
+   },
+   {
+    "title": "US 11,365,012: Fuel cell powered aircraft with a cathode convertible between oxygen and air",
+    "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/11365012",
+    "opened": false
+   },
+   {
+    "title": "US 12,065,256: Fuel cell powered aircraft with a cathode convertible between oxygen and air",
+    "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12065256",
+    "opened": false
+   }
+  ]
+ },
+ {
+  "id": "FB-011",
+  "name": "Compressors kept spinning ahead of need on approach",
+  "breakthrough": "A go-around from low power reaches full power within seconds and without a battery, because the compressors are already fast and dumping their spare air.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "certification",
+  "today_limit": "A compressor takes time to speed up, because of its rotor's inertia and its motor's power limit. If the stacks draw current before the air arrives, cells starve of oxygen, voltage collapses and the catalyst is damaged. Cars hide this lag with their battery. Transport aircraft rules judge the landing climb with the power available 8 seconds after the throttle starts to move from flight idle (14 CFR 25.119, from memory; check).",
+  "mechanism": "On approach the compressors run at, say, 70 to 80% speed (est) and a bypass valve dumps the air the stacks do not need. When full power is called for, the valve closes and the flow is there at once; the motor then holds the speed. Turbocharged racing engines use a similar trick, called anti-lag.",
+  "how": "An approach mode in the control laws; a bypass valve that closes in about 0.2 to 0.5 s (est); a small cost in compressor power for the few minutes of approach, perhaps 30 to 80 kW (est).",
+  "depends_on": [
+   "FB-020 control",
+   "A reliable bypass valve",
+   "The certification basis for power response"
+  ],
+  "status": "We found no fuel cell aircraft source for this in our search.",
+  "evidence": "idea",
+  "gain": "Removes the need for a fast electric buffer of about 0.5 to 1 kWh (est 50 to 110 kg of supercapacitors, FB-038).",
+  "cargo_effect_kg": [
+   0,
+   80
+  ],
+  "limits": "Energy is wasted during the approach. A bypass valve stuck open would cut power.",
+  "conflicts": "FB-038 is the rival with stored energy.",
+  "our_side": "ours",
+  "prepare_now": "Write the go-around power response as a requirement for the fuel cell system and check it in simulation.",
+  "free_test": "Simulate a go-around in Python with the published air-path model (FB-020), with and without pre-spin, and see whether full power comes within 8 s.",
+  "later_test": "Ground test a small fuel cell with a compressor and bypass valve on a step load.",
+  "kill": "If the energy spent on approach costs more than a supercapacitor buffer weighs, use the buffer.",
+  "rights": "unknown",
+  "rights_note": "Bypass valves on fuel cell air systems and anti-lag in engines are public practice; specific control methods may be patented. Needs a patent lawyer's check.",
+  "maturity": "idea",
+  "earliest_year": 2030,
+  "sources": []
+ },
+ {
+  "id": "FB-013",
+  "name": "Hot stack takes hot, dry air straight from the compressor",
+  "breakthrough": "In a stack that runs at about 160 C without liquid water, the compressor's hot delivery air goes straight in, so both humidifier and intercooler are left out.",
+  "serves": [
+   "F2",
+   "F3"
+  ],
+  "parameter": "fc",
+  "today_limit": "Low-temperature stacks need their air cooled to about 80 C and humidified. Compression heat is thrown away in a cooler.",
+  "mechanism": "Membranes doped with phosphoric acid (high-temperature PEM) conduct protons without water. At 160 C the product water stays as vapour, so nothing floods and nothing needs humidifying. Our sums put the compressor delivery at about 140 to 155 C at a ratio of about 4 at cruise, which is close to stack temperature, so the compression heat becomes useful.",
+  "how": "A short duct from compressor to stack manifold. At takeoff on a 30 C day the ratio is only about 2.2, and the air arrives at about 110 to 130 C (our sums); the stack warms it the rest of the way. A trim bypass sets the temperature.",
+  "depends_on": [
+   "A 160 C stack with 52% efficiency, from the stack cards; see HYD-024",
+   "FB-029 warm-up"
+  ],
+  "status": "ZeroAvia says its high-temperature PEM removes several parts from the fuel cell system and allows air cooling; it tested a pressurised 20 kW module and reported 2.5 kW/kg at cell level (9 March 2023, opened).",
+  "evidence": "maker's claim",
+  "gain": "Removes humidifier and intercooler (est 30 to 90 kg) and their pressure losses (est 3 to 8 kPa).",
+  "cargo_effect_kg": [
+   30,
+   100
+  ],
+  "limits": "Liquid water at starts and stops can wash out the acid. Some acid evaporates at 160 C. Life under heat cycling is weak: our propulsion report cites 14 microvolts per hour at steady 160 C but up to 76 with heat cycling.",
+  "conflicts": "FB-008 and the intercooler of FB-001 are not wanted with this stack.",
+  "our_side": "piggyback",
+  "prepare_now": "Draw the F2 air module without humidifier and intercooler, and check delivery temperature at both design points.",
+  "free_test": "Compute compressor delivery temperature at takeoff and cruise for a range of compressor efficiencies, and compare with the temperature window a published high-temperature stack accepts.",
+  "later_test": "None needed until a suitable stack exists.",
+  "kill": "If hot stacks with 52% efficiency do not appear, this card falls with them.",
+  "rights": "unknown",
+  "rights_note": "Phosphoric acid fuel cells are old public work; specific membranes and systems are patented. Needs a patent lawyer's check.",
+  "maturity": "lab",
+  "earliest_year": 2032,
+  "sources": [
+   {
+    "title": "ZeroAvia: HTPEM fuel cell testing (9 March 2023)",
+    "url": "https://zeroavia.com/htpem-fuel-cell-testing/",
+    "opened": true
+   },
+   {
+    "title": "Aalborg University: HT-PEM degradation under steady and thermal-cycling operation (cited in our propulsion report 2)",
+    "url": "https://vbn.aau.dk/ws/files/761483921/1-s2.0-S0378775324013636-main.pdf",
+    "opened": false
+   }
+  ]
+ },
+ {
+  "id": "FB-014",
+  "name": "Passive ejector instead of a hydrogen blower",
+  "breakthrough": "The incoming hydrogen jet drags used anode gas back round the loop, so no electric blower is needed.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "fc",
+  "today_limit": "The anode gets more hydrogen than it uses, and the excess is sent round again so that every cell has enough and water is carried away. An electric blower usually does that pumping. It uses power, has fast-moving parts in hydrogen, and must be sealed against leaks and corrosion.",
+  "mechanism": "In an ejector, fresh hydrogen at several bar expands through a nozzle into a fast jet. The jet's low pressure pulls used anode gas in through a side port, and the mixture slows in a diffuser and regains pressure before entering the stack. The energy comes from supply pressure that a regulator would otherwise throw away. There are no moving parts.",
+  "how": "A nozzle and mixing tube sized for the full-power hydrogen flow, about 133 kg/h for F2 (our sums), sending round about 1 to 2 times the fresh flow (est). It needs hydrogen supplied several bar above the anode pressure (est).",
+  "depends_on": [
+   "Hydrogen supply pressure several bar above the stack, from the tank or a pump (tank cards)",
+   "FB-015 to cover low power",
+   "TM-021 hydrogen warmer upstream"
+  ],
+  "status": "ZeroAvia's ZA600 system uses a passive Venturi ejector for hydrogen recirculation in place of an electric blower. Its four 200 kW-rated modules ran a 2 hour 38 minute ground test of a 250 nm Cessna Caravan flight profile (ADS, 3 September 2025, opened).",
+  "evidence": "maker's claim",
+  "gain": "Removes the blower's power (est 0.3 to 1% of output) and its weight (est 5 to 20 kg per 2.3 MW).",
+  "cargo_effect_kg": [
+   10,
+   40
+  ],
+  "limits": "An ejector pulls less at low flow, so at idle and taxi it may not recirculate enough. It needs a high supply pressure.",
+  "conflicts": "A low-pressure foam tank (AP-026) may not give enough supply pressure without a pump. FB-016 is the rival.",
+  "our_side": "piggyback",
+  "prepare_now": "State the hydrogen supply pressure at the ejector as a requirement on the tank and feed system.",
+  "free_test": "Model a published fuel cell ejector with free CFD software (OpenFOAM, two-dimensional and axisymmetric, fits in 8 GB). Predict its entrainment ratio, save it, then read the measured curve.",
+  "later_test": "Print a small ejector and test it with compressed air or nitrogen against the model.",
+  "kill": "If at taxi flow no ejector arrangement (FB-015) keeps the recirculation the stack needs, keep a blower.",
+  "rights": "unknown",
+  "rights_note": "Ejectors are old public work. ZeroAvia's design may be patented; we did not search. Needs a patent lawyer's check.",
+  "maturity": "ground demo",
+  "earliest_year": 2028,
+  "sources": [
+   {
+    "title": "ZeroAvia completes ZA600 LTPEM PGS full flight profile ground test (ADS, 3 September 2025)",
+    "url": "https://www.adsgroup.org.uk/knowledge/industry-member-news/zeroavia-completes-za600-ltpem-pgs-full-flight-profile-ground-test/",
+    "opened": true
+   },
+   {
+    "title": "Honda R&D Technical Review 37: fuel cell system layout listing an ejector",
+    "url": "https://global.honda/en/technical-review/PDF/037/37_12e.pdf",
+    "opened": false
+   }
+  ],
+  "checker_note": "References to merged cards changed to the cards that now hold them."
+ },
+ {
+  "id": "FB-015",
+  "name": "Two ejectors, or one with an adjustable nozzle",
+  "breakthrough": "Passive recirculation works from taxi power to takeoff power.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "fc",
+  "today_limit": "A fixed nozzle works well only near its design flow. At 10% power the jet is too weak to pull enough gas round the loop.",
+  "mechanism": "A small and a large ejector side by side, with valves, each cover part of the flow range. Or a needle moving inside the nozzle changes its throat area, so the jet stays fast at low flow. Feeding the hydrogen in short bursts is a third way to keep the jet strong at a low average flow.",
+  "how": "Two ejectors sized for about 10 to 40% and 40 to 100% of full flow (est) with a switching valve, or a needle moved by a small electric actuator.",
+  "depends_on": [
+   "FB-014",
+   "Hydrogen supply pressure",
+   "Valves that work in cold, dry hydrogen"
+  ],
+  "status": "An ejector appears in Honda's published system layout (search; not read). We did not open a source on twin or needle ejectors here.",
+  "evidence": "idea",
+  "gain": "Lets the ejector replace the blower at all powers.",
+  "cargo_effect_kg": [
+   5,
+   25
+  ],
+  "limits": "Valves and needles are moving parts in hydrogen, and a needle can stick in the cold.",
+  "conflicts": "FB-016 is the rival.",
+  "our_side": "both",
+  "prepare_now": "List the anode flow needed at taxi, idle, cruise and takeoff.",
+  "free_test": "Extend the FB-014 CFD case to two nozzle sizes and plot entrainment over the flow range.",
+  "later_test": "Bench test a printed needle ejector with nitrogen.",
+  "kill": "If two ejectors weigh more than a small blower plus one ejector, use FB-016.",
+  "rights": "unknown",
+  "rights_note": "Variable and multiple ejectors are older public practice in steam and refrigeration; fuel cell versions may be patented. Needs a patent lawyer's check.",
+  "maturity": "lab",
+  "earliest_year": 2029,
+  "sources": [
+   {
+    "title": "Honda R&D Technical Review 37: fuel cell system layout listing an ejector",
+    "url": "https://global.honda/en/technical-review/PDF/037/37_12e.pdf",
+    "opened": false
+   }
+  ]
+ },
+ {
+  "id": "FB-016",
+  "name": "Small, light hydrogen blower kept for low power",
+  "breakthrough": "A light blower covers idle and taxi while the ejector covers higher power, so recirculation never fails.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "fc",
+  "today_limit": "Blowers in hydrogen need seals that resist corrosion, and they use power at all loads. Toyota's first blower housing was stainless steel.",
+  "mechanism": "A blower moves gas whatever the supply pressure, so it works even at very low flow. Next to an ejector it only needs to handle low-power flow.",
+  "how": "An aluminium-housed blower sized for about 20% of full flow (est), run only below that.",
+  "depends_on": [
+   "FB-014",
+   "Seals for hydrogen and water"
+  ],
+  "status": "Toyota's second Mirai hydrogen circulation pump has a new seal structure for corrosion resistance and an aluminium housing instead of stainless steel, which cut its weight by 41% (JSME page, opened).",
+  "evidence": "maker's claim",
+  "gain": "Reliable recirculation at every power, for a small weight.",
+  "cargo_effect_kg": [
+   -10,
+   5
+  ],
+  "limits": "Moving parts in hydrogen; seal wear; a little power.",
+  "conflicts": "FB-015 is the passive rival.",
+  "our_side": "piggyback",
+  "prepare_now": "Keep a blower position in the anode loop drawing until FB-015 is proven.",
+  "free_test": "Compare published blower power curves with the ejector model at taxi flow.",
+  "later_test": "None needed now.",
+  "kill": "If FB-015 covers taxi flow, leave the blower out.",
+  "rights": "unknown",
+  "rights_note": "Toyota's pump design may be patented. Needs a patent lawyer's check.",
+  "maturity": "in service",
+  "earliest_year": 2027,
+  "sources": [
+   {
+    "title": "The Second-Generation Toyota Fuel Cell System (JSME award page, system released December 2020)",
+    "url": "https://www.jsme.or.jp/english/about/awards/2021-2/award2021-nt2/",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "FB-018",
+  "name": "Purge the anode when the nitrogen is estimated to be too high",
+  "breakthrough": "Purges happen only when needed, so less hydrogen is wasted and the cells never run on diluted fuel.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "fc_eff_full",
+  "today_limit": "Nitrogen from the air side slowly crosses the membrane into the anode loop and builds up, diluting the hydrogen and lowering cell voltage. Simple systems purge on a fixed timer, which wastes hydrogen when little nitrogen has built up and lets the voltage sag when much has.",
+  "mechanism": "The crossover rate depends on membrane thickness, temperature and the nitrogen pressure on the air side, all known to the controller. A model adds it up over time to estimate the nitrogen in the loop, and a hydrogen concentration sensor or the cell voltage pattern corrects the estimate. A purge opens when the estimate reaches a set point, for example 10 to 20% nitrogen (est).",
+  "how": "Estimator software in the fuel cell controller, one purge valve per module, and a thermal-conductivity hydrogen sensor in the loop.",
+  "depends_on": [
+   "FB-014 recirculation",
+   "FB-004 or FB-019 to dispose of the purge",
+   "FB-035 health data"
+  ],
+  "status": "We know of published work on model-based purging but did not open a source in this search.",
+  "evidence": "idea",
+  "gain": "Hydrogen lost in purges cut from about 1 to 2% to about 0.3 to 0.5% of the flow (est), worth about 0.3 to 0.8 points of efficiency.",
+  "cargo_effect_kg": [
+   5,
+   25
+  ],
+  "limits": "Sensors drift; a wrong estimate either wastes hydrogen or starves cells. Liquid water must still be purged on its own schedule.",
+  "conflicts": "None serious.",
+  "our_side": "ours",
+  "prepare_now": "Add a purge loss term to the efficiency model, with timer and estimator cases.",
+  "free_test": "Code a nitrogen crossover model in Python using published permeability values, predict the purge interval of a published dead-ended anode test, save it, then compare.",
+  "later_test": "Run the estimator on a small laboratory stack.",
+  "kill": "If purge losses with a timer are already under 0.5% in published aviation systems, this gains little.",
+  "rights": "unknown",
+  "rights_note": "Control methods may be patented. Needs a patent lawyer's check.",
+  "maturity": "lab",
+  "earliest_year": 2028,
+  "sources": []
+ },
+ {
+  "id": "FB-019",
+  "name": "Mix each purge into the whole exhaust flow",
+  "breakthrough": "Purged hydrogen leaves the aircraft so diluted that it cannot burn anywhere in the ducts.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "safety",
+  "today_limit": "Hydrogen burns in air between about 4% and 75% by volume. A purge pulse released into a small duct can pass 4% for a moment.",
+  "mechanism": "Mixing the pulse into the full cathode exhaust (about 1.6 to 2.3 kg/s, our sums) through a baffled chamber, with a valve timed against the exhaust flow, keeps the peak below about 1%, a quarter of the lower limit (est, a common margin in hydrogen equipment).",
+  "how": "Purge valve opening timed against exhaust flow; mixing chamber with baffles; hydrogen sensor downstream; outlet away from hot surfaces and lightning strike zones.",
+  "depends_on": [
+   "FB-018 purge control",
+   "Hydrogen sensors",
+   "A certification basis for hydrogen venting, not yet written"
+  ],
+  "status": "We found no aircraft certification guidance for this in our search.",
+  "evidence": "idea",
+  "gain": "Purge disposal with no burner.",
+  "cargo_effect_kg": null,
+  "limits": "If exhaust flow is low (idle) while a purge is needed, the dilution falls. The hydrogen is wasted.",
+  "conflicts": "FB-004 burns it instead. Hydrogen passes through the turbine of FB-002 if mixed upstream of it.",
+  "our_side": "ours",
+  "prepare_now": "Draw the purge outlet and its distance from hot parts and lightning zones on the nacelle.",
+  "free_test": "Simulate a purge pulse mixing into the exhaust with a one-dimensional Python model, or a coarse OpenFOAM case, and find the peak concentration at idle.",
+  "later_test": "Release helium pulses into a duct and measure concentration.",
+  "kill": "If idle dilution cannot stay below 1%, add the catalyst of FB-004.",
+  "rights": "open",
+  "rights_note": "Dilution of vented gas is old public practice.",
+  "maturity": "lab",
+  "earliest_year": 2028,
+  "sources": []
+ },
+ {
+  "id": "FB-020",
+  "name": "Air-path control that never starves the cells",
+  "breakthrough": "The controller predicts the air needed and limits how fast current rises, so no cell runs short of oxygen during sudden power changes.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "safety",
+  "today_limit": "If the propellers ask for power faster than the compressors can speed up, the cells draw current before the extra air arrives. Oxygen runs short, voltage collapses, and repeated starvation damages the catalyst.",
+  "mechanism": "The compressor lag comes from its rotor inertia and motor power limit, and the delay in the pipes from their volume. A model-predictive controller (one that simulates the next second or so and picks the best commands) speeds the compressor ahead and caps the current, so the oxygen excess ratio (air supplied divided by air used) stays above a floor of about 1.5 (est).",
+  "how": "A model of compressor, manifolds and stack running in the fuel cell controller about every 10 ms (est). The current limit goes to the motor drives, coordinated with propeller pitch so thrust changes smoothly.",
+  "depends_on": [
+   "FB-011 or FB-038 to meet go-around response",
+   "Fast pressure and flow sensors",
+   "FB-035 health data"
+  ],
+  "status": "A control-oriented model of the fuel cell air path was published by Pukrushpan, Stefanopoulou and Peng (Springer, 2004; not opened here). We found no aircraft flight data.",
+  "evidence": "study",
+  "gain": "Prevents starvation damage and allows a faster power rise without a large buffer.",
+  "cargo_effect_kg": null,
+  "limits": "Model errors grow as the stack ages; the controller must adapt or keep a margin.",
+  "conflicts": "Too tight a current cap slows the go-around; FB-011 helps.",
+  "our_side": "ours",
+  "prepare_now": "Write the control requirement: response times, oxygen excess floor and the behaviour after a compressor failure.",
+  "free_test": "Code the published air-path model in Python (seconds to run on a laptop), predict the oxygen excess dip for a step from 30% to 100% power, and compare with the published figure.",
+  "later_test": "Run the controller on a laboratory stack.",
+  "kill": "None expected; this is needed in some form.",
+  "rights": "unknown",
+  "rights_note": "The published model is knowledge anyone may use; particular control methods may be patented. Needs a patent lawyer's check.",
+  "maturity": "lab",
+  "earliest_year": 2028,
+  "sources": []
+ },
+ {
+  "id": "FB-021",
+  "name": "Switch whole modules off at low power",
+  "breakthrough": "At taxi, descent and idle, some modules rest under hydrogen while the rest run at a healthy load, which protects the cells and keeps compressors in their efficient range.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "operations",
+  "today_limit": "At very low load every cell sits near its open-circuit voltage, about 0.9 to 1.0 V (est), where platinum dissolves and carbon corrodes. Compressors and pumps are inefficient far below their design flow.",
+  "mechanism": "Turning some modules off lets the others run at moderate current, around 0.75 to 0.85 V per cell (est). The resting modules are kept under hydrogen with no air, so no high voltage builds. Rotating which modules rest spreads the wear.",
+  "how": "A contactor per module; the resting module's air valves closed; its anode held at slight hydrogen pressure; the controller rotates the active set each flight.",
+  "depends_on": [
+   "FB-036 many modules",
+   "FB-027 protection at each module start and stop",
+   "FS-035 voltage clamp"
+  ],
+  "status": "ZeroAvia's ZA600 has four modules with separated legs (ADS, 2025, opened). We found no published staging scheme for aircraft.",
+  "evidence": "idea",
+  "gain": "Longer stack life on short flights with long taxis; better part-load efficiency of the air system.",
+  "cargo_effect_kg": null,
+  "limits": "Each module stop and restart is a wear event of its own (FB-027).",
+  "conflicts": "FB-027: more starts. FB-034: modules wired directly together cannot rest independently without switches.",
+  "our_side": "ours",
+  "prepare_now": "Write the taxi, idle and descent power profile for the island trip, with its durations.",
+  "free_test": "Estimate time spent above 0.85 V per flight with and without staging, using the published polarisation curve of a car stack and our power profile.",
+  "later_test": "Laboratory stack aged on the profile with and without staging.",
+  "kill": "If restart wear outweighs the high-voltage wear avoided in published ageing tests, use the voltage clamp alone (FS-035).",
+  "rights": "unknown",
+  "rights_note": "Module staging may be in vehicle patents. Needs a patent lawyer's check.",
+  "maturity": "idea",
+  "earliest_year": 2029,
+  "sources": [
+   {
+    "title": "ZeroAvia completes ZA600 LTPEM PGS full flight profile ground test (ADS, 3 September 2025)",
+    "url": "https://www.adsgroup.org.uk/knowledge/industry-member-news/zeroavia-completes-za600-ltpem-pgs-full-flight-profile-ground-test/",
+    "opened": true
+   }
+  ],
+  "checker_note": "References to merged cards changed to the cards that now hold them."
+ },
+ {
+  "id": "FB-023",
+  "name": "A 60-second takeoff rating for the stacks",
+  "breakthrough": "The stacks give 5 to 10% above their continuous rating for the water run and first climb, the way a turbine has a takeoff rating, so a smaller stack does the job.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "fc",
+  "today_limit": "Stacks are rated at a steady power set by heat removal and cell voltage limits. Water takeoff needs full power for under a minute.",
+  "mechanism": "More current means lower cell voltage and much more heat. Our sums: going from 0.72 V to 0.70 V per cell for about 5% more power adds roughly 230 kW of heat; the stack and coolant hold about 615 kJ per K (est), so 60 s raises them about 22 K. Most of that must go somewhere else, such as stored water boiling off (HYD-025) or a radiator running hotter for a minute.",
+  "how": "A timed overload limit in the controller, with coolant temperature monitoring; stored water for evaporative cooling; stacks qualified for short high-current periods.",
+  "depends_on": [
+   "HYD-025 water-boosted cooling",
+   "Stacks tested at the higher current",
+   "FB-020 control"
+  ],
+  "status": "Our estimate only; we found no aviation fuel cell takeoff rating.",
+  "evidence": "idea",
+  "gain": "About 5 to 9% less installed fuel cell (est), less the water carried.",
+  "cargo_effect_kg": [
+   0,
+   40
+  ],
+  "limits": "Hot spots inside the stack, membrane drying and faster ageing at high current. Not possible if the radiator and water cannot take the heat.",
+  "conflicts": "FB-010 is a rival. A smaller stack is less efficient at cruise.",
+  "our_side": "ours",
+  "prepare_now": "Add a takeoff rating with a heat budget to the sizing model and see where it pays.",
+  "free_test": "Write a lumped heat model of stack and coolant in Python and predict temperature rise for 5% and 10% overload with and without water boiling.",
+  "later_test": "Short overload runs on a laboratory stack.",
+  "kill": "If published cell tests show lasting damage from one minute at the higher current, drop it.",
+  "rights": "open",
+  "rights_note": "A rating rule is a design choice.",
+  "maturity": "idea",
+  "earliest_year": 2030,
+  "sources": [
+   {
+    "title": "AP-025 propulsion crossover (this repository)",
+    "url": "analysis/AP-025_propulsion-crossover/README.md",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "FB-024",
+  "name": "One air supply shared by two stacks",
+  "breakthrough": "Fewer compressors for the same power, so the air system weighs less, while each pair of stacks can still be shut off alone.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "fc",
+  "today_limit": "One compressor per stack multiplies motors, drives and valves. One compressor for everything means one failure stops all stacks.",
+  "mechanism": "Compressor and motor weight grows more slowly than flow (est), so fewer, larger units save weight. Pairing two stacks per air supply keeps the effect of a failure small.",
+  "how": "Each air module feeds two stacks through separate shut-off valves; four to six modules per aircraft (est).",
+  "depends_on": [
+   "FB-036 fault plan",
+   "FB-001 or FB-002 air module"
+  ],
+  "status": "ZeroAvia's ZA600 uses four 200 kW-rated modules of a dual-stack design (ADS, 3 September 2025, opened).",
+  "evidence": "maker's claim",
+  "gain": "Perhaps 10 to 30 kg less air supply for 2.3 MW (est).",
+  "cargo_effect_kg": [
+   10,
+   30
+  ],
+  "limits": "A compressor failure takes out two stacks.",
+  "conflicts": "FB-036: fewer, larger modules make a bigger loss when one fails.",
+  "our_side": "both",
+  "prepare_now": "Compare four, six and eight modules in the fault tree of FB-036.",
+  "free_test": "Fit a weight-against-power line to published compressor data, and compute total air system mass for each module count.",
+  "later_test": "None needed now.",
+  "kill": "If losing two stacks at once fails the climb requirement, give each stack its own air.",
+  "rights": "unknown",
+  "rights_note": "ZeroAvia's arrangement may be patented. Needs a patent lawyer's check.",
+  "maturity": "ground demo",
+  "earliest_year": 2028,
+  "sources": [
+   {
+    "title": "ZeroAvia completes ZA600 LTPEM PGS full flight profile ground test (ADS, 3 September 2025)",
+    "url": "https://www.adsgroup.org.uk/knowledge/industry-member-news/zeroavia-completes-za600-ltpem-pgs-full-flight-profile-ground-test/",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "FB-025",
+  "name": "Faster compressor motors to cut their weight",
+  "breakthrough": "Spinning the compressor motor faster gives the same power from a smaller, lighter machine.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "fc",
+  "today_limit": "Compressor motors are a large part of the air system's weight.",
+  "mechanism": "Power equals torque times speed, and a motor's size is set mainly by its torque. Doubling the speed halves the torque for the same power and so roughly halves the active motor mass (est). High speed also suits small compressor wheels at high ratio.",
+  "how": "Permanent-magnet motors at about 100,000 to 150,000 rpm (est), with a carbon-fibre sleeve holding the magnets, fed by silicon carbide drives at high switching frequency.",
+  "depends_on": [
+   "FB-007 bearings",
+   "Rotor dynamics",
+   "Containment of a burst wheel close to hydrogen parts"
+  ],
+  "status": "Toyota's second Mirai changed from a Roots compressor to a turbo compressor, with 24% better compression efficiency, 35% lower weight and 45% smaller size (JSME page, opened).",
+  "evidence": "maker's claim",
+  "gain": "Perhaps 20 to 40% lighter compressor motors than at half the speed (est).",
+  "cargo_effect_kg": [
+   5,
+   20
+  ],
+  "limits": "Rotor stress and magnet heating limit speed. Drive losses grow with switching frequency. A burst wheel must be contained near hydrogen.",
+  "conflicts": "FB-007: faster rotors load bearings more.",
+  "our_side": "piggyback",
+  "prepare_now": "Take compressor motor weight per kW from published data at two speeds for the sizing model.",
+  "free_test": "Size a 100 kW motor at 50,000 and 120,000 rpm with the free Pyleecan motor program (named in ELE-001) and compare active masses.",
+  "later_test": "None needed now.",
+  "kill": "If drive and cooling weight grow faster than motor weight falls, stop at the lower speed.",
+  "rights": "unknown",
+  "rights_note": "High-speed motors are public practice; particular designs are patented. Needs a patent lawyer's check.",
+  "maturity": "in service",
+  "earliest_year": 2027,
+  "sources": [
+   {
+    "title": "The Second-Generation Toyota Fuel Cell System (JSME award page, system released December 2020)",
+    "url": "https://www.jsme.or.jp/english/about/awards/2021-2/award2021-nt2/",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "FB-026",
+  "name": "One printed block for the air and hydrogen manifolds",
+  "breakthrough": "Ducts, manifolds, valve seats and sensor ports are combined into one printed part, removing many joints, clamps and their weight.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "fc",
+  "today_limit": "The equipment around a stack is built from many separate pipes, hoses, clamps and brackets. Each joint adds weight and a leak path.",
+  "mechanism": "3D printing can make curved internal channels and built-in mounts in one piece, with material only where loads need it. For 80 to 90 C air, glass- or carbon-filled nylon can work; for 160 C, high-temperature polymers such as PEEK or PEI, or aluminium, are needed (est).",
+  "how": "Printed polymer on the air side; printed aluminium or stainless steel on the hydrogen side; each part pressure-tested; small parts first.",
+  "depends_on": [
+   "Materials qualified for hot, humid air and for hydrogen (embrittlement in metals, permeation through polymers)",
+   "Printing cards in data/technologies/cards/printing.json"
+  ],
+  "status": "We found no public weight saving for a printed fuel cell manifold in this search.",
+  "evidence": "idea",
+  "gain": "Perhaps 10 to 40 kg less pipework per 2.3 MW (est).",
+  "cargo_effect_kg": [
+   10,
+   40
+  ],
+  "limits": "Printed polymers creep when hot and under pressure. Hydrogen passes slowly through polymers. Certification of printed parts needs controlled processes.",
+  "conflicts": "None serious.",
+  "our_side": "ours",
+  "prepare_now": "Draw one module's pipework both ways in CAD and compare masses.",
+  "free_test": "Compare the CAD masses, and check wall stresses with the project's structure tools.",
+  "later_test": "Print a small manifold section in carbon-fibre nylon and pressure test it with air at 3 bar and 90 C.",
+  "kill": "If a printed section creeps or leaks in a 500-hour hot pressure test, use conventional parts.",
+  "rights": "unknown",
+  "rights_note": "Printed manifolds in general are public; specific designs may be patented. Needs a patent lawyer's check.",
+  "maturity": "idea",
+  "earliest_year": 2029,
+  "sources": []
+ },
+ {
+  "id": "FB-027",
+  "name": "Protect the cells at every start and stop",
+  "breakthrough": "Starts and stops no longer corrode the cathode, so a fuel cell flying several short legs a day keeps its power.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "operations",
+  "today_limit": "When a stopped stack has filled with air and hydrogen then enters at start-up, a hydrogen-air front crosses the anode. Opposite the part of the anode still holding air, the cathode is pushed to about 1.5 V, which corrodes its carbon support quickly. This is called reverse-current decay; UTC proposed the mechanism in 2005. Island hopping means several starts a day.",
+  "mechanism": "When air has filled a stopped stack and hydrogen then enters, part of the anode holds hydrogen and part still holds air for a moment. The hydrogen-filled part acts as a power source that drives the cathode opposite the air-filled part to about 1.4 to 1.5 V, where its carbon support burns to carbon dioxide (Reiser and co-workers, 2005). The damage grows with the time this front takes to cross the cell, so the three public defences shorten that time or stop the front forming: flush the anode with hydrogen fast, clamp the voltage with a dummy load (a resistor) during shutdown, and keep hydrogen in the anode during short stops. A 2018 study found that a stepped dummy load avoided the reverse current seen with a constant one, over 900 start-stop cycles each.",
+  "how": "A fast hydrogen inlet valve and a large purge path; a switched resistor bank per module; anode held at slight hydrogen pressure on the ground; cathode air valves closed; corrosion-resistant graphitised carbon in the cathode (stack cards).",
+  "depends_on": [
+   "Fast valves",
+   "FS-035 voltage ceiling",
+   "Stack cards on corrosion-resistant catalyst supports"
+  ],
+  "status": "Lin and Xia (Fuel Cells, 2018): no reversal current with the step-load shutdown over 900 cycles, unlike the constant load (search summary of the abstract). A 2021 Politecnico di Milano paper notes that real systems keep hydrogen in the anode for long periods or apply small loads.",
+  "evidence": "measured, source not read",
+  "gain": "Removes most start-stop damage, worth an estimated 2 to 5% of end-of-life voltage (est).",
+  "cargo_effect_kg": [
+   25,
+   60
+  ],
+  "limits": "Long stays, such as an overnight stop, let air in anyway. Dummy loads make heat.",
+  "conflicts": "FB-021 adds module starts.",
+  "our_side": "both",
+  "prepare_now": "Write the start and stop sequences and count starts per year for island hopping.",
+  "free_test": "Before reading the full 2018 paper, predict its cathode potential peak for a slow front with a simple published model, then compare.",
+  "later_test": "Laboratory start-stop cycling with each method.",
+  "kill": "None expected; some protection is needed.",
+  "rights": "patented",
+  "rights_note": "US 6,991,864 and its family ('Storage of fuel cell energy during startup and shutdown'), US 8,580,445 and US 9,647,279 (owners not read). US 6,991,864 was likely granted around 2006 and may have expired (est). Open route: the published step-load method, hydrogen hold-in as described in the open literature, and expired patents. Needs a patent lawyer's check.",
+  "maturity": "in service",
+  "earliest_year": 2028,
+  "sources": [
+   {
+    "title": "Paper on start-up and shut-down degradation and the reverse-current mechanism (NSF public access copy)",
+    "url": "https://par.nsf.gov/servlets/purl/10432677",
+    "opened": false
+   },
+   {
+    "title": "Lin and Xia (2018): Comparison between the constant dummy load and step load shut-down strategy for PEMFCs, Fuel Cells",
+    "url": "https://eld.bl.uk/catalog/100066577891_0x000001",
+    "opened": false
+   },
+   {
+    "title": "Colombo et al. (2021), J. Electrochem. Soc. 168 054508",
+    "url": "https://re.public.polimi.it/bitstream/11311/1177796/1/Colombo_2021_J._Electrochem._Soc._168_054508.pdf",
+    "opened": false
+   },
+   {
+    "title": "Experimental results with fuel cell start-up and shut-down: impact of type of carbon for cathode catalyst support (OSTI)",
+    "url": "https://www.osti.gov/pages/biblio/1329889-experimental-results-fuel-cell-start-up-shut-down-impact-type-carbon-cathode-catalyst-support",
+    "opened": false
+   },
+   {
+    "title": "US 6,991,864: Storage of fuel cell energy during startup and shutdown",
+    "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/6991864",
+    "opened": false
+   },
+   {
+    "title": "US 8,580,445: Shutdown strategy to avoid carbon corrosion due to slow hydrogen/air intrusion rates",
+    "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/8580445",
+    "opened": false
+   },
+   {
+    "title": "US 9,647,279: Systems and methods for mitigating carbon corrosion in a fuel cell system",
+    "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/9647279",
+    "opened": false
+   },
+   {
+    "title": "Reiser et al. (2005), A reverse-current decay mechanism for fuel cells",
+    "url": "https://doi.org/10.1149/1.1896466",
+    "opened": false
+   }
+  ],
+  "checker_note": "Merged FS-036 (the same start-stop protection), with its Reiser mechanism and voltage-loss estimate. cargo_effect_kg recomputed at about 1.7 kg per mV of cell voltage (47 kg per 2 points of efficiency, with 52% at about 0.72 V per cell): 2 to 5% of about 0.72 V gives 25 to 60 kg."
+ },
+ {
+  "id": "FB-028",
+  "name": "Freeze start and dry shutdown for low-temperature stacks",
+  "breakthrough": "A low-temperature stack starts from -30 C without outside heat and is stored dry so that ice cannot damage it.",
+  "serves": [
+   "F1"
+  ],
+  "parameter": "operations",
+  "today_limit": "Water left in the cells freezes below 0 C, blocking gas paths and damaging the catalyst layer. At start-up, product water freezes before the stack has warmed.",
+  "mechanism": "Before shutdown, dry gas blows the water out of the cells. At a cold start the controller runs the cells at low voltage, for example by cutting the air flow, so more of the hydrogen's energy becomes heat inside the stack and it warms within seconds.",
+  "how": "A purge sequence at shutdown, judged by impedance (FB-035); a low-efficiency warm-up mode; heaters for valves and the water separator.",
+  "depends_on": [
+   "FB-035",
+   "Heaters for small parts"
+  ],
+  "status": "DOE's light-duty targets include reaching 50% power in 30 s from -20 C, starting unassisted from -30 C and assisted from -40 C (search summary of the DOE target page; not opened).",
+  "evidence": "target",
+  "gain": "Cold-weather service for other customers and high, cold airports.",
+  "cargo_effect_kg": null,
+  "limits": "The Ecuador route is warm, so this matters for the family of aircraft and for other operators. Drying wears the membrane.",
+  "conflicts": "None serious.",
+  "our_side": "piggyback",
+  "prepare_now": "Note the cold-start requirement for the aircraft family.",
+  "free_test": "Model heat-up from -30 C in Python with stack heat capacity and low-voltage heat generation, and compare with a published cold-start time.",
+  "later_test": "None needed now.",
+  "kill": "None expected.",
+  "rights": "unknown",
+  "rights_note": "Car makers hold many cold-start patents; we did not search. Needs a patent lawyer's check.",
+  "maturity": "in service",
+  "earliest_year": 2028,
+  "sources": [
+   {
+    "title": "DOE technical targets for fuel cell systems and stacks for transportation applications",
+    "url": "https://www.energy.gov/cmei/fuels/doe-technical-targets-fuel-cell-systems-and-stacks-transportation-applications",
+    "opened": false
+   }
+  ]
+ },
+ {
+  "id": "FB-029",
+  "name": "Warm-up for 160 C stacks",
+  "breakthrough": "A hot stack reaches working temperature within minutes on the ground, without liquid water washing out its acid.",
+  "serves": [
+   "F2",
+   "F3"
+  ],
+  "parameter": "operations",
+  "today_limit": "Stacks with phosphoric acid membranes must not make liquid water, which dissolves the acid and carries it away. They are usually heated above about 100 to 120 C before drawing much current (est). Heating about 450 kg of stack and coolant by 140 K takes about 86 MJ (our sums, at 615 kJ per K): about 48 minutes at 30 kW or 14 minutes at 100 kW.",
+  "mechanism": "Heat can come from ground electric power, from a catalytic hydrogen burner in the coolant loop, or from the stack itself at low current once it is above 100 C. An insulated stack that is kept warm between short flights avoids most cold starts.",
+  "how": "A coolant heater of about 50 to 100 kW (est) on ground power, a catalytic burner option for remote sites, and insulated stack enclosures.",
+  "depends_on": [
+   "Ground power or a burner",
+   "A hot stack, from the stack cards"
+  ],
+  "status": "We found no published warm-up time for an aircraft high-temperature stack in this search.",
+  "evidence": "idea",
+  "gain": "Turnaround times close to those of a turboprop.",
+  "cargo_effect_kg": null,
+  "limits": "A long warm-up adds to turnaround. Hot parts on the ramp. The island stop must allow it.",
+  "conflicts": "Uses hydrogen or ground energy; adds insulation weight.",
+  "our_side": "ours",
+  "prepare_now": "Add warm-up time and energy to the operations plan for the island turnaround.",
+  "free_test": "Compute warm-up time for several heater sizes and insulation thicknesses with a lumped heat model in Python.",
+  "later_test": "None needed until a suitable stack exists.",
+  "kill": "If warm-up plus turnaround exceeds the two hours that boil-off allows on the ground (AP-026), the hot stack needs keep-warm power on the island.",
+  "rights": "unknown",
+  "rights_note": "Start-up heating of phosphoric acid cells is older public practice; specific methods may be patented. Needs a patent lawyer's check.",
+  "maturity": "idea",
+  "earliest_year": 2032,
+  "sources": [
+   {
+    "title": "AP-026 breakthrough Sea Duck (this repository)",
+    "url": "analysis/AP-026_breakthrough-sea-duck/README.md",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "FB-030",
+  "name": "Power switches rated for cosmic rays at cruise height",
+  "breakthrough": "DC-DC converters and motor drives at 5,400 m fail no more often than at sea level.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "safety",
+  "today_limit": "Neutrons made by cosmic rays in the atmosphere can strike a power transistor that is blocking high voltage and set off a destructive breakdown called single-event burnout. The neutron flux rises steeply with height (est roughly 10 to 30 times sea level at 5,400 m; not checked).",
+  "mechanism": "The chance of burnout rises steeply with the voltage across the device as a share of its rating. Running each device at a lower share of its rated voltage (derating), or sharing the voltage among several devices in series (multilevel converters), cuts the rate a great deal (est).",
+  "how": "Choose 1,700 V or 3,300 V silicon carbide devices for an 800 to 1,000 V bus, or three-level circuits. Use the maker's failure-rate curves with an altitude factor.",
+  "depends_on": [
+   "Bus voltage choice",
+   "ELE-009 insulation at low air pressure"
+  ],
+  "status": "Makers publish cosmic-ray failure rates for their devices; we did not open one in this search.",
+  "evidence": "maker's claim",
+  "gain": "Keeps failure rates acceptable at height.",
+  "cargo_effect_kg": [
+   -20,
+   0
+  ],
+  "limits": "Derated devices are larger and lose a little more.",
+  "conflicts": "FB-034 needs a wide bus voltage swing, which raises peak voltage on the switches.",
+  "our_side": "both",
+  "prepare_now": "Put an altitude factor for cosmic rays in the converter requirement.",
+  "free_test": "From a maker's free application note, compute failure rate per hour at 5,400 m for 1,200 V and 1,700 V devices on an 800 V bus.",
+  "later_test": "None; makers test this in neutron beams.",
+  "kill": "None expected.",
+  "rights": "open",
+  "rights_note": "Derating is a design rule.",
+  "maturity": "in service",
+  "earliest_year": 2027,
+  "sources": []
+ },
+ {
+  "id": "FB-032",
+  "name": "Silicon carbide boost converter for each module",
+  "breakthrough": "The stack's changing voltage is raised to the fixed bus voltage with about 1% loss instead of 2 to 3%.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "chain",
+  "today_limit": "Cell voltage falls from about 0.95 V at idle to about 0.7 V at full power (est), so stack voltage changes by about a third. A boost converter (a DC-DC converter that raises voltage) holds the bus steady. Silicon switches lose a few percent as heat when switching fast.",
+  "mechanism": "Silicon carbide transistors switch faster, with lower losses at high voltage, so the converter can switch more often with smaller coils and still lose less heat. Running several phases shifted in time (interleaving) cancels ripple, and phases can be switched off at low power.",
+  "how": "An interleaved boost converter of about 300 to 600 kW per module (est), with silicon carbide transistors and diodes, cooled by its own loop or by hydrogen cold (TM-021).",
+  "depends_on": [
+   "FB-030 cosmic-ray derating",
+   "A cooler loop below stack temperature",
+   "ELE-009 insulation"
+  ],
+  "status": "Toyota's second Mirai uses a new SiC switching device in its fuel cell boost converter, which cut the power module's total loss by about 80% compared with the earlier model (JSME page, opened). A 2024 Bologna paper uses interleaved boost converters with phase shedding to raise part-load efficiency (not read).",
+  "evidence": "maker's claim",
+  "gain": "Converter loss down from about 2 to 3% to about 1% (est).",
+  "cargo_effect_kg": [
+   20,
+   45
+  ],
+  "limits": "160 C coolant is too hot for the converter, so it needs its own cooler loop. Cosmic rays (FB-030).",
+  "conflicts": "FB-033 and FB-034 are rivals that shrink or remove the converter.",
+  "our_side": "piggyback",
+  "prepare_now": "Give the converter its own cooling loop in the F2 heat balance.",
+  "free_test": "Simulate a 2-phase interleaved boost in the free circuit simulator ngspice with published SiC device data, predict its efficiency at 50% and 100% load, and compare with a published converter test.",
+  "later_test": "None needed now.",
+  "kill": "None expected; this is the conventional route.",
+  "rights": "unknown",
+  "rights_note": "Interleaved boost converters are public; specific designs are patented. Needs a patent lawyer's check.",
+  "maturity": "in service",
+  "earliest_year": 2027,
+  "sources": [
+   {
+    "title": "The Second-Generation Toyota Fuel Cell System (JSME award page, system released December 2020)",
+    "url": "https://www.jsme.or.jp/english/about/awards/2021-2/award2021-nt2/",
+    "opened": true
+   },
+   {
+    "title": "University of Bologna (2024): interleaved boost converters with phase shedding for fuel cells",
+    "url": "https://cris.unibo.it/bitstream/11585/980714/1/postprint.pdf",
+    "opened": false
+   }
+  ],
+  "checker_note": "References to merged cards changed to the cards that now hold them."
+ },
+ {
+  "id": "FB-033",
+  "name": "Converter that handles only the voltage difference",
+  "breakthrough": "Most of the stack's power goes straight to the bus, and the converter processes only the 20 to 40% needed to close the voltage gap, so it is smaller and loses less.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "chain",
+  "today_limit": "A normal boost converter passes all the stack's power through its switches, so its losses and size scale with the full power.",
+  "mechanism": "The stack is connected in series with the converter's output, so the converter adds only the difference between stack and bus voltage. Its losses apply only to the share it handles: a 98% efficient converter handling 30% of the power gives about 99.4% overall (our sum).",
+  "how": "An isolated DC-DC stage (one with a transformer, so it can sit in series) rated for about a third of module power, with protection that bypasses it in a fault.",
+  "depends_on": [
+   "FB-036 module layout",
+   "FB-030",
+   "Fault protection for a series-connected converter"
+  ],
+  "status": "A 2018 DTU paper applied partial power processing to electrolyser stacks, with the converter handling only the difference between bus and stack voltage (search summary). A 2026 ORNL-listed paper compares modular DC-DC and fuel cell stack series and parallel arrangements (abstract via search). We found no aircraft fuel cell example.",
+  "evidence": "study",
+  "gain": "Converter loss down to about 0.5 to 1%, and converter weight perhaps halved (est).",
+  "cargo_effect_kg": [
+   20,
+   60
+  ],
+  "limits": "It needs isolation. Fault cases are harder. The gain shrinks if stack voltage swings widely.",
+  "conflicts": "FB-034 removes the converter instead. FB-032 is the conventional rival.",
+  "our_side": "both",
+  "prepare_now": "Include it as an option in the electrical one-line diagram.",
+  "free_test": "Simulate the partial-power converter and a full converter in ngspice over the stack's voltage range, and compare losses.",
+  "later_test": "Bench test at low power with a laboratory stack or a stack emulator.",
+  "kill": "If isolation and fault parts make it heavier than a SiC boost converter (FB-032), drop it.",
+  "rights": "unknown",
+  "rights_note": "Partial power processing is published for solar and electrolysers; fuel cell versions may be patented. Needs a patent lawyer's check.",
+  "maturity": "lab",
+  "earliest_year": 2030,
+  "sources": [
+   {
+    "title": "DTU, IPEC 2018: dc/dc topologies in partial power processing configuration (electrolyser stacks)",
+    "url": "https://backend.orbit.dtu.dk/ws/files/149723978/22P17_3.pdf",
+    "opened": false
+   },
+   {
+    "title": "ORNL (2026), IEEE Open Journal of Power Electronics: system-level efficiency study of modular DC-DC and fuel cell stack series-parallel configurations",
+    "url": "https://www.ornl.gov/publications/system-level-efficiency-study-of-modular-dc-dc-and-fuel-cell-stack-series-parallel-configurations/",
+    "opened": false
+   },
+   {
+    "title": "OSTI 1059296: partial power processing buck-boost converter (solar)",
+    "url": "https://www.osti.gov/servlets/purl/1059296",
+    "opened": false
+   }
+  ]
+ },
+ {
+  "id": "FB-034",
+  "name": "Stacks wired straight to the motor drives",
+  "breakthrough": "With enough cells in series and drives that accept a wide input voltage, the DC-DC converter disappears.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "chain",
+  "today_limit": "Converters for 2.3 MW weigh tens of kg and lose 1 to 3% (est).",
+  "mechanism": "The bus voltage then follows the stack: high at low power and lower at full power. Motor drives can work over that range if the motor is designed so that its back voltage at full speed stays below the lowest bus voltage. A voltage clamp (FS-035) stops the bus reaching open-circuit voltage.",
+  "how": "About 1,230 cells in series give at least 800 V at 0.65 V per cell, and about 1,200 V near open circuit (our sums). Drives and insulation rated for 1,200 V at low air pressure (ELE-009). Any battery joins through its own converter.",
+  "depends_on": [
+   "FS-035 clamp",
+   "Motors designed for the low end of the voltage range (motor cards)",
+   "ELE-009 insulation",
+   "FB-030"
+  ],
+  "status": "A DTU study found that the stack's voltage-current curve sets the converter's operating points and caps system efficiency at about 96.8% against 97.8% for the converter alone (search summary). We found no aircraft with stacks wired straight to the drives.",
+  "evidence": "idea",
+  "gain": "Saves the converter's weight (est 50 to 120 kg for 2.3 MW) and 1 to 2% loss.",
+  "cargo_effect_kg": [
+   40,
+   150
+  ],
+  "limits": "Bus voltage swings by about 50% (est). Motor and drive must give full power at the lowest voltage. High voltage at altitude needs more insulation. One weak stack drags down its whole string. Faults are harder to isolate between stacks.",
+  "conflicts": "FB-036 (modules tied together lose independent control), FB-021 (staging needs switches), FB-030 (higher peak voltage), FB-032 and FB-033.",
+  "our_side": "ours",
+  "prepare_now": "Check in the motor model whether a motor can give full power from 800 to 1,200 V without heavy oversizing.",
+  "free_test": "Run the motor sizing tool for one motor at 800 V and 1,200 V minimum bus, and compare its mass and losses with the converter saved.",
+  "later_test": "None needed now.",
+  "kill": "If the motor and drive oversizing weigh more than the converter saved, keep a converter.",
+  "rights": "unknown",
+  "rights_note": "Direct connection is a simple architecture; specific control methods may be patented. Needs a patent lawyer's check.",
+  "maturity": "idea",
+  "earliest_year": 2030,
+  "sources": [
+   {
+    "title": "DTU study: fuel cell stack I-V curve and converter operating points",
+    "url": "https://core.ac.uk/download/17296823.pdf",
+    "opened": false
+   }
+  ],
+  "checker_note": "Reference to the deleted FB-022 changed to FS-035."
+ },
+ {
+  "id": "FB-035",
+  "name": "Health check by impedance through the converter",
+  "breakthrough": "The DC-DC converter adds a small ripple to the stack current and measures the voltage response, so the controller sees drying, flooding and ageing in each module during flight.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "operations",
+  "today_limit": "Stacks are watched by cell voltage monitors wired to every cell or pair of cells. That adds wires and connectors and gives little warning of which kind of fault is coming.",
+  "mechanism": "Electrochemical impedance spectroscopy (EIS) measures how a cell's voltage answers small wiggles of current at different frequencies. At high frequency it shows the membrane's resistance, a sign of drying. At lower frequencies it shows reaction and oxygen-transport resistance, signs of flooding, starvation or catalyst loss. A converter already switches the current, so it can add the wiggles with software alone.",
+  "how": "Software in the converter controls; wiggles of a few percent of current between about 1 Hz and 1 kHz (est); results trended per module and sent to maintenance.",
+  "depends_on": [
+   "FB-032 or FB-033 converter",
+   "FB-042 maintenance plan"
+  ],
+  "status": "We did not open a source in this search; on-line impedance through power converters is a published research subject.",
+  "evidence": "idea",
+  "gain": "Earlier warning of faults and fewer monitoring wires (not quantified).",
+  "cargo_effect_kg": null,
+  "limits": "Ripple can upset the bus. Results from a whole module average over many cells and can hide one bad cell.",
+  "conflicts": "FB-034 removes the converter that would do this.",
+  "our_side": "ours",
+  "prepare_now": "Put impedance checks in the converter requirement.",
+  "free_test": "Simulate a cell as an equivalent circuit in Python or ngspice, add the converter ripple, and see whether drying and flooding cases can be told apart.",
+  "later_test": "Try it on a laboratory stack with a programmable load.",
+  "kill": "If whole-module impedance cannot detect a single failing cell in simulation, keep cell voltage monitoring as well.",
+  "rights": "unknown",
+  "rights_note": "Converter-based impedance methods are patented in parts. Needs a patent lawyer's check.",
+  "maturity": "lab",
+  "earliest_year": 2029,
+  "sources": []
+ },
+ {
+  "id": "FB-036",
+  "name": "Many fuel cell modules so one failure costs little power",
+  "breakthrough": "With six to eight modules shared by both propellers, losing one leaves 83 to 88% of power, so the aircraft does not need the extra power two separate sets would need for a climb with one side failed.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "certification",
+  "today_limit": "A twin must climb after one engine fails, so each side is sized well above half of what both need. AP-025 found two full fuel cell sets need about 3,120 kW and one shared set about 2,380 kW, worth about 430 kg of cargo, but only if no single failure can stop both propellers.",
+  "mechanism": "If a failure takes out one of N modules, the rest give (N-1)/N of full power. For the shared set to replace the twin rule, every single failure, whether of a module, compressor, converter, contactor or controller, must remove at most one module, and each propeller motor must be fed from at least two independent buses.",
+  "how": "Six to eight modules (est) on two separated buses with a protected tie between them; each motor with two winding sets fed from both buses; each module with its own air supply or a shared pair (FB-024); a fault tree listing every single failure and the power left.",
+  "depends_on": [
+   "FB-024 or one air supply per stack",
+   "Motors with two winding sets (motor cards)",
+   "Separated hydrogen feeds and coolant loops",
+   "FB-039 if a battery covers the gap"
+  ],
+  "status": "ZeroAvia ZA600: four 200 kW-rated modules, and the page says the segregated system enables full power operation of the motor if one leg fails (ADS, 3 September 2025, opened). Airbus's 1.2 MW test used multiple power channels coupled to one propeller (Airbus, 2023, via search).",
+  "evidence": "maker's claim",
+  "gain": "Keeps the advantage of about 430 kg that AP-025 found for shared fuel cells.",
+  "cargo_effect_kg": [
+   0,
+   430
+  ],
+  "limits": "More modules mean more parts that can fail and more starts and stops. Common faults, such as the hydrogen supply, controller software or a shared coolant loop, can still stop all modules unless they too are separated.",
+  "conflicts": "FB-024 (fewer, bigger air modules), FB-034 (direct wiring ties modules together).",
+  "our_side": "ours",
+  "prepare_now": "Draw the electrical one-line diagram with two buses, and list every single failure with the power left, as AP-025 recommends.",
+  "free_test": "Build the fault tree in Python: every single failure, the power remaining and the climb gradient from the project's climb tool.",
+  "later_test": "None needed now.",
+  "kill": "If any single failure in the list leaves less power than the climb rule needs, redesign before going further.",
+  "rights": "unknown",
+  "rights_note": "Redundant electrical architectures are public practice; ZeroAvia's arrangement may be patented. Needs a patent lawyer's check.",
+  "maturity": "ground demo",
+  "earliest_year": 2029,
+  "sources": [
+   {
+    "title": "ZeroAvia completes ZA600 LTPEM PGS full flight profile ground test (ADS, 3 September 2025)",
+    "url": "https://www.adsgroup.org.uk/knowledge/industry-member-news/zeroavia-completes-za600-ltpem-pgs-full-flight-profile-ground-test/",
+    "opened": true
+   },
+   {
+    "title": "Airbus: At Airbus, hydrogen power gathers pace (June 2023)",
+    "url": "https://www.airbus.com/en/newsroom/stories/2023-06-at-airbus-hydrogen-power-gathers-pace",
+    "opened": false
+   },
+   {
+    "title": "AP-025 propulsion crossover (this repository)",
+    "url": "analysis/AP-025_propulsion-crossover/README.md",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "FB-038",
+  "name": "A small supercapacitor bank for the first seconds of a power change",
+  "breakthrough": "A buffer of under 1 kWh covers the seconds while compressors speed up, so the stacks never starve and the propellers get power at once.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "fc",
+  "today_limit": "Cars use their batteries for this. In AP-025 a takeoff battery for minutes gave less than 170 kg of cargo, because the fuel cells must still be big enough to climb.",
+  "mechanism": "Supercapacitors store charge in a layer of ions on a large carbon surface. They give very high power for seconds and survive very many cycles (est). Our sums: covering 1 MW for 2 seconds needs about 0.56 kWh.",
+  "how": "About 0.5 to 1 kWh of supercapacitors with a two-way converter on each bus (est 60 to 120 kg at about 5 to 10 Wh/kg).",
+  "depends_on": [
+   "FB-020 control",
+   "A two-way converter"
+  ],
+  "status": "We did not open a source in this search.",
+  "evidence": "idea",
+  "gain": "Instant power response.",
+  "cargo_effect_kg": [
+   -110,
+   -50
+  ],
+  "limits": "It costs weight with little energy. Supercapacitors age faster when hot.",
+  "conflicts": "FB-011 does the same job with control alone.",
+  "our_side": "piggyback",
+  "prepare_now": "Leave space on each bus for a buffer until FB-011 is proven in simulation.",
+  "free_test": "Simulate a go-around with and without the buffer in the FB-020 model.",
+  "later_test": "None needed now.",
+  "kill": "If FB-011 and FB-020 meet the go-around response in simulation, leave the buffer out.",
+  "rights": "unknown",
+  "rights_note": "Supercapacitor hybrids are public practice.",
+  "maturity": "in service",
+  "earliest_year": 2027,
+  "sources": [
+   {
+    "title": "AP-025 propulsion crossover (this repository)",
+    "url": "analysis/AP-025_propulsion-crossover/README.md",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "FB-039",
+  "name": "Battery bridges a module failure during takeoff",
+  "breakthrough": "If a module fails on takeoff, a battery fills the gap for five minutes, so the modules need not be over-rated to cover the loss.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "certification",
+  "today_limit": "With N modules, each must be rated so that N-1 can still climb. With eight modules that is about 14% more fuel cell than needed with all working (our sum).",
+  "mechanism": "After one of eight modules fails, the shortfall is about 290 kW (our sum, 2,308 kW divided by 8). Supplying that for 5 minutes takes about 24 kWh; at 300 Wh/kg, the 2032 hope in technology.json, that is about 80 kg plus a converter. Over-rating the modules instead costs about 95 to 110 kg (14% of 769 kg).",
+  "how": "A battery on the protected tie between the buses, load-tested before each takeoff and sized for the worst single failure.",
+  "depends_on": [
+   "Battery cards",
+   "FB-036 fault tree",
+   "A rule that accepts a battery as the backup power source"
+  ],
+  "status": "Our estimate only.",
+  "evidence": "idea",
+  "gain": "Roughly breaks even with today's packs; small gain with better ones.",
+  "cargo_effect_kg": [
+   -30,
+   30
+  ],
+  "limits": "A battery fire near hydrogen. A failed battery must be found before takeoff.",
+  "conflicts": "FB-036 with more modules shrinks the gap the battery would fill.",
+  "our_side": "ours",
+  "prepare_now": "Add this case to the AP-025 sizing.",
+  "free_test": "Run the case in the sizing model at 176 and 300 Wh/kg and compare with over-rated modules.",
+  "later_test": "None needed now.",
+  "kill": "If the battery and converter weigh more than the over-rating they replace, drop it.",
+  "rights": "open",
+  "rights_note": "A sizing choice.",
+  "maturity": "idea",
+  "earliest_year": 2030,
+  "sources": [
+   {
+    "title": "AP-025 technology.json (this repository)",
+    "url": "analysis/AP-025_propulsion-crossover/technology.json",
+    "opened": true
+   },
+   {
+    "title": "AP-025 propulsion crossover (this repository)",
+    "url": "analysis/AP-025_propulsion-crossover/README.md",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "FB-040",
+  "name": "Air filter for sea salt and volcanic sulfur dioxide",
+  "breakthrough": "The cathode air is cleaned of sea salt and sulfur dioxide, so cells working over the sea and near active volcanoes keep their catalyst.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "operations",
+  "today_limit": "Sodium from sea salt can take the place of protons in the membrane, and chloride can poison platinum. Sulfur dioxide sticks to platinum and is hard to remove. Water takeoffs throw spray, and the Galapagos islands have active volcanoes.",
+  "mechanism": "A spray separator and particle filter stop salt droplets and crystals. A bed of activated carbon, sometimes chemically treated, holds sulfur dioxide and other gases. Each layer adds pressure loss, which at 5,400 m costs about 5 kW of compressor power per kPa at cruise (our sums).",
+  "how": "Vane spray separator at the intake, pleated particle filter, chemical carbon bed; a door that closes during the water run and opens a bypass if the filter clogs; replacement on condition.",
+  "depends_on": [
+   "FB-009 intake",
+   "FB-041 recovery for what gets through"
+  ],
+  "status": "A Hawaii Natural Energy Institute summary reports a recovery method that restored losses after poisoning by sulfur dioxide, hydrogen chloride and bromomethane (search summary). A patent notes that sodium chloride in air can bring foreign cations into the cell. We found no study measuring recovery after sodium chloride.",
+  "evidence": "study",
+  "gain": "Protects stack life over the sea; costs pressure loss.",
+  "cargo_effect_kg": [
+   -35,
+   -7
+  ],
+  "limits": "Filters clog with salt and need changing. Some gases pass through carbon beds once they are full.",
+  "conflicts": "FB-009 low-loss intake.",
+  "our_side": "both",
+  "prepare_now": "Write the contaminant list for the route (salt, sulfur dioxide, airport exhaust) as a stack requirement.",
+  "free_test": "Estimate sulfur dioxide reaching the cells per flight from published plume concentrations and filter capacity in a spreadsheet, and compare with published poisoning doses.",
+  "later_test": "Expose a laboratory cell to salt mist and to sulfur dioxide behind a sample filter.",
+  "kill": "If the filter needs more than about 5 kPa at cruise, look at route planning around plumes and recovery cycles instead.",
+  "rights": "unknown",
+  "rights_note": "Chemical air filters are public practice; specific media are patented. Needs a patent lawyer's check.",
+  "maturity": "lab",
+  "earliest_year": 2029,
+  "sources": [
+   {
+    "title": "Hawaii Natural Energy Institute, 2024 Gordon conference poster: recovery strategies of SO2-contaminated PEMFCs",
+    "url": "https://www.hnei.hawaii.edu/wp-content/uploads/2024-GRC-Poster-Studies-of-Recovery-Strategies-of-SO2-Contaminated-PEMFCs.pdf",
+    "opened": false
+   },
+   {
+    "title": "US 8,076,037: Hydrogen sensor cell for detecting contaminants (mentions sodium chloride in air)",
+    "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/8076037",
+    "opened": false
+   }
+  ]
+ },
+ {
+  "id": "FB-041",
+  "name": "Ground recovery cycle that cleans the catalyst",
+  "breakthrough": "A short routine on the ground removes sulfur and oxide layers from the catalyst, restoring lost voltage without taking the stack apart.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "operations",
+  "today_limit": "Part of a stack's voltage loss is reversible, but it stays until something removes the cause.",
+  "mechanism": "Sulfur on platinum can be oxidised to sulfate at high potential and washed out, or stripped at low potential, and cycling the cell potential does both. Oxide layers formed during long high-voltage periods go when the voltage is pulled low under hydrogen.",
+  "how": "A controller mode run during turnaround or overnight: air starvation steps and potential cycles per module, using the dummy load of FB-027.",
+  "depends_on": [
+   "FB-027 dummy load",
+   "FB-035 to judge success"
+  ],
+  "status": "An NREL study describes electrochemical recovery of cells poisoned by sulfur dioxide, and a KIT paper found that only potential cycling, not holding a current, recovered performance (search summaries). Patents titled 'Performance recovery of a fuel cell' exist (US 9,786,934 and US 10,026,981).",
+  "evidence": "measured, source not read",
+  "gain": "Restores reversible loss; extends time between module changes.",
+  "cargo_effect_kg": null,
+  "limits": "High-potential steps can themselves corrode carbon. It does not cure lost platinum or thinned membranes.",
+  "conflicts": "FS-035 avoids high potentials; recovery uses them briefly.",
+  "our_side": "both",
+  "prepare_now": "Include recovery time in the maintenance plan.",
+  "free_test": "Before reading the NREL paper's results, predict the recovered share from its stated sulfur dose with a simple adsorption model, then compare.",
+  "later_test": "Laboratory recovery after salt and sulfur dioxide exposure.",
+  "kill": "If recovery returns less than half the lost voltage in published tests, rely on filters.",
+  "rights": "patented",
+  "rights_note": "US 9,786,934 and US 10,026,981 (owners not read) cover recovery methods. Open route: published academic procedures such as potential cycling, and older public practice. Needs a patent lawyer's check.",
+  "maturity": "lab",
+  "earliest_year": 2029,
+  "sources": [
+   {
+    "title": "NREL: Operational performance recovery of SO2-contaminated proton exchange membrane fuel cells",
+    "url": "https://research-hub.nrel.gov/en/publications/operational-performance-recovery-of-so2-contaminated-proton-excha/",
+    "opened": false
+   },
+   {
+    "title": "KIT publication on SO2 poisoning and recovery by potential cycling",
+    "url": "https://publikationen.bibliothek.kit.edu/1000159805/151283637",
+    "opened": false
+   },
+   {
+    "title": "Hawaii Natural Energy Institute, 2024 Gordon conference poster: recovery strategies of SO2-contaminated PEMFCs",
+    "url": "https://www.hnei.hawaii.edu/wp-content/uploads/2024-GRC-Poster-Studies-of-Recovery-Strategies-of-SO2-Contaminated-PEMFCs.pdf",
+    "opened": false
+   },
+   {
+    "title": "US 9,786,934: Performance recovery of a fuel cell",
+    "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/9786934",
+    "opened": false
+   },
+   {
+    "title": "US 10,026,981: Performance recovery of a fuel cell",
+    "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/10026981",
+    "opened": false
+   }
+  ],
+  "checker_note": "References to merged cards changed to the cards that now hold them."
+ },
+ {
+  "id": "FB-042",
+  "name": "Swap stack modules like engine parts, when their health says so",
+  "breakthrough": "Each module is removed and replaced in about an hour when its health trend says so, so the aircraft is not grounded for a whole system overhaul.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "operations",
+  "today_limit": "Fuel cells lose voltage all the time, and faster with heat and load cycling. Our propulsion report gives H2FLY's overhaul goal as more than 8,000 hours. DOE's targets for truck fuel cell systems are 25,000 hours by 2030 and 30,000 hours in the end (search summary).",
+  "mechanism": "Modules age at different rates. Replacing only the weakest keeps the whole system above its rated power. The health data of FB-035 sets the removal time.",
+  "how": "Modules with quick-release hydrogen, air, coolant and power connections and lifting points; a removed stack goes for refurbishment with new membranes and catalyst, reusing its plates.",
+  "depends_on": [
+   "FB-035 health check",
+   "FB-036 module layout"
+  ],
+  "status": "ZeroAvia's ZA600 is built from four modules (ADS, 2025, opened). We found no published aircraft module replacement time.",
+  "evidence": "target",
+  "gain": "Lower maintenance cost and downtime (not quantified).",
+  "cargo_effect_kg": null,
+  "limits": "Quick-release joints weigh more and leak more than fixed ones.",
+  "conflicts": "FB-026: one-piece printed manifolds are harder to split into replaceable modules.",
+  "our_side": "ours",
+  "prepare_now": "Design the nacelle so a module can come out through a panel without removing other parts.",
+  "free_test": "Draw the removal path in CAD and time each step against airline-style maintenance task data.",
+  "later_test": "None needed now.",
+  "kill": "None expected.",
+  "rights": "open",
+  "rights_note": "Modular replacement is a maintenance design choice.",
+  "maturity": "ground demo",
+  "earliest_year": 2029,
+  "sources": [
+   {
+    "title": "ZeroAvia completes ZA600 LTPEM PGS full flight profile ground test (ADS, 3 September 2025)",
+    "url": "https://www.adsgroup.org.uk/knowledge/industry-member-news/zeroavia-completes-za600-ltpem-pgs-full-flight-profile-ground-test/",
+    "opened": true
+   },
+   {
+    "title": "DOE targets for Class 8 long-haul fuel cell trucks (record 19006)",
+    "url": "https://www.hydrogen.energy.gov/pdfs/19006_hydrogen_class8_long_haul_truck_targets.pdf",
+    "opened": false
+   },
+   {
+    "title": "AIN: H2FLY chases hydrogen propulsion power density boost (overhaul goal, cited in our propulsion report 2)",
+    "url": "https://backend.ainonline.com/sites/default/files/article_export/rtf/H2Fly_Chases_Hydrogen_Propulsion_Power_Density_Boost-08-09-2026.rtf",
+    "opened": false
+   }
+  ]
+ },
+ {
+  "id": "FB-043",
+  "name": "Get rid of the exhaust water without icing the aircraft",
+  "breakthrough": "The water the cells make, about 1,190 kg per hour at full power, leaves the aircraft without freezing on the tail or the pod.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "safety",
+  "today_limit": "The cells make about 9 kg of water per kg of hydrogen (our sums). At 5,400 m and -20 C, exhaust vapour can condense and freeze on cold surfaces behind the outlet.",
+  "mechanism": "Vapour released into fast air away from surfaces mixes, condenses into ice crystals and blows away as a trail. Liquid water dumped as large drops falls clear. The trouble comes only when water strikes cold surfaces, so keeping the exhaust warm until it leaves and aiming the outlets so the plume misses the tail avoids it.",
+  "how": "Exhaust outlets under the nacelles pointing down and back; heated exits; liquid water from the separators dumped through a heated drain mast, like those on airliners (est).",
+  "depends_on": [
+   "FB-002 and the stack temperature set the exhaust temperature",
+   "Tail and pod layout (aerodynamics cards)"
+  ],
+  "status": "We found no published fuel cell aircraft study of exhaust icing in this search.",
+  "evidence": "idea",
+  "gain": "Avoids ice on the tail and pod.",
+  "cargo_effect_kg": null,
+  "limits": "In cloud the airframe is wet anyway. A plume aimed down may wet the hull and floats in water operations.",
+  "conflicts": "FB-008 keeps some water on board instead.",
+  "our_side": "ours",
+  "prepare_now": "Draw outlet positions and plume directions on the nacelle model.",
+  "free_test": "Trace exhaust plume paths with a simple flow simulation of nacelle and tail on a laptop, and check where drops would hit.",
+  "later_test": "None needed now.",
+  "kill": "None expected; it is a layout task.",
+  "rights": "open",
+  "rights_note": "Drain masts and exhaust placement are public practice.",
+  "maturity": "idea",
+  "earliest_year": 2028,
+  "sources": [],
+  "checker_note": "Reference to the deleted FB-003 removed."
+ }
+]

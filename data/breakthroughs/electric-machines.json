@@ -1,0 +1,2007 @@
+[
+ {
+  "id": "EM-001",
+  "name": "Dual Halbach discs around an iron-free winding",
+  "breakthrough": "An axial-flux motor with two Halbach magnet discs and no iron in the stator, so it runs at high frequency without iron loss and saves the stator iron's weight.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "motor",
+  "today_limit": "In a normal motor the stator's iron teeth carry the magnetic flux. Iron saturates near 1.8 to 2.0 T and loses energy each time the flux reverses, and that loss grows quickly with frequency, so iron caps the pole count and speed. Iron is also a large share of the active weight (est).",
+  "mechanism": "A Halbach array turns each magnet's direction a quarter turn from its neighbour, so the fields add on one face and nearly cancel on the other. Two such discs facing each other make a strong, nearly sinusoidal field in the gap between them, with no iron needed to return the flux. A winding placed in that gap feels the field but holds no iron, so the stator has no iron loss and the motor has no cogging (the jerky pull of magnets towards teeth). The two rotor discs still attract each other strongly, and the structure must carry that pull.",
+  "how": "Two discs of NdFeB or SmCo segments, four or more segments per pole, bonded into carbon-fibre carriers about 0.3 to 0.4 m across for 1.4 MW (est). The stator is a flat ring of Litz wire (EM-011) or stacked printed copper layers cast in epoxy, with coolant channels inside it because there is no iron to carry heat out. Expect a lower gap field than in an iron motor, perhaps 0.5 to 0.8 T (est), so more magnet is needed.",
+  "depends_on": [
+   "EM-011",
+   "EM-012",
+   "EM-014",
+   "EM-005",
+   "ELE-002"
+  ],
+  "status": "NASA compared a Halbach rotor with a commercial rotor in the same stator (NASA/TM-2006-214478, summarised in old card ELE-002, no figure given). We found no air-core megawatt aircraft motor with a published weight.",
+  "evidence": "study",
+  "gain": "Removes stator iron and its loss. Perhaps 0 to 20% more kW/kg than a slotted motor with the same cooling (est, untested).",
+  "cargo_effect_kg": [
+   0,
+   35
+  ],
+  "limits": "The winding sits in the magnetic gap, so the gap is wide and the magnets must be thick and heavy. The winding sits in the full rotating field, so each conductor must be finely stranded or it heats from eddy currents. Without iron the winding loses its main heat path.",
+  "conflicts": "Uses more magnet material (EM-004 supply). Rival to EM-010, which keeps iron teeth.",
+  "our_side": "both",
+  "prepare_now": "Size one 1.4 MW air-core design and one slotted design with the same cooling limit, and compare kg per kW.",
+  "free_test": "After V-12 passes, use our own field solver in validation/V-12 (not yet trusted: it missed the blind Prius test on voltage and torque) to predict the torque of the Halbach machine in NASA/TM-2006-214478 from its drawings, then read the measured value.",
+  "later_test": "Print a small dual-Halbach rotor for a model aircraft motor and measure its back-voltage and losses on a bench.",
+  "kill": "Drop it if, at equal cooling, the air-core design comes out heavier per kW than a slotted motor at our size and speed.",
+  "rights": "unknown",
+  "rights_note": "The Halbach array is old public work, and US 5,705,902 (filed 1995) should have expired by age. Newer air-core axial motor patents were not searched. Needs a patent lawyer's check.",
+  "maturity": "lab",
+  "earliest_year": 2030,
+  "sources": [
+   {
+    "title": "NASA/TM-2006-214478: torque production in a Halbach machine",
+    "url": "https://ntrs.nasa.gov/citations/20070006850",
+    "opened": false
+   },
+   {
+    "title": "US 5,705,902: Halbach array DC motor/generator",
+    "url": "https://patents.google.com/patent/US5705902A/en",
+    "opened": false
+   },
+   {
+    "title": "Wikipedia: Halbach array",
+    "url": "https://en.wikipedia.org/wiki/Halbach_array",
+    "opened": false
+   }
+  ]
+ },
+ {
+  "id": "EM-002",
+  "name": "Hot-running samarium-cobalt rotor",
+  "breakthrough": "A rotor whose magnets keep their strength at 250 to 300 C, so the spinning rotor needs no cooling of its own and the motor can share warmer coolant.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "motor",
+  "today_limit": "Neodymium-iron-boron (NdFeB) magnets, the strongest kind, lose their resistance to demagnetisation quickly as they warm, and most grades are limited to roughly 150 to 200 C (makers' data, not checked here). The rotor is the hardest part to cool because it spins, so rotor heat often sets the motor's continuous rating.",
+  "mechanism": "Coercivity is a magnet's resistance to being demagnetised by the winding's opposing field. In NdFeB it falls about 0.5 to 0.6% per kelvin, and magnetism vanishes at the Curie temperature of roughly 310 to 400 C. Samarium-cobalt (Sm2Co17) has a Curie temperature near 800 C and its coercivity falls perhaps a third to half as fast, because the cobalt keeps its magnetic order to much higher temperature (textbook values, est). It starts 15 to 20% weaker at room temperature, and the two are about equal near 150 to 200 C (est).",
+  "how": "Sm2Co17 grades rated for 300 to 350 C, cut into insulated segments (EM-005) and held by a sleeve (EM-006) with a resin that tolerates the heat, such as bismaleimide or polyimide rather than ordinary epoxy (est). Let the rotor run at 200 to 250 C and lose its heat only through the shaft and gap. Check the worst short-circuit field against the hot magnet's coercivity.",
+  "depends_on": [
+   "EM-005",
+   "EM-006",
+   "EM-015"
+  ],
+  "status": "Sm-Co magnets are a mature commercial material used where heat or corrosion rules out NdFeB (Wikipedia summary, not opened). We found no aircraft propulsion motor that publishes running its rotor this hot.",
+  "evidence": "measured, source not read",
+  "gain": "Rotor runs 50 to 100 K hotter without its own cooling. Net effect on motor kW/kg between -5% and +10% (est).",
+  "cargo_effect_kg": [
+   -15,
+   25
+  ],
+  "limits": "Weaker than NdFeB when cool, so the motor is heavier on a cold day if nothing else changes. Brittle, so it must be held in compression. Cobalt and samarium supply. Eddy currents still form.",
+  "conflicts": "Rival to EM-003. Competes for cobalt with EM-007. Hot sleeves lose pre-stress (EM-006).",
+  "our_side": "both",
+  "prepare_now": "Write magnet strength and coercivity in the motor model as functions of temperature, so either grade can be swapped in.",
+  "free_test": "With makers' published curves, predict which of a NdFeB and a SmCo rotor of the same size gives more torque at 180 C in our own field solver in validation/V-12 (not yet trusted: it missed the blind Prius test on voltage and torque), then compare with a published comparison study before reading its answer.",
+  "later_test": "Heat a small SmCo-rotor model motor to 200 C in an oven and measure back-voltage before and after, to find any permanent loss.",
+  "kill": "Drop it if, at the rotor temperature a full thermal model predicts, SmCo gives less torque per kg than NdFeB with the rotor cooling counted.",
+  "rights": "expired",
+  "rights_note": "Samarium-cobalt magnets date from the 1960s and 1970s and are old public work. Particular grades and processes may be patented. Needs a patent lawyer's check.",
+  "maturity": "lab",
+  "earliest_year": 2028,
+  "sources": [
+   {
+    "title": "Wikipedia: Samarium-cobalt magnet",
+    "url": "https://en.wikipedia.org/wiki/Samarium%E2%80%93cobalt_magnet",
+    "opened": false
+   },
+   {
+    "title": "Wikipedia: Neodymium magnet",
+    "url": "https://en.wikipedia.org/wiki/Neodymium_magnet",
+    "opened": false
+   }
+  ]
+ },
+ {
+  "id": "EM-003",
+  "name": "NdFeB with dysprosium only at the grain edges",
+  "breakthrough": "NdFeB magnets that keep their coercivity at 150 to 180 C while using little dysprosium or terbium, so the strongest magnet type can run warm and stay affordable.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "motor",
+  "today_limit": "To survive heat, NdFeB has dysprosium (Dy) mixed in. Spread through the whole grain, Dy lowers the magnet's strength (remanence), because its atomic moments line up against iron's, and Dy is scarce.",
+  "mechanism": "Demagnetisation starts at the surface of each tiny grain, where the crystal is imperfect. If the Dy or terbium (Tb) sits only in a thin shell at the grain boundaries, it raises the local resistance to reversal exactly where reversal begins, while the core of each grain keeps the full magnetisation of plain Nd2Fe14B. Coercivity rises with only a small loss of strength.",
+  "how": "Coat sintered magnet pieces with a Dy or Tb compound and heat them so it diffuses along the grain boundaries a few millimetres deep (process details from published literature, not checked here). The depth limit suits thin segments, which EM-005 wants anyway.",
+  "depends_on": [
+   "EM-005"
+  ],
+  "status": "Makers sell grain-boundary-diffused grades (widely reported, but not checked against a named source in this study).",
+  "evidence": "maker's claim",
+  "gain": "Higher coercivity for the same heavy rare earth, keeping most of plain NdFeB's strength (est).",
+  "cargo_effect_kg": [
+   0,
+   30
+  ],
+  "limits": "Diffusion reaches only a few millimetres. Terbium is even scarcer than Dy. The NdFeB Curie limit remains.",
+  "conflicts": "Rival to EM-002. Still depends on rare earths (EM-004).",
+  "our_side": "piggyback",
+  "prepare_now": "Keep magnet grade as an input with its temperature curves, and design segment thickness so diffused grades fit.",
+  "free_test": "Predict a diffused grade's coercivity at 150 C from its room-temperature value and published temperature coefficient, then compare with the maker's curve at 150 C.",
+  "later_test": "None needed: these are bought magnets with maker's data.",
+  "kill": "Drop it if diffused grades give no more torque per kg at our rotor temperature than ordinary Dy-doped grades.",
+  "rights": "unknown",
+  "rights_note": "Several makers patented grain-boundary diffusion processes (not checked). Buying finished magnets from a licensed maker avoids the question. Needs a patent lawyer's check.",
+  "maturity": "in service",
+  "earliest_year": 2026,
+  "sources": [
+   {
+    "title": "Wikipedia: Neodymium magnet",
+    "url": "https://en.wikipedia.org/wiki/Neodymium_magnet",
+    "opened": false
+   },
+   {
+    "title": "Wikipedia: Rare-earth element",
+    "url": "https://en.wikipedia.org/wiki/Rare-earth_element",
+    "opened": false
+   }
+  ]
+ },
+ {
+  "id": "EM-004",
+  "name": "Iron nitride magnets without rare earths",
+  "breakthrough": "A permanent magnet made of iron and nitrogen, strong enough for a propulsion motor, which removes the rare-earth supply risk.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "supply",
+  "today_limit": "Rare-earth magnet supply is concentrated in a few countries. Ferrite magnets contain no rare earths but have roughly a third of NdFeB's strength (about 0.4 against 1.3 T, est), which would make the motor far heavier.",
+  "mechanism": "In Fe16N2, nitrogen atoms sit in the gaps of the iron lattice and stretch it in one direction. The stretched lattice gives a preferred magnetic direction, which pure iron lacks, while keeping iron's very high magnetisation. The hard part is coercivity: the phase is metastable, breaks down when heated (perhaps above about 200 C, est from published reviews), and making bulk material with fine, aligned grains is still being worked out.",
+  "how": "Others make it. We design the rotor so the magnet grade is an input, check the design with a lower coercivity, and keep the rotor cool if this material is used.",
+  "depends_on": [
+   "EM-005"
+  ],
+  "status": "Niron Magnetics opened a pilot plant of more than 5 t per year in Minneapolis in 2024 and broke ground on a 1,500 t per year plant in Sartell, Minnesota in September 2025, with production expected in 2027 (press releases, not opened). No independent performance data were published.",
+  "evidence": "maker's claim",
+  "gain": "Supply security. Strength and coercivity in a motor are not yet published.",
+  "cargo_effect_kg": null,
+  "limits": "Breaks down when hot, so the rotor must stay cool. Coercivity so far is low. A new material needs years of aircraft qualification.",
+  "conflicts": "Clashes with hot rotors (EM-002, EM-015) and with magnet-hungry designs (EM-001).",
+  "our_side": "piggyback",
+  "prepare_now": "Make the motor model accept any magnet curve, and keep a magnet-free option (EM-025) as the fallback.",
+  "free_test": "After V-12 passes, rerun a motor design in our own field solver in validation/V-12 (not yet trusted: it missed the blind Prius test on voltage and torque) with a magnet of half NdFeB's coercivity and check whether it survives a terminal short circuit without demagnetising.",
+  "later_test": "Buy samples once sold and have a laboratory measure their demagnetisation curves from 20 to 150 C.",
+  "kill": "Use it only for small motors if published grades cannot hold their strength at 120 C under our short-circuit field.",
+  "rights": "patented",
+  "rights_note": "The production process is likely patented by its maker (not checked). The open route is to buy magnets rather than make them, or to use ferrite or a wound-field rotor (EM-025). Needs a patent lawyer's check.",
+  "maturity": "lab",
+  "earliest_year": 2030,
+  "sources": [
+   {
+    "title": "Business Wire: Niron Magnetics breaks ground on rare-earth-free magnet facility (29 September 2025)",
+    "url": "https://www.businesswire.com/news/home/20250929097968/en/Niron-Magnetics-Changes-Game-by-Breaking-Ground-on-Rare-Earth-Free-Magnet-Facility",
+    "opened": false
+   },
+   {
+    "title": "University of Minnesota: startup breaks ground on first full-scale magnet facility",
+    "url": "https://research.umn.edu/units/techcomm/news/university-minnesota-startup-breaks-ground-first-full-scale-magnet-facility-minnesota",
+    "opened": false
+   },
+   {
+    "title": "Wikipedia: Iron nitride",
+    "url": "https://en.wikipedia.org/wiki/Iron_nitride",
+    "opened": false
+   }
+  ]
+ },
+ {
+  "id": "EM-005",
+  "name": "Segmented magnets under a non-conducting sleeve",
+  "breakthrough": "Rotor magnets cut into small insulated pieces and held by carbon fibre, so the flickering fields from slots and inverter switching cannot heat them.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "motor",
+  "today_limit": "Magnets conduct electricity. Slot openings and inverter switching ripple make the field at the rotor surface flicker at kilohertz, which drives eddy currents in each magnet and in any metal sleeve. In fast motors this rotor loss can overheat magnets even when total loss is small.",
+  "mechanism": "When a block is much smaller than the skin depth (the depth that alternating fields reach into a conductor), eddy loss per unit volume grows with the square of its width across the current path. Cutting a magnet into pieces a quarter as wide cuts that loss to roughly a sixteenth (est). A carbon-fibre sleeve has high electrical resistance, unlike titanium or nickel alloy sleeves, so it carries almost no eddy current.",
+  "how": "Segments a few millimetres wide, split both along and around the rotor, glued with thin epoxy that insulates them. Carbon-fibre sleeve (EM-006). Semi-closed slots to smooth the field, and high inverter switching frequency (EM-028) to cut current ripple.",
+  "depends_on": [
+   "EM-006",
+   "EM-028"
+  ],
+  "status": "Textbook practice in fast permanent-magnet machines (not checked against a named source in this study).",
+  "evidence": "study",
+  "gain": "Rotor eddy loss cut by perhaps 50 to 90% (est), which lets the rotor spin faster at higher frequency.",
+  "cargo_effect_kg": [
+   0,
+   30
+  ],
+  "limits": "Each glue line takes a little magnet volume, a few per cent. More parts and cost. The bonds must hold at full speed.",
+  "conflicts": "Small loss of magnet volume.",
+  "our_side": "ours",
+  "prepare_now": "Add rotor eddy loss with segment size as an input to our motor model.",
+  "free_test": "Find a published measurement of magnet loss against segment count, record our analytic prediction with its date, then read the measured result.",
+  "later_test": "Spin a segmented and an unsegmented small rotor in the same printed stator and compare rotor temperatures.",
+  "kill": "Not needed if whole magnets already lose under 0.1% of power at our frequencies, estimated at 0.5 to 2 kHz.",
+  "rights": "unknown",
+  "rights_note": "Segmentation is old public practice. Particular segment patterns may be patented. Needs a patent lawyer's check.",
+  "maturity": "in service",
+  "earliest_year": 2026,
+  "sources": [
+   {
+    "title": "Wikipedia: Eddy current",
+    "url": "https://en.wikipedia.org/wiki/Eddy_current",
+    "opened": false
+   },
+   {
+    "title": "Wikipedia: Skin effect",
+    "url": "https://en.wikipedia.org/wiki/Skin_effect",
+    "opened": false
+   }
+  ]
+ },
+ {
+  "id": "EM-006",
+  "name": "Pre-stressed carbon sleeve for fast rotors",
+  "breakthrough": "A carbon-fibre band wound tightly round the magnets lets the rotor surface run at 200 to 300 m/s, so a smaller motor gives the same power.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "motor",
+  "today_limit": "Power is torque times speed, and torque per unit of rotor volume is capped by how hard the magnetic field can pull across the gap (air-gap shear stress). Raising speed is the cheapest route to more kW/kg, but magnets are brittle and weak in tension, and the outward force grows with the square of surface speed.",
+  "mechanism": "In a thin spinning ring the hoop stress is density times surface speed squared. For NdFeB (about 7,500 kg/m3, est) at 250 m/s that is about 470 MPa (our sum), far more than the magnets can bear in tension. Carbon fibre carries roughly 1.5 to 2.5 GPa along its fibres in a wound composite at about 1,600 kg/m3 (est), so a band wound with pre-tension keeps the magnets squeezed against the hub even at full speed.",
+  "how": "Wind carbon fibre in epoxy (or PEEK for heat) under tension, or press-fit the sleeve with an interference of about 0.1 to 0.3% of radius (est). The sleeve is a few millimetres thick and adds to the magnetic gap. Design for magnets still in compression at 120% overspeed.",
+  "depends_on": [
+   "EM-005"
+  ],
+  "status": "H3X runs its HPDM-250 motor at 20,000 rpm and drives the output through a planetary gearbox (Hackaday report, 2020, not opened).",
+  "evidence": "maker's claim",
+  "gain": "Two to four times the surface speed of an unsleeved surface-magnet rotor (est). This is the main route to the 12 kW/kg that F2 assumes.",
+  "cargo_effect_kg": [
+   0,
+   120
+  ],
+  "limits": "Each millimetre of sleeve weakens the gap field. Epoxy creeps and loses pre-stress when hot. A burst at overspeed throws fragments, so the nacelle needs a containment zone.",
+  "conflicts": "Hot rotors (EM-002) relax the pre-stress. Not needed for direct drive (EM-018).",
+  "our_side": "both",
+  "prepare_now": "A hoop-stress sheet with temperature-dependent pre-stress, and a rotor burst zone drawn on the nacelle as for turbine discs.",
+  "free_test": "Predict with thick-cylinder (Lame) formulas the burst or separation speed of a published sleeved rotor spin test, then read the measured speed.",
+  "later_test": "Wind a sleeve on a small model motor rotor and spin it to overspeed inside a containment box.",
+  "kill": "The gain shrinks if the sleeve needed at 250 m/s and 200 C is thicker than about a third of the magnet thickness (est).",
+  "rights": "unknown",
+  "rights_note": "Sleeved rotors are old public practice in fast industrial machines. H3X marks its products patent pending. Needs a patent lawyer's check.",
+  "maturity": "ground demo",
+  "earliest_year": 2028,
+  "sources": [
+   {
+    "title": "Hackaday: 3D printed electric motor wants to take flight (H3X, 2020)",
+    "url": "https://hackaday.com/2020/11/18/3d-printed-electric-motor-wants-to-take-flight",
+    "opened": false
+   },
+   {
+    "title": "sUAS News: 250 kW in a 15 kg package, H3X HPDM-250 (2020)",
+    "url": "https://www.suasnews.com/2020/11/250kw-in-a-15kg-package-h3x-hpdm-250/",
+    "opened": false
+   }
+  ]
+ },
+ {
+  "id": "EM-007",
+  "name": "Thin cobalt-iron laminations for 2.3 T teeth",
+  "breakthrough": "Stator iron that carries about 15 to 20% more flux before saturating, in thin sheets that keep loss low at kilohertz, so the teeth and back iron shrink.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "motor",
+  "today_limit": "Silicon steel saturates near 2.0 T. Torque needs flux, so the teeth must be wide enough to carry it, and iron is a large part of the active mass.",
+  "mechanism": "Iron with about 49% cobalt and 2% vanadium saturates near 2.3 to 2.4 T (makers' data, est), because cobalt raises the average magnetic moment per atom. Eddy loss in a sheet grows with the square of thickness and frequency, so sheets of 0.1 mm instead of 0.35 mm cut that part of the loss by roughly ten times at the same flux and frequency (est).",
+  "how": "49Co-49Fe-2V alloy, 0.1 to 0.15 mm sheets, annealed after cutting because cutting damages the magnetic properties, bonded into a stack. Choose the anneal for strength in a rotor or for low loss in a stator.",
+  "depends_on": [
+   "ELE-010"
+  ],
+  "status": "Cobalt-iron alloys are a known material for high-performance generators (Wikipedia summary of electrical steel, not opened). No figure checked here.",
+  "evidence": "measured, source not read",
+  "gain": "10 to 20% less iron, or more torque from the same iron (est).",
+  "cargo_effect_kg": [
+   0,
+   30
+  ],
+  "limits": "Costly. Cobalt supply. Brittle. The strength-versus-loss anneal is a compromise.",
+  "conflicts": "Cobalt also needed by EM-002. Rival to EM-008 and EM-009.",
+  "our_side": "both",
+  "prepare_now": "Put B-H and loss curves in the model as inputs, with a cutting-damage factor.",
+  "free_test": "Fit a loss formula (Steinmetz) to a maker's cobalt-iron loss data at 400 Hz, predict 1 kHz, then compare with the maker's 1 kHz curve. The MagNet open data (ELE-010) may help.",
+  "later_test": "None needed.",
+  "kill": "Not worth the cost if it saves less than about 5 kg per motor at our design point (est).",
+  "rights": "expired",
+  "rights_note": "The iron-cobalt-vanadium alloy family (Permendur) is old public work from the early twentieth century. Particular processing may be patented. Needs a patent lawyer's check.",
+  "maturity": "in service",
+  "earliest_year": 2026,
+  "sources": [
+   {
+    "title": "Wikipedia: Electrical steel",
+    "url": "https://en.wikipedia.org/wiki/Electrical_steel",
+    "opened": false
+   }
+  ]
+ },
+ {
+  "id": "EM-008",
+  "name": "Steel with 6.5% silicon for kilohertz stators",
+  "breakthrough": "Electrical steel with 6.5% silicon, which resists eddy currents better and barely changes shape when magnetised, so stators can run at high frequency with less loss and less noise.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "motor",
+  "today_limit": "Ordinary motor steel has about 3% silicon. More silicon would cut loss, but it makes the steel too brittle to roll into thin sheet.",
+  "mechanism": "Silicon raises the steel's electrical resistance (from roughly 0.5 to 0.8 micro-ohm metres, est), which cuts eddy currents. At 6.5% the magnetostriction, the small change in shape as the steel is magnetised, is near zero, which lowers noise and stress-related loss. Makers avoid the rolling problem by adding silicon to thin sheet afterwards and diffusing it in.",
+  "how": "0.1 mm sheets in the stator. It saturates lower than cobalt-iron (about 1.8 T, est), so teeth stay a little wider.",
+  "depends_on": [
+   "ELE-010"
+  ],
+  "status": "Sold by at least one steelmaker (not checked against a named source in this study).",
+  "evidence": "maker's claim",
+  "gain": "Core loss at 1 to 2 kHz perhaps halved against 3% steel (est).",
+  "cargo_effect_kg": [
+   0,
+   15
+  ],
+  "limits": "Lower saturation than cobalt-iron. Brittle and costly.",
+  "conflicts": "Rival to EM-007 and EM-009.",
+  "our_side": "piggyback",
+  "prepare_now": "Keep steel grade as an input and compare loss and mass for each grade at our frequency.",
+  "free_test": "Predict this steel's loss at 1 kHz from the Steinmetz fit to its lower-frequency data and compare with the maker's sheet.",
+  "later_test": "None needed.",
+  "kill": "Drop it if cobalt-iron or amorphous cores give less mass plus loss at our design point.",
+  "rights": "unknown",
+  "rights_note": "The making process may be patented by its maker. Buying the steel avoids the question. Needs a patent lawyer's check.",
+  "maturity": "in service",
+  "earliest_year": 2026,
+  "sources": [
+   {
+    "title": "Wikipedia: Electrical steel",
+    "url": "https://en.wikipedia.org/wiki/Electrical_steel",
+    "opened": false
+   }
+  ]
+ },
+ {
+  "id": "EM-009",
+  "name": "Glassy-metal tape cores in an axial-flux stator",
+  "breakthrough": "Stator cores wound from amorphous or nanocrystalline metal ribbon 20 to 25 micrometres thick, losing far less than silicon steel at kilohertz, so fast many-pole motors stay efficient.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "motor",
+  "today_limit": "Iron loss in steel laminations grows quickly with frequency. Fast or many-pole motors run at 1 to 2 kHz, where steel loss can be a large share of motor loss (est).",
+  "mechanism": "Amorphous metal is cooled so fast, about a million kelvin per second, that its atoms freeze without forming crystals. With no crystal grains, it has very low hysteresis loss, and its high resistance plus very thin ribbon gives low eddy loss. Nanocrystalline ribbon is amorphous ribbon annealed to grow grains about 10 nanometres across, which lowers loss further.",
+  "how": "Axial-flux stators suit tape: wind the ribbon into a ring like a roll of tape, then cut the slots by water jet or spark erosion. Saturation is lower, about 1.5 T for iron-based amorphous and 1.2 T for nanocrystalline (est), so the cores need more area.",
+  "depends_on": [
+   "EM-010"
+  ],
+  "status": "Amorphous metal cores are in service in power distribution transformers (Wikipedia, not opened). Motor use was not checked.",
+  "evidence": "study",
+  "gain": "Core loss cut by perhaps 50 to 80% at 1 to 2 kHz, worth 0.5 to 1 point of motor efficiency (est).",
+  "cargo_effect_kg": [
+   10,
+   25
+  ],
+  "limits": "Lower saturation, so heavier cores at the same flux. Brittle after annealing. Cutting damages the ribbon. Less metal per volume (stacking factor about 0.8 to 0.9, est).",
+  "conflicts": "Rival to EM-007, which trades loss for flux.",
+  "our_side": "both",
+  "prepare_now": "Include a tape-core option in the axial-flux model with its lower saturation and stacking factor.",
+  "free_test": "Predict the no-load loss of a published amorphous-core motor from material data before reading its measurement.",
+  "later_test": "Cut a small slotted tape core and measure its loss against a laminated core at 1 kHz.",
+  "kill": "Drop it if, for the same mass, its lower flux costs more torque than its lower loss saves.",
+  "rights": "unknown",
+  "rights_note": "The basic amorphous alloys date from the 1970s. Newer alloys and cutting methods may be patented. Needs a patent lawyer's check.",
+  "maturity": "lab",
+  "earliest_year": 2030,
+  "sources": [
+   {
+    "title": "Wikipedia: Amorphous metal",
+    "url": "https://en.wikipedia.org/wiki/Amorphous_metal",
+    "opened": false
+   },
+   {
+    "title": "Wikipedia: Nanocrystalline material",
+    "url": "https://en.wikipedia.org/wiki/Nanocrystalline_material",
+    "opened": false
+   }
+  ]
+ },
+ {
+  "id": "EM-010",
+  "name": "Yokeless axial-flux motor with separate tooth coils",
+  "breakthrough": "An axial-flux motor in which each stator tooth is a separate wound piece with no iron ring joining them, which cuts iron and gives short paths for flux and heat.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "motor",
+  "today_limit": "Radial motors need a stator back-iron ring (yoke) to return the flux, and long end windings that carry current but make no torque. Both add weight and loss.",
+  "mechanism": "With a rotor disc on each side, flux crosses the first gap, runs straight along a tooth, crosses the second gap and returns through the other rotor, so the stator needs no yoke. Torque acts at the rotor's large radius over a wide disc, so it grows quickly with diameter, which suits short, wide motors. Each tooth coil is short and can be bathed in oil.",
+  "how": "For 1.4 MW (est): two rotor discs and one stator about 0.3 to 0.45 m across, laminated or pressed-powder teeth (EM-041), concentrated coils, oil flowing among the coils in a sealed stator (EM-013).",
+  "depends_on": [
+   "EM-013",
+   "EM-041",
+   "EM-028"
+  ],
+  "status": "YASA (UK) reported 750 kW short-term peak from a 12.7 kg axial-flux prototype, an unofficial 59 kW/kg, on 22 October 2025. It estimated, without measuring, 350 to 400 kW continuous, and did not say what the mass includes. An earlier prototype gave 550 kW from 13.1 kg in July 2025.",
+  "evidence": "maker's claim",
+  "gain": "YASA's own continuous estimate gives 28 to 31 kW/kg for the motor alone (our arithmetic). Paired with a 20 kW/kg inverter (EM-028), that is about 12 kW/kg for the two together, close to the F2 assumption (our sum).",
+  "cargo_effect_kg": [
+   0,
+   120
+  ],
+  "limits": "Strong axial pull between rotor and stator. The rotor is hard to cool. A car motor's duty is minutes of full power, not an hour of climb. The mass basis is unknown.",
+  "conflicts": "Medium to high speed, so it still needs a gearbox at 1,200 rpm (EM-017) or a much larger version for direct drive (EM-018).",
+  "our_side": "piggyback",
+  "prepare_now": "Leave room in the nacelle for a disc-shaped motor of large diameter and short length.",
+  "free_test": "Predict the continuous power of YASA's 12.7 kg prototype from a thermal model with stated assumptions, save it with a date, and compare when YASA publishes a measured continuous rating.",
+  "later_test": "None planned.",
+  "kill": "If the measured continuous rating, with housing and cooling, is under 15 kW/kg for the motor alone, 12 kW/kg for motor and inverter needs another route.",
+  "rights": "patented",
+  "rights_note": "YASA holds patents on its yokeless segmented design (numbers not checked). Axial-flux motors with a stator yoke are old public work and would be the open route, at some weight cost. Needs a patent lawyer's check.",
+  "maturity": "ground demo",
+  "earliest_year": 2029,
+  "sources": [
+   {
+    "title": "YASA press release: unofficial 59 kW/kg record, 750 kW peak from 12.7 kg (22 October 2025)",
+    "url": "https://yasa.com/news/yasa-smashes-own-unofficial-power-density-world-record-pushing-state-of-the-art-electric-motor-to-staggering-new-59kw-kg-benchmark/",
+    "opened": true
+   },
+   {
+    "title": "Electrek: YASA axial flux motor, 550 kW from 13.1 kg (July 2025)",
+    "url": "https://electrek.co/2025/07/17/yasas-axial-flux-motor-achieved-an-unofficial-world-record-doubling-industry-benchmarks/",
+    "opened": false
+   },
+   {
+    "title": "Wikipedia: Axial flux motor",
+    "url": "https://en.wikipedia.org/wiki/Axial_flux_motor",
+    "opened": false
+   }
+  ],
+  "checker_note": "Checked against the YASA release (opened): 750 kW short peak from 12.7 kg on a prototype, continuous 350 to 400 kW is YASA's estimate, mass basis not stated, no independent check. No change needed."
+ },
+ {
+  "id": "EM-011",
+  "name": "Litz and transposed strands against kilohertz copper loss",
+  "breakthrough": "Windings made of many thin, insulated, transposed strands, so kilohertz currents share evenly and the copper's AC loss stays close to its DC loss.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "motor",
+  "today_limit": "At high frequency, current crowds to the surface of a conductor (skin effect) and to the strands nearest the slot opening (proximity effect). The skin depth in warm copper is about 2 mm at 1 kHz (our sum), so solid bars thicker than that have much higher AC resistance.",
+  "mechanism": "Splitting the conductor into strands thinner than the skin depth lets current fill each strand. Transposing them, so that each strand takes every position in the bundle in turn along its length, makes every strand link the same magnetic flux, so currents divide equally and no current circulates between strands.",
+  "how": "Strands of 0.1 to 0.3 mm in a transposed bundle (Litz wire), or a Roebel bar, an old method for large generators in which flat strands are woven along the slot. The cost is more insulation in the slot: copper fill falls from roughly 0.5 to 0.6 to about 0.35 to 0.45 (est).",
+  "depends_on": [
+   "EM-014"
+  ],
+  "status": "Litz wire is standard in high-frequency transformers and inductors (Wikipedia, not opened). Its use in aircraft motors was not checked.",
+  "evidence": "measured, source not read",
+  "gain": "AC resistance close to DC resistance (factor 1.0 to 1.2) instead of 2 to 5 for solid bars at kilohertz (est). Worth 0.5 to 2 points of motor efficiency at high frequency (est).",
+  "cargo_effect_kg": [
+   10,
+   45
+  ],
+  "limits": "Less copper per slot. Heat must cross many insulation layers. Costly to make and to terminate.",
+  "conflicts": "Rival to hollow conductors (EM-012). Cold aluminium (EM-034) needs even finer strands.",
+  "our_side": "ours",
+  "prepare_now": "Add strand size and transposition to the winding loss model.",
+  "free_test": "Predict the AC-to-DC resistance ratio of a published Litz winding at several frequencies with Dowell's analytic method, then compare with its measurement.",
+  "later_test": "Wind a small coil from solid and from Litz wire and measure AC resistance from 100 Hz to 5 kHz with a meter.",
+  "kill": "Drop it where the frequency is low enough that solid conductors lose less overall, for example in slow direct-drive motors.",
+  "rights": "expired",
+  "rights_note": "Litz wire and the Roebel bar are old public work. Specific machine layouts may still be patented. Needs a patent lawyer's check.",
+  "maturity": "in service",
+  "earliest_year": 2026,
+  "sources": [
+   {
+    "title": "Wikipedia: Litz wire",
+    "url": "https://en.wikipedia.org/wiki/Litz_wire",
+    "opened": false
+   },
+   {
+    "title": "Wikipedia: Skin effect",
+    "url": "https://en.wikipedia.org/wiki/Skin_effect",
+    "opened": false
+   },
+   {
+    "title": "Wikipedia: Proximity effect",
+    "url": "https://en.wikipedia.org/wiki/Proximity_effect_(electromagnetism)",
+    "opened": false
+   }
+  ]
+ },
+ {
+  "id": "EM-012",
+  "name": "Coolant flowing through the conductors",
+  "breakthrough": "Coolant flowing inside or between the winding conductors removes heat with almost no insulation in the way, so current density can rise two to three times.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "motor",
+  "today_limit": "In most motors the winding's heat crosses insulation, slot liner and stator iron to reach a cooling jacket. Insulation conducts heat poorly (about 0.2 W per metre-kelvin, est), so it sets the highest continuous current density, roughly 5 to 10 A/mm2 (est).",
+  "mechanism": "Copper loss grows with the square of current density, and the allowed current density is set by the thermal resistance between copper and coolant. Coolant touching the conductor, inside hollow tubes or in channels between conductors, cuts that resistance by around ten times (est), so current density can reach perhaps 20 to 30 A/mm2 at the same temperature (est). Large power-station generators have long cooled their stator bars with water flowing through hollow conductors.",
+  "how": "Dielectric oil or a synthetic dielectric fluid in channels between formed conductors, or hollow copper or aluminium tubes carrying deionised water-glycol with insulating hoses at the ends. Printed conductors with built-in channels are another route (ELE-005). Count the pump power: every point of cooling power costs about 22 kg of cargo.",
+  "depends_on": [
+   "EM-011",
+   "EM-014",
+   "ELE-005"
+  ],
+  "status": "Water-cooled hollow stator conductors are used in large hydrogen-cooled turbo-generators in power stations (Wikipedia, not opened).",
+  "evidence": "measured, source not read",
+  "gain": "Two to three times the current density (est). Active mass down 20 to 40% (est).",
+  "cargo_effect_kg": [
+   20,
+   80
+  ],
+  "limits": "Pump power and pressure loss. A coolant leak inside a high-voltage winding. Hollow tubes carry less copper per slot area, and large conductors have more AC loss.",
+  "conflicts": "Large conductors clash with the fine strands of EM-011 at high frequency.",
+  "our_side": "both",
+  "prepare_now": "Model slot cooling with conductor-to-coolant thermal resistance as an input, and include pump power in the cooling budget.",
+  "free_test": "Predict the temperature rise of a published directly cooled winding test from its flow rate and current with a hand heat-transfer model, then read the measured rise.",
+  "later_test": "Print a short slot section with channels, pass oil through it with heated wire inside, and measure temperature against current.",
+  "kill": "Drop it if pump power plus the extra loss from large conductors costs more cargo than the lighter motor saves.",
+  "rights": "expired",
+  "rights_note": "Hollow water-cooled conductors are old public work in power generation. Newer aircraft layouts may be patented. Needs a patent lawyer's check.",
+  "maturity": "in service",
+  "earliest_year": 2028,
+  "sources": [
+   {
+    "title": "Wikipedia: Hydrogen-cooled turbo generator",
+    "url": "https://en.wikipedia.org/wiki/Hydrogen-cooled_turbo_generator",
+    "opened": false
+   }
+  ]
+ },
+ {
+  "id": "EM-013",
+  "name": "Flooded stator sealed behind a thin can",
+  "breakthrough": "A thin sleeve sealed in the air gap separates the spinning rotor from a stator flooded with dielectric oil, so the windings are cooled on every surface and the motor is sealed against salt spray.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "motor",
+  "today_limit": "Spray-cooled and air-cooled motors are open to the air. On a seaplane, salt spray corrodes parts and leaves conductive tracks across insulation, and air-cooled designs such as ELE-001 draw air through the gap.",
+  "mechanism": "Oil wetting every surface of the coils gives a large area for heat to leave. The can keeps oil out of the gap, so the rotor does not churn it and lose power to drag. A non-metallic can, of glass or carbon composite or ceramic, avoids the eddy currents that a metal can would carry.",
+  "how": "A composite can about 0.5 to 1.5 mm thick (est), which adds to the magnetic gap. Oil circulates through a heat exchanger shared with the inverters. The rotor is cooled separately through the shaft. Pressure relief and oil level sensing.",
+  "depends_on": [
+   "EM-014",
+   "EM-032"
+  ],
+  "status": "Canned motors are used in sealed pumps (not checked against a named source in this study). No aircraft motor of this type was checked. The MIT source listed describes an air-cooled machine; it is a point of comparison and does not show a canned stator.",
+  "evidence": "study",
+  "gain": "Perhaps 15 to 25 A/mm2 continuous (est) and a sealed motor for salt air.",
+  "cargo_effect_kg": [
+   10,
+   50
+  ],
+  "limits": "The can widens the gap and weakens the field. A cracked can floods the gap. Oil adds weight and is flammable.",
+  "conflicts": "Rival to EM-012. The thicker gap costs torque (EM-006 also adds gap).",
+  "our_side": "ours",
+  "prepare_now": "Add a can thickness to the motor gap in the model and list salt-spray paths for each cooling option.",
+  "free_test": "Predict the extra gap loss of field strength for a 1 mm can in a published motor geometry with the field solver, once V-12 passes.",
+  "later_test": "Run a sealed, oil-flooded model aircraft motor in salt fog next to an open one and compare insulation resistance after 100 hours.",
+  "kill": "Drop it if the can's gap penalty costs more torque per kg than the better cooling gains.",
+  "rights": "unknown",
+  "rights_note": "Canned motors are old public work in pumps. Aircraft versions may be patented. Needs a patent lawyer's check.",
+  "maturity": "lab",
+  "earliest_year": 2029,
+  "sources": [
+   {
+    "title": "MIT 2026: thermal performance of an all-air-cooled 1 MW electric machine",
+    "url": "https://dspace.mit.edu/handle/1721.1/178869",
+    "opened": false
+   }
+  ],
+  "checker_note": "Status now says the only source is about an air-cooled machine, not a canned one."
+ },
+ {
+  "id": "EM-014",
+  "name": "Insulation that conducts heat",
+  "breakthrough": "Slot liners, coatings and potting filled with boron nitride or alumina conduct heat five to ten times better than plain resin, so windings run cooler at the same current.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "motor",
+  "today_limit": "Plain epoxy and polyimide conduct about 0.2 W per metre-kelvin (est), about two thousand times less than copper's 400. In most motors, the insulation layers hold most of the temperature drop between copper and coolant.",
+  "mechanism": "Hexagonal boron nitride platelets conduct heat very well along their plane (hundreds of W per metre-kelvin, est) yet do not conduct electricity. Packed into resin densely enough to touch one another, they form continuous heat paths, raising the composite to perhaps 1 to 3 W per metre-kelvin (est) while keeping its electrical strength.",
+  "how": "40 to 60% filler by volume in vacuum-impregnated resin, with platelets aligned across the slot liner if possible. Avoid air bubbles, which spark at altitude (EM-033).",
+  "depends_on": [
+   "EM-033"
+  ],
+  "status": "Filled potting compounds of this kind are sold for electronics (not checked against a named source in this study).",
+  "evidence": "maker's claim",
+  "gain": "20 to 40% less thermal resistance from copper to coolant, so 10 to 20% more current (est).",
+  "cargo_effect_kg": [
+   10,
+   40
+  ],
+  "limits": "Filler thickens the resin, which traps voids. Filler-to-resin bonds are weak, and heat cycling can crack them.",
+  "conflicts": "Voids clash with partial-discharge limits (EM-033).",
+  "our_side": "both",
+  "prepare_now": "Make insulation conductivity an input to the winding thermal model and see how much it moves kW/kg.",
+  "free_test": "Predict the composite conductivity of a published boron nitride resin from filler fraction with a standard mixing model, then compare with its measurement.",
+  "later_test": "Pot two identical small coils, one in plain epoxy and one in filled epoxy, and compare temperature at the same current.",
+  "kill": "Drop it if voids from the thicker resin lower the partial-discharge onset below our design margin.",
+  "rights": "unknown",
+  "rights_note": "Many filled-resin formulas are patented. Buying a commercial compound is the simple route. Needs a patent lawyer's check.",
+  "maturity": "lab",
+  "earliest_year": 2027,
+  "sources": [
+   {
+    "title": "Wikipedia: Boron nitride",
+    "url": "https://en.wikipedia.org/wiki/Boron_nitride",
+    "opened": false
+   }
+  ]
+ },
+ {
+  "id": "EM-015",
+  "name": "Windings that run at 250 to 300 C",
+  "breakthrough": "Windings insulated with polyimide or ceramic coatings that survive 250 to 300 C, so even a 160 C coolant can carry their heat away with a small radiator.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "radiator",
+  "today_limit": "Common motor insulation is rated 180 to 220 C (est). With 160 C coolant shared with hot fuel cells, the winding would sit only 20 to 60 K above its coolant, so the motor would need a separate cool loop and radiator.",
+  "mechanism": "Insulation ages through chemical reactions whose rate roughly doubles every 8 to 10 K (a common rule of thumb, est). Polyimide films and ceramic-coated or glass-sleeved wire use materials that start breaking down at much higher temperature. A larger temperature difference pushes the same heat through a smaller cooler. Copper's resistance rises 0.39% per kelvin, so at 250 C it is about 1.9 times its 20 C value and 37% above its value at 120 C (our sum).",
+  "how": "Polyimide-coated wire (class 240) or ceramic-coated wire for over 300 C, mica tapes, and nickel-plated copper or a sealed, dry atmosphere because bare copper oxidises above about 200 C (est). Pair with hot magnets (EM-002) and hot-rated bearings and grease.",
+  "depends_on": [
+   "EM-002",
+   "EM-014",
+   "EM-026"
+  ],
+  "status": "Polyimide film insulation is in wide service (Wikipedia, not opened). We found no aircraft propulsion motor that publishes windings this hot.",
+  "evidence": "measured, source not read",
+  "gain": "Lets motors share the 160 C fuel cell loop, at about 30 to 40% more copper loss (our sum).",
+  "cargo_effect_kg": [
+   -20,
+   30
+  ],
+  "limits": "More copper loss. Hot windings heat the magnets. Oxidation. Bearings and lubricant must also take the heat.",
+  "conflicts": "Opposite route to cold windings (EM-034). Clashes with iron nitride magnets (EM-004).",
+  "our_side": "both",
+  "prepare_now": "Compare in our sums one hot shared loop against a separate cool motor loop, counting copper loss, radiator, pump and drag.",
+  "free_test": "Predict the life of a polyimide winding at 250 C from its published temperature index with the doubling rule, then compare with a published ageing test.",
+  "later_test": "Age a few small hot-rated coils in an oven and measure insulation resistance over time.",
+  "kill": "Drop it if the extra copper loss costs more cargo than the separate loop and radiator it removes.",
+  "rights": "expired",
+  "rights_note": "Polyimide insulation dates from the 1960s and is old public work. Newer ceramic coatings may be patented. Needs a patent lawyer's check.",
+  "maturity": "lab",
+  "earliest_year": 2029,
+  "sources": [
+   {
+    "title": "Wikipedia: Polyimide",
+    "url": "https://en.wikipedia.org/wiki/Polyimide",
+    "opened": false
+   }
+  ]
+ },
+ {
+  "id": "EM-016",
+  "name": "Short takeoff and engine-failure ratings from stored heat",
+  "breakthrough": "Motors sized for climb power, with takeoff and one-engine-out power supplied for 5 and 2.5 minutes from the heat capacity of copper, iron and a melting wax-like material, as turbine engines already have short ratings.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "motor",
+  "today_limit": "AP-026 sizes each motor and inverter to 1,392 kW, about the rating of the turboprop it replaces (our reading of its parts list: 232 kg at 12 kW/kg). Rated continuously, the motor carries mass and cooling it needs only for minutes.",
+  "mechanism": "Winding temperature lags behind load because metal stores heat. At 20 A/mm2 copper with no cooling warms about 3 K per second (our sum), so copper alone buys under a minute. A phase-change material (PCM) that melts just above the coolant temperature, in contact with end windings or housing, absorbs heat while staying at its melting point. About 10 kg of a sugar-alcohol PCM would absorb the extra 3.4 MJ of a 5-minute 25% overload on one motor (our sum, est). EASA's data sheet for the certified ENGINeUS 100 motor already lists a 5-minute rating of 125 kW above its 114 kW continuous rating.",
+  "how": "Continuous rating near 80% (1,114 kW per motor, est) and 5-minute rating at 125%. Inverters are still sized for the peak current, because transistors store little heat. A temperature model in the controller enforces time limits (EM-027).",
+  "depends_on": [
+   "EM-027",
+   "EM-028",
+   "ELE-003"
+  ],
+  "status": "Short ratings above the continuous one are certified. EASA's type certificate data sheet E.251 for Safran's ENGINeUS 100 (24 January 2025) lists 114 kW maximum continuous and 125 kW for 5 minutes at takeoff, allowed only if the motor is no warmer than 70 C when the rating starts, with 185 C as the motor limit. It also lists a 4-minute emergency rating with the motor allowed to 240 C (opened). Both show stored heat being used as a rating. Use of a PCM in propulsion motors was not checked.",
+  "evidence": "measured",
+  "gain": "If only the motor shrinks with its continuous rating, and the motor is about 60% of the 116 kg motor-and-inverter pair (est), rating it at 1,114 kW continuous saves about 14 kg per side (our sum), less about 10 kg of PCM and pockets if PCM is used. A smaller cooling loop adds to the saving.",
+  "cargo_effect_kg": [
+   0,
+   30
+  ],
+  "limits": "PCM conducts heat poorly and must re-freeze between flights. Hot days with quick turnarounds. If climb needs near takeoff power for 15 minutes, little is gained.",
+  "conflicts": "With a hot shared coolant (EM-015), the PCM must melt above the coolant temperature.",
+  "our_side": "ours",
+  "prepare_now": "Write F2's power profile from the performance model and find how long each motor power level is needed.",
+  "free_test": "Build a two-node thermal model of the ENGINeUS 100 from public data and predict its 5-minute to continuous ratio before comparing with the data sheet.",
+  "later_test": "Fit a PCM pocket to a model aircraft motor and log winding temperature through a timed overload.",
+  "kill": "Little to gain if F2's climb needs 95% or more of takeoff power for over 10 minutes.",
+  "rights": "unknown",
+  "rights_note": "Short engine ratings are long-standing public certification practice. PCM cooling of motors may be patented. Needs a patent lawyer's check.",
+  "maturity": "in service",
+  "earliest_year": 2028,
+  "sources": [
+   {
+    "title": "EASA type certificate data sheet E.251, ENGINeUS 100 (issue 01, 24 January 2025)",
+    "url": "https://www.easa.europa.eu/sites/default/files/dfu/tcds_e.251_-_engineus100_series_0.pdf",
+    "opened": true
+   },
+   {
+    "title": "AIN: EASA certifies Safran's 125 kW ENGINeUS 100 electric motor (4 February 2025)",
+    "url": "https://ainonline.com/aviation-news/air-transport/2025-02-04/easa-certifies-safrans-125-kilowatt-engineus-100-electric",
+    "opened": false
+   },
+   {
+    "title": "Wikipedia: Phase-change material",
+    "url": "https://en.wikipedia.org/wiki/Phase-change_material",
+    "opened": false
+   }
+  ],
+  "checker_note": "Opened the EASA data sheet: 114 kW continuous and 125 kW for 5 minutes confirmed, plus the 70 C starting-temperature condition that shows the stored-heat mechanism. Status rewritten and source marked opened."
+ },
+ {
+  "id": "EM-017",
+  "name": "Fast motor with a light planetary gearbox",
+  "breakthrough": "A motor spinning at 10,000 to 20,000 rpm drives the propeller at about 1,200 rpm through one or two planetary stages, so the motor needs about a tenth of the torque and much less active material.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "motor",
+  "today_limit": "Motor mass grows with torque, not with power. At an estimated 1,200 rpm propeller speed, 1,392 kW is 11.1 kN m. At 12,000 rpm it is 1.1 kN m (our sums).",
+  "mechanism": "Torque is the air-gap shear stress times the rotor's surface area times its radius, so for a given cooling the active mass grows with torque. Spinning faster divides torque in proportion. A planetary gearbox shares the load among several planet gears, so it is compact, and each well-lubricated stage loses perhaps 0.5 to 1% (est). The best ratio balances falling motor mass against gearbox mass, loss and rotor stress (EM-006).",
+  "how": "A ratio of 10 to 17 in one or two stages (est), case-hardened steel gears, jet oil that also cools the motor's rotor. The gearbox carries propeller thrust and bending loads through its own bearings.",
+  "depends_on": [
+   "EM-006",
+   "EM-011",
+   "EM-028",
+   "EM-040"
+  ],
+  "status": "E-Mobility Engineering lists H3X's HPDM-250 at 200 kW continuous and 250 kW peak for 18.7 kg, including a single-stage planetary gearbox and a silicon carbide inverter, with the motor at 20,000 rpm and the output shaft at up to 2,975 rpm (opened). That is about 10.7 kW/kg continuous (our arithmetic). H3X's own site gives 12 kW/kg (not opened). Hackaday reported in 2020 a 15 kg unit before its gearbox was added (not opened).",
+  "evidence": "maker's claim",
+  "gain": "About 10.7 to 12 kW/kg with gearbox and inverter at 200 kW (maker's claim). Scaling to 1.4 MW is untested.",
+  "cargo_effect_kg": [
+   0,
+   120
+  ],
+  "limits": "Gearbox loss of 1 to 2% costs 22 to 44 kg of cargo (our sensitivity). Gears and bearings wear and need oil. A tooth fracture is one more failure mode. Gear noise.",
+  "conflicts": "Rival to direct drive (EM-018), magnetic gears (EM-019) and traction drives (EM-020).",
+  "our_side": "both",
+  "prepare_now": "Sweep gear ratio in a sizing sheet that adds motor, gearbox and loss as cargo.",
+  "free_test": "Predict the mass of a published planetary aircraft gearbox from its power, speeds and a public weight correlation, then compare with its stated weight.",
+  "later_test": "None planned.",
+  "kill": "Drop it if, at 1.4 MW, motor plus gearbox plus the cargo cost of gearbox loss beats direct drive by under 30 kg.",
+  "rights": "patented",
+  "rights_note": "H3X marks its products patent pending. Planetary gearboxes and fast permanent-magnet motors are old public work, so our own design from public methods is the open route. Needs a patent lawyer's check.",
+  "maturity": "ground demo",
+  "earliest_year": 2028,
+  "sources": [
+   {
+    "title": "sUAS News: 250 kW in a 15 kg package, H3X HPDM-250 (2020)",
+    "url": "https://www.suasnews.com/2020/11/250kw-in-a-15kg-package-h3x-hpdm-250/",
+    "opened": false
+   },
+   {
+    "title": "Hackaday: 3D printed electric motor wants to take flight (H3X, 2020)",
+    "url": "https://hackaday.com/2020/11/18/3d-printed-electric-motor-wants-to-take-flight",
+    "opened": false
+   },
+   {
+    "title": "E-Mobility Engineering: H3X HPDM-250 specification",
+    "url": "https://www.emobility-engineering.com/h3x/",
+    "opened": true
+   },
+   {
+    "title": "H3X company website",
+    "url": "https://www.h3x.tech",
+    "opened": false
+   }
+  ],
+  "checker_note": "Opened the E-Mobility Engineering page: the 18.7 kg includes the gearbox and inverter, so the 10.7 kW/kg figure is for the complete unit. Status rewritten."
+ },
+ {
+  "id": "EM-018",
+  "name": "Direct drive at propeller speed",
+  "breakthrough": "A large-diameter, many-pole motor turns the propeller directly at about 1,200 rpm, removing the gearbox, its oil, its loss and its failure modes.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "motor",
+  "today_limit": "The motor must make 11.1 kN m (our sum). At 60 kPa of air-gap shear stress, a rotor of 0.35 m radius needs 0.24 m of length, and at 30 kPa it needs 0.48 m (our sums, shear stresses est). The active parts are heavier than a geared motor's.",
+  "mechanism": "Torque grows with rotor radius squared times length, so a ring motor with its active material at large radius and a light, hollow centre raises torque per kg. Many poles, 30 to 60, keep the iron thin because each pole carries less flux. At 1,200 rpm and 40 poles the frequency is only 400 Hz (our sum), so iron and AC losses stay low.",
+  "how": "An outer-rotor ring motor 0.7 to 0.9 m across (est), with a carbon-fibre structure and a liquid-cooled stator ring, fitted inside the nacelle behind the spinner. Propeller bending loads must not close the magnetic gap.",
+  "depends_on": [
+   "EM-012",
+   "EM-013",
+   "EM-024"
+  ],
+  "status": "Illinois reported on 8 September 2026 that the CHEETA motor, with a REBCO superconducting rotor cooled by a Stirling cryocooler and a cryo-resistive stator cooled by liquid nitrogen, ran at 1,500 rpm in its public demonstration and up to 2,400 rpm and 400 N m in later tests, at 30 to 50 kW and 25 kW/kg (opened). Safran's ENGINeUS 100 is an EASA-certified direct-drive motor with built-in electronics: 114 kW continuous at about 1,900 to 2,300 rpm for 51.6 kg dry, about 2.2 kW/kg, air cooled (type certificate data sheet E.251, opened). A Japanese national project confirmed 250 kW as a generator at 2,500 rpm (CEC/ICMC 2025, not opened). No megawatt direct-drive aircraft motor weight was checked.",
+  "evidence": "study",
+  "gain": "No gearbox loss, which is worth 22 to 44 kg (our sensitivity), against a heavier motor, perhaps 1.5 to 2.5 times the active mass of a geared one (est).",
+  "cargo_effect_kg": [
+   -120,
+   40
+  ],
+  "limits": "Torque density. A large diameter widens the nacelle and adds drag. Propeller gyroscopic and bending loads act on the motor's gap.",
+  "conflicts": "Rival to EM-017. Supported by superconducting rotors (EM-036, EM-037), which raise torque at low speed.",
+  "our_side": "both",
+  "prepare_now": "Draw a nacelle cross-section that could hold either a 0.8 m ring motor or a geared motor.",
+  "free_test": "Size a 1.4 MW, 1,200 rpm ring motor and a geared motor with the same cooling in a sizing sheet and compare total cargo effect, then check our shear-stress assumption against published motors' torque and size.",
+  "later_test": "None planned.",
+  "kill": "Drop it if the two direct-drive motors together weigh more than about 40 kg above two geared motors with their gearboxes, since gearbox loss is worth 22 to 44 kg of cargo (est).",
+  "rights": "open",
+  "rights_note": "Direct-drive propeller motors are old public work. Particular designs may be patented. Needs a patent lawyer's check.",
+  "maturity": "ground demo",
+  "earliest_year": 2030,
+  "sources": [
+   {
+    "title": "Illinois ECE: CHEETA tests fully cryogenic powertrain motor (8 September 2026)",
+    "url": "https://ece.illinois.edu/news/cheeta-tests-fully-cryogenic-powertrain-motor",
+    "opened": true
+   },
+   {
+    "title": "CEC/ICMC 2025: Japanese national project, 400 kW class superconducting machine",
+    "url": "https://indico.cern.ch/event/1431974/contributions/6396783",
+    "opened": false
+   },
+   {
+    "title": "EASA type certificate data sheet E.251, ENGINeUS 100 (issue 01, 24 January 2025)",
+    "url": "https://www.easa.europa.eu/sites/default/files/dfu/tcds_e.251_-_engineus100_series_0.pdf",
+    "opened": true
+   }
+  ],
+  "checker_note": "CHEETA figures checked (opened). Added the certified ENGINeUS 100 as a flown-class direct-drive example at propeller speed, with its low kW/kg."
+ },
+ {
+  "id": "EM-019",
+  "name": "Motor with a magnetic gear inside it",
+  "breakthrough": "A motor with a magnetic gear built in, so the propeller shaft turns slowly with high torque while the working magnets spin fast, with no touching teeth.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "motor",
+  "today_limit": "Toothed gears need oil, wear and can jam. Direct drive is heavy.",
+  "mechanism": "A ring of steel pole pieces between two magnet rings breaks up the magnetic field, so a fast inner field with few poles locks onto a slow outer ring with many poles. The gear ratio is the ratio of their pole pairs. In a pseudo direct drive, the stator winding drives the fast inner field directly and torque comes out on the slow ring. An overload makes it slip instead of break (old card WLD-041).",
+  "how": "For example 4 pole pairs inside and 40 or more outside, a ratio of about 10. Magnets on both rings, pole pieces held in a composite cage.",
+  "depends_on": [
+   "WLD-041",
+   "EM-005"
+  ],
+  "status": "NASA slides of 2019 report measured efficiency above 98.7% at high speed for its third concentric magnetic gear prototype, rated 52.8 kW at a 4.83:1 ratio, and a later 2019 Vertical Flight Society paper gives above 98.3% measured and above 99.5% extrapolated at low speed (search summaries, not opened). NASA slides of 2023 note that magnetic gears are temperature sensitive and that most research has aimed at volume, while aircraft need low mass and high efficiency (search summary, not opened). A Sheffield thesis designed a fault-tolerant pseudo direct drive for flight-control actuators.",
+  "evidence": "study",
+  "gain": "Unknown for propulsion. It might match a geared motor's mass without oil (est).",
+  "cargo_effect_kg": [
+   -60,
+   40
+  ],
+  "limits": "Uses much magnet material. Torque falls as magnets warm. A pseudo direct drive draws more current for its power (low power factor), so the inverter grows. Loss in the pole pieces.",
+  "conflicts": "Magnet supply (EM-004). Rival to EM-017 and EM-020.",
+  "our_side": "piggyback",
+  "prepare_now": "Keep it in the gear-ratio sweep as an option with its inverter penalty.",
+  "free_test": "Predict the torque of NASA's published magnetic gear prototype from its geometry in our field solver once V-12 passes, then read the measured torque.",
+  "later_test": "Print a small magnetic gear with bought magnets and measure slip torque.",
+  "kill": "Drop it if, with its larger inverter counted, it is heavier than a geared motor at 1.4 MW.",
+  "rights": "patented",
+  "rights_note": "Magnomatics, named in the Sheffield thesis, works on pseudo direct drives and likely holds patents (not checked). Coaxial magnetic gears in older public work may give an open route. Needs a patent lawyer's check.",
+  "maturity": "lab",
+  "earliest_year": 2032,
+  "sources": [
+   {
+    "title": "NASA 2023: magnetic gears for electrified aircraft (Scheidler)",
+    "url": "https://ntrs.nasa.gov/api/citations/20230012310/downloads/2023EnergyMobilityScheidlerFinal.pdf",
+    "opened": false
+   },
+   {
+    "title": "NASA: results of the magnetic gear programme to date",
+    "url": "https://ntrs.nasa.gov/citations/20190033112",
+    "opened": false
+   },
+   {
+    "title": "University of Sheffield PhD thesis: fault-tolerant pseudo direct drive motor for flight control",
+    "url": "https://etheses.whiterose.ac.uk/24379",
+    "opened": false
+   },
+   {
+    "title": "Wikipedia: Magnetic gear",
+    "url": "https://en.wikipedia.org/wiki/Magnetic_gear",
+    "opened": false
+   },
+   {
+    "title": "NASA 2019: high speed testing of a high efficiency concentric magnetic gear (Scheidler, Cameron and Tallerico)",
+    "url": "https://ntrs.nasa.gov/citations/20190025467",
+    "opened": false
+   }
+  ],
+  "checker_note": "Magnetic gear efficiency traced by search to NASA's third prototype (52.8 kW, 4.83:1): above 98.7% in 2019 slides, above 98.3% measured in a later paper. Status and source corrected."
+ },
+ {
+  "id": "EM-020",
+  "name": "Roller traction drive instead of gear teeth",
+  "breakthrough": "A reduction drive without teeth, in which smooth steel rollers pressed together pass torque through a thin oil film that turns almost solid under pressure, giving a quiet, high-ratio single stage.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "chain",
+  "today_limit": "Gear teeth make noise and need two stages above a ratio of about 10. Their efficiency at part load can fall.",
+  "mechanism": "Traction oils grow enormously more viscous under the 1 to 3 GPa pressure in a rolling contact (est). In the few microseconds a point spends in the contact, the oil behaves like a solid and carries shear force. Nasvytis's multiroller planetary design stacks rows of rollers to reach a high ratio in one stage.",
+  "how": "Ratio up to about 15 in one stage. Loading cams that press the rollers harder as torque rises keep slip low at part load.",
+  "depends_on": [
+   "EM-017"
+  ],
+  "status": "NASA Lewis tested Nasvytis multiroller traction drives up to 73,000 rpm and 180 kW, with a nominal peak efficiency of 94 to 96% (Loewenthal, Anderson and Rohn, 1980, read). A related NASA report found higher part-load efficiency and less noise than a comparable planetary gear.",
+  "evidence": "measured",
+  "gain": "Quieter and simpler, with good part-load efficiency. Peak efficiency measured in 1980 was below a good gear stage (est 98.5 to 99.5%).",
+  "cargo_effect_kg": [
+   -110,
+   0
+  ],
+  "limits": "High roller loads need large bearings. Some slip and rolling loss always remain. Traction oil behaviour in cold soak.",
+  "conflicts": "Rival to EM-017 and EM-019.",
+  "our_side": "piggyback",
+  "prepare_now": "Keep it as a gear-ratio option. Search for modern traction-fluid results.",
+  "free_test": "Predict the 1980 drive's efficiency at part load from a simple slip and rolling-loss model, then compare with NASA's published curves.",
+  "later_test": "None planned.",
+  "kill": "Drop it for main propulsion unless a published traction drive shows over 98% at full load.",
+  "rights": "expired",
+  "rights_note": "The NASA work and Nasvytis designs date from the 1970s and 1980s, so their patents have expired by age. Needs a patent lawyer's check.",
+  "maturity": "ground demo",
+  "earliest_year": 2032,
+  "sources": [
+   {
+    "title": "Loewenthal, Anderson and Rohn, NASA Lewis 1980: Evaluation of a high performance fixed-ratio traction drive",
+    "url": "https://ntrs.nasa.gov/citations/19800010130",
+    "opened": true
+   },
+   {
+    "title": "NASA TP 1378 (DTIC copy): multiroller traction drive tests",
+    "url": "https://apps.dtic.mil/sti/pdfs/ADA067656.pdf",
+    "opened": false
+   },
+   {
+    "title": "NASA 1983 conference paper: traction drives for helicopter applications",
+    "url": "https://ntrs.nasa.gov/citations/19830011864",
+    "opened": false
+   },
+   {
+    "title": "Wikipedia: Traction drive",
+    "url": "https://en.wikipedia.org/wiki/Traction_drive",
+    "opened": false
+   }
+  ]
+ },
+ {
+  "id": "EM-022",
+  "name": "Transverse flux motor for slow, high torque",
+  "breakthrough": "A motor whose torque grows with the number of poles rather than with copper, so a slow direct-drive propeller motor could be light.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "motor",
+  "today_limit": "In ordinary motors, torque at low speed needs a large rotor and much copper (EM-018).",
+  "mechanism": "In a transverse flux machine a simple ring coil runs around the machine, and the flux loops across it through many U-shaped cores. Adding poles adds torque without adding coil length, so torque per kg can be high at low speed. The catch is that much of the flux leaks, so the motor draws far more current than its useful power needs (low power factor), and the inverter must be larger.",
+  "how": "Three-dimensional flux paths built from pressed iron powder (EM-041), 60 or more poles, one ring coil per phase.",
+  "depends_on": [
+   "EM-041"
+  ],
+  "status": "Published since the 1980s (not checked against a named source in this study). No aircraft machine was found.",
+  "evidence": "study",
+  "gain": "Possibly higher torque per kg than ordinary motors at low speed (published claims not checked).",
+  "cargo_effect_kg": [
+   -100,
+   60
+  ],
+  "limits": "Low power factor gives a heavier inverter. Complex 3D parts. Noise and torque ripple.",
+  "conflicts": "Rival to EM-018 and EM-019.",
+  "our_side": "ours",
+  "prepare_now": "None until a published transverse flux machine with mass and inverter rating is found.",
+  "free_test": "Find a published transverse flux prototype and predict its torque per kg from its dimensions before reading the result.",
+  "later_test": "None planned.",
+  "kill": "Drop it if motor plus the larger inverter weighs more than a geared drive at 1.4 MW.",
+  "rights": "unknown",
+  "rights_note": "The basic idea is decades old. Particular designs may be patented. Needs a patent lawyer's check.",
+  "maturity": "lab",
+  "earliest_year": 2033,
+  "sources": []
+ },
+ {
+  "id": "EM-023",
+  "name": "Split windings fed by separate inverters",
+  "breakthrough": "Each motor wound as two to four independent three-phase sets, each with its own inverter and power feed, so one electrical fault removes only part of one motor's power.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "safety",
+  "today_limit": "A single three-phase motor and inverter stop entirely after many faults, such as a shorted switch or winding. F2 shares its fuel cells between both propellers (AP-026), so the drive network must keep faults apart.",
+  "mechanism": "If the sets sit on separate teeth with little magnetic coupling, a fault in one induces little current in the others. The healthy sets then carry more current for a short time to make up the lost power. It is like several engines in one housing.",
+  "how": "Dual or quad three-phase windings, each set rated 25 to 50% of the motor. Separate DC feeds from the two halves of the fuel cell network. Short overload of the healthy sets (EM-016).",
+  "depends_on": [
+   "EM-016",
+   "EM-024"
+  ],
+  "status": "Multi-phase fault-tolerant motors are a well-studied field (not checked against a named source in this study).",
+  "evidence": "study",
+  "gain": "After one channel fault, perhaps 50 to 75% power from that motor instead of none (est).",
+  "cargo_effect_kg": null,
+  "limits": "More inverters and parts. The sets share the rotor, bearings and shaft, so mechanical faults still stop the propeller. A small weight cost, perhaps 3 to 8% (est).",
+  "conflicts": "Adds inverter mass (EM-028).",
+  "our_side": "ours",
+  "prepare_now": "List every single failure in the drive and show the power left for a climb after each, as AP-026 asks.",
+  "free_test": "Simulate one channel shorted in a dual three-phase motor model and predict the healthy channel's current and torque ripple, then compare with a published dual-winding fault test.",
+  "later_test": "Rewind a model aircraft motor as two sets with two controllers and switch one off in flight on the bench.",
+  "kill": "Drop it if certification analysis shows that losing a whole motor must be covered anyway, and the split saves no other mass.",
+  "rights": "open",
+  "rights_note": "Multi-phase windings are old public work. Needs a patent lawyer's check for particular layouts.",
+  "maturity": "lab",
+  "earliest_year": 2028,
+  "sources": []
+ },
+ {
+  "id": "EM-024",
+  "name": "Motor that limits its own fault current",
+  "breakthrough": "A permanent-magnet motor designed so that a shorted winding carries no more than its rated current, so a fault can be lived with until landing without fire or demagnetising the magnets.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "safety",
+  "today_limit": "Magnets cannot be switched off. If a winding shorts while the propeller windmills, the spinning magnets push a large current through the fault and heat it.",
+  "mechanism": "Short-circuit current is the back-voltage divided by the winding's reactance. If the phase inductance is about 1 per unit, meaning its reactance at rated speed equals rated voltage divided by rated current, the short-circuit current is about the rated current. Single-layer coils on alternate teeth keep phases apart physically, thermally and magnetically. A shorted turn inside one coil is the hard case: detect it from current imbalance, short the whole phase at its terminals to share the current, and feather the propeller to stop windmilling.",
+  "how": "Concentrated windings on alternate teeth, deep slot openings for leakage inductance, an inverter mode that shorts a faulty phase, and propeller feathering on fault.",
+  "depends_on": [
+   "EM-023",
+   "EM-027"
+  ],
+  "status": "Fault-tolerant permanent-magnet machines with these features have been published since the 1990s (not checked against a named source in this study).",
+  "evidence": "study",
+  "gain": "Safer faults at a cost of perhaps 2 to 5% of torque per kg (est).",
+  "cargo_effect_kg": [
+   -12,
+   0
+  ],
+  "limits": "Higher inductance needs more inverter voltage at full power. A shorted turn still heats locally until the propeller stops.",
+  "conflicts": "Costs some kW/kg against EM-010 and EM-017.",
+  "our_side": "ours",
+  "prepare_now": "Add inductance and short-circuit current to the motor model outputs.",
+  "free_test": "Predict the terminal short-circuit current of a published fault-tolerant motor from its inductance and back-voltage, then compare with its test.",
+  "later_test": "Short a phase of a model motor spun by another motor and measure current and temperature.",
+  "kill": "Drop the 1 per unit rule if it costs more than 10% of kW/kg and feathering alone makes faults safe.",
+  "rights": "open",
+  "rights_note": "Published academic work from the 1990s. Particular layouts may be patented. Needs a patent lawyer's check.",
+  "maturity": "lab",
+  "earliest_year": 2028,
+  "sources": []
+ },
+ {
+  "id": "EM-025",
+  "name": "Magnet-free motor that goes dead when switched off",
+  "breakthrough": "A wound-rotor or induction motor makes no voltage once its excitation stops, which removes the windmilling short-circuit hazard and the rare-earth supply risk.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "safety",
+  "today_limit": "Permanent-magnet motors keep making voltage whenever they turn (EM-024), and their magnets depend on rare earths (EM-004).",
+  "mechanism": "In a wound-rotor synchronous motor the rotor's field comes from direct current in a rotor coil, fed by brushes or a contactless rotary transformer. Switch that current off and the field, and its voltage, vanish. An induction motor makes its rotor field only from currents the stator induces while the inverter drives it. A switched reluctance motor, a third option, has no rotor winding or magnets at all.",
+  "how": "A wound rotor with a contactless exciter, or an induction rotor with copper bars. The Sumption cold induction motor (EM-034) combines this with cold aluminium.",
+  "depends_on": [
+   "EM-004",
+   "EM-034"
+  ],
+  "status": "Wound-rotor, induction and switched reluctance motors are long in industrial service (Wikipedia, not opened). Their use for aircraft propulsion at our size was not checked.",
+  "evidence": "measured, source not read",
+  "gain": "No magnets and safe faults, at perhaps 20 to 40% lower kW/kg with the same cooling (est), because the rotor's own current wastes energy.",
+  "cargo_effect_kg": [
+   -90,
+   -30
+  ],
+  "limits": "Rotor copper loss is hard to remove from a spinning part. Lower power factor for induction motors. Noise and torque ripple for switched reluctance.",
+  "conflicts": "Weight against EM-010 and EM-017.",
+  "our_side": "both",
+  "prepare_now": "Keep a magnet-free design in the motor trade study as the supply and safety fallback.",
+  "free_test": "Predict the efficiency of one of the Oak Ridge measured car motors or a published induction motor from its design data, and compare blind, as V-12 did for the Prius motor.",
+  "later_test": "None planned.",
+  "kill": "Drop it if it costs more than 100 kg of cargo against a permanent-magnet motor with fault-tolerant design (EM-024).",
+  "rights": "open",
+  "rights_note": "These motor types are old public work. Contactless exciters and recent designs may be patented. Needs a patent lawyer's check.",
+  "maturity": "in service",
+  "earliest_year": 2027,
+  "sources": [
+   {
+    "title": "Wikipedia: Synchronous motor",
+    "url": "https://en.wikipedia.org/wiki/Synchronous_motor",
+    "opened": false
+   },
+   {
+    "title": "Wikipedia: Induction motor",
+    "url": "https://en.wikipedia.org/wiki/Induction_motor",
+    "opened": false
+   },
+   {
+    "title": "Wikipedia: Switched reluctance motor",
+    "url": "https://en.wikipedia.org/wiki/Switched_reluctance_motor",
+    "opened": false
+   }
+  ]
+ },
+ {
+  "id": "EM-026",
+  "name": "Bearings protected from inverter-driven sparks",
+  "breakthrough": "Ceramic-ball bearings and a deliberate earthing path stop fast inverter voltage edges from sparking through bearing grease, so bearings last as long as the maintenance plan assumes.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "safety",
+  "today_limit": "Fast-switching inverters put a voltage common to all three phases on the windings. It couples through stray capacitance to the rotor and discharges through the bearings' thin oil film as tiny sparks, which pit and groove the races. Fast silicon carbide edges make this worse.",
+  "mechanism": "Silicon nitride balls do not conduct, so the current path through the bearing is broken. A conductive brush or microfibre ring gives the current a harmless path to ground. An earthed shield between stator and rotor, or a filter that removes the common voltage, removes the source. Slower or smoother voltage (EM-030, ELE-007) also reduces it.",
+  "how": "Hybrid bearings with silicon nitride balls on the motor side, a shaft earthing ring, and a common-mode filter in the inverter.",
+  "depends_on": [
+   "EM-028",
+   "EM-030"
+  ],
+  "status": "Widely reported in industrial drives (not checked against a named source in this study).",
+  "evidence": "study",
+  "gain": "Bearing life no longer cut short by electrical damage (est).",
+  "cargo_effect_kg": null,
+  "limits": "Ceramic bearings cost more. Earthing brushes wear. The gearbox bearings downstream may also need protection.",
+  "conflicts": "Fast switching (EM-028) worsens the source.",
+  "our_side": "ours",
+  "prepare_now": "Estimate shaft voltage from stray capacitances in the motor design and choose bearings to match.",
+  "free_test": "Predict the bearing voltage ratio of a published motor from its stator-rotor and rotor-frame capacitances with a simple capacitor divider, then compare with its measurement.",
+  "later_test": "Measure shaft voltage on a model motor driven by a fast controller with an oscilloscope.",
+  "kill": "Not needed if the predicted shaft voltage stays well below the oil film's breakdown voltage.",
+  "rights": "open",
+  "rights_note": "Old public practice. Particular earthing rings may be patented. Needs a patent lawyer's check.",
+  "maturity": "in service",
+  "earliest_year": 2026,
+  "sources": [
+   {
+    "title": "Wikipedia: Silicon nitride",
+    "url": "https://en.wikipedia.org/wiki/Silicon_nitride",
+    "opened": false
+   }
+  ]
+ },
+ {
+  "id": "EM-027",
+  "name": "Magnet temperature and insulation health read from the motor's own signals",
+  "breakthrough": "The inverter estimates magnet temperature from the motor's back-voltage and tracks insulation ageing from current ripple, so no sensors are needed on the spinning rotor and wear shows before failure.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "safety",
+  "today_limit": "The rotor spins, so its temperature is hard to measure. Insulation failure often gives little warning.",
+  "mechanism": "NdFeB strength falls about 0.1 to 0.12% per kelvin (est), so the back-voltage measured at a known speed gives the average magnet temperature. Ageing insulation changes the winding's capacitance to ground and its high-frequency impedance. The inverter's own switching edges excite these, so the current ripple carries a trend that software can watch. Sensors for partial discharge, tiny sparks in the insulation, catch early damage (EM-033).",
+  "how": "A back-voltage observer in the controller, a high-frequency current sensor, and logging of trends per flight.",
+  "depends_on": [
+   "EM-016",
+   "EM-033"
+  ],
+  "status": "Not checked against a named source in this study.",
+  "evidence": "study",
+  "gain": "Allows the short ratings of EM-016 safely and gives warning of insulation wear (est).",
+  "cargo_effect_kg": null,
+  "limits": "Accuracy of a few kelvin at best (est). Gives an average, not the hottest magnet.",
+  "conflicts": "None known.",
+  "our_side": "ours",
+  "prepare_now": "Write the estimator in software against the motor model.",
+  "free_test": "Predict how the back-voltage changes with magnet temperature for a published motor test that lists both, before reading its measured change.",
+  "later_test": "Heat a model motor rotor in an oven and compare estimated and thermocouple temperatures.",
+  "kill": "Drop the estimator if error exceeds 15 K in bench tests.",
+  "rights": "unknown",
+  "rights_note": "Many estimator methods are patented. Needs a patent lawyer's check.",
+  "maturity": "lab",
+  "earliest_year": 2027,
+  "sources": [
+   {
+    "title": "Wikipedia: Neodymium magnet",
+    "url": "https://en.wikipedia.org/wiki/Neodymium_magnet",
+    "opened": false
+   },
+   {
+    "title": "Wikipedia: Partial discharge",
+    "url": "https://en.wikipedia.org/wiki/Partial_discharge",
+    "opened": false
+   }
+  ]
+ },
+ {
+  "id": "EM-028",
+  "name": "Silicon carbide inverter above 20 kW/kg",
+  "breakthrough": "Inverters built on silicon carbide transistors switch fast with low loss at 800 to 1,000 V and weigh under 50 g per kW, so motor and inverter together can reach the 12 kW/kg that F2 assumes.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "motor",
+  "today_limit": "Silicon transistors (IGBTs) at 1,200 V lose more energy each time they switch, so they switch more slowly. That needs larger filters and capacitors, and their chips are limited to about 150 to 175 C (est).",
+  "mechanism": "Silicon carbide's wide bandgap (3.26 electron-volts against 1.12 for silicon) lets it withstand roughly ten times the electric field. The layer that blocks the voltage can be about a tenth as thick and far more heavily doped, so its resistance when switched on falls sharply. SiC MOSFETs carry current with one type of charge carrier and store almost no charge, so they switch with little loss. SiC also conducts heat about three times better than silicon (est). Faster switching shrinks the DC capacitor and smooths the motor current (EM-005).",
+  "how": "1,200 V SiC MOSFET modules switching at perhaps 20 to 40 kHz (est), laminated busbars with very low inductance, a liquid cold plate, 800 V DC supply.",
+  "depends_on": [
+   "EM-029",
+   "EM-031",
+   "EM-033"
+  ],
+  "status": "ZeroAvia reported on 24 January 2024 that its 200 kW continuous SiC inverter ran at 230 kW from 800 V DC with over 20 kW/kg (read). It gave no efficiency and did not say what the mass includes. A University of Arkansas 200 kW all-SiC inverter reported 99.3% peak efficiency at 10 kHz (search summary, not opened).",
+  "evidence": "maker's claim",
+  "gain": "Over 20 kW/kg and about 98.5 to 99.3% efficient (claims and est).",
+  "cargo_effect_kg": [
+   0,
+   120
+  ],
+  "limits": "Fast edges cause interference, bearing currents and insulation stress (EM-026, EM-033). SiC gate oxides age. Cosmic-ray neutrons are more common at altitude than at sea level and can destroy high-voltage transistors, so the voltage must be derated (est).",
+  "conflicts": "EM-026 and EM-033 grow harder. Poor at cryogenic temperature (EM-035).",
+  "our_side": "piggyback",
+  "prepare_now": "Plan for 800 V DC, and give each inverter its own cold plate on the motor loop.",
+  "free_test": "Predict a published SiC inverter's loss at two load points from datasheet switching and conduction losses, then compare with its measured efficiency.",
+  "later_test": "None planned.",
+  "kill": "If complete flight inverters with housing and filters stay under 15 kW/kg, motor and inverter together cannot reach 12 kW/kg with today's best motor claims.",
+  "rights": "unknown",
+  "rights_note": "Device and module patents belong to their makers. Buying modules is the open route for us. Needs a patent lawyer's check.",
+  "maturity": "ground demo",
+  "earliest_year": 2027,
+  "sources": [
+   {
+    "title": "ZeroAvia: silicon carbide aviation inverter test results (24 January 2024)",
+    "url": "https://zeroavia.com/aviation-inverter-performance/",
+    "opened": true
+   },
+   {
+    "title": "University of Arkansas: 200 kW all-SiC traction inverter (paper)",
+    "url": "https://par.nsf.gov/servlets/purl/10525587",
+    "opened": false
+   },
+   {
+    "title": "Wikipedia: Silicon carbide",
+    "url": "https://en.wikipedia.org/wiki/Silicon_carbide",
+    "opened": false
+   }
+  ],
+  "checker_note": "Checked against the ZeroAvia page (opened): 200 kW continuous design, 230 kW tested at 800 V DC, over 20 kW/kg, no efficiency and no mass basis given. No change needed."
+ },
+ {
+  "id": "EM-029",
+  "name": "Power modules with sintered silver and no bond wires",
+  "breakthrough": "Transistor chips joined with sintered silver and cooled from both faces, with no thin bond wires, so modules survive many more heat cycles and each chip carries more current.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "motor",
+  "today_limit": "In standard modules, chips are soldered below and connected above by aluminium bond wires. Each flight heats and cools them, and the different expansion of the parts cracks the solder and lifts the wires, a main wear-out route (est). Heat leaves only through one face.",
+  "mechanism": "Silver paste made of tiny particles fuses (sinters) at 200 to 300 C into a porous silver layer that melts only at 961 C, so in use the joint is far below its melting point and creeps little. Copper clips or a second ceramic board replace the bond wires, so heat leaves through both faces, roughly halving the thermal resistance (est).",
+  "how": "Sintered silver die attach, copper clip or planar top connection, double-sided cold plates.",
+  "depends_on": [
+   "EM-028"
+  ],
+  "status": "Not checked against a named source in this study.",
+  "evidence": "maker's claim",
+  "gain": "Smaller chips for the same current and many times the cycling life (est).",
+  "cargo_effect_kg": [
+   0,
+   20
+  ],
+  "limits": "Pressure and heat in assembly. Cost. Silver migration in damp conditions (est).",
+  "conflicts": "None known.",
+  "our_side": "piggyback",
+  "prepare_now": "Count heat cycles per flight on the island route to set the life required.",
+  "free_test": "Predict the junction temperature swing per flight for single- and double-sided cooling with a thermal network, then compare with a published module's test data.",
+  "later_test": "None planned.",
+  "kill": "Not needed if standard modules already meet the cycle life at our temperature swings.",
+  "rights": "unknown",
+  "rights_note": "Sintering pastes and module designs are patented by their makers. Buying modules is the route. Needs a patent lawyer's check.",
+  "maturity": "in service",
+  "earliest_year": 2026,
+  "sources": [
+   {
+    "title": "Wikipedia: Wire bonding",
+    "url": "https://en.wikipedia.org/wiki/Wire_bonding",
+    "opened": false
+   },
+   {
+    "title": "Wikipedia: Sintering",
+    "url": "https://en.wikipedia.org/wiki/Sintering",
+    "opened": false
+   }
+  ]
+ },
+ {
+  "id": "EM-030",
+  "name": "Current-source inverter with two-way switches",
+  "breakthrough": "An inverter that feeds the motor a controlled current through an inductor instead of switching a stiff voltage, so it needs no large DC capacitor, gives the motor smooth voltage and limits fault current by its nature.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "motor",
+  "today_limit": "Ordinary voltage-source inverters hold a large film capacitor and apply sharp voltage steps to the windings, which stress insulation and bearings (EM-026, EM-033).",
+  "mechanism": "In a current-source inverter the DC link is an inductor that keeps current steady. Switches route that current to pairs of phases, and small capacitors at the output smooth the voltage into a sine wave. A short circuit cannot draw a surge, because the inductor resists any sudden change in current. The switches must block voltage both ways, which new two-way (bidirectional) gallium nitride switches do in one device. A fuel cell's voltage falls steadily as its current rises, and its current is limited by its gas supply, so feeding it through an inductor may suit it (est).",
+  "how": "DC inductor, two-way GaN or back-to-back SiC switches, output capacitors sized for the motor's frequency.",
+  "depends_on": [
+   "EM-028",
+   "EM-035"
+  ],
+  "status": "A Cardiff paper of 2023 mentions an earlier cryogenic GaN current-source inverter at 77 K with only a 0.7% efficiency gain at 300 W, and a 20 kVA cryogenic GaN current-source inverter has been designed and validated (search summaries, not opened).",
+  "evidence": "study",
+  "gain": "No DC capacitor, smooth motor voltage, and perhaps 10 to 30% less inverter mass (est).",
+  "cargo_effect_kg": [
+   0,
+   25
+  ],
+  "limits": "The DC inductor is heavy. Two devices in the current path, or one two-way switch, add conduction loss. Less mature control.",
+  "conflicts": "Rival to shrinking the capacitor in EM-031.",
+  "our_side": "both",
+  "prepare_now": "Compare masses of a voltage-source and a current-source inverter for 1.4 MW in a sizing sheet.",
+  "free_test": "Simulate a current-source inverter driving a motor model in a free circuit simulator, and predict the efficiency of a published prototype before reading it.",
+  "later_test": "Build a small current-source inverter for a model motor.",
+  "kill": "Drop it if the DC inductor weighs more than the capacitor and filters it removes.",
+  "rights": "unknown",
+  "rights_note": "The current-source inverter is old public work. Two-way GaN devices belong to their makers. Needs a patent lawyer's check.",
+  "maturity": "lab",
+  "earliest_year": 2031,
+  "sources": [
+   {
+    "title": "Cardiff University 2023: loss projections for cryogenic GaN and Si inverters",
+    "url": "https://orca.cardiff.ac.uk/161404/1/pdf.pdf",
+    "opened": false
+   },
+   {
+    "title": "Wikipedia: Current source inverter",
+    "url": "https://en.wikipedia.org/wiki/Current_source_inverter",
+    "opened": false
+   }
+  ],
+  "checker_note": "Mechanism corrected: a fuel cell is a voltage source with a falling voltage curve, not a current source."
+ },
+ {
+  "id": "EM-031",
+  "name": "Antiferroelectric ceramic DC capacitors",
+  "breakthrough": "Ceramic capacitors whose capacitance rises with DC voltage and tolerates high temperature, so the inverter's DC capacitor shrinks and can sit next to hot SiC switches.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "motor",
+  "today_limit": "Polypropylene film capacitors are bulky and limited to about 105 C (est). Ordinary ferroelectric ceramic capacitors lose much of their capacitance under DC voltage.",
+  "mechanism": "In an antiferroelectric material such as lanthanum-doped lead zirconate titanate (PLZT), neighbouring electric dipoles point opposite ways. An applied field gradually turns them into line, so capacitance rises with voltage rather than collapsing as it does in barium titanate.",
+  "how": "Ceramic stacks mounted on the busbar next to the switches, sharing the cold plate.",
+  "depends_on": [
+   "EM-028"
+  ],
+  "status": "One maker sells capacitors of this kind under the name CeraLink (not checked against a named source in this study).",
+  "evidence": "maker's claim",
+  "gain": "Smaller, hotter DC capacitors (est).",
+  "cargo_effect_kg": [
+   0,
+   15
+  ],
+  "limits": "Contains lead. Brittle, and the material flexes slightly with voltage, which can crack it. Cost.",
+  "conflicts": "Rival to EM-030, which removes the capacitor altogether.",
+  "our_side": "piggyback",
+  "prepare_now": "Keep capacitor type as an input in the inverter mass model.",
+  "free_test": "Predict the ripple current a published capacitor of this kind can carry from its stated loss and thermal resistance, then compare with the maker's rating.",
+  "later_test": "None planned.",
+  "kill": "Drop it if film capacitors on a cooled busbar give a lighter inverter.",
+  "rights": "patented",
+  "rights_note": "The product is likely covered by its maker's patents (not checked). Buying the part or using film capacitors is the open route. Needs a patent lawyer's check.",
+  "maturity": "in service",
+  "earliest_year": 2026,
+  "sources": [
+   {
+    "title": "Wikipedia: Antiferroelectricity",
+    "url": "https://en.wikipedia.org/wiki/Antiferroelectricity",
+    "opened": false
+   },
+   {
+    "title": "Wikipedia: Lead zirconate titanate",
+    "url": "https://en.wikipedia.org/wiki/Lead_zirconate_titanate",
+    "opened": false
+   }
+  ]
+ },
+ {
+  "id": "EM-032",
+  "name": "Inverter mounted on the motor",
+  "breakthrough": "The inverter bolted to the motor, sharing its coolant and housing, so the AC cables shrink to a few centimetres and voltage spikes at the motor disappear.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "chain",
+  "today_limit": "A separate inverter needs shielded three-phase cables. With fast SiC edges, a cable longer than a critical length, 1.5 to 7.5 m for rise times of 20 to 100 ns (our sums), lets reflected waves nearly double the voltage at the motor terminals, which stresses insulation (EM-033). Cables, connectors and shields add weight.",
+  "mechanism": "A voltage step travels along the cable and reflects at the motor, whose impedance is much higher than the cable's. If the cable is longer than about half the distance a step travels during its rise time, the reflection adds to the incoming step. Removing the cable removes the reflection. One housing then serves as the shield against interference, and one coolant loop serves both.",
+  "how": "Inverter ring or end cap on the motor housing, a short laminated busbar to the windings, shared oil or water-glycol loop, DC cables only along the wing.",
+  "depends_on": [
+   "EM-028",
+   "EM-013"
+  ],
+  "status": "Safran's ENGINeUS 100, certified by EASA in January 2025, has its control electronics built in (old card ELE-003). H3X's HPDM-250 combines motor, inverter and gearbox in one unit (trade press, not opened).",
+  "evidence": "measured, source not read",
+  "gain": "Removes AC cables and their shielding, perhaps 10 to 30 kg for the aircraft (est), and the reflected-wave overvoltage.",
+  "cargo_effect_kg": [
+   5,
+   30
+  ],
+  "limits": "The inverter shares the motor's heat and the propeller's vibration. A motor fire also loses the inverter. Maintenance replaces one larger unit.",
+  "conflicts": "A cryogenic motor (EM-034) and a warm inverter do not share a loop easily.",
+  "our_side": "both",
+  "prepare_now": "Reserve the motor end-cap volume for the inverter in the nacelle layout.",
+  "free_test": "Predict the terminal overvoltage of a published cable-and-motor test from cable length and rise time with the reflection formula, then compare with its measurement.",
+  "later_test": "Measure terminal voltage on a model motor with short and long cables using an oscilloscope.",
+  "kill": "Drop it if vibration qualification needs isolation mounts that weigh more than the cables saved.",
+  "rights": "unknown",
+  "rights_note": "Integrated motor drives are old public work in industry. Specific aircraft designs from Safran and H3X may be patented. Needs a patent lawyer's check.",
+  "maturity": "in service",
+  "earliest_year": 2026,
+  "sources": [
+   {
+    "title": "EASA type certificate data sheet E.251, ENGINeUS 100",
+    "url": "https://www.easa.europa.eu/sites/default/files/dfu/tcds_e.251_-_engineus100_series_0.pdf",
+    "opened": false
+   },
+   {
+    "title": "AIN: EASA certifies Safran's 125 kW ENGINeUS 100 electric motor (4 February 2025)",
+    "url": "https://ainonline.com/aviation-news/air-transport/2025-02-04/easa-certifies-safrans-125-kilowatt-engineus-100-electric",
+    "opened": false
+   },
+   {
+    "title": "sUAS News: 250 kW in a 15 kg package, H3X HPDM-250 (2020)",
+    "url": "https://www.suasnews.com/2020/11/250kw-in-a-15kg-package-h3x-hpdm-250/",
+    "opened": false
+   }
+  ]
+ },
+ {
+  "id": "EM-033",
+  "name": "Windings free of partial discharge at 5,400 m",
+  "breakthrough": "Windings and terminals laid out so that no gas gap sees enough voltage to spark at cruise air pressure, even with fast inverter edges, so the insulation does not erode in service.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "safety",
+  "today_limit": "At 5,400 m the air pressure is about 51 kPa, half that at sea level (our sum, standard atmosphere). By Paschen's law the voltage at which a small gas gap sparks depends on pressure times gap, so small voids and gaps between turns spark at lower voltage up there. Fast edges also load the first turns of each coil unevenly. Repeated tiny sparks, called partial discharges, erode plastic insulation.",
+  "mechanism": "Keep every gas gap below the minimum sparking voltage of air (about 300 V, est), or fill it by impregnating under vacuum to remove voids. Grade the field at the slot exits with semi-conducting tape. Place turns so neighbours differ little in voltage. Limit the voltage rise rate with filters, multilevel inverters (ELE-007) or an inverter on the motor (EM-032). Use insulation that resists discharge, such as layered films (ELE-009).",
+  "how": "A design rule that the discharge onset voltage is at least 1.5 to 2 times the peak turn voltage at 51 kPa and hot conditions (est).",
+  "depends_on": [
+   "EM-032",
+   "ELE-007",
+   "ELE-009",
+   "EM-014"
+  ],
+  "status": "NASA's layered insulation measured up to 91% higher breakdown voltage than Kapton film alone (old card ELE-009). No motor-specific source was checked.",
+  "evidence": "study",
+  "gain": "Longer insulation life, and room for a higher DC voltage, which lightens cables (est).",
+  "cargo_effect_kg": null,
+  "limits": "Thicker insulation reduces copper in the slot. Damp, salty air lowers the onset voltage on surfaces.",
+  "conflicts": "Fast switching (EM-028) and filled resins with voids (EM-014).",
+  "our_side": "ours",
+  "prepare_now": "Add a Paschen check for the worst gaps in each winding design.",
+  "free_test": "Predict the discharge onset voltage of a published twisted-pair wire test at reduced pressure from Paschen's law and the wire geometry, then compare with the measurement.",
+  "later_test": "Test twisted-pair samples in a small vacuum jar with a discharge detector.",
+  "kill": "Not a kill card. It sets a design rule every motor must pass.",
+  "rights": "open",
+  "rights_note": "Paschen's law and these practices are old public work. NASA's layered insulation may be patented (not checked). Needs a patent lawyer's check.",
+  "maturity": "lab",
+  "earliest_year": 2027,
+  "sources": [
+   {
+    "title": "Wikipedia: Paschen's law",
+    "url": "https://en.wikipedia.org/wiki/Paschen%27s_law",
+    "opened": false
+   },
+   {
+    "title": "Wikipedia: Partial discharge",
+    "url": "https://en.wikipedia.org/wiki/Partial_discharge",
+    "opened": false
+   },
+   {
+    "title": "Shin, NASA Glenn 2021: progress in developing multilayer insulation (MMEI)",
+    "url": "https://ntrs.nasa.gov/citations/20210020580",
+    "opened": false
+   }
+  ]
+ },
+ {
+  "id": "EM-034",
+  "name": "Cold aluminium windings cooled by the hydrogen fuel",
+  "breakthrough": "Stator windings of very pure aluminium cooled to between 20 and 120 K by the hydrogen on its way to the fuel cells, so their resistance falls ten to several hundred times without any superconductor.",
+  "serves": [
+   "F3",
+   "F2"
+  ],
+  "parameter": "cold_motor",
+  "today_limit": "Copper windings at 100 to 150 C have about 1.4 to 1.6 times their room-temperature resistance, and copper loss is a large share of motor loss.",
+  "mechanism": "A metal resists current because electrons scatter off vibrating atoms and off impurities. Cooling stops most of the vibration and leaves only the impurity part, so the purer the metal the more its resistance falls (the residual-resistance ratio). Pure aluminium drops about ten times at 77 K, and very pure aluminium (99.999%) by hundreds of times near 20 K (est, property tables). Two effects eat into this: a magnetic field raises the resistance again (magnetoresistance), and lower resistance lets AC eddy currents grow inside each conductor, since at 1 kHz the skin depth shrinks from 2 mm in warm copper to about 0.15 mm in aluminium with 300 times lower resistance (our sum). The cold must come from the fuel, because refrigerating 1 W at 20 K costs tens of watts of electricity (est).",
+  "how": "Hydrogen from the tank cools a closed helium or neon loop so that hydrogen never enters the motor (propulsion report 2). Stator in an insulated cold box, rotor warm or cold. Litz bundles of 99.999% aluminium strands much finer than 0.15 mm. Warming hydrogen to room temperature absorbs about 4.5 MJ per kg (from the report's 71 kW at 57 kg/h), which sets the loss budget.",
+  "depends_on": [
+   "EM-011",
+   "EM-035",
+   "HYD-027"
+  ],
+  "status": "A 1 MW+ induction motor with 99.9% aluminium windings, aiming at 60 to 120 K, over 16 kW/kg and over 97% efficiency, was described at CEC/ICMC 2025 (Sumption, abstract read, no results). The CHEETA motor's stator is cryo-resistive and cooled by liquid nitrogen (Illinois, read). A NASA study of 2026 says cold machines for hydrogen aircraft need about 99.5% efficiency or more (search summary, not opened).",
+  "evidence": "study",
+  "gain": "Motor efficiency from about 97% to 99% (est), worth about 44 kg at 22 kg per point, plus a lighter cold motor towards F3's 16 kW/kg.",
+  "cargo_effect_kg": [
+   40,
+   100
+  ],
+  "limits": "Hydrogen flow, and so the cold supply, is smallest in descent and on the ground. Cooldown takes time. Ice and liquefied air on cold parts. Magnetoresistance and AC loss.",
+  "conflicts": "Opposite route to the hot windings of EM-015. The inverter needs its own cold or warm loop (EM-032, EM-035).",
+  "our_side": "both",
+  "prepare_now": "Write the hydrogen cold budget for each flight phase against motor loss at each phase.",
+  "free_test": "Predict the resistance ratio between 293 K and 77 K for 99.9% and 99.999% aluminium from published property data, then check against a published measurement. Then compute the strand size needed at our frequency.",
+  "later_test": "Dip a small aluminium coil in liquid nitrogen at a laboratory and measure DC and 1 kHz resistance.",
+  "kill": "Drop it if the cold budget in descent cannot carry the motor's losses at that phase, with stored cold counted.",
+  "rights": "unknown",
+  "rights_note": "Cold metal conductors are old public physics. Specific motor and loop designs may be patented. Needs a patent lawyer's check.",
+  "maturity": "lab",
+  "earliest_year": 2032,
+  "sources": [
+   {
+    "title": "Sumption, CEC/ICMC 2025: 1 MW+ induction motor with cryogenic aluminium windings",
+    "url": "https://indico.cern.ch/event/1431974/contributions/6396738",
+    "opened": true
+   },
+   {
+    "title": "Illinois ECE: CHEETA tests fully cryogenic powertrain motor (8 September 2026)",
+    "url": "https://ece.illinois.edu/news/cheeta-tests-fully-cryogenic-powertrain-motor",
+    "opened": true
+   },
+   {
+    "title": "NASA 2026: 5 MW cryogenic motor configuration study",
+    "url": "https://ntrs.nasa.gov/api/citations/20260004898/downloads/2026%20ITEC-EATS%20-%205%20MW%20motor%20config%20v2.pdf",
+    "opened": false
+   },
+   {
+    "title": "Wikipedia: Residual-resistance ratio",
+    "url": "https://en.wikipedia.org/wiki/Residual-resistance_ratio",
+    "opened": false
+   },
+   {
+    "title": "Wikipedia: Magnetoresistance",
+    "url": "https://en.wikipedia.org/wiki/Magnetoresistance",
+    "opened": false
+   }
+  ],
+  "checker_note": "CHEETA statement checked (opened): stator is cryo-resistive and cooled by liquid nitrogen. No change needed."
+ },
+ {
+  "id": "EM-035",
+  "name": "Cold gallium nitride inverter on the hydrogen loop",
+  "breakthrough": "Inverter transistors cooled to 80 to 150 K, where gallium nitride and silicon conduct with much lower resistance, so the inverter loses perhaps half as much and needs no warm radiator.",
+  "serves": [
+   "F3",
+   "F2"
+  ],
+  "parameter": "chain",
+  "today_limit": "A warm SiC inverter loses perhaps 1 to 1.5% of its power as heat (est), which a radiator must reject.",
+  "mechanism": "In silicon MOSFETs and gallium nitride (GaN) transistors, electrons move more freely when the crystal's vibrations die down, so resistance when switched on falls several times at 77 K (est). Silicon carbide is the exception: its channel gets worse and its dopant atoms hold on to their carriers when very cold, so SiC suits warm drives and GaN suits cold ones. Gate drivers, capacitors and packaging must also work cold. NASA's megawatt-class design used cold nitrogen gas rather than liquid because the silicone gel in the modules limited it.",
+  "how": "650 V GaN devices stacked in a multilevel circuit (ELE-007) for 800 V, cooled by the helium or neon loop of EM-034 at 80 to 150 K, with gate-off bias below zero to avoid false turn-on.",
+  "depends_on": [
+   "EM-034",
+   "ELE-007"
+  ],
+  "status": "An Oxford thesis tested a 400 V cryogenic GaN inverter to 11 kVA at 77 K with 99.79% peak efficiency, and found that a -6 V gate-off bias stopped false turn-on seen at cryogenic temperature (search summary, not opened). NASA described a MW-class cryogenic inverter cooled by cold nitrogen gas in 2020. A Cardiff paper of 2023 projects that cold GaN inverters could halve the losses of silicon ones, but says converter-level gains were not yet confirmed.",
+  "evidence": "measured, source not read",
+  "gain": "Inverter efficiency from about 98.5 to 99% up to 99.5 to 99.8% (est), about 1 point or 22 kg of cargo.",
+  "cargo_effect_kg": [
+   10,
+   30
+  ],
+  "limits": "Thermal stress in cooldown, condensation, and limited cold. GaN's 650 V rating means stacking devices.",
+  "conflicts": "SiC (EM-028) works poorly cold. Rival to a warm integrated drive (EM-032).",
+  "our_side": "piggyback",
+  "prepare_now": "Include inverter loss in the cold budget of EM-034.",
+  "free_test": "Predict the 77 K efficiency of the Oxford inverter from datasheet resistance scaled by a published low-temperature factor, record it, then read the thesis's measured curve.",
+  "later_test": "None planned.",
+  "kill": "Drop it if cold-loop mass and controls weigh more than the radiator and loss saved.",
+  "rights": "unknown",
+  "rights_note": "Device patents belong to makers. Cold operation of transistors is published physics. Needs a patent lawyer's check.",
+  "maturity": "lab",
+  "earliest_year": 2032,
+  "sources": [
+   {
+    "title": "Oxford thesis: cryogenic GaN inverter, 400 V, tested to 11 kVA at 77 K",
+    "url": "https://ora.ox.ac.uk/objects/uuid:07f685ea-0f86-436a-b305-80fc4854c325",
+    "opened": false
+   },
+   {
+    "title": "NASA/AIAA 2020: MW-class cryogenically cooled inverter for electric aircraft",
+    "url": "https://ntrs.nasa.gov/api/citations/20205005738/downloads/AIAA%202020_full%20paper_final.pdf",
+    "opened": false
+   },
+   {
+    "title": "Cardiff University 2023: loss projections for cryogenic GaN and Si inverters",
+    "url": "https://orca.cardiff.ac.uk/161404/1/pdf.pdf",
+    "opened": false
+   },
+   {
+    "title": "Liao and others 2025: 650 V GaN transistors at cryogenic temperature for all-electric aircraft",
+    "url": "https://strathprints.strath.ac.uk/91976/1/Liao-etal-2025-Characterization-of-650-V-GaN-Transistors-at-Cryogenic-Temperature-in-All-electric-Aircraft-Applications.pdf",
+    "opened": false
+   },
+   {
+    "title": "Wikipedia: Gallium nitride",
+    "url": "https://en.wikipedia.org/wiki/Gallium_nitride",
+    "opened": false
+   }
+  ]
+ },
+ {
+  "id": "EM-036",
+  "name": "Bulk superconductor discs as rotor magnets",
+  "breakthrough": "Rotor magnets made of melt-grown superconductor discs that, once magnetised while cold, hold fields several times stronger than any permanent magnet, so the gap field and torque per kg rise.",
+  "serves": [
+   "F3"
+  ],
+  "parameter": "cold_motor",
+  "today_limit": "NdFeB tops out at about 1.2 to 1.45 T (est), and wound superconducting rotors need current leads and coils.",
+  "mechanism": "A single-grain disc of GdBCO or YBCO, a superconductor that works below about 90 K, carries circulating supercurrents that pin magnetic flux inside its structure. After magnetising, it acts as a permanent magnet whose strength grows with its current-carrying ability and size, and the colder the stronger. The record is 17.6 T trapped in a pair of 25 mm silver-doped GdBCO discs at 26 K, reinforced with shrink-fit steel because the magnetic forces would otherwise crack them (Durrell and others, 2014).",
+  "how": "A rotor of bulk discs at 30 to 50 K cooled by the helium or neon loop, magnetised in place by a field pulse from the stator or an outside coil (pulses reach lower fields than slow field cooling, est), and a copper or cold aluminium stator (EM-034). Gap field of perhaps 2 to 3 T (est).",
+  "depends_on": [
+   "EM-034",
+   "EM-018"
+  ],
+  "status": "17.6 T at 26 K in 2014 by a Cambridge team working with Boeing and the US National High Magnetic Field Laboratory (search summary of the paper and news release, not opened). No aircraft motor with bulk discs was found in this study.",
+  "evidence": "measured, source not read",
+  "gain": "Motor and cooling at perhaps 16 to 25 kW/kg (est), above F3's assumed 16.",
+  "cargo_effect_kg": [
+   40,
+   90
+  ],
+  "limits": "If cooling fails the field decays, and it cannot be restored in flight without re-magnetising. Brittle ceramic. Changing fields from the stator make the trapped flux creep and heat the discs. Magnetising inside a finished motor is hard.",
+  "conflicts": "Needs a reliable cold supply (EM-034). Rival to wound superconducting rotors (EM-037).",
+  "our_side": "piggyback",
+  "prepare_now": "Note the rotor cold-loop and containment needs in the F3 nacelle layout.",
+  "free_test": "Predict the trapped field of the 2014 disc pair from its size and a published critical current density with the Bean model, then read the measured 17.6 T.",
+  "later_test": "None planned.",
+  "kill": "Drop it if field decay after a cooling failure is faster than the time to land.",
+  "rights": "unknown",
+  "rights_note": "Melt-growth processes may be patented. The superconductors date from 1987 and are public. Needs a patent lawyer's check.",
+  "maturity": "lab",
+  "earliest_year": 2035,
+  "sources": [
+   {
+    "title": "Durrell and others 2014: a trapped field of 17.6 T in melt-processed bulk Gd-Ba-Cu-O reinforced with shrink-fit steel",
+    "url": "https://arxiv.org/pdf/1406.0686",
+    "opened": false
+   },
+   {
+    "title": "University of Cambridge: Cambridge team breaks superconductor world record (2014)",
+    "url": "https://www.cam.ac.uk/research/news/cambridge-team-breaks-superconductor-world-record",
+    "opened": false
+   },
+   {
+    "title": "Wikipedia: Cuprate superconductor",
+    "url": "https://en.wikipedia.org/wiki/Cuprate_superconductor",
+    "opened": false
+   }
+  ]
+ },
+ {
+  "id": "EM-037",
+  "name": "REBCO rotor coils wound without insulation",
+  "breakthrough": "Rotor field coils of REBCO superconducting tape wound without insulation between turns, so a local hot spot sends current sideways into neighbouring turns instead of burning out the coil.",
+  "serves": [
+   "F3"
+  ],
+  "parameter": "cold_motor",
+  "today_limit": "When part of a superconducting coil stops superconducting (a quench), its current must find another path quickly or the hot spot burns. Insulated high-temperature superconductor coils quench slowly and hot spots are hard to detect. NASA's HEMM rotor test showed apparent minor damage to one coil at 50 A and 61.2 K, though it still ran stably at 57.2 A and 62 K under cryocooler cooling (search summary, not opened).",
+  "mechanism": "In a coil without insulation, the turns touch through their metal surfaces. Normally all current follows the zero-resistance spiral. If a section becomes resistive, current bypasses it across the turn contacts, which limits heating. The cost is a slow charging time, set by the coil's inductance and the contact resistance, and extra loss when the field changes. A rotor field winding carries direct current, so both costs are acceptable there.",
+  "how": "REBCO tape coils with metal-to-metal turns, a controlled contact resistance, a rotor cold box, and a charging supply through a contactless or brush link.",
+  "depends_on": [
+   "EM-036",
+   "ELE-004"
+  ],
+  "status": "CHEETA's rotor uses REBCO tape cooled by a Stirling cryocooler (Illinois, opened). Airbus and Toshiba signed a memorandum in December 2026 to design a 2 MW-class superconducting motor together, with the aim of building and testing a full-scale prototype; Toshiba built a 2 MW prototype superconducting motor in 2022 (AIN and trade press, search summaries, not opened). Use of uninsulated coils in these motors was not checked.",
+  "evidence": "study",
+  "gain": "Rotor coils that survive hot spots, which F3's 16 kW/kg needs.",
+  "cargo_effect_kg": [
+   0,
+   60
+  ],
+  "limits": "Slow to charge (minutes to hours, est). Losses when the stator's field ripple reaches the rotor. Mechanical stability of turns under spinning loads.",
+  "conflicts": "Rival to bulk discs (EM-036).",
+  "our_side": "piggyback",
+  "prepare_now": "None beyond the F3 layout. Watch for published coil test results.",
+  "free_test": "Predict the charging time constant of a published no-insulation coil from its inductance and contact resistance, then compare with its measured charging curve.",
+  "later_test": "None planned.",
+  "kill": "Drop it if field ripple losses in the rotor exceed the cold budget.",
+  "rights": "unknown",
+  "rights_note": "Uninsulated winding is published laboratory practice. Some coil designs may be patented. Needs a patent lawyer's check.",
+  "maturity": "lab",
+  "earliest_year": 2034,
+  "sources": [
+   {
+    "title": "Illinois ECE: CHEETA tests fully cryogenic powertrain motor (8 September 2026)",
+    "url": "https://ece.illinois.edu/news/cheeta-tests-fully-cryogenic-powertrain-motor",
+    "opened": true
+   },
+   {
+    "title": "NASA: thermal vacuum test of the HEMM superconducting rotor",
+    "url": "https://ntrs.nasa.gov/citations/20230007185",
+    "opened": false
+   },
+   {
+    "title": "NASA 2022: HEMM design method (ASC 2022)",
+    "url": "https://ntrs.nasa.gov/api/citations/20220015722/downloads/2022%20ASC%20-%20HEMM%20Design%20Method%20-%20v1.pdf",
+    "opened": false
+   },
+   {
+    "title": "AIN: Airbus and Toshiba extend superconducting propulsion work (10 December 2026)",
+    "url": "https://www.ainonline.com/aviation-news/aerospace/2026-12-10/airbus-and-toshiba-extend-superconducting-propulsion-work",
+    "opened": false
+   }
+  ],
+  "checker_note": "Airbus-Toshiba item corrected by search: a December 2026 memorandum to design a 2 MW-class motor with the aim of a full-scale prototype, not an agreement to build one."
+ },
+ {
+  "id": "EM-038",
+  "name": "Fully superconducting motor with a fine-filament MgB2 stator",
+  "breakthrough": "Stator windings of magnesium diboride wire with very fine, twisted filaments, cooled near 20 K by hydrogen, so even the AC winding is superconducting with loss low enough for a motor of 25 kW/kg or more at 99.5% or better.",
+  "serves": [
+   "F3"
+  ],
+  "parameter": "cold_motor",
+  "today_limit": "Superconductors have no DC resistance but lose energy in changing fields, so the stator winding of most superconducting motors is still copper.",
+  "mechanism": "Each cycle, the field moves into and out of the superconductor against the forces that pin magnetic flux, which costs energy (hysteresis). In the Bean model the loss per cycle is proportional to filament diameter times critical current density times field change, so filaments of about 10 micrometres cut it roughly in proportion to their size. Twisting stops neighbouring filaments acting as one big one. MgB2 is cheap, superconducts below 39 K and works at 20 K in moderate fields, and liquid hydrogen is just cold enough. A low electrical frequency, from few poles and low speed, also cuts loss.",
+  "how": "Multifilament MgB2 wire in a non-magnetic matrix, a vacuum-insulated stator, a REBCO or bulk-disc rotor (EM-036, EM-037), cold from the hydrogen stream, electrical frequency below about 100 to 200 Hz (est).",
+  "depends_on": [
+   "EM-034",
+   "EM-036",
+   "EM-037"
+  ],
+  "status": "Strathclyde reported in June 2026 a 100 kW fully superconducting axial-flux motor for aviation running at 20 K, part of an Airbus UpNext demonstrator, wound with high-temperature superconducting tape rather than MgB2, with a 15 kW/kg design target in a 2025 abstract (search summaries, not opened). The Illinois CHEETA article of September 2026 describes a 30 to 50 kW motor at 25 kW/kg with a superconducting rotor and a cryo-resistive stator, so not fully superconducting, and says future liquid-hydrogen versions could reach up to 99.5% efficiency (opened). An earlier search summary of a 2.5 MW CHEETA design at over 99.9% and over 25 kW/kg is not in that article and remains unconfirmed. Airbus powered on its 500 kW ASCEND powertrain with superconducting tape in November 2023, and its project lead says it improves electrical efficiency by at least 4 to 5%, without published test data (read). The published ASCEND links were cooled with subcooled liquid nitrogen.",
+  "evidence": "study",
+  "gain": "Perhaps 20 to 40 kW/kg and over 99.5% (design claims and est).",
+  "cargo_effect_kg": [
+   60,
+   140
+  ],
+  "limits": "AC loss and quench in the stator. Cold only from the fuel flow. Tank hydrogen warmer than 20 K narrows MgB2's margin (est). Long cooldown.",
+  "conflicts": "Needs the whole cold chain (EM-034, EM-035).",
+  "our_side": "piggyback",
+  "prepare_now": "Keep F3's layout able to take a cold stator, and track complete-system weights when published.",
+  "free_test": "Predict AC loss per metre of a published MgB2 wire at 20 K from its filament size with the Bean formula, then compare with its measured loss.",
+  "later_test": "None planned.",
+  "kill": "Drop it if published stator AC loss at our frequency, multiplied by the cost of removing heat at 20 K, exceeds the copper loss it replaces.",
+  "rights": "unknown",
+  "rights_note": "MgB2 superconductivity was published in 2001. Wire processes and motor designs may be patented. Needs a patent lawyer's check.",
+  "maturity": "lab",
+  "earliest_year": 2036,
+  "sources": [
+   {
+    "title": "University of Strathclyde: 100 kW superconducting motor at 20 K (June 2026)",
+    "url": "https://www.strath.ac.uk/whystrathclyde/news/2026/cryoengine/",
+    "opened": false
+   },
+   {
+    "title": "Illinois ECE: CHEETA tests fully cryogenic powertrain motor (8 September 2026)",
+    "url": "https://ece.illinois.edu/news/cheeta-tests-fully-cryogenic-powertrain-motor",
+    "opened": true
+   },
+   {
+    "title": "Airbus: ASCEND, 500 kW cryogenic superconducting powertrain powered on (13 December 2023)",
+    "url": "https://www.airbus.com/en/newsroom/stories/2023-12-ascending-to-new-heights-with-cryogenic-superconductivity",
+    "opened": true
+   },
+   {
+    "title": "Performance of the 500 kW superconducting DC and AC links of the ASCEND demonstrator",
+    "url": "https://research.utwente.nl/en/publications/performance-of-the-500-kw-superconducting-dc-and-ac-links-of-the-/",
+    "opened": false
+   },
+   {
+    "title": "Wikipedia: Magnesium diboride",
+    "url": "https://en.wikipedia.org/wiki/Magnesium_diboride",
+    "opened": false
+   }
+  ],
+  "checker_note": "The opened CHEETA article does not mention a 2.5 MW machine or 99.9%; that claim is now marked unconfirmed. Strathclyde motor details added from search: tape windings, 15 kW/kg target."
+ },
+ {
+  "id": "EM-040",
+  "name": "Lighter reduction gearboxes from stronger gear steel",
+  "breakthrough": "Gear steels and surface treatments that carry higher tooth contact stress at higher temperature, so propeller reduction gearboxes shrink for turboprops and electric drives alike.",
+  "serves": [
+   "K1",
+   "K2",
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "empty weight",
+  "today_limit": "Gear size is set by tooth bending fatigue and by surface fatigue (pitting) from contact stress. Both fall as gear steel softens in heat, so oil must be kept cool and gears kept large.",
+  "mechanism": "Contact stress capacity grows with surface hardness and with the steel's ability to stay hard when hot. Steels designed to form very fine carbide precipitates keep their hardness at higher temperature. Since gear size for a given torque falls roughly as allowable stress rises, a 10 to 20% higher allowable stress shrinks the gears noticeably (est). Shot peening and superfinishing raise fatigue life further by leaving compressive stress and smoother surfaces.",
+  "how": "Higher-hardness carburised gear steel, superfinished teeth, printed or machined thin-wall housings, jet lubrication with oil cooled by the motor loop.",
+  "depends_on": [
+   "EM-017"
+  ],
+  "status": "Computationally designed gear steels are used in some helicopter transmissions (not checked against a named source in this study).",
+  "evidence": "study",
+  "gain": "Perhaps 10 to 20% lighter gearboxes (est).",
+  "cargo_effect_kg": [
+   10,
+   40
+  ],
+  "limits": "Costly materials. New steels need years of fatigue data for certification.",
+  "conflicts": "None known.",
+  "our_side": "piggyback",
+  "prepare_now": "Record the turboprop and electric gearbox weights separately in the weight breakdown, so savings can be tracked.",
+  "free_test": "Predict a published aircraft gearbox's weight from its power, speeds and a public gearbox weight formula, then compare with its stated weight.",
+  "later_test": "None planned.",
+  "kill": "Drop it if gearboxes turn out to be under 5% of propulsion weight, so that 20% lighter saves under 10 kg.",
+  "rights": "unknown",
+  "rights_note": "Some modern gear steels are patented by their developers. Established gear steels are public. Needs a patent lawyer's check.",
+  "maturity": "in service",
+  "earliest_year": 2027,
+  "sources": [
+   {
+    "title": "Wikipedia: Epicyclic gearing",
+    "url": "https://en.wikipedia.org/wiki/Epicyclic_gearing",
+    "opened": false
+   }
+  ]
+ },
+ {
+  "id": "EM-041",
+  "name": "Pressed iron-powder cores for three-dimensional flux",
+  "breakthrough": "Stator teeth pressed from insulated iron powder carry flux equally well in every direction, so axial-flux and transverse-flux motors can use shapes that stacked sheets cannot make.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "motor",
+  "today_limit": "Laminated steel only carries flux well along the sheets. Axial-flux and transverse-flux motors need flux to turn corners, which makes laminations awkward and lossy.",
+  "mechanism": "Each iron grain is coated with a thin insulating layer before pressing, so eddy currents stay inside single grains and flux flows equally in all directions. The pressed part can take any shape, such as teeth with wide tips that gather flux. The insulating gaps lower its permeability (how easily it carries flux, a few hundred times that of air, est) and the part is weaker than steel.",
+  "how": "Soft magnetic composite teeth pressed at high pressure and then heat-treated at moderate temperature, with coils wound on bobbins and slid on (EM-010, EM-022).",
+  "depends_on": [
+   "EM-010",
+   "EM-022"
+  ],
+  "status": "Not checked against a named source in this study.",
+  "evidence": "study",
+  "gain": "Simpler 3D shapes and lower eddy loss at high frequency, with lower flux capacity than steel (est).",
+  "cargo_effect_kg": [
+   -10,
+   20
+  ],
+  "limits": "Lower permeability and saturation than steel, higher hysteresis loss at low frequency, low mechanical strength.",
+  "conflicts": "Rival to EM-007 and EM-009 in axial-flux stators.",
+  "our_side": "both",
+  "prepare_now": "Add a powder-core option to the axial-flux model.",
+  "free_test": "Predict the core loss of a published powder-core tooth at 1 kHz from material data, then compare with the published measurement.",
+  "later_test": "Press or buy a small powder-core tooth and measure its loss against a laminated one.",
+  "kill": "Drop it if a laminated or tape-wound core of the same mass gives more torque at our frequency.",
+  "rights": "unknown",
+  "rights_note": "Powder compositions and pressing processes are patented by their makers. Buying parts is the route. Needs a patent lawyer's check.",
+  "maturity": "in service",
+  "earliest_year": 2027,
+  "sources": []
+ },
+ {
+  "id": "EM-042",
+  "name": "Aluminium where space is free, copper where it is tight",
+  "breakthrough": "End windings, busbars and connections made of aluminium, which carries current with about half the mass of copper, while copper stays in the slots where space limits the motor.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "motor",
+  "today_limit": "Copper is used throughout, including in end windings and busbars where space is not the limit.",
+  "mechanism": "Aluminium conducts about 61% as well as copper for the same cross-section but weighs about 30% as much (est, textbook values). For the same resistance it needs 1.6 times the area but weighs about half as much. In the slot, area is scarce and copper wins. Outside the slot, where area is free, aluminium saves mass.",
+  "how": "Aluminium busbars and end connections joined to copper slot conductors by friction or laser welds with a barrier against galvanic corrosion. Printed aluminium windings are another route (ELE-005).",
+  "depends_on": [
+   "ELE-005"
+  ],
+  "status": "Not checked against a named source in this study.",
+  "evidence": "study",
+  "gain": "Perhaps a few kg per motor, depending on how much copper sits outside the slots (est).",
+  "cargo_effect_kg": [
+   2,
+   15
+  ],
+  "limits": "Copper-aluminium joints corrode in damp, salty air if not sealed. Aluminium creeps under clamping force.",
+  "conflicts": "Salt spray (EM-013 seals the motor).",
+  "our_side": "ours",
+  "prepare_now": "Split winding mass into slot and end-winding parts in the motor model.",
+  "free_test": "Calculate end-winding mass and loss for copper and aluminium on a published motor geometry, then check our copper end-winding mass against the motor's published breakdown if one exists.",
+  "later_test": "Salt-fog test of sealed copper-aluminium joints.",
+  "kill": "Drop it if end windings and busbars are under 10% of motor mass.",
+  "rights": "open",
+  "rights_note": "Aluminium conductors are old public practice. Specific joint methods may be patented. Needs a patent lawyer's check.",
+  "maturity": "in service",
+  "earliest_year": 2026,
+  "sources": [
+   {
+    "title": "MIT 2026: thermal performance of an all-air-cooled 1 MW electric machine",
+    "url": "https://dspace.mit.edu/handle/1721.1/178869",
+    "opened": false
+   }
+  ]
+ },
+ {
+  "id": "EM-043",
+  "name": "Carbon nanotube yarn windings",
+  "breakthrough": "Winding wire spun from carbon nanotubes, which may carry current with less mass than copper and lose less of its conductivity when hot.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "motor",
+  "today_limit": "Copper is dense (8,960 kg/m3) and its resistance rises 0.39% per kelvin.",
+  "mechanism": "Electrons travel along a single nanotube with very little scattering. In a yarn, most resistance comes from jumps between tubes, so longer, aligned and chemically doped tubes conduct better. The yarn's density is about a sixth of copper's (est), so even with lower conductivity per volume it can carry more current per kg.",
+  "how": "Doped, densely packed yarns in place of copper strands. Others make it, and we track published conductivity and current capacity.",
+  "depends_on": [
+   "EM-011"
+  ],
+  "status": "Published nanotube fibres are reported to approach copper's conductivity per kilogram but not per volume (not checked against a named source in this study).",
+  "evidence": "idea",
+  "gain": "Unknown. Lighter windings if conductivity per volume rises enough to fit the slot (est).",
+  "cargo_effect_kg": [
+   0,
+   30
+  ],
+  "limits": "In a slot, conductivity per volume matters most, and there copper still leads by a wide margin (est). Joints to copper are hard. Cost.",
+  "conflicts": "None known.",
+  "our_side": "piggyback",
+  "prepare_now": "Nothing beyond tracking published values.",
+  "free_test": "Using published yarn conductivity, compute the slot loss of one F2 motor wound with yarn instead of copper and see whether it is better.",
+  "later_test": "None planned.",
+  "kill": "Not useful in slots until yarn conductivity per volume exceeds about half of copper's (est).",
+  "rights": "unknown",
+  "rights_note": "Yarn processes are patented by their makers. Needs a patent lawyer's check.",
+  "maturity": "lab",
+  "earliest_year": 2038,
+  "sources": []
+ }
+]

@@ -17,6 +17,7 @@ Built by `tools/prior_art.py`. Each is public earlier work that anyone may build
 | [Finding which compartment of a floating aircraft is leaking, and how long the crew has](PA-0011-leak-finder.md) | 2026-12-29 | bilge alarm, flooding detection, leak location, draught, trim, heel, compartment, mooring, wing float, time to flood |
 | [Flying boat propeller that turns more slowly while sea spray is hitting it](PA-0012-spray-aware-propeller.md) | 2026-12-29 | propeller erosion, sea spray, water ingestion, constant-speed propeller, blade pitch, rpm, vibration, torque, taxiing, seaplane |
 | [Shorter disclosures: airframe](ideas-airframe.md) | 2026-12-29 |  |
+| [Shorter disclosures: ideas from the breakthrough think tank](ideas-breakthroughs.md) | 2026-12-30 | hydrogen aircraft, liquid hydrogen tank, fuel cell, boil-off, cathode exhaust inerting, flying boat step, radiator exhaust, superconducting motor, turboprop, water ballast |
 | [Shorter disclosures: combinations](ideas-combined.md) | 2026-12-29 |  |
 | [Shorter disclosures: sensing, software and controls](ideas-intelligence.md) | 2026-12-29 |  |
 | [Shorter disclosures: missions and safety](ideas-mission.md) | 2026-12-29 |  |

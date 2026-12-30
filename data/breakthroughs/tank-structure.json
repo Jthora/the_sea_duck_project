@@ -1,0 +1,2008 @@
+[
+ {
+  "id": "HS-001",
+  "name": "Thin steel tank held taut by its own pressure",
+  "breakthrough": "A tank wall about 0.3 to 0.4 mm thick, kept stiff by the gas pressure inside it as on the Atlas and Centaur rockets, replaces the 1.6 mm aluminium-lithium wall that our design carries mainly for handling.",
+  "serves": [
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "tank",
+  "today_limit": "Our vessel uses a 1.6 mm minimum wall (est). Pressure alone needs about 0.61 mm: 0.4 MPa burst pressure, 0.9 m radius and 590 MPa strength for aluminium-lithium 2195 at room temperature (our sum). So most of the 192 kg vessel is there to keep its shape and survive handling, not to hold pressure.",
+  "mechanism": "A thin shell under internal pressure carries its loads as tension in the skin, like a balloon, and a skin in tension cannot buckle. Its stiffness then comes from the gas pressure rather than from wall thickness, so the wall only needs the thickness that the pressure requires. Cold-rolled type 301 stainless steel is very strong (about 1,300 MPa ultimate in the full-hard temper, handbook value, est). Annealed 301 has the face-centred cubic crystal structure that stays tough at 20 K; cold rolling turns part of it into martensite, a harder crystal form that is less tough when cold, yet Atlas and Centaur flew the full-hard grade with liquid oxygen and liquid hydrogen. At our pressure it needs about 0.28 mm (our sum: 0.4 MPa times 0.9 m divided by 1,300 MPa).",
+  "how": "Type 301 extra-full-hard stainless sheet, 0.30 to 0.40 mm, seam-welded into a 1.8 m cylinder with domed ends, with thicker doubler rings only at the two mounting rings and the ports. The pod frame doubles as a stretcher that holds the empty tank in light lengthwise tension, as Atlas used a stretcher on the ground. The tank always holds at least 0.3 bar of helium or hydrogen gas above outside air (est), fed by two separate regulators, including in storage and maintenance. Foam is sprayed while the tank is pressurised. Vessel mass about 98 to 126 kg against 192 kg (our sums, with tank.py's 25% allowance for welds and fittings).",
+  "depends_on": [
+   "Two independent pressure sources and an alarm, so the tank never goes slack",
+   "HS-027 mounts that let the tank shrink about 19 mm in length when cold (est, for stainless)",
+   "HS-028 crash mounts, because a thin wall punctures more easily",
+   "HS-020 a dry, salt-free space around the steel"
+  ],
+  "status": "Atlas and Centaur rocket stages flew balloon tanks of 301 extra-full-hard stainless steel 0.36 to 0.94 mm thick. They are inflated with nitrogen before installation and fail if pressure drops, and on the ground a stretch mechanism carried part of the weight (Wikipedia, opened). Centaur carried liquid hydrogen in such a tank from its first flight on 8 May 1962, which exploded about 54 seconds after launch; the probable cause found at the time was a failed insulation panel, and the cause is still disputed (NASA history and other pages, from a search summary). No aircraft has used one.",
+  "evidence": "measured",
+  "gain": "Vessel mass falls from 192 kg to about 98 to 126 kg, a saving of 66 to 94 kg (est)",
+  "cargo_effect_kg": [
+   65,
+   95
+  ],
+  "limits": "The tank collapses if pressure is lost, so a stuck vent or failed regulator on the ground can wreck it. A 0.3 mm wall can be pierced by a dropped tool or a fragment that a 1.6 mm wall would stop. Cold-worked 301 contains martensite, a harder crystal form that is more prone to hydrogen embrittlement in warm hydrogen gas, so warm gas spaces and welds need checking (est). Welding very thin sheet is slow and needs a tight fit.",
+  "conflicts": "Rival to HS-002 and HS-005. Makes maintenance and ground handling harder, and puts more weight on HS-028 and HS-031 for puncture protection. Clashes with HS-026, because a slack balloon tank cannot carry pod loads.",
+  "our_side": "ours",
+  "prepare_now": "Keep the pod structure strong enough to act as a stretcher, and design the pressurisation with two independent gas sources. Add a 301 stainless option with a 0.36 mm gauge to tank.py.",
+  "free_test": "Use tank.py's vessel function with 301 properties to predict the wall mass of Centaur's hydrogen tank from its published size and pressure. Save the prediction, then compare it with NASA reports such as NTRS 19720025206.",
+  "later_test": "Build a 0.3 mm stainless balloon tank about 0.3 m across, cycle it 1,000 times with pressure in liquid nitrogen, then drop a tool on the foam-covered wall.",
+  "kill": "Rule it out if a published or simulated puncture case (a tool drop or hail on foam over 0.36 mm steel) breaks through, or if a failure analysis cannot make loss of pressure on the ground rare enough for the vessel to survive.",
+  "rights": "expired",
+  "rights_note": "Balloon tanks date from the 1950s (Convair's Atlas), so the original patents have long expired. Modern refinements may be patented. Needs a patent lawyer's check.",
+  "maturity": "flown",
+  "earliest_year": 2031,
+  "sources": [
+   {
+    "title": "Balloon tank (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Balloon_tank",
+    "opened": true
+   },
+   {
+    "title": "NASA technical report on Centaur tank structure (found in search)",
+    "url": "https://ntrs.nasa.gov/api/citations/19720025206/downloads/19720025206.pdf",
+    "opened": false
+   },
+   {
+    "title": "The Centaur upper stage vehicle (ULA)",
+    "url": "https://www.ulalaunch.com/docs/default-source/upper-stages/the-centaur-upper-stage-vehicle.pdf",
+    "opened": false
+   },
+   {
+    "title": "NASA Spinoff: NASA hydrogen history informs world's hydrogen future",
+    "url": "https://spinoff.nasa.gov/NASA_Hydrogen_History_Informs_World%E2%80%99s_Hydrogen_Future",
+    "opened": false
+   }
+  ],
+  "checker_note": "Mechanism corrected: cold-rolled 301 is partly martensitic, not fully face-centred cubic. Status corrected: the 1962 Centaur failure is usually put down to an insulation panel, not to the steel tank splitting. cargo_effect_kg set to the vessel saving of 66 to 94 kg (about 1 kg of cargo per kg of tank); the old top of 130 kg had no basis."
+ },
+ {
+  "id": "HS-002",
+  "name": "Wall thickness set by crack rules, not habit",
+  "breakthrough": "A fracture-mechanics case shows that a 0.8 to 1.2 mm aluminium-lithium wall would leak before it could burst, so the minimum wall can fall from 1.6 mm.",
+  "serves": [
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "tank",
+  "today_limit": "Our 1.6 mm minimum wall (est) is a usual figure for handling and machining, not a calculated need. Hoop stress at 2 bar working pressure is about 112 MPa, under a fifth of the metal's strength (our sum).",
+  "mechanism": "A crack in a pressure wall grows a little with each fill. If it goes through the wall and starts leaking while it is still much shorter than the length at which the wall would tear open, the tank fails by leaking, which sensors catch, rather than by bursting. That tearing length grows with the square of the metal's toughness divided by the stress. At 1.0 mm and 2 bar the hoop stress is about 180 MPa, and with thin-sheet toughness of 30 to 90 MPa times root metre (est, textbook range for aluminium sheet) a through-crack would have to be about 2 to 16 cm long before it tore (our sum), against about 2 mm to get through the wall. The other reasons for a thick wall are dents, punctures and weld quality, and under 80 mm of foam and a pod skin the wall is never touched.",
+  "how": "2195-T8 sheet 1.0 mm thick for the barrel (est) and 1.0 to 1.2 mm for the domes, with thick weld lands (HS-003). Fracture-control analysis in the style of NASA's public fracture control standard, using crack growth data for 2195 at 20 K. Hydrogen leak sensors in the pod for leak detection. Vessel 96 to 144 kg for 0.8 to 1.2 mm (tank.py's method).",
+  "depends_on": [
+   "HS-003 weld lands",
+   "HS-004 cold proof test to screen out cracks",
+   "Hydrogen leak sensors in the pod (see HYD-036)",
+   "Published crack growth and toughness data for 2195 sheet at 20 K"
+  ],
+  "status": "We found no aircraft tank with a 1.0 mm aluminium-lithium wall. 2195 was used for the Space Shuttle's Super Lightweight Tank; a NASA summary credits the alloy with about 3,400 kg saved on the external tank (from a search summary).",
+  "evidence": "idea",
+  "gain": "Vessel falls from 192 kg to 96 to 144 kg, a saving of 48 to 96 kg (est)",
+  "cargo_effect_kg": [
+   45,
+   95
+  ],
+  "limits": "Below about 0.8 mm, machining tolerance and weld penetration become a large share of the wall (est). Dents during installation remain a risk. A large crash load still tears thin metal (HS-028).",
+  "conflicts": "Rival to HS-001 and HS-005. Needs HS-003, so it adds machining.",
+  "our_side": "ours",
+  "prepare_now": "Put a leak-before-break check into tank.py and let it set the gauge, with the reason recorded beside the number.",
+  "free_test": "Write the textbook leak-before-break check in Python and run it for 0.8, 1.0, 1.2 and 1.6 mm. Save the predicted critical crack lengths, then read published 2195 toughness data at 20 K and compare.",
+  "later_test": "Cut a slot in a 1.0 mm 2195 panel, cycle it under pressure in liquid nitrogen, and confirm that it leaks before it tears.",
+  "kill": "Keep a thicker wall if published 2195 sheet toughness at 20 K gives a critical through-crack shorter than about 10 times the wall thickness at 1.0 mm (our margin choice).",
+  "rights": "open",
+  "rights_note": "Fracture mechanics and leak-before-break design are textbook methods. We know of no patent that applies; a check is needed only if a specific product is used. Needs a patent lawyer's check.",
+  "maturity": "idea",
+  "earliest_year": 2029,
+  "sources": [
+   {
+    "title": "AP-026 breakthrough Sea Duck, tank section",
+    "url": "analysis/AP-026_breakthrough-sea-duck/README.md",
+    "opened": true
+   },
+   {
+    "title": "AP-026 tank model (tank.py)",
+    "url": "analysis/AP-026_breakthrough-sea-duck/tank.py",
+    "opened": true
+   },
+   {
+    "title": "NASA Marshall summary of friction stir welding for the Super Lightweight Tank (found in search)",
+    "url": "https://webarchive.library.unt.edu/eot2008/20080921131450/http://www.nasa.gov/centers/marshall/pdf/104835main_friction.pdf",
+    "opened": false
+   }
+  ],
+  "checker_note": "cargo_effect_kg set to match the 48 to 96 kg vessel saving in the gain field, at about 1 kg of cargo per kg of tank (the old range ran higher than the gain)."
+ },
+ {
+  "id": "HS-003",
+  "name": "Thick only at the welds",
+  "breakthrough": "Machining or chemically etching the sheet so that it is thick only along the weld lines lets the rest of the wall sit at the thickness the unwelded metal needs.",
+  "serves": [
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "tank",
+  "today_limit": "Friction stir welds in aluminium-lithium can be about 25% weaker than the parent metal (STR-007). A wall of one thickness is sized by its weakest line, and tank.py adds 25% for welds, rings, sump and baffles (est).",
+  "mechanism": "A weld is weaker because heat and stirring soften the hardened alloy beside the joint. If the sheet is left about 1.3 to 1.5 times thicker in a band a few centimetres wide along each weld (est), the stress in the weld falls in proportion, while the large areas between welds stay thin. Chemical milling removes metal by dissolving it under a mask, so thin sheet can be shaped without the distortion that cutting tools cause.",
+  "how": "Start from sheet at the weld-land thickness, mask the weld bands, and chemically mill or machine the rest to the membrane thickness. Bands about 30 to 50 mm wide (est) with tapered edges. With HS-002: a 1.0 mm membrane and 1.4 mm lands (est).",
+  "depends_on": [
+   "STR-007 friction stir welding",
+   "HS-037 self-reacting welding for thin sheet",
+   "HS-002"
+  ],
+  "status": "Thick weld lands are usual practice on welded aluminium launch-vehicle tanks (general knowledge; not checked against a source in this work).",
+  "evidence": "study",
+  "gain": "Allowance for welds and fittings falls from 25% to about 12% of the vessel (est): about 20 kg at 1.6 mm and 15 kg at 1.0 mm",
+  "cargo_effect_kg": [
+   15,
+   20
+  ],
+  "limits": "Chemical milling uses strong alkaline baths and makes waste that needs treatment. Steps in thickness concentrate stress, so each edge must be tapered.",
+  "conflicts": "Adds a manufacturing step. Little value for a composite wall (HS-005).",
+  "our_side": "ours",
+  "prepare_now": "Replace tank.py's flat 25% allowance with weld lands, rings and ports counted one by one.",
+  "free_test": "Model a welded 1.0 mm panel with a 1.4 mm land in CalculiX (already in our tools) under pressure and predict the peak stress at the land's taper. Save it, then compare with a published weld-land test if one is found.",
+  "later_test": "Etch and weld aluminium sheet samples and pull them to failure to see where they break.",
+  "kill": "If the weld still breaks first with a land 1.5 times thicker, the method gives us nothing.",
+  "rights": "expired",
+  "rights_note": "Chemical milling of aircraft skins dates from the 1950s. Modern masks or baths may be patented. Needs a patent lawyer's check.",
+  "maturity": "in service",
+  "earliest_year": 2029,
+  "sources": [
+   {
+    "title": "Structures technology cards (STR-007 friction stir welding)",
+    "url": "data/technologies/cards/structures.json",
+    "opened": true
+   }
+  ],
+  "checker_note": "cargo_effect_kg set to match the 15 to 20 kg saving in the gain field, at about 1 kg of cargo per kg of tank (the old range ran higher than the gain)."
+ },
+ {
+  "id": "HS-004",
+  "name": "Design to the metal's cold strength, proved by a cold proof test",
+  "breakthrough": "Proof-testing each tank full of liquid nitrogen lets the design use the metal's cold strength and screens out any crack big enough to grow in service.",
+  "serves": [
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "tank",
+  "today_limit": "tank.py uses room-temperature strengths for 2195 (590 MPa), 2219 and Inconel 718, and notes that all are stronger when cold. Ports, domes and weld lands sized to room-temperature strength are heavier than they need to be.",
+  "mechanism": "Aluminium alloys and austenitic stainless steels get stronger as they cool, and their face-centred cubic crystal structure keeps them ductile at 20 K. A proof test at liquid nitrogen temperature (77 K) and above working pressure, for example 1.3 to 1.5 times (est), would break the tank if it held a crack longer than the critical size at that stress. Passing the test therefore proves that every remaining crack is smaller, and crack growth data then give a safe number of fills before the next test.",
+  "how": "Fill each new tank with liquid nitrogen, pressurise it with helium to proof pressure, hold, then inspect. Design values come from published 77 K and 20 K data. Repeat the proof test at intervals set by crack growth sums.",
+  "depends_on": [
+   "Published cold strength and toughness data for 2195 and its welds",
+   "HS-002",
+   "A test site that can safely proof-test a 13 m3 tank with liquid nitrogen"
+  ],
+  "status": "Liquid nitrogen proof testing of cryogenic tanks is common practice (general knowledge; not checked in this work). Whether 2195 keeps its toughness in every grain direction at 20 K must be checked in published data.",
+  "evidence": "study",
+  "gain": "Ports, domes and weld lands 5 to 15 kg lighter (est); the main value is evidence for certification",
+  "cargo_effect_kg": [
+   5,
+   15
+  ],
+  "limits": "Liquid nitrogen is about 11 times denser than liquid hydrogen (about 807 against 71 kg/m3, handbook values), so a full 13.9 m3 tank holds about 11 tonnes. Mounts and stand must hold that, or the test uses a partial fill.",
+  "conflicts": "None known among these cards. The weight of liquid nitrogen works against a light test stand.",
+  "our_side": "ours",
+  "prepare_now": "Plan test mounting points for a tank full of liquid nitrogen, or a partial-fill test.",
+  "free_test": "Collect published 2195 strength at 293 K and 77 K, predict the 20 K value before reading it, then read it and record the miss.",
+  "later_test": "Proof-test a small aluminium vessel with liquid nitrogen and helium pressure.",
+  "kill": "If published data show 2195 or its welds losing toughness when cold in any direction, use room-temperature values or another alloy.",
+  "rights": "open",
+  "rights_note": "Proof testing is an old public practice. Specific equipment may be patented. Needs a patent lawyer's check.",
+  "maturity": "in service",
+  "earliest_year": 2029,
+  "sources": [
+   {
+    "title": "AP-026 tank model (tank.py)",
+    "url": "analysis/AP-026_breakthrough-sea-duck/tank.py",
+    "opened": true
+   }
+  ],
+  "checker_note": "cargo_effect_kg set to match the 5 to 15 kg saving in the gain field, at about 1 kg of cargo per kg of tank (the old range ran higher than the gain)."
+ },
+ {
+  "id": "HS-005",
+  "name": "One-piece carbon tank without a liner",
+  "breakthrough": "A carbon fibre wall about 1.0 to 1.5 mm thick, laid by machine and cured in an oven, holds liquid hydrogen without a metal or plastic liner and weighs about half as much as our aluminium wall.",
+  "serves": [
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "tank",
+  "today_limit": "Carbon fibres hardly shrink when cooled, but epoxy resin shrinks a lot, so at 20 K the resin between fibres is stretched, brittle and liable to crack. When cracks in neighbouring layers (plies) line up, hydrogen leaks through. Older designs added a liner, which adds weight and can come unstuck.",
+  "mechanism": "A crack in one ply leaks only if it meets a crack in the next ply. Thin plies, under about 0.1 mm (est), take more strain before cracking, because a crack must release enough stored energy from the resin around it to grow, and a thin ply holds less. Mixed ply angles spread the strain, and many plies offset the cracks so that no straight path forms. Hydrogen at 20 K moves very slowly through solid resin, so a wall without connected cracks is nearly tight.",
+  "how": "Automated fibre placement of thin-ply carbon prepreg (fibre already wetted with resin) on a removable mandrel, then an oven cure under a vacuum bag instead of an autoclave (a pressurised oven). For our pod: a 1.8 m barrel 1.0 to 1.5 mm thick (est), titanium port fittings (HS-009), foam outside. Mass 68 to 103 kg against 192 kg (tank.py method with 1,550 kg/m3).",
+  "depends_on": [
+   "HYD-002 thin-ply linerless vessel",
+   "HS-007 or HS-008 for crack resistance",
+   "HS-009 metal port joints",
+   "HS-032 lightning path, because carbon conducts poorly across plies",
+   "HS-040 inspection"
+  ],
+  "status": "NASA and Boeing built 2.4 m and 5.5 m out-of-autoclave composite cryogenic tanks; NASA's project page gives the goal as more than 30% lighter and 25% cheaper than metal tanks, as a projection (opened). A Boeing and NASA chapter says liquid hydrogen fill, drain and pressure cycle tests finished in 2012 for the 2.4 m tank and 2014 for the 5.5 m tank, and validated a 25% weight saving projection (from a search summary). In 2025 DLR showed a full-scale carbon hydrogen tank test item (CompositesWorld, from search).",
+  "evidence": "maker's claim",
+  "gain": "Vessel falls from 192 kg to about 68 to 103 kg, a saving of 89 to 124 kg (est)",
+  "cargo_effect_kg": [
+   85,
+   125
+  ],
+  "limits": "Cracks grow with each cold cycle and leaks rise once they connect. Impact damage can hide under foam. Carbon shrinks almost nothing while aluminium fittings and the pylon shrink, so the joints carry the mismatch. Repair is hard.",
+  "conflicts": "Rival to HS-001, HS-002 and HS-006. Makes lightning protection (HS-032) and inspection (HS-040) harder.",
+  "our_side": "piggyback",
+  "prepare_now": "Keep the pod and its mounts able to take either a metal or a composite vessel. Add a composite option to tank.py.",
+  "free_test": "Predict the mass of NASA's 5.5 m composite tank from its size and our wall rule. Save it, then compare with the mass in NASA's reports (NTRS 20150021410), if given.",
+  "later_test": "Lay up a 0.3 m thin-ply cylinder, cycle it 100 times in liquid nitrogen, and leak-test it with helium.",
+  "kill": "If published hydrogen leak rates after 1,000 cold cycles at our wall thickness exceed what a ventilated pod can safely clear, or if no tank of this kind reaches 500 cycles without leaking.",
+  "rights": "unknown",
+  "rights_note": "Boeing, NASA and others hold patents on composite cryogenic tanks; numbers not checked. The thin-ply vessel in HYD-002 is published under CC BY 4.0, which does not grant patent rights. Needs a patent lawyer's check.",
+  "maturity": "ground demo",
+  "earliest_year": 2033,
+  "sources": [
+   {
+    "title": "NASA: Composite Cryotank Technologies and Demonstration (CCTD)",
+    "url": "https://www.nasa.gov/directorates/stmd/game-changing-development-program/composite-cryotank-technologies-and-demonstration-cctd/",
+    "opened": true
+   },
+   {
+    "title": "NASA and Boeing composite cryotank report (found in search)",
+    "url": "https://ntrs.nasa.gov/citations/20150021410",
+    "opened": false
+   },
+   {
+    "title": "DLR exhibits full-scale CFRP liquid hydrogen tank test item (CompositesWorld)",
+    "url": "https://www.compositesworld.com/kc/tech-days-space/articles/dlr-sy-exhibits-full-scale-cfrp-liquid-hydrogen-tank-test-item-for-zero-emission-aviation",
+    "opened": false
+   },
+   {
+    "title": "Development of a composite liquid hydrogen tank for commercial aircraft (CompositesWorld)",
+    "url": "https://compositesworld.com:443/articles/development-of-a-composite-liquid-hydrogen-tank-for-commercial-aircraft",
+    "opened": false
+   }
+  ],
+  "checker_note": "cargo_effect_kg set to match the 89 to 124 kg vessel saving in the gain field, at about 1 kg of cargo per kg of tank (the old range ran higher than the gain)."
+ },
+ {
+  "id": "HS-006",
+  "name": "Melt-fused thermoplastic carbon tank",
+  "breakthrough": "A carbon tank in a tough resin that melts, laid and fused by machine, may resist cold cracking better than epoxy and can be joined by welding instead of glue or bolts.",
+  "serves": [
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "tank",
+  "today_limit": "Epoxy resins are brittle at 20 K, and glued or bolted joints are leak paths.",
+  "mechanism": "Thermoplastic resins such as PAEK (a family of high-temperature plastics related to PEEK) are made of long tangled molecules rather than a cross-linked network, so they usually stretch further before breaking (general knowledge; cold values must be checked). Because the resin melts, each ply can be fused to the one below as it is laid (in-situ consolidation), and parts can be welded together, giving joints of the same resin with no glue line.",
+  "how": "T800 carbon fibre in LM-PAEK (a lower-melting PAEK), laid by automated fibre placement, as in COCOLIH2T's inner tank. Laser heating at the placement head for in-situ fusion. Wall 1.0 to 1.5 mm (est).",
+  "depends_on": [
+   "HS-005",
+   "HS-009",
+   "Cold crack and permeation data for PAEK laminates"
+  ],
+  "status": "COCOLIH2T, an EU project, built a linerless conformal inner tank of T800/LM PAEK for 57 kg of hydrogen. A 1 bar air pressure test found several leaks, so it was not yet safe for hydrogen testing. Its estimated hydrogen share was about 16% against a target of 25% (paper published 19 May 2026, opened).",
+  "evidence": "study",
+  "gain": "Vessel saving similar to HS-005, about 80 to 120 kg (est), if it can be made leak-tight",
+  "cargo_effect_kg": [
+   75,
+   120
+  ],
+  "limits": "Fusing thin plies without voids is hard, and the first demonstrator leaked. Processing needs heated tooling at roughly 300 to 400 C (est).",
+  "conflicts": "Rival to HS-005 and to the metal routes HS-001 and HS-002.",
+  "our_side": "piggyback",
+  "prepare_now": "Follow COCOLIH2T's second demonstrator and its leak results.",
+  "free_test": "Before reading later COCOLIH2T results, predict from published PAEK cold strain data whether a 1.0 mm laminate cracks within 50 liquid nitrogen cycles. Save, then compare.",
+  "later_test": "Press small PAEK-carbon discs and helium leak-test them after liquid nitrogen dips.",
+  "kill": "If neither COCOLIH2T nor another group makes a leak-tight thermoplastic tank wall after cold cycling.",
+  "rights": "unknown",
+  "rights_note": "Thermoplastic composite processes and resins are widely patented; owners and numbers not checked. Needs a patent lawyer's check.",
+  "maturity": "lab",
+  "earliest_year": 2034,
+  "sources": [
+   {
+    "title": "COCOLIH2T conformal thermoplastic liquid hydrogen tank (Engineering Proceedings 133(1), 165)",
+    "url": "https://www.mdpi.com/2673-4591/133/1/165",
+    "opened": true
+   },
+   {
+    "title": "Composite conformal liquid H2 tank (TRIMIS project page)",
+    "url": "https://trimis.ec.europa.eu/project/composite-conformal-liquid-h2-tank",
+    "opened": false
+   }
+  ],
+  "checker_note": "cargo_effect_kg set to match the 80 to 120 kg saving in the gain field, at about 1 kg of cargo per kg of tank (the old range ran higher than the gain). Status checked against the COCOLIH2T paper (19 May 2026): linerless T800/LM PAEK inner tank, leaks at 1 bar air, about 16% against a 25% target."
+ },
+ {
+  "id": "HS-007",
+  "name": "Resin toughened with nano-sized silica",
+  "breakthrough": "Adding several per cent by weight of tiny silica spheres to the epoxy makes carbon laminates tougher at cryogenic temperature, so they crack later.",
+  "serves": [
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "tank",
+  "today_limit": "Epoxy shrinks several times more than carbon fibre when cooled and its toughness falls, so microcracks can start in the first cold cycles.",
+  "mechanism": "Silica particles about 10 to 20 nm across (est) shrink very little when cooled, so they reduce how much the resin shrinks and the stress locked into it at 20 K. When a crack tip reaches a particle, the particle comes loose and the resin around it stretches into a small void, which absorbs energy that would otherwise drive the crack. Together these raise the energy a crack needs to grow.",
+  "how": "Commercial nanosilica-filled epoxy at 5 to 10% by weight (est), used in thin-ply prepreg. Check that the resin is still thin enough for fibre placement.",
+  "depends_on": [
+   "HS-005",
+   "Even mixing without lumps"
+  ],
+  "status": "A paper at the ICCM22 composites conference reported a toughening effect in nanosilica-modified carbon-epoxy laminates at liquid nitrogen temperature, strongest at 8% by weight (from a search summary). We found no hydrogen leak result for such laminates. A 2005 NASA study found that nanoparticles in laminates did not lower permeability (from a search summary).",
+  "evidence": "study",
+  "gain": "Cracks start at a higher strain, by an amount not yet known; this could let a composite wall thin from 1.5 to 1.0 mm, about 35 kg (est)",
+  "cargo_effect_kg": [
+   0,
+   35
+  ],
+  "limits": "Toughening may not stop cracks that thermal stress starts in the first cycle. Particles make the resin thicker and harder to process.",
+  "conflicts": "Adds cost to HS-005. Rival to HS-006.",
+  "our_side": "piggyback",
+  "prepare_now": "List nanosilica epoxy as a material option for the composite wall.",
+  "free_test": "Read the ICCM22 paper's unmodified laminate results first, predict the modified toughness with a published particle-toughening model, then read their value.",
+  "later_test": "A materials lab could count cracks in plain and nanosilica laminates after liquid nitrogen cycles.",
+  "kill": "If published cycle tests show the same crack density after 100 cold cycles with and without nanosilica.",
+  "rights": "patented",
+  "rights_note": "A US patent document found in search (USPTO 11841112, 'Storage vessels with fiber composite reinforcement') appears to describe nano-silica and nano copper oxide toughening for cryogenic vessels; we did not read its claims and may have matched the wrong document. Nanosilica-filled epoxies have been sold for years. Open route: thin plies alone (HYD-002) or a commercial resin whose use here is not claimed. Needs a patent lawyer's check.",
+  "maturity": "lab",
+  "earliest_year": 2032,
+  "sources": [
+   {
+    "title": "ICCM22 full paper 163 (fracture of nanosilica-modified carbon-epoxy laminates)",
+    "url": "https://www.iccm-central.org/Proceedings/ICCM22proceedings/papers/ICCM22_Full_Paper_163.pdf",
+    "opened": false
+   },
+   {
+    "title": "Storage vessels with fiber composite reinforcement (USPTO)",
+    "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/11841112",
+    "opened": false
+   },
+   {
+    "title": "NASA report on nanoparticles and permeability in laminates (found in search)",
+    "url": "https://ntrs.nasa.gov/citations/20050220621",
+    "opened": false
+   }
+  ],
+  "checker_note": "cargo_effect_kg set to match the 35 kg saving at most in the gain field, at about 1 kg of cargo per kg of tank (the old range ran higher than the gain)."
+ },
+ {
+  "id": "HS-008",
+  "name": "Barrier layer inside a carbon wall",
+  "breakthrough": "A layer of overlapping clay platelets or a very thin metal foil inside the laminate keeps hydrogen in even after the resin has cracked.",
+  "serves": [
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "tank",
+  "today_limit": "Once resin microcracks connect, a linerless wall leaks. A liner bonded to the inside can come unstuck when cold.",
+  "mechanism": "Clay platelets are flat crystals about 1 nm thick and hundreds of nanometres wide (est). Laid flat, they force a gas molecule to wander around them, which lengthens its path many times. A metal foil 10 to 50 micrometres thick (est) lets almost no hydrogen through when cold, and because metals stay ductile at 20 K it stretches over a resin crack instead of cracking with it.",
+  "how": "Option A: clay-filled epoxy film between plies. Option B: aluminium or stainless foil laid in the middle of the laminate, protected on both sides, with overlaps of 20 to 30 mm (est) sealed in resin.",
+  "depends_on": [
+   "HS-005",
+   "A surface treatment that keeps foil bonded when cold"
+  ],
+  "status": "NASA work on epoxy-clay nanocomposites reported about ten times lower gas permeability than the plain resin, but a 2005 NASA study found nanoparticles in laminates did not lower permeability (from search summaries). A US patent document covers stitched composites with barrier layers for cryogenic use (from search). The EU project fLHYing Tank measured composite permeability after immersion in liquid hydrogen (2025 report, from search).",
+  "evidence": "study",
+  "gain": "Keeps leaks low after microcracking. It enables HS-005 rather than adding cargo itself",
+  "cargo_effect_kg": null,
+  "limits": "Foil adds about 0.1 to 0.4 kg/m2 (est) and can come unstuck. Clay loses its effect if the platelets clump.",
+  "conflicts": "Adds mass to HS-005.",
+  "our_side": "piggyback",
+  "prepare_now": "Keep a barrier layer as an option in any composite wall.",
+  "free_test": "Use the published Nielsen formula for path lengthening to predict the permeability drop for a given clay loading. Save it, then compare with NASA's measured values.",
+  "later_test": "Helium leak-test small foil-interleaved laminates after liquid nitrogen cycles.",
+  "kill": "If foil layers come unstuck within 100 cold cycles in published tests and clay layers show no gain in a laminate.",
+  "rights": "patented",
+  "rights_note": "USPTO 12529450 ('Stitched polymer matrix composites using barrier layers for cryogenic applications') was found in search; claims not read. Metal-lined composite cylinders are decades old. Needs a patent lawyer's check. Open route: a plain metal foil liner bonded inside the wall, as in decades-old metal-lined composite cylinders, without stitching.",
+  "maturity": "lab",
+  "earliest_year": 2032,
+  "sources": [
+   {
+    "title": "NASA report on epoxy-clay nanocomposites (found in search)",
+    "url": "https://ntrs.nasa.gov/citations/20070017329",
+    "opened": false
+   },
+   {
+    "title": "Stitched polymer matrix composites using barrier layers for cryogenic applications (USPTO)",
+    "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12529450",
+    "opened": false
+   },
+   {
+    "title": "fLHYing Tank periodic report (CORDIS)",
+    "url": "https://cordis.europa.eu/project/id/101101946/reporting",
+    "opened": false
+   }
+  ],
+  "checker_note": "Open route added for the patented item."
+ },
+ {
+  "id": "HS-009",
+  "name": "Port fittings that shrink like carbon",
+  "breakthrough": "Ports and end fittings made of a metal that shrinks almost as little as carbon (titanium or Invar), joined through a long tapered overlap, stay tight through cold cycles.",
+  "serves": [
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "tank",
+  "today_limit": "From room temperature to 20 K, aluminium shrinks about 0.4%, titanium about 0.15% and a carbon laminate under about 0.05% (handbook values, est). An aluminium fitting in a carbon wall pulls away from it and opens a leak path.",
+  "mechanism": "Leaks start where two materials that shrink by different amounts are bonded, because the mismatch makes shear and peeling stress at the edge of the bond. A metal with closer shrinkage cuts that stress several times. Tapering the overlap (a scarf joint) spreads the remaining shear over a long length, so its peak falls. Invar, an iron alloy with 36% nickel, shrinks about 0.04% (est), close to carbon.",
+  "how": "Titanium 6Al-4V fittings, printed or machined, as in HYD-002, or Invar for the hardest joints. Tapered overlap 10 to 20 times the wall thickness (est). A metal-to-metal seal on the outer face to the pipework.",
+  "depends_on": [
+   "HYD-002 printed titanium end caps",
+   "HS-005"
+  ],
+  "status": "HYD-002 reports two thin-ply vessels with printed titanium end caps that went through 20 liquid nitrogen fills without leaks (Chalmers, from the existing card). COCOLIH2T's thermoplastic demonstrator leaked at 1 bar air pressure; the paper summary we read did not say where (opened).",
+  "evidence": "measured",
+  "gain": "Enables HS-005 and HS-006; no cargo change of its own",
+  "cargo_effect_kg": null,
+  "limits": "Titanium can absorb hydrogen and turn brittle in warm hydrogen gas (est), so its warm surfaces need care. Invar is heavy, about 8,100 kg/m3 (est).",
+  "conflicts": "None known.",
+  "our_side": "both",
+  "prepare_now": "Put all ports on one end dome so that fewer fittings cross the wall.",
+  "free_test": "Model a titanium and an aluminium fitting in a carbon wall in CalculiX with a 273 K temperature drop and predict the peeling stress at the bond edge. Compare the ratio with a published joint test if one is found.",
+  "later_test": "Bond small titanium and aluminium inserts into carbon plates, cycle them in liquid nitrogen, then helium leak-test.",
+  "kill": "If titanium fittings leak in published cycle tests as often as aluminium ones.",
+  "rights": "unknown",
+  "rights_note": "Owners of printed end-cap or scarf-joint patents not checked. Tapered bonded joints are old public practice. Needs a patent lawyer's check.",
+  "maturity": "lab",
+  "earliest_year": 2031,
+  "sources": [
+   {
+    "title": "Hydrogen technology cards (HYD-002)",
+    "url": "data/technologies/cards/hydrogen.json",
+    "opened": true
+   },
+   {
+    "title": "COCOLIH2T conformal thermoplastic liquid hydrogen tank (Engineering Proceedings 133(1), 165)",
+    "url": "https://www.mdpi.com/2673-4591/133/1/165",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "HS-010",
+  "name": "Foam whose cell gas condenses near the cold wall",
+  "breakthrough": "A closed-cell foam blown with a gas that condenses at a fairly warm temperature, and sealed so that air cannot get into its cells, keeps its cells near-empty through most of its cold half, cutting its average heat conductivity by perhaps 5 to 20% compared with a foam whose cells have filled with air (est).",
+  "serves": [
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "tank",
+  "today_limit": "Our design uses 80 mm of 38 kg/m3 foam with an average conductivity of 0.015 W/m/K between 20 and 300 K (est). That figure gave Phantom Eye's measured heat leak within 2% (AP-026).",
+  "mechanism": "Heat crosses foam three ways: through the gas in the cells, through the plastic cell walls, and as infrared radiation; in light foam at room temperature the gas carries roughly half (est). Where the foam is colder than the dew point of its cell gas, the temperature at which that gas condenses at its own partial pressure, the gas turns to liquid or frost on the cell walls and the cell becomes nearly a vacuum. What matters is how volatile the gas is, not its freezing point: blowing agents such as HCFC-141b and the pentanes boil at about 32 to 49 C at 1 bar (handbook values), so they already condense through most of the foam, while carbon dioxide stays a gas down to about 195 K and is a worse choice. The gain left to win is from air: nitrogen and oxygen that diffuse into the cells over the years stay gaseous down to about 80 to 90 K (handbook values), so keeping air out keeps the cold half near vacuum.",
+  "how": "Polyurethane or polyisocyanurate foam blown with a low-volatility agent such as a pentane (est), cells under about 0.2 mm (est), more than 95% closed cells (est), and a sealed metal-foil outer layer (HS-020) so that air cannot diffuse in and take the place of the condensed gas.",
+  "depends_on": [
+   "HS-019 so air cannot reach the cold zone",
+   "HS-020 sealed outer skin"
+  ],
+  "status": "Sprayed foam insulated the Space Shuttle's hydrogen tank and Phantom Eye's tanks (AP-026 and our propulsion report); their measured cold conductivity already includes the condensing of their blowing agents. We found no foam designed to keep air out of its cells for life, and no measured result.",
+  "evidence": "idea",
+  "gain": "Average conductivity perhaps 5 to 20% lower than a foam that has taken in air (est), so the same heat leak with 5 to 20% less foam: about 6 to 23 kg of the 114 kg (our sum)",
+  "cargo_effect_kg": [
+   5,
+   25
+  ],
+  "limits": "The warm half of the foam is unchanged. The 0.015 W/m/K that matched Phantom Eye may already include most of this effect, so the gain over our design figure may be near zero (est). If the outer layer leaks, air gets in and the gain is lost.",
+  "conflicts": "None known. Works with HS-016 and HS-020. Overlaps HS-014, which uses the same freezing-out of cell gas in a sealed panel.",
+  "our_side": "both",
+  "prepare_now": "Split tank.py's foam conductivity into gas, solid and radiation parts, with foam thickness as a variable.",
+  "free_test": "Write a layer-by-layer foam heat model in Python with gas conduction switched off wherever the local temperature is below the dew point of each cell gas (blowing agent and air). Predict the published 20 to 300 K conductivity of a Shuttle-type foam before reading the NASA value, then predict the change if the cells fill with air.",
+  "later_test": "Compare liquid nitrogen boil-off from two small cans covered in the same foam, one sealed in foil and one left open to air for some months.",
+  "kill": "If the model shows less than 5% gain over a Shuttle-type foam, or a sealed foam measures no better than an aged open one.",
+  "rights": "unknown",
+  "rights_note": "Polyurethane foam chemistry is old and public. Specific blowing-agent products may be patented. Needs a patent lawyer's check.",
+  "maturity": "idea",
+  "earliest_year": 2030,
+  "sources": [
+   {
+    "title": "AP-026 breakthrough Sea Duck, tank checks",
+    "url": "analysis/AP-026_breakthrough-sea-duck/README.md",
+    "opened": true
+   },
+   {
+    "title": "Storing hydrogen on a Sea Duck (propulsion think tank report 1)",
+    "url": "docs/research/propulsion-think-tank/1-storage-and-carriers.md",
+    "opened": true
+   }
+  ],
+  "checker_note": "Physics corrected: cell gas empties where the foam is below the gas's dew point at its partial pressure, not its freezing point. Carbon dioxide, the example given, is more volatile than today's blowing agents and would do worse. The card now targets air getting into the cells. Gain and cargo_effect_kg lowered from [25, 55] to [5, 25]."
+ },
+ {
+  "id": "HS-011",
+  "name": "Foam with cells smaller than a gas molecule's free path",
+  "breakthrough": "Foam whose cells are smaller than the distance gas molecules travel between collisions blocks most of the heat that gas carries, even at normal air pressure.",
+  "serves": [
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "tank",
+  "today_limit": "In the warm half of the foam, where no gas freezes, the cell gas still carries much of the heat (est).",
+  "mechanism": "In air at 1 bar a molecule travels about 70 nm between collisions (textbook value). In a cell a few hundred nanometres across or smaller, molecules hit the walls more often than each other, so they pass heat along less well (the Knudsen effect). Aerogels insulate this way, with pores tens of nanometres across. A foam with sub-micrometre cells, or one whose cells hold aerogel powder, gets the same benefit in its warm half.",
+  "how": "Option A: polymer foams made by saturating plastic with carbon dioxide under pressure and releasing it fast, to get cells under 1 micrometre (est). Option B: ordinary closed-cell foam with silica aerogel granules mixed in. Option C: a polyimide aerogel layer on the warm side.",
+  "depends_on": [
+   "HS-010 for the cold half",
+   "HS-020"
+  ],
+  "status": "Aerogels insulate by this effect, and aerogel blankets were in full commercial production by 2004 (NASA paper, from a search summary). Lab work on sub-micrometre polymer foams exists, but we did not open a source on it in this work.",
+  "evidence": "idea",
+  "gain": "Warm-half conductivity cut by up to half (est); foam 15 to 30 kg lighter at the same heat leak (est)",
+  "cargo_effect_kg": [
+   15,
+   30
+  ],
+  "limits": "Very small cells need relatively more solid, which carries more heat, so there is a best cell size. Aerogel-filled foams are heavier than plain foam.",
+  "conflicts": "Rival to HS-012 and HS-013.",
+  "our_side": "piggyback",
+  "prepare_now": "Nothing beyond HS-010's split heat model.",
+  "free_test": "Add a Knudsen gas-conduction term to the HS-010 model and predict the conductivity of a published aerogel blanket at 1 bar before reading NASA's value.",
+  "later_test": "Repeat HS-010's can test with an aerogel-filled foam sample.",
+  "kill": "If no foam with sub-micrometre cells lighter than about 60 kg/m3 (our threshold) is reported.",
+  "rights": "unknown",
+  "rights_note": "Nanocellular foam and aerogel processes are patented by several makers; not checked. Needs a patent lawyer's check.",
+  "maturity": "lab",
+  "earliest_year": 2034,
+  "sources": [
+   {
+    "title": "Fesmire, aerogel insulation in soft vacuum, 2017 presentation (found in search)",
+    "url": "https://indico.cern.ch/event/578092/contributions/2538148",
+    "opened": false
+   },
+   {
+    "title": "NASA report on aerogel insulation materials (found in search)",
+    "url": "https://ntrs.nasa.gov/api/citations/20180006600/downloads/20180006600.pdf",
+    "opened": false
+   }
+  ],
+  "checker_note": "cargo_effect_kg set to match the 15 to 30 kg foam saving in the gain field, at about 1 kg of cargo per kg of tank (the old range ran higher than the gain)."
+ },
+ {
+  "id": "HS-012",
+  "name": "Aerogel blanket that works in a poor vacuum",
+  "breakthrough": "An aerogel blanket in a jacket pumped only to a poor vacuum (about 1 to 10 torr, or 130 to 1,300 Pa) insulates several times better than foam of the same thickness, and still insulates if the vacuum is lost.",
+  "serves": [
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "operations",
+  "today_limit": "Multilayer foil insulation needs a hard vacuum, below about 0.01 Pa (est), and loses most of its value if the vacuum leaks, so its jacket must be heavy and perfectly tight. Foam needs no vacuum but lets in about 50 W/m2 in our design (our sum), which is too much for a night moored with fuel aboard.",
+  "mechanism": "Aerogel's pores, tens of nanometres across, are smaller than the distance gas molecules travel between collisions once the pressure falls to a few torr, so gas conduction almost disappears without a hard vacuum. The silica skeleton is thin and branched, so little heat crosses it. If the jacket leaks to full air pressure, the aerogel still insulates about as well as good foam (est), so losing the vacuum is a slow change rather than a sudden flood of heat.",
+  "how": "Aerogel composite blanket 25 to 50 mm thick with foil layers in the middle, as NASA's tests suggest, in a light jacket (HS-015) pumped to 1 to 10 torr at the factory, with getters (HS-014). At an average 3 mW/m/K (est) this gives about 620 to 1,240 W instead of 1,964 W (our sums), for blanket mass about 120 to 240 kg (est, 130 kg/m3).",
+  "depends_on": [
+   "HS-015 light jacket",
+   "HS-014 getters",
+   "A small vacuum gauge in the jacket"
+  ],
+  "status": "NASA Kennedy tested aerogel blankets and layered aerogel and foil insulation across soft vacuum. A NASA paper reports a target below 4.8 mW/m/K at 1 to 10 torr and large gains over usual systems, and an ORNL paper found the best results with aerogel layers in the middle of the blanket (from search summaries). Not flown on an aircraft tank.",
+  "evidence": "measured, source not read",
+  "gain": "Heat leak cut by about 37 to 68% and boil-off from 16 to about 5 to 10 kg/h (our sums), for 40 to 160 kg more mass than foam (est)",
+  "cargo_effect_kg": [
+   -160,
+   -40
+  ],
+  "limits": "Aerogel blankets are much denser than foam (about 130 to 160 kg/m3, est), so this costs cargo. It pays only for a version that must wait for hours with fuel aboard. Aerogel can shed dust inside the jacket.",
+  "conflicts": "Costs cargo against the foam design. Rival to HS-013 and HS-016.",
+  "our_side": "piggyback",
+  "prepare_now": "Keep an overnight-mooring case in the mission list so this option can be judged by cargo against fuel lost.",
+  "free_test": "Using HS-010's heat model with a Knudsen term, predict NASA's published aerogel blanket conductivity at 1 torr and at 760 torr. Save, then compare.",
+  "later_test": "Put an aerogel blanket around a small liquid nitrogen can inside a sealed bag, pump to a few torr, and measure boil-off, then let air in and measure again.",
+  "kill": "If published conductivity at 1 to 10 torr is no better than 8 mW/m/K (our threshold), the mass cost is not worth it.",
+  "rights": "unknown",
+  "rights_note": "Aspen Aerogels and others hold blanket patents; the use of aerogel in soft vacuum is published by NASA. Needs a patent lawyer's check.",
+  "maturity": "ground demo",
+  "earliest_year": 2031,
+  "sources": [
+   {
+    "title": "Fesmire, aerogel insulation in soft vacuum, 2017 presentation (found in search)",
+    "url": "https://indico.cern.ch/event/578092/contributions/2538148",
+    "opened": false
+   },
+   {
+    "title": "NASA paper on soft-vacuum layered insulation (found in search)",
+    "url": "https://ntrs.nasa.gov/api/citations/20130011366/downloads/20130011366.pdf",
+    "opened": false
+   },
+   {
+    "title": "ORNL conference paper by Johnson, Demko and Fesmire (found in search)",
+    "url": "https://www.ornl.gov/?p=123956",
+    "opened": false
+   }
+  ]
+ },
+ {
+  "id": "HS-013",
+  "name": "Foil insulation that holds up a thin vacuum shell",
+  "breakthrough": "Multilayer foil insulation with springy low-conduction spacers carries the outside air pressure itself, so a thin, light shell can hold the vacuum and the whole system weighs less than our foam.",
+  "serves": [
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "tank",
+  "today_limit": "In AP-026's vacuum pod, the outer shell that resists outside air pressure weighs 224 kg (6 kg/m2, est). Our foam and sealed skin weigh about 3.6 kg/m2 and let in about 50 W/m2 (our sums).",
+  "mechanism": "Multilayer insulation is a stack of thin reflective films; in a vacuum each film reflects most infrared heat back. The load-responsive version separates the films with small beam-shaped spacers that touch only lightly when the vacuum is lost, but stiffen to carry the outside air pressure, so the shell need not be strong on its own. With the pressure carried through many tiny, poorly conducting contacts, the heat leak through the spacers stays small.",
+  "how": "Spacer-supported foil layers about 10 to 25 mm deep (est), under a thin shell of light aluminium plates and a sealed membrane bag pumped down after assembly, as described by Quest Thermal Group. Pod skin stays as in our design. At 2.3 kg/m2 (maker's figure) on about 39.5 m2: about 91 kg against 138 kg of foam and skin (our sum).",
+  "depends_on": [
+   "HS-014 cryosorbent to keep the vacuum",
+   "HS-020 protection of the thin shell from salt",
+   "A vacuum gauge and a way to re-pump at maintenance"
+  ],
+  "status": "Quest Thermal Group, with NASA Marshall, ran a NASA small-business project from 2014 to 2018 on a cellular version. It measured 11.4 W/m2 in vacuum and 46 W/m2 in air, against 289 W/m2 for the sprayed foam it was compared with (NASA TechPort, opened). A separate source gives 2.3 kg/m2 for the system with its thin shell, against about 10.7 kg/m2 for usual foil insulation with a heavy jacket (from a search summary). NASA's 2026 Spinoff says the company had preliminary design work on an aircraft hydrogen tank (from a search summary). Not flown.",
+  "evidence": "maker's claim",
+  "gain": "About 46 kg lighter than our foam and skin, and heat leak from 1,964 W to about 450 W in vacuum (our sums from the maker's figures); with the vacuum lost it falls back to about our foam's heat leak",
+  "cargo_effect_kg": [
+   40,
+   50
+  ],
+  "limits": "Thin shells and membranes dent and puncture. Vacuum must be kept for years or restored. The in-air figure of 46 W/m2 is close to our foam's 50 W/m2, so the gain depends on keeping the vacuum.",
+  "conflicts": "Rival to HS-010, HS-012 and HS-015. Adds a vacuum to maintain.",
+  "our_side": "piggyback",
+  "prepare_now": "Leave room in the pod for a 25 mm insulation layer and a shell, and a port for a vacuum gauge.",
+  "free_test": "Using HS-010's model plus a radiation-between-films term, predict Quest's published in-vacuum heat flux from its layer count before reading the TechPort figure again, and record the miss.",
+  "later_test": "None needed by us; ask later whether a maker will test a panel sized to our pod.",
+  "kill": "If published long-duration tests show the vacuum lasting less than a maintenance interval (for example a year) without re-pumping, or the heat leak in air worse than 70 W/m2 (our threshold).",
+  "rights": "patented",
+  "rights_note": "Quest's patents include US 10,913,232 B2 (cellular load-responsive multilayer insulation) and US 8,234,835 (integrated multilayer insulation), both found in search; claims not read. Open route: plain foam (Saturn and Shuttle practice), or aerogel in soft vacuum (HS-012) under a sandwich jacket (HS-015). Needs a patent lawyer's check.",
+  "maturity": "lab",
+  "earliest_year": 2032,
+  "sources": [
+   {
+    "title": "NASA TechPort project 17840: Cellular Load Responsive MLI",
+    "url": "https://techport.nasa.gov/api/projects/17840",
+    "opened": true
+   },
+   {
+    "title": "Load responsive multilayer insulation performance testing (OSTI)",
+    "url": "https://www.osti.gov/biblio/22263954-load-responsive-multilayer-insulation-performance-testing",
+    "opened": false
+   },
+   {
+    "title": "US10913232B2 Cellular load-responsive multilayer insulation (Google Patents)",
+    "url": "https://patents.google.com/patent/US10913232",
+    "opened": false
+   },
+   {
+    "title": "Integrated multilayer insulation (USPTO 8234835)",
+    "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/8234835",
+    "opened": false
+   },
+   {
+    "title": "NASA Spinoff on Quest Thermal Group (found in search)",
+    "url": "https://spinoff.nasa.gov/node/11586",
+    "opened": false
+   }
+  ],
+  "checker_note": "cargo_effect_kg set to match the 46 kg saving in the gain field, at about 1 kg of cargo per kg of tank (the old range ran higher than the gain)."
+ },
+ {
+  "id": "HS-014",
+  "name": "Insulation cells that pump themselves empty when cold",
+  "breakthrough": "Sealed insulation cells filled with an easily frozen gas, plus a charcoal or zeolite absorber on the cold side, empty themselves when the tank is cold, so no vacuum pump is needed in service.",
+  "serves": [
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "tank",
+  "today_limit": "Vacuum insulation slowly loses its vacuum as walls give off gas and leaks let air in, so jackets need heavy metal, tight welds and re-pumping.",
+  "mechanism": "At 20 K nearly every gas except hydrogen and helium freezes onto a cold surface, so a cold wall acts as a pump. Activated charcoal or zeolite, materials full of tiny pores, hold hydrogen and helium molecules on their surfaces when cold. A sealed cell filled at the factory with carbon dioxide or nitrogen therefore drops to a near vacuum once the tank is cold. When the tank warms, the gas returns and the cell is back near normal pressure, so the shell is loaded only when cold.",
+  "how": "A layer of small sealed cells around the tank, each with a few grams of activated charcoal (est) bonded on its cold face, filled with dry carbon dioxide. Cell walls must carry outside air pressure when cold, using spacers (HS-013) or a light core.",
+  "depends_on": [
+   "HS-013 or another spacer layer",
+   "Cell walls that do not let much air through"
+  ],
+  "status": "NASA TechPort describes Quest's cellular insulation core as one that empties itself by cryosorption when in contact with a cryogenic tank (opened). Charcoal absorbers on the cold wall are old practice in laboratory dewars (general knowledge; not checked).",
+  "evidence": "measured",
+  "gain": "Removes the vacuum pump and a re-pumping task; a damaged cell affects only its own area",
+  "cargo_effect_kg": null,
+  "limits": "On every warm-up the gas comes back, so the insulation works only while the tank is cold, and the first cool-down is slower. Hydrogen leaking into a cell is absorbed, then released on warm-up.",
+  "conflicts": "Patented in the form Quest uses (see HS-013).",
+  "our_side": "piggyback",
+  "prepare_now": "Note in the tank plan that the insulation may be in cells and need no pump.",
+  "free_test": "Predict how much charcoal per square metre keeps a cell below 1 Pa for a published outgassing rate of a polymer wall, using published adsorption data for charcoal at 20 K. Compare with what dewar makers use, if published.",
+  "later_test": "Seal a carbon dioxide-filled bag with charcoal against a liquid nitrogen can and measure its pressure as it cools.",
+  "kill": "If cells cannot stay below about 1 Pa (est) for a full flight day in published or our own tests.",
+  "rights": "patented",
+  "rights_note": "Quest's cellular design is patented (US 10,913,232 B2, found in search; claims not read). Open route: charcoal getters in a single vacuum space, a decades-old dewar practice. Needs a patent lawyer's check.",
+  "maturity": "lab",
+  "earliest_year": 2033,
+  "sources": [
+   {
+    "title": "NASA TechPort project 17840: Cellular Load Responsive MLI",
+    "url": "https://techport.nasa.gov/api/projects/17840",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "HS-015",
+  "name": "Vacuum jacket that is also the pod skin",
+  "breakthrough": "A carbon sandwich shell that resists outside air pressure serves both as the vacuum jacket and as the pod's outer skin, so a vacuum-insulated pod weighs no more than our foam pod and loses about one fiftieth of the hydrogen while waiting.",
+  "serves": [
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "tank",
+  "today_limit": "AP-026's vacuum pod carries a 224 kg aluminium outer shell (6 kg/m2, est) and an 81 kg pod skin on top. The whole vacuum system weighs 711 kg against 582 kg for foam by our sums, so we chose foam and accept 16 kg/h of boil-off.",
+  "mechanism": "A long tube under outside pressure fails by buckling, and its resistance rises with the cube of wall thickness for a solid wall. A sandwich, two thin carbon faces on a light core, gets its bending stiffness from the distance between the faces, so it gives the same buckling strength for a fraction of the mass. Ring frames, which the pod has anyway, shorten the buckle length further. Merging the jacket and the skin removes one complete layer.",
+  "how": "Carbon faces about 0.5 mm each on a 15 to 25 mm foam or honeycomb core (est), 3 to 4 kg/m2 (est), with ring frames at the pylon fittings. A metal foil or metallised film inside to stop air and water getting through, getters (HS-014) and a pump-out port. The tank hangs inside on low-conduction straps (HS-027). Estimated system 531 to 571 kg against 711 kg (our sums).",
+  "depends_on": [
+   "HS-013 or HS-012 insulation in the vacuum",
+   "HS-014 getters",
+   "HS-027 straps",
+   "HS-032 lightning path in a carbon skin"
+  ],
+  "status": "The COCOLIH2T demonstrator has a carbon outer tank in T800/TC380 fabric, cured under a vacuum bag in an oven (paper published 2026, opened). The maker GTL claims a 56% composite double-walled tank holding 19 kg (our propulsion report). We found no aircraft pod whose skin is the vacuum jacket.",
+  "evidence": "idea",
+  "gain": "Vacuum system 140 to 180 kg lighter than AP-026's vacuum pod; 11 to 51 kg lighter than our foam pod, with boil-off falling from 16 to about 0.3 kg/h (AP-026's vacuum figure)",
+  "cargo_effect_kg": [
+   10,
+   50
+  ],
+  "limits": "Polymer skins give off water and let gas through, so the vacuum decays without good barriers. Damage to the skin from hail, birds or handling now breaks the vacuum. Repair needs re-pumping.",
+  "conflicts": "Rival to the foam baseline and HS-013's separate shell. Makes lightning protection (HS-032) more important.",
+  "our_side": "ours",
+  "prepare_now": "Draw the pod with frames at the same stations for both foam and vacuum versions, so the skin can become a jacket later.",
+  "free_test": "Use a textbook buckling formula for sandwich cylinders to size the shell for 1 bar with a factor of 1.5 (our choice), then check it in CalculiX with a buckling run. Predict a published buckling test of a sandwich cylinder before reading it.",
+  "later_test": "Make a 0.3 m sandwich tube, pump it down and watch for buckling, then measure how fast its vacuum decays.",
+  "kill": "If a shell that passes buckling with margin weighs more than 5 kg/m2 (our threshold), or the vacuum decays to 1 Pa in under a month in published or our tests.",
+  "rights": "unknown",
+  "rights_note": "Sandwich shells and composite dewars are widely published; GTL and others may hold patents on specific dewars. Needs a patent lawyer's check.",
+  "maturity": "idea",
+  "earliest_year": 2033,
+  "sources": [
+   {
+    "title": "COCOLIH2T conformal thermoplastic liquid hydrogen tank (Engineering Proceedings 133(1), 165)",
+    "url": "https://www.mdpi.com/2673-4591/133/1/165",
+    "opened": true
+   },
+   {
+    "title": "AP-026 tank results (tanks.json)",
+    "url": "analysis/AP-026_breakthrough-sea-duck/results/tanks.json",
+    "opened": true
+   },
+   {
+    "title": "Storing hydrogen on a Sea Duck (propulsion think tank report 1)",
+    "url": "docs/research/propulsion-think-tank/1-storage-and-carriers.md",
+    "opened": true
+   }
+  ],
+  "checker_note": "cargo_effect_kg set to match the 11 to 51 kg saving in the gain field, at about 1 kg of cargo per kg of tank (the old range ran higher than the gain)."
+ },
+ {
+  "id": "HS-016",
+  "name": "Heat shield cooled by the escaping boil-off",
+  "breakthrough": "A thin aluminium shield buried in the foam and cooled by the hydrogen gas on its way out catches much of the incoming heat, so the tank boils off less on the ground or can use thinner foam.",
+  "serves": [
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "tank",
+  "today_limit": "In our foam tank all 1,964 W of heat reaches the liquid and boils about 16 kg/h on the ground. The escaping gas leaves the tank at about 20 K and is warmed later in a heater, wasting its cooling power.",
+  "mechanism": "Hydrogen gas absorbs about 3.5 to 4 MJ/kg as it warms from 20 K to room temperature, roughly eight times the 0.446 MJ/kg needed to boil the liquid (est, from textbook heat capacity). Routing the boil-off through a pipe bonded to a foil shield halfway through the foam holds that shield at a low temperature, so most of the heat coming through the outer foam goes into the gas instead of reaching the liquid. Less liquid then boils, which lowers the gas flow until the two balance. This is the same idea as HYD-003's vapour channels in a printed nylon wall, applied as a separate layer in sprayed foam.",
+  "how": "Aluminium foil 0.1 to 0.2 mm (est) at about one third of the foam depth, with a spiral aluminium tube bonded to it. Boil-off leaves the tank, passes through the spiral, then goes to the fuel cells or the vent. Heat to the liquid perhaps 40 to 60% lower in steady state (est, not checked).",
+  "depends_on": [
+   "HYD-003 vapour-cooled wall",
+   "HS-010 foam",
+   "A pressure control that keeps gas flowing through the shield on the ground"
+  ],
+  "status": "Shields cooled by escaping gas are standard in laboratory cryostats (general knowledge; no source opened). HYD-003 reports a printed nylon tank with vapour channels in its wall, tested with liquid nitrogen. We found no aircraft tank with a buried shield.",
+  "evidence": "study",
+  "gain": "Ground boil-off from 16 to about 7 to 10 kg/h (est), or the same boil-off with foam 30 to 40% thinner, saving 34 to 46 kg (est)",
+  "cargo_effect_kg": [
+   34,
+   46
+  ],
+  "limits": "Works only while gas flows; when the tank is sealed during a lock-up (HF-007) the shield warms. Foil inside foam adds a layer that can crack or come unstuck.",
+  "conflicts": "Pulls against HF-007, which seals the tank. Adds a tube to every foam repair.",
+  "our_side": "ours",
+  "prepare_now": "Route the boil-off line in the drawings so it can pass through a shield before leaving the pod.",
+  "free_test": "Write a two-layer heat balance in Python and predict the heat cut for a published vapour-cooled shield cryostat before reading its measured result.",
+  "later_test": "Add a foil and tube to HS-010's foam can test and measure the change in liquid nitrogen boil-off.",
+  "kill": "If the model with realistic pipe spacing gives less than 25% less heat to the liquid.",
+  "rights": "expired",
+  "rights_note": "Vapour-cooled shields have been public in cryostat practice for decades. The printed-wall version in HYD-003 is near US 10,422,478. Needs a patent lawyer's check.",
+  "maturity": "lab",
+  "earliest_year": 2030,
+  "sources": [
+   {
+    "title": "Hydrogen technology cards (HYD-003)",
+    "url": "data/technologies/cards/hydrogen.json",
+    "opened": true
+   },
+   {
+    "title": "AP-026 tank results (tanks.json)",
+    "url": "analysis/AP-026_breakthrough-sea-duck/results/tanks.json",
+    "opened": true
+   }
+  ],
+  "checker_note": "cargo_effect_kg set to match the 34 to 46 kg foam saving in the gain field, at about 1 kg of cargo per kg of tank (the old range ran higher than the gain). References to merged cards changed to the cards that now hold them."
+ },
+ {
+  "id": "HS-018",
+  "name": "Foam that survives thousands of cold cycles",
+  "breakthrough": "Glass-fibre-reinforced foam, laid in tiles with soft joints, survives every fill of an aircraft's life without cracking or coming loose from the cold wall.",
+  "serves": [
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "tank",
+  "today_limit": "An aircraft might fill its tank 20,000 times or more in its life (est). Foam shrinks more than aluminium when cooled, and it is stiffest and most brittle at the cold face, so cracks start there.",
+  "mechanism": "From room temperature to 20 K, polyurethane foam shrinks roughly 1% and aluminium about 0.4% (est), so foam bonded to the wall is stretched about 0.6% at its coldest face, near what cold foam can bear (est). Each fill repeats this, so cracks grow. Short glass fibres in the foam cut its shrinkage and stop cracks spreading. Cutting the foam into tiles with soft joints between them lets each tile shrink on its own, so stress does not build up over the whole length.",
+  "how": "Option A: polyurethane foam with chopped glass fibres, sprayed or moulded. Option B: tiles about 0.3 to 0.5 m across (est), bonded to the wall with a flexible cold-rated adhesive, joints filled with a soft closed-cell foam strip. Option C: a thin soft layer at the cold face, such as polyimide foam or felt, under ordinary foam.",
+  "depends_on": [
+   "HS-010",
+   "HS-019 so joints do not let air in",
+   "HS-040 inspection of bonds"
+  ],
+  "status": "Voids, delaminations and cracks in the Shuttle's tank foam were known causes of foam loss (NASA reports, from a search summary). Glass-reinforced polyurethane foam is used in liquefied natural gas ship insulation (general knowledge; not checked in this work).",
+  "evidence": "study",
+  "gain": "Foam life from an unknown number of cycles to the aircraft's life (target), for perhaps 5 to 25 kg more foam (est)",
+  "cargo_effect_kg": [
+   -25,
+   -5
+  ],
+  "limits": "Joints are leak paths for air (HS-019). Reinforced foam is denser and conducts a little more heat.",
+  "conflicts": "Small mass cost against HS-010's lighter foam.",
+  "our_side": "ours",
+  "prepare_now": "Plan the foam as removable tiles over the welds so that the wall can be inspected.",
+  "free_test": "Predict the strain at the cold face of 80 mm foam on aluminium from published shrinkage data, in a small CalculiX model, then compare with the cold failure strain in published foam tests.",
+  "later_test": "Bond foam tiles to an aluminium plate, cool one side with liquid nitrogen 500 times, and look for cracks.",
+  "kill": "If reinforced tiles crack through in under 1,000 cycles in tests, or the bond lets go.",
+  "rights": "unknown",
+  "rights_note": "Reinforced foam systems for ship tanks are patented by their makers; older forms may have expired. Needs a patent lawyer's check.",
+  "maturity": "in service",
+  "earliest_year": 2030,
+  "sources": [
+   {
+    "title": "NASA report on terahertz inspection of tank foam (found in search)",
+    "url": "https://ntrs.nasa.gov/citations/20050215378",
+    "opened": false
+   }
+  ]
+ },
+ {
+  "id": "HS-019",
+  "name": "Keep air from freezing inside the insulation",
+  "breakthrough": "A gas-tight layer at the cold wall, or a sealed gap filled with hydrogen or helium gas, stops air from reaching the 20 K surface, where it would freeze, collect as oxygen-rich liquid and blow the foam off on warm-up.",
+  "serves": [
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "safety",
+  "today_limit": "Any crack in the foam lets air reach the cold wall. Air turns liquid near 80 K and solid colder still, so the cold wall keeps drawing more air in through the crack, a process called cryopumping.",
+  "mechanism": "Nitrogen boils at 77 K and oxygen at 90 K (handbook values), so as trapped liquid air warms, nitrogen boils off first and the liquid left behind becomes rich in oxygen, which makes nearby materials burn far more easily. When the tank warms after flight, liquid or frozen air turns back to gas and expands several hundred times, which can crack and lift the foam. Hydrogen and helium do not freeze at 20 K, so a gap filled with either cannot pump itself full. A sealed layer bonded at the wall blocks the path entirely.",
+  "how": "Option A: a thin metal foil or metallised film bonded to the tank wall before the foam, sealed at every edge. Option B: a closed gap of a few millimetres (est) between wall and foam, kept slightly above outside pressure with hydrogen boil-off gas, with a hydrogen sensor. Option C: all-closed-cell foam with a sealed outer skin (our baseline) and inspection (HS-040).",
+  "depends_on": [
+   "HS-020 outer skin",
+   "HS-040 inspection",
+   "Hydrogen sensors if option B"
+  ],
+  "status": "Voids and cracks in the Shuttle's tank foam were studied as causes of foam loss after the Columbia accident (NASA reports, from a search summary). The cryopumping effect is textbook physics.",
+  "evidence": "study",
+  "gain": "Removes a cause of foam loss and of oxygen-rich liquid on the pod; mass a few kilograms (est)",
+  "cargo_effect_kg": null,
+  "limits": "A foil layer at the wall must survive the same shrinkage as the wall. A hydrogen-filled gap adds a gas that must be watched for leaks.",
+  "conflicts": "Option B adds a hydrogen space inside the pod, which the ventilation (HS-020) must allow for.",
+  "our_side": "ours",
+  "prepare_now": "Write down which option the pod uses and add a check for oxygen-rich liquid to the safety list.",
+  "free_test": "Model air flow through a 0.1 mm crack in 80 mm foam into a 20 K wall and predict how much air collects per hour; compare with any published cryopumping test of foam found later.",
+  "later_test": "Cut a slit in a foam-covered liquid nitrogen can and watch for frost and liquid at the slit.",
+  "kill": "None for the need itself; an option is ruled out if its layer cracks in HS-018's cycle test.",
+  "rights": "open",
+  "rights_note": "Purged insulation spaces and vapour barriers are old public practice. Needs a patent lawyer's check for any product used.",
+  "maturity": "in service",
+  "earliest_year": 2029,
+  "sources": [
+   {
+    "title": "NASA report on terahertz inspection of tank foam (found in search)",
+    "url": "https://ntrs.nasa.gov/citations/20050215378",
+    "opened": false
+   },
+   {
+    "title": "Storing hydrogen on a Sea Duck (salt water and air freezing on cold metal)",
+    "url": "docs/research/propulsion-think-tank/1-storage-and-carriers.md",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "HS-020",
+  "name": "Keep salt water and damp out of the cold zone",
+  "breakthrough": "A sealed foil skin over the foam, and dry, filtered air in the pod gap, keep sea salt and water out of the insulation and off the aluminium-lithium for the aircraft's life.",
+  "serves": [
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "tank",
+  "today_limit": "Our design has a 0.6 kg/m2 sealed skin (est). The pod gap around it breathes on every flight: air pressure at 5,400 m is about half of sea level (about 512 hPa, ISA, our sum), so about half the gap's air leaves on the climb and salty air comes back in on descent.",
+  "mechanism": "Water conducts heat about 40 times better than foam and ice over 100 times better (handbook values, est), and water that freezes in foam cracks its cells. Salt left behind by evaporating spray draws in more water and, on aluminium-lithium, starts pitting corrosion. A metal-foil laminate lets almost no water vapour through, so the foam stays dry. Drying and filtering the air that the pod gap breathes in stops salt building up on the skin and on the pod's own structure.",
+  "how": "Aluminium foil and polymer film laminate about 0.2 to 0.3 kg/m2 (est), bonded to the foam and sealed at seams. Pod gap breathes through a salt filter and a silica gel drier, or is fed with dry nitrogen from a small membrane separator. Chromate-free conversion coating and primer on the tank and fittings. Insulating washers wherever carbon or copper meets aluminium.",
+  "depends_on": [
+   "Ventilation of the pod gap for hydrogen leaks, so the gap cannot simply be sealed",
+   "STR-037 if copper mesh is used for lightning"
+  ],
+  "status": "Our propulsion report flags that foam soaks up moisture and cracks, and proposes a sealed skin with dry gas behind it, with a salt spray test. We found no aircraft hydrogen pod tested in salt air.",
+  "evidence": "idea",
+  "gain": "Skin from 0.6 to about 0.25 kg/m2 (est), about 12 to 15 kg, and foam that keeps its 0.015 W/m/K",
+  "cargo_effect_kg": [
+   10,
+   15
+  ],
+  "limits": "Foil laminates tear and their seams can leak. Filters and driers need servicing. The gap must still be ventilated to carry away any leaked hydrogen.",
+  "conflicts": "Ventilation for hydrogen leaks (safety) pulls against keeping the gap closed and dry.",
+  "our_side": "ours",
+  "prepare_now": "Draw the pod gap's air inlet, filter and outlet, and size them for both hydrogen dilution and drying.",
+  "free_test": "Compute how much water a year of breathing would carry into the pod gap at a humid sea-level site, and predict the gain in foam conductivity from a published moisture uptake test before reading it.",
+  "later_test": "Our propulsion report's test: a foam panel on a liquid nitrogen plate, salt spray, 50 cycles, with the heat leak measured.",
+  "kill": "If the heat leak doubles in that test even with the sealed skin.",
+  "rights": "open",
+  "rights_note": "Foil vapour barriers, breathers and driers are old public practice. Needs a patent lawyer's check for any product used.",
+  "maturity": "idea",
+  "earliest_year": 2029,
+  "sources": [
+   {
+    "title": "Storing hydrogen on a Sea Duck (salt water section)",
+    "url": "docs/research/propulsion-think-tank/1-storage-and-carriers.md",
+    "opened": true
+   },
+   {
+    "title": "AP-026 tank model (sealed skin)",
+    "url": "analysis/AP-026_breakthrough-sea-duck/tank.py",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "HS-021",
+  "name": "Rounded-square tank for the top of the hull",
+  "breakthrough": "A tank whose cross-section is a rounded square (a super-ellipse) holds about 18% more hydrogen than a round tank in the same square space, which makes a tank inside the top of the hull fit in a shorter bay.",
+  "serves": [
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "pod_drag",
+  "today_limit": "AP-026's tank inside the top of the hull reaches 59% hydrogen and adds no outside drag, but a round tank wastes the corners of a squarish hull and takes hold space.",
+  "mechanism": "A super-ellipse (here the curve where x to the 4th plus y to the 4th equals 1) lies between a circle and a square, with flatter sides and rounded corners. At the middle of each side its curvature falls to zero, so there the wall cannot carry pressure by tension alone and must bend, with the largest bending at mid-side and in the corners. At a low pressure such as 2 bar that bending can be carried by a modest wall with internal ring frames or ties (HS-023). A power-4 super-ellipse fills 92.7% of its square against 78.5% for a circle (our sum).",
+  "how": "Inner vessel with a power-4 super-ellipse section fitted to the hull crown, either in composite as COCOLIH2T did or in aluminium-lithium with internal ring frames. Insulation and a gas-tight, ventilated bay around it.",
+  "depends_on": [
+   "HS-005 or HS-006 composite, or ring-stiffened metal",
+   "A gas-tight ventilated bay in the hull, separated from people",
+   "HS-033 vents that work with the hull afloat"
+  ],
+  "status": "COCOLIH2T chose a super-ellipse inner tank over braced-box and egg-shaped options, for a 1.1 m3 tank in an aircraft tail cone; the first demonstrator leaked at 1 bar air pressure (paper published 2026, opened).",
+  "evidence": "study",
+  "gain": "About 18% more volume in the same square section (our sum), which could shorten the hull bay by a similar share",
+  "cargo_effect_kg": null,
+  "limits": "Bending in the flatter sides needs a thicker wall or frames, so some of the gain is lost to mass. A tank in the hull puts hydrogen near people and below the waterline in a capsize.",
+  "conflicts": "Our decisions keep hydrogen tanks above the wing (AP-012). This card serves the hull-top option in AP-026 only; it clashes with the pod cards HS-015 and HS-026.",
+  "our_side": "both",
+  "prepare_now": "Add a super-ellipse option to tank.py's hull placement, with frames counted.",
+  "free_test": "Model a super-ellipse ring under 0.4 MPa in CalculiX and predict its peak bending stress for a given wall; compare with COCOLIH2T's published stresses, if given.",
+  "later_test": "Print a small super-ellipse vessel and pressure-test it with water.",
+  "kill": "If frames and thicker sides for the super-ellipse weigh more than the drag saving of the pod is worth in cargo.",
+  "rights": "unknown",
+  "rights_note": "Conformal tank shapes are published by COCOLIH2T; patents not checked. Needs a patent lawyer's check.",
+  "maturity": "lab",
+  "earliest_year": 2034,
+  "sources": [
+   {
+    "title": "COCOLIH2T conformal thermoplastic liquid hydrogen tank (Engineering Proceedings 133(1), 165)",
+    "url": "https://www.mdpi.com/2673-4591/133/1/165",
+    "opened": true
+   },
+   {
+    "title": "AP-026 breakthrough Sea Duck, tank options",
+    "url": "analysis/AP-026_breakthrough-sea-duck/README.md",
+    "opened": true
+   }
+  ],
+  "checker_note": "Mechanism corrected: a power-4 super-ellipse does reach zero curvature at mid-side (the old text said it never does), so the flat sides bend there."
+ },
+ {
+  "id": "HS-022",
+  "name": "Multi-lobe tank with internal webs",
+  "breakthrough": "Two or three overlapping cylinders joined by flat internal webs make a wide, low tank that still carries pressure as pure tension, fitting under a wide pod or across the hull top.",
+  "serves": [
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "tank",
+  "today_limit": "One round tank of 13.9 m3 must be long or tall. A wide, low space is wasted.",
+  "mechanism": "Each lobe is a circular arc, so pressure is carried as tension in its skin, like a round tank. Where two lobes meet, their skins pull in different directions; a flat web across the join takes the part of the pull that would otherwise bend the joint. Because every part is either a curved skin in tension or a flat web in tension, the wall can stay thin.",
+  "how": "Two lobes of about 1.5 m radius overlapping by a third (est), with a perforated aluminium-lithium web that also acts as a slosh baffle (HS-034). Welded with friction stir welding along the web roots.",
+  "depends_on": [
+   "HS-037 welding along the web roots",
+   "HS-034 baffles"
+  ],
+  "status": "A composite multi-lobe hydrogen tank was built for the X-33 launch-vehicle demonstrator in the 1990s and failed in a 1999 ground test (general knowledge; not checked against a source in this work). Metal multi-lobe tanks avoid the composite cracking that caused that failure, but we found no flown example.",
+  "evidence": "study",
+  "gain": "A tank about 30 to 40% lower for the same volume (est), useful for the hull top or a flatter pod",
+  "cargo_effect_kg": null,
+  "limits": "Web roots are stress raisers and leak paths. More surface area per volume than one cylinder, so more wall and foam mass.",
+  "conflicts": "Heavier than one round tank of the same volume; rival to HS-021.",
+  "our_side": "ours",
+  "prepare_now": "Keep a two-lobe option in mind if the pod is redrawn lower to cut drag.",
+  "free_test": "Compute the web tension and lobe stress by hand and check them in CalculiX; predict the extra mass against a single cylinder of the same volume.",
+  "later_test": "Print a small two-lobe vessel and pressure-test it with water.",
+  "kill": "If a two-lobe tank costs more cargo in mass than it saves in pod drag.",
+  "rights": "expired",
+  "rights_note": "Multi-lobe pressure vessels are old public designs. Specific recent designs may be patented. Needs a patent lawyer's check.",
+  "maturity": "ground demo",
+  "earliest_year": 2032,
+  "sources": []
+ },
+ {
+  "id": "HS-023",
+  "name": "Box-shaped tank held together by internal ties",
+  "breakthrough": "Tie rods or perforated plates inside a box-shaped tank carry the pressure across its flat sides, so a tank can fill a rectangular space.",
+  "serves": [
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "tank",
+  "today_limit": "Flat walls bend under pressure, and the needed thickness grows with the span between supports.",
+  "mechanism": "A flat panel under pressure bends like a floor between joists, so its stress grows with the square of the span. Ties across the tank at short spacing turn each flat panel into many small panels, cutting bending stress sharply, while the ties themselves carry simple tension. The ties are inside the cold liquid, so they add no heat leak.",
+  "how": "Aluminium-lithium box with welded perforated plates every 0.3 to 0.5 m (est), which also damp slosh. Corners rounded to avoid stress peaks.",
+  "depends_on": [
+   "HS-034 slosh baffles",
+   "HS-037 welding"
+  ],
+  "status": "COCOLIH2T considered a braced box and chose a super-ellipse instead (paper published 2026, opened). We found no flown braced-box hydrogen tank.",
+  "evidence": "study",
+  "gain": "Fills a rectangular bay almost completely; mass likely higher than a round or super-ellipse tank (est)",
+  "cargo_effect_kg": null,
+  "limits": "Each tie root is a stress raiser and a potential leak. Many internal plates add mass and trap liquid.",
+  "conflicts": "Rival to HS-021 and HS-022.",
+  "our_side": "ours",
+  "prepare_now": "None now; keep as a fallback for an oddly shaped bay.",
+  "free_test": "Model one tied panel in CalculiX at 0.4 MPa and predict the mass per cubic metre against a cylinder.",
+  "later_test": "None needed now.",
+  "kill": "If its mass per cubic metre is more than 1.5 times a cylinder's (our threshold).",
+  "rights": "expired",
+  "rights_note": "Stayed flat-sided pressure vessels are very old public practice (boilers). Needs a patent lawyer's check.",
+  "maturity": "lab",
+  "earliest_year": 2034,
+  "sources": [
+   {
+    "title": "COCOLIH2T conformal thermoplastic liquid hydrogen tank (Engineering Proceedings 133(1), 165)",
+    "url": "https://www.mdpi.com/2673-4591/133/1/165",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "HS-024",
+  "name": "Thin corrugated lining on load-bearing insulation",
+  "breakthrough": "As in liquefied gas ships, a thin corrugated metal lining holds the liquid, load-bearing foam passes its pressure to the warm structure, and the warm structure carries all loads, so the tank can take any shape.",
+  "serves": [
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "tank",
+  "today_limit": "A free-standing cold tank must carry its own pressure and is limited to round or rounded shapes.",
+  "mechanism": "Corrugations in a thin stainless sheet flex like a bellows, so the lining can shrink when cold without being stretched. The liquid's pressure pushes the lining onto the foam, which passes it in compression to the warm outer structure. The cold metal is then only a leak barrier, and the strong structure is warm, where ordinary materials and joints work.",
+  "how": "Stainless lining about 1 mm thick (est) with crossing corrugations, on reinforced polyurethane foam strong enough to carry 2 to 4 bar (est), inside the hull top or a pod shell.",
+  "depends_on": [
+   "HS-018 reinforced foam",
+   "A warm structure designed for tank pressure"
+  ],
+  "status": "GTT has received approvals in principle for liquid hydrogen membrane containment from DNV (2022), Bureau Veritas (2024) and ClassNK (from search summaries). These are for ships, not aircraft.",
+  "evidence": "maker's claim",
+  "gain": "Any tank shape and a warm load path; but load-bearing foam is much denser than our 38 kg/m3 foam, so mass is higher (not estimated)",
+  "cargo_effect_kg": null,
+  "limits": "Load-bearing foam several times denser than ours costs about 100 to 300 kg (est). A puncture of the lining floods the foam with liquid hydrogen.",
+  "conflicts": "Costs cargo against every free-standing tank card. Clashes with the decision to keep tanks above the wing if used in the hull.",
+  "our_side": "piggyback",
+  "prepare_now": "None now; watch GTT's hydrogen work for a light version.",
+  "free_test": "Estimate the foam density needed to carry 0.4 MPa with a factor of 2 from published foam strength data, and the resulting mass on our tank area.",
+  "later_test": "None needed.",
+  "kill": "If the needed foam is more than twice our foam's mass per unit area at equal heat leak (est threshold).",
+  "rights": "patented",
+  "rights_note": "GTT holds many membrane patents; numbers not checked. Early membrane designs from the 1960s may have expired. Open route: the round metal pod tank of AP-026, which needs no membrane, or a 1960s membrane design whose patents have expired. Needs a patent lawyer's check.",
+  "maturity": "ground demo",
+  "earliest_year": 2036,
+  "sources": [
+   {
+    "title": "GTT, TotalEnergies, LMG Marin and Bureau Veritas reach a new milestone in liquefied hydrogen transport",
+    "url": "https://marine-offshore.bureauveritas.com/newsroom/gtt-totalenergies-lmg-marin-and-bureau-veritas-reach-new-milestone-liquefied-hydrogen",
+    "opened": false
+   },
+   {
+    "title": "French consortium develops concept for full size liquid hydrogen carrier (Maritime Executive)",
+    "url": "https://maritime-executive.com/article/french-consortium-develops-concept-for-full-size-liquid-hydrogen-carrier",
+    "opened": false
+   },
+   {
+    "title": "GTT receives AiP from ClassNK for a new tank concept for transporting liquid hydrogen (VesselFinder)",
+    "url": "https://www.vesselfinder.com/news/26601-GTT-Receives-AiP-From-ClassNK-For-A-New-Tank-Concept-For-Transporting-Liquid-Hydrogen",
+    "opened": false
+   }
+  ],
+  "checker_note": "cargo_effect_kg set to null: the card gives no mass estimate for the old [-300, -100]. Open route added."
+ },
+ {
+  "id": "HS-025",
+  "name": "Two compartments with a shared bulkhead to steer balance",
+  "breakthrough": "A thin dome inside the tank splits it into front and rear compartments, so the rear can be emptied first to pull the balance point forward, and a leak in one leaves the other.",
+  "serves": [
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "safety",
+  "today_limit": "The pod sits behind the wing and moves the balance point about 5% of wing chord aft in F2 and 8% in H1 (AP-026, rough estimate). A single tank empties evenly, so the balance point cannot be steered.",
+  "mechanism": "Both compartments hold hydrogen at almost the same pressure, so the shared dome carries only the small difference and can be thin. A shared bulkhead was used between oxygen and hydrogen on Saturn upper stages (general knowledge; not checked), and between two hydrogen spaces it needs no insulation. Drawing fuel from the rear compartment first moves the weight forward as the flight goes on. Each compartment has its own vent and relief, so one crack does not empty both.",
+  "how": "A 1.0 to 1.6 mm dome bulkhead (est) at about 40% of the tank length from the rear, with its own valves and level sensors. Extra mass about 15 to 25 kg (est).",
+  "depends_on": [
+   "Separate vents and relief for each compartment",
+   "A fuel management rule in the flight computer"
+  ],
+  "status": "We found no aircraft hydrogen tank with compartments. Shared bulkheads flew on rockets (general knowledge; not checked in this work).",
+  "evidence": "idea",
+  "gain": "Balance travel in flight cut by perhaps half (est), and a leak loses about half the fuel instead of all, for 15 to 25 kg (est)",
+  "cargo_effect_kg": [
+   -25,
+   -15
+  ],
+  "limits": "More valves and sensors, so more leak points. The bulkhead must survive slosh loads when one side is empty.",
+  "conflicts": "Adds mass to every tank card. Works well with HS-034, whose baffles it can replace.",
+  "our_side": "ours",
+  "prepare_now": "Add compartment emptying order to the balance chart in AP-026's 'what we prepare now' list.",
+  "free_test": "Run the balance chart for one and two compartments over a full trip and predict the change in balance travel.",
+  "later_test": "None needed now.",
+  "kill": "If the balance chart shows less than 1% of chord gain (our threshold).",
+  "rights": "expired",
+  "rights_note": "Shared bulkheads date from 1960s rockets. Needs a patent lawyer's check.",
+  "maturity": "idea",
+  "earliest_year": 2030,
+  "sources": [
+   {
+    "title": "AP-026 breakthrough Sea Duck, balance",
+    "url": "analysis/AP-026_breakthrough-sea-duck/README.md",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "HS-026",
+  "name": "Tank that carries the pod's loads",
+  "breakthrough": "The cold metal vessel itself carries the pod's bending and inertia loads to two pylon fittings, so the outer pod skin becomes a light fairing.",
+  "serves": [
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "tank",
+  "today_limit": "Our pod skin weighs 85 kg at 2 kg/m2 (est) and carries the pod's loads as a separate structure around the tank.",
+  "mechanism": "The vessel is already a stiff tube: 1.8 m across and 1.6 mm thick, its bending stiffness is about 2.8 x 10^8 N m2 (our sum), far more than a thin composite fairing. Letting the vessel carry the loads, through rings at two pylon fittings, means the outer skin only has to keep its shape in the airflow and seal the foam. The vessel shrinks about 26 mm in length and 7.5 mm across when cold (our sums), so one fitting is fixed and the other slides.",
+  "how": "Two forged rings welded into the vessel at the pylon stations, carrying low-conduction struts (HS-027). Pod fairing 0.8 to 1.0 kg/m2 (est) bonded onto the foam's sealed skin. Fairing mass about 34 to 43 kg against 85 kg (our sums).",
+  "depends_on": [
+   "HS-027 sliding mounts",
+   "HS-028 crash mounts",
+   "HS-002 or a thicker wall, because the vessel now carries flight loads",
+   "HS-030 pylon stiffness"
+  ],
+  "status": "The EU project fLHYing Tank plans a flight test of a roughly 1,000 litre load-bearing composite tank on Pipistrel's Nuuva V300 cargo drone (2025 report, from a search summary). H2ELIOS studies tanks that carry fuselage loads (our propulsion report).",
+  "evidence": "study",
+  "gain": "Pod skin 42 to 51 kg lighter (our sums)",
+  "cargo_effect_kg": [
+   42,
+   51
+  ],
+  "limits": "Cold structure in the load path: fittings at 20 K see fatigue from every flight, and heat leaks through the load path. If the vessel cracks, the pod loses its structure as well.",
+  "conflicts": "Clashes with HS-001, because a balloon tank cannot carry loads when slack. Makes HS-002's thin wall harder to justify.",
+  "our_side": "ours",
+  "prepare_now": "Draw the pylon fittings at fixed stations for both a load-carrying and a hung tank.",
+  "free_test": "Model the vessel as a beam on two supports with the pod's inertia at 4 g (our choice) in CalculiX and predict its stress; check whether the 1.6 mm wall needs thickening.",
+  "later_test": "None needed now.",
+  "kill": "If the vessel needs more added metal to carry the loads than the fairing saves.",
+  "rights": "unknown",
+  "rights_note": "Load-carrying aircraft tanks are studied by EU projects; patents not checked. Needs a patent lawyer's check.",
+  "maturity": "lab",
+  "earliest_year": 2032,
+  "sources": [
+   {
+    "title": "fLHYing Tank periodic report (CORDIS)",
+    "url": "https://cordis.europa.eu/project/id/101101946/reporting",
+    "opened": false
+   },
+   {
+    "title": "Storing hydrogen on a Sea Duck (tank carrying airframe loads)",
+    "url": "docs/research/propulsion-think-tank/1-storage-and-carriers.md",
+    "opened": true
+   },
+   {
+    "title": "AP-026 tank results (tanks.json)",
+    "url": "analysis/AP-026_breakthrough-sea-duck/results/tanks.json",
+    "opened": true
+   }
+  ],
+  "checker_note": "cargo_effect_kg set to match the 42 to 51 kg pod skin saving in the gain field, at about 1 kg of cargo per kg of tank (the old range ran higher than the gain)."
+ },
+ {
+  "id": "HS-027",
+  "name": "One fixed ring, one sliding ring, glass-fibre straps",
+  "breakthrough": "Mounting the tank on one fixed ring and one ring that slides lengthwise, through glass-fibre straps that conduct little heat, lets it shrink when cold without stressing the pod, while still holding it in a crash.",
+  "serves": [
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "tank",
+  "today_limit": "Our design allows 41 kg for mounts (est) but has not drawn them. An aluminium tank shrinks about 26 mm in length when filled (our sum); fixed at both ends, it would pull hard on the pod.",
+  "mechanism": "A mounting that fixes the tank at only one point in each direction (statically determinate) lets it shrink freely, so shrinking makes no stress. Glass fibre in epoxy, as in the G-10CR grade made for cold use, is strong but conducts heat poorly, so straps of it can carry crash loads while letting little heat in. Straps work in tension, so each direction of crash load needs its own set.",
+  "how": "Front ring fixed in all directions, carrying the 9 g forward emergency landing load (about 130 to 140 kN for a full pod, our sum); rear ring fixed sideways and vertically but sliding lengthwise on a low-friction link. G-10CR straps or struts, with metal end fittings.",
+  "depends_on": [
+   "HS-028 crash mounts",
+   "Published cold strength of G-10CR"
+  ],
+  "status": "COCOLIH2T's demonstrator uses woven G-10CR glass-epoxy spacers between its inner and outer tanks (paper published 2026, opened). This kind of mounting is usual in cryostats (general knowledge).",
+  "evidence": "measured",
+  "gain": "Heat through the mounts kept to a few per cent of the total (est) and no shrink stress",
+  "cargo_effect_kg": null,
+  "limits": "Sliding links can stick when iced or salted. Glass-epoxy straps creep a little under steady load.",
+  "conflicts": "None known.",
+  "our_side": "ours",
+  "prepare_now": "Draw the two rings and their struts on the 17-tonne model with the 9 g forward case.",
+  "free_test": "Size the struts by hand for 130 kN forward, then compute their heat leak from published G-10CR conductivity; check both in our structure program.",
+  "later_test": "Pull-test a small G-10 strap at liquid nitrogen temperature.",
+  "kill": "If straps sized for crash loads let in more than 10% of the tank's heat leak (our threshold).",
+  "rights": "open",
+  "rights_note": "Determinate cryostat supports are old public practice. Needs a patent lawyer's check for any specific link design.",
+  "maturity": "in service",
+  "earliest_year": 2029,
+  "sources": [
+   {
+    "title": "COCOLIH2T conformal thermoplastic liquid hydrogen tank (Engineering Proceedings 133(1), 165)",
+    "url": "https://www.mdpi.com/2673-4591/133/1/165",
+    "opened": true
+   },
+   {
+    "title": "14 CFR 25.561 Emergency landing conditions",
+    "url": "https://www.law.cornell.edu/cfr/text/14/25.561",
+    "opened": false
+   }
+  ]
+ },
+ {
+  "id": "HS-028",
+  "name": "Crash mounts that give way gently, and a crushable pod nose",
+  "breakthrough": "Mounts that stroke through a crushing tube at a set force, and a crushable nose ahead of the tank, slow the full pod over a longer distance in a crash or hard water landing so the vessel stays whole.",
+  "serves": [
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "safety",
+  "today_limit": "Rules ask for 9 g forward in an emergency landing (14 CFR 25.561, as used in AP-026), a static load. A real impact is short and sharp; a rigid mount passes that peak straight into the thin vessel.",
+  "mechanism": "A crushing tube, a metal or composite tube that folds up at a nearly steady force, limits the force on whatever it holds. By folding over some centimetres it absorbs the pod's movement energy instead of passing a high peak to the vessel. A crushable foam or honeycomb nose ahead of the tank absorbs a bird strike or debris hit in the same way.",
+  "how": "Crushing tubes in the forward struts sized to start folding just above the 9 g static load, with 50 to 100 mm of stroke (est). Nose cone of aluminium honeycomb or foam 0.4 to 0.6 m deep (est). Lines with slack to follow the stroke, and breakaway fittings (HF-039).",
+  "depends_on": [
+   "STR-001 crushing tube seats",
+   "HS-027 mounts",
+   "HF-039 breakaway joints",
+   "STR-041 crash solver for the analysis"
+  ],
+  "status": "Crushing tubes are used in aircraft seats (STR-001). We found no hydrogen pod with stroking mounts.",
+  "evidence": "idea",
+  "gain": "Peak force on the vessel kept near the static design value in an impact (est); mass perhaps 10 to 20 kg (est)",
+  "cargo_effect_kg": [
+   -20,
+   -10
+  ],
+  "limits": "A stroke long enough for a severe crash needs space around the tank. Once crushed, the mount must be replaced.",
+  "conflicts": "Small mass cost. Needs room in the pod.",
+  "our_side": "ours",
+  "prepare_now": "Leave 100 mm of stroke room (est) in the pod drawing ahead of the front ring.",
+  "free_test": "Simulate a full pod dropping onto water at a published survivable crash speed in OpenCourant (STR-041) or a simple spring-mass model in Python, and predict the peak force with and without stroking.",
+  "later_test": "Our propulsion report's test: drop a water-filled dummy pod on its mounts at the crash load.",
+  "kill": "If the simple model shows less than 30% cut in peak force for the available stroke (our threshold).",
+  "rights": "expired",
+  "rights_note": "Crushing-tube energy absorbers are old public practice. Specific designs may be patented. Needs a patent lawyer's check.",
+  "maturity": "idea",
+  "earliest_year": 2031,
+  "sources": [
+   {
+    "title": "Structures technology cards (STR-001, STR-041)",
+    "url": "data/technologies/cards/structures.json",
+    "opened": true
+   },
+   {
+    "title": "14 CFR 25.561 Emergency landing conditions",
+    "url": "https://www.law.cornell.edu/cfr/text/14/25.561",
+    "opened": false
+   }
+  ],
+  "checker_note": "References to merged cards changed to the cards that now hold them."
+ },
+ {
+  "id": "HS-030",
+  "name": "Soft-pitch pylon that stops wing and pod flutter",
+  "breakthrough": "A pylon that lets the pod pitch on a soft spring keeps the pod's motion from coupling with the wing's twisting, which raised flutter speed by 37% in a NASA flight test.",
+  "serves": [
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "safety",
+  "today_limit": "A full pod weighs about 1,520 to 1,630 kg and a nearly empty one about 620 to 730 kg (our sums from AP-026, by sums and with the cautious allowance), far heavier than any store on our wing. As fuel burns, the pod's natural frequency sweeps across the wing's, and a coincidence with wing twisting can cause flutter, a self-excited vibration that can break the wing.",
+  "mechanism": "Wing-store flutter happens when the store's pitching motion and the wing's twisting share a frequency and feed each other energy from the airflow. A decoupler pylon mounts the store on a pivot with a soft spring, so its pitching frequency sits well below the wing's bending and twisting frequencies whatever the fuel load. The wing then barely feels the store's pitching, and the two modes cannot lock together. A slow centring system keeps the pod aligned against steady loads.",
+  "how": "Pivot near the pod's centre of mass with a soft pitch spring and a slow centring actuator, as in the General Dynamics design for NASA, which used a four-pin, two-link pivot placing the pivot at the store's centre of mass (from a search summary). Low-friction bearings, because friction spoiled the first flight design.",
+  "depends_on": [
+   "A flutter model of the wing and pod",
+   "HS-027 mounts",
+   "Hydrogen lines that tolerate the pivot motion"
+  ],
+  "status": "NASA Langley and Ames-Dryden flew a decoupler pylon on an F-16 in 1986; it suppressed wing-store flutter through the envelope, raised flutter speed by 37% over the standard pylon, and was flown to 4 g. Friction in the pivot affected it and was reduced after two flights (NASA TM 87767 by Cazier and Kehoe, and a companion paper, from two search summaries; reports not opened).",
+  "evidence": "measured",
+  "gain": "Flutter margin with a pod whose mass changes about two and a half times in a trip, possibly avoiding wing stiffening (est)",
+  "cargo_effect_kg": null,
+  "limits": "The pod moves slightly relative to the wing, so lines and fairings must flex. A stuck pivot loses the benefit.",
+  "conflicts": "Pulls against HS-026, which wants a stiff load path. Adds a moving part.",
+  "our_side": "both",
+  "prepare_now": "Put the pod's full and nearly empty masses into the wing flutter check, which AP-023 notes has not yet been done for the 35.2 m wing.",
+  "free_test": "Build a simple two-mode flutter model in Python, predict the F-16 test's flutter speed gain from its published masses and frequencies, then read NASA's 37% and compare.",
+  "later_test": "None needed now.",
+  "kill": "If our flutter check shows the pod's frequencies never come near the wing's, the decoupler is not needed.",
+  "rights": "expired",
+  "rights_note": "NASA's 1986 work is public; any patents from that time have expired. Needs a patent lawyer's check.",
+  "maturity": "flown",
+  "earliest_year": 2031,
+  "sources": [
+   {
+    "title": "Flight test of a decoupler pylon for wing/store flutter suppression (CORE)",
+    "url": "https://core.ac.uk/works/24884456",
+    "opened": false
+   },
+   {
+    "title": "NASA technical report on decoupler pylon flight tests (found in search)",
+    "url": "https://ntrs.nasa.gov/citations/19860020342",
+    "opened": false
+   },
+   {
+    "title": "AP-023 part-by-part weight (flutter not checked)",
+    "url": "analysis/AP-023_part-by-part-weight/README.md",
+    "opened": true
+   }
+  ],
+  "checker_note": "Status confirmed by a second search (37% flutter speed rise, pivot friction). cargo_effect_kg set to null: no wing stiffening mass is estimated, so [0, 60] had no basis."
+ },
+ {
+  "id": "HS-031",
+  "name": "Shield the pod sides against propeller blade fragments",
+  "breakthrough": "Panels of very strong polyethylene fibre on the pod sides stop a released blade fragment, so the pod can sit closer to the propeller plane and further forward for balance.",
+  "serves": [
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "safety",
+  "today_limit": "The pod nose clears the 15 degree zone either side of the propellers by about 0.25 m and the tank by about 1 m (AP-026). Keeping clear pushes the pod back and moves the balance point aft.",
+  "mechanism": "Fibres of ultra-high molecular weight polyethylene are very strong for their weight and stretch far before breaking. A fragment hitting a panel pulls many fibres outward in a cone, so its energy is spread over a wide area and absorbed as stretch before it reaches the tank. Aramid wraps contain fan blades in jet engines in a similar way (general knowledge).",
+  "how": "Panels about 5 to 10 kg/m2 (est) over about 6 to 10 m2 (est) of the pod sides in the blade zone, outside the foam. Mass 30 to 100 kg (est).",
+  "depends_on": [
+   "A published propeller blade fragment energy for our blade size",
+   "HS-025 for balance planning"
+  ],
+  "status": "We found no aircraft hydrogen pod with blade-fragment shielding.",
+  "evidence": "idea",
+  "gain": "Lets the pod move forward perhaps 0.4 to 1.0 m (est), reducing the 5% aft balance shift; shield mass not yet estimated",
+  "cargo_effect_kg": null,
+  "limits": "A whole blade or root section carries far more energy than panels of this weight can stop (est). Certification may accept only clearance, not shielding.",
+  "conflicts": "Costs mass. Rival to moving the pod back.",
+  "our_side": "ours",
+  "prepare_now": "Draw the blade zones on the model as AP-026 plans, and mark where shielding would let the pod move forward.",
+  "free_test": "Estimate a blade tip fragment's energy from our propeller's size and speed, then use a published ballistic limit formula for polyethylene panels to predict the needed panel weight.",
+  "later_test": "None needed now.",
+  "kill": "If the needed panels weigh more than the cargo value of the balance gain.",
+  "rights": "unknown",
+  "rights_note": "Polyethylene armour panels are made by several firms under patents; numbers not checked. Needs a patent lawyer's check.",
+  "maturity": "idea",
+  "earliest_year": 2032,
+  "sources": [
+   {
+    "title": "AP-026 breakthrough Sea Duck, blade zones",
+    "url": "analysis/AP-026_breakthrough-sea-duck/README.md",
+    "opened": true
+   }
+  ],
+  "checker_note": "cargo_effect_kg set to null: the card gives no shield mass for the old [-100, -30]."
+ },
+ {
+  "id": "HS-032",
+  "name": "Lightning path and vent mast for a hydrogen pod",
+  "breakthrough": "A pod skin that carries lightning current around the tank to the wing, and a vent outlet placed and shaped so a lightning strike or static spark cannot light the vented gas back into the tank, make a wing-top hydrogen pod safe in storms.",
+  "serves": [
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "safety",
+  "today_limit": "The pod sits on top of the wing, where lightning is likely to attach. A composite skin does not carry current well, and the vent releases hydrogen that lights with very little energy.",
+  "mechanism": "Lightning current follows the best conductor. A continuous metal layer in the pod skin, bonded across every joint to the wing, carries the current around the tank instead of through its fittings, where a spark could occur. Hydrogen vented at the pod tail mixes with air into a flammable plume; a flame arrester, a metal mesh or tube bundle that cools a flame below the point where it can keep burning, stops a lit plume from burning back into the vent line.",
+  "how": "Copper or aluminium mesh in a composite pod skin (STR-037), or an aluminium skin. Bonding straps across the pylon. Vent mast at the pod tail, above the trailing edge, with a flame arrester and a rain cap.",
+  "depends_on": [
+   "STR-037 copper mesh lightning skin",
+   "HS-033 vent routing",
+   "HS-020 sealing against galvanic corrosion"
+  ],
+  "status": "We found no published lightning test of an aircraft hydrogen pod in this work.",
+  "evidence": "idea",
+  "gain": "Removes a likely ignition path",
+  "cargo_effect_kg": null,
+  "limits": "Mesh adds weight and must be sealed against salt. A flame arrester can freeze or block with ice.",
+  "conflicts": "Mesh mass adds to HS-015 and HS-005's composite skins.",
+  "our_side": "ours",
+  "prepare_now": "Mark the pod as a likely lightning attachment zone in the drawings and route the vent to the tail.",
+  "free_test": "Model the current path from pod nose to wing in a simple resistance network in Python and predict the current through the tank fittings with and without bonding straps.",
+  "later_test": "A lightning test lab could strike a pod skin panel later.",
+  "kill": "None for the need; a design is ruled out if the network shows significant current through the tank fittings.",
+  "rights": "open",
+  "rights_note": "Lightning bonding and flame arresters are old public practice. Needs a patent lawyer's check for any product used.",
+  "maturity": "idea",
+  "earliest_year": 2031,
+  "sources": [
+   {
+    "title": "Structures technology cards (STR-037)",
+    "url": "data/technologies/cards/structures.json",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "HS-033",
+  "name": "Vents that keep working at any attitude on the water",
+  "breakthrough": "Two vent paths, one at the pod's top and one at its tail, each with a burst disc and an outlet that cannot freeze shut in seawater, keep the tank from overpressure even if the aircraft heels hard or turns over.",
+  "serves": [
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "safety",
+  "today_limit": "Our propulsion report notes that the vent must stay above water at any angle. Cold hydrogen gas leaving a vent into seawater freezes the water around the outlet and can plug it with ice while the tank is warming fast.",
+  "mechanism": "Gas at 20 to 50 K meeting water at the outlet freezes a plug of ice. A blocked vent on a tank that is warming quickly, for example after loss of vacuum or in a fire, lets pressure rise to bursting. Two paths in different places mean one is always above water. A burst disc, a thin metal membrane that tears at a set pressure, opens a large hole that ice cannot block at once. Outlets that are wide and heated by warm gas or electricity stay open longer.",
+  "how": "Main vent at the pod tail, second path at the pod top, each with a relief valve and a burst disc, sized for the worst case of fire or vacuum loss. Outlet fittings wide and electrically heated (est).",
+  "depends_on": [
+   "HS-032 vent mast",
+   "HS-034 slosh baffles so liquid does not enter the vent in rolling"
+  ],
+  "status": "Our propulsion report lists the vent's height as a limit. We found no published test of a hydrogen vent outlet under water.",
+  "evidence": "idea",
+  "gain": "Keeps relief open in a capsize or flooding case",
+  "cargo_effect_kg": null,
+  "limits": "Two paths mean more leak points and more weight. A capsized aircraft also puts the tank below the hull, where escaping gas rises through the water.",
+  "conflicts": "Small added mass.",
+  "our_side": "ours",
+  "prepare_now": "Add a vent path check to the flooding and capsize cases in the stability work.",
+  "free_test": "Estimate the ice growth rate at a vent outlet from textbook heat transfer for 20 K gas into 25 C water, and compare with the time a published vacuum-loss case takes to reach relief pressure.",
+  "later_test": "Vent liquid nitrogen boil-off through a small outlet held under water and time any blockage.",
+  "kill": "None for the need; a vent design is ruled out if ice blocks it before relief is needed.",
+  "rights": "open",
+  "rights_note": "Relief valves and burst discs are old public practice. Needs a patent lawyer's check for any product used.",
+  "maturity": "idea",
+  "earliest_year": 2031,
+  "sources": [
+   {
+    "title": "Storing hydrogen on a Sea Duck (floating and vent limit)",
+    "url": "docs/research/propulsion-think-tank/1-storage-and-carriers.md",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "HS-034",
+  "name": "Ring baffles that also stiffen and limit pressure collapse",
+  "breakthrough": "Perforated rings inside the tank damp sloshing, stiffen the thin wall, and stop cold liquid from being thrown into the warm gas above it, which can make the pressure drop suddenly.",
+  "serves": [
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "tank",
+  "today_limit": "Liquid hydrogen weighs little, but the aircraft rocks on waves at the mooring and bumps on takeoff runs. Sloshing throws cold liquid into the warmer gas space.",
+  "mechanism": "When cold liquid splashes up into the warmer gas above it, the gas cools and partly condenses on the liquid, so pressure can fall fast, which can starve the fuel cells or pull the tank below outside pressure. Ring baffles break the liquid's motion into eddies that turn its energy into heat, so waves stay small. The same rings stiffen the wall against buckling if pressure falls, and spread crash loads.",
+  "how": "Three to five perforated aluminium-lithium rings (est), about 15% of the radius deep (est), friction-stir welded or bolted to weld lands. Mass about 10 to 20 kg (est).",
+  "depends_on": [
+   "HS-003 weld lands",
+   "HS-037 welding"
+  ],
+  "status": "Slosh baffles are usual in launch-vehicle tanks (general knowledge; not checked in this work).",
+  "evidence": "study",
+  "gain": "Smaller pressure swings and a stiffer wall, for about 10 to 20 kg (est)",
+  "cargo_effect_kg": [
+   -20,
+   -10
+  ],
+  "limits": "Baffles trap some liquid and add mass. They do not stop the gas layer warming, only its sudden mixing.",
+  "conflicts": "Pulls against HF-007's wish for some mixing to slow pressure rise; a small pump can do that instead.",
+  "our_side": "ours",
+  "prepare_now": "Count baffles separately in tank.py instead of inside the 25% allowance.",
+  "free_test": "Simulate sloshing in a 2D section of the tank with and without rings in OpenFOAM's interFoam on a laptop (a small mesh) for a published wave motion, and predict the change in wave height.",
+  "later_test": "Rock a clear tube with water and printed rings at the mooring motion's frequency and film the surface.",
+  "kill": "If the simulation shows no useful cut in slosh at the mooring motion.",
+  "rights": "expired",
+  "rights_note": "Ring baffles are old public practice. Needs a patent lawyer's check.",
+  "maturity": "in service",
+  "earliest_year": 2029,
+  "sources": [
+   {
+    "title": "AP-026 tank model (allowance for baffles)",
+    "url": "analysis/AP-026_breakthrough-sea-duck/tank.py",
+    "opened": true
+   }
+  ],
+  "checker_note": "Mechanism wording: slosh splashes liquid into the gas; spraying is HF-006. See HF-009 for the condensation physics. References to merged cards changed to the cards that now hold them."
+ },
+ {
+  "id": "HS-035",
+  "name": "Open lattice that damps slosh",
+  "breakthrough": "A light, open, printed lattice filling a small share of the tank damps sloshing in every direction, as foam inside military fuel tanks does for kerosene.",
+  "serves": [
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "tank",
+  "today_limit": "Ring baffles damp lengthwise sloshing well but sideways and swirling motion less (est).",
+  "mechanism": "Liquid moving through many small openings loses energy to friction at each one, so a porous filling damps waves in all directions at once. Military aircraft fill some fuel tanks with open-cell foam for explosion suppression, which also damps slosh (general knowledge; not checked). In liquid hydrogen the filling must be metal or a cold-rated plastic, and liquid hydrogen's low surface tension means it drains freely from the lattice.",
+  "how": "Printed aluminium or stainless lattice blocks with cells of 20 to 50 mm (est), filling 5 to 15% of the volume near the walls (est).",
+  "depends_on": [
+   "HS-039 printing",
+   "HS-034 as the simpler alternative"
+  ],
+  "status": "We found no published use of lattice slosh damping in a liquid hydrogen tank.",
+  "evidence": "idea",
+  "gain": "Damps slosh in all directions; mass possibly 15 to 40 kg (est)",
+  "cargo_effect_kg": [
+   -40,
+   -15
+  ],
+  "limits": "Heavier than rings; hard to inspect the wall behind it.",
+  "conflicts": "Rival to HS-034.",
+  "our_side": "ours",
+  "prepare_now": "None now.",
+  "free_test": "Use the HS-034 simulation with a porous zone in OpenFOAM and compare its damping with rings for the same mass.",
+  "later_test": "Rock a water tube with a printed lattice insert.",
+  "kill": "If rings damp as well for less mass.",
+  "rights": "unknown",
+  "rights_note": "Fuel tank foams are patented by their makers; lattice baffles not checked. Needs a patent lawyer's check.",
+  "maturity": "idea",
+  "earliest_year": 2033,
+  "sources": []
+ },
+ {
+  "id": "HS-036",
+  "name": "Slow, sprayed chill-down to limit cold shock",
+  "breakthrough": "Cooling an empty warm tank first with cold gas and then with a fine spray of liquid from a perforated bar keeps the wall's temperature even, which cuts the thermal stress of each fill and uses less hydrogen.",
+  "serves": [
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "operations",
+  "today_limit": "Pouring liquid into a warm tank cools the bottom quickly while the top stays warm, so the wall bends and welds see large stresses on every fill; this is a main source of cold-cycle fatigue (est).",
+  "mechanism": "Thermal stress comes from parts of one structure being at different temperatures, so they try to shrink by different amounts. A spray bar along the top of the tank wets the whole wall evenly, and cold gas first brings the wall down slowly. Holding the spray, then venting, in steps (charge, hold, vent) lets each charge of liquid absorb as much heat as it can before leaving as gas, so less hydrogen is used.",
+  "how": "A perforated tube along the tank top fed from the fill line. Fill procedure: cold gas, then sprayed liquid in pulses, then bottom fill. Wall temperature sensors at top and bottom to keep the difference below a set value (target to be set).",
+  "depends_on": [
+   "Temperature sensors on the tank",
+   "HYD-007 filling nozzle"
+  ],
+  "status": "Spray chill-down of tanks has been studied by NASA (general knowledge; not checked against a source in this work).",
+  "evidence": "study",
+  "gain": "Lower thermal stress on each fill, so a longer fatigue life; perhaps a few kilograms less hydrogen per fill (est)",
+  "cargo_effect_kg": null,
+  "limits": "Slower filling, which lengthens turnarounds.",
+  "conflicts": "Pulls against a quick island turnaround.",
+  "our_side": "ours",
+  "prepare_now": "Put a spray bar and top and bottom temperature sensors in the tank layout.",
+  "free_test": "Model the wall temperature and stress during a bottom fill and a spray fill with a simple 1D heat model and CalculiX, and predict the peak stress at the welds.",
+  "later_test": "Chill a small aluminium tank with liquid nitrogen both ways and log wall temperatures.",
+  "kill": "If the stress model shows little difference between the two fills.",
+  "rights": "open",
+  "rights_note": "Spray chill-down is public practice. Needs a patent lawyer's check for specific nozzles.",
+  "maturity": "ground demo",
+  "earliest_year": 2029,
+  "sources": []
+ },
+ {
+  "id": "HS-037",
+  "name": "Friction stir welding with a two-sided tool for thin walls",
+  "breakthrough": "A friction stir welding tool with a shoulder on each side of the sheet squeezes the joint from both faces, so thin curved tank walls can be welded without a solid backing inside the tank.",
+  "serves": [
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "tank",
+  "today_limit": "Ordinary friction stir welding (STR-007) pushes down hard on the joint and needs a rigid backing bar behind it, which is hard to place inside a closed tank and harder for thin walls.",
+  "mechanism": "In self-reacting (or bobbin) friction stir welding, a pin passes through the joint with a shoulder above and a shoulder below. The two shoulders squeeze the metal between them, so the forging force stays inside the tool instead of being pushed against a backing. The stirred metal is softened by friction rather than melted, so it does not suffer the cracking and porosity that make aluminium-lithium hard to arc weld.",
+  "how": "A bobbin tool on a robot or a track around the tank. Suited to circumferential welds joining domes to the barrel, where no backing can reach. Weld lands per HS-003.",
+  "depends_on": [
+   "STR-007",
+   "HS-003"
+  ],
+  "status": "NASA reports on 5.5 m tank domes for the Ares I rocket say conventional and self-reacting friction stir welding were used, and describe the hydrogen dome as the first known fully friction-stir-welded dome (from a search summary). NASA's summary for the Shuttle Super Lightweight Tank says friction stir welds were stronger than the earlier arc welds (from a search summary).",
+  "evidence": "measured",
+  "gain": "Welds closer to parent strength in thin walls, helping HS-002 and HS-003: perhaps 5 to 20 kg (est)",
+  "cargo_effect_kg": [
+   5,
+   20
+  ],
+  "limits": "Bobbin tools work best within a narrow thickness range and can leave a thinner joint; thin sheet under 1 mm is hard (est).",
+  "conflicts": "None known.",
+  "our_side": "piggyback",
+  "prepare_now": "Choose weld positions that a track-mounted tool can reach.",
+  "free_test": "Look up published bobbin tool weld strength for 2xxx aluminium sheet near 1 to 2 mm thickness and predict the weld land size it would need, before reading any tank design that used it.",
+  "later_test": "None needed now.",
+  "kill": "If published bobbin welds below 2 mm reach less than 70% of parent strength (our threshold).",
+  "rights": "expired",
+  "rights_note": "TWI's original friction stir welding patent dates from 1991 and has expired; bobbin and self-reacting tool patents may remain. Needs a patent lawyer's check.",
+  "maturity": "flown",
+  "earliest_year": 2030,
+  "sources": [
+   {
+    "title": "NASA report on Ares I tank domes (found in search)",
+    "url": "https://ntrs.nasa.gov/citations/20130014077",
+    "opened": false
+   },
+   {
+    "title": "NASA Marshall summary of friction stir welding for the Super Lightweight Tank (found in search)",
+    "url": "https://webarchive.library.unt.edu/eot2008/20080921131450/http://www.nasa.gov/centers/marshall/pdf/104835main_friction.pdf",
+    "opened": false
+   },
+   {
+    "title": "Structures technology cards (STR-007)",
+    "url": "data/technologies/cards/structures.json",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "HS-038",
+  "name": "One-piece domes spun from welded blanks",
+  "breakthrough": "Two plates friction-stir welded into one flat blank and spun over a form into a single dome replace a dome made of eight welded segments, with fewer welds and less weight.",
+  "serves": [
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "tank",
+  "today_limit": "A typical welded dome is made from eight pie-shaped segments with about ten welding steps (NASA). Each weld needs a thick land and inspection.",
+  "mechanism": "Spin forming presses a spinning flat blank onto a dome-shaped form with a roller, stretching it into shape. Forming after solution heat treatment may also supply some of the cold work that aluminium-lithium's strongest temper (T8) relies on (our understanding; the NASA article we read does not say). Fewer welds mean less weak metal and fewer weld lands.",
+  "how": "For our 1.8 m domes: a single blank, perhaps with no weld at all at this size (est), spun and heat-treated. Our domes are about 29% of the vessel area, about 55 kg of the 192 kg (our sums).",
+  "depends_on": [
+   "A spin-forming shop that handles 2 m blanks",
+   "HS-003 weld lands at the dome-to-barrel joint"
+  ],
+  "status": "NASA, with Lockheed Martin and MT Aerospace, spun single-piece 5.5 m domes from 2195 aluminium-lithium; NASA said in 2010 the method could cut future dome weight by 25% (Phys.org, opened). A 2022 NASA and Lockheed study made 2050 blanks for spinning domes larger than 7.8 m (from a search summary).",
+  "evidence": "measured",
+  "gain": "Dome mass about 25% lower (NASA's projection), about 14 kg on our tank (our sum)",
+  "cargo_effect_kg": [
+   10,
+   15
+  ],
+  "limits": "Spinning sets thickness by the process, and thinning near the dome's pole must be controlled. Few shops can do it.",
+  "conflicts": "None known. Rival to printed or gore-welded domes.",
+  "our_side": "piggyback",
+  "prepare_now": "Keep dome shapes simple enough to spin.",
+  "free_test": "Predict the dome wall thickness profile after spinning from published thinning rules, then compare with NASA's measured profile in the 2022 report, if given.",
+  "later_test": "None needed now.",
+  "kill": "If a 1.8 m dome cannot be spun at under 1.6 mm with an even wall.",
+  "rights": "patented",
+  "rights_note": "A search summary says the spin-forming process is patented by MT Aerospace; numbers not checked. Open route: conventional pressed or gore-welded domes, or older public spinning methods. Needs a patent lawyer's check.",
+  "maturity": "ground demo",
+  "earliest_year": 2030,
+  "sources": [
+   {
+    "title": "NASA spins manufacturing technology to forge new tank hardware (Phys.org, 24 March 2010)",
+    "url": "https://phys.org/news188674033.html",
+    "opened": true
+   },
+   {
+    "title": "2050 FSW spin formed cone, AeroMat 2022 (NASA)",
+    "url": "https://ntrs.nasa.gov/citations/20220002967",
+    "opened": false
+   }
+  ],
+  "checker_note": "cargo_effect_kg set to match the 14 kg dome saving in the gain field, at about 1 kg of cargo per kg of tank (the old range ran higher than the gain). Status checked against the Phys.org article (2010: 5.5 m domes of 2195, about 25% lighter future domes); the T8 cold-work claim is not in it, so it is now marked as our understanding."
+ },
+ {
+  "id": "HS-039",
+  "name": "Printed port fittings welded into the dome",
+  "breakthrough": "Ports printed in aluminium with built-in flanges, sensor wells and pipe stubs, then friction-stir welded into the dome, replace many separate parts and joints.",
+  "serves": [
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "tank",
+  "today_limit": "Each pipe, sensor and valve on a tank adds a fitting and a seal, and each seal can leak. Our design allows 102 kg for valves, pumps and sensors (est), and our propulsion report proposes a single printed manifold.",
+  "mechanism": "Metal printing builds a part layer by layer, so internal channels, flanges and wells can be made in one piece with no joints between them. Hot pressing after printing (as for HYD-040's steel) closes the small pores that would otherwise leak gas.",
+  "how": "A printed aluminium alloy chosen for weldability and cold toughness (to be checked), hot pressed, machined at the weld edge, then friction-stir welded into a hole in the dome.",
+  "depends_on": [
+   "HS-037 welding",
+   "Published cold toughness of printed aluminium alloys",
+   "HYD-040 hot pressing"
+  ],
+  "status": "We did not check the status of printed aluminium tank ports in this work.",
+  "evidence": "idea",
+  "gain": "Fewer joints and leak paths; perhaps a few kilograms (est)",
+  "cargo_effect_kg": null,
+  "limits": "Printed aluminium can hold pores and weak layers; its cold properties vary with print direction.",
+  "conflicts": "None known.",
+  "our_side": "both",
+  "prepare_now": "Group all ports in one dome fitting in the drawings.",
+  "free_test": "List published cold tensile results for printed aluminium alloys and predict their 20 K strength before reading any 20 K data.",
+  "later_test": "Print a small port in a nylon composite on a desktop printer to check its shape, then later in aluminium at a service bureau.",
+  "kill": "If printed aluminium shows brittle failure at 77 K in published tests.",
+  "rights": "unknown",
+  "rights_note": "Metal printing processes and alloys are patented by many firms; not checked. Needs a patent lawyer's check.",
+  "maturity": "idea",
+  "earliest_year": 2031,
+  "sources": [
+   {
+    "title": "Hydrogen technology cards (HYD-040)",
+    "url": "data/technologies/cards/hydrogen.json",
+    "opened": true
+   },
+   {
+    "title": "Storing hydrogen on a Sea Duck (valve box problem)",
+    "url": "docs/research/propulsion-think-tank/1-storage-and-carriers.md",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "HS-040",
+  "name": "Terahertz scans that find voids inside foam",
+  "breakthrough": "Terahertz waves pass through foam and reflect from voids and loose patches, so the whole foam layer can be checked without touching or cutting it.",
+  "serves": [
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "certification",
+  "today_limit": "Ultrasound does not work in foam, because its cells scatter sound, so voids and loose bonds under the foam are hard to find.",
+  "mechanism": "Terahertz radiation lies between microwaves and infrared. Foam is mostly gas, so these waves pass through it with little loss, but they reflect wherever the density changes, such as at a void, crack or loose bond. Timing the reflections gives the depth of each flaw.",
+  "how": "A scanning head moved over the pod's foam during production and at major checks; no contact or coupling liquid needed.",
+  "depends_on": [
+   "HS-018 and HS-019, whose failures it finds"
+  ],
+  "status": "After the Columbia accident NASA used terahertz imaging on the Shuttle's tank foam; a NASA Langley paper reports imaging small voids and delaminations through up to 20 cm of foam, and NASA bought five systems from Picometrix for Michoud and Marshall (from a search summary).",
+  "evidence": "measured, source not read",
+  "gain": "Finds foam flaws before they grow into air leaks or foam loss",
+  "cargo_effect_kg": null,
+  "limits": "Metal mesh or foil over the foam blocks the waves, so it must be scanned before the sealed skin goes on, or through windows.",
+  "conflicts": "Clashes with HS-020 and HS-032 foil and mesh layers, which block the scan.",
+  "our_side": "piggyback",
+  "prepare_now": "Plan inspection before the sealed skin, or leave removable access panels.",
+  "free_test": "Predict from published foam properties how deep a terahertz scan can see before reading NASA's 20 cm figure in the full report.",
+  "later_test": "None needed now.",
+  "kill": "If the sealed skin must be metal and no window approach works.",
+  "rights": "patented",
+  "rights_note": "US 7,876,423 on terahertz imaging of dielectric materials was found in search; owner and claims not read. Open route: backscatter X-ray, which NASA also compared (from search). Needs a patent lawyer's check.",
+  "maturity": "in service",
+  "earliest_year": 2029,
+  "sources": [
+   {
+    "title": "NASA report on terahertz inspection of tank foam (found in search)",
+    "url": "https://ntrs.nasa.gov/citations/20050215378",
+    "opened": false
+   },
+   {
+    "title": "Simultaneous noncontact precision imaging of microstructural and thickness variation in dielectric materials using terahertz energy (USPTO)",
+    "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/7876423",
+    "opened": false
+   }
+  ]
+ },
+ {
+  "id": "HS-041",
+  "name": "Car liquid-hydrogen tank tests as a first test plan",
+  "breakthrough": "The EU's former type-approval tests for liquid-hydrogen car tanks give a public, ready-made list of tank tests to propose to the FAA as a starting point for special conditions.",
+  "serves": [
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "certification",
+  "today_limit": "There are no certification rules for a crewed aircraft hydrogen tank, so the FAA would have to write special conditions (AP-026).",
+  "mechanism": "Regulation (EC) 79/2009, Annex II, lists five tests for liquid hydrogen containers: a burst test above a set multiple of maximum working pressure, a bonfire test in which the tank and its fire protection must not burst, a maximum filling level test, a pressure test with no permanent deformation or leaks, and a leak test at working pressure. Each targets one way a tank can fail. Starting from a published list, we can add the aircraft cases: crash loads, vibration, lightning, salt and the water landing.",
+  "how": "Write a draft test matrix: the five EU tests, plus 25.561 crash loads, vacuum or foam failure, salt fog, cold cycles and drop tests. Note where a UN global technical regulation and SAE's guidance (paid; not loaded) may differ.",
+  "depends_on": [
+   "HS-004 cold proof test",
+   "HS-028 crash mounts",
+   "HS-033 relief sizing"
+  ],
+  "status": "Regulation 79/2009 Annex II lists the five tests (legislation.gov.uk, opened). Its implementing Regulation 406/2010 was repealed with effect from 5 July 2022 by Regulation 2019/2144 (from a search summary). A UK TRL report compared the EU rules with a draft UN rule and notes that its liquid-hydrogen procedures were derived from SAE TIR J2579 and not yet validated (from a search summary).",
+  "evidence": "study",
+  "gain": "A concrete test list to start talks with an authority",
+  "cargo_effect_kg": null,
+  "limits": "Car rules do not cover aircraft loads or water. The annex text we opened gives no numbers, which are in the implementing regulation.",
+  "conflicts": "None.",
+  "our_side": "ours",
+  "prepare_now": "Draft the test matrix as a requirement in requirements/*.sdoc, marked as a proposal.",
+  "free_test": "Read the public implementing regulation 406/2010 and predict whether our tank design passes each test on paper.",
+  "later_test": "Physical tests later, at a qualified lab.",
+  "kill": "None; it is a planning tool.",
+  "rights": "open",
+  "rights_note": "EU regulations are public law. SAE TIR J2579 is a paid document; do not load it with AI.",
+  "maturity": "in service",
+  "earliest_year": 2027,
+  "sources": [
+   {
+    "title": "Regulation (EC) No 79/2009, Annex II: tests for liquid hydrogen containers",
+    "url": "https://legislation.gov.uk/eur/2009/79/annex/II/adopted/data.xht",
+    "opened": true
+   },
+   {
+    "title": "Commission Regulation (EU) No 406/2010 (EUR-Lex)",
+    "url": "https://eur-lex.europa.eu/eli/reg/2010/406/oj",
+    "opened": false
+   },
+   {
+    "title": "TRL report on hydrogen-powered vehicles (European Commission)",
+    "url": "https://circabc.europa.eu/sd/a/da587c96-bdbf-43ff-b128-c72280dc1977/report-hydrogen-powered-vehicles_en.pdf",
+    "opened": false
+   }
+  ]
+ },
+ {
+  "id": "HS-042",
+  "name": "Aluminium-lithium wing fuel tanks for the kerosene versions",
+  "breakthrough": "Building the integral wing fuel tanks of the kerosene versions from friction-stir-welded aluminium-lithium panels makes the wing lighter and leaves fewer rivets to seal.",
+  "serves": [
+   "K1",
+   "K2"
+  ],
+  "parameter": "empty weight",
+  "today_limit": "Our metal wing for the 35.2 m span weighs about 2,414 kg (AP-024). In ordinary riveted wing tanks every fastener must be sealed against fuel leaks.",
+  "mechanism": "Each per cent of lithium in aluminium lowers its density about 3% and raises its stiffness about 6% (textbook rule, est), so the same panel is lighter and buckles later. Friction stir welding joins stiffeners to skins without rivets, so there are fewer holes for fuel to leak through and less sealant. The same alloy and welding method serve the hydrogen tank, so one shop skill covers both versions.",
+  "how": "2050 or 2195 aluminium-lithium skins and stiffeners for the wing box panels that form the fuel tanks, joined by friction stir welding where the loads allow. Corrosion protection per HS-020.",
+  "depends_on": [
+   "STR-007",
+   "HS-037",
+   "HS-020 salt protection"
+  ],
+  "status": "NASA's Super Lightweight Tank used 2195 and friction stir welding, with about 3,400 kg saved on the Shuttle's external tank (from a search summary). Wikipedia lists 2195 for Falcon 9 and Vulcan tanks (from a search summary).",
+  "evidence": "measured",
+  "gain": "Metal wing perhaps 5 to 8% lighter (est): about 75 to 190 kg on a 1,500 to 2,400 kg wing (AP-023, AP-024)",
+  "cargo_effect_kg": [
+   75,
+   190
+  ],
+  "limits": "Aluminium-lithium costs more and some grades are prone to cracking along their grain. A carbon wing would make this card moot.",
+  "conflicts": "Rival to a carbon wing (AP-023's 600 kg carbon saving).",
+  "our_side": "ours",
+  "prepare_now": "Add an aluminium-lithium option to the wing weight method beside metal and carbon.",
+  "free_test": "Predict the weight saving of an aluminium-lithium version of a published wing or tank before reading the maker's figure, and record the miss.",
+  "later_test": "None needed now.",
+  "kill": "If our weight method shows less than 3% saving after allowing for thicker parts against grain cracking.",
+  "rights": "unknown",
+  "rights_note": "2050 and 2195 alloys are made under patents by their makers, some of which may have expired; welding methods per HS-037. Needs a patent lawyer's check.",
+  "maturity": "in service",
+  "earliest_year": 2029,
+  "sources": [
+   {
+    "title": "NASA Marshall summary of friction stir welding for the Super Lightweight Tank (found in search)",
+    "url": "https://webarchive.library.unt.edu/eot2008/20080921131450/http://www.nasa.gov/centers/marshall/pdf/104835main_friction.pdf",
+    "opened": false
+   },
+   {
+    "title": "2195 aluminium alloy (Wikipedia)",
+    "url": "https://www.wikipedia.org/wiki/2195_aluminium_alloy",
+    "opened": false
+   },
+   {
+    "title": "AP-024 long wing",
+    "url": "analysis/AP-024_long-wing/README.md",
+    "opened": true
+   },
+   {
+    "title": "AP-023 part-by-part weight",
+    "url": "analysis/AP-023_part-by-part-weight/README.md",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "HS-043",
+  "name": "Crash-resistant fuel bags for the kerosene versions",
+  "breakthrough": "Tough, self-sealing fuel bags, as in military helicopters, keep kerosene in after a hard water landing or crash, wherever the kerosene versions carry fuel low in the aircraft.",
+  "serves": [
+   "K1",
+   "K2"
+  ],
+  "parameter": "safety",
+  "today_limit": "Integral tanks crack when the structure around them breaks. Fuel released on the water burns on the surface around the aircraft.",
+  "mechanism": "A fuel bag made of layers of tough fabric and rubber stretches and tears slowly rather than splitting, so it holds fuel even when the structure around it breaks. Self-sealing layers swell when fuel touches them and close small holes. Breakaway fittings (HF-039) close the pipes. Rotorcraft rules require such systems to survive a drop test of a full tank (14 CFR 27.952, as we understand it).",
+  "how": "Bags in any hull or sponson tank of K1 and K2, with frangible fittings at each pipe. Mass higher than an integral tank (est).",
+  "depends_on": [
+   "HF-039 breakaway joints",
+   "Knowing where K1 and K2 carry fuel"
+  ],
+  "status": "Crash-resistant fuel systems are required in US rotorcraft (14 CFR 27.952; not opened in this work).",
+  "evidence": "measured, source not read",
+  "gain": "Fuel stays in after a survivable crash, for extra mass that depends on tank size (not estimated)",
+  "cargo_effect_kg": null,
+  "limits": "Bags are heavier than integral tanks and age, so they need replacing.",
+  "conflicts": "Costs empty weight against HS-042.",
+  "our_side": "piggyback",
+  "prepare_now": "Record where K1 and K2 store fuel and whether any sits in the hull.",
+  "free_test": "Read 14 CFR 27.952 (public law) and list its tests; predict which of our planned tanks would need bags.",
+  "later_test": "None needed now.",
+  "kill": "If all kerosene sits in the wing, well above the water, the bags are not needed.",
+  "rights": "unknown",
+  "rights_note": "Fuel bag designs are patented by their makers; the basic idea is decades old. Needs a patent lawyer's check.",
+  "maturity": "in service",
+  "earliest_year": 2029,
+  "sources": [
+   {
+    "title": "14 CFR 27.952 Fuel system crash resistance",
+    "url": "https://www.law.cornell.edu/cfr/text/14/27.952",
+    "opened": false
+   }
+  ],
+  "checker_note": "References to merged cards changed to the cards that now hold them."
+ }
+]

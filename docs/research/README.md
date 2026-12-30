@@ -127,6 +127,13 @@ New here? Read the two marked "Start here", then follow what interests you.
 | [**566 technology cards, PDF**](../technology-cards.pdf) | Ideas and other people's projects, graded by evidence, with a cheap first test for each | 2026-12-29 17:19 |
 | [What to try first](technology-cards/README.md) | Best 24 picks and ten combinations. Trip fuel might fall 7% on a cautious estimate and 28% on an optimistic one | 2026-12-29 17:13 |
 
+## Breakthroughs
+
+| Report | Main answer | Last edited (CST) |
+|---|---|---|
+| **Start here:** [Breakthrough think tank](breakthrough-think-tank/README.md) | 400 cards. Only 45 are true research frontiers. The rest is engineering or known practice | 2026-12-30 01:34 |
+| [Twenty unsolved problems](breakthrough-think-tank/frontier.md) | What nobody can do yet, why, how it might be solved, and the test that would decide | 2026-12-30 01:34 |
+
 ## Patents and open designs
 
 | Report | Main answer | Last edited (CST) |

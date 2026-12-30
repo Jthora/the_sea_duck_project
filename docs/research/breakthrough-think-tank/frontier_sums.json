@@ -1,0 +1,160 @@
+{
+ "status": "estimate, not approved for any use",
+ "sums": {
+  "crack energy, 0.13 mm ply": {
+   "value": 108.0,
+   "unit": "J/m2",
+   "note": "a crack grows above about 100 (est)"
+  },
+  "crack energy, 0.05 mm ply": {
+   "value": 41.6,
+   "unit": "J/m2",
+   "note": "a crack grows above about 100 (est)"
+  },
+  "ply thickness where cracks start": {
+   "value": 0.12,
+   "unit": "mm",
+   "note": "from the same sum"
+  },
+  "closed hold, 821 kg, from 1.2 to 3 bar": {
+   "value": 5.11,
+   "unit": "h",
+   "note": "44 kJ/kg (CoolProp, card HF-007), 1,964 W (AP-026), perfectly mixed"
+  },
+  "aluminium charge released / acid sites": {
+   "value": 93.3,
+   "unit": "times",
+   "note": "if every ion stayed in the membrane, at the usual 1 uA/cm2 target for 5,000 h"
+  },
+  "cell voltage for 52% net": {
+   "value": 0.723,
+   "unit": "V",
+   "note": "98% of the hydrogen used, 8% of the power spent on pumps and compressors (est)"
+  },
+  "water made at full power": {
+   "value": 1200.0,
+   "unit": "kg/h",
+   "note": "9 kg per kg of hydrogen"
+  },
+  "water to boil for all the heat": {
+   "value": 2970.0,
+   "unit": "kg/h",
+   "note": "2,300 kJ/kg near 80 C"
+  },
+  "share of heat its own water can carry": {
+   "value": 40.3,
+   "unit": "%",
+   "note": "if all of it evaporates"
+  },
+  "compressor less turbine at 2 bar, exhaust 80 C": {
+   "value": 149.0,
+   "unit": "kW",
+   "note": "compressor alone 318 kW; 1,700 kW of cruise power, twice the air needed"
+  },
+  "compressor less turbine at 2 bar, exhaust 157 C": {
+   "value": 112.0,
+   "unit": "kW",
+   "note": "compressor alone 318 kW; 1,700 kW of cruise power, twice the air needed"
+  },
+  "largest share of heat that ram air can turn into push": {
+   "value": 1.12,
+   "unit": "%",
+   "note": "Mach 0.24"
+  },
+  "cooling air at 1,000 kW, 60 C rise": {
+   "value": 16.6,
+   "unit": "kg/s",
+   "note": ""
+  },
+  "cooling air at 1,000 kW, 120 C rise": {
+   "value": 8.29,
+   "unit": "kg/s",
+   "note": "needs coolant near 160 C"
+  },
+  "heat in one 12 kW/kg motor at 1,394 kW": {
+   "value": 50.6,
+   "unit": "kW",
+   "note": "at 96.5% with inverter (est)"
+  },
+  "mass of that motor": {
+   "value": 116.0,
+   "unit": "kg",
+   "note": ""
+  },
+  "cold on offer at 20 K in cruise": {
+   "value": 11.3,
+   "unit": "kW",
+   "note": "boiling 91 kg/h"
+  },
+  "largest loss at 20 K, both motors": {
+   "value": 0.706,
+   "unit": "% of 1,600 kW",
+   "note": ""
+  },
+  "cold on offer up to 300 K": {
+   "value": 111.0,
+   "unit": "kW",
+   "note": "4.4 MJ/kg (est)"
+  },
+  "voltage that sparks a 0.1 mm void, sea level": {
+   "value": 865.0,
+   "unit": "V",
+   "note": "Paschen's law, textbook constants"
+  },
+  "voltage that sparks a 0.1 mm void, 5,400 m": {
+   "value": 554.0,
+   "unit": "V",
+   "note": "Paschen's law, textbook constants"
+  },
+  "power left after losing one of 2 sections": {
+   "value": 1150.0,
+   "unit": "kW",
+   "note": "a one-engine climb needs about 1,450 to 1,500 (card EN-025)"
+  },
+  "power left after losing one of 3 sections": {
+   "value": 1540.0,
+   "unit": "kW",
+   "note": "a one-engine climb needs about 1,450 to 1,500 (card EN-025)"
+  },
+  "power left after losing one of 4 sections": {
+   "value": 1730.0,
+   "unit": "kW",
+   "note": "a one-engine climb needs about 1,450 to 1,500 (card EN-025)"
+  },
+  "fuel saved by a recuperator, against a 17:1 engine": {
+   "value": 25.1,
+   "unit": "%",
+   "note": "best at 5:1, 85% effective, 5% pressure loss, same turbine temperature, no weight or drag counted"
+  },
+  "fuel saved by adding it to a 17:1 engine": {
+   "value": 9.78,
+   "unit": "%",
+   "note": "compressor air 675 K, exhaust 770 K"
+  },
+  "sea drop that dries to a 0.1 mm crystal": {
+   "value": 0.393,
+   "unit": "mm",
+   "note": "3.5% salt; a crystal this tall trips the smooth flow (card AF-008)"
+  },
+  "sea drop that dries to a 0.3 mm crystal": {
+   "value": 1.18,
+   "unit": "mm",
+   "note": "3.5% salt; a crystal this tall trips the smooth flow (card AF-008)"
+  },
+  "hydrogen vapour from the whole tank at 290 K": {
+   "value": 9690.0,
+   "unit": "m3",
+   "note": "burns when mixed at 4 to 75% with air"
+  },
+  "design strength with 5% spread": {
+   "value": 92.1,
+   "unit": "% of average",
+   "note": "30 bars, one printer"
+  },
+  "design strength with 15% spread": {
+   "value": 76.3,
+   "unit": "% of average",
+   "note": "30 bars over many printers (spread est)"
+  }
+ }
+}

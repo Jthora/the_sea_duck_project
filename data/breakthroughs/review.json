@@ -1,0 +1,2328 @@
+{
+ "about": "Added after the checkers finished. kind: frontier = nobody has shown the key effect in usable conditions; development = shown somewhere, but not in this form; practice = known method to apply. rivals: only one card in a group can count. counts_as: whether AP-026 already includes the gain. outside_source_read: at least one web source was opened, not only a search summary. aircraft_use is filled in only where the use was checked.",
+ "cards": {
+  "AF-001": {
+   "kind": "development",
+   "counts_as": "extra cargo",
+   "outside_source_read": false
+  },
+  "AF-002": {
+   "kind": "development",
+   "counts_as": "extra cargo",
+   "outside_source_read": false
+  },
+  "AF-004": {
+   "kind": "development",
+   "counts_as": "extra cargo",
+   "outside_source_read": false
+  },
+  "AF-005": {
+   "kind": "development",
+   "counts_as": "extra cargo",
+   "outside_source_read": false
+  },
+  "AF-006": {
+   "kind": "development",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": true
+  },
+  "AF-007": {
+   "kind": "development",
+   "counts_as": "extra cargo",
+   "outside_source_read": true
+  },
+  "AF-008": {
+   "kind": "development",
+   "counts_as": "extra cargo",
+   "rivals": [
+    "laminar wing"
+   ],
+   "outside_source_read": false
+  },
+  "AF-009": {
+   "kind": "frontier",
+   "counts_as": "extra cargo",
+   "rivals": [
+    "laminar wing"
+   ],
+   "outside_source_read": false
+  },
+  "AF-010": {
+   "kind": "development",
+   "counts_as": "extra cargo",
+   "rivals": [
+    "clean leading edge"
+   ],
+   "outside_source_read": false
+  },
+  "AF-011": {
+   "kind": "development",
+   "counts_as": "extra cargo",
+   "rivals": [
+    "laminar wing"
+   ],
+   "outside_source_read": true
+  },
+  "AF-012": {
+   "kind": "frontier",
+   "counts_as": "extra cargo",
+   "rivals": [
+    "clean leading edge"
+   ],
+   "outside_source_read": false
+  },
+  "AF-013": {
+   "kind": "development",
+   "counts_as": "extra cargo",
+   "outside_source_read": false
+  },
+  "AF-014": {
+   "kind": "development",
+   "counts_as": "extra cargo",
+   "outside_source_read": false
+  },
+  "AF-015": {
+   "kind": "development",
+   "counts_as": "extra cargo",
+   "rivals": [
+    "hull step"
+   ],
+   "outside_source_read": true
+  },
+  "AF-016": {
+   "kind": "development",
+   "counts_as": "extra cargo",
+   "outside_source_read": true
+  },
+  "AF-017": {
+   "kind": "development",
+   "counts_as": "extra cargo",
+   "outside_source_read": false
+  },
+  "AF-018": {
+   "kind": "development",
+   "counts_as": "extra cargo",
+   "rivals": [
+    "hull step"
+   ],
+   "aircraft_use": "Boats and flying boats in general, not our hull shape",
+   "outside_source_read": false
+  },
+  "AF-019": {
+   "kind": "development",
+   "counts_as": "extra cargo",
+   "outside_source_read": false
+  },
+  "AF-020": {
+   "kind": "development",
+   "counts_as": "extra cargo",
+   "outside_source_read": false
+  },
+  "AF-021": {
+   "kind": "development",
+   "counts_as": "extra cargo",
+   "outside_source_read": false
+  },
+  "AF-022": {
+   "kind": "development",
+   "counts_as": "extra cargo",
+   "outside_source_read": false
+  },
+  "AF-023": {
+   "kind": "development",
+   "counts_as": "extra cargo",
+   "outside_source_read": false
+  },
+  "AF-024": {
+   "kind": "practice",
+   "counts_as": "extra cargo",
+   "outside_source_read": false
+  },
+  "AF-025": {
+   "kind": "development",
+   "counts_as": "extra cargo",
+   "aircraft_use": "Mainly wind-turbine blades",
+   "outside_source_read": false
+  },
+  "AF-026": {
+   "kind": "practice",
+   "counts_as": "extra cargo",
+   "outside_source_read": false
+  },
+  "AF-027": {
+   "kind": "practice",
+   "counts_as": "extra cargo",
+   "outside_source_read": false
+  },
+  "AF-028": {
+   "kind": "practice",
+   "counts_as": "extra cargo",
+   "outside_source_read": false
+  },
+  "AF-029": {
+   "kind": "development",
+   "counts_as": "extra cargo",
+   "outside_source_read": false
+  },
+  "AF-030": {
+   "kind": "development",
+   "counts_as": "extra cargo",
+   "outside_source_read": false
+  },
+  "AF-031": {
+   "kind": "development",
+   "counts_as": "extra cargo",
+   "outside_source_read": false
+  },
+  "AF-032": {
+   "kind": "practice",
+   "counts_as": "extra cargo",
+   "outside_source_read": false
+  },
+  "AF-033": {
+   "kind": "development",
+   "counts_as": "extra cargo",
+   "rivals": [
+    "landing gear"
+   ],
+   "aircraft_use": "1943 jet prototypes. Conflicts with our need to land on runways",
+   "outside_source_read": true
+  },
+  "AF-034": {
+   "kind": "development",
+   "counts_as": "extra cargo",
+   "rivals": [
+    "landing gear"
+   ],
+   "aircraft_use": "Light aircraft only",
+   "outside_source_read": false
+  },
+  "AF-035": {
+   "kind": "practice",
+   "counts_as": "extra cargo",
+   "outside_source_read": false
+  },
+  "AF-036": {
+   "kind": "development",
+   "counts_as": "extra cargo",
+   "outside_source_read": false
+  },
+  "AF-037": {
+   "kind": "practice",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "AF-038": {
+   "kind": "development",
+   "counts_as": "extra cargo",
+   "outside_source_read": false
+  },
+  "AF-039": {
+   "kind": "development",
+   "counts_as": "extra cargo",
+   "rivals": [
+    "laminar wing"
+   ],
+   "outside_source_read": false
+  },
+  "AF-040": {
+   "kind": "development",
+   "counts_as": "extra cargo",
+   "outside_source_read": false
+  },
+  "EM-001": {
+   "kind": "development",
+   "counts_as": "part of a value the design already assumes",
+   "rivals": [
+    "motor layout"
+   ],
+   "outside_source_read": false
+  },
+  "EM-002": {
+   "kind": "frontier",
+   "counts_as": "part of a value the design already assumes",
+   "outside_source_read": false
+  },
+  "EM-003": {
+   "kind": "practice",
+   "counts_as": "part of a value the design already assumes",
+   "outside_source_read": false
+  },
+  "EM-004": {
+   "kind": "frontier",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "EM-005": {
+   "kind": "practice",
+   "counts_as": "part of a value the design already assumes",
+   "outside_source_read": false
+  },
+  "EM-006": {
+   "kind": "development",
+   "counts_as": "part of a value the design already assumes",
+   "outside_source_read": false
+  },
+  "EM-007": {
+   "kind": "practice",
+   "counts_as": "part of a value the design already assumes",
+   "outside_source_read": false
+  },
+  "EM-008": {
+   "kind": "practice",
+   "counts_as": "part of a value the design already assumes",
+   "outside_source_read": false
+  },
+  "EM-009": {
+   "kind": "development",
+   "counts_as": "part of a value the design already assumes",
+   "outside_source_read": false
+  },
+  "EM-010": {
+   "kind": "development",
+   "counts_as": "part of a value the design already assumes",
+   "rivals": [
+    "motor layout"
+   ],
+   "outside_source_read": true
+  },
+  "EM-011": {
+   "kind": "practice",
+   "counts_as": "part of a value the design already assumes",
+   "outside_source_read": false
+  },
+  "EM-012": {
+   "kind": "development",
+   "counts_as": "part of a value the design already assumes",
+   "rivals": [
+    "winding cooling"
+   ],
+   "aircraft_use": "Power-station generators",
+   "outside_source_read": false
+  },
+  "EM-013": {
+   "kind": "development",
+   "counts_as": "part of a value the design already assumes",
+   "rivals": [
+    "winding cooling"
+   ],
+   "outside_source_read": false
+  },
+  "EM-014": {
+   "kind": "development",
+   "counts_as": "part of a value the design already assumes",
+   "rivals": [
+    "winding cooling"
+   ],
+   "outside_source_read": false
+  },
+  "EM-015": {
+   "kind": "development",
+   "counts_as": "part of a value the design already assumes",
+   "rivals": [
+    "winding cooling"
+   ],
+   "outside_source_read": false
+  },
+  "EM-016": {
+   "kind": "development",
+   "counts_as": "part of a value the design already assumes",
+   "outside_source_read": true
+  },
+  "EM-017": {
+   "kind": "development",
+   "counts_as": "part of a value the design already assumes",
+   "rivals": [
+    "motor layout"
+   ],
+   "outside_source_read": true
+  },
+  "EM-018": {
+   "kind": "development",
+   "counts_as": "part of a value the design already assumes",
+   "rivals": [
+    "motor layout"
+   ],
+   "outside_source_read": true
+  },
+  "EM-019": {
+   "kind": "frontier",
+   "counts_as": "part of a value the design already assumes",
+   "rivals": [
+    "motor layout"
+   ],
+   "outside_source_read": false
+  },
+  "EM-020": {
+   "kind": "development",
+   "counts_as": "part of a value the design already assumes",
+   "rivals": [
+    "motor layout"
+   ],
+   "outside_source_read": true
+  },
+  "EM-022": {
+   "kind": "development",
+   "counts_as": "part of a value the design already assumes",
+   "rivals": [
+    "motor layout"
+   ],
+   "outside_source_read": false
+  },
+  "EM-023": {
+   "kind": "development",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "EM-024": {
+   "kind": "development",
+   "counts_as": "extra cargo",
+   "outside_source_read": false
+  },
+  "EM-025": {
+   "kind": "development",
+   "counts_as": "extra cargo",
+   "rivals": [
+    "motor layout"
+   ],
+   "outside_source_read": false
+  },
+  "EM-026": {
+   "kind": "practice",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "EM-027": {
+   "kind": "development",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "EM-028": {
+   "kind": "development",
+   "counts_as": "part of a value the design already assumes",
+   "rivals": [
+    "inverter"
+   ],
+   "outside_source_read": true
+  },
+  "EM-029": {
+   "kind": "practice",
+   "counts_as": "part of a value the design already assumes",
+   "outside_source_read": false
+  },
+  "EM-030": {
+   "kind": "development",
+   "counts_as": "part of a value the design already assumes",
+   "rivals": [
+    "inverter"
+   ],
+   "outside_source_read": false
+  },
+  "EM-031": {
+   "kind": "practice",
+   "counts_as": "part of a value the design already assumes",
+   "outside_source_read": false
+  },
+  "EM-032": {
+   "kind": "development",
+   "counts_as": "part of a value the design already assumes",
+   "outside_source_read": false
+  },
+  "EM-033": {
+   "kind": "development",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "EM-034": {
+   "kind": "frontier",
+   "counts_as": "part of a value the design already assumes",
+   "rivals": [
+    "cold motor",
+    "hydrogen cold, spent once"
+   ],
+   "outside_source_read": true
+  },
+  "EM-035": {
+   "kind": "frontier",
+   "counts_as": "part of a value the design already assumes",
+   "rivals": [
+    "inverter"
+   ],
+   "outside_source_read": false
+  },
+  "EM-036": {
+   "kind": "frontier",
+   "counts_as": "part of a value the design already assumes",
+   "rivals": [
+    "cold motor"
+   ],
+   "outside_source_read": false
+  },
+  "EM-037": {
+   "kind": "frontier",
+   "counts_as": "part of a value the design already assumes",
+   "rivals": [
+    "cold motor"
+   ],
+   "outside_source_read": true
+  },
+  "EM-038": {
+   "kind": "frontier",
+   "counts_as": "part of a value the design already assumes",
+   "rivals": [
+    "cold motor"
+   ],
+   "outside_source_read": true
+  },
+  "EM-040": {
+   "kind": "development",
+   "counts_as": "extra cargo",
+   "outside_source_read": false
+  },
+  "EM-041": {
+   "kind": "practice",
+   "counts_as": "part of a value the design already assumes",
+   "outside_source_read": false
+  },
+  "EM-042": {
+   "kind": "practice",
+   "counts_as": "part of a value the design already assumes",
+   "outside_source_read": false
+  },
+  "EM-043": {
+   "kind": "frontier",
+   "counts_as": "part of a value the design already assumes",
+   "outside_source_read": false
+  },
+  "EN-001": {
+   "kind": "development",
+   "counts_as": "extra cargo",
+   "outside_source_read": false
+  },
+  "EN-002": {
+   "kind": "development",
+   "counts_as": "extra cargo",
+   "outside_source_read": true
+  },
+  "EN-003": {
+   "kind": "development",
+   "counts_as": "extra cargo",
+   "outside_source_read": true
+  },
+  "EN-004": {
+   "kind": "practice",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "EN-005": {
+   "kind": "practice",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "EN-006": {
+   "kind": "development",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "EN-007": {
+   "kind": "development",
+   "counts_as": "extra cargo",
+   "outside_source_read": false
+  },
+  "EN-008": {
+   "kind": "development",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "EN-009": {
+   "kind": "development",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "EN-010": {
+   "kind": "practice",
+   "counts_as": "extra cargo",
+   "outside_source_read": false
+  },
+  "EN-011": {
+   "kind": "development",
+   "counts_as": "extra cargo",
+   "outside_source_read": false
+  },
+  "EN-012": {
+   "kind": "frontier",
+   "counts_as": "part of a value the design already assumes",
+   "rivals": [
+    "cold cable"
+   ],
+   "outside_source_read": false
+  },
+  "EN-013": {
+   "kind": "development",
+   "counts_as": "part of a value the design already assumes",
+   "rivals": [
+    "cold cable"
+   ],
+   "outside_source_read": false
+  },
+  "EN-014": {
+   "kind": "development",
+   "counts_as": "part of a value the design already assumes",
+   "rivals": [
+    "cold cable"
+   ],
+   "outside_source_read": true
+  },
+  "EN-015": {
+   "kind": "development",
+   "counts_as": "extra cargo",
+   "rivals": [
+    "cold cable"
+   ],
+   "outside_source_read": false
+  },
+  "EN-016": {
+   "kind": "development",
+   "counts_as": "part of a value the design already assumes",
+   "outside_source_read": false
+  },
+  "EN-017": {
+   "kind": "development",
+   "counts_as": "part of a value the design already assumes",
+   "outside_source_read": false
+  },
+  "EN-018": {
+   "kind": "development",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "EN-019": {
+   "kind": "development",
+   "counts_as": "extra cargo",
+   "outside_source_read": false
+  },
+  "EN-020": {
+   "kind": "development",
+   "counts_as": "extra cargo",
+   "outside_source_read": false
+  },
+  "EN-021": {
+   "kind": "practice",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "EN-022": {
+   "kind": "development",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "EN-023": {
+   "kind": "practice",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "EN-024": {
+   "kind": "practice",
+   "counts_as": "extra cargo",
+   "outside_source_read": false
+  },
+  "EN-025": {
+   "kind": "development",
+   "counts_as": "extra cargo",
+   "rivals": [
+    "power after a failure"
+   ],
+   "outside_source_read": false
+  },
+  "EN-026": {
+   "kind": "development",
+   "counts_as": "extra cargo",
+   "outside_source_read": false
+  },
+  "EN-027": {
+   "kind": "development",
+   "counts_as": "extra cargo",
+   "outside_source_read": false
+  },
+  "EN-028": {
+   "kind": "development",
+   "counts_as": "extra cargo",
+   "outside_source_read": false
+  },
+  "EN-029": {
+   "kind": "practice",
+   "counts_as": "extra cargo",
+   "outside_source_read": false
+  },
+  "EN-030": {
+   "kind": "practice",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "EN-032": {
+   "kind": "practice",
+   "counts_as": "extra cargo",
+   "outside_source_read": false
+  },
+  "EN-033": {
+   "kind": "practice",
+   "counts_as": "extra cargo",
+   "outside_source_read": false
+  },
+  "EN-035": {
+   "kind": "practice",
+   "counts_as": "part of a value the design already assumes",
+   "outside_source_read": false
+  },
+  "EN-036": {
+   "kind": "practice",
+   "counts_as": "extra cargo",
+   "outside_source_read": false
+  },
+  "EN-037": {
+   "kind": "development",
+   "counts_as": "extra cargo",
+   "outside_source_read": false
+  },
+  "EN-038": {
+   "kind": "development",
+   "counts_as": "extra cargo",
+   "outside_source_read": false
+  },
+  "EN-039": {
+   "kind": "development",
+   "counts_as": "part of a value the design already assumes",
+   "outside_source_read": false
+  },
+  "EN-040": {
+   "kind": "development",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": true
+  },
+  "EN-041": {
+   "kind": "development",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "EN-042": {
+   "kind": "development",
+   "counts_as": "extra cargo",
+   "outside_source_read": false
+  },
+  "EN-043": {
+   "kind": "development",
+   "counts_as": "extra cargo",
+   "rivals": [
+    "power after a failure"
+   ],
+   "outside_source_read": false
+  },
+  "EN-045": {
+   "kind": "practice",
+   "counts_as": "extra cargo",
+   "outside_source_read": false
+  },
+  "FB-001": {
+   "kind": "development",
+   "counts_as": "part of a value the design already assumes",
+   "outside_source_read": true
+  },
+  "FB-002": {
+   "kind": "development",
+   "counts_as": "part of a value the design already assumes",
+   "outside_source_read": true
+  },
+  "FB-004": {
+   "kind": "development",
+   "counts_as": "extra cargo",
+   "outside_source_read": false
+  },
+  "FB-005": {
+   "kind": "development",
+   "counts_as": "part of a value the design already assumes",
+   "outside_source_read": true
+  },
+  "FB-006": {
+   "kind": "development",
+   "counts_as": "part of a value the design already assumes",
+   "outside_source_read": false
+  },
+  "FB-007": {
+   "kind": "development",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": true
+  },
+  "FB-008": {
+   "kind": "development",
+   "counts_as": "part of a value the design already assumes",
+   "outside_source_read": false
+  },
+  "FB-009": {
+   "kind": "practice",
+   "counts_as": "part of a value the design already assumes",
+   "outside_source_read": false
+  },
+  "FB-010": {
+   "kind": "development",
+   "counts_as": "part of a value the design already assumes",
+   "outside_source_read": false
+  },
+  "FB-011": {
+   "kind": "development",
+   "counts_as": "extra cargo",
+   "outside_source_read": false
+  },
+  "FB-013": {
+   "kind": "development",
+   "counts_as": "part of a value the design already assumes",
+   "rivals": [
+    "cell water and cooling"
+   ],
+   "outside_source_read": true
+  },
+  "FB-014": {
+   "kind": "development",
+   "counts_as": "part of a value the design already assumes",
+   "outside_source_read": true
+  },
+  "FB-015": {
+   "kind": "development",
+   "counts_as": "part of a value the design already assumes",
+   "outside_source_read": false
+  },
+  "FB-016": {
+   "kind": "practice",
+   "counts_as": "part of a value the design already assumes",
+   "outside_source_read": true
+  },
+  "FB-018": {
+   "kind": "development",
+   "counts_as": "part of a value the design already assumes",
+   "outside_source_read": false
+  },
+  "FB-019": {
+   "kind": "development",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "FB-020": {
+   "kind": "development",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "FB-021": {
+   "kind": "practice",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": true
+  },
+  "FB-023": {
+   "kind": "development",
+   "counts_as": "part of a value the design already assumes",
+   "outside_source_read": false
+  },
+  "FB-024": {
+   "kind": "development",
+   "counts_as": "part of a value the design already assumes",
+   "outside_source_read": true
+  },
+  "FB-025": {
+   "kind": "practice",
+   "counts_as": "part of a value the design already assumes",
+   "outside_source_read": true
+  },
+  "FB-026": {
+   "kind": "development",
+   "counts_as": "part of a value the design already assumes",
+   "outside_source_read": false
+  },
+  "FB-027": {
+   "kind": "practice",
+   "counts_as": "extra cargo",
+   "outside_source_read": false
+  },
+  "FB-028": {
+   "kind": "practice",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "FB-029": {
+   "kind": "development",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "FB-030": {
+   "kind": "development",
+   "counts_as": "extra cargo",
+   "outside_source_read": false
+  },
+  "FB-032": {
+   "kind": "development",
+   "counts_as": "part of a value the design already assumes",
+   "outside_source_read": true
+  },
+  "FB-033": {
+   "kind": "development",
+   "counts_as": "part of a value the design already assumes",
+   "outside_source_read": false
+  },
+  "FB-034": {
+   "kind": "development",
+   "counts_as": "part of a value the design already assumes",
+   "outside_source_read": false
+  },
+  "FB-035": {
+   "kind": "practice",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "FB-036": {
+   "kind": "development",
+   "counts_as": "extra cargo",
+   "rivals": [
+    "power after a failure"
+   ],
+   "outside_source_read": true
+  },
+  "FB-038": {
+   "kind": "development",
+   "counts_as": "part of a value the design already assumes",
+   "outside_source_read": false
+  },
+  "FB-039": {
+   "kind": "development",
+   "counts_as": "extra cargo",
+   "rivals": [
+    "power after a failure"
+   ],
+   "outside_source_read": false
+  },
+  "FB-040": {
+   "kind": "practice",
+   "counts_as": "extra cargo",
+   "outside_source_read": false
+  },
+  "FB-041": {
+   "kind": "practice",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "FB-042": {
+   "kind": "practice",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": true
+  },
+  "FB-043": {
+   "kind": "development",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "FS-001": {
+   "kind": "practice",
+   "counts_as": "part of a value the design already assumes",
+   "rivals": [
+    "oxygen catalyst"
+   ],
+   "aircraft_use": "Cars, not aircraft",
+   "outside_source_read": false
+  },
+  "FS-002": {
+   "kind": "frontier",
+   "counts_as": "part of a value the design already assumes",
+   "rivals": [
+    "oxygen catalyst"
+   ],
+   "outside_source_read": false
+  },
+  "FS-003": {
+   "kind": "frontier",
+   "counts_as": "part of a value the design already assumes",
+   "rivals": [
+    "oxygen catalyst"
+   ],
+   "outside_source_read": false
+  },
+  "FS-004": {
+   "kind": "frontier",
+   "counts_as": "extra cargo",
+   "rivals": [
+    "oxygen catalyst"
+   ],
+   "outside_source_read": false
+  },
+  "FS-005": {
+   "kind": "frontier",
+   "counts_as": "part of a value the design already assumes",
+   "rivals": [
+    "oxygen catalyst"
+   ],
+   "outside_source_read": false
+  },
+  "FS-006": {
+   "kind": "frontier",
+   "counts_as": "extra cargo",
+   "rivals": [
+    "oxygen catalyst"
+   ],
+   "outside_source_read": false
+  },
+  "FS-007": {
+   "kind": "frontier",
+   "counts_as": "not a cargo gain",
+   "rivals": [
+    "oxygen catalyst"
+   ],
+   "outside_source_read": true
+  },
+  "FS-008": {
+   "kind": "practice",
+   "counts_as": "part of a value the design already assumes",
+   "rivals": [
+    "oxygen catalyst"
+   ],
+   "aircraft_use": "Cars, not aircraft",
+   "outside_source_read": true
+  },
+  "FS-009": {
+   "kind": "practice",
+   "counts_as": "part of a value the design already assumes",
+   "aircraft_use": "Cars, not aircraft",
+   "outside_source_read": true
+  },
+  "FS-010": {
+   "kind": "frontier",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "FS-011": {
+   "kind": "frontier",
+   "counts_as": "part of a value the design already assumes",
+   "outside_source_read": false
+  },
+  "FS-012": {
+   "kind": "development",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "FS-013": {
+   "kind": "practice",
+   "counts_as": "part of a value the design already assumes",
+   "rivals": [
+    "membrane"
+   ],
+   "aircraft_use": "Cars, not aircraft",
+   "outside_source_read": true
+  },
+  "FS-014": {
+   "kind": "frontier",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "FS-015": {
+   "kind": "frontier",
+   "counts_as": "part of a value the design already assumes",
+   "rivals": [
+    "membrane"
+   ],
+   "outside_source_read": false
+  },
+  "FS-016": {
+   "kind": "frontier",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "FS-017": {
+   "kind": "frontier",
+   "counts_as": "part of a value the design already assumes",
+   "outside_source_read": false
+  },
+  "FS-018": {
+   "kind": "frontier",
+   "counts_as": "part of a value the design already assumes",
+   "rivals": [
+    "membrane"
+   ],
+   "outside_source_read": false
+  },
+  "FS-019": {
+   "kind": "frontier",
+   "counts_as": "part of a value the design already assumes",
+   "rivals": [
+    "membrane"
+   ],
+   "outside_source_read": false
+  },
+  "FS-020": {
+   "kind": "development",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "FS-021": {
+   "kind": "frontier",
+   "counts_as": "not a cargo gain",
+   "rivals": [
+    "membrane"
+   ],
+   "outside_source_read": false
+  },
+  "FS-022": {
+   "kind": "development",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "FS-023": {
+   "kind": "practice",
+   "counts_as": "part of a value the design already assumes",
+   "rivals": [
+    "cell water and cooling"
+   ],
+   "aircraft_use": "Cars, not aircraft",
+   "outside_source_read": true
+  },
+  "FS-024": {
+   "kind": "development",
+   "counts_as": "part of a value the design already assumes",
+   "outside_source_read": false
+  },
+  "FS-025": {
+   "kind": "practice",
+   "counts_as": "part of a value the design already assumes",
+   "aircraft_use": "Cars, not aircraft",
+   "outside_source_read": true
+  },
+  "FS-026": {
+   "kind": "practice",
+   "counts_as": "part of a value the design already assumes",
+   "aircraft_use": "Cars, not aircraft",
+   "outside_source_read": true
+  },
+  "FS-027": {
+   "kind": "frontier",
+   "counts_as": "part of a value the design already assumes",
+   "outside_source_read": false
+  },
+  "FS-028": {
+   "kind": "development",
+   "counts_as": "part of a value the design already assumes",
+   "rivals": [
+    "cell water and cooling"
+   ],
+   "outside_source_read": false
+  },
+  "FS-029": {
+   "kind": "practice",
+   "counts_as": "part of a value the design already assumes",
+   "rivals": [
+    "cell plates"
+   ],
+   "aircraft_use": "Cars, not aircraft",
+   "outside_source_read": true
+  },
+  "FS-030": {
+   "kind": "development",
+   "counts_as": "part of a value the design already assumes",
+   "rivals": [
+    "cell plates"
+   ],
+   "outside_source_read": false
+  },
+  "FS-031": {
+   "kind": "frontier",
+   "counts_as": "part of a value the design already assumes",
+   "rivals": [
+    "cell plates"
+   ],
+   "outside_source_read": false
+  },
+  "FS-032": {
+   "kind": "development",
+   "counts_as": "not a cargo gain",
+   "rivals": [
+    "cell plates"
+   ],
+   "outside_source_read": false
+  },
+  "FS-033": {
+   "kind": "practice",
+   "counts_as": "part of a value the design already assumes",
+   "aircraft_use": "Cars, not aircraft",
+   "outside_source_read": true
+  },
+  "FS-034": {
+   "kind": "development",
+   "counts_as": "part of a value the design already assumes",
+   "outside_source_read": false
+  },
+  "FS-035": {
+   "kind": "development",
+   "counts_as": "part of a value the design already assumes",
+   "outside_source_read": false
+  },
+  "FS-037": {
+   "kind": "development",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "FS-038": {
+   "kind": "frontier",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "FS-039": {
+   "kind": "frontier",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "FS-040": {
+   "kind": "frontier",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "FS-041": {
+   "kind": "frontier",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "FS-042": {
+   "kind": "frontier",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "HF-001": {
+   "kind": "practice",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": true
+  },
+  "HF-002": {
+   "kind": "development",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "HF-003": {
+   "kind": "practice",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "HF-004": {
+   "kind": "development",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "HF-005": {
+   "kind": "development",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": true
+  },
+  "HF-006": {
+   "kind": "development",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": true
+  },
+  "HF-007": {
+   "kind": "development",
+   "counts_as": "extra cargo",
+   "rivals": [
+    "island hold"
+   ],
+   "outside_source_read": false
+  },
+  "HF-008": {
+   "kind": "practice",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "HF-009": {
+   "kind": "development",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "HF-010": {
+   "kind": "development",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "HF-011": {
+   "kind": "development",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "HF-012": {
+   "kind": "development",
+   "counts_as": "not a cargo gain",
+   "rivals": [
+    "island hold"
+   ],
+   "outside_source_read": false
+  },
+  "HF-013": {
+   "kind": "development",
+   "counts_as": "extra cargo",
+   "rivals": [
+    "island hold"
+   ],
+   "outside_source_read": false
+  },
+  "HF-014": {
+   "kind": "practice",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "HF-016": {
+   "kind": "development",
+   "counts_as": "extra cargo",
+   "rivals": [
+    "island hold"
+   ],
+   "outside_source_read": true
+  },
+  "HF-017": {
+   "kind": "practice",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "HF-018": {
+   "kind": "development",
+   "counts_as": "extra cargo",
+   "outside_source_read": false
+  },
+  "HF-019": {
+   "kind": "development",
+   "counts_as": "extra cargo",
+   "rivals": [
+    "island hold"
+   ],
+   "outside_source_read": false
+  },
+  "HF-020": {
+   "kind": "development",
+   "counts_as": "extra cargo",
+   "outside_source_read": false
+  },
+  "HF-021": {
+   "kind": "practice",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "HF-022": {
+   "kind": "development",
+   "counts_as": "extra cargo",
+   "outside_source_read": false
+  },
+  "HF-023": {
+   "kind": "development",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": true
+  },
+  "HF-024": {
+   "kind": "practice",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "HF-025": {
+   "kind": "development",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "HF-026": {
+   "kind": "development",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "HF-027": {
+   "kind": "development",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "HF-028": {
+   "kind": "development",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "HF-029": {
+   "kind": "development",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "HF-030": {
+   "kind": "development",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": true
+  },
+  "HF-031": {
+   "kind": "practice",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": true
+  },
+  "HF-032": {
+   "kind": "development",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "HF-033": {
+   "kind": "development",
+   "counts_as": "extra cargo",
+   "outside_source_read": false
+  },
+  "HF-034": {
+   "kind": "practice",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "HF-035": {
+   "kind": "practice",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "HF-036": {
+   "kind": "practice",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "HF-037": {
+   "kind": "development",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "HF-038": {
+   "kind": "practice",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "HF-039": {
+   "kind": "practice",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "HF-044": {
+   "kind": "development",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "HS-001": {
+   "kind": "development",
+   "counts_as": "extra cargo",
+   "rivals": [
+    "tank wall"
+   ],
+   "aircraft_use": "Rockets, not aircraft",
+   "outside_source_read": true
+  },
+  "HS-002": {
+   "kind": "development",
+   "counts_as": "extra cargo",
+   "rivals": [
+    "tank wall"
+   ],
+   "outside_source_read": false
+  },
+  "HS-003": {
+   "kind": "development",
+   "counts_as": "extra cargo",
+   "rivals": [
+    "tank wall"
+   ],
+   "aircraft_use": "Rockets, not aircraft",
+   "outside_source_read": false
+  },
+  "HS-004": {
+   "kind": "practice",
+   "counts_as": "extra cargo",
+   "outside_source_read": false
+  },
+  "HS-005": {
+   "kind": "frontier",
+   "counts_as": "extra cargo",
+   "rivals": [
+    "tank wall"
+   ],
+   "outside_source_read": true
+  },
+  "HS-006": {
+   "kind": "frontier",
+   "counts_as": "extra cargo",
+   "rivals": [
+    "tank wall"
+   ],
+   "outside_source_read": true
+  },
+  "HS-007": {
+   "kind": "development",
+   "counts_as": "extra cargo",
+   "rivals": [
+    "tank wall"
+   ],
+   "outside_source_read": false
+  },
+  "HS-008": {
+   "kind": "frontier",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "HS-009": {
+   "kind": "development",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": true
+  },
+  "HS-010": {
+   "kind": "development",
+   "counts_as": "extra cargo",
+   "rivals": [
+    "tank insulation"
+   ],
+   "outside_source_read": false
+  },
+  "HS-011": {
+   "kind": "frontier",
+   "counts_as": "extra cargo",
+   "rivals": [
+    "tank insulation"
+   ],
+   "outside_source_read": false
+  },
+  "HS-012": {
+   "kind": "development",
+   "counts_as": "extra cargo",
+   "rivals": [
+    "tank insulation"
+   ],
+   "outside_source_read": false
+  },
+  "HS-013": {
+   "kind": "development",
+   "counts_as": "extra cargo",
+   "rivals": [
+    "tank insulation"
+   ],
+   "outside_source_read": true
+  },
+  "HS-014": {
+   "kind": "frontier",
+   "counts_as": "not a cargo gain",
+   "rivals": [
+    "tank insulation"
+   ],
+   "outside_source_read": true
+  },
+  "HS-015": {
+   "kind": "development",
+   "counts_as": "extra cargo",
+   "rivals": [
+    "tank insulation"
+   ],
+   "outside_source_read": true
+  },
+  "HS-016": {
+   "kind": "development",
+   "counts_as": "extra cargo",
+   "rivals": [
+    "tank insulation"
+   ],
+   "outside_source_read": false
+  },
+  "HS-018": {
+   "kind": "development",
+   "counts_as": "extra cargo",
+   "outside_source_read": false
+  },
+  "HS-019": {
+   "kind": "practice",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "HS-020": {
+   "kind": "development",
+   "counts_as": "extra cargo",
+   "outside_source_read": false
+  },
+  "HS-021": {
+   "kind": "development",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": true
+  },
+  "HS-022": {
+   "kind": "development",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "HS-023": {
+   "kind": "development",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": true
+  },
+  "HS-024": {
+   "kind": "development",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "HS-025": {
+   "kind": "development",
+   "counts_as": "extra cargo",
+   "outside_source_read": false
+  },
+  "HS-026": {
+   "kind": "development",
+   "counts_as": "extra cargo",
+   "outside_source_read": false
+  },
+  "HS-027": {
+   "kind": "practice",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": true
+  },
+  "HS-028": {
+   "kind": "development",
+   "counts_as": "extra cargo",
+   "outside_source_read": false
+  },
+  "HS-030": {
+   "kind": "practice",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "HS-031": {
+   "kind": "development",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "HS-032": {
+   "kind": "development",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "HS-033": {
+   "kind": "development",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "HS-034": {
+   "kind": "development",
+   "counts_as": "extra cargo",
+   "outside_source_read": false
+  },
+  "HS-035": {
+   "kind": "development",
+   "counts_as": "extra cargo",
+   "outside_source_read": false
+  },
+  "HS-036": {
+   "kind": "practice",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "HS-037": {
+   "kind": "practice",
+   "counts_as": "extra cargo",
+   "outside_source_read": false
+  },
+  "HS-038": {
+   "kind": "development",
+   "counts_as": "extra cargo",
+   "outside_source_read": true
+  },
+  "HS-039": {
+   "kind": "development",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "HS-040": {
+   "kind": "practice",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "HS-041": {
+   "kind": "practice",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": true
+  },
+  "HS-042": {
+   "kind": "development",
+   "counts_as": "extra cargo",
+   "aircraft_use": "Rockets. Not found on aircraft fuel tanks",
+   "outside_source_read": false
+  },
+  "HS-043": {
+   "kind": "practice",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "SC-001": {
+   "kind": "development",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "SC-002": {
+   "kind": "practice",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "SC-003": {
+   "kind": "practice",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "SC-004": {
+   "kind": "practice",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "SC-005": {
+   "kind": "practice",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "SC-006": {
+   "kind": "development",
+   "counts_as": "extra cargo",
+   "outside_source_read": false
+  },
+  "SC-007": {
+   "kind": "practice",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "SC-008": {
+   "kind": "development",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "SC-009": {
+   "kind": "development",
+   "counts_as": "extra cargo",
+   "outside_source_read": false
+  },
+  "SC-010": {
+   "kind": "development",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "SC-011": {
+   "kind": "development",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "SC-012": {
+   "kind": "development",
+   "counts_as": "extra cargo",
+   "outside_source_read": false
+  },
+  "SC-013": {
+   "kind": "development",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": true
+  },
+  "SC-014": {
+   "kind": "development",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": true
+  },
+  "SC-015": {
+   "kind": "development",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "SC-016": {
+   "kind": "practice",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "SC-017": {
+   "kind": "development",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "SC-018": {
+   "kind": "development",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "SC-019": {
+   "kind": "development",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "SC-020": {
+   "kind": "development",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "SC-021": {
+   "kind": "practice",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "SC-022": {
+   "kind": "practice",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "SC-023": {
+   "kind": "development",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "SC-024": {
+   "kind": "development",
+   "counts_as": "extra cargo",
+   "outside_source_read": false
+  },
+  "SC-025": {
+   "kind": "development",
+   "counts_as": "extra cargo",
+   "outside_source_read": false
+  },
+  "SC-026": {
+   "kind": "development",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "SC-027": {
+   "kind": "development",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "SC-028": {
+   "kind": "development",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "SC-029": {
+   "kind": "frontier",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "SC-030": {
+   "kind": "development",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "SC-031": {
+   "kind": "practice",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "SC-032": {
+   "kind": "development",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "SC-033": {
+   "kind": "development",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "SC-034": {
+   "kind": "development",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "SC-035": {
+   "kind": "practice",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "SC-036": {
+   "kind": "frontier",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": true
+  },
+  "SC-037": {
+   "kind": "practice",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "SC-038": {
+   "kind": "practice",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "SC-039": {
+   "kind": "development",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "SC-040": {
+   "kind": "development",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": true
+  },
+  "SC-041": {
+   "kind": "practice",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "SC-042": {
+   "kind": "development",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "SC-043": {
+   "kind": "practice",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "SC-044": {
+   "kind": "development",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": true
+  },
+  "TM-001": {
+   "kind": "development",
+   "counts_as": "part of a value the design already assumes",
+   "rivals": [
+    "radiator core"
+   ],
+   "outside_source_read": true
+  },
+  "TM-002": {
+   "kind": "development",
+   "counts_as": "part of a value the design already assumes",
+   "rivals": [
+    "radiator core"
+   ],
+   "outside_source_read": false
+  },
+  "TM-003": {
+   "kind": "development",
+   "counts_as": "part of a value the design already assumes",
+   "rivals": [
+    "radiator core"
+   ],
+   "outside_source_read": true
+  },
+  "TM-004": {
+   "kind": "development",
+   "counts_as": "part of a value the design already assumes",
+   "rivals": [
+    "radiator core"
+   ],
+   "outside_source_read": false
+  },
+  "TM-005": {
+   "kind": "practice",
+   "counts_as": "extra cargo",
+   "outside_source_read": true
+  },
+  "TM-006": {
+   "kind": "development",
+   "counts_as": "part of a value the design already assumes",
+   "outside_source_read": true
+  },
+  "TM-007": {
+   "kind": "development",
+   "counts_as": "part of a value the design already assumes",
+   "outside_source_read": false
+  },
+  "TM-008": {
+   "kind": "practice",
+   "counts_as": "part of a value the design already assumes",
+   "outside_source_read": false
+  },
+  "TM-009": {
+   "kind": "development",
+   "counts_as": "part of a value the design already assumes",
+   "outside_source_read": true
+  },
+  "TM-010": {
+   "kind": "development",
+   "counts_as": "part of a value the design already assumes",
+   "outside_source_read": true
+  },
+  "TM-011": {
+   "kind": "practice",
+   "counts_as": "part of a value the design already assumes",
+   "outside_source_read": false
+  },
+  "TM-012": {
+   "kind": "development",
+   "counts_as": "part of a value the design already assumes",
+   "rivals": [
+    "radiator place"
+   ],
+   "outside_source_read": false
+  },
+  "TM-013": {
+   "kind": "development",
+   "counts_as": "part of a value the design already assumes",
+   "rivals": [
+    "radiator place"
+   ],
+   "outside_source_read": false
+  },
+  "TM-014": {
+   "kind": "development",
+   "counts_as": "part of a value the design already assumes",
+   "outside_source_read": false
+  },
+  "TM-015": {
+   "kind": "development",
+   "counts_as": "part of a value the design already assumes",
+   "outside_source_read": false
+  },
+  "TM-016": {
+   "kind": "development",
+   "counts_as": "part of a value the design already assumes",
+   "outside_source_read": false
+  },
+  "TM-017": {
+   "kind": "development",
+   "counts_as": "extra cargo",
+   "outside_source_read": false
+  },
+  "TM-018": {
+   "kind": "practice",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "TM-019": {
+   "kind": "practice",
+   "counts_as": "part of a value the design already assumes",
+   "outside_source_read": false
+  },
+  "TM-020": {
+   "kind": "development",
+   "counts_as": "part of a value the design already assumes",
+   "rivals": [
+    "hydrogen cold, spent once"
+   ],
+   "outside_source_read": false
+  },
+  "TM-021": {
+   "kind": "development",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "TM-022": {
+   "kind": "development",
+   "counts_as": "part of a value the design already assumes",
+   "rivals": [
+    "hydrogen cold, spent once"
+   ],
+   "outside_source_read": false
+  },
+  "TM-023": {
+   "kind": "development",
+   "counts_as": "part of a value the design already assumes",
+   "outside_source_read": false
+  },
+  "TM-024": {
+   "kind": "development",
+   "counts_as": "part of a value the design already assumes",
+   "outside_source_read": false
+  },
+  "TM-025": {
+   "kind": "development",
+   "counts_as": "part of a value the design already assumes",
+   "rivals": [
+    "exhaust heat"
+   ],
+   "outside_source_read": false
+  },
+  "TM-028": {
+   "kind": "development",
+   "counts_as": "extra cargo",
+   "outside_source_read": false
+  },
+  "TM-029": {
+   "kind": "development",
+   "counts_as": "extra cargo",
+   "outside_source_read": false
+  },
+  "TM-030": {
+   "kind": "development",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "TM-031": {
+   "kind": "development",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "TM-032": {
+   "kind": "development",
+   "counts_as": "extra cargo",
+   "outside_source_read": false
+  },
+  "TM-033": {
+   "kind": "development",
+   "counts_as": "extra cargo",
+   "outside_source_read": false
+  },
+  "TM-034": {
+   "kind": "practice",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "TM-035": {
+   "kind": "frontier",
+   "counts_as": "extra cargo",
+   "rivals": [
+    "hydrogen cold, spent once"
+   ],
+   "outside_source_read": false
+  },
+  "TM-036": {
+   "kind": "development",
+   "counts_as": "part of a value the design already assumes",
+   "rivals": [
+    "radiator place"
+   ],
+   "outside_source_read": true
+  },
+  "TM-037": {
+   "kind": "development",
+   "counts_as": "part of a value the design already assumes",
+   "rivals": [
+    "radiator place"
+   ],
+   "aircraft_use": "1930s experimental aircraft",
+   "outside_source_read": true
+  },
+  "TM-038": {
+   "kind": "development",
+   "counts_as": "part of a value the design already assumes",
+   "outside_source_read": false
+  },
+  "TM-039": {
+   "kind": "development",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "TM-040": {
+   "kind": "development",
+   "counts_as": "part of a value the design already assumes",
+   "rivals": [
+    "radiator place"
+   ],
+   "outside_source_read": true
+  },
+  "TP-001": {
+   "kind": "development",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": true
+  },
+  "TP-002": {
+   "kind": "development",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "TP-003": {
+   "kind": "development",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": true
+  },
+  "TP-004": {
+   "kind": "development",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": true
+  },
+  "TP-005": {
+   "kind": "development",
+   "counts_as": "extra cargo",
+   "outside_source_read": false
+  },
+  "TP-006": {
+   "kind": "development",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "TP-007": {
+   "kind": "frontier",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "TP-008": {
+   "kind": "practice",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "TP-010": {
+   "kind": "practice",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": true
+  },
+  "TP-011": {
+   "kind": "development",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": true
+  },
+  "TP-013": {
+   "kind": "development",
+   "counts_as": "part of a value the design already assumes",
+   "rivals": [
+    "hydrogen cold, spent once"
+   ],
+   "outside_source_read": false
+  },
+  "TP-014": {
+   "kind": "development",
+   "counts_as": "part of a value the design already assumes",
+   "rivals": [
+    "hot turbine",
+    "hydrogen cold, spent once"
+   ],
+   "outside_source_read": false
+  },
+  "TP-015": {
+   "kind": "development",
+   "counts_as": "extra cargo",
+   "rivals": [
+    "hydrogen cold, spent once"
+   ],
+   "outside_source_read": false
+  },
+  "TP-016": {
+   "kind": "frontier",
+   "counts_as": "part of a value the design already assumes",
+   "rivals": [
+    "exhaust heat"
+   ],
+   "outside_source_read": true
+  },
+  "TP-017": {
+   "kind": "development",
+   "counts_as": "part of a value the design already assumes",
+   "outside_source_read": false
+  },
+  "TP-020": {
+   "kind": "practice",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "TP-021": {
+   "kind": "development",
+   "counts_as": "part of a value the design already assumes",
+   "rivals": [
+    "exhaust heat"
+   ],
+   "aircraft_use": "No aircraft in service. A tank engine and an unproduced 1960s turboprop",
+   "outside_source_read": false
+  },
+  "TP-022": {
+   "kind": "development",
+   "counts_as": "part of a value the design already assumes",
+   "rivals": [
+    "exhaust heat"
+   ],
+   "outside_source_read": true
+  },
+  "TP-023": {
+   "kind": "development",
+   "counts_as": "part of a value the design already assumes",
+   "rivals": [
+    "exhaust heat"
+   ],
+   "aircraft_use": "No aircraft. A 25 MW ship engine",
+   "outside_source_read": false
+  },
+  "TP-024": {
+   "kind": "development",
+   "counts_as": "part of a value the design already assumes",
+   "aircraft_use": "No aircraft found. A tank engine",
+   "outside_source_read": false
+  },
+  "TP-025": {
+   "kind": "development",
+   "counts_as": "part of a value the design already assumes",
+   "aircraft_use": "Certified aircraft engine reaches 16:1, not 20 to 25:1",
+   "outside_source_read": true
+  },
+  "TP-026": {
+   "kind": "development",
+   "counts_as": "part of a value the design already assumes",
+   "aircraft_use": "Large turbofans, not small turboprop cores",
+   "outside_source_read": false
+  },
+  "TP-027": {
+   "kind": "development",
+   "counts_as": "part of a value the design already assumes",
+   "rivals": [
+    "hot turbine"
+   ],
+   "aircraft_use": "Shrouds in large turbofans. No small turboprop vanes or blades found",
+   "outside_source_read": false
+  },
+  "TP-028": {
+   "kind": "practice",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "TP-029": {
+   "kind": "development",
+   "counts_as": "part of a value the design already assumes",
+   "rivals": [
+    "hot turbine"
+   ],
+   "outside_source_read": true
+  },
+  "TP-030": {
+   "kind": "development",
+   "counts_as": "part of a value the design already assumes",
+   "rivals": [
+    "hot turbine"
+   ],
+   "outside_source_read": false
+  },
+  "TP-031": {
+   "kind": "frontier",
+   "counts_as": "part of a value the design already assumes",
+   "rivals": [
+    "hot turbine"
+   ],
+   "outside_source_read": false
+  },
+  "TP-032": {
+   "kind": "development",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  },
+  "TP-033": {
+   "kind": "development",
+   "counts_as": "extra cargo",
+   "outside_source_read": false
+  },
+  "TP-034": {
+   "kind": "practice",
+   "counts_as": "extra cargo",
+   "outside_source_read": false
+  },
+  "TP-035": {
+   "kind": "practice",
+   "counts_as": "part of a value the design already assumes",
+   "outside_source_read": false
+  },
+  "TP-037": {
+   "kind": "development",
+   "counts_as": "part of a value the design already assumes",
+   "outside_source_read": false
+  },
+  "TP-038": {
+   "kind": "development",
+   "counts_as": "part of a value the design already assumes",
+   "outside_source_read": true
+  },
+  "TP-039": {
+   "kind": "development",
+   "counts_as": "extra cargo",
+   "outside_source_read": true
+  },
+  "TP-040": {
+   "kind": "development",
+   "counts_as": "extra cargo",
+   "outside_source_read": false
+  },
+  "TP-041": {
+   "kind": "development",
+   "counts_as": "extra cargo",
+   "outside_source_read": false
+  },
+  "TP-042": {
+   "kind": "development",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": true
+  },
+  "TP-043": {
+   "kind": "practice",
+   "counts_as": "not a cargo gain",
+   "outside_source_read": false
+  }
+ }
+}

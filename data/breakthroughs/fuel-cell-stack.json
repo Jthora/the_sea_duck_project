@@ -1,0 +1,1942 @@
+[
+ {
+  "id": "FS-001",
+  "name": "Dealloyed platinum-alloy core with a squeezed platinum skin",
+  "breakthrough": "A cathode catalyst whose outer platinum atoms are pressed closer together by a smaller alloy core, so oxygen is turned into water faster and each cell gives more voltage at the same current.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "fc_eff_full",
+  "today_limit": "On pure platinum, oxygen and its fragments (O and OH) stick slightly too hard, so the cathode needs a large extra voltage to pull them off as water. This oxygen reduction loss is the largest single loss in a hydrogen-air cell, a few hundred millivolts at full power (est). F2 needs about 0.72 V per cell at full power (AP-026).",
+  "mechanism": "Platinum is alloyed with a smaller metal such as cobalt or copper, and the base metal near the surface is then dissolved away. What remains is a platinum shell a few atoms thick over an alloy core with shorter spacing between atoms. The squeezed shell lowers the energy of platinum's outer d-electrons (the d-band model), so oxygen fragments bind more weakly and leave sooner. Strasser and co-workers (2010) showed that activity follows the measured strain, and calculations put the best binding only slightly weaker than on platinum (Norskov and co-workers, 2004), so there is an ideal amount of squeeze.",
+  "how": "Make Pt-Cu or Pt-Co nanoparticles of 3 to 6 nm on carbon by wet chemistry, heat them to form the alloy, then leach in acid before the electrode is built so that freed cobalt or copper never reaches the membrane. Aim for a shell of 2 to 4 atomic layers (est) and a cathode loading of 0.1 to 0.2 mg platinum per cm2 (est).",
+  "depends_on": [
+   "Leaching before assembly, because dissolved cobalt ions take the place of protons in the ionomer (the proton-conducting plastic in the electrode)",
+   "FS-002 to stop further leaching in service",
+   "FS-035 voltage ceiling"
+  ],
+  "status": "Dealloyed Pt-Cu showed activity that tracked lattice strain (Strasser and co-workers, 2010, lab). Platinum-cobalt catalysts are discussed as the vehicle-electrode type in reviews (Kongkanand and Mathias, 2016; not opened).",
+  "evidence": "measured",
+  "gain": "About 20 to 40 mV more cell voltage at the same current than plain platinum, from 2 to 4 times higher activity per gram of platinum (est, with a Tafel slope of about 70 mV per tenfold change in activity). Much of this is already in today's 47%.",
+  "cargo_effect_kg": [
+   34,
+   68
+  ],
+  "limits": "Too much squeeze overshoots: oxygen then binds too weakly and the first reaction step slows. Over thousands of voltage swings the base metal keeps leaving, the shell thickens and the strain relaxes, so the gain fades.",
+  "conflicts": "Dissolved cobalt or nickel lowers proton conductivity and speeds membrane attack (works against FS-013 and FS-014). Rival of FS-003, FS-004 and FS-005.",
+  "our_side": "piggyback",
+  "prepare_now": "Carry catalyst activity and its loss over life as separate inputs in our stack model, so both start-of-life and end-of-life voltage feed the cargo sums.",
+  "free_test": "With a simple cell model (activity, membrane resistance and oxygen transport terms), or AlphaPEM from HYD-048, predict the voltage gain at 1.5 A/cm2 of a published Pt-alloy electrode over its Pt/C reference from its reported activity alone. Save the prediction, then read the measured curve and record the miss.",
+  "later_test": "A 25 to 50 cm2 single cell at a partner laboratory, run through the DOE catalyst stress test, with voltage read at 0.5 and 1.5 A/cm2.",
+  "kill": "Published electrodes keep less than half of their start-of-life gain after a 30,000-cycle catalyst stress test. It would then save platinum but give no lasting voltage.",
+  "rights": "unknown",
+  "rights_note": "Platinum-alloy cathodes have been published for decades. Specific dealloying processes may be patented by universities and makers; not searched. Needs a patent lawyer's check.",
+  "maturity": "in service",
+  "earliest_year": 2026,
+  "sources": [
+   {
+    "title": "Strasser et al. (2010), Lattice-strain control of the activity in dealloyed core-shell fuel cell catalysts, Nature Chemistry",
+    "url": "https://doi.org/10.1038/nchem.623",
+    "opened": false
+   },
+   {
+    "title": "Norskov et al. (2004), Origin of the overpotential for oxygen reduction at a fuel-cell cathode, J. Phys. Chem. B",
+    "url": "https://doi.org/10.1021/jp047349j",
+    "opened": false
+   },
+   {
+    "title": "Kongkanand and Mathias (2016), The priority and challenge of high-power performance of low-platinum PEM fuel cells, J. Phys. Chem. Letters",
+    "url": "https://doi.org/10.1021/acs.jpclett.6b00216",
+    "opened": false
+   },
+   {
+    "title": "AP-026: a hydrogen Sea Duck designed for the breakthroughs (this repository)",
+    "url": "analysis/AP-026_breakthrough-sea-duck/README.md",
+    "opened": true
+   }
+  ],
+  "checker_note": "cargo_effect_kg recomputed at about 1.7 kg per mV of cell voltage (47 kg per 2 points of efficiency, with 52% at about 0.72 V per cell): 20 to 40 mV gives 34 to 68 kg. Most of this gain is already in today's vehicle catalysts, so the range is against plain platinum, not against F2's assumption."
+ },
+ {
+  "id": "FS-002",
+  "name": "Ordered platinum-cobalt that keeps its cobalt",
+  "breakthrough": "A platinum-cobalt catalyst whose atoms sit in a fixed, ordered pattern, so cobalt cannot leach out and the voltage gain of FS-001 lasts for the life of the stack.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "fc_eff_full",
+  "today_limit": "In an ordinary (disordered) alloy, cobalt atoms sit at random, and those near the surface dissolve during voltage swings. The strain relaxes, activity falls and the freed cobalt ions poison the ionomer.",
+  "mechanism": "Heating Pt-Co particles lets the atoms settle into alternating layers (the L10 structure) or a regular lattice with cobalt at fixed sites (L12). In these ordered structures each cobalt atom is surrounded by platinum and held by stronger Pt-Co bonds, so it takes more energy to pull it out. The thin platinum shell on top stays squeezed because the ordered core keeps its short spacing.",
+  "how": "Heat Pt-Co on carbon at several hundred degrees C (est) while stopping particles from merging, for example with a temporary oxide or carbon coat or a dopant such as manganese, then acid-leach to form the shell. Keep particles below about 5 nm (est), because ordering and small size work against each other.",
+  "depends_on": [
+   "FS-001",
+   "A support that survives the heat treatment (graphitic carbon, FS-011)",
+   "FS-035"
+  ],
+  "status": "Ordered core-shell Pt-Co shown in the lab (Wang and co-workers, 2012). L10-CoPt tested in a fuel cell (Li and co-workers, 2019). Ordered Pt-Co dissolved less cobalt and platinum than disordered Pt-Co in cell tests (Cui and co-workers, 2020). A 2026 manganese-doped L10-PtCo electrode reportedly gave over 1.65 A/cm2 at 0.7 V at the start and lost under 25% after a 90,000-cycle test (search summary; not opened).",
+  "evidence": "measured, source not read",
+  "gain": "Roughly 15 to 30 mV more at end of life than a disordered alloy (est).",
+  "cargo_effect_kg": [
+   25,
+   50
+  ],
+  "limits": "Heat treatment grows particles and loses surface area. Ordering does not stop platinum itself from dissolving above about 0.9 V.",
+  "conflicts": "Needs a heat-resistant support, which may not suit the porous carbon of FS-008.",
+  "our_side": "piggyback",
+  "prepare_now": "Add an end-of-life voltage allowance to the stack model and show its cargo cost, so we can tell makers what a durable catalyst is worth to us.",
+  "free_test": "From a published stress test of disordered Pt-Co, predict the end-of-life current at 0.7 V of an ordered Pt-Co electrode from its reported cobalt loss, then compare with the paper's measured value.",
+  "later_test": "A single cell run on our flight cycle (takeoff, climb, cruise, descent, two starts a day) for 1,000 hours.",
+  "kill": "Ordered catalysts lose as much current at 0.7 V in the heavy-duty stress test as disordered ones.",
+  "rights": "unknown",
+  "rights_note": "Recent patents on ordered Pt-Co are likely. The 2012 and earlier ordered-alloy papers are public. Needs a patent lawyer's check.",
+  "maturity": "lab",
+  "earliest_year": 2030,
+  "sources": [
+   {
+    "title": "Wang et al. (2012), Structurally ordered intermetallic platinum-cobalt core-shell nanoparticles, Nature Materials",
+    "url": "https://doi.org/10.1038/nmat3458",
+    "opened": false
+   },
+   {
+    "title": "Li et al. (2019), Hard-magnet L10-CoPt nanoparticles advance fuel cell catalysis, Joule",
+    "url": "https://doi.org/10.1016/j.joule.2018.09.016",
+    "opened": false
+   },
+   {
+    "title": "Cui et al. (2020), Mitigating metal dissolution and redeposition of Pt-Co catalysts in PEM fuel cells, J. Electrochem. Soc.",
+    "url": "https://doi.org/10.1149/1945-7111/ab8407",
+    "opened": false
+   },
+   {
+    "title": "Mn doping to break the trade-off of ordering degree and particle size in L10-PtCo (University at Buffalo record, 2026)",
+    "url": "https://researchconnect.buffalo.edu/en/publications/mn-doping-to-break-the-trade-off-of-ordering-degree-and-particle-/",
+    "opened": false
+   }
+  ],
+  "checker_note": "cargo_effect_kg recomputed at about 1.7 kg per mV of cell voltage (47 kg per 2 points of efficiency, with 52% at about 0.72 V per cell): 15 to 30 mV gives 25 to 50 kg."
+ },
+ {
+  "id": "FS-003",
+  "name": "Shaped platinum-nickel octahedra",
+  "breakthrough": "Catalyst particles shaped so that most of their surface is the platinum-nickel (111) face, the most active surface known for turning oxygen into water.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "fc_eff_full",
+  "today_limit": "Round particles show a mix of crystal faces and many edge atoms that hold oxygen too tightly, so only part of the surface works at the best rate.",
+  "mechanism": "On a Pt3Ni crystal, the (111) face rearranges so the top layer is pure platinum over a nickel-rich second layer. The nickel below changes the electrons of the top platinum (the ligand effect) and squeezes it, so hydroxide binds more weakly and more sites stay free. Stamenkovic and co-workers (2007) measured this face at about 10 times the activity of plain platinum (111). Octahedral particles are bounded by eight such faces, and a little molybdenum pins the edge atoms and slows nickel loss (Huang and co-workers, 2015).",
+  "how": "Grow octahedra of 5 to 10 nm (est) from platinum and nickel salts with capping agents that favour (111) growth, add a small share of molybdenum, put them on carbon, then remove the capping agents without heat that would round them off.",
+  "depends_on": [
+   "Removing capping agents gently",
+   "FS-008 and FS-009 so that oxygen reaches the active faces at high current",
+   "FS-035"
+  ],
+  "status": "Single crystals and rotating-disk tests (2007, 2015, lab). We found no published full-size electrode that keeps the octahedral advantage at high current, but we did not search deeply.",
+  "evidence": "measured, source not read",
+  "gain": "If the shape survives in a cell, 10 to 30 mV more than dealloyed Pt-Co at full power (est). The gain is larger at low current, where oxygen transport matters less.",
+  "cargo_effect_kg": [
+   17,
+   51
+  ],
+  "limits": "Nickel leaves from corners and the octahedra round off within thousands of voltage cycles. Disk tests use liquid acid and very thin layers, which flatter catalysts compared with a real electrode.",
+  "conflicts": "Nickel ions poison the ionomer (FS-013, FS-014). Rival of FS-001, FS-002, FS-004 and FS-005.",
+  "our_side": "piggyback",
+  "prepare_now": "Nothing in hardware. Note in the stack model that disk activity is not cell activity.",
+  "free_test": "A small density functional theory (DFT) run with the free ASE and GPAW programs: compute oxygen binding on a 4-layer Pt(111) slab, squeezed by 1 to 3%, and on platinum over a nickel-rich layer. Compare the shifts with published trends (Mavrikakis 1998, Stamenkovic 2007). A 2x2 surface cell should run in hours on an 8 GB laptop (est).",
+  "later_test": "A cell test of a shaped catalyst, if a supplier offers one.",
+  "kill": "No electrode with octahedra shows more than 1.2 times the activity of dealloyed Pt-Co after a 30,000-cycle stress test by 2030.",
+  "rights": "unknown",
+  "rights_note": "Patents on Pt3Ni surfaces and doped octahedra are likely; not searched. Needs a patent lawyer's check.",
+  "maturity": "lab",
+  "earliest_year": 2033,
+  "sources": [
+   {
+    "title": "Stamenkovic et al. (2007), Improved oxygen reduction activity on Pt3Ni(111) via increased surface site availability, Science",
+    "url": "https://doi.org/10.1126/science.1135941",
+    "opened": false
+   },
+   {
+    "title": "Huang et al. (2015), High-performance transition metal-doped Pt3Ni octahedra for oxygen reduction reaction, Science",
+    "url": "https://doi.org/10.1126/science.aaa8765",
+    "opened": false
+   },
+   {
+    "title": "Mavrikakis, Hammer and Norskov (1998), Effect of strain on the reactivity of metal surfaces, Physical Review Letters",
+    "url": "https://doi.org/10.1103/PhysRevLett.81.2819",
+    "opened": false
+   }
+  ],
+  "checker_note": "cargo_effect_kg recomputed at about 1.7 kg per mV of cell voltage (47 kg per 2 points of efficiency, with 52% at about 0.72 V per cell): 10 to 30 mV gives 17 to 51 kg."
+ },
+ {
+  "id": "FS-004",
+  "name": "Hollow platinum-nickel nanoframes",
+  "breakthrough": "Catalyst particles made of open frames, so both inner and outer surfaces work and nearly every platinum atom meets oxygen.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "supply",
+  "today_limit": "In a solid particle the atoms inside do nothing. Smaller solid particles expose more atoms but dissolve faster.",
+  "mechanism": "Pt-Ni particles shaped as twelve-sided crystals are left in a solvent where nickel slowly leaves the interior, so only platinum-rich edges remain as a frame. A gentle heat treatment then forms a platinum skin on both faces of each frame member, with the squeezed, nickel-backed surface of FS-003. Chen and co-workers (2014) reported mass activity many times that of Pt/C in disk tests and also tested the frames in a cell.",
+  "how": "Make PtNi3 crystals in hot solvent, let air slowly corrode out the nickel, heat to a few hundred degrees C (est), load on carbon and fill the frames with ionomer.",
+  "depends_on": [
+   "FS-009, because oxygen must reach the inner surfaces",
+   "FS-035"
+  ],
+  "status": "Lab (Chen and co-workers, 2014). Cell tests were small.",
+  "evidence": "measured, source not read",
+  "gain": "Mainly less platinum for the same voltage, perhaps 2 to 5 times less (est). Voltage gain at full power 5 to 20 mV over dealloyed Pt-Co (est).",
+  "cargo_effect_kg": [
+   8,
+   34
+  ],
+  "limits": "Thin frame members can collapse, and water can fill the hollow interior and block oxygen.",
+  "conflicts": "Same nickel problem as FS-003.",
+  "our_side": "piggyback",
+  "prepare_now": "Nothing beyond the model inputs.",
+  "free_test": "Predict from the paper's disk activity the cell voltage at 0.5 A/cm2 with our simple cell model, then compare with any published nanoframe cell curve.",
+  "later_test": "None planned.",
+  "kill": "No nanoframe electrode lasts 10,000 voltage cycles in a published cell by 2030.",
+  "rights": "unknown",
+  "rights_note": "US national laboratories may hold patents; not searched. Needs a patent lawyer's check.",
+  "maturity": "lab",
+  "earliest_year": 2034,
+  "sources": [
+   {
+    "title": "Chen et al. (2014), Highly crystalline multimetallic nanoframes with three-dimensional electrocatalytic surfaces, Science",
+    "url": "https://doi.org/10.1126/science.1249061",
+    "opened": false
+   }
+  ],
+  "checker_note": "cargo_effect_kg recomputed at about 1.7 kg per mV of cell voltage (47 kg per 2 points of efficiency, with 52% at about 0.72 V per cell): 5 to 20 mV gives 8 to 34 kg."
+ },
+ {
+  "id": "FS-005",
+  "name": "Platinum alloyed with yttrium or gadolinium",
+  "breakthrough": "A platinum alloy with a rare-earth metal that is both very active and much harder to take apart, because the alloy is held by unusually strong bonds.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "fc_eff_full",
+  "today_limit": "Cobalt and nickel are bound weakly enough that acid pulls them out of the alloy over time.",
+  "mechanism": "Calculations by Greeley and co-workers (2009) found that alloys such as Pt3Y and Pt3Sc both weaken oxygen binding and release a great deal of energy when they form, so they resist coming apart. In Pt5Gd and similar alloys a platinum skin forms under compression. Escudero-Escribano and co-workers (2016) changed that compression by stepping across the rare-earth series, whose atoms shrink steadily (the lanthanide contraction), and found that activity followed it.",
+  "how": "Rare earths react with any trace of oxygen, so the particles need special routes: vapour deposition (sputtering or cluster sources), reduction in molten salts, or very dry chemistry. Target 5 to 10 nm particles on a support, then a short acid leach to form the platinum skin.",
+  "depends_on": [
+   "A scalable way to make rare-earth alloy nanoparticles; none is established (est)",
+   "FS-011 support"
+  ],
+  "status": "Tests on polished alloys and sputtered films (lab, 2009 to 2016). Nanoparticle work not searched.",
+  "evidence": "measured, source not read",
+  "gain": "Start-of-life activity similar to the best Pt-Co but kept longer: perhaps 10 to 30 mV more than Pt-Co at end of life (est).",
+  "cargo_effect_kg": [
+   17,
+   51
+  ],
+  "limits": "Where the skin breaks, the rare earth oxidises at once. Gadolinium and yttrium come from few countries.",
+  "conflicts": "Competes with FS-002 for the same role.",
+  "our_side": "piggyback",
+  "prepare_now": "None.",
+  "free_test": "Predict the activity order of the rare-earth alloys from the platinum spacing implied by their bulk lattice constants, then compare with the measured order in the 2016 paper.",
+  "later_test": "None planned.",
+  "kill": "No rare-earth alloy nanoparticle electrode in a published cell by 2032.",
+  "rights": "unknown",
+  "rights_note": "Danish and US groups published 2009 to 2016; patents are likely. Needs a patent lawyer's check.",
+  "maturity": "lab",
+  "earliest_year": 2035,
+  "sources": [
+   {
+    "title": "Greeley et al. (2009), Alloys of platinum and early transition metals as oxygen reduction electrocatalysts, Nature Chemistry",
+    "url": "https://doi.org/10.1038/nchem.367",
+    "opened": false
+   },
+   {
+    "title": "Escudero-Escribano et al. (2016), Tuning the activity of Pt alloy electrocatalysts by means of the lanthanide contraction, Science",
+    "url": "https://doi.org/10.1126/science.aad8892",
+    "opened": false
+   }
+  ],
+  "checker_note": "cargo_effect_kg recomputed at about 1.7 kg per mV of cell voltage (47 kg per 2 points of efficiency, with 52% at about 0.72 V per cell): 10 to 30 mV gives 17 to 51 kg."
+ },
+ {
+  "id": "FS-006",
+  "name": "One layer of platinum on a palladium-gold core",
+  "breakthrough": "Every platinum atom sits on the surface of the particle, so platinum per kilowatt falls several times and the core can be chosen to set the squeeze.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "supply",
+  "today_limit": "In a 3 nm platinum particle many atoms are inside or at weak edges, and platinum per kilowatt sets the supply and cost of a 2.5 MW stack.",
+  "mechanism": "A single atomic layer of copper is laid on palladium particles at a voltage just before bulk copper would form (underpotential deposition), then swapped for platinum in a platinum salt solution, because platinum is the more noble metal. The palladium core's smaller spacing squeezes the platinum. Gold in the core makes it less likely to dissolve, and Sasaki and co-workers (2012) reported such a catalyst stable over many cycles.",
+  "how": "PdAu cores of 3 to 5 nm on carbon, a copper monolayer laid down in a flow cell, then exchange in platinum salt solution.",
+  "depends_on": [
+   "Palladium supply, which has its own price swings",
+   "FS-035"
+  ],
+  "status": "Lab and pilot batches (Brookhaven group, 2012 and later).",
+  "evidence": "measured, source not read",
+  "gain": "Platinum per kilowatt down perhaps 3 to 5 times (est), with voltage similar to platinum alloys.",
+  "cargo_effect_kg": [
+   0,
+   20
+  ],
+  "limits": "If the shell has holes, palladium dissolves, the core shrinks and the shell collapses.",
+  "conflicts": "Swaps platinum for palladium. Little weight gain.",
+  "our_side": "piggyback",
+  "prepare_now": "List platinum-group metal per kilowatt as a supply item in our parts list.",
+  "free_test": "Work out the platinum F2 needs from the active area in our stack model at today's loading and at monolayer loading, and compare both with the DOE heavy-duty target of 2.5 kW per gram of platinum-group metal at 0.7 V.",
+  "later_test": "None.",
+  "kill": "No supplier offers monolayer catalysts by 2032.",
+  "rights": "unknown",
+  "rights_note": "Brookhaven has patents on platinum monolayer catalysts (numbers not checked). Underpotential deposition itself is old public chemistry. Needs a patent lawyer's check.",
+  "maturity": "lab",
+  "earliest_year": 2032,
+  "sources": [
+   {
+    "title": "Sasaki et al. (2012), Highly stable Pt monolayer on PdAu nanoparticle electrocatalysts for the oxygen reduction reaction, Nature Communications",
+    "url": "https://doi.org/10.1038/ncomms2124",
+    "opened": false
+   },
+   {
+    "title": "DOE Hydrogen Program 2022 annual review, fuel cell plenary",
+    "url": "https://www.hydrogen.energy.gov/pdfs/review22/plenary7_papageorgopoulos_2022_o.pdf",
+    "opened": false
+   }
+  ]
+ },
+ {
+  "id": "FS-007",
+  "name": "Iron single-atom cathode with no platinum",
+  "breakthrough": "A cathode with no platinum at all: single iron atoms held by four nitrogen atoms in a carbon sheet do the oxygen reaction, so the stack no longer depends on platinum supply.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "supply",
+  "today_limit": "Iron sites are less dense and less active than platinum, so the electrode must be several times thicker (est), which slows oxygen and water. The iron sites also lose activity within hundreds of hours.",
+  "mechanism": "An iron atom bonded to four nitrogen atoms in graphene-like carbon (an Fe-N4 site) binds oxygen somewhat like the iron in haemoglobin and breaks the O-O bond. Jasinski found cobalt compounds of this family active in 1964. The sites decay because hydrogen peroxide made at them attacks the carbon and pulls iron out. A 2025 catalyst puts the iron on the inside of tiny curved hollow shells, and the outer graphitic shell weakens binding of oxygen fragments and makes fewer hydroxyl radicals (Chinese Academy of Sciences news).",
+  "how": "Heat iron, nitrogen and carbon precursors (for example zinc-based frameworks with iron) to about 900 to 1,100 degrees C (est), wash in acid, heat again in ammonia, and build an electrode 30 to 100 micrometres thick with plenty of ionomer (est).",
+  "depends_on": [
+   "FS-014 peroxide scavengers in the electrode",
+   "FS-024 water removal from thick electrodes"
+  ],
+  "status": "Lefevre and co-workers (2009), Proietti and co-workers (2011) and Wu and co-workers (2011) raised activity and power. A 2025 Nature paper reports 0.75 W/cm2 peak on hydrogen and air at 1.0 bar, with 86% of activity kept after more than 300 hours (CAS news, opened).",
+  "evidence": "measured",
+  "gain": "Removes platinum from the cathode. Peak power about 0.75 W/cm2 today.",
+  "cargo_effect_kg": null,
+  "limits": "Few active sites and thick layers cap power, and peroxide caps life. At 0.72 V the current would be a fraction of a platinum cell's, so F2's stack would be several times heavier (est).",
+  "conflicts": "A much heavier stack for every fuel cell version. Works against FS-024 (more water to move).",
+  "our_side": "piggyback",
+  "prepare_now": "Keep it as a supply fallback only. Do not size the aircraft on it.",
+  "free_test": "Take a published polarization curve for an iron cathode, read off the current at 0.72 V, and compute F2's stack mass with our cell mass breakdown. Compare with a platinum cell.",
+  "later_test": "None.",
+  "kill": "No platinum-free cathode gives 1 A/cm2 at 0.7 V on air and lasts 1,000 hours by 2035.",
+  "rights": "unknown",
+  "rights_note": "Jasinski's 1964 catalyst and the heat-treated compounds of the 1970s are long public. Modern high-power versions are patented by several groups; not searched. Needs a patent lawyer's check.",
+  "maturity": "lab",
+  "earliest_year": 2035,
+  "sources": [
+   {
+    "title": "Jasinski (1964), A new fuel cell cathode catalyst, Nature",
+    "url": "https://doi.org/10.1038/2011212a0",
+    "opened": false
+   },
+   {
+    "title": "Lefevre et al. (2009), Iron-based catalysts with improved oxygen reduction activity in polymer electrolyte fuel cells, Science",
+    "url": "https://doi.org/10.1126/science.1170051",
+    "opened": false
+   },
+   {
+    "title": "Proietti et al. (2011), Iron-based cathode catalyst with enhanced power density in PEM fuel cells, Nature Communications",
+    "url": "https://doi.org/10.1038/ncomms1427",
+    "opened": false
+   },
+   {
+    "title": "Wu et al. (2011), High-performance electrocatalysts for oxygen reduction derived from polyaniline, iron and cobalt, Science",
+    "url": "https://doi.org/10.1126/science.1200832",
+    "opened": false
+   },
+   {
+    "title": "Chinese Academy of Sciences news: single-atom iron catalyst on curved supports (2025)",
+    "url": "https://english.cas.cn/newsroom/research_news/chem/202508/t20250820_1051107.shtml",
+    "opened": true
+   },
+   {
+    "title": "Acidic oxygen reduction by single-atom Fe catalysts on curved supports, Nature (2025)",
+    "url": "https://doi.org/10.1038/s41586-025-09364-6",
+    "opened": false
+   }
+  ]
+ },
+ {
+  "id": "FS-008",
+  "name": "Platinum inside carbon pores",
+  "breakthrough": "Placing most platinum particles inside the pores of the carbon support keeps the ionomer's acid groups off them, so more platinum works at once.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "fc_eff_full",
+  "today_limit": "In ordinary electrodes the ionomer lies directly on the platinum, and its sulfonic acid groups stick to platinum and block sites.",
+  "mechanism": "Carbon supports with pores of a few nanometres let platinum sit inside, where the ionomer cannot reach. Protons still arrive through water in the pores and oxygen through the pore gas or water, as long as the pore mouths stay open. Yarlagadda and co-workers (2018) showed that accessible pores raise performance. Toyota put about 80% of the platinum inside porous carbon in the second Mirai and reports about 50% more catalytic activity (JSME page).",
+  "how": "Use a carbon with open mesopores (pores of about 2 to 50 nm, not sealed cavities), put the platinum alloy in by soaking and reduction, and choose an ionomer and mixing method that coats only the outer surface.",
+  "depends_on": [
+   "FS-009",
+   "Water in the pores at operating humidity; dry running cuts proton access"
+  ],
+  "status": "In service in the 2020 Toyota Mirai (JSME page, opened).",
+  "evidence": "maker's claim",
+  "gain": "About 50% more catalytic activity (Toyota), roughly 12 mV at the same current (est).",
+  "cargo_effect_kg": [
+   15,
+   30
+  ],
+  "limits": "When dry, protons cannot reach platinum deep inside the pores. High-surface carbons also corrode more easily.",
+  "conflicts": "Porous carbon corrodes faster than graphitic carbon (FS-011). At high temperature and low humidity (FS-015, FS-018) the platinum inside may go unused.",
+  "our_side": "piggyback",
+  "prepare_now": "Use activity from in-service stacks, not lab disk tests, in our baseline.",
+  "free_test": "With a simple pore model (protons moving through a water film in a cylindrical pore), predict at which humidity the platinum inside pores stops helping, then compare with a published humidity sweep for porous-carbon electrodes.",
+  "later_test": "None.",
+  "kill": "Not needed: in service.",
+  "rights": "unknown",
+  "rights_note": "Toyota and GM have published on it; patents are likely. Needs a patent lawyer's check.",
+  "maturity": "in service",
+  "earliest_year": 2020,
+  "sources": [
+   {
+    "title": "The second-generation Toyota fuel cell system (JSME award page, 2021)",
+    "url": "https://www.jsme.or.jp/english/about/awards/2021-2/award2021-nt2/",
+    "opened": true
+   },
+   {
+    "title": "Yarlagadda et al. (2018), Boosting fuel cell performance with accessible carbon mesopores, ACS Energy Letters",
+    "url": "https://doi.org/10.1021/acsenergylett.8b00186",
+    "opened": false
+   }
+  ]
+ },
+ {
+  "id": "FS-009",
+  "name": "Ionomer that lets oxygen through",
+  "breakthrough": "A proton-conducting binder whose backbone contains bulky rings that leave gaps for oxygen, so low-platinum cathodes keep their voltage at high current.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "fc",
+  "today_limit": "With less platinum, each particle carries more current, and its oxygen must cross the ionomer film that coats it. That film resists oxygen more than its few nanometres suggest, causing a voltage loss at high current that grows as platinum is cut (Kongkanand and Mathias, 2016). F2's light stack needs about 2 A/cm2 at 0.72 V or much lighter cells (est, our cell mass sums).",
+  "mechanism": "Oxygen crosses the ionomer by dissolving in it and diffusing. Ordinary perfluorosulfonic acid packs tightly at the platinum surface. Adding ring-shaped units to the fluorinated backbone stiffens the chain and leaves free space, which raises how much oxygen dissolves and moves. Jinnouchi and co-workers (2021) showed that the higher solubility lets oxygen reach the platinum surface. Ionomers of this kind improved low-platinum cathodes in tests by Shimizu and co-workers (2018), and the second Mirai uses one with three times the oxygen diffusion of its predecessor (JSME page).",
+  "how": "Copolymerise a ring-containing fluorinated monomer with the usual acid side-chain monomer, tune the share of rings so proton conductivity stays high, and use it only in the cathode catalyst layer.",
+  "depends_on": [
+   "FS-008",
+   "Fluoropolymer supply and PFAS rules (FS-016)"
+  ],
+  "status": "In service in the 2020 Mirai (JSME page, opened). Published cell tests in 2018 and 2021.",
+  "evidence": "maker's claim",
+  "gain": "Up to about five times the oxygen permeability of Nafion has been reported (search summary). Toyota's new electrode gave 15% more maximum power per area together with the support change (JSME). We estimate 15 to 45 mV at 2 A/cm2 at low platinum loading.",
+  "cargo_effect_kg": [
+   25,
+   75
+  ],
+  "limits": "More free space usually means lower proton conductivity and strength. More dissolved oxygen may also raise peroxide formation (est).",
+  "conflicts": "Fluorinated, so exposed to PFAS restrictions (FS-016).",
+  "our_side": "piggyback",
+  "prepare_now": "Give the local oxygen resistance its own term in our cell model, so high-current claims can be checked.",
+  "free_test": "Fit a published low-platinum polarization curve with and without a local oxygen resistance term, predict the voltage at 2 A/cm2 if that resistance is halved, then compare with the published high-permeability results.",
+  "later_test": "None.",
+  "kill": "No ionomer beats the 2020 Mirai type by a further factor of two in oxygen permeability by 2032 without losing conductivity.",
+  "rights": "unknown",
+  "rights_note": "AGC and Toyota patents are likely. Needs a patent lawyer's check.",
+  "maturity": "in service",
+  "earliest_year": 2020,
+  "sources": [
+   {
+    "title": "The second-generation Toyota fuel cell system (JSME award page, 2021)",
+    "url": "https://www.jsme.or.jp/english/about/awards/2021-2/award2021-nt2/",
+    "opened": true
+   },
+   {
+    "title": "Kongkanand and Mathias (2016), The priority and challenge of high-power performance of low-platinum PEM fuel cells, J. Phys. Chem. Letters",
+    "url": "https://doi.org/10.1021/acs.jpclett.6b00216",
+    "opened": false
+   },
+   {
+    "title": "Jinnouchi et al. (2021), The role of oxygen-permeable ionomer for polymer electrolyte fuel cells, Nature Communications",
+    "url": "https://doi.org/10.1038/s41467-021-25301-3",
+    "opened": false
+   },
+   {
+    "title": "Shimizu et al. (2018), Effects of both oxygen permeability and ion exchange capacity for cathode ionomers on low-Pt PEMFC performance, J. Electrochem. Soc.",
+    "url": "https://doi.org/10.1149/2.0071806jes",
+    "opened": false
+   }
+  ],
+  "checker_note": "cargo_effect_kg recomputed at about 1.7 kg per mV of cell voltage (47 kg per 2 points of efficiency, with 52% at about 0.72 V per cell): 15 to 45 mV gives 25 to 75 kg."
+ },
+ {
+  "id": "FS-010",
+  "name": "Whisker electrodes without carbon or ionomer",
+  "breakthrough": "A catalyst layer under one micrometre thick, made of platinum-alloy films on organic whiskers, which cannot corrode like carbon and needs no ionomer.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "fc",
+  "today_limit": "Carbon supports corrode, ionomer films block oxygen, and normal layers are about 5 to 15 micrometres thick (est).",
+  "mechanism": "3M's nanostructured thin film (NSTF) catalyst grows crystalline whiskers of an organic pigment about a micrometre long in a vacuum, then coats them with a continuous platinum-alloy film. A continuous film behaves more like a bulk surface than like small particles, so its activity per platinum area is high and it does not coarsen the same way (Debe, 2012). Protons move along the wet platinum surface, so no ionomer is needed.",
+  "how": "Roll-to-roll vacuum deposition onto a carrier film, then hot-pressing onto the membrane. Layer 0.25 to 1 micrometre (est).",
+  "depends_on": [
+   "Water management that stops such a thin layer flooding when cool (FS-024)",
+   "Running warm, above about 80 degrees C (est)"
+  ],
+  "status": "Large-scale development at 3M, reviewed by Debe (2012). Later status not checked.",
+  "evidence": "measured, source not read",
+  "gain": "No support corrosion and high activity per platinum area. Power at full current depends on flooding control (not estimated).",
+  "cargo_effect_kg": null,
+  "limits": "The thin layer stores little water, so it floods when cool and at cold start. With no ionomer to buffer them, contaminants such as salt reach the platinum directly.",
+  "conflicts": "More sensitive to salt (FS-037). Rival of FS-008 and FS-009.",
+  "our_side": "piggyback",
+  "prepare_now": "Note it as an option for warmer, drier cells (FS-015).",
+  "free_test": "From Debe's published data, predict a whisker electrode's voltage loss when humidity falls from 100% to 50% with a simple surface-conduction model, then compare with the published humidity data.",
+  "later_test": "None.",
+  "kill": "No maker offers whisker electrodes.",
+  "rights": "unknown",
+  "rights_note": "3M patents from the 1990s onward; the early ones should have expired, later ones may not. Needs a patent lawyer's check.",
+  "maturity": "lab",
+  "earliest_year": 2032,
+  "sources": [
+   {
+    "title": "Debe (2012), Electrocatalyst approaches and challenges for automotive fuel cells, Nature",
+    "url": "https://doi.org/10.1038/nature11115",
+    "opened": false
+   }
+  ]
+ },
+ {
+  "id": "FS-011",
+  "name": "Catalyst supports that cannot burn",
+  "breakthrough": "Supports made of conductive oxides or highly graphitic carbon that survive the high voltages of start and stop, so the electrode keeps its pores and platinum.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "fc",
+  "today_limit": "Carbon can in principle oxidise to carbon dioxide above 0.207 V and does so quickly above about 1 V. During start and stop, a hydrogen-air boundary in the anode drives parts of the cathode to about 1.4 to 1.5 V (Reiser and co-workers, 2005), and the cathode thins and collapses. Ecuador to the Galapagos and back means at least two starts and stops a day.",
+  "mechanism": "Titanium oxides doped with niobium, the conductive titanium oxide Ti4O7, or tin oxide doped with antimony conduct electrons but are already fully oxidised, so they cannot burn. Graphitic carbon has fewer exposed edges where oxidation starts, so it corrodes far more slowly. Platinum also bonds more firmly to some oxides, which slows particles from moving and merging.",
+  "how": "Make oxide supports with 30 to 100 m2 of surface per gram (est) by sol-gel or flame spraying, dope them for conductivity and load the platinum alloy. Or heat carbon above about 2,000 degrees C (est) to make it graphitic and add surface groups to anchor the platinum.",
+  "depends_on": [
+   "FB-027, the procedure route, as partner or rival"
+  ],
+  "status": "Lab and supplier development; not checked in this pass. The damage mechanism is measured (Reiser 2005).",
+  "evidence": "measured, source not read",
+  "gain": "Removes most of the voltage lost to support corrosion over life, which we estimate at 2 to 5% of end-of-life voltage.",
+  "cargo_effect_kg": [
+   25,
+   60
+  ],
+  "limits": "Oxides conduct less than carbon and have less surface, which raises resistance and particle size. Graphitic carbon holds platinum less firmly.",
+  "conflicts": "Less room for platinum inside pores (FS-008).",
+  "our_side": "piggyback",
+  "prepare_now": "Count starts and stops per day in the duty cycle we give to stack makers.",
+  "free_test": "Use Reiser's published reverse-current model to predict cathode voltage during a start for a given hydrogen front speed, then compare with their measured values.",
+  "later_test": "A start-stop stress test on a single cell, 5,000 cycles.",
+  "kill": "No oxide-supported electrode reaches 80% of the power of a carbon-supported one.",
+  "rights": "unknown",
+  "rights_note": "Many support patents exist; not searched. Needs a patent lawyer's check.",
+  "maturity": "lab",
+  "earliest_year": 2030,
+  "sources": [
+   {
+    "title": "Reiser et al. (2005), A reverse-current decay mechanism for fuel cells, Electrochemical and Solid-State Letters",
+    "url": "https://doi.org/10.1149/1.1896466",
+    "opened": false
+   }
+  ],
+  "checker_note": "cargo_effect_kg recomputed at about 1.7 kg per mV of cell voltage (47 kg per 2 points of efficiency, with 52% at about 0.72 V per cell): 2 to 5% of about 0.72 V gives 25 to 60 kg. References to merged cards changed to the cards that now hold them."
+ },
+ {
+  "id": "FS-012",
+  "name": "Anode that survives running out of hydrogen",
+  "breakthrough": "An anode with a small dose of iridium oxide, so a cell that briefly runs short of hydrogen splits water instead of burning its own carbon and membrane.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "safety",
+  "today_limit": "If one cell runs short of hydrogen, for example because a water drop blocks its channel, the other cells force current through it. Its anode voltage rises until something else oxidises: first the carbon support, then the ionomer, which can burn a hole and let hydrogen and air mix.",
+  "mechanism": "When one cell runs short of hydrogen, the other cells still push the stack current through it, so its anode potential rises until something else gives up electrons: water, which makes oxygen, or the carbon support, which burns to carbon dioxide. Iridium oxide is a good catalyst for making oxygen from water, so with it in the anode the water reaction carries the current at a lower potential than the one at which carbon corrodes quickly. That buys time for the controller to cut the current. Graphitic anode supports corrode more slowly and add more time.",
+  "how": "Add a small amount of iridium oxide to the anode layer (tens of micrograms per cm2, est), use graphitic carbon, and monitor cell or cell-group voltage, cutting current when any goes negative.",
+  "depends_on": [
+   "Cell voltage monitoring in the stack controller",
+   "FS-011"
+  ],
+  "status": "Described in fuel cell literature; we did not check which production stacks use it and found no source in this pass.",
+  "evidence": "measured, source not read",
+  "gain": "Minutes instead of seconds before damage after a starvation event (est), which turns a destructive single-cell fault into a recoverable one.",
+  "cargo_effect_kg": null,
+  "limits": "Iridium is scarcer than platinum. It delays damage but does not prevent it.",
+  "conflicts": "Iridium supply.",
+  "our_side": "both",
+  "prepare_now": "Require cell-voltage monitoring in the fuel cell specification, and list hydrogen starvation in the failure list.",
+  "free_test": "Compute with a charge balance how many seconds of reversed current the anode's carbon and iridium oxide can carry at full current, then compare with any published reversal-time test.",
+  "later_test": "None.",
+  "kill": "None expected: it is a low-cost safety measure.",
+  "rights": "unknown",
+  "rights_note": "Reversal-tolerant anodes were patented by several companies in the 2000s; some may have expired. Not searched. Needs a patent lawyer's check.",
+  "maturity": "lab",
+  "earliest_year": 2027,
+  "sources": [],
+  "checker_note": "Merged FB-037 (the same iridium oxide anode). Mechanism rewritten to say why the anode potential rises in a starved cell."
+ },
+ {
+  "id": "FS-013",
+  "name": "Thinner reinforced membrane with more acid groups",
+  "breakthrough": "A membrane under 10 micrometres thick, held together by a porous PTFE web and packed with more acid groups, so protons cross with less resistance and water spreads back across it.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "fc_eff_full",
+  "today_limit": "The membrane costs a voltage equal to current times its resistance. At 2 A/cm2 even 0.03 ohm cm2 costs 60 mV. Thin membranes without a web swell and shrink with every change in humidity and crack.",
+  "mechanism": "Resistance per area equals thickness divided by conductivity, so halving thickness halves the loss. A thinner membrane also lets water made at the cathode diffuse back to the anode, which keeps it wet without a humidifier. An expanded-PTFE web inside the membrane carries the swelling stresses. More acid groups per gram raise conductivity but make the polymer swell more, which the web also holds. Toyota credits a new ionomer structure in the second Mirai with 1.2 times the proton conductivity (JSME page), without saying whether it is in the membrane or the electrodes.",
+  "how": "Fill a 5 to 8 micrometre expanded-PTFE web (est) from both sides with a perfluorosulfonic acid ionomer rich in acid groups, add a fixed radical scavenger (FS-014), and cast to 6 to 10 micrometres in total (est).",
+  "depends_on": [
+   "FS-014",
+   "Hydrogen crossover kept acceptable",
+   "Even compression and smooth diffusion layers so fibres do not pierce it"
+  ],
+  "status": "A new ionomer with 1.2 times the proton conductivity is in the 2020 Mirai (JSME page, opened); the page does not say it is the membrane. Thickness of vehicle membranes not checked in this pass.",
+  "evidence": "maker's claim",
+  "gain": "At 2 A/cm2, 10 to 40 mV less resistive loss than a 15 micrometre membrane, more when dry (est, using about 0.1 S/cm when wet and 0.02 to 0.05 S/cm when dry).",
+  "cargo_effect_kg": [
+   17,
+   68
+  ],
+  "limits": "Hydrogen crossover rises as the membrane thins. Below about 5 micrometres (est) it wastes hydrogen, lowers open-circuit voltage and makes the peroxide that attacks the membrane, and pinholes become likely.",
+  "conflicts": "Needs FS-014. Pinhole risk from diffusion layer fibres (FS-024).",
+  "our_side": "piggyback",
+  "prepare_now": "Make membrane thickness and conductivity inputs, and count hydrogen crossover as a fuel loss in the efficiency sum.",
+  "free_test": "Predict the resistance and the voltage at 2 A/cm2 of a published comparison of two membrane thicknesses from thickness and textbook conductivity, then compare with the measured values.",
+  "later_test": "None.",
+  "kill": "Membranes thinner than 10 micrometres fail a combined chemical and mechanical stress test well short of the DOE durability target.",
+  "rights": "unknown",
+  "rights_note": "W. L. Gore's original reinforced-membrane patents date from the 1990s and should have expired; newer ones may apply. Not searched. Needs a patent lawyer's check.",
+  "maturity": "in service",
+  "earliest_year": 2020,
+  "sources": [
+   {
+    "title": "The second-generation Toyota fuel cell system (JSME award page, 2021)",
+    "url": "https://www.jsme.or.jp/english/about/awards/2021-2/award2021-nt2/",
+    "opened": true
+   },
+   {
+    "title": "DOE technical targets for PEM fuel cell components",
+    "url": "https://www.energy.gov/cmei/fuels/doe-technical-targets-polymer-electrolyte-membrane-fuel-cell-components",
+    "opened": false
+   }
+  ],
+  "checker_note": "cargo_effect_kg recomputed at about 1.7 kg per mV of cell voltage (47 kg per 2 points of efficiency, with 52% at about 0.72 V per cell): 10 to 40 mV gives 17 to 68 kg. Status softened: the JSME page credits 1.2 times conductivity to a new ionomer structure and does not name the membrane."
+ },
+ {
+  "id": "FS-014",
+  "name": "Radical scavenger that stays in place",
+  "breakthrough": "A scavenger that destroys the radicals attacking the membrane and is fixed so it cannot drift away, letting very thin membranes last the life of the stack.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "fc",
+  "today_limit": "Hydrogen peroxide forms when oxygen crosses the membrane or is only half-reduced. Traces of iron and other metals split it into hydroxyl radicals (the Fenton reaction), which cut the polymer and thin the membrane. Cerium added as a scavenger drifts with water and voltage toward the electrodes and leaves the middle unprotected.",
+  "mechanism": "Cerium switches between Ce3+ and Ce4+. Ce3+ turns a hydroxyl radical into water and becomes Ce4+, which peroxide turns back into Ce3+, so the cerium is used again and again. One study found that under 0.6% cerium by weight raised the chemical stability of Nafion about a thousandfold (search summary). Cerium ions move because they are charged and dissolved, so binding them to organic ligands, or using phosphonic acid scavengers bonded to the polymer, keeps protection where it is needed.",
+  "how": "Add cerium bound to a chelating ligand, or cerium oxide nanoparticles inside the reinforcement layer, or phosphonic acid scavengers grafted to the polymer. Keep iron from the plates and cobalt from the catalyst low.",
+  "depends_on": [
+   "FS-002 (less cobalt released)",
+   "FS-029 or FS-030 coatings that release no iron"
+  ],
+  "status": "Cerium migration measured in stress tests (OSTI record). Fixing cerium with ligands and using phosphonic acid scavengers were studied in DOE projects and a 2023 paper (search summaries, not opened).",
+  "evidence": "measured, source not read",
+  "gain": "Lets 6 to 8 micrometre membranes approach the DOE heavy-duty life of 25,000 to 30,000 hours (est).",
+  "cargo_effect_kg": null,
+  "limits": "Cerium on the acid groups displaces protons and lowers conductivity slightly. It does nothing against mechanical cracking.",
+  "conflicts": "Too much cerium raises resistance (FS-013).",
+  "our_side": "piggyback",
+  "prepare_now": "Specify a maximum release of iron and cobalt from plates and catalyst in the stack specification.",
+  "free_test": "From published cerium diffusion data and our water flux, predict how long cerium takes to leave the membrane middle at full current, then compare with a published migration measurement.",
+  "later_test": "None.",
+  "kill": "Fixed scavengers lower membrane conductivity by more than 10%.",
+  "rights": "unknown",
+  "rights_note": "Cerium scavenger patents exist from several makers; not searched. Needs a patent lawyer's check.",
+  "maturity": "lab",
+  "earliest_year": 2030,
+  "sources": [
+   {
+    "title": "Cerium migration during PEM fuel cell accelerated stress testing (OSTI record)",
+    "url": "https://www.osti.gov/pages/biblio/1291233-cerium-migration-during-pem-fuel-cell-accelerated-stress-testing",
+    "opened": false
+   },
+   {
+    "title": "DOE Hydrogen Program 2022 annual review, fuel cell plenary",
+    "url": "https://www.hydrogen.energy.gov/pdfs/review22/plenary7_papageorgopoulos_2022_o.pdf",
+    "opened": false
+   }
+  ]
+ },
+ {
+  "id": "FS-015",
+  "name": "Membranes that conduct at 100 to 120 degrees C with little water",
+  "breakthrough": "A fluorinated membrane with short or multi-acid side chains that keeps conducting at 100 to 120 degrees C and low humidity, so coolant runs 15 to 30 degrees hotter than F1's 90 degrees C.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "fc_temp_c",
+  "today_limit": "Ordinary perfluorosulfonic acid needs liquid-like water in its channels. Above about 90 degrees C (est) the air cannot be kept humid without high pressure, and near 100 degrees C (est) the polymer softens and creeps, so the membrane thins under compression.",
+  "mechanism": "Short side chains let the polymer keep more crystalline regions, which resist softening and raise the usable temperature. Side chains that carry two acid groups hold more water per chain and conduct at lower humidity (3M's work reported to the DOE; not opened). Both raise acid density without making the polymer dissolve. At 120 degrees C water vapour pressure is about 2 bar (steam tables), so the cathode needs about 3 bar total for useful humidity (est).",
+  "how": "A reinforced membrane of 8 to 12 micrometres of short-side-chain or multi-acid ionomer, the same ionomer in the electrodes, and a cathode pressure of 2.5 to 3.5 bar at cruise (est).",
+  "depends_on": [
+   "An air compressor that gives about 3 bar from 5,400 m air (fuel cell system subject)",
+   "FS-013",
+   "FS-002, because platinum dissolves faster when hot"
+  ],
+  "status": "Lab membranes and ionomers; status not checked in this pass.",
+  "evidence": "measured",
+  "gain": "Coolant at 105 to 120 degrees C instead of 90 degrees C.",
+  "cargo_effect_kg": [
+   40,
+   67
+  ],
+  "limits": "Membrane and platinum both degrade faster as temperature rises. Higher pressure costs compressor power.",
+  "conflicts": "Compressor power counts against the cooling and electrical budgets. PFAS rules (FS-016).",
+  "our_side": "piggyback",
+  "prepare_now": "Let coolant temperature range from 80 to 160 degrees C in our radiator sums and show the cargo at each step. Our scaling gives 41 kg at 105 degrees C and 67 kg at 120 degrees C over 90 degrees C (est).",
+  "free_test": "Compute from steam tables the cathode pressure needed for 50% humidity at 95, 105 and 120 degrees C, then the compressor power from 5,400 m air with a textbook formula, and compare with a published high-temperature system study.",
+  "later_test": "None.",
+  "kill": "No membrane keeps 0.05 S/cm at 120 degrees C and 50% humidity with 5,000 hours of life by 2032.",
+  "rights": "unknown",
+  "rights_note": "Short-side-chain and multi-acid ionomers are covered by maker patents; not searched. Needs a patent lawyer's check.",
+  "maturity": "lab",
+  "earliest_year": 2031,
+  "sources": [
+   {
+    "title": "DOE technical targets for PEM fuel cell components",
+    "url": "https://www.energy.gov/cmei/fuels/doe-technical-targets-polymer-electrolyte-membrane-fuel-cell-components",
+    "opened": false
+   },
+   {
+    "title": "AP-026: a hydrogen Sea Duck designed for the breakthroughs (this repository)",
+    "url": "analysis/AP-026_breakthrough-sea-duck/README.md",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "FS-016",
+  "name": "Membranes without fluorine (PFAS-free)",
+  "breakthrough": "A membrane made of sulfonated aromatic polymers instead of fluoropolymers, which removes the supply and rule risk of PFAS chemicals and lets less hydrogen through.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "supply",
+  "today_limit": "High-power stacks use fluorinated ionomers, which belong to the PFAS family. Restrictions on PFAS have been proposed in Europe (not checked in this pass), and few plants make these ionomers.",
+  "mechanism": "A stiff aromatic backbone with sulfonic acid groups separates into water-filled channels inside a rigid matrix. The rigid backbone keeps its shape above 100 degrees C and lets less gas through than fluorinated membranes. Its weak point is that hydroxyl radicals attack aromatic rings, so the backbone must avoid easily oxidised links next to the acid groups, and scavengers (FS-014) are needed.",
+  "how": "Block copolymers with acid-rich and acid-free blocks so that proton channels connect, 10 to 15 micrometres thick with a web (est). Electrodes may keep a little fluorinated ionomer or use a hydrocarbon ionomer.",
+  "depends_on": [
+   "FS-014",
+   "Hydrocarbon ionomers for electrodes, which are less mature"
+  ],
+  "status": "Lab and some commercial membranes; makers not checked. Reviews of aviation fuel cells discuss membrane options (Cardiff review, not opened).",
+  "evidence": "measured, source not read",
+  "gain": "No PFAS and less gas crossover. Power similar or slightly lower (est).",
+  "cargo_effect_kg": null,
+  "limits": "Lower chemical stability, poorer bonding to fluorinated electrodes, and more swelling.",
+  "conflicts": "Durability (FS-014). The ionomers of FS-009 are fluorinated.",
+  "our_side": "piggyback",
+  "prepare_now": "Track PFAS rules as a supply risk, and keep the membrane type as a switch in the model.",
+  "free_test": "From a published hydrocarbon membrane's conductivity against water uptake, predict its resistance at 50% humidity, then compare with the paper's measured cell resistance.",
+  "later_test": "None.",
+  "kill": "Fuel cells are permanently exempted from PFAS rules and hydrocarbon membranes still fail durability tests.",
+  "rights": "unknown",
+  "rights_note": "Many patents by membrane makers; older sulfonated aromatic polymers are long public. Needs a patent lawyer's check.",
+  "maturity": "lab",
+  "earliest_year": 2030,
+  "sources": [
+   {
+    "title": "Evolution of PEM fuel cell technology for aviation applications: a review (Cardiff University repository, 2025)",
+    "url": "https://orca.cardiff.ac.uk/id/eprint/182988/1/evolution-of-proton-exchange-membrane-fuel-cell-technology-for-aviation-applications-a-review.pdf",
+    "opened": false
+   }
+  ]
+ },
+ {
+  "id": "FS-017",
+  "name": "Self-wetting membrane with platinum and silica",
+  "breakthrough": "Tiny platinum and silica particles inside the membrane turn stray hydrogen and oxygen into water where it is needed, so the cell runs on dry air without a humidifier.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "fc",
+  "today_limit": "Air at 5,400 m is very dry and dries the membrane near the air inlet, raising resistance. Humidifiers add weight and can fail.",
+  "mechanism": "Hydrogen and oxygen that diffuse into the membrane meet on the dispersed platinum and form water inside it. Silica or titania particles hold that water. Watanabe and co-workers (1996) ran such membranes on dry gases.",
+  "how": "Cast a membrane with a few hundredths of a milligram of platinum per cm2 and a few percent of silica or titania (est), placed nearer the anode side to limit peroxide.",
+  "depends_on": [
+   "FS-014, because platinum inside the membrane can make peroxide",
+   "FS-023 as rival"
+  ],
+  "status": "Lab, from 1996.",
+  "evidence": "measured, source not read",
+  "gain": "Runs on dry air, so no humidifier (FS-023 reaches this differently).",
+  "cargo_effect_kg": [
+   0,
+   20
+  ],
+  "limits": "Platinum inside the membrane can become a source of peroxide and of platinum bands. It wastes a little hydrogen and uses extra platinum.",
+  "conflicts": "Durability (FS-014). Rival of FS-023.",
+  "our_side": "piggyback",
+  "prepare_now": "None.",
+  "free_test": "Predict the water made per cm2 by recombination from Fick's law and published gas permeability, compare it with the water flux needed to keep the membrane wet, and check against Watanabe's published data.",
+  "later_test": "None.",
+  "kill": "Published dry-air tests of counterflow cells (FS-023) already meet our needs at altitude.",
+  "rights": "expired",
+  "rights_note": "Published in 1996, so any patent from that time has run out. Later improvements may be covered. Needs a patent lawyer's check.",
+  "maturity": "lab",
+  "earliest_year": 2030,
+  "sources": [
+   {
+    "title": "Watanabe et al. (1996), Self-humidifying polymer electrolyte membranes for fuel cells, J. Electrochem. Soc.",
+    "url": "https://doi.org/10.1149/1.1837307",
+    "opened": false
+   }
+  ]
+ },
+ {
+  "id": "FS-018",
+  "name": "Acid groups bonded to the polymer for hot cells",
+  "breakthrough": "A hot-cell membrane binder whose phosphonic acid groups are chemically bonded to the polymer, so no acid can evaporate or wash out and cells run at 120 to 200 degrees C without water.",
+  "serves": [
+   "F2",
+   "F3"
+  ],
+  "parameter": "fc_temp_c",
+  "today_limit": "Today's high-temperature cells soak a polybenzimidazole (PBI) membrane in liquid phosphoric acid. The acid creeps, evaporates at the top of the range and washes out when water condenses at shutdown. Voltage loss was 14 microvolts per hour at steady 160 degrees C but up to 76 with heat cycling (Aalborg study, cited in our propulsion report).",
+  "mechanism": "Phosphonic acid groups (-PO3H2) pass protons from one group to the next through a network of hydrogen bonds, without liquid water (the Grotthuss mechanism). When they are bonded to a fluorinated aromatic backbone such as poly(pentafluorostyrene), they cannot leave. Atanasov and co-workers (2020) used such a polymer as electrode binder with an ion-pair membrane (HYD-024) and found better performance at high temperature. A Los Alamos project reported 300 to 700 mW/cm2 peak power at 120 to 200 degrees C (DOE review, search summary).",
+  "how": "Make phosphonated poly(pentafluorostyrene) or poly(biphenylene), use it as the binder in both electrodes, pair it with an ion-pair or phosphonated membrane, and run at 160 to 200 degrees C at low humidity.",
+  "depends_on": [
+   "HYD-024 ion-pair membrane",
+   "FS-019 catalyst layer that tolerates the acid groups",
+   "FS-020 heat control between flights"
+  ],
+  "status": "Lab single cells, about 2020 to 2023 (Nature Materials 2020, DOE reviews).",
+  "evidence": "measured",
+  "gain": "Coolant at 160 to 200 degrees C with no acid loss.",
+  "cargo_effect_kg": [
+   70,
+   127
+  ],
+  "limits": "Very hot, dry phosphonic acid groups can join into anhydrides and stop conducting. Conductivity is lower than wet perfluorinated membranes, so resistive loss is higher at high current.",
+  "conflicts": "Power at 0.72 V is still far below cool cells; FS-019 must close that gap.",
+  "our_side": "piggyback",
+  "prepare_now": "Size F2 at 160 degrees C with 90 degrees C as the fallback. Our scaling gives 107 kg at 160 and 127 kg at 200 degrees C over 90 (est).",
+  "free_test": "From published conductivity and thickness, predict the resistive loss at 1 A/cm2 at 200 degrees C, then compare with the cell resistance in the DOE review slides.",
+  "later_test": "None.",
+  "kill": "No phosphonated cell gives 0.6 W/cm2 at 0.7 V on air by 2032 (our threshold).",
+  "rights": "patented",
+  "rights_note": "US 11335932 covers phosphonated polymers for membranes and electrode binders (owner not checked). Open route to study: phosphoric-acid PBI cells from the 1990s are old public work, and a polymer outside every independent claim may be possible. Needs a patent lawyer's check.",
+  "maturity": "lab",
+  "earliest_year": 2033,
+  "sources": [
+   {
+    "title": "Atanasov et al. (2020), Synergistically integrated phosphonated poly(pentafluorostyrene) for fuel cells, Nature Materials",
+    "url": "https://doi.org/10.1038/s41563-020-00841-z",
+    "opened": false
+   },
+   {
+    "title": "DOE 2020 annual review, phosphonated polymers project (fc320)",
+    "url": "https://www.hydrogen.energy.gov/pdfs/review20/fc320_hibbs_2020_o.pdf",
+    "opened": false
+   },
+   {
+    "title": "US 11335932: phosphonated polymers for PEM membranes and catalyst binders",
+    "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/11335932",
+    "opened": false
+   },
+   {
+    "title": "Lee et al. (2016), An operationally flexible fuel cell based on quaternary ammonium-biphosphate ion pairs, Nature Energy",
+    "url": "https://doi.org/10.1038/nenergy.2016.120",
+    "opened": false
+   },
+   {
+    "title": "Aalborg University study of high-temperature PEM degradation, steady and heat-cycled (2024)",
+    "url": "https://vbn.aau.dk/ws/files/761483921/1-s2.0-S0378775324013636-main.pdf",
+    "opened": false
+   },
+   {
+    "title": "Propulsion think tank, report 2: engines, fuel cells, motors and heat (this repository)",
+    "url": "docs/research/propulsion-think-tank/2-power-conversion-and-motors.md",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "FS-019",
+  "name": "Hot-cell cathode that phosphate does not poison",
+  "breakthrough": "A hot-cell cathode that keeps its platinum free of phosphate, so a 160 degrees C cell can reach the voltage of a cool one.",
+  "serves": [
+   "F2",
+   "F3"
+  ],
+  "parameter": "fc_eff_full",
+  "today_limit": "Phosphate ions stick to platinum and block oxygen sites, and oxygen dissolves poorly in phosphoric acid. This is why today's hot cells are less efficient, the gap AP-026 names for F2: nobody has shown 160 degrees C with the efficiency of cool cells.",
+  "mechanism": "Phosphoric acid's ions bind strongly to platinum's flat faces. Replacing free phosphoric acid in the electrode with a phosphonated ionomer, whose acid groups are fixed and bulky, puts fewer ions on the platinum. A 2021 Nature Energy paper reported that protonated phosphonic acid electrodes greatly improve hot-cell performance (search summary, not opened). Squeezed-skin alloys (FS-001) that weaken binding in general may help too.",
+  "how": "Electrodes bound with phosphonated ionomer (FS-018) instead of PTFE and acid, a platinum-alloy catalyst, a thin layer, and cells at 160 degrees C and 2 to 3 bar (est).",
+  "depends_on": [
+   "FS-018",
+   "FS-001 or FS-002 catalysts tested in phosphonated electrodes"
+  ],
+  "status": "Lab (2021 paper, not opened).",
+  "evidence": "measured",
+  "gain": "Perhaps 50 to 120 mV more than phosphoric-acid electrodes at the same current (est).",
+  "cargo_effect_kg": [
+   50,
+   107
+  ],
+  "limits": "Still less conductive than wet perfluorinated ionomer. The 52% at 160 degrees C assumed for F2 has not been shown by anyone (AP-026).",
+  "conflicts": "None known.",
+  "our_side": "piggyback",
+  "prepare_now": "Keep '160 degrees C at 52%' and '160 degrees C at today's hot-cell efficiency' as separate cases in our sums, so the trade is visible.",
+  "free_test": "Using published Tafel data for platinum in phosphoric acid and with phosphonated binders, predict cell voltage at 0.5 A/cm2, then compare with the 2021 paper's measured curve.",
+  "later_test": "None.",
+  "kill": "No hot cell gives 0.7 V at 1 A/cm2 on air by 2033 (our threshold).",
+  "rights": "unknown",
+  "rights_note": "Related to the phosphonated polymer patents in FS-018; not searched. Needs a patent lawyer's check.",
+  "maturity": "lab",
+  "earliest_year": 2033,
+  "sources": [
+   {
+    "title": "Protonated phosphonic acid electrodes for high-temperature PEM fuel cells, Nature Energy (2021)",
+    "url": "https://www.nature.com/articles/s41560-021-00971-x",
+    "opened": false
+   },
+   {
+    "title": "AP-026: a hydrogen Sea Duck designed for the breakthroughs (this repository)",
+    "url": "analysis/AP-026_breakthrough-sea-duck/README.md",
+    "opened": true
+   }
+  ],
+  "checker_note": "cargo_effect_kg kept at [50, 107] although 50 to 120 mV would be worth 85 to 204 kg at 1.7 kg per mV: F2 already assumes 52% at 160 C, so without this card F2 falls back to 90 C coolant, worth 107 kg."
+ },
+ {
+  "id": "FS-020",
+  "name": "Phosphoric-acid stacks kept dry and warm between flights",
+  "breakthrough": "An operating method for today's phosphoric-acid hot cells that stops acid washing out, so heat cycling between short island flights no longer shortens stack life.",
+  "serves": [
+   "F2",
+   "F3"
+  ],
+  "parameter": "operations",
+  "today_limit": "Cooling the stack below 100 degrees C lets product water condense, which dissolves phosphoric acid and carries it out. Heat cycling raised voltage loss from 14 to up to 76 microvolts per hour in the Aalborg study.",
+  "mechanism": "Acid leaves with liquid water and with repeated swelling and shrinking. If the cells stay above the dew point, or the water vapour is purged with dry gas before cooling, no liquid forms. Holding acid in fine pores by capillary forces, and adding small acid reservoirs in the plate or diffusion layer, replaces what is lost.",
+  "how": "Before shutdown, purge the cathode with dry air at temperature for a few minutes (est). During short stops keep the stack above about 120 degrees C (est) with a small heater. For long stops, cool it dry and sealed. Use an acid-storing microporous layer.",
+  "depends_on": [
+   "Ground power or a heater at the island stop",
+   "FS-018 as the long-term replacement"
+  ],
+  "status": "Aalborg measured the effect of cycling (2024). Purging and keeping warm are described in hot-cell practice (not checked in this pass).",
+  "evidence": "measured",
+  "gain": "Life nearer the steady 14 microvolts per hour than the cycling 76 (Aalborg figures).",
+  "cargo_effect_kg": null,
+  "limits": "Keeping warm costs hydrogen or electricity. Long cold stops still count as cycles.",
+  "conflicts": "Hydrogen use on the ground, within the boil-off budget in AP-026.",
+  "our_side": "ours",
+  "prepare_now": "Write a ground procedure and heat budget for a two-hour island stop.",
+  "free_test": "With a simple heat-loss model, predict how fast a published hot-cell stack cools after shutdown and compare with its published cool-down curve. Then size the heater for a 350 kg stack (est) for two hours.",
+  "later_test": "500 short-flight cycles on one stack with salt mist, as proposed in our propulsion report.",
+  "kill": "Purged and kept-warm stacks still lose more than 40 microvolts per hour when cycled.",
+  "rights": "unknown",
+  "rights_note": "Operating methods may be patented by stack makers; not searched. Needs a patent lawyer's check.",
+  "maturity": "ground demo",
+  "earliest_year": 2028,
+  "sources": [
+   {
+    "title": "Aalborg University study of high-temperature PEM degradation, steady and heat-cycled (2024)",
+    "url": "https://vbn.aau.dk/ws/files/761483921/1-s2.0-S0378775324013636-main.pdf",
+    "opened": false
+   },
+   {
+    "title": "Propulsion think tank, report 2: engines, fuel cells, motors and heat (this repository)",
+    "url": "docs/research/propulsion-think-tank/2-power-conversion-and-motors.md",
+    "opened": true
+   },
+   {
+    "title": "AP-026: a hydrogen Sea Duck designed for the breakthroughs (this repository)",
+    "url": "analysis/AP-026_breakthrough-sea-duck/README.md",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "FS-021",
+  "name": "Solid acid cells at 250 degrees C",
+  "breakthrough": "A cell whose electrolyte is a solid salt, caesium dihydrogen phosphate, that conducts protons well only above about 230 degrees C, giving waste heat hot enough for a very small radiator.",
+  "serves": [
+   "F2",
+   "F3"
+  ],
+  "parameter": "fc_temp_c",
+  "today_limit": "Polymer membranes stop at about 200 degrees C, and ceramics need 450 degrees C or more.",
+  "mechanism": "CsH2PO4 changes its crystal structure near 230 degrees C into a 'superprotonic' phase in which the phosphate groups rotate freely and hand protons on, and conductivity jumps. Haile and co-workers showed solid-acid fuel cells in 2001. The gas must carry some water vapour to stop the salt drying out.",
+  "how": "An electrolyte layer of tens of micrometres (est) pressed from CsH2PO4 powder, platinum or palladium electrodes, humidified gas, 240 to 260 degrees C.",
+  "depends_on": [
+   "Staying above 230 degrees C, because liquid water dissolves the electrolyte",
+   "Seals that work at 250 degrees C"
+  ],
+  "status": "Lab (Haile 2001). Company development not checked.",
+  "evidence": "measured, source not read",
+  "gain": "Coolant near 250 degrees C. Our radiator scaling gives about 142 kg over 90 degrees C if weight and efficiency were equal (est), which today they are not.",
+  "cargo_effect_kg": null,
+  "limits": "Brittle, water-soluble and low in power per area.",
+  "conflicts": "Humid salt air during water operations (FS-037).",
+  "our_side": "piggyback",
+  "prepare_now": "None.",
+  "free_test": "Predict the electrolyte's resistance from published conductivity at 250 degrees C and its thickness, then compare with the published cell's measured resistance.",
+  "later_test": "None.",
+  "kill": "No solid-acid cell above 0.5 W/cm2 on air.",
+  "rights": "unknown",
+  "rights_note": "Caltech patents from the 2000s; the 2001 paper is public. Needs a patent lawyer's check.",
+  "maturity": "lab",
+  "earliest_year": 2038,
+  "sources": [
+   {
+    "title": "Haile et al. (2001), Solid acids as fuel cell electrolytes, Nature",
+    "url": "https://doi.org/10.1038/35073536",
+    "opened": false
+   }
+  ]
+ },
+ {
+  "id": "FS-022",
+  "name": "Hot cells running on reformed kerosene",
+  "breakthrough": "A 160 to 180 degrees C cell that accepts hydrogen made from kerosene, with up to about a percent of carbon monoxide, so a kerosene Sea Duck could carry a quiet fuel cell unit for ground and cabin power.",
+  "serves": [
+   "K1",
+   "K2"
+  ],
+  "parameter": "operations",
+  "today_limit": "Cool cells are poisoned by a few parts per million of carbon monoxide (est), because it sticks to platinum far more strongly than hydrogen at 80 degrees C. Kerosene also contains sulfur, which poisons platinum.",
+  "mechanism": "Carbon monoxide's grip on platinum loosens as temperature rises, so at 160 to 180 degrees C enough sites stay free for hydrogen even with percent-level carbon monoxide (est). Platinum-ruthenium anodes help further, because ruthenium supplies OH groups that turn adsorbed carbon monoxide into carbon dioxide. Sulfur must be removed before the reformer.",
+  "how": "Desulfurised kerosene, a steam or autothermal reformer, a water-gas shift reactor, then a hot-cell stack at about 170 degrees C with a platinum-ruthenium anode.",
+  "depends_on": [
+   "Low-sulfur fuel or an on-board desulfuriser",
+   "FS-020"
+  ],
+  "status": "Not sourced in this pass. Methanol-fed hot-cell units exist for ground use; we did not check their makers.",
+  "evidence": "measured, source not read",
+  "gain": "Replaces a turbine auxiliary power unit or ground power with a quieter unit. Not modelled.",
+  "cargo_effect_kg": null,
+  "limits": "Reformer weight, start time and sulfur poisoning.",
+  "conflicts": "Adds weight to K1 and K2.",
+  "our_side": "piggyback",
+  "prepare_now": "None until a ground-power need is defined for the island stop.",
+  "free_test": "Predict carbon monoxide coverage on platinum at 80 and 170 degrees C from a published adsorption energy with a simple Langmuir model, then compare with published tolerance limits.",
+  "later_test": "None.",
+  "kill": "A battery or the main engines cover island ground power more cheaply.",
+  "rights": "unknown",
+  "rights_note": "Not searched. Needs a patent lawyer's check.",
+  "maturity": "ground demo",
+  "earliest_year": 2030,
+  "sources": []
+ },
+ {
+  "id": "FS-023",
+  "name": "Cell that wets itself, with no humidifier",
+  "breakthrough": "A cell where dry air and hydrogen flow in opposite directions across a thin membrane, so water made near the air outlet travels to the dry air inlet through the hydrogen side, and no humidifier is needed.",
+  "serves": [
+   "F1"
+  ],
+  "parameter": "fc",
+  "today_limit": "Most stacks humidify incoming air with a membrane humidifier, which adds weight, volume and a part that can fail.",
+  "mechanism": "Product water appears along the cathode, so the air is wettest at its outlet. Hydrogen flowing the other way picks up water through the thin membrane there and carries it to the end where dry air enters, where it diffuses back. Recirculated hydrogen carries water too. A thin membrane (FS-013) speeds the exchange. Toyota's Mirai needs no external humidifier (JSME page).",
+  "how": "Counterflow layout (the second Mirai uses two-sided counterflow manifolds, JSME page), hydrogen recirculation by pump or ejector, an 8 to 10 micrometre membrane, and air flow control that avoids drying the inlet.",
+  "depends_on": [
+   "FS-013",
+   "Hydrogen recirculation (fuel cell system subject)"
+  ],
+  "status": "In service in the 2014 and 2020 Mirai: the JSME page says the second-generation system, like the first, needs no external humidifier (opened).",
+  "evidence": "maker's claim",
+  "gain": "No humidifier: roughly 20 to 60 kg less for about 2.5 MW of cells (est), and no humidifier pressure loss of a few kPa (est). F2 and F3 use hot, dry cells instead (FB-013).",
+  "cargo_effect_kg": [
+   20,
+   60
+  ],
+  "limits": "At 5,400 m the inlet air is very dry, and the high air flow of takeoff dries the inlet zone fastest.",
+  "conflicts": "Rival of FS-017. Harder at higher temperature (FS-015).",
+  "our_side": "piggyback",
+  "prepare_now": "Do not reserve nacelle volume for a humidifier, but keep a small allowance.",
+  "free_test": "Run AlphaPEM (HYD-048) with dry inlet air at 5,400 m conditions and predict the membrane resistance rise, then compare with a published dry-operation test.",
+  "later_test": "None.",
+  "kill": "Published dry-air tests at our cathode pressure show more than 30 mV loss.",
+  "rights": "unknown",
+  "rights_note": "Toyota patents are likely. Needs a patent lawyer's check.",
+  "maturity": "in service",
+  "earliest_year": 2020,
+  "sources": [
+   {
+    "title": "The second-generation Toyota fuel cell system (JSME award page, 2021)",
+    "url": "https://www.jsme.or.jp/english/about/awards/2021-2/award2021-nt2/",
+    "opened": true
+   }
+  ],
+  "checker_note": "Merged FB-012 (the same Mirai counterflow water balance). Serves set to F1 only, because F2 and F3 assume hot cells that need no water (FB-013). Status checked against the JSME page."
+ },
+ {
+  "id": "FS-024",
+  "name": "Diffusion layer with separate paths for water and air",
+  "breakthrough": "A gas diffusion layer whose pores are patterned so that liquid water leaves along some paths and oxygen arrives along others, raising the current a cell can carry at 0.72 V.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "fc",
+  "today_limit": "The gas diffusion layer is the porous carbon sheet between the plate and the catalyst. At high current liquid water fills its pores at random, and oxygen diffuses far more slowly through water than through gas, so voltage drops sharply.",
+  "mechanism": "Water enters the largest and least water-repellent pores first, because they need the least pressure. If the layer has deliberate water-attracting lines, or small laser-drilled holes in its fine microporous coating, water gathers there and leaves, while the water-repellent rest stays open for gas. A thinner layer also shortens the path for oxygen.",
+  "how": "Carbon paper of 100 to 150 micrometres with PTFE (est), and a microporous layer with laser-drilled holes of tens of micrometres or printed water-attracting stripes lined up with the channels (est).",
+  "depends_on": [
+   "FS-025 or FS-026 flow fields that clear water from the layer's surface"
+  ],
+  "status": "Lab studies, including neutron imaging of water; none opened in this pass.",
+  "evidence": "measured, source not read",
+  "gain": "5 to 15% more current at 0.72 V (est), about 15 to 45 kg in F2 at about 30 kg per 10% (est).",
+  "cargo_effect_kg": [
+   15,
+   45
+  ],
+  "limits": "Patterns that suit high current may let the membrane dry at low current.",
+  "conflicts": "Fibres of thinner layers can pierce thin membranes (FS-013).",
+  "our_side": "both",
+  "prepare_now": "We could model the patterning ourselves with OpenPNM, a free pore-network program.",
+  "free_test": "With OpenPNM on a laptop, simulate water filling a published carbon paper structure with and without water-attracting lines, predict the change in oxygen diffusion, and compare with a published measurement.",
+  "later_test": "Neutron or X-ray imaging at a user facility through a partner.",
+  "kill": "Patterned layers give under 5% more limiting current in published cells.",
+  "rights": "unknown",
+  "rights_note": "Not searched. Needs a patent lawyer's check.",
+  "maturity": "lab",
+  "earliest_year": 2030,
+  "sources": []
+ },
+ {
+  "id": "FS-025",
+  "name": "Air channels that push air into the diffusion layer",
+  "breakthrough": "Air channels with short narrow sections that raise the pressure locally, pushing air through the diffusion layer under the solid ribs, where oxygen is usually scarce and water gathers.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "fc",
+  "today_limit": "Under the ribs of a straight-channel plate, oxygen must diffuse sideways and water sits. Toyota's first Mirai solved this with a fine 3D mesh made of three separator sheets, which was complex (JSME page).",
+  "mechanism": "A narrow section causes a pressure drop, so part of the air goes around it by flowing through the porous layer into the next channel. That forced flow carries oxygen to the catalyst under the ribs and sweeps water out. The JSME page describes the second Mirai's 'partially narrow straight flow field' doing this.",
+  "how": "Form plates with straight channels and narrow segments at intervals, and tune their length and spacing with a flow simulation.",
+  "depends_on": [
+   "FS-024",
+   "Plate forming that holds narrow features (FS-029, FS-030)"
+  ],
+  "status": "In service in the 2020 Mirai (JSME page, opened).",
+  "evidence": "maker's claim",
+  "gain": "Part of the Mirai's 26% more power per cell. We estimate 5 to 10% more current at 0.72 V from this feature.",
+  "cargo_effect_kg": [
+   15,
+   30
+  ],
+  "limits": "The extra pressure drop costs compressor power.",
+  "conflicts": "Compressor power (fuel cell system subject).",
+  "our_side": "both",
+  "prepare_now": "Design our own narrowing pattern with a flow solver.",
+  "free_test": "With a 2D porous-flow (Darcy) model on a laptop, predict the share of air that passes under the ribs for a given narrowing, then compare with a published under-rib flow measurement.",
+  "later_test": "None.",
+  "kill": "The pressure-drop cost exceeds the voltage gain at cruise in our model.",
+  "rights": "unknown",
+  "rights_note": "Toyota probably holds patents on this channel design. Open route to study: interdigitated flow fields, which also force air through the diffusion layer, were published by Wood, Yi and Nguyen in 1998. Needs a patent lawyer's check.",
+  "maturity": "in service",
+  "earliest_year": 2020,
+  "sources": [
+   {
+    "title": "The second-generation Toyota fuel cell system (JSME award page, 2021)",
+    "url": "https://www.jsme.or.jp/english/about/awards/2021-2/award2021-nt2/",
+    "opened": true
+   },
+   {
+    "title": "Wood, Yi and Nguyen (1998), Effect of direct liquid water injection and interdigitated flow field on PEM fuel cell performance, Electrochimica Acta",
+    "url": "https://doi.org/10.1016/s0013-4686(98)00139-x",
+    "opened": false
+   }
+  ]
+ },
+ {
+  "id": "FS-026",
+  "name": "Porous metal mesh instead of channels",
+  "breakthrough": "A thin metal mesh or foam in place of formed channels, so air reaches the whole electrode evenly and the porous metal draws water away.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "fc",
+  "today_limit": "Channels and ribs leave parts of the electrode short of oxygen.",
+  "mechanism": "Air flows through a 3D network of small openings, so there are no ribs and the oxygen path to the catalyst is the same everywhere. Fine pores can also wick water away from the diffusion layer. Toyota's first Mirai used a fine 3D mesh on the air side (JSME page).",
+  "how": "Expanded titanium or steel mesh, or metal foam, a few tenths of a millimetre thick (est), coated against corrosion. A printed metal lattice is another route.",
+  "depends_on": [
+   "Coating the whole mesh surface (FS-029)",
+   "A light metal such as titanium"
+  ],
+  "status": "In service in the 2014 Mirai, then replaced in 2020 by FS-025 because of cost and complexity (JSME page, opened).",
+  "evidence": "maker's claim",
+  "gain": "5 to 15% more current at high current, partly offset by the mesh weight (est).",
+  "cargo_effect_kg": [
+   0,
+   30
+  ],
+  "limits": "An extra part in every cell, more contact resistance and more weight.",
+  "conflicts": "Rival of FS-025 and FS-027.",
+  "our_side": "both",
+  "prepare_now": "Keep as an option for a printed plate.",
+  "free_test": "Simulate a mesh against a channel flow field on a small 2D section with openFuelCell2 (HYD-048), and compare the predicted spread of oxygen with a published comparison.",
+  "later_test": "None.",
+  "kill": "The extra mass cancels the power gain in our stack model.",
+  "rights": "unknown",
+  "rights_note": "Toyota patents likely; metal foam flow fields are widely published. Needs a patent lawyer's check.",
+  "maturity": "in service",
+  "earliest_year": 2014,
+  "sources": [
+   {
+    "title": "The second-generation Toyota fuel cell system (JSME award page, 2021)",
+    "url": "https://www.jsme.or.jp/english/about/awards/2021-2/award2021-nt2/",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "FS-027",
+  "name": "Branching air passages shaped like a lung",
+  "breakthrough": "A flow field that branches like the airways of a lung, so air reaches every part of a large cell evenly with little pressure loss.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "fc",
+  "today_limit": "Long winding channels lose oxygen and pressure along their length, and parallel channels share air unevenly.",
+  "mechanism": "In a lung the airways branch until the passages are so small that diffusion moves gas as fast as flow does, and from there diffusion takes over. A branching flow field copies this, with flow near the inlet and diffusion near the catalyst. Trogadas and co-workers (2018) built 3D-printed lung-inspired flow fields and reported better and more even performance than winding channels.",
+  "how": "Several generations of branches, built by 3D printing in metal or by stacking etched layers.",
+  "depends_on": [
+   "Thin plates made by printing or diffusion bonding, not yet as light as formed foil"
+  ],
+  "status": "Lab cells (2018).",
+  "evidence": "measured, source not read",
+  "gain": "5 to 10% more power at the same voltage (est). The main appeal is keeping air even on large cells.",
+  "cargo_effect_kg": [
+   10,
+   30
+  ],
+  "limits": "Printed metal plates are thicker and heavier than formed foil (est).",
+  "conflicts": "Plate mass (FS-029).",
+  "our_side": "both",
+  "prepare_now": "Draw a branching layout in our CAD and model it.",
+  "free_test": "Model a 2D branching network with pipe-flow formulas, predict how evenly it shares air, and compare with the evenness reported in the 2018 paper.",
+  "later_test": "Print a plastic flow-field model on a desktop printer and measure flow evenness with water and dye (optional).",
+  "kill": "A branched plate cannot be made lighter than about 0.2 g per cm2 of active area (our threshold).",
+  "rights": "unknown",
+  "rights_note": "The university group may hold patents; not searched. Needs a patent lawyer's check.",
+  "maturity": "lab",
+  "earliest_year": 2032,
+  "sources": [
+   {
+    "title": "Trogadas et al. (2018), A lung-inspired approach to scalable and robust fuel cell design, Energy and Environmental Science",
+    "url": "https://doi.org/10.1039/c7ee02161e",
+    "opened": false
+   }
+  ]
+ },
+ {
+  "id": "FS-028",
+  "name": "Water sprayed into the cells for cooling by evaporation",
+  "breakthrough": "Cooling each cell by letting injected water evaporate in the air channels, so the separate coolant layer in every cell can go and the cells become thinner and lighter.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "fc",
+  "today_limit": "Liquid-cooled stacks need a coolant space between the anode and cathode plates of every cell, filled with coolant. That means more metal, more thickness and more weight.",
+  "mechanism": "Evaporating water takes about 2,300 kJ per kg at 80 degrees C (steam tables). At full power F2's cells make about 1,190 kg of water per hour, which could carry about 760 kW, or 40% of the 1,900 kW of heat, if all of it evaporated (est). The rest needs water recycled from a condenser. Because the heat goes into vapour, temperature stays even across the cell. Wood, Yi and Nguyen (1998) injected liquid water into the cell, and Intelligent Energy sells evaporatively cooled vehicle stacks.",
+  "how": "One plate per cell with no coolant space, fine water injection at the cathode inlet, a condenser near stack temperature to recover water, and very pure water to avoid salts.",
+  "depends_on": [
+   "A condenser in the cooling system (thermal subject), which takes over the radiator's job",
+   "Deionised water",
+   "FS-037 salt control"
+  ],
+  "status": "Intelligent Energy markets evaporatively cooled stacks (IE-DRIVE page, not opened). A Loughborough thesis describes the method (not opened).",
+  "evidence": "maker's claim",
+  "gain": "Plate mass per cell down perhaps 25 to 40% (est), because the coolant space and its metal go.",
+  "cargo_effect_kg": [
+   30,
+   90
+  ],
+  "limits": "Durability was reported lower because the cells run hotter (search summary). Water must not freeze, and spreading water evenly over large cells is hard.",
+  "conflicts": "Water purity on a seaplane (FS-037). The heat still goes to a condenser, so the radiator does not shrink.",
+  "our_side": "both",
+  "prepare_now": "Allow a single-plate cell and a condenser as options in the thermal and stack models.",
+  "free_test": "Compute from steam tables how much water our cathode air (about 8,200 kg/h at full power, est) can carry at 1.5 to 2.5 bar and 80 to 95 degrees C, and so the share of heat removable without recycling. Compare with the Loughborough thesis.",
+  "later_test": "None.",
+  "kill": "The condenser and water system weigh more than the plate mass saved.",
+  "rights": "patented",
+  "rights_note": "Patents on evaporative cooling exist, for example US 7556874 (owner not checked). Open route to study: liquid water injection published in 1998 by Wood, Yi and Nguyen. Needs a patent lawyer's check.",
+  "maturity": "ground demo",
+  "earliest_year": 2030,
+  "sources": [
+   {
+    "title": "Wood, Yi and Nguyen (1998), Effect of direct liquid water injection and interdigitated flow field on PEM fuel cell performance, Electrochimica Acta",
+    "url": "https://doi.org/10.1016/s0013-4686(98)00139-x",
+    "opened": false
+   },
+   {
+    "title": "Intelligent Energy IE-DRIVE (evaporatively cooled stacks)",
+    "url": "https://www.intelligent-energy.com/our-products/ie-drive/",
+    "opened": false
+   },
+   {
+    "title": "Loughborough University thesis on evaporatively cooled PEM fuel cells (CORE)",
+    "url": "https://core.ac.uk/download/288374052.pdf",
+    "opened": false
+   },
+   {
+    "title": "US 7556874: fuel cell temperature control by evaporative cooling",
+    "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/7556874",
+    "opened": false
+   }
+  ],
+  "checker_note": "Merged TM-026 (the same evaporative cooling inside the cells); its point that the heat still goes to a condenser is already in this card's conflicts."
+ },
+ {
+  "id": "FS-029",
+  "name": "Titanium foil plates with a carbon coating",
+  "breakthrough": "Bipolar plates pressed from 0.1 mm titanium foil and coated with a thin carbon layer, cutting the heaviest part of the stack by about 40% compared with steel of the same thickness.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "fc",
+  "today_limit": "Bipolar plates carry gas and coolant and conduct current between cells. With two 0.1 mm titanium foils per cell they are about 76% of a cell's mass by our sum, and more with steel. Steel weighs 7.9 g/cm3 and titanium 4.5.",
+  "mechanism": "Titanium is 43% lighter than steel at the same thickness and resists chloride corrosion far better, because its oxide film reforms at once. That oxide film does not conduct well, so the plate needs a conductive coating such as amorphous carbon or a nitride, a few hundred nanometres thick (est), to keep contact resistance low enough for the DOE plate targets (targets page, not opened).",
+  "how": "Titanium foil of 0.08 to 0.1 mm (est), channels formed by stamping or hydroforming, the two halves laser-welded, and a carbon coating by vapour deposition.",
+  "depends_on": [
+   "Forming titanium foil without cracking, since titanium stretches less than steel",
+   "Pinhole-free coating"
+  ],
+  "status": "Titanium plates with a carbon coating are in service. Toyota's first Mirai (2014) used press-formed titanium plates with a carbon coating, after a change from stainless steel that lowered cost and improved durability, and Kobelco says its titanium plate material is used in the 2020 Mirai (Toyota authors in Electrochemical Society Interface, 2015, an SAE paper and a Kobelco review, all from a search summary). ZBT's KT2GP project aims for aircraft stacks above 6 kW/kg by replacing stainless steel with titanium; it runs to 31 December 2026 and its page reported no results (opened).",
+  "evidence": "maker's claim",
+  "gain": "Plates about 40% lighter than 0.1 mm steel at the same thickness, so the stack is 25 to 35% lighter (est). The Mirai's 5.3 kW/kg stack already uses titanium, so F2's 3 kW/kg may already count on it; the step still open is thinner foil.",
+  "cargo_effect_kg": [
+   100,
+   140
+  ],
+  "limits": "Foil thinner than about 0.08 mm tears in forming (est), coatings crack at sharp bends, and titanium costs more.",
+  "conflicts": "Rival of FS-030, FS-031 and FS-032.",
+  "our_side": "piggyback",
+  "prepare_now": "Build a cell mass breakdown with plate material and thickness as inputs, and ask makers for weighed stacks.",
+  "free_test": "Predict the KT2GP stack's kW/kg from our cell mass breakdown before its final report appears, save the prediction, then record the miss.",
+  "later_test": "None.",
+  "kill": "KT2GP and similar projects end without a weighed stack above 5 kW/kg.",
+  "rights": "unknown",
+  "rights_note": "Titanium plates are widely published; specific coatings may be patented. Cargo is compared with 0.1 mm coated steel. Needs a patent lawyer's check.",
+  "maturity": "in service",
+  "earliest_year": 2028,
+  "sources": [
+   {
+    "title": "ZBT: KT2GP KeyTechToGreenPower aircraft stack project",
+    "url": "https://zbt.de/en/?p=12492",
+    "opened": true
+   },
+   {
+    "title": "DOE technical targets for PEM fuel cell components",
+    "url": "https://www.energy.gov/cmei/fuels/doe-technical-targets-polymer-electrolyte-membrane-fuel-cell-components",
+    "opened": false
+   },
+   {
+    "title": "Electrochemical Society Interface, summer 2015, pages 45 to 49 (Toyota authors)",
+    "url": "https://www.electrochem.org/dl/interface/sum/sum15/sum15_p45_49.pdf",
+    "opened": false
+   },
+   {
+    "title": "Kobelco Technology Review No. 43: titanium bipolar plate material",
+    "url": "https://www.kobelco.co.jp/english/r-d/technology-review/pdf/no43/097-102.pdf",
+    "opened": false
+   },
+   {
+    "title": "SAE 2023-32-0138: nano carbon composite coating for titanium bipolar plates",
+    "url": "https://saemobilus.sae.org/papers/structure-properties-a-nano-carbon-composite-surface-coating-roll-roll-manufacturing-titanium-fuel-cell-bipolar-plates-2023-32-0138",
+    "opened": false
+   }
+  ],
+  "checker_note": "Corrected: titanium plates with a carbon coating have been in Toyota cars since 2014, so maturity is in service and evidence maker's claim (was lab and target). cargo_effect_kg lowered from [140, 180] to [100, 140]: about 1.03 kg of cargo per kg of system, with the stack taken as about half of F2's 769 kg system (est)."
+ },
+ {
+  "id": "FS-030",
+  "name": "Ultra-thin steel plates",
+  "breakthrough": "Plates of 50 to 75 micrometre stainless steel, which stretches and hardens well in forming, so thinner foil can match titanium's weight per cell at lower cost.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "fc",
+  "today_limit": "Steel is dense, so at 0.1 mm a cell's plates weigh 75% more than titanium ones.",
+  "mechanism": "Plate mass per area is density times thickness: 0.05 mm of steel weighs about 0.40 kg/m2 and 0.1 mm of titanium about 0.45. Steel's ductility lets it be drawn into channels at a thinner gauge. The coating, chromium nitride or carbon, must stop iron ions leaking, because iron helps form the radicals that attack the membrane (FS-014).",
+  "how": "316L or ferritic stainless foil of 50 to 75 micrometres, progressive stamping, laser welding, and a chromium nitride or carbon coating.",
+  "depends_on": [
+   "A coating that stops iron release",
+   "Enough stiffness to carry stack compression without buckling"
+  ],
+  "status": "We found no source in this pass for steel plates below 75 micrometres in a working stack.",
+  "evidence": "idea",
+  "gain": "Matches or beats titanium mass at lower cost (est).",
+  "cargo_effect_kg": [
+   80,
+   155
+  ],
+  "limits": "Chloride pitting through coating pinholes in salt air, foil handling and low stiffness.",
+  "conflicts": "Salt (FS-037). Iron ions (FS-014). Rival of FS-029.",
+  "our_side": "piggyback",
+  "prepare_now": "Same cell mass breakdown as FS-029.",
+  "free_test": "Compute with a plate-buckling formula the load a formed 50 micrometre channel can carry under stack compression, then compare with a published compression test of thin metal plates.",
+  "later_test": "None.",
+  "kill": "Coatings on 50 micrometre steel fail the DOE corrosion target after salt-fog exposure.",
+  "rights": "unknown",
+  "rights_note": "Cargo is compared with 0.1 mm coated steel. Not searched. Needs a patent lawyer's check.",
+  "maturity": "lab",
+  "earliest_year": 2029,
+  "sources": [
+   {
+    "title": "DOE technical targets for PEM fuel cell components",
+    "url": "https://www.energy.gov/cmei/fuels/doe-technical-targets-polymer-electrolyte-membrane-fuel-cell-components",
+    "opened": false
+   }
+  ],
+  "checker_note": "cargo_effect_kg capped to a stack 30 to 40% lighter (est), with the stack taken as about half of F2's 769 kg system; the old top ran beyond the mass of the plates."
+ },
+ {
+  "id": "FS-031",
+  "name": "Coated aluminium plates",
+  "breakthrough": "Aluminium plates, 40% lighter than titanium at the same thickness, made to survive the acid inside a cell by a coating with no pinholes.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "fc",
+  "today_limit": "Aluminium corrodes quickly in the wet, acid, oxidising cell. One pinhole starts a pit that releases aluminium ions, which poison the membrane.",
+  "mechanism": "At 2.7 g/cm3 aluminium is the lightest common plate metal. A coating in several layers, for example a nitride under carbon (est), blocks the acid and keeps contact resistance low, with each layer covering the pinholes of the one below. Corrosion runs under the coating from any defect, so coverage must be complete.",
+  "how": "Aluminium foil of 0.1 to 0.15 mm (est), formed and then coated in several vapour-deposited layers, or clad with a thin titanium skin by roll bonding.",
+  "depends_on": [
+   "Defect-free coatings over formed channels"
+  ],
+  "status": "Research topic; no source checked in this pass.",
+  "evidence": "idea",
+  "gain": "Plates 10 to 40% lighter than titanium foil (est), depending on the thickness aluminium needs.",
+  "cargo_effect_kg": [
+   115,
+   175
+  ],
+  "limits": "Salt, acid and voltage together make aluminium the worst case for corrosion. It fails by pitting through to the coolant.",
+  "conflicts": "Salt (FS-037). FS-014.",
+  "our_side": "piggyback",
+  "prepare_now": "None.",
+  "free_test": "Estimate the pinhole density that would release a membrane-damaging dose of aluminium ions over 20,000 hours from published corrosion currents, then compare with a published coated-aluminium plate test.",
+  "later_test": "None.",
+  "kill": "No coated aluminium plate meets the DOE corrosion target after 1,000 hours in a cell.",
+  "rights": "unknown",
+  "rights_note": "Cargo is compared with 0.1 mm coated steel. Not searched. Needs a patent lawyer's check.",
+  "maturity": "lab",
+  "earliest_year": 2034,
+  "sources": [],
+  "checker_note": "cargo_effect_kg capped to plates about 49 to 66% lighter than 0.1 mm steel, so a stack 30 to 45% lighter (est), with the stack taken as about half of F2's 769 kg system; the old top ran beyond the mass of the plates."
+ },
+ {
+  "id": "FS-032",
+  "name": "Thin graphite plates that salt cannot corrode",
+  "breakthrough": "Plates of resin-filled expanded graphite or carbon fibre thin enough to approach titanium's weight, which neither corrode nor release metal ions.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "fc",
+  "today_limit": "Graphite composite plates are usually over a millimetre thick (est) to be gas-tight and strong, which makes them heavy.",
+  "mechanism": "Carbon does not pit at cathode voltages the way metals do and releases no metal ions. Graphite composites weigh about 1.8 to 2.2 g/cm3 (est), so a 0.3 mm plate weighs about 0.6 kg/m2, close to two 0.1 mm titanium foils at 0.9. Expanded graphite foil pressed with resin, or carbon-fibre paper filled with resin, gives thin gas-tight sheets.",
+  "how": "Resin-filled expanded graphite of 0.2 to 0.4 mm (est) with embossed channels, or moulded carbon fibre with conductive filler.",
+  "depends_on": [
+   "Gas tightness at 0.2 to 0.4 mm"
+  ],
+  "status": "No source checked in this pass.",
+  "evidence": "idea",
+  "gain": "Immune to salt corrosion, with mass similar to titanium (est).",
+  "cargo_effect_kg": null,
+  "limits": "Brittle. Vibration and hard water landings may crack it.",
+  "conflicts": "Rival of FS-029.",
+  "our_side": "piggyback",
+  "prepare_now": "None.",
+  "free_test": "Compute plate mass per cell for 0.3 mm graphite and for two 0.1 mm titanium foils, predict a published graphite-plate stack's kW/kg, then compare with its stated weight.",
+  "later_test": "None.",
+  "kill": "No graphite plate below 0.5 mm passes vibration tests.",
+  "rights": "unknown",
+  "rights_note": "Not searched. Needs a patent lawyer's check.",
+  "maturity": "lab",
+  "earliest_year": 2030,
+  "sources": []
+ },
+ {
+  "id": "FS-033",
+  "name": "Smaller dead border around each cell",
+  "breakthrough": "Moving gas and coolant passages to two sides of the cell and narrowing the seals, so a larger share of every plate makes power.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "fc",
+  "today_limit": "Each cell has a border for passages, seals and flow spreading that carries plate weight but makes no power. We estimate 25 to 35% of plate area.",
+  "mechanism": "The second Mirai changed from passages on four sides to passages on two sides with counterflow (JSME page), which shortens the border. Seals moulded straight onto the plate or onto the membrane frame are narrower than separate gaskets.",
+  "how": "Two-sided passages, long narrow cells, injection-moulded seals on the plates and a thin frame film around the membrane.",
+  "depends_on": [
+   "Even air spreading across long cells (FS-027)"
+  ],
+  "status": "In service in the 2020 Mirai (JSME page, opened).",
+  "evidence": "maker's claim",
+  "gain": "Active share from about 70% to about 80% of plate area (est), so plate and seal mass per kilowatt falls by 10 to 13% (est).",
+  "cargo_effect_kg": [
+   20,
+   35
+  ],
+  "limits": "Long cells have more pressure drop and less even flow.",
+  "conflicts": "Pressure drop.",
+  "our_side": "both",
+  "prepare_now": "Choose a cell shape and size that fit the nacelle while keeping a high active share.",
+  "free_test": "From a published stack's stated active area and outer plate size, predict its mass with our cell breakdown before reading its weight, then record the miss.",
+  "later_test": "None.",
+  "kill": "Not needed: in service.",
+  "rights": "unknown",
+  "rights_note": "Toyota patents likely. Needs a patent lawyer's check.",
+  "maturity": "in service",
+  "earliest_year": 2020,
+  "sources": [
+   {
+    "title": "The second-generation Toyota fuel cell system (JSME award page, 2021)",
+    "url": "https://www.jsme.or.jp/english/about/awards/2021-2/award2021-nt2/",
+    "opened": true
+   },
+   {
+    "title": "Introducing the all-new Toyota Mirai (Toyota UK press release)",
+    "url": "https://media.toyota.co.uk/introducing-the-all-new-toyota-mirai/",
+    "opened": false
+   }
+  ]
+ },
+ {
+  "id": "FS-034",
+  "name": "Light end plates and band clamping",
+  "breakthrough": "Holding the stack together with thin composite end plates and straps instead of thick metal plates and tie rods.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "fc",
+  "today_limit": "A stack must be pressed evenly on every cell, at roughly 1 MPa (est). Thick aluminium or steel end plates and tie rods do this but add 5 to 15% of stack mass (est).",
+  "mechanism": "A domed end plate made of a stiff composite spreads the clamping load evenly, so it can be thinner. Straps around the stack carry tension in a continuous strip, which is lighter than rods. Disc springs keep the pressure as materials creep.",
+  "how": "Carbon-fibre end plates with a domed inner face, steel or aramid straps and spring packs, checked by finite element analysis for even pressure.",
+  "depends_on": [
+   "Creep data for membranes and seals at temperature"
+  ],
+  "status": "Not sourced in this pass.",
+  "evidence": "idea",
+  "gain": "About half the end hardware mass, 2 to 7% of stack mass (est).",
+  "cargo_effect_kg": [
+   10,
+   25
+  ],
+  "limits": "Composites creep, and uneven pressure causes hot spots.",
+  "conflicts": "None known.",
+  "our_side": "ours",
+  "prepare_now": "Model end plates in our structure program once it passes validation.",
+  "free_test": "With CalculiX on a laptop, predict the pressure spread across a published end plate design, then compare with the paper's pressure-film measurement.",
+  "later_test": "Print a small end plate and strap set and measure pressure with pressure-sensitive film (optional).",
+  "kill": "Pressure cannot be held within 10% of even with a lighter design.",
+  "rights": "unknown",
+  "rights_note": "Not searched. Needs a patent lawyer's check.",
+  "maturity": "lab",
+  "earliest_year": 2028,
+  "sources": []
+ },
+ {
+  "id": "FS-035",
+  "name": "Voltage ceiling that stops platinum dissolving",
+  "breakthrough": "Never letting cells rise above about 0.85 V, by drawing a minimum current at all times, which stops most platinum from dissolving.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "fc",
+  "today_limit": "Whenever a cell's voltage rises toward 0.9 to 1 V (idle, descent, taxi) and falls again, the platinum surface oxidises and reduces, and some platinum dissolves. It redeposits on larger particles or inside the membrane.",
+  "mechanism": "Platinum oxide forms at high voltage and is removed at low voltage, and platinum dissolves mostly during these changes, so every swing across that range costs platinum (Cui and co-workers, 2020, discuss dissolution in Pt-Co electrodes). Keeping the cathode below about 0.85 V (est) and never at open circuit avoids most swings.",
+  "how": "The power network sets a minimum stack current. At idle the extra power goes to a small battery, heaters or a resistor, or the air flow is reduced to pull the voltage down. Module staging (FB-021) keeps the running modules at moderate voltage.",
+  "depends_on": [
+   "A small buffer battery or dump load (power network subject)",
+   "Stack control"
+  ],
+  "status": "Voltage limiting is reported in vehicle systems; not checked in this pass.",
+  "evidence": "measured, source not read",
+  "gain": "Avoids an estimated 2 to 5% of end-of-life voltage loss.",
+  "cargo_effect_kg": [
+   25,
+   60
+  ],
+  "limits": "The minimum current wastes some hydrogen in descent, and part-load efficiency drops slightly.",
+  "conflicts": "AP-025 left the takeoff battery out, so a small buffer or dump load is needed.",
+  "our_side": "ours",
+  "prepare_now": "Add a voltage ceiling to the flight power schedule in our model and count the energy it wastes.",
+  "free_test": "From published platinum dissolution rates against upper voltage, predict platinum loss for our flight cycle with and without a 0.85 V ceiling.",
+  "later_test": "None.",
+  "kill": "None expected: it is a cheap control.",
+  "rights": "unknown",
+  "rights_note": "Many control patents exist; a minimum-load rule is old practice. Needs a patent lawyer's check.",
+  "maturity": "ground demo",
+  "earliest_year": 2028,
+  "sources": [
+   {
+    "title": "Cui et al. (2020), Mitigating metal dissolution and redeposition of Pt-Co catalysts in PEM fuel cells, J. Electrochem. Soc.",
+    "url": "https://doi.org/10.1149/1945-7111/ab8407",
+    "opened": false
+   }
+  ],
+  "checker_note": "Merged FB-022 (the same 0.85 V ceiling). cargo_effect_kg recomputed at about 1.7 kg per mV of cell voltage (47 kg per 2 points of efficiency, with 52% at about 0.72 V per cell): 2 to 5% of about 0.72 V is 14 to 36 mV, or 25 to 60 kg."
+ },
+ {
+  "id": "FS-037",
+  "name": "Keeping sea salt out of the cells, and washing it out",
+  "breakthrough": "A cathode air path that stops sea salt reaching the cells, and a flushing routine that puts back the protons that sodium has displaced, so a fuel cell stack can work on a flying boat.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "operations",
+  "today_limit": "Sea spray and salt haze carry sodium and chloride. Sodium ions take the place of protons on the ionomer's acid groups, which lowers proton conduction, and chloride sticks to platinum, blocks oxygen sites and helps platinum dissolve. One marine study reported a 60% loss in 48 hours from salt vapour in an open-air-cooled stack, and partial recovery by washing with water (search abstract, not opened).",
+  "mechanism": "The acid groups hold sodium more tightly than protons, so even a small salt dose displaces protons over time, and recovery needs acid or plenty of pure water to swap them back. Chloride binds to platinum more strongly than water and oxygen fragments do, so it blocks the reaction until product water at high current rinses it off.",
+  "how": "Air intake high on the nacelle, away from spray. Vane separators and a coalescing filter, plus a chemical filter for sulfur dioxide from ship exhaust in harbours. A scheduled flush with deionised water after salt exposure. Filter pressure loss counted in compressor power.",
+  "depends_on": [
+   "Intake position on the airframe",
+   "FS-028 clean water if evaporative cooling is used",
+   "Filter pressure loss in the fuel cell system sums"
+  ],
+  "status": "Marine fuel cell studies and a 2025 review of PEM fuel cells in salt spray (not opened).",
+  "evidence": "measured",
+  "gain": "Keeps salt losses small; not quantified.",
+  "cargo_effect_kg": null,
+  "limits": "Filters add weight and pressure loss, and heavy spray during a water takeoff may overwhelm them.",
+  "conflicts": "Compressor power. FS-010 is more sensitive to salt. Aluminium and steel plates (FS-030, FS-031) are more exposed to chloride.",
+  "our_side": "ours",
+  "prepare_now": "Place the cathode air intake in the nacelle above the spray zone, and reserve room and pressure loss for a filter box.",
+  "free_test": "Compute the salt mass reaching the cathode per flight from published sea-salt haze concentrations and our air flow (about 8,200 kg/h at full power, est), then compare with the salt doses that caused losses in published tests.",
+  "later_test": "A single cell in salt fog, as proposed in our propulsion report.",
+  "kill": "A filtered salt dose still causes more than 5% loss in 500 hours.",
+  "rights": "unknown",
+  "rights_note": "Air filtration for fuel cells is widely published; specific filters may be patented. Needs a patent lawyer's check.",
+  "maturity": "lab",
+  "earliest_year": 2028,
+  "sources": [
+   {
+    "title": "Review of PEM fuel cells in marine salt spray, Journal of Marine Science and Engineering (2025), DOAJ record",
+    "url": "https://doaj.org/article/6ea79af1692c466491a3da4f4e7f6aa7",
+    "opened": false
+   },
+   {
+    "title": "Propulsion think tank, report 2: engines, fuel cells, motors and heat (this repository)",
+    "url": "docs/research/propulsion-think-tank/2-power-conversion-and-motors.md",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "FS-038",
+  "name": "Hydroxide-carrying cells without platinum",
+  "breakthrough": "Cells that carry hydroxide ions instead of protons, so the cathode can use iron or silver and the plates can be bare nickel or steel.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "supply",
+  "today_limit": "Acid cells need platinum and coated plates.",
+  "mechanism": "In alkaline conditions oxygen is reduced readily on non-precious metals, and metals such as nickel do not corrode. Hydroxide ions move through a membrane carrying fixed ammonium groups (an anion exchange membrane). Adabi and co-workers (2021) reported over 1 W/cm2 on hydrogen and air with a commercial iron cathode in such a cell. The weak points are carbon dioxide from the air, which turns hydroxide into carbonate that conducts poorly, attack on the ammonium groups above about 80 degrees C, and water made at the anode that must reach the cathode.",
+  "how": "A membrane of 20 to 30 micrometres (est), an iron or silver cathode, a palladium or nickel-based anode, and a carbon dioxide scrubber on the air.",
+  "depends_on": [
+   "Removing carbon dioxide from the air",
+   "Membranes stable above 80 degrees C"
+  ],
+  "status": "Lab: over 1 W/cm2 on hydrogen and air (2021). A platinum-free palladium anode ran 200 hours with record stability (2024, search summary).",
+  "evidence": "measured, source not read",
+  "gain": "No platinum, and cheaper plates.",
+  "cargo_effect_kg": null,
+  "limits": "Carbonate, membrane life and anode flooding.",
+  "conflicts": "Scrubber mass.",
+  "our_side": "piggyback",
+  "prepare_now": "None.",
+  "free_test": "Predict the voltage loss from carbonate at about 420 ppm of carbon dioxide with a published carbonate model, then compare with published tests on air.",
+  "later_test": "None.",
+  "kill": "No such cell lasts 2,000 hours on air by 2032.",
+  "rights": "unknown",
+  "rights_note": "Not searched. Needs a patent lawyer's check.",
+  "maturity": "lab",
+  "earliest_year": 2035,
+  "sources": [
+   {
+    "title": "Adabi et al. (2021), High-performing commercial Fe-N-C cathode electrocatalyst for anion-exchange membrane fuel cells, Nature Energy",
+    "url": "https://doi.org/10.1038/s41560-021-00878-7",
+    "opened": false
+   },
+   {
+    "title": "Platinum-free Pd/C-CeO2 anode for anion-exchange membrane fuel cells, J. Mater. Chem. A (2024)",
+    "url": "https://pubs.rsc.org/en/content/articlelanding/2024/ta/d3ta07065d",
+    "opened": false
+   }
+  ]
+ },
+ {
+  "id": "FS-039",
+  "name": "Proton-carrying ceramic cells at 500 degrees C",
+  "breakthrough": "A ceramic cell that carries protons at 400 to 600 degrees C, so its heat leaves hot enough for a tiny radiator or a turbine, while still allowing steel parts and quicker starts than oxide-ion ceramics.",
+  "serves": [
+   "F2",
+   "F3",
+   "H1"
+  ],
+  "parameter": "fc_temp_c",
+  "today_limit": "Ordinary solid oxide cells carry oxide ions and need 700 to 900 degrees C, which forces costly materials, slow starts and cracking. Polymer cells give heat at only 80 to 160 degrees C.",
+  "mechanism": "Barium cerate-zirconate doped with yttrium and ytterbium (BZCYYb) takes up water as hydroxide defects, and protons hop between oxygen ions over a lower energy barrier than oxide ions face, so it conducts well at about 500 degrees C. Water forms at the air side, so the hydrogen is not diluted. Duan and co-workers (2015) and Choi and co-workers (2018) reported high power at 500 degrees C.",
+  "how": "A thin electrolyte of 10 to 15 micrometres (est) on a nickel-ceramic support, an air electrode that conducts protons, oxide ions and electrons, sintering at about 1,400 degrees C (est), and stainless steel interconnects.",
+  "depends_on": [
+   "Sintering without losing barium",
+   "Surviving heat cycles"
+  ],
+  "status": "Lab: over 500 mW/cm2 at 500 degrees C (Choi 2018). About 0.75 W/cm2 at 450 degrees C in a later paper (search summary, not opened).",
+  "evidence": "measured, source not read",
+  "gain": "Heat leaves at 400 to 600 degrees C. Radiator scaling alone would be worth about 168 kg over 90 degrees C at 500 degrees C (est), if power per kilogram matched, which it does not today.",
+  "cargo_effect_kg": null,
+  "limits": "Power per kilogram far below polymer cells, brittle, and slow to heat.",
+  "conflicts": "Cracks with frequent cycles. Rival of FS-040.",
+  "our_side": "piggyback",
+  "prepare_now": "None.",
+  "free_test": "Predict the electrolyte's resistive loss at 500 degrees C from published conductivity and thickness, then compare with the 2018 paper's measured resistance.",
+  "later_test": "None.",
+  "kill": "No such stack above 0.5 kW/kg by 2035.",
+  "rights": "unknown",
+  "rights_note": "University patents likely. Needs a patent lawyer's check.",
+  "maturity": "lab",
+  "earliest_year": 2038,
+  "sources": [
+   {
+    "title": "Duan et al. (2015), Readily processed protonic ceramic fuel cells with high performance at low temperatures, Science",
+    "url": "https://doi.org/10.1126/science.aab3987",
+    "opened": false
+   },
+   {
+    "title": "Choi et al. (2018), Exceptional power density and stability at intermediate temperatures in protonic ceramic fuel cells, Nature Energy",
+    "url": "https://doi.org/10.1038/s41560-017-0085-9",
+    "opened": false
+   },
+   {
+    "title": "Yang et al. (2009), Enhanced sulfur and coking tolerance of a mixed ion conductor for SOFCs: BaZr0.1Ce0.7Y0.2-xYbxO3, Science",
+    "url": "https://doi.org/10.1126/science.1174811",
+    "opened": false
+   }
+  ]
+ },
+ {
+  "id": "FS-040",
+  "name": "Printed one-piece ceramic cells",
+  "breakthrough": "A solid oxide cell printed as one ceramic piece in a gyroid shape, so metal interconnects and seals disappear and power per kilogram rises several times.",
+  "serves": [
+   "H1",
+   "K2"
+  ],
+  "parameter": "fc",
+  "today_limit": "In ordinary solid oxide stacks the metal interconnects and housing make up over 75% of the weight (EurekAlert, cited in our propulsion report).",
+  "mechanism": "A gyroid is a continuous curved surface that divides space into two interwoven channel networks, so fuel and air flow on either side of one thin ceramic wall with a large area in a small volume. Printing the electrolyte and supports together removes interconnects, and the curved shape spreads heat stress. Zhou and co-workers (2025) reported over 1 W per gram at cell level (cited in our propulsion report).",
+  "how": "Print a ceramic-filled resin by stereolithography, sinter it, then add electrodes by infiltration (est).",
+  "depends_on": [
+   "Collecting current from a one-piece cell",
+   "Surviving heat cycles",
+   "Sealing at the gas connections"
+  ],
+  "status": "Lab (2025, Nature Energy).",
+  "evidence": "measured",
+  "gain": "Over 1 W per gram at cell level. A system might reach about 0.33 kW/kg if the rest weighs twice the cell (our propulsion report).",
+  "cargo_effect_kg": null,
+  "limits": "Slow start, cracking and 700 to 800 degrees C operation.",
+  "conflicts": "Salt air peeled a solid oxide electrode in long tests (our propulsion report).",
+  "our_side": "piggyback",
+  "prepare_now": "Watch only.",
+  "free_test": "Predict the cell's power per gram from its wall thickness, area per volume and published power per area, then compare with the paper.",
+  "later_test": "None.",
+  "kill": "No printed system above 1 kW/kg by 2035.",
+  "rights": "unknown",
+  "rights_note": "Patent filings not checked. Needs a patent lawyer's check.",
+  "maturity": "lab",
+  "earliest_year": 2037,
+  "sources": [
+   {
+    "title": "Zhou et al. (2025), Monolithic gyroidal solid oxide cells by additive manufacturing, Nature Energy",
+    "url": "https://doi.org/10.1038/s41560-025-01811-y",
+    "opened": false
+   },
+   {
+    "title": "EurekAlert: DTU 3D-printed solid oxide cell news release",
+    "url": "https://www.eurekalert.org/news-releases/1098626",
+    "opened": false
+   },
+   {
+    "title": "Propulsion think tank, report 2: engines, fuel cells, motors and heat (this repository)",
+    "url": "docs/research/propulsion-think-tank/2-power-conversion-and-motors.md",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "FS-041",
+  "name": "Solid oxide fuel electrodes that tolerate kerosene",
+  "breakthrough": "A solid oxide fuel electrode that runs on kerosene-derived gas, or even straight hydrocarbons, without carbon build-up or sulfur poisoning, opening a fuel cell and turbine hybrid for the kerosene Sea Duck.",
+  "serves": [
+   "K1",
+   "K2"
+  ],
+  "parameter": "turbine_fuel",
+  "today_limit": "Nickel fuel electrodes grow carbon filaments from hydrocarbons and lose activity at a few parts per million of sulfur.",
+  "mechanism": "Copper conducts electrons but does not grow carbon, and ceria oxidises hydrocarbons and resists sulfur (Park, Vohs and Gorte, 2000). BZCYYb takes up water and uses it to clear carbon and sulfur from nickel (Yang and co-workers, 2009).",
+  "how": "A copper-ceria electrode made by filling a porous zirconia scaffold, or a nickel-BZCYYb electrode, fed with desulfurised jet fuel.",
+  "depends_on": [
+   "A kerosene reformer or direct feed",
+   "FS-042 turbine integration"
+  ],
+  "status": "Lab (2000, 2009).",
+  "evidence": "measured",
+  "gain": "Not modelled. NASA's FUELEAP study gave 302 W/kg and 62% on diesel at 120 kW (model, in our propulsion report).",
+  "cargo_effect_kg": null,
+  "limits": "Low power per kilogram. Jet fuel sulfur must be removed.",
+  "conflicts": "Heavier than the turboprop alone.",
+  "our_side": "piggyback",
+  "prepare_now": "Keep a hybrid option open in K2 layouts only if a complete system near 1 kW/kg appears.",
+  "free_test": "Scale FUELEAP's published power per kilogram to 850 kW and check our propulsion report's figure of about 2,800 kg.",
+  "later_test": "None.",
+  "kill": "As in our propulsion report: no complete system at 0.8 kW/kg or better.",
+  "rights": "unknown",
+  "rights_note": "The 2000 work is public, and patents from then should have expired. BZCYYb patents may still run. Needs a patent lawyer's check.",
+  "maturity": "lab",
+  "earliest_year": 2036,
+  "sources": [
+   {
+    "title": "Park, Vohs and Gorte (2000), Direct oxidation of hydrocarbons in a solid-oxide fuel cell, Nature",
+    "url": "https://doi.org/10.1038/35005040",
+    "opened": false
+   },
+   {
+    "title": "Yang et al. (2009), Enhanced sulfur and coking tolerance of a mixed ion conductor for SOFCs: BaZr0.1Ce0.7Y0.2-xYbxO3, Science",
+    "url": "https://doi.org/10.1126/science.1174811",
+    "opened": false
+   },
+   {
+    "title": "NASA FUELEAP solid oxide fuel cell aircraft study",
+    "url": "https://ntrs.nasa.gov/api/citations/20190033418/downloads/20190033418.pdf",
+    "opened": false
+   },
+   {
+    "title": "Propulsion think tank, report 2: engines, fuel cells, motors and heat (this repository)",
+    "url": "docs/research/propulsion-think-tank/2-power-conversion-and-motors.md",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "FS-042",
+  "name": "Solid oxide cells between compressor and turbine",
+  "breakthrough": "A pressurised solid oxide stack placed between the compressor and turbine of the engine, so fuel first makes electricity in the cells and their hot exhaust then drives the turbine.",
+  "serves": [
+   "H1",
+   "K2"
+  ],
+  "parameter": "turbine_fuel",
+  "today_limit": "A turboprop turns about a quarter of its fuel energy into shaft power (24%, est in our propulsion report).",
+  "mechanism": "Compressed air enters the hot stack, where the cells convert part of the fuel at high efficiency. The unused fuel and hot exhaust then burn and expand in the turbine. Higher pressure raises cell voltage. NASA's FUELEAP study estimated 62% efficiency on diesel at 120 kW (model).",
+  "how": "Ceramic stacks in a pressure vessel within the engine, kept warm between flights, with the turbine providing takeoff power alone, as our propulsion report suggests.",
+  "depends_on": [
+   "FS-040 or FS-039 light cells",
+   "FS-041 for kerosene"
+  ],
+  "status": "Studies and a part-hardware demonstrator (DLR FlyECO, readiness level 3 of 9, per our propulsion report).",
+  "evidence": "study",
+  "gain": "Fuel savings could exceed 10% if the weight allowed (est). Not modelled.",
+  "cargo_effect_kg": null,
+  "limits": "Weight, start time and cracking.",
+  "conflicts": "Weight.",
+  "our_side": "piggyback",
+  "prepare_now": "Watch only, as our propulsion report advises.",
+  "free_test": "Predict FUELEAP's efficiency with a simple cycle model (cell voltage, fuel use and turbine efficiency) and compare with NASA's published 62%.",
+  "later_test": "None.",
+  "kill": "No complete system at 0.8 kW/kg by 2035.",
+  "rights": "unknown",
+  "rights_note": "Not searched. Needs a patent lawyer's check.",
+  "maturity": "lab",
+  "earliest_year": 2040,
+  "sources": [
+   {
+    "title": "NASA FUELEAP solid oxide fuel cell aircraft study",
+    "url": "https://ntrs.nasa.gov/api/citations/20190033418/downloads/20190033418.pdf",
+    "opened": false
+   },
+   {
+    "title": "DLR FlyECO project page",
+    "url": "https://www.dlr.de/en/el/research-and-transfer/projects/current-projects/flyeco",
+    "opened": false
+   },
+   {
+    "title": "Propulsion think tank, report 2: engines, fuel cells, motors and heat (this repository)",
+    "url": "docs/research/propulsion-think-tank/2-power-conversion-and-motors.md",
+    "opened": true
+   }
+  ]
+ }
+]

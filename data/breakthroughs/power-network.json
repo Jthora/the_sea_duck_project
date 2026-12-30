@@ -1,0 +1,1996 @@
+[
+ {
+  "id": "EN-001",
+  "name": "Bipolar DC bus with an earthed midpoint",
+  "breakthrough": "Each conductor sits at only half the bus voltage from the airframe, so a bus of plus and minus 270 V never reaches the lowest voltage at which air can spark, at any height.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "safety",
+  "today_limit": "A single-ended bus puts the whole voltage between one conductor and the earthed structure. At 5,400 m the air pressure is about 51 kPa (standard atmosphere, our sum), so tiny air gaps in or around insulation start partial discharges at a lower voltage than at sea level. A partial discharge is a small spark inside or along insulation that does not bridge the whole gap but slowly eats the plastic. Raising the voltage to save copper makes this worse.",
+  "mechanism": "Paschen's law says the spark voltage of a gas gap depends on pressure times gap width, and for air it has a minimum of about 300 to 330 V (textbook value). Below that peak voltage, no gap of any size at any pressure can start a discharge. Earthing the midpoint of the DC link through a resistor splits the bus into a plus pole and a minus pole, so each pole is only half the bus voltage from structure while the motors still see the full voltage. At plus and minus 270 V each pole stays below the minimum. The gap between the two poles still sees 540 V, so the poles run in separate screened cables or are kept apart by solid insulation with no air.",
+  "how": "Fuel cell boost converters (FB-032) with a split DC-link capacitor whose midpoint goes to structure through a high-value resistor of about 1 to 10 kilohm (est), so a first pole-to-structure fault draws little current. Each pole in its own cable with an earthed screen (EN-003), so each insulation layer sees only the pole voltage. At plus and minus 270 V, F2's 2,308 kW means about 4,270 A in total (our sum), which makes cables heavy, so the same scheme is also worth using at plus and minus 540 V, where stress per pole is halved but no longer below the Paschen minimum. At 5,400 m the gap at the Paschen minimum is about 15 micrometres, against 7.5 at sea level (our sums).",
+  "depends_on": [
+   "FB-032",
+   "EN-003",
+   "EN-023",
+   "EM-033"
+  ],
+  "status": "Boeing's 787 converts generator power into plus and minus 270 V DC for its largest loads, in airline service since 2011 (Boeing AERO magazine, search summary, not opened). We found no aircraft bipolar bus above plus and minus 270 V.",
+  "evidence": "measured, source not read",
+  "gain": "Halves insulation stress to structure at any line voltage. At plus and minus 270 V, discharge to structure is ruled out by physics, apart from switching overshoot.",
+  "cargo_effect_kg": [
+   0,
+   30
+  ],
+  "limits": "Switching overshoot of perhaps 20 to 30% (est) can lift a 270 V pole above 330 V for a few nanoseconds, so filters are still needed. A pole-to-pole short is more severe than a pole-to-structure one. Unequal loads on the two poles drift the midpoint, which a balancing circuit must hold.",
+  "conflicts": "A fully floating network (EN-023) makes the opposite trade, and a high-value midpoint resistor sits between the two. Separate pole cables enlarge the loop that lightning can couple into (EN-032) unless they run side by side.",
+  "our_side": "ours",
+  "prepare_now": "Draw F2's network with a split DC link and list every point where a pole meets structure, including connectors and terminals.",
+  "free_test": "From Paschen's law and the gap geometry of a published low-pressure discharge test on aircraft wire (for example the Cardiff or Manchester Metropolitan work), predict the inception voltage at the stated pressure, save it, and then read the measured value.",
+  "later_test": "Put a screened cable sample at plus and minus 270 V in a bell jar pumped to 51 kPa and look for discharges with a high-frequency current probe.",
+  "kill": "Discharges seen on a plus and minus 270 V screened sample at 51 kPa and 85 C (est hot case), or a balancing circuit that weighs more than the insulation it saves.",
+  "rights": "open",
+  "rights_note": "Bipolar DC links and Paschen's law are old public work, and plus and minus 270 V DC flies on the 787. Particular balancing circuits may be patented. Needs a patent lawyer's check.",
+  "maturity": "in service",
+  "earliest_year": 2028,
+  "sources": [
+   {
+    "title": "Wikipedia: Paschen's law",
+    "url": "https://en.wikipedia.org/wiki/Paschen%27s_law",
+    "opened": false
+   },
+   {
+    "title": "Boeing AERO magazine, fourth quarter 2007: 787 no-bleed systems (copy on Scribd)",
+    "url": "https://www.scribd.com/document/346499088/787-AERO-Q407-article2-pdf",
+    "opened": false
+   },
+   {
+    "title": "Manchester Metropolitan University: partial discharge investigation under low air pressure and variable frequency for more electric aircraft",
+    "url": "https://e-space.mmu.ac.uk/633952/9/Partial%20Discharge%20Investigation%20under%20Low%20Air%20Pressure%20and%20Variable%20Frequency%20for%20More%20electric%20aircraft.pdf",
+    "opened": false
+   },
+   {
+    "title": "Cardiff University: performance evaluation of aeronautical cables in semi-coaxial geometries, a new partial discharge test approach",
+    "url": "https://orca.cardiff.ac.uk/175413/1/Performance%20Evaluation%20of%20Aeronautical%20Cables%20in%20Semi%20-%20Coaxial%20Geometries%20-%20A%20Novel%20Test%20Approach%20PP.pdf",
+    "opened": false
+   }
+  ]
+ },
+ {
+  "id": "EN-002",
+  "name": "Network voltage chosen by a whole-network weight sum",
+  "breakthrough": "Pick the DC voltage that makes cables, insulation, switches, filters and converters lightest together, instead of copying 270 V from airliners or 800 V from cars.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "empty weight",
+  "today_limit": "AP-025 counts cables and switches as 0.05 kg per kW of fuel cell power, which is 115 kg in F2 (crossover.py, est). Cable weight falls as voltage rises, but insulation, creepage distance, breaker size and the number of transistors in series rise. Nobody has published where the minimum sits for a 2.3 MW aircraft with short cables flying at 5,400 m.",
+  "mechanism": "Conductor mass for a fixed loss scales roughly as one over voltage. Insulation thickness grows with voltage once the electric field, not handling, sets it. Semiconductor mass rises in steps at the 650, 1,200, 1,700 and 3,300 V device ratings, because more devices go in series. The sum has a minimum. F2's cables are short: a 600 kW tie between nacelles about 10.9 m apart (concept proportions, est) weighs about 21 kg in aluminium at 800 V, 11 kg at 1,500 V and 6 kg at 3,000 V (our sums at 3 A/mm2 with 40% for insulation). So in F2 switches and converters may set the optimum more than cables do.",
+  "how": "A Python weight model with cable per metre from current density and insulation field, breakers and contactors per ampere and per kilovolt, DC-link capacitors per joule stored, filter magnetics, and converter device count. Run it at 540, 800, 1,080 (plus and minus 540), 1,500 and 3,000 V with cable lengths from the concept drawing. Every coefficient sourced or marked est.",
+  "depends_on": [
+   "EN-001",
+   "EN-010",
+   "EN-017",
+   "EN-020",
+   "FB-032",
+   "ELE-010"
+  ],
+  "status": "Chowdhury and Ghassemi (arXiv, April 2026) tested medium-voltage DC aircraft cable at 18.8 kPa: a layered insulation one-tenth as thick as the standard cable's withstood more than 20 kV, against below 5 kV for the standard cable (abstract, opened). We found no published weight optimum for a network of F2's size.",
+  "evidence": "study",
+  "gain": "Perhaps 10 to 40% off the 115 kg cables-and-switches allowance (est), if the best voltage differs from the one we would otherwise copy.",
+  "cargo_effect_kg": [
+   10,
+   50
+  ],
+  "limits": "Above about 1,000 V many aircraft parts (connectors, contactors, sensors) have no qualified product, so the practical optimum may be set by what exists. Salt and damp need longer creepage at higher voltage (EN-006).",
+  "conflicts": "Higher voltage raises discharge risk (EN-003, EN-007). Fuel cell stacks wired straight to the drives (FB-034) tie the bus voltage to the stack voltage.",
+  "our_side": "ours",
+  "prepare_now": "Write the weight model and keep the bus voltage as a variable in the AP-026 parts list instead of the fixed 0.05 kg/kW.",
+  "free_test": "Predict the cable and switch mass of a published aircraft electric network study that states its voltage and power, save the prediction, then read the study's own figure.",
+  "later_test": "None needed beyond tests of the chosen parts.",
+  "kill": "If the model shows less than 10 kg between the best and worst voltage, stop optimising and use the voltage with the best qualified parts.",
+  "rights": "open",
+  "rights_note": "A weight sum is engineering method. Publish it with a date.",
+  "maturity": "idea",
+  "earliest_year": 2027,
+  "sources": [
+   {
+    "title": "crossover.py, which counts cables and switches at 0.05 kg per kW of fuel cell power (this repository)",
+    "url": "analysis/AP-025_propulsion-crossover/crossover.py",
+    "opened": true
+   },
+   {
+    "title": "Chowdhury and Ghassemi 2026: MVDC aircraft cables using micro-multilayer insulation under low-pressure conditions (arXiv 2604.10238)",
+    "url": "https://arxiv.org/abs/2604.10238",
+    "opened": true
+   },
+   {
+    "title": "AP-026: a hydrogen Sea Duck designed for the breakthroughs (this repository)",
+    "url": "analysis/AP-026_breakthrough-sea-duck/README.md",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "EN-003",
+  "name": "Cables with bonded semiconducting screens",
+  "breakthrough": "A thin, slightly conducting layer bonded to both faces of the insulation keeps the whole electric field inside solid plastic, so no air gap along the cable sees voltage at any height.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "safety",
+  "today_limit": "Ordinary aircraft wire has insulation around a stranded conductor, with air trapped between the strands and between the wire and anything nearby. At 51 kPa those air pockets start discharges at a lower voltage (EN-001). Thicker insulation helps only slowly, because the air gap still carries part of the field.",
+  "mechanism": "In medium-voltage ground cables a semiconducting layer (polymer filled with carbon black) is extruded onto the conductor, then the insulation, then a second semiconducting layer, all bonded together. The inner layer turns the bumpy strand surface into a smooth cylinder at conductor voltage. The outer layer, earthed through a thin metal screen, holds the outside of the insulation at zero. The field then exists only inside void-free solid insulation, and the air outside the screen sees none, so pressure no longer matters.",
+  "how": "Aluminium or copper conductor (EN-010), inner semiconducting layer about 0.3 to 0.5 mm, silicone or cross-linked polyethylene insulation about 1 to 2 mm for 1 to 3 kV (est), outer semiconducting layer, a copper or aluminium foil screen with drain wire, and a fluoropolymer jacket (EN-005). Made in one pass by triple extrusion, as ground cable is. Each end needs a stress cone, a shaped rubber piece that spreads the field where the screen stops.",
+  "depends_on": [
+   "EN-005",
+   "EN-008",
+   "EN-010",
+   "ELE-009"
+  ],
+  "status": "Triple-extruded screened cable is standard in ground medium-voltage networks (Wikipedia, high-voltage cable, not opened). The 2026 arXiv test of aircraft medium-voltage DC cable at 18.8 kPa used layered insulation instead (abstract, opened). We found no screened cable flown on an aircraft propulsion network.",
+  "evidence": "measured",
+  "gain": "Makes the cable's discharge onset independent of air pressure, so it depends only on its solid insulation (est).",
+  "cargo_effect_kg": [
+   -10,
+   15
+  ],
+  "limits": "Every joint and termination must be made void-free, and that is where ground cables usually fail. Fast inverter edges would drive current in the screen, so keep these cables DC only (EM-032). Polyethylene softens above about 90 C, so hot nacelles need silicone or fluoropolymer versions.",
+  "conflicts": "The screen and semiconducting layers add perhaps 10 to 20% to cable mass (est). Rival to sealed ducts (EN-007) and to layered films (ELE-009).",
+  "our_side": "both",
+  "prepare_now": "Mark every high-power run in the F2 drawing as screened and DC only, and leave room for stress cones at each end.",
+  "free_test": "In a 2D field model on a laptop (for example FEniCS or Elmer), compute the voltage across the air gap next to a stranded conductor with and without screens at 1.5 kV, predict discharge onset at 51 kPa from Paschen's law, and compare the unscreened case with a published low-pressure cable test.",
+  "later_test": "Test a short length of screened ground cable in a vacuum jar for discharges.",
+  "kill": "Terminations that discharge at 51 kPa below 1.5 times working voltage after repeated attempts, or cable too stiff to route in the nacelle.",
+  "rights": "open",
+  "rights_note": "Semiconducting screens are 1960s public practice for ground cables. Particular compounds may be patented. Needs a patent lawyer's check.",
+  "maturity": "ground demo",
+  "earliest_year": 2029,
+  "sources": [
+   {
+    "title": "Wikipedia: High-voltage cable",
+    "url": "https://en.wikipedia.org/wiki/High-voltage_cable",
+    "opened": false
+   },
+   {
+    "title": "Chowdhury and Ghassemi 2026: MVDC aircraft cables using micro-multilayer insulation under low-pressure conditions (arXiv 2604.10238)",
+    "url": "https://arxiv.org/abs/2604.10238",
+    "opened": true
+   },
+   {
+    "title": "Cardiff University: performance evaluation of aeronautical cables in semi-coaxial geometries, a new partial discharge test approach",
+    "url": "https://orca.cardiff.ac.uk/175413/1/Performance%20Evaluation%20of%20Aeronautical%20Cables%20in%20Semi%20-%20Coaxial%20Geometries%20-%20A%20Novel%20Test%20Approach%20PP.pdf",
+    "opened": false
+   }
+  ]
+ },
+ {
+  "id": "EN-004",
+  "name": "Insulating films filled with ceramic nanoparticles",
+  "breakthrough": "Films loaded with nanoscale alumina or silica survive partial discharge many times longer, as a backstop where a brief discharge cannot be designed out.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "safety",
+  "today_limit": "Plain polyimide or polyester films erode under continuous discharge, because electrons and ions break their carbon chains. In switching overshoot or after damage, a network free of discharge can briefly have some.",
+  "mechanism": "Ceramic particles are not broken down by discharge. As the polymer between them erodes, a layer of particles builds up on the surface and shields the polymer below. The particles also trap charge and block the branching damage channels, called electrical trees, that grow from a defect.",
+  "how": "Polyimide film loaded with roughly 10 to 20% by weight of nano alumina (est), as in films sold for inverter-fed motor wire, used as the inner tape of cables and as busbar insulation.",
+  "depends_on": [
+   "ELE-009",
+   "EN-003",
+   "EN-009"
+  ],
+  "status": "Corona-resistant polyimide films have been sold for inverter-fed motor wire since the 1990s (from memory, not checked). A University of Bologna paper discusses the hazard of corona-resistant materials in aerospace, as they can hide discharge that should be found and fixed (title from search, not opened).",
+  "evidence": "measured, source not read",
+  "gain": "Longer life where discharge happens briefly. It is a margin, not permission to run with discharge.",
+  "cargo_effect_kg": null,
+  "limits": "Fillers can reduce toughness and raise moisture uptake. Aviation practice aims for no discharge at all, so a resistant film may only delay a failure.",
+  "conflicts": "Reduces the signal that discharge monitoring (EN-009) relies on.",
+  "our_side": "piggyback",
+  "prepare_now": "Design for no discharge first (EN-001, EN-003) and specify filled film only as a second layer.",
+  "free_test": "From a published erosion-depth measurement for filled and unfilled polyimide, predict how long a 25 micrometre film lasts under a given discharge rate, then read the paper's life curve.",
+  "later_test": "None planned.",
+  "kill": "A certifying authority that requires zero discharge in all conditions, so the film earns no credit.",
+  "rights": "unknown",
+  "rights_note": "Commercial films are covered by makers' patents, some probably expired. Inorganic fillers in insulation are old public work. Needs a patent lawyer's check.",
+  "maturity": "in service",
+  "earliest_year": 2027,
+  "sources": [
+   {
+    "title": "University of Bologna: the challenges of reliable dielectrics in modern aerospace applications, the hazard of corona resistant materials",
+    "url": "https://cris.unibo.it/retrieve/022772e1-4901-4719-8832-0b4aa30edac4/The_Challenges_of_Reliable_Dielectrics_in_Modern_Aerospace_Applications_The_Hazard_of_Corona_Resistant_Materials.pdf",
+    "opened": false
+   },
+   {
+    "title": "Manchester Metropolitan University: partial discharge investigation under low air pressure and variable frequency for more electric aircraft",
+    "url": "https://e-space.mmu.ac.uk/633952/9/Partial%20Discharge%20Investigation%20under%20Low%20Air%20Pressure%20and%20Variable%20Frequency%20for%20More%20electric%20aircraft.pdf",
+    "opened": false
+   }
+  ]
+ },
+ {
+  "id": "EN-005",
+  "name": "Insulation that leaves no carbon track after an arc",
+  "breakthrough": "Wire insulation that turns to gas, not to carbon, when an arc touches it, so a fault arc cannot creep along a bundle into the other network section.",
+  "serves": [
+   "K1",
+   "K2",
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "safety",
+  "today_limit": "Aromatic polyimide insulation, sold as Kapton, is thin and tough. When an arc heats it, its ring-shaped molecules leave a carbon char that conducts, which carries the arc along the wire and into its neighbours (arc tracking). DC makes a sustained arc easier, because it has no zero crossing that puts the arc out.",
+  "mechanism": "Fully fluorinated polymers such as PTFE come apart into gaseous monomer when heated and leave almost no carbon, so the gap stays insulating after the arc. FAA dry arc tests found that halogenated polymers formed no conductive char. A fluoropolymer outside, with polyimide inside for cut-through strength, keeps toughness while stopping the track.",
+  "how": "A composite tape wrap of PTFE, polyimide with 50% overlap and PTFE outer, sintered, or an extruded fluoropolymer jacket over screened cable (EN-003). PTFE outer layers on every high-voltage feeder and in nacelles.",
+  "depends_on": [
+   "EN-003",
+   "EN-022"
+  ],
+  "status": "NASA and FAA tests in the late 1980s and 1990s found that polyimide wire forms a conductive char that sustains arcs, and that thin fluoropolymer coatings resist wet arc tracking (search summaries of NTRS 19930014241 and FAA CT89-21, not opened).",
+  "evidence": "measured, source not read",
+  "gain": "Stops one arc from spreading to neighbouring wires, including those of another network section in the same bundle.",
+  "cargo_effect_kg": null,
+  "limits": "PTFE flows slowly under pressure (cold flow) and resists cut-through less than polyimide. It gives off toxic fumes above about 400 C. It does not prevent the first arc, so detection (EN-022) and separation are still needed.",
+  "conflicts": "Slightly heavier and thicker than pure polyimide wire.",
+  "our_side": "piggyback",
+  "prepare_now": "Specify fluoropolymer-outer insulation for every high-power run, and keep network sections in separate bundles.",
+  "free_test": "From each polymer's chemistry (aromatic rings or fully fluorinated chains), predict which insulation types in the FAA arc-tracking report pass, then read the results.",
+  "later_test": "None planned.",
+  "kill": "None expected. It is this is the default choice.",
+  "rights": "expired",
+  "rights_note": "Composite PTFE and polyimide wire constructions date from the 1980s, so their first patents should have expired. Current products may have newer patents. Needs a patent lawyer's check.",
+  "maturity": "in service",
+  "earliest_year": 2027,
+  "sources": [
+   {
+    "title": "NASA technical report on arc tracking in aircraft wire insulation (NTRS 19930014241)",
+    "url": "https://ntrs.nasa.gov/citations/19930014241",
+    "opened": false
+   },
+   {
+    "title": "FAA technical center report CT89-21 on arc tracking of wire insulation",
+    "url": "https://www.fire.tc.faa.gov/pdf/CT89-21.pdf",
+    "opened": false
+   }
+  ]
+ },
+ {
+  "id": "EN-006",
+  "name": "Salt-proof surfaces from self-renewing silicone",
+  "breakthrough": "Insulating surfaces of silicone rubber that bring a water-repelling oil back to the surface after salt settles on them, so sea spray cannot form a continuous wet track from a high-voltage terminal to structure.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "safety",
+  "today_limit": "Creepage is the distance along a surface between two conductors. Spray leaves salt, damp makes it a conducting film, leakage current dries narrow bands in it, and small arcs across the dry bands burn tracks (dry-band arcing). Aircraft creepage rules come from dry inland use.",
+  "mechanism": "Silicone rubber holds short, free silicone chains that migrate through any dirt layer and coat it, making it water-repellent again within hours. Water then sits as separate beads rather than a film, so leakage current stays tiny. Alumina trihydrate filler gives off water when heated, which cools the surface and resists tracking. This is how outdoor composite insulators near the sea survive.",
+  "how": "Silicone shrouds on terminals, connector shells and busbar supports, with ribs (sheds) that lengthen the surface path two to three times in the same space (est). Boxes vented and drained, and rinsed with fresh water after water landings.",
+  "depends_on": [
+   "EN-008",
+   "ELE-024"
+  ],
+  "status": "Silicone composite insulators have been used on coastal power lines for decades (from memory, with Hackam's 1999 review as the reference, not opened). We found no aircraft use at these voltages.",
+  "evidence": "measured, source not read",
+  "gain": "Shorter creepage distances for the same salt exposure, so terminals and connectors can be smaller (est).",
+  "cargo_effect_kg": null,
+  "limits": "Recovery takes hours, so a fresh dousing of spray can still flash over. Silicone collects dirt and is easily cut.",
+  "conflicts": "Silicone oil migrating onto contactor or connector contacts may raise their resistance (est). Wet fuel cell exhaust (EN-038) adds damp.",
+  "our_side": "both",
+  "prepare_now": "Set creepage for heavily polluted outdoor conditions on every high-voltage surface open to nacelle air, and draw the shrouds.",
+  "free_test": "Predict the flashover voltage of a published salt-fog test on silicone and on epoxy surfaces from creepage length and salt deposit density, then read the results.",
+  "later_test": "Spray a shrouded and a bare terminal with salt water at 1.5 kV DC and log leakage current, with proper high-voltage precautions.",
+  "kill": "Leakage in salt fog that still trips the insulation monitor (EN-023) with shrouds fitted.",
+  "rights": "open",
+  "rights_note": "Silicone outdoor insulators are decades-old public work. Particular formulations may be patented. Needs a patent lawyer's check.",
+  "maturity": "ground demo",
+  "earliest_year": 2028,
+  "sources": [
+   {
+    "title": "Hackam 1999: Outdoor HV composite polymeric insulators, IEEE Transactions on Dielectrics and Electrical Insulation (from memory, URL not checked)",
+    "url": "",
+    "opened": false
+   }
+  ]
+ },
+ {
+  "id": "EN-007",
+  "name": "Cables kept at ground pressure in sealed dry ducts",
+  "breakthrough": "High-voltage cables and terminals run inside sealed tubes or boxes held at about 100 kPa of dry air or nitrogen, so the insulation always works as it would at sea level.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "safety",
+  "today_limit": "The Sea Duck cruises unpressurised at 5,400 m with oxygen for the crew (decisions.md), so every cable sees about 51 kPa in flight and damp salt air on the water.",
+  "mechanism": "For gaps wider than the Paschen minimum, the voltage at which discharge starts grows with gas pressure. Going from 51 to 101 kPa roughly doubles it for a given gap on the steep side of Paschen's curve (our reading). Dry gas also stops moisture tracks on surfaces.",
+  "how": "Thin aluminium or carbon tubes about 40 to 60 mm across (est) along the wing between the nacelles, sealed at the ends with pressure-tight bulkhead connectors, topped up from a small dry-nitrogen bottle or from the fuel cell compressor through a drier. A pressure sensor warns of a leak. Below a set pressure, the network steps down in voltage or the crew descends.",
+  "depends_on": [
+   "EN-008",
+   "EN-001"
+  ],
+  "status": "Pressurised enclosures are used for some high-voltage equipment on spacecraft and aircraft radar (from memory, not checked). We found no aircraft propulsion network that uses them.",
+  "evidence": "idea",
+  "gain": "Roughly doubles the discharge margin of every gap inside the duct (est).",
+  "cargo_effect_kg": [
+   -20,
+   10
+  ],
+  "limits": "A slow leak is a hidden failure. Temperature cycling pumps moisture in through seals. The wall connectors are the weak point.",
+  "conflicts": "Rival to screened cable (EN-003), which needs no duct. Adds 5 to 15 kg of tube and seals (est).",
+  "our_side": "ours",
+  "prepare_now": "Keep a 60 mm route along the wing's front spar (est) so that either option fits.",
+  "free_test": "Using a published pressure-onset curve for a small gap, predict the onset gain from 51 to 101 kPa, then check it against a second, independent published data set.",
+  "later_test": "Seal a cable sample in a tube and test it inside a vacuum jar.",
+  "kill": "If screened cable (EN-003) passes at 51 kPa and hot, the duct has no purpose.",
+  "rights": "open",
+  "rights_note": "Pressurising high-voltage enclosures is old practice. Needs a patent lawyer's check.",
+  "maturity": "lab",
+  "earliest_year": 2028,
+  "sources": [
+   {
+    "title": "Wikipedia: Paschen's law",
+    "url": "https://en.wikipedia.org/wiki/Paschen%27s_law",
+    "opened": false
+   },
+   {
+    "title": "Manchester Metropolitan University: partial discharge investigation under low air pressure and variable frequency for more electric aircraft",
+    "url": "https://e-space.mmu.ac.uk/633952/9/Partial%20Discharge%20Investigation%20under%20Low%20Air%20Pressure%20and%20Variable%20Frequency%20for%20More%20electric%20aircraft.pdf",
+    "opened": false
+   }
+  ]
+ },
+ {
+  "id": "EN-008",
+  "name": "Plug-in connectors with no air left in the joint",
+  "breakthrough": "High-voltage connectors in which rubber parts are squeezed together so tightly that no air remains in the joint, as in buried power networks, so they work the same at sea level, at 5,400 m and in salt spray.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "safety",
+  "today_limit": "Aircraft connectors rely on air clearances and pin spacing. At 51 kPa those clearances must grow, and salt and damp collect in them. Connectors and terminations are where discharge and tracking usually start (est).",
+  "mechanism": "In a separable elbow connector the screened cable ends in a moulded rubber cone that is pushed into a matching rubber or epoxy socket. The rubber is stretched over the mating part, so the pressure between them squeezes out the air, and the field crosses only rubber, a film of grease and plastic. The outside is coated with conducting rubber held at earth, so it is safe to touch and salt on it sees no voltage.",
+  "how": "Silicone or EPDM stress cones with an interference fit, dielectric grease, an earthed conducting outer layer and a latch against vibration, sized for 1.5 to 3 kV DC and 500 to 2,000 A (est).",
+  "depends_on": [
+   "EN-003",
+   "EN-006"
+  ],
+  "status": "Separable screened connectors are standard in underground medium-voltage networks (from memory, not checked). Megawatt charging plugs for ships work in salt conditions (propulsion report 3). No aircraft version found.",
+  "evidence": "measured",
+  "gain": "Removes air clearances from connectors and makes them independent of height and salt (est).",
+  "cargo_effect_kg": null,
+  "limits": "Rubber loses grip after many matings and when cold, and grease must stay in place. Ground versions are heavy because they are built for far higher voltages.",
+  "conflicts": "Rival to pressurised connectors in sealed ducts (EN-007).",
+  "our_side": "both",
+  "prepare_now": "Use as few connectors as possible and design them as stress-cone plugs with earthed outer surfaces.",
+  "free_test": "Model a stress cone in a 2D axisymmetric field solver on a laptop, predict the highest field at the rubber interface, and compare it with a published stress-cone design value.",
+  "later_test": "Cast a small silicone stress cone in a printed mould and test it at 3 kV DC in a vacuum jar, with proper high-voltage precautions.",
+  "kill": "Discharge at the interface after a few hundred temperature cycles from minus 40 to plus 85 C (est test).",
+  "rights": "open",
+  "rights_note": "Elbow connectors date from the 1960s. Current products have newer patents. Needs a patent lawyer's check.",
+  "maturity": "ground demo",
+  "earliest_year": 2029,
+  "sources": [
+   {
+    "title": "Wikipedia: High-voltage cable",
+    "url": "https://en.wikipedia.org/wiki/High-voltage_cable",
+    "opened": false
+   },
+   {
+    "title": "Propulsion think tank report 3: batteries and electric architecture (this repository)",
+    "url": "docs/research/propulsion-think-tank/3-batteries-and-electric-architecture.md",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "EN-009",
+  "name": "Sensors that hear partial discharge in flight",
+  "breakthrough": "Small high-frequency current sensors on cable screens pick up the nanosecond pulses of partial discharge, so insulation decay is found in service long before it fails.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "safety",
+  "today_limit": "Aircraft wiring is checked by eye and by insulation tests on the ground. Discharge at altitude may happen only in flight, when pressure is low and parts are hot, so ground tests miss it.",
+  "mechanism": "Each discharge moves a tiny charge, measured in picocoulombs, within a few nanoseconds. That sends a current pulse with content from tens to hundreds of megahertz along the conductor and screen. A ferrite-cored high-frequency current transformer around the screen's earth strap sees it. Comparing arrival times at two sensors locates the source. Inverter switching also makes pulses, so the detector separates them by timing and shape.",
+  "how": "Split-core high-frequency current transformers on each screen earth strap (EN-003), sampled at 100 million samples per second or more (est) in windows between inverter switching edges, with a classifier trained on lab data. Trends logged every flight.",
+  "depends_on": [
+   "EN-003",
+   "EN-023"
+  ],
+  "status": "Online partial discharge monitoring is common on ground high-voltage equipment (from memory). Cardiff University and Manchester Metropolitan University measured discharge on aircraft cable and wire at reduced pressure in the lab (search summaries, not opened). We found no flown system.",
+  "evidence": "study",
+  "gain": "Turns a hidden failure into a planned repair, and may support longer inspection intervals (est).",
+  "cargo_effect_kg": null,
+  "limits": "Telling real discharge from silicon carbide switching noise is hard. False alarms quickly erode trust.",
+  "conflicts": "Corona-resistant films (EN-004) weaken the signal.",
+  "our_side": "ours",
+  "prepare_now": "Leave a sensor clip point on each screen earth strap and a data channel in the network design.",
+  "free_test": "In Python, add a simulated 1 ns, 10 pC pulse to recorded-style inverter switching noise and test whether a time-gated filter separates them. Then try the rule on a published open discharge data set if one is found.",
+  "later_test": "A small high-frequency current transformer on a home-made discharge source in a vacuum jar.",
+  "kill": "No method separates discharge from switching noise at a sensitivity of a few picocoulombs in the lab.",
+  "rights": "unknown",
+  "rights_note": "Many monitoring methods are patented by instrument makers. The basic current-transformer method is old public work. Needs a patent lawyer's check.",
+  "maturity": "lab",
+  "earliest_year": 2030,
+  "sources": [
+   {
+    "title": "Cardiff University: performance evaluation of aeronautical cables in semi-coaxial geometries, a new partial discharge test approach",
+    "url": "https://orca.cardiff.ac.uk/175413/1/Performance%20Evaluation%20of%20Aeronautical%20Cables%20in%20Semi%20-%20Coaxial%20Geometries%20-%20A%20Novel%20Test%20Approach%20PP.pdf",
+    "opened": false
+   },
+   {
+    "title": "Manchester Metropolitan University: partial discharge investigation under low air pressure and variable frequency for more electric aircraft",
+    "url": "https://e-space.mmu.ac.uk/633952/9/Partial%20Discharge%20Investigation%20under%20Low%20Air%20Pressure%20and%20Variable%20Frequency%20for%20More%20electric%20aircraft.pdf",
+    "opened": false
+   }
+  ]
+ },
+ {
+  "id": "EN-010",
+  "name": "Aluminium conductors for the warm feeders",
+  "breakthrough": "Heavy feeders made of aluminium instead of copper, about half the weight for the same resistance.",
+  "serves": [
+   "K1",
+   "K2",
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "empty weight",
+  "today_limit": "Copper conducts best for its size, so most aircraft wire is copper. For thick feeders, weight matters more than size.",
+  "mechanism": "Aluminium conducts about 61% as well as copper for the same cross-section (resistivity about 2.8 against 1.7 x 10^-8 ohm metres) and has about 30% of its density (2,700 against 8,960 kg/m3). For equal resistance an aluminium conductor needs 1.6 times the area and weighs about half as much. Its larger surface also sheds heat better.",
+  "how": "Compacted stranded aluminium alloy for fatigue strength, crimped into tin-plated bimetal lugs with grease that breaks the oxide film, joints checked after the first flights. For F2's 600 kW tie at 800 V, about 21 kg in aluminium against about 52 kg in copper (our sums at 3 and 4 A/mm2, with 40% for insulation).",
+  "depends_on": [
+   "EN-002",
+   "EN-011"
+  ],
+  "status": "Aluminium is used for heavy power feeders in some airliners (from memory, not checked). The material constants are textbook values.",
+  "evidence": "measured",
+  "gain": "About half the conductor weight on each feeder it replaces.",
+  "cargo_effect_kg": [
+   15,
+   35
+  ],
+  "limits": "Joints fail first: aluminium creeps under bolts, grows an insulating oxide, and corrodes against copper in salt water (galvanic corrosion). Lower fatigue life where it vibrates. Thicker cables need larger bends.",
+  "conflicts": "Fatter cables take more room. Salt makes joints worse (EN-006).",
+  "our_side": "ours",
+  "prepare_now": "Draw feeder routes with aluminium cable diameters and bend radii, and specify sealed bimetal joints. In K1, list which feeders in the 500 kg electrical system (AP-023, likely) are heavy enough to change.",
+  "free_test": "Predict the weight per metre of a published aircraft feeder in copper and in aluminium from the constants, then compare with the maker's stated figure.",
+  "later_test": "Cycle a crimped aluminium joint through heat and salt fog and track its resistance.",
+  "kill": "Joint resistance that rises more than 20% in a salt-fog and temperature-cycle test (est criterion).",
+  "rights": "open",
+  "rights_note": "Aluminium conductors are old public work.",
+  "maturity": "in service",
+  "earliest_year": 2027,
+  "sources": [
+   {
+    "title": "crossover.py, which counts cables and switches at 0.05 kg per kW of fuel cell power (this repository)",
+    "url": "analysis/AP-025_propulsion-crossover/crossover.py",
+    "opened": true
+   },
+   {
+    "title": "AP-023: part-by-part weight of the 17-tonne aircraft (this repository)",
+    "url": "analysis/AP-023_part-by-part-weight/README.md",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "EN-011",
+  "name": "Cables sized for the flight's heat, not its peak current",
+  "breakthrough": "Size each cable for the heat it collects over takeoff, climb and each failure case, using its own heat capacity for short peaks, instead of rating it continuously for the highest current it ever carries.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "empty weight",
+  "today_limit": "Cable tables rate a wire for a steady current and temperature rise. At 5,400 m the air is about half as dense, so cables shed less heat, and designers add margin. F2's tie carries large current only after a failure, and the motor feeders peak only for minutes.",
+  "mechanism": "A conductor heats at current squared times resistance and stores the heat in its own mass (aluminium about 900 J/kg K). For short events the temperature rise is set by the current-squared-time product, not by the steady balance with the air (the adiabatic limit). A cable that must carry 150% for two minutes can therefore be much thinner than one rated steadily for it. Insulation rated to 200 C (PTFE) also widens the margin, at the cost of more loss.",
+  "how": "A thermal model per cable: heat from the mission's current profile, conduction into supports, convection at flight air density and temperature. Fluoropolymer insulation rated 200 C (EN-005). Temperature sensors at the hottest points.",
+  "depends_on": [
+   "EN-010",
+   "EN-005",
+   "EM-016"
+  ],
+  "status": "Short-time cable ratings from heat capacity are standard ground practice (from memory, not checked). The motor card EM-016 applies the same idea to motors.",
+  "evidence": "study",
+  "gain": "Perhaps 20 to 40% thinner cables on runs that peak only briefly (est).",
+  "cargo_effect_kg": [
+   5,
+   20
+  ],
+  "limits": "Thinner cables lose more energy in cruise, at 22 kg of cargo per point of chain loss. Hot cables age insulation faster.",
+  "conflicts": "Raises chain loss slightly (EN-002). Hot nacelles reduce the gain.",
+  "our_side": "ours",
+  "prepare_now": "Take the current profile for each cable from the performance model for the normal flight and every single failure.",
+  "free_test": "Predict the short-time rating of a published cable from its size and insulation limit with the adiabatic formula, then compare with the maker's short-circuit table.",
+  "later_test": "None planned.",
+  "kill": "If extra cruise loss from thinner cables costs more cargo than the cable weight saved.",
+  "rights": "open",
+  "rights_note": "Adiabatic cable rating is textbook practice.",
+  "maturity": "lab",
+  "earliest_year": 2027,
+  "sources": [
+   {
+    "title": "AP-026: a hydrogen Sea Duck designed for the breakthroughs (this repository)",
+    "url": "analysis/AP-026_breakthrough-sea-duck/README.md",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "EN-012",
+  "name": "Pure aluminium cooled to 20 K by the hydrogen fuel",
+  "breakthrough": "Feeders of 99.999% pure aluminium cooled by the liquid hydrogen on its way to the fuel cells, with resistance hundreds of times below warm copper, without needing a superconductor.",
+  "serves": [
+   "F3",
+   "F2"
+  ],
+  "parameter": "chain",
+  "today_limit": "Most of a warm metal's resistance comes from its atoms vibrating. Cooling removes that part, but impurities and defects leave a floor called the residual resistivity. Ordinary aluminium alloys stop improving after a few times lower resistance.",
+  "mechanism": "In very pure aluminium the residual floor is tiny. The residual resistivity ratio (RRR, resistance at room temperature divided by resistance at 4 to 20 K) of 99.999% aluminium can reach about 1,000, so at 20 K it resists about a thousand times less than at room temperature. Magnetic fields, including the cable's own, raise it again (magnetoresistance), so the conductor is made of fine strands in a matrix. The fuel flow can take the heat: at 20 to 35 g/s of hydrogen in cruise (est), boiling absorbs about 9 to 16 kW and warming the gas to 80 K another 14 to 25 kW (our sums).",
+  "how": "Strands of 99.999% aluminium in a copper or aluminium-alloy matrix inside a vacuum-insulated tube that also carries the hydrogen line (EN-015). Annealed after forming, because bending and drawing raise the floor. Warm-to-cold joints through current leads (EN-016).",
+  "depends_on": [
+   "EN-015",
+   "EN-016",
+   "EM-034",
+   "TM-021"
+  ],
+  "status": "A 2025 cryogenic engineering conference abstract calls super-high-purity aluminium promising for cryogenic electric aircraft, with RRR up to about 1,000 (search summary, not opened). A 1961 Lawrence Radiation Laboratory report measured ratios of about 1,500 for commercial high-purity aluminium and 5,000 to 7,000 for zone-refined metal (search summary, not opened). US 4,711,825 describes such a composite conductor for hydrogen-cooled pulsed windings.",
+  "evidence": "measured, source not read",
+  "gain": "Almost no cable loss on cold runs. In F2 the warm feeder and tie losses are only about 0.2 to 0.3% of the power they carry in the worst failure case at 800 V (our sums), so the gain is small for short cables.",
+  "cargo_effect_kg": [
+   0,
+   20
+  ],
+  "limits": "Magnetoresistance and strain lower the RRR. The vacuum jacket and leads add weight and heat leak, and on F2's short cables they may weigh more than they save. If cooling stops, a cable at full current overheats in seconds.",
+  "conflicts": "Rival to superconducting cables (EN-013, EN-014). Needs a cold zone near warm fuel cells.",
+  "our_side": "piggyback",
+  "prepare_now": "Keep cold routing as an option only where hydrogen pipes already run, and record the cold capacity of the fuel flow in each flight phase.",
+  "free_test": "Predict the 20 K resistivity of a published 99.999% aluminium sample from its impurity content using Matthiessen's rule (the resistances from vibration and from impurities add), then compare with its measured RRR.",
+  "later_test": "None planned.",
+  "kill": "If jacket, leads and controls weigh more than the warm aluminium they replace on F2's cable lengths.",
+  "rights": "expired",
+  "rights_note": "US 4,711,825 dates from the 1980s and has expired. Cold pure conductors are old public work. Needs a patent lawyer's check.",
+  "maturity": "lab",
+  "earliest_year": 2033,
+  "sources": [
+   {
+    "title": "CEC/ICMC 2025 abstract: super-high-purity aluminium conductors for cryogenic electric aircraft",
+    "url": "https://indico.cern.ch/event/1431974/contributions/6396923",
+    "opened": false
+   },
+   {
+    "title": "1961 Lawrence Radiation Laboratory report on resistance ratios of high-purity aluminium (OSTI)",
+    "url": "https://www.osti.gov/servlets/purl/4827037",
+    "opened": false
+   },
+   {
+    "title": "US 4,711,825: composite aluminium conductor for pulsed power at cryogenic temperatures",
+    "url": "https://patents.google.com/patent/US4711825",
+    "opened": false
+   }
+  ]
+ },
+ {
+  "id": "EN-013",
+  "name": "MgB2 superconducting cable cooled by liquid hydrogen",
+  "breakthrough": "A DC cable of magnesium diboride, a low-cost superconductor that loses all resistance below about 39 K, cooled directly by the liquid hydrogen fuel.",
+  "serves": [
+   "F3",
+   "F2"
+  ],
+  "parameter": "chain",
+  "today_limit": "Even cold pure metal keeps some resistance. High-temperature tape (REBCO) works warmer but costs far more per ampere-metre (est).",
+  "mechanism": "Below its critical temperature of 39 K, MgB2 carries direct current with zero resistance up to a critical current, which falls as temperature and magnetic field rise. Liquid hydrogen boils at 20 K at 1 bar, which leaves a wide margin, but a pressurised aircraft tank may hold it at 24 to 26 K, which narrows it. A DC cable avoids the losses superconductors suffer in changing fields.",
+  "how": "MgB2 round wires in a copper or nickel matrix, laid around a former through which hydrogen flows, inside a vacuum jacket, with two poles side by side for a bipolar bus (EN-001). Copper stabiliser carries current for a moment if a section turns resistive (a quench), while detection opens the circuit.",
+  "depends_on": [
+   "EN-015",
+   "EN-016",
+   "EN-019",
+   "EM-038"
+  ],
+  "status": "A Russian group tested a hybrid line carrying liquid hydrogen and an MgB2 cable in 2012 (search summary, not opened). CERN reported a record 20 kA in a pair of 20 m MgB2 lines in 2014 (search summary, not opened). A 2025 conference abstract on a 3 MW aircraft motor says aircraft hydrogen will likely be stored at 24 to 26 K, warmer than some MgB2 windings need (search summary, not opened).",
+  "evidence": "measured, source not read",
+  "gain": "No resistive loss in the cable, perhaps 0.2 to 0.5 points less chain loss in F3 where currents run far (est).",
+  "cargo_effect_kg": [
+   0,
+   11
+  ],
+  "limits": "Critical current falls steeply above 20 to 25 K. A quench must be detected within milliseconds. For short runs the cryostat, not the conductor, sets the weight.",
+  "conflicts": "Rival to EN-012 and EN-014. A warmer tank (HF-007) shrinks the margin.",
+  "our_side": "piggyback",
+  "prepare_now": "Record the hydrogen temperature along the feed line in each flight phase, and keep a jacketed route along the wing.",
+  "free_test": "Predict a published MgB2 wire's critical current at 25 K from its 20 K value with a published temperature scaling law, then read the measured 25 K value.",
+  "later_test": "None planned.",
+  "kill": "Usable current per wire at 26 K and in the cable's own field too low for F3 without an impractically thick cable.",
+  "rights": "unknown",
+  "rights_note": "MgB2 superconductivity was discovered in 2001 and is public. Wire-making processes are patented by makers. Needs a patent lawyer's check.",
+  "maturity": "ground demo",
+  "earliest_year": 2034,
+  "sources": [
+   {
+    "title": "2012 test of an experimental hybrid line carrying liquid hydrogen and an MgB2 superconducting cable",
+    "url": "https://link.springer.com/article/10.1134%2FS106378501203025X",
+    "opened": false
+   },
+   {
+    "title": "CERN Bulletin 2014: world-record current in the MgB2 superconductor",
+    "url": "https://cds.cern.ch/journal/CERNBulletin/2014/16/News%20Articles/1693853?ln=en",
+    "opened": false
+   },
+   {
+    "title": "CEC/ICMC 2025 abstract: a 3 MW air-core aircraft motor with MgB2 or REBCO windings and hydrogen at 24 to 26 K",
+    "url": "https://indico.cern.ch/event/1431974/contributions/6396739/contribution.pdf",
+    "opened": false
+   }
+  ],
+  "checker_note": "Cargo range cut to match the card's own gain of 0.2 to 0.5 points of chain loss at about 22 kg per point; no weight saving is claimed."
+ },
+ {
+  "id": "EN-014",
+  "name": "Superconducting tape cable cooled through a helium loop",
+  "breakthrough": "Cable made of REBCO superconducting tape, which works up to about 70 K or more, cooled by helium gas that the liquid hydrogen chills, so no hydrogen needs to run along the cable.",
+  "serves": [
+   "F3"
+  ],
+  "parameter": "chain",
+  "today_limit": "Running liquid hydrogen beside every cable adds hydrogen joints and leak paths. MgB2 needs the coldest hydrogen available.",
+  "mechanism": "REBCO (rare-earth barium copper oxide) tape superconducts below about 90 K and carries large current at 20 to 77 K. A closed loop of helium gas, cooled in a heat exchanger on the hydrogen line, carries cold to the cables and the motor electronics. Helium does not burn and stays a gas at these temperatures.",
+  "how": "A conductor-on-round-core cable, with tapes wound in spirals around a former, two poles in one cryostat, demountable current leads, a helium circulator and a heat exchanger near the tank.",
+  "depends_on": [
+   "EN-016",
+   "EN-019",
+   "EM-035",
+   "EM-037"
+  ],
+  "status": "Airbus powered on a 500 kW superconducting powertrain, ASCEND, in November 2023 (Airbus, opened). Its 10 m two-pole DC link was a conductor-on-round-core cable cooled by subcooled liquid nitrogen (University of Twente abstract via search, not opened). Airbus's Cryoprop demonstrator aims for 2 MW, with liquid hydrogen cooling helium that cools the transmission and motor control (FlightGlobal 2024, search summary, not opened). Airbus claims the cold powertrain improves electrical efficiency by at least 4 to 5% (maker's claim).",
+  "evidence": "measured",
+  "gain": "Airbus claims at least 4 to 5% better efficiency for the whole cold powertrain (maker's claim). The cable's own share in F3 is perhaps 0.2 to 0.5 points (est).",
+  "cargo_effect_kg": [
+   0,
+   11
+  ],
+  "limits": "REBCO tape is costly and made by few firms. The helium loop adds a circulator, a heat exchanger and another failure path. AC sections suffer losses, and Twente modelling found the outer layers of such cables carry most of the current at 500 Hz (search summary).",
+  "conflicts": "Rival to EN-012 and EN-013. Adds mass that F2 does not need.",
+  "our_side": "piggyback",
+  "prepare_now": "Follow published Cryoprop results, and size a helium loop only if F3 is chosen.",
+  "free_test": "Predict the heat load of ASCEND's 10 m DC link from its current and a published cryostat leak per metre, save it, then compare with the IEEE paper's figure once it can be read.",
+  "later_test": "None planned.",
+  "kill": "Published Cryoprop results showing a whole-system mass above a warm network of the same power.",
+  "rights": "unknown",
+  "rights_note": "Airbus and its suppliers probably hold patents on cold powertrain layouts, and conductor-on-round-core cable is a maker's design (not checked). The open routes are cold aluminium (EN-012) and MgB2 (EN-013). Needs a patent lawyer's check.",
+  "maturity": "ground demo",
+  "earliest_year": 2033,
+  "sources": [
+   {
+    "title": "Airbus, December 2023: ascending to new heights with cryogenic superconductivity (ASCEND)",
+    "url": "https://www.airbus.com/en/newsroom/stories/2023-12-ascending-to-new-heights-with-cryogenic-superconductivity",
+    "opened": true
+   },
+   {
+    "title": "Nilsson, Rivenc and others 2024: performance of the 500 kW superconducting DC and AC links of the ASCEND demonstrator at Airbus (abstract page)",
+    "url": "https://research.utwente.nl/en/publications/performance-of-the-500-kw-superconducting-dc-and-ac-links-of-the-/",
+    "opened": false
+   },
+   {
+    "title": "FlightGlobal, May 2024: Airbus developing 2 MW superconducting powertrain demonstrator for hydrogen aircraft",
+    "url": "https://www.flightglobal.com/airframers/2024/05/airbus-developing-2mw-superconducting-powertrain-demonstrator-for-hydrogen-aircraft/",
+    "opened": false
+   }
+  ],
+  "checker_note": "Cargo range cut to the cable's own share, 0.2 to 0.5 points at about 22 kg per point; Airbus's 4 to 5% is for a whole cold powertrain."
+ },
+ {
+  "id": "EN-015",
+  "name": "Power cable inside the hydrogen feed pipe",
+  "breakthrough": "The electrical tie between the nacelles runs inside the same vacuum-insulated pipe that carries liquid hydrogen from the pod to the nacelles, so one jacket keeps both cold.",
+  "serves": [
+   "F3",
+   "F2"
+  ],
+  "parameter": "empty weight",
+  "today_limit": "A cold cable needs its own vacuum jacket, the heaviest part of a short cryogenic cable. In F2 hydrogen already flows from the pod above the wing to fuel cells in both nacelles, along much the same path as the tie.",
+  "mechanism": "A coaxial pipe: the inner tube carries liquid hydrogen, the conductor is wound on or around it, and a vacuum gap and outer tube surround both. The fuel flow carries away the cable's small losses and heat leak. A joint pipeline for hydrogen and electricity, called SuperCable, was proposed for ground grids by Grant, Starr and Overbye in 2006.",
+  "how": "Inner tube about 20 to 30 mm across for the fuel (est), superconductor or pure aluminium on it with insulation that tolerates 20 K (polyimide or PTFE tape), multilayer insulation, vacuum outer tube. Built in sections with valves so a leak can be isolated.",
+  "depends_on": [
+   "EN-012",
+   "EN-013",
+   "HF-039",
+   "TM-021"
+  ],
+  "status": "Proposed for ground grids in 2006 (Grant and others, from memory, not opened). A 2012 Russian test combined liquid hydrogen and an MgB2 cable in one line (search summary, not opened). Not found for aircraft.",
+  "evidence": "measured, source not read",
+  "gain": "Saves a separate cable cryostat, perhaps 1 to 2 kg per metre (est) over about 11 m.",
+  "cargo_effect_kg": [
+   0,
+   25
+  ],
+  "limits": "A cable fault sits next to liquid hydrogen, and an arc could breach the pipe. Different materials shrink differently when cooled. Repairs need both electrical and cryogenic skills.",
+  "conflicts": "Hydrogen safety rules (HF-039, SC-010) prefer electrical parts away from hydrogen.",
+  "our_side": "ours",
+  "prepare_now": "Route the hydrogen pipes and the electrical tie along the same wing path in the drawing, so the option stays open.",
+  "free_test": "In a spreadsheet model, compare heat leak and weight of separate and combined jackets over 11 m, using a published cryostat heat leak per metre.",
+  "later_test": "None planned.",
+  "kill": "A safety analysis that bans conductors inside hydrogen jackets.",
+  "rights": "unknown",
+  "rights_note": "Published in 2006 for ground grids. Particular designs may be patented. Needs a patent lawyer's check.",
+  "maturity": "lab",
+  "earliest_year": 2034,
+  "sources": [
+   {
+    "title": "Grant, Starr and Overbye 2006: A power grid for the hydrogen economy, Scientific American, July 2006 (from memory, URL not checked)",
+    "url": "",
+    "opened": false
+   },
+   {
+    "title": "2012 test of an experimental hybrid line carrying liquid hydrogen and an MgB2 superconducting cable",
+    "url": "https://link.springer.com/article/10.1134%2FS106378501203025X",
+    "opened": false
+   }
+  ],
+  "checker_note": "Links to deleted duplicate cards now point to the cards that replaced them."
+ },
+ {
+  "id": "EN-016",
+  "name": "Superconducting current leads at the cold-to-warm joints",
+  "breakthrough": "Current leads of high-temperature superconductor between a cold cable and warm equipment, which carry current without heating and let little heat into the cold.",
+  "serves": [
+   "F3"
+  ],
+  "parameter": "chain",
+  "today_limit": "A copper lead from room temperature into a cold zone leaks heat two ways, by its own resistance and by conduction. Good electrical conductors are also good heat conductors (the Wiedemann-Franz law), so a thicker lead with less resistance lets more heat in.",
+  "mechanism": "A superconducting tape carries current with no resistive heat, and the ceramic and its alloy carrier conduct heat poorly. So the cold section of each lead can be long and thin. The warm section stays copper, cooled by gas leaving the cold zone.",
+  "how": "Copper from 300 K down to about 60 to 80 K, then REBCO or BSCCO tape on a steel-alloy carrier down to the 20 K end. Boil-off or fuel gas cools the copper.",
+  "depends_on": [
+   "EN-013",
+   "EN-014"
+  ],
+  "status": "CERN's Large Hadron Collider powers its magnets through high-temperature superconducting current leads (Ballarino, from memory, not opened).",
+  "evidence": "measured, source not read",
+  "gain": "Less heat into the cold zone. Plain copper leads for F3 would let in about 300 W for four leads at 1.8 kA (est, at about 45 W per kA), which the fuel flow's 9 to 16 kW of cold absorbs easily (our sums), so the gain here is small.",
+  "cargo_effect_kg": [
+   0,
+   5
+  ],
+  "limits": "A quench in a lead can destroy it, so leads need protection. Gains matter far more where a refrigerator, not the fuel, makes the cold.",
+  "conflicts": "None found.",
+  "our_side": "piggyback",
+  "prepare_now": "Count lead heat in the cold budget of the fuel flow.",
+  "free_test": "Predict the least heat leak per kA of an optimised copper lead from 300 to 20 K with the Wiedemann-Franz law, then compare with a published value.",
+  "later_test": "None planned.",
+  "kill": "If the fuel flow absorbs copper lead heat with margin, keep copper.",
+  "rights": "unknown",
+  "rights_note": "CERN publishes its lead designs. Commercial leads may be patented. Needs a patent lawyer's check.",
+  "maturity": "in service",
+  "earliest_year": 2033,
+  "sources": [
+   {
+    "title": "Ballarino, CERN: high-temperature superconducting current leads for the LHC magnet powering system (from memory, URL not checked)",
+    "url": "",
+    "opened": false
+   }
+  ]
+ },
+ {
+  "id": "EN-017",
+  "name": "Hybrid breaker: fast metal contact plus a transistor branch",
+  "breakthrough": "A DC breaker that carries normal current through a closed metal contact with almost no loss, and on a fault moves the current within microseconds into a transistor branch that cuts it, while a varistor soaks up the energy.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "chain",
+  "today_limit": "Fully solid-state breakers (old card ELE-008) cut quickly but conduct through transistors all the time. With silicon carbide at 1,800 A we estimate about 0.15% of the passing power lost per breaker (our sum, 0.67 milliohm), and ELE-008's NASA unit needs liquid cooling. Mechanical breakers lose almost nothing but cannot cut DC quickly, because DC has no current zero to put out the arc.",
+  "mechanism": "Three paths in parallel. Normal current flows through a low-resistance contact in series with a tiny auxiliary switch. On a fault the auxiliary switch opens, current jumps into the parallel transistor branch, and the main contact opens with no current and no arc, driven by a Thomson coil (a flat coil whose eddy currents kick a metal disc away) in under a millisecond. Then the transistors turn off, and a metal-oxide varistor clamps the rising voltage and absorbs the energy stored in the line's inductance.",
+  "how": "A vacuum or gas contact with a Thomson-coil drive, silicon carbide transistors in the cutting branch, rated only for the short fault pulse, and a varistor stack clamping at about 1.5 to 2 times bus voltage (est). A 30 micro-ohm contact loses about 100 W at 1,800 A (our sum).",
+  "depends_on": [
+   "EN-020",
+   "EN-021",
+   "FB-030"
+  ],
+  "status": "ABB announced a hybrid HVDC breaker in 2012 (from memory, not opened). North Carolina State University's FREEDM centre published hybrid DC breakers with Thomson-coil switches (search summary, not opened). The University of Bath proposed a hybrid breaker for electric aircraft using a press-pack IGBT and cold-tolerant varistors that clamp below 1 kV (search summary, and the page refused our request).",
+  "evidence": "measured, source not read",
+  "gain": "Removes most breaker conduction loss, about 0.1 to 0.3 points per breaker in the power path (est), at 22 kg of cargo per point, plus the cooling it no longer needs.",
+  "cargo_effect_kg": [
+   5,
+   20
+  ],
+  "limits": "Moving parts wear and need inspection. The Thomson drive needs a charged capacitor ready at all times. Opening takes about a millisecond, so fault current rises meanwhile. Converter current limiting (EN-020) helps.",
+  "conflicts": "Probably heavier than a solid-state breaker at low current (est). Rival to EN-018 and EN-020.",
+  "our_side": "both",
+  "prepare_now": "List every breaker in F2 with its normal current, peak fault current and required opening time.",
+  "free_test": "Simulate the hand-over of an 1,800 A fault at 800 V in ngspice with published device models, predict peak current and varistor energy, then compare with a published hybrid breaker test at similar ratings.",
+  "later_test": "A 48 V model of the three-path breaker with a small Thomson coil.",
+  "kill": "Opening time above 2 ms under aircraft vibration, or a total mass above an equal solid-state breaker plus its cooling.",
+  "rights": "patented",
+  "rights_note": "ABB and others hold patents on hybrid DC breakers (numbers not checked). The basic arrangement of a mechanical contact with a parallel semiconductor and a surge absorber appears in older public work, such as the EPFL breaker with IGCT thyristors. Needs a patent lawyer's check.",
+  "maturity": "ground demo",
+  "earliest_year": 2030,
+  "sources": [
+   {
+    "title": "Mackey and Husain, ECCE 2018: progressive switching of hybrid DC circuit breakers for faster fault isolation",
+    "url": "https://www.freedm.ncsu.edu/wp-content/uploads/2018/10/ECCE-2018-Progressive-Switching-of-Hybrid-DC-CB-for-Faster-Fault-Isolation-Mackey-Husain.pdf",
+    "opened": false
+   },
+   {
+    "title": "University of Bath: cryogenic DC circuit breaker based on a high-power press-pack IGBT (page refused our request)",
+    "url": "https://researchportal.bath.ac.uk/en/publications/cryogenic-dc-circuit-breaker-based-on-high-power-press-pack-igbt/",
+    "opened": false
+   },
+   {
+    "title": "EPFL: a DC hybrid circuit breaker with ultra-fast contact opening and integrated gate-commutated thyristors",
+    "url": "https://infoscience.epfl.ch/record/59962?ln=en",
+    "opened": false
+   },
+   {
+    "title": "ABB, November 2012: hybrid HVDC circuit breaker announcement (from memory, URL not checked)",
+    "url": "",
+    "opened": false
+   }
+  ]
+ },
+ {
+  "id": "EN-018",
+  "name": "Z-source breaker that trips itself",
+  "breakthrough": "A breaker made of a thyristor and a capacitor-inductor network that switches itself off when a fault makes current rise sharply, with no sensor or software in the loop.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "safety",
+  "today_limit": "Electronic breakers depend on current sensors, gate drivers and software, each of which can fail or be upset by noise or cosmic rays (FB-030).",
+  "mechanism": "A thyristor keeps conducting until its current falls to zero. In a Z-source breaker the thyristor is in series with the load, and two capacitors and two inductors are arranged so that a sudden jump in load current drives a reverse current through the thyristor via the capacitors. The thyristor's current falls to zero and it turns off. Slow load changes pass without a trip. The trip point is set by component values, not software.",
+  "how": "A fast thyristor rated for the bus voltage, two capacitors and two inductors sized for the fault's rate of rise, and a resistor path to discharge them afterwards.",
+  "depends_on": [
+   "EN-020",
+   "EN-029"
+  ],
+  "status": "Published by Corzine and Ashton in 2012 for naval DC systems, with laboratory tests (from memory, not opened).",
+  "evidence": "measured, source not read",
+  "gain": "A trip that needs no electronics, usable as a second, independent protection layer behind a software-controlled one (est).",
+  "cargo_effect_kg": null,
+  "limits": "A thyristor drop of about 1 to 2 V (est) loses about 0.2% at 800 V. The passive parts are heavy at megawatt ratings. A fault whose current rises slowly does not trip it.",
+  "conflicts": "Its capacitor-inductor network affects bus stability (EN-029). Rival to EN-017.",
+  "our_side": "ours",
+  "prepare_now": "Consider it as a backup on the links between network sections.",
+  "free_test": "Simulate the circuit in ngspice at 800 V and 1,000 A, predict trip time, and estimate capacitor and inductor mass from catalogue energy densities.",
+  "later_test": "A 48 V version on the bench.",
+  "kill": "Passive parts heavier than 10 kg per breaker at F2 ratings (est criterion).",
+  "rights": "unknown",
+  "rights_note": "The paper is from 2012 and patents may exist. Needs a patent lawyer's check.",
+  "maturity": "lab",
+  "earliest_year": 2031,
+  "sources": [
+   {
+    "title": "Corzine and Ashton 2012: A new Z-source DC circuit breaker, IEEE Transactions on Power Electronics (from memory, URL not checked)",
+    "url": "",
+    "opened": false
+   }
+  ]
+ },
+ {
+  "id": "EN-019",
+  "name": "Superconducting element that limits its own fault current",
+  "breakthrough": "A short superconducting section in each cold feeder that turns resistive within milliseconds when current passes a set level, so a short circuit limits itself, and recovers once cooled again.",
+  "serves": [
+   "F3"
+  ],
+  "parameter": "safety",
+  "today_limit": "A cold network has almost no resistance, so a short draws enormous current, and every breaker and busbar on the path must be built for it.",
+  "mechanism": "A superconductor has zero resistance only below its critical current. Above it, it quenches: the material turns resistive, warms, and its resistance climbs steeply, which limits the current. A resistive superconducting fault current limiter uses tape built to quench evenly along its length, with a metal backing that shares the current and controls the heating.",
+  "how": "A short length of REBCO or MgB2 tape on a high-resistance alloy backing in each feeder, sized to quench at about 2 to 3 times rated current (est). A breaker downstream then opens the reduced current. Recooling takes seconds to minutes.",
+  "depends_on": [
+   "EN-013",
+   "EN-014",
+   "EN-017"
+  ],
+  "status": "The AmpaCity project in Essen, Germany, ran a 10 kV superconducting cable with a superconducting fault current limiter in a city grid from 2014 (from memory, not opened). Not found on aircraft.",
+  "evidence": "measured, source not read",
+  "gain": "Lower peak fault current, so downstream breakers and busbars can be lighter (est).",
+  "cargo_effect_kg": [
+   0,
+   20
+  ],
+  "limits": "After a trip it needs time to recool before reclosing. An uneven quench burns the tape. It adds heat to the cold loop during faults.",
+  "conflicts": "Converters that limit their own current (EN-020) may make it unnecessary.",
+  "our_side": "piggyback",
+  "prepare_now": "None beyond the F3 cold network study.",
+  "free_test": "Predict the resistance rise of a published limiter tape from its backing's resistivity and adiabatic heating, then compare with its measured curve.",
+  "later_test": "None planned.",
+  "kill": "If every source is a converter that already limits fault current (EN-020).",
+  "rights": "unknown",
+  "rights_note": "Limiter designs are widely patented by makers. The physics is public. Needs a patent lawyer's check.",
+  "maturity": "ground demo",
+  "earliest_year": 2034,
+  "sources": [
+   {
+    "title": "AmpaCity project, Essen, 2014: 10 kV superconducting cable with a superconducting fault current limiter (from memory, URL not checked)",
+    "url": "",
+    "opened": false
+   }
+  ]
+ },
+ {
+  "id": "EN-020",
+  "name": "Converters that limit fault current, so light switches can isolate",
+  "breakthrough": "Every source on the network is a converter that drops into current limit within microseconds on a fault, so the faulted section can be found and opened by simple switches at almost no current, with few or no heavy breakers.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "empty weight",
+  "today_limit": "Protection practice comes from generator networks, where a short draws many times rated current. Fuel cells behave differently: their voltage falls as current rises, and their boost converters can control their output current (FB-032).",
+  "mechanism": "On a fault, each boost converter senses the bus voltage collapse and limits its output to a set current, or turns off. Capacitors on the bus discharge into the fault, so they must be small or sit behind their own limiting. With current low, the controller identifies the faulted section from the directions of current, opens no-load disconnectors (simple contactors that need not break current), and restarts the healthy sections. Tang and Ooi called this the handshaking method in 2007.",
+  "how": "Converters that limit current within about 10 microseconds (est), section disconnectors (EN-021), a protection controller per section with its own sensors (EN-024), and DC-link capacitors split and placed on the converter side of each disconnector.",
+  "depends_on": [
+   "FB-032",
+   "FB-033",
+   "EN-021",
+   "EN-024",
+   "EN-029",
+   "SC-021"
+  ],
+  "status": "Handshaking protection was published for multi-terminal DC grids in 2007 (Tang and Ooi, from memory, not opened). Fast current limiting is standard in power converters. Not found on a flown aircraft.",
+  "evidence": "study",
+  "gain": "Takes most solid-state breakers and their loss out of the power path. If breakers are 20 to 40 kg of the 115 kg allowance (est), most of that goes.",
+  "cargo_effect_kg": [
+   10,
+   40
+  ],
+  "limits": "The whole network dips for tens to hundreds of milliseconds while it restores, and the propellers lose thrust briefly. Fuel cells wired straight to the drives (FB-034) cannot do this.",
+  "conflicts": "Conflicts with FB-034. Batteries need their own fast limiting. Rival to EN-017.",
+  "our_side": "ours",
+  "prepare_now": "Write the protection sequence and find from the performance model how long the propellers can be without thrust at takeoff.",
+  "free_test": "Simulate a three-section F2 network with converter current limits in Python or ngspice, apply a bolted short and measure the outage, then compare with the timing reported in a published handshaking test.",
+  "later_test": "Two small converters on a bench bus with a fault switch.",
+  "kill": "An outage longer than the aircraft can accept at takeoff, to be set by the performance model (perhaps 100 to 200 ms, est).",
+  "rights": "open",
+  "rights_note": "Published in 2007. Particular implementations may be patented. Needs a patent lawyer's check.",
+  "maturity": "lab",
+  "earliest_year": 2030,
+  "sources": [
+   {
+    "title": "Tang and Ooi 2007: Locating and isolating DC faults in multi-terminal DC systems, IEEE Transactions on Power Delivery (from memory, URL not checked)",
+    "url": "",
+    "opened": false
+   }
+  ],
+  "checker_note": "Links to deleted duplicate cards now point to the cards that replaced them."
+ },
+ {
+  "id": "EN-021",
+  "name": "Sealed contactors filled with a hydrogen gas mixture",
+  "breakthrough": "Contactors whose contacts sit in a sealed ceramic chamber filled with a hydrogen mixture and fitted with magnets, so they switch DC loads the same way at sea level and at 5,400 m.",
+  "serves": [
+   "K1",
+   "K2",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "safety",
+  "today_limit": "Open contactors rely on the surrounding air to cool and stretch the arc. At low pressure arcs last longer, and salt air corrodes the contacts.",
+  "mechanism": "Inside a hermetic chamber the gas pressure does not change with altitude. Hydrogen conducts heat several times better than air (textbook), so it cools the arc quickly and raises the voltage the arc needs to keep burning. Permanent magnets push the arc sideways (magnetic blowout) and stretch it until it goes out. TDK describes the arc as split into two segments and cooled by a high-pressure hydrogen gas mixture.",
+  "how": "Bought sealed contactors with published ratings, used as section disconnectors (EN-020) and battery isolators, not as fault breakers.",
+  "depends_on": [
+   "EN-020"
+  ],
+  "status": "TE Connectivity and TDK sell hydrogen-filled, ceramic-sealed DC contactors, some series rated to 1,500 V DC (makers' pages, search summaries, not opened). TE says some hermetically sealed enclosures suit altitudes above 50,000 ft (search summary). We found no altitude data for breaking current.",
+  "evidence": "maker's claim",
+  "gain": "Altitude-independent switching from parts that already exist.",
+  "cargo_effect_kg": null,
+  "limits": "Hydrogen slowly leaks out over years and the breaking ability falls, so end of life must be tested. Limited number of breaks under load.",
+  "conflicts": "Adds small sealed hydrogen volumes near electrical parts (SC-010 considers them).",
+  "our_side": "piggyback",
+  "prepare_now": "Choose contactors from published datasheets and note where altitude data is missing.",
+  "free_test": "From a datasheet's electrical life curve, predict how many breaks at F2's section current one contactor survives, and compare with the maker's stated limit.",
+  "later_test": "None planned.",
+  "kill": "No datasheet rating above 1,000 V, or no altitude qualification, for any product.",
+  "rights": "unknown",
+  "rights_note": "Hydrogen-filled sealed relays are decades old. Current products carry makers' patents, and we would buy rather than copy them. Needs a patent lawyer's check only if we make our own.",
+  "maturity": "in service",
+  "earliest_year": 2027,
+  "sources": [
+   {
+    "title": "TDK: gas-filled contactors, product overview",
+    "url": "https://product.tdk.com/en/techlibrary/productoverview/gas-filled-contactors.html",
+    "opened": false
+   },
+   {
+    "title": "TE Connectivity: DC contactors, high voltage and environmentally sealed",
+    "url": "https://www.te.com/en/products/relays-and-contactors/contactors/dc-contactors.html?tab=pgp-story",
+    "opened": false
+   },
+   {
+    "title": "TE Connectivity white paper: gas filling of sealed DC contactors (the server refused our request)",
+    "url": "https://www.tti.com/content/dam/tti-commons/supplier/te-connectivity/doc/te-connectivity-gas-filling-sealed-dc-contactors-white-paper.pdf",
+    "opened": false
+   }
+  ],
+  "checker_note": "Links to deleted duplicate cards now point to the cards that replaced them."
+ },
+ {
+  "id": "EN-022",
+  "name": "Detecting series arcs on DC lines from their noise",
+  "breakthrough": "Find a loose or broken joint that is arcing inside a DC feeder from the broadband electrical noise it makes, and switch that section off before it starts a fire.",
+  "serves": [
+   "K1",
+   "K2",
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "safety",
+  "today_limit": "A series arc, at a break or loose joint in one conductor, carries normal load current, so overcurrent protection never sees it. On DC the arc does not go out by itself, and at 51 kPa it can stretch longer. Arc fault breakers exist for aircraft AC wiring, but DC at 800 V and above is newer ground.",
+  "mechanism": "An arc is unsteady: its voltage jumps randomly, which makes noise from kilohertz to megahertz. A detector samples current or voltage, filters out the known switching frequencies of the converters, and looks for the arc's broadband signature together with a small extra voltage drop of perhaps 20 to 30 V (est). Comparing current at both ends of a cable adds a second check.",
+  "how": "Current sensors at each end of every feeder (EN-024) and a spectral detector in each protection controller, tripping within about 50 to 100 ms (est).",
+  "depends_on": [
+   "EN-024",
+   "EN-020",
+   "EN-005"
+  ],
+  "status": "DC arc fault detectors are sold for solar power plants, and aircraft AC arc fault breakers are in service (from memory, not checked against a source in this study).",
+  "evidence": "measured, source not read",
+  "gain": "Covers the fault type behind many wiring fires (est).",
+  "cargo_effect_kg": null,
+  "limits": "Silicon carbide inverters make noise in the same bands, and a false trip cuts propulsion. Each network needs its own training data.",
+  "conflicts": "Filters from EN-033 change the noise the detector sees.",
+  "our_side": "ours",
+  "prepare_now": "Reserve sensor positions at both ends of each feeder.",
+  "free_test": "Model an arc as a random voltage source in an ngspice model of an F2 feeder with an inverter load, and measure a detection rule's miss and false-alarm rates. Then check the rule against a published open DC arc data set if one is found.",
+  "later_test": "A 48 V arc rig with a screw-driven gap, with fire precautions.",
+  "kill": "No rule reaches the miss and false-trip rates that the safety analysis (SC-021) needs.",
+  "rights": "unknown",
+  "rights_note": "Many arc detection methods are patented. Detecting arcs by their broadband noise is old public work. Needs a patent lawyer's check.",
+  "maturity": "lab",
+  "earliest_year": 2030,
+  "sources": [
+   {
+    "title": "Wikipedia: Arc-fault circuit interrupter",
+    "url": "https://en.wikipedia.org/wiki/Arc-fault_circuit_interrupter",
+    "opened": false
+   }
+  ],
+  "checker_note": "Links to deleted duplicate cards now point to the cards that replaced them."
+ },
+ {
+  "id": "EN-023",
+  "name": "Floating network that survives the first short to structure",
+  "breakthrough": "The DC network joins the airframe only through a high resistance, so a first fault from one conductor to structure draws almost no current and changes nothing, while an insulation monitor reports it.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "safety",
+  "today_limit": "In a solidly earthed network, any insulation failure to structure is a short circuit that trips a section and loses its power at once.",
+  "mechanism": "If neither pole is tied firmly to structure, a conductor touching structure has no return path, so almost no fault current flows, and the network only shifts its voltage relative to structure. An insulation monitor injects a tiny test signal between network and structure and measures the resistance, raising an alarm when it falls. This is the IT earthing used in ships, hospital theatres and electric cars.",
+  "how": "Midpoint tied to structure through about 10 to 100 kilohm (est, and see EN-001), an insulation monitor in each section, and a rule that the aircraft lands at the next planned point after a first fault.",
+  "depends_on": [
+   "EN-001",
+   "EN-009"
+  ],
+  "status": "Insulation monitoring is standard in electric cars and ship power systems (from memory, not checked against a source in this study).",
+  "evidence": "measured, source not read",
+  "gain": "Turns the commonest cable failure from a loss of power into a maintenance message (est).",
+  "cargo_effect_kg": null,
+  "limits": "A second fault on the other pole is a full short. Capacitance from long cables and filters to structure lets AC current flow, so 'no current' is only approximate and a person can still get a shock. Lightning (EN-032) can push a floating network to a high voltage relative to structure.",
+  "conflicts": "Large filter capacitors to structure (EN-033) partly earth the network. EN-001 chooses a resistor value between the two extremes.",
+  "our_side": "ours",
+  "prepare_now": "Choose the earthing resistor and list every filter capacitance to structure.",
+  "free_test": "Simulate a pole-to-structure fault in ngspice with realistic filter capacitance and predict fault current and voltage shift, then compare with a published insulation fault measurement on an electric vehicle.",
+  "later_test": "None planned.",
+  "kill": "A certifying authority that requires a solidly earthed network for lightning reasons.",
+  "rights": "open",
+  "rights_note": "IT earthing and insulation monitors are old public work. Particular monitor circuits may be patented. Needs a patent lawyer's check.",
+  "maturity": "in service",
+  "earliest_year": 2028,
+  "sources": [
+   {
+    "title": "Wikipedia: Earthing system",
+    "url": "https://en.wikipedia.org/wiki/Earthing_system",
+    "opened": false
+   }
+  ]
+ },
+ {
+  "id": "EN-024",
+  "name": "Fibre-optic current sensors",
+  "breakthrough": "Measure current by the twist it gives to polarised light in an optical fibre looped around the conductor, so the sensor is light, cannot be upset by electrical noise and needs no insulation from the cable.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "safety",
+  "today_limit": "Hall-effect sensors and shunts must be insulated from the bus and suffer from switching noise and temperature drift. At megawatt currents, sensors with magnetic cores get heavy.",
+  "mechanism": "In the Faraday effect, a magnetic field along a glass fibre rotates the plane of polarised light by an angle proportional to the field. A fibre looped around a conductor measures the field all the way round, which by Ampere's law equals the enclosed current, wherever the conductor sits in the loop. Light carries the signal, so it is immune to electromagnetic noise and isolated by nature.",
+  "how": "A loop of special fibre around each feeder, with light source and detector in the protection controller, and a sensing bandwidth of tens of kilohertz or more (est).",
+  "depends_on": [
+   "EN-020",
+   "EN-022"
+  ],
+  "status": "Fibre-optic current sensors are sold for large DC currents in industrial plants and substations (from memory, not checked against a source in this study).",
+  "evidence": "maker's claim",
+  "gain": "Lighter sensing of large currents that lightning and switching noise cannot corrupt.",
+  "cargo_effect_kg": [
+   0,
+   5
+  ],
+  "limits": "Temperature and vibration change the fibre's own polarisation, so the sensor needs compensation. The optics are costly.",
+  "conflicts": "None found.",
+  "our_side": "piggyback",
+  "prepare_now": "Allow optical fibre routes from sensors to protection controllers.",
+  "free_test": "Predict the rotation angle per kA from a fibre's published Verdet constant (its strength of Faraday rotation) and the number of loops, then compare with a published sensor's sensitivity.",
+  "later_test": "None planned.",
+  "kill": "None expected, as Hall sensors remain the fallback.",
+  "rights": "unknown",
+  "rights_note": "The Faraday effect is 19th-century physics. Current sensor designs are patented by makers. Needs a patent lawyer's check.",
+  "maturity": "in service",
+  "earliest_year": 2030,
+  "sources": [
+   {
+    "title": "Wikipedia: Faraday effect",
+    "url": "https://en.wikipedia.org/wiki/Faraday_effect",
+    "opened": false
+   }
+  ]
+ },
+ {
+  "id": "EN-025",
+  "name": "Three or more network sections, so any single loss leaves climb power",
+  "breakthrough": "Split the shared fuel cells and their network into at least three independent sections, so that the worst single failure still leaves enough power for a one-engine climb, without oversizing the fuel cells.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "certification",
+  "today_limit": "AP-026 asks for 'separated halves with a safe link'. F2's fuel cells give 2,308 kW, and climbing after a propeller or motor failure needs the other motor at its 1,392 kW rating, about 1,465 kW of electricity at 95% chain efficiency, or about 1,510 kW with cooling fans (our sums). If a fault removes one half of the plant, only 1,154 kW remains, about 310 to 360 kW short. With two halves, each would have to give the full climb power alone, about 2,930 kW in total.",
+  "mechanism": "With N equal and independent sections, losing one leaves (N-1)/N of the power. Two sections leave 50%, three leave 67% (1,539 kW), four leave 75% (1,731 kW) (our sums). One-engine climb needs about 63 to 65% of F2's fuel cell power, so three sections meet it with almost no margin and four with some. Each section must be truly independent, with its own fuel cell modules, converters, coolant, air supply and protection, so that no single fault, fire or broken propeller blade removes two.",
+  "how": "Three or four sections spread between the nacelles, each feeding both motors through diode-OR feeds (EN-026) or through split motor windings (EM-023). Each section's own protection isolates its faults (EN-017 or EN-020). Sections placed apart, so that a blade or a fire takes only one (HS-031). A rival for the same job: keep two halves and let a boost battery (EN-035) cover the 310 to 360 kW gap for the few minutes of climb.",
+  "depends_on": [
+   "EM-023",
+   "EN-026",
+   "SC-021",
+   "FB-036",
+   "HS-031",
+   "EN-035"
+  ],
+  "status": "Standard redundancy arithmetic, often called N+1 design. We found no published section count for a shared fuel cell aircraft network. The figures here are ours.",
+  "evidence": "study",
+  "gain": "Avoids enlarging the fuel cells from 2,308 to about 2,930 kW (our sum), which two self-sufficient halves would need.",
+  "cargo_effect_kg": [
+   150,
+   270
+  ],
+  "limits": "More sections mean more converters and more protection. Sections must not share coolant, air supply or software in a way that lets one fault take two. Common causes such as the hydrogen supply or a software error need their own answers.",
+  "conflicts": "A single air compressor shared between stacks (FB-024) or one coolant loop breaks independence. Each extra section adds converter and switch mass. It is the same saving that FB-036 counts, so the two are not additive: FB-036 counts fuel cell modules, this card counts independent network sections. With only two buses a bus fault removes half the modules, which is why at least three sections are needed for FB-036's figure to hold.",
+  "our_side": "ours",
+  "prepare_now": "Redraw F2's network with three and with four sections, and add a check to the AP-026 model that the worst single failure still leaves one-engine climb power.",
+  "free_test": "Add the section count to the AP-026 sizing: for each N, find the fuel cell power for which (N-1)/N of it meets one-engine climb power, and the cargo that results. Write down the predicted cargo loss for N=2 before running it. At F2's ratios (769 kg of fuel cells, 89 kg of radiators and 115 kg of cables and switches for 2,308 kW), a 27% larger plant is about 260 kg heavier (our sum).",
+  "later_test": "None planned.",
+  "kill": "A certifying authority that treats the whole shared plant as one 'engine' and requires each propeller to have its own independent power.",
+  "rights": "open",
+  "rights_note": "Redundancy arithmetic is public. Publish this layout with a date, with a maintainer's approval.",
+  "maturity": "idea",
+  "earliest_year": 2028,
+  "sources": [
+   {
+    "title": "AP-026: a hydrogen Sea Duck designed for the breakthroughs (this repository)",
+    "url": "analysis/AP-026_breakthrough-sea-duck/README.md",
+    "opened": true
+   },
+   {
+    "title": "AP-025: when would hydrogen beat kerosene? (this repository)",
+    "url": "analysis/AP-025_propulsion-crossover/README.md",
+    "opened": true
+   }
+  ],
+  "checker_note": "Conflicts now say this saving overlaps FB-036 and must not be added to it. Links to deleted duplicate cards now point to their replacements."
+ },
+ {
+  "id": "EN-026",
+  "name": "Diode-fed motor drives drawing from every section",
+  "breakthrough": "Each motor drive draws from all network sections through diodes, so power flows in from any healthy section, but a short on one section cannot pull current out of the others.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "safety",
+  "today_limit": "Joining sections through switches means a fault on one is fed by all the others until the switch opens. Split motor windings (EM-023) avoid that inside the motor, but need one winding set per section.",
+  "mechanism": "A diode conducts in one direction only. With each section connected to a drive's DC input through its own diode, a fault that pulls one section's voltage down simply reverses the voltage across its diode, and the other sections keep feeding the drive with no switching delay. Sections share the load according to their voltages, which their converters set (EN-030). Silicon carbide transistors used as 'ideal diodes', switched on whenever forward current flows, keep the loss low.",
+  "how": "At each drive input, three or four silicon carbide ideal-diode switches rated for the full drive current, on the inverter's heat sink (EM-032). A forward drop under 1 V (est) gives about 0.1% loss at 800 V (our sum).",
+  "depends_on": [
+   "EN-025",
+   "EN-030",
+   "EM-032",
+   "EM-024"
+  ],
+  "status": "Diode-OR feeding is standard practice in redundant power supplies (from memory, not checked against a source in this study). Not found on an aircraft propulsion network.",
+  "evidence": "measured, source not read",
+  "gain": "Several sections can feed both motors with automatic fault isolation and no switching delay.",
+  "cargo_effect_kg": [
+   -5,
+   0
+  ],
+  "limits": "Diodes block power flowing back from the motors when a windmilling propeller drives them, so braking needs a resistor or a controlled bypass. A diode that fails short loses the isolation silently, so each needs a regular check.",
+  "conflicts": "Blocks recharging from the propellers (ELE-040). Costs about 0.1 points of chain loss, about 2 kg of cargo (our sum).",
+  "our_side": "ours",
+  "prepare_now": "Draw the drive input stage with diode-OR feeds from each section.",
+  "free_test": "In ngspice, feed two drives from three sections through diodes, short one section, and predict the dip in drive input voltage, then compare with a published test of a redundant supply.",
+  "later_test": "A bench test with two small power supplies and a hobby motor controller.",
+  "kill": "If propeller control needs regeneration and the bypass costs more than split windings.",
+  "rights": "open",
+  "rights_note": "Diode-OR feeding is old public practice. Particular ideal-diode controllers may be patented. Needs a patent lawyer's check.",
+  "maturity": "in service",
+  "earliest_year": 2028,
+  "sources": []
+ },
+ {
+  "id": "EN-027",
+  "name": "Isolated two-way link between sections",
+  "breakthrough": "Sections joined through a dual active bridge, a two-way DC-to-DC converter with a small high-frequency transformer, which passes power either way but blocks fault current and keeps an earth fault on one side from reaching the other.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "safety",
+  "today_limit": "A tie made of a breaker joins two sections electrically, so a fault reaches both until it opens, and an earth fault on one shifts the voltage of both.",
+  "mechanism": "A dual active bridge has a full transistor bridge on each side of a transformer. Shifting the switching of one bridge against the other sets how much power flows and in which direction. On a fault the transistors stop, and nothing crosses, because a transformer passes no DC. Running at 20 to 100 kHz keeps the transformer small, especially with a nanocrystalline core (EN-033).",
+  "how": "A link rated for the largest transfer a single failure demands, perhaps 300 to 600 kW (est), with silicon carbide transistors and a planar transformer, designed for 98 to 99% efficiency (est).",
+  "depends_on": [
+   "EN-033",
+   "EN-025",
+   "FB-032",
+   "ELE-010"
+  ],
+  "status": "The dual active bridge was published by De Doncker and others in 1991 (from memory, not opened) and is widely studied. We do not know its weight at 500 kW for aircraft.",
+  "evidence": "study",
+  "gain": "A firewall between sections that still shares power.",
+  "cargo_effect_kg": [
+   -50,
+   -10
+  ],
+  "limits": "Adds weight and 1 to 2% loss on the power it moves (est). A 500 kW link at 10 to 25 kW/kg weighs 20 to 50 kg (est). Only worth it if the safety analysis demands full isolation.",
+  "conflicts": "Rival to diode-OR feeds (EN-026) and to simple ties.",
+  "our_side": "both",
+  "prepare_now": "Leave room between sections for a link box.",
+  "free_test": "Size the transformer for 500 kW at 50 kHz with the area-product method and published core data (old card ELE-010), then compare with the mass of a published dual active bridge prototype.",
+  "later_test": "None planned.",
+  "kill": "If diode-OR feeds (EN-026) satisfy the safety analysis.",
+  "rights": "unknown",
+  "rights_note": "The basic converter dates from 1991. Later variants are patented. Needs a patent lawyer's check.",
+  "maturity": "lab",
+  "earliest_year": 2030,
+  "sources": [
+   {
+    "title": "De Doncker, Divan and Kheraluwala 1991: A three-phase soft-switched high-power-density DC/DC converter for high-power applications, IEEE Transactions on Industry Applications (from memory, URL not checked)",
+    "url": "",
+    "opened": false
+   }
+  ]
+ },
+ {
+  "id": "EN-028",
+  "name": "Ring network with protection at every node",
+  "breakthrough": "Sections connected in a ring with protection at each joint, as in warship power systems, so that any one cable can be cut and every load is still fed from the other side.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "safety",
+  "today_limit": "In a radial network each load hangs on one cable, so a cable failure loses the load.",
+  "mechanism": "In a ring every load has two paths. A fault on one segment is isolated by the protection at its two ends, and power reaches the loads the other way round. Zonal designs group loads by physical zone, so damage in one zone stays there.",
+  "how": "A ring along the front and rear spars between the nacelles and the hull, with protection at each nacelle and at the hull (EN-017 or EN-020).",
+  "depends_on": [
+   "EN-017",
+   "EN-020",
+   "SC-021"
+  ],
+  "status": "Zonal DC distribution has been adopted on recent warships (from memory, not checked against a source in this study).",
+  "evidence": "measured, source not read",
+  "gain": "Tolerates a cut anywhere in the ring.",
+  "cargo_effect_kg": [
+   -20,
+   0
+  ],
+  "limits": "More protection points and coordination, and a fault draws current from both directions. The second path along the wing adds about 10 to 20 kg of cable (our sums from EN-002).",
+  "conflicts": "Rival to the star layout with diode-OR feeds (EN-026). For F2's short cables a ring may give little.",
+  "our_side": "ours",
+  "prepare_now": "Compare ring and star layouts in the single-failure list (SC-021).",
+  "free_test": "Run both layouts through the failure list of SC-021 and count the power left after each failure.",
+  "later_test": "None planned.",
+  "kill": "If the star with diode-OR feeds meets every failure case at lower weight.",
+  "rights": "open",
+  "rights_note": "Ring and zonal networks are old public practice. Needs a patent lawyer's check for particular protection schemes.",
+  "maturity": "in service",
+  "earliest_year": 2029,
+  "sources": [
+   {
+    "title": "Wikipedia: Integrated electric propulsion",
+    "url": "https://en.wikipedia.org/wiki/Integrated_electric_propulsion",
+    "opened": false
+   }
+  ],
+  "checker_note": "Links to deleted duplicate cards now point to the cards that replaced them."
+ },
+ {
+  "id": "EN-029",
+  "name": "Stable DC bus with constant-power loads",
+  "breakthrough": "Converter controls and filter rules that stop the DC bus oscillating when tightly regulated motor drives behave like negative resistances, without large, heavy capacitors.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "empty weight",
+  "today_limit": "A drive holding constant power draws more current when voltage falls, so to the bus it looks like a negative resistance. Together with the inductance and capacitance of cables and filters, this can make the voltage oscillate and grow. Designers usually answer with large DC-link capacitors.",
+  "mechanism": "Middlebrook showed in 1976 that a filter feeding a regulated converter stays stable if the filter's output impedance stays well below the converter's input impedance at all frequencies. Instead of a bigger capacitor, a converter's control can add virtual damping: it behaves like a positive resistor at the resonant frequency, without wasting real power. Energy-based (passivity) control does the same more formally.",
+  "how": "An impedance specification for every source and load, checked by a frequency sweep in simulation, active damping in the boost converters (FB-032) and drives, and DC-link capacitors sized for ripple current rather than stability (EM-031).",
+  "depends_on": [
+   "FB-032",
+   "EM-031",
+   "EN-030"
+  ],
+  "status": "The Middlebrook criterion dates from 1976 (from memory, not opened). Active damping of constant-power loads is widely published (not checked against a named source in this study).",
+  "evidence": "study",
+  "gain": "Smaller DC-link capacitors and filters, perhaps 30 to 50% (est).",
+  "cargo_effect_kg": [
+   0,
+   20
+  ],
+  "limits": "Relies on control software, and a software fault could destabilise the bus, so some real capacitance must stay as a backstop.",
+  "conflicts": "Z-source breakers (EN-018) add capacitor-inductor networks that interact with it.",
+  "our_side": "ours",
+  "prepare_now": "Write impedance limits for each box in the network specification.",
+  "free_test": "Build an averaged model of one boost converter, a cable and a constant-power drive in Python, predict the least capacitance for stability with and without active damping, and compare the undamped case with Middlebrook's formula.",
+  "later_test": "A 48 V bench bus with a motor controller set to constant power.",
+  "kill": "None. It is it is a design rule.",
+  "rights": "open",
+  "rights_note": "The criterion and active damping are public. Particular controllers may be patented. Needs a patent lawyer's check.",
+  "maturity": "in service",
+  "earliest_year": 2028,
+  "sources": [
+   {
+    "title": "Middlebrook 1976: Input filter considerations in design and application of switching regulators, IEEE Industry Applications Society annual meeting (from memory, URL not checked)",
+    "url": "",
+    "opened": false
+   }
+  ]
+ },
+ {
+  "id": "EN-030",
+  "name": "Load sharing between sections without a data link",
+  "breakthrough": "Each section's converter lowers its output voltage slightly as its current rises, so sections share the load by themselves, without a fast data link that could be a single point of failure.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "operations",
+  "today_limit": "Sources in parallel with no coordination fight: the one with the highest voltage takes all the load. A central controller fixes this, but if it fails, sharing fails.",
+  "mechanism": "Droop control sets each converter's voltage as V = V0 - Rd x I, where Rd is a chosen virtual resistance. The bus settles where the currents add up to the load, and each converter carries a share set by its Rd. A slower outer control over a data link restores the nominal voltage and balances fuel cell wear. If the link fails, droop still shares the load.",
+  "how": "A virtual resistance giving about 1 to 2% voltage drop at full current (est), with per-module limits from health checks (FB-021, FB-035).",
+  "depends_on": [
+   "FB-032",
+   "FB-021",
+   "FB-035",
+   "EN-026"
+  ],
+  "status": "Droop control is standard in DC microgrids and ship power (from memory, not checked against a source in this study).",
+  "evidence": "measured, source not read",
+  "gain": "Takes the data link out of the critical path for power sharing.",
+  "cargo_effect_kg": null,
+  "limits": "Bus voltage varies by 1 to 2% with load. Sharing accuracy depends on cable resistances.",
+  "conflicts": "Diode-OR feeds (EN-026) share by voltage, which droop sets, so the two must be designed together.",
+  "our_side": "ours",
+  "prepare_now": "Include droop in the network simulation.",
+  "free_test": "Simulate four droop-controlled converters in Python with one failing, and compare the sharing error with a published DC microgrid result.",
+  "later_test": "None planned.",
+  "kill": "None expected.",
+  "rights": "open",
+  "rights_note": "Droop control is old public work.",
+  "maturity": "in service",
+  "earliest_year": 2027,
+  "sources": [
+   {
+    "title": "Wikipedia: Droop speed control",
+    "url": "https://en.wikipedia.org/wiki/Droop_speed_control",
+    "opened": false
+   }
+  ]
+ },
+ {
+  "id": "EN-032",
+  "name": "Go and return conductors together inside a bonded shield",
+  "breakthrough": "Lay each feeder's plus and minus conductors tightly together, twisted, stacked flat or coaxial, inside a metal tube bonded to the structure, so lightning current in the airframe induces almost no voltage in the power loop.",
+  "serves": [
+   "K1",
+   "K2",
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "safety",
+  "today_limit": "A severe lightning stroke carries peak currents of the order of 200 kA through the airframe (general textbook order, not taken from any paid standard). In carbon or printed plastic structure the current spreads poorly and its magnetic field reaches the cables inside. A large loop between conductors and structure catches that changing field and induces large voltages in electronics.",
+  "mechanism": "By Faraday's law the induced voltage equals the rate of change of magnetic flux through the loop. When the go and return conductors run together, the loop area is nearly zero, so the voltage between them nearly cancels. A continuous conducting tube bonded at both ends carries induced current on its own surface and shields the inside from fast fields. The voltage of the pair relative to structure remains, and surge protection at each box handles it.",
+  "how": "Flat laminated busbars or twisted pairs in an aluminium or copper-mesh conduit bonded to the lightning path, metal mesh in composite skins along the route, and varistors or transient-suppressor diodes at each box.",
+  "depends_on": [
+   "EN-001",
+   "EN-003",
+   "HS-032"
+  ],
+  "status": "Twisting, shielding and bonding against induced lightning transients is old public practice (not checked against a named source in this study).",
+  "evidence": "study",
+  "gain": "Cuts the induced voltage between conductors by orders of magnitude for the same field (est), so surge parts at the boxes can be smaller.",
+  "cargo_effect_kg": [
+   0,
+   15
+  ],
+  "limits": "Transients between the pair and structure still reach the boxes. A shield bonded at both ends carries lightning current itself and must not overheat.",
+  "conflicts": "Poles in separate screened cables (EN-001, EN-003) make a larger loop unless the cables run side by side.",
+  "our_side": "ours",
+  "prepare_now": "Route both poles of each section together in one conduit bonded to the lightning path.",
+  "free_test": "In Python, compute the voltage induced in a 10 m loop by a given rate of current rise in a nearby conductor (Biot-Savart and Faraday) for separated and twisted layouts, then compare with a published induced-transient measurement on a cable.",
+  "later_test": "None planned.",
+  "kill": "None expected.",
+  "rights": "open",
+  "rights_note": "Shielding and twisting are old public work.",
+  "maturity": "in service",
+  "earliest_year": 2027,
+  "sources": [
+   {
+    "title": "Wikipedia: Electromagnetic shielding",
+    "url": "https://en.wikipedia.org/wiki/Electromagnetic_shielding",
+    "opened": false
+   }
+  ]
+ },
+ {
+  "id": "EN-033",
+  "name": "Nanocrystalline cores for lighter noise filters",
+  "breakthrough": "Noise-filter chokes wound on nanocrystalline iron tape, whose permeability is so high that a few turns give the inductance needed, which cuts filter weight.",
+  "serves": [
+   "K1",
+   "K2",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "empty weight",
+  "today_limit": "Silicon carbide switches change voltage in tens of nanoseconds, which pushes noise current through cable capacitance into the structure (common-mode current). Filters on ferrite cores need many turns and large cores to block it.",
+  "mechanism": "Nanocrystalline alloy is iron with silicon, boron, copper and niobium, cooled fast into a glassy tape and then heated so that crystals about 10 nm across form. When grains are smaller than the distance over which their magnetism couples, their preferred directions average out, giving very high permeability, with saturation of about 1.2 T against about 0.4 T for ferrite (est typical values). A common-mode choke winds both poles the same way, so the load current cancels and only the noise current magnetises the core.",
+  "how": "Toroids of about 20 micrometre nanocrystalline tape in plastic cases, a few turns of the feeder, at each converter output.",
+  "depends_on": [
+   "ELE-010",
+   "EN-023"
+  ],
+  "status": "Iron-based nanocrystalline alloys were published by Yoshizawa and colleagues at Hitachi Metals in 1988 (from memory, not opened) and are widely sold for chokes.",
+  "evidence": "measured, source not read",
+  "gain": "Perhaps half the weight of ferrite chokes for the same attenuation (est).",
+  "cargo_effect_kg": [
+   5,
+   20
+  ],
+  "limits": "Permeability falls at high frequency, so ferrite is still needed above some megahertz. The tape is brittle.",
+  "conflicts": "Filter capacitors to structure partly earth a floating network (EN-023).",
+  "our_side": "piggyback",
+  "prepare_now": "Estimate common-mode current in F2 from cable capacitance and switching speed.",
+  "free_test": "Predict the common-mode current of a published silicon carbide inverter and cable setup from its capacitance and rate of voltage change, then compare with its measurement.",
+  "later_test": "None planned.",
+  "kill": "None expected.",
+  "rights": "expired",
+  "rights_note": "The 1988 alloy patents should have expired. Newer grades are patented. Needs a patent lawyer's check.",
+  "maturity": "in service",
+  "earliest_year": 2027,
+  "sources": [
+   {
+    "title": "Yoshizawa, Oguma and Yamauchi 1988: New Fe-based soft magnetic alloys composed of ultrafine grain structure, Journal of Applied Physics 64 (from memory, URL not checked)",
+    "url": "",
+    "opened": false
+   }
+  ]
+ },
+ {
+  "id": "EN-035",
+  "name": "Power cells with thin electrodes and edge-wide current collection",
+  "breakthrough": "Lithium-ion cells built for power rather than energy, with thin electrodes and current collected along the whole edge of each electrode, giving a complete pack of 4 kW/kg or more for one to two minutes.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3",
+   "K2"
+  ],
+  "parameter": "battery_kw_kg",
+  "today_limit": "Flown aircraft packs give about 1 kW/kg (Airbus EcoPulse, in propulsion report 3). AP-025 found that a takeoff battery adds almost nothing unless the pack gives about as many kW per kg as the fuel cells it replaces, 3 kW/kg in F2.",
+  "mechanism": "Cell power is limited by how fast lithium ions move through the electrode's pores and how fast electrons reach the terminal. Thinner electrodes, perhaps 30 to 50 micrometres against 70 to 100 for energy cells (est), shorten the ion path. In a tabless cell the whole edge of each foil is welded to the end cap, so electrons travel millimetres instead of along a foil a metre or more long, which cuts resistance and heat. Lower resistance means less voltage sag and less heat at high current.",
+  "how": "Cylindrical or pouch cells with thin graphite or silicon-graphite negative electrodes and nickel-rich or phosphate positive ones (EN-036), edge-wide current collection, immersion or end cooling (EN-037), and a pack with propagation barriers (ELE-021, ELE-023). Two jobs for one pack: the 90 s water run and the gap after a network section failure (EN-025).",
+  "depends_on": [
+   "EN-036",
+   "EN-037",
+   "ELE-021",
+   "ELE-023",
+   "ELE-016"
+  ],
+  "status": "Formula 1 packs for 2026 give about 10 kW/kg, 350 kW from 35 kg, and Amprius sells a 10C cell claimed at 3.4 kW/kg per cell (both in propulsion report 3). We found no aircraft pack above about 1 kW/kg.",
+  "evidence": "maker's claim",
+  "gain": "Pack power from about 1 kW/kg to 4 to 6 kW/kg (target).",
+  "cargo_effect_kg": [
+   0,
+   30
+  ],
+  "limits": "Race packs live for few cycles and have little fire margin. Aviation fire containment adds weight and brings pack power back down. At 4 kW/kg, AP-025 found only 2 to 3 kg of cargo from a water-run battery in the breakthrough case, because the fuel cells must still be large enough to climb. The pack pays only if it also covers a section failure.",
+  "conflicts": "Fire protection (EN-037, EN-038) adds mass. Power cells hold less energy per kg.",
+  "our_side": "piggyback",
+  "prepare_now": "Size one boost pack in AP-026 for both jobs, the water run and a section failure, and compare it with a fourth network section.",
+  "free_test": "Predict a published power cell's voltage at 10C from its stated internal resistance and open-circuit voltage, then compare with its datasheet discharge curve.",
+  "later_test": "Discharge a small power cell at 10C on the bench and log its temperature.",
+  "kill": "If the combined job still gives under 30 kg of cargo in AP-026's model.",
+  "rights": "patented",
+  "rights_note": "Tabless electrode designs are patented by Tesla and others (numbers not checked). Earlier multi-tab and edge-welded cells are older public work. Needs a patent lawyer's check.",
+  "maturity": "in service",
+  "earliest_year": 2030,
+  "sources": [
+   {
+    "title": "Propulsion think tank report 3: batteries and electric architecture (this repository)",
+    "url": "docs/research/propulsion-think-tank/3-batteries-and-electric-architecture.md",
+    "opened": true
+   },
+   {
+    "title": "AP-025: when would hydrogen beat kerosene? (this repository)",
+    "url": "analysis/AP-025_propulsion-crossover/README.md",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "EN-036",
+  "name": "Phosphate cathode for the boost pack",
+  "breakthrough": "Use lithium iron phosphate cells for the boost pack, because the phosphate holds on to its oxygen when a cell overheats, so a failing cell gives off much less heat and burning gas.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3",
+   "K1",
+   "K2"
+  ],
+  "parameter": "safety",
+  "today_limit": "Nickel-rich layered oxide cathodes release oxygen when they break down at roughly 150 to 250 C (est), which feeds the fire inside the cell and helps runaway spread to neighbours.",
+  "mechanism": "In lithium iron phosphate the oxygen is held inside phosphate groups by strong phosphorus-oxygen bonds, so the cathode releases little oxygen until much higher temperatures. Runaway, if it happens, is slower and cooler. The cost is a lower cell voltage (about 3.2 V against 3.6 to 3.7 V) and less energy per kg, which matters less for a pack sized by power.",
+  "how": "Power-type phosphate cells with thin, carbon-coated cathodes (EN-035). In K1 and K2 the same chemistry suits the engine-start and emergency battery.",
+  "depends_on": [
+   "EN-035"
+  ],
+  "status": "Phosphate cells are widely used in cars and grid storage. Reports say the core patents had expired by 2022 (Shoosmiths, search summary, not opened).",
+  "evidence": "measured, source not read",
+  "gain": "Less heat and gas in a runaway (est), so fire barriers can be lighter.",
+  "cargo_effect_kg": [
+   -20,
+   10
+  ],
+  "limits": "Less energy and power per kg than nickel-rich cells, and weak in the cold.",
+  "conflicts": "Lower kW/kg than the best cells of EN-035.",
+  "our_side": "piggyback",
+  "prepare_now": "Compare pack weight including barriers for phosphate and nickel-rich cells in the boost pack sizing.",
+  "free_test": "Predict the heat given off by a phosphate and a nickel-rich cell in runaway from published calorimetry per Wh, then compare with a published side-by-side test.",
+  "later_test": "None planned.",
+  "kill": "If lighter barriers do not make up for the lower power per kg.",
+  "rights": "expired",
+  "rights_note": "Core phosphate cathode patents are reported expired by 2022. Secondary patents on coatings and processes remain. Needs a patent lawyer's check.",
+  "maturity": "in service",
+  "earliest_year": 2028,
+  "sources": [
+   {
+    "title": "Shoosmiths: LFP patents expired, what's next for EVs",
+    "url": "https://www.shoosmiths.com/perspectives/stories/articles/lfp-patents-expired-whats-next-for-evs",
+    "opened": false
+   }
+  ]
+ },
+ {
+  "id": "EN-037",
+  "name": "Battery cells immersed in a non-conducting liquid",
+  "breakthrough": "Cells sit in a liquid that does not conduct electricity, which cools every cell surface at high power and fills the space around a failing cell, slowing the spread of heat.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "safety",
+  "today_limit": "Air or cold-plate cooling reaches only one face of each cell, so bursts of 5 to 10C make hot spots, and a failing cell heats its neighbours through air gaps and hot vent gas.",
+  "mechanism": "A dielectric fluid, a hydrocarbon or fluorinated oil, touches every cell surface and carries heat away by flow and, for some fluids, by boiling. Around a failing cell it absorbs heat and stops hot vent gas from reaching neighbours directly. It does not stop the failing cell itself.",
+  "how": "A sealed pack with fluid around the cells, a burst vent to an overboard duct, a small pump and heat exchanger, and a fluid chosen for high flash point and low weight.",
+  "depends_on": [
+   "ELE-021",
+   "EN-038",
+   "EN-035"
+  ],
+  "status": "Ricardo used an immersion-cooled battery in an electric ducted fan project (Siemens case study, search summary, not opened). A 2026 study found that immersion cooling cannot quench a cell's runaway itself (search summary, not opened). The makers of AmpCool fluid claim it eliminates propagation (maker's claim). A November 2025 report for the UK CAA says there is no proven method for fighting lithium-ion battery fires in aircraft (search summary, not opened).",
+  "evidence": "study",
+  "gain": "Even cooling at high power and slower spread between cells (est).",
+  "cargo_effect_kg": [
+   -20,
+   10
+  ],
+  "limits": "The fluid adds weight and can leak, and some fluids burn.",
+  "conflicts": "Fluid mass works against EN-035's power goal.",
+  "our_side": "piggyback",
+  "prepare_now": "Compare cold-plate and immersion pack weights in the boost pack sizing.",
+  "free_test": "Predict a cell's temperature rise at 10C in air and in a fluid from published heat transfer coefficients, then compare with a published immersion test.",
+  "later_test": "None planned.",
+  "kill": "Propagation tests showing no gain over aerogel barriers (ELE-023).",
+  "rights": "unknown",
+  "rights_note": "Many immersion pack patents exist (several appeared in our search). The general idea is old. Needs a patent lawyer's check.",
+  "maturity": "ground demo",
+  "earliest_year": 2030,
+  "sources": [
+   {
+    "title": "Siemens case study: Ricardo immersion-cooled battery in an electric ducted fan (Project InCEPTion)",
+    "url": "https://resources.sw.siemens.com/hu-HU/case-study-ricardo-simcenter",
+    "opened": false
+   },
+   {
+    "title": "Hong Kong Polytechnic University 2026 study: immersion cooling and thermal runaway",
+    "url": "https://ira.lib.polyu.edu.hk/bitstream/10397/118218/1/1-s2.0-S0957582026003472-main.pdf",
+    "opened": false
+   },
+   {
+    "title": "BEST magazine: AmpCool boosts electric aircraft progress (maker's claim)",
+    "url": "https://www.bestmag.co.uk/ampcool-boosts-electric-aircraft-progress/",
+    "opened": false
+   },
+   {
+    "title": "UK CAA, November 2025: WMG report on lithium-ion battery fire in aviation",
+    "url": "https://www.caa.co.uk/publication/download/26578",
+    "opened": false
+   }
+  ]
+ },
+ {
+  "id": "EN-038",
+  "name": "Battery and switchgear bays filled with oxygen-poor fuel cell exhaust",
+  "breakthrough": "Fill the battery bay and the switchgear boxes with the fuel cells' oxygen-poor exhaust, so that gas from a failing cell, or leaked hydrogen, cannot burn there.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "safety",
+  "today_limit": "A fire in a battery bay draws oxygen from the air around it. Airliners already fill fuel tank spaces with nitrogen-enriched air, but battery bays and switchgear are not treated this way.",
+  "mechanism": "Fuel cells use up part of the oxygen in the air passing their cathodes. One patent describes the exhaust as oxygen-depleted air with typically less than 10.5% oxygen (search summary, not opened). Most hydrocarbon vapours, and hydrogen mixtures far from the most reactive ones, burn poorly or not at all below about 10 to 12% oxygen (est). Drying the exhaust, which is saturated with water, and passing it through the bay at a small overpressure keeps the bay inert in flight.",
+  "how": "A small take-off from the fuel cell exhaust, a water separator and cooler, ducts to the battery bay and the pressurised boxes of SC-010, an oxygen sensor, and bottled nitrogen for when the fuel cells are off.",
+  "depends_on": [
+   "SC-010",
+   "FB-043",
+   "FB-020"
+  ],
+  "status": "DLR built a multifunctional fuel cell prototype in about 2013 to make oxygen-depleted air and water aboard aircraft, and listed inerting of tanks, cargo holds and electronics bays among its uses (search summaries of DLR papers, not opened). DLR flew a 20 kW fuel cell system in its A320 test aircraft up to 25,000 ft (search summary). We found no battery bay inerted this way.",
+  "evidence": "study",
+  "gain": "Lowers the chance that a cell failure becomes a bay fire (est), which may allow lighter fire barriers.",
+  "cargo_effect_kg": [
+   0,
+   20
+  ],
+  "limits": "The exhaust is warm and wet, so condensation in electrical boxes is a hazard. Nothing inerts the bay when the fuel cells are off, on the ground or on the water.",
+  "conflicts": "Moisture conflicts with dry insulation surfaces (EN-006).",
+  "our_side": "ours",
+  "prepare_now": "Draw a duct from the fuel cell exhaust to the battery bay, with a drier.",
+  "free_test": "From a mass balance at F2's air supply ratio (air supplied divided by air used), predict the exhaust oxygen fraction, then compare with the 10.5% given in published work.",
+  "later_test": "None planned.",
+  "kill": "If inerting adds more weight than the fire barriers it replaces.",
+  "rights": "patented",
+  "rights_note": "Several patents cover using fuel cell exhaust for aircraft inerting (seen in our search, numbers not read). Inerting with oxygen-poor gas is old public work, and DLR's papers are public. Needs a patent lawyer's check.",
+  "maturity": "lab",
+  "earliest_year": 2031,
+  "sources": [
+   {
+    "title": "DLR electronic library: multifunctional fuel cell system for oxygen-depleted air and water aboard aircraft",
+    "url": "https://elib.dlr.de/82161",
+    "opened": false
+   },
+   {
+    "title": "DLR-linked paper on a multifunctional fuel cell prototype for oxygen-depleted air and water (CORE copy)",
+    "url": "https://core.ac.uk/download/31005397.pdf",
+    "opened": false
+   }
+  ],
+  "checker_note": "Links to deleted duplicate cards now point to the cards that replaced them."
+ },
+ {
+  "id": "EN-039",
+  "name": "Lithium-ion capacitors for 5 to 20 second gaps",
+  "breakthrough": "Hybrid capacitors with a carbon positive electrode and a negative graphite electrode loaded with lithium in advance, holding several times the energy of supercapacitors at similar power, for short power gaps.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "battery_kw_kg",
+  "today_limit": "Supercapacitors (FB-038) hold only a few Wh/kg, enough for a second or two. Batteries hold plenty but age with every hard pulse.",
+  "mechanism": "The positive carbon electrode stores charge as ions held on its surface, with no chemical change, so it is fast and long-lived. The negative graphite is filled with lithium beforehand, which keeps its voltage low, so the cell runs at a higher voltage than a supercapacitor (about 2.2 to 3.8 V, est). Stored energy grows with the square of voltage.",
+  "how": "Pouch or prismatic cells in a bank sized for each job. Bridging a 192 kW module loss for 20 s needs about 1.1 kWh (our sum), about 107 kg at 10 Wh/kg for a complete bank (est).",
+  "depends_on": [
+   "FB-038",
+   "FB-039",
+   "EN-020"
+  ],
+  "status": "Wikipedia lists commercial lithium-ion capacitor cells at up to 85 Wh/kg, higher than we expected, and we did not check a datasheet. A 2025 laboratory paper reports 204 Wh/kg at 5.5 kW/kg for a new design (search summaries, not opened).",
+  "evidence": "measured, source not read",
+  "gain": "Fills the gap between supercapacitors and batteries for jobs of 5 to 30 s.",
+  "cargo_effect_kg": [
+   0,
+   15
+  ],
+  "limits": "Too little energy for long jobs: a 300 kW gap over a 90 s water run needs 7.5 kWh, about 375 kg at 20 Wh/kg against 75 kg for a 4 kW/kg battery (our sums). The cells must never be fully emptied.",
+  "conflicts": "Rival to a battery for bridging module failures (FB-039).",
+  "our_side": "piggyback",
+  "prepare_now": "List every power gap in the failure list (SC-021) by its length in seconds.",
+  "free_test": "Take a lithium-ion capacitor datasheet and predict its usable energy at 10 kW/kg from its stated capacitance and resistance, then compare with the datasheet's energy-power chart.",
+  "later_test": "None planned.",
+  "kill": "If no gap between 2 and 30 s appears in the failure list.",
+  "rights": "unknown",
+  "rights_note": "Cell makers hold patents on pre-lithiation methods. Needs a patent lawyer's check.",
+  "maturity": "in service",
+  "earliest_year": 2028,
+  "sources": [
+   {
+    "title": "Wikipedia: Lithium-ion capacitor",
+    "url": "https://en.wikipedia.org/wiki/Lithium-ion_capacitor",
+    "opened": false
+   },
+   {
+    "title": "Journal of Materials Chemistry A 2025: in situ pre-lithiated carbon anode for lithium-ion capacitors",
+    "url": "https://pubs.rsc.org/en/Content/ArticleLanding/2025/TA/D5TA05543A",
+    "opened": false
+   }
+  ],
+  "checker_note": "Links to deleted duplicate cards now point to the cards that replaced them."
+ },
+ {
+  "id": "EN-040",
+  "name": "Carbon-fibre flywheel for takeoff boost",
+  "breakthrough": "A carbon-fibre rim spinning in a vacuum, driven by a motor-generator, stores takeoff energy as motion, with no chemical fire risk.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "battery_wh_kg",
+  "today_limit": "Batteries bring fire risk and supercapacitors hold little energy.",
+  "mechanism": "A spinning rim stores energy per kg of about half its working hoop stress divided by its density: a carbon rim at 1.5 GPa and 1,600 kg/m3 stores about 130 Wh/kg in the rotor alone (our sum). The case must contain a burst rotor, and the rotor acts as a gyroscope that resists every turn of the aircraft.",
+  "how": "A rim on magnetic bearings in a vacuum case, a motor-generator on the shaft, and either gimbals or two rotors turning opposite ways to cancel gyroscopic loads.",
+  "depends_on": [],
+  "status": "Formula 1 allowed 60 kW energy recovery systems from 2009. Flybrid's flywheel system weighed 24 kg and stored 400 kJ after losses, enough for 60 kW over 6.67 s (Wikipedia, opened). That is about 4.6 Wh/kg and 2.5 kW/kg for the whole unit (our sums). Williams also built a flywheel system but did not race it.",
+  "evidence": "measured",
+  "gain": "Probably none for this aircraft: complete systems with containment come far below the rotor figure (est).",
+  "cargo_effect_kg": null,
+  "limits": "Containment and gyroscopic loads. At Flybrid's 4.6 Wh/kg, a 27 MJ store for the 90 s water run (300 kW) would weigh about 1,630 kg (our sum).",
+  "conflicts": "Gyroscopic loads affect handling and the structure.",
+  "our_side": "piggyback",
+  "prepare_now": "None.",
+  "free_test": "Estimate containment mass for a rim burst from published flywheel containment data, and compare the complete-system energy per kg with a battery's.",
+  "later_test": "None planned.",
+  "kill": "Complete-system energy below 20 Wh/kg, as Flybrid's figure of about 4.6 Wh/kg suggests.",
+  "rights": "open",
+  "rights_note": "Flywheel storage is old public work. Modern designs carry makers' patents. Needs a patent lawyer's check.",
+  "maturity": "in service",
+  "earliest_year": 2035,
+  "sources": [
+   {
+    "title": "Wikipedia: Kinetic energy recovery system",
+    "url": "https://en.wikipedia.org/wiki/Kinetic_energy_recovery_system",
+    "opened": true
+   },
+   {
+    "title": "Wikipedia: Flywheel energy storage",
+    "url": "https://en.wikipedia.org/wiki/Flywheel_energy_storage",
+    "opened": false
+   }
+  ]
+ },
+ {
+  "id": "EN-041",
+  "name": "Superconducting magnetic energy store on the hydrogen loop",
+  "breakthrough": "A superconducting coil cooled by the hydrogen stores energy in its magnetic field and returns it within milliseconds, to ride through faults and sudden power steps.",
+  "serves": [
+   "F3"
+  ],
+  "parameter": "safety",
+  "today_limit": "Capacitors store little energy, and batteries react slowly compared with electrical faults.",
+  "mechanism": "A coil with zero resistance keeps its current circulating. It stores energy of B squared over two times the magnetic constant per cubic metre, about 10 MJ/m3 at 5 T (our sum). The magnetic forces must be held by structure, and the virial theorem limits the energy per kg of that structure to roughly its working stress over density, about 100 kJ/kg for aluminium at 300 MPa (our sum). So it suits jobs measured in seconds or less.",
+  "how": "An MgB2 or REBCO coil in F3's cold loop, with a converter to the bus.",
+  "depends_on": [
+   "EN-013",
+   "EN-014"
+  ],
+  "status": "Superconducting magnetic stores were installed on electricity grids in the 1990s and 2000s to steady industrial supplies (from memory, not checked against a source in this study).",
+  "evidence": "measured, source not read",
+  "gain": "Millisecond response for sub-second gaps (est).",
+  "cargo_effect_kg": null,
+  "limits": "Little energy per kg, quench protection, and a strong magnetic field near the aircraft's instruments.",
+  "conflicts": "Rival to supercapacitors (FB-038).",
+  "our_side": "piggyback",
+  "prepare_now": "None.",
+  "free_test": "Size a 1 MJ store with the virial limit and compare its mass with a published superconducting magnetic store.",
+  "later_test": "None planned.",
+  "kill": "A mass above that of supercapacitors for the same energy.",
+  "rights": "unknown",
+  "rights_note": "The principle is public. Coil designs may be patented. Needs a patent lawyer's check.",
+  "maturity": "ground demo",
+  "earliest_year": 2036,
+  "sources": [
+   {
+    "title": "Wikipedia: Superconducting magnetic energy storage",
+    "url": "https://en.wikipedia.org/wiki/Superconducting_magnetic_energy_storage",
+    "opened": false
+   }
+  ]
+ },
+ {
+  "id": "EN-042",
+  "name": "Energy manager that plans ahead and keeps the climb reserve",
+  "breakthrough": "A controller that plans fuel cell power, battery charge, cooling fans and compressor speed minutes ahead, so the aircraft uses less hydrogen while always holding the power needed for a one-engine climb.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3",
+   "K2"
+  ],
+  "parameter": "operations",
+  "today_limit": "Rule-based managers react only to the present, so they keep spare fuel cell power warm at all times and run the cooling harder than needed.",
+  "mechanism": "Model predictive control: at each step the controller solves a short optimisation over the next few minutes using models of fuel cell efficiency at part load, radiator drag and battery state, then applies only the first step and repeats. Constraints inside the optimisation guarantee the climb reserve, the cell voltage limit (FS-035) and temperatures.",
+  "how": "A small optimisation solver on the flight computer, a power profile from the flight plan, and a fall-back to fixed rules if the solver fails or disagrees with a simple monitor (AVI-007).",
+  "depends_on": [
+   "FB-021",
+   "FS-035",
+   "EN-043",
+   "AVI-007"
+  ],
+  "status": "Predictive energy management for fuel cell hybrid vehicles is widely studied (not checked against a named source in this study).",
+  "evidence": "study",
+  "gain": "Perhaps 0.5 to 2% less hydrogen (est) and less cooling drag.",
+  "cargo_effect_kg": [
+   5,
+   30
+  ],
+  "limits": "Certifying optimisation software is hard, so the fall-back rules must be safe on their own.",
+  "conflicts": "None found.",
+  "our_side": "ours",
+  "prepare_now": "Write F2's power profile over the mission and a part-load efficiency model for the fuel cells.",
+  "free_test": "In Python, run a simple predictive controller against a rule-based one on F2's profile and compare hydrogen use, writing down the expected saving before running.",
+  "later_test": "None planned.",
+  "kill": "A saving below 0.5% of hydrogen.",
+  "rights": "open",
+  "rights_note": "Predictive control is public method. Particular managers may be patented. Needs a patent lawyer's check.",
+  "maturity": "lab",
+  "earliest_year": 2030,
+  "sources": [
+   {
+    "title": "Wikipedia: Model predictive control",
+    "url": "https://en.wikipedia.org/wiki/Model_predictive_control",
+    "opened": false
+   }
+  ]
+ },
+ {
+  "id": "EN-043",
+  "name": "Live climb-reserve monitor with automatic load shedding",
+  "breakthrough": "A monitor that works out, many times a second, how much propulsion power would be left if the worst single failure happened now, and switches off lower-priority loads automatically when that falls short.",
+  "serves": [
+   "K1",
+   "K2",
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "certification",
+  "today_limit": "Load shedding on aircraft follows fixed lists after a failure. Fuel cell aircraft carry large non-propulsion loads, such as compressors, pumps and fans, that compete with the propellers.",
+  "mechanism": "Using the network graph (SC-021) and live readings of each section's available power, the monitor finds the worst single failure online. It ranks loads such as cabin heat, water heaters, ice protection and cargo systems, and sheds them in order through solid-state power controllers (EN-045) within milliseconds of a failure.",
+  "how": "Software on the power management computers, solid-state controllers on every non-essential load, and a crew display of remaining reserve.",
+  "depends_on": [
+   "SC-021",
+   "EN-045",
+   "AVI-006",
+   "AVI-007"
+  ],
+  "status": "Automatic load shedding through solid-state power controllers is in service on recent airliners (from memory, not checked against a source in this study).",
+  "evidence": "study",
+  "gain": "Lets the fuel cells be sized without spare power for non-essential loads during the worst failure (est).",
+  "cargo_effect_kg": [
+   0,
+   40
+  ],
+  "limits": "Software errors, and shedding the wrong load.",
+  "conflicts": "None found.",
+  "our_side": "ours",
+  "prepare_now": "List every electrical load in F2 with its power and priority.",
+  "free_test": "Simulate a section failure in Python with the load list and show how much reserve the shedding recovers.",
+  "later_test": "None planned.",
+  "kill": "None expected.",
+  "rights": "open",
+  "rights_note": "Load shedding is old public practice. Particular algorithms may be patented. Needs a patent lawyer's check.",
+  "maturity": "lab",
+  "earliest_year": 2029,
+  "sources": [],
+  "checker_note": "Links to deleted duplicate cards now point to the cards that replaced them."
+ },
+ {
+  "id": "EN-045",
+  "name": "Solid-state power controllers placed near the loads",
+  "breakthrough": "Replace cockpit circuit breakers and relays with solid-state power controllers in boxes near the loads, commanded over a data bus, so long wires from the cockpit to every load disappear.",
+  "serves": [
+   "K1",
+   "K2",
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "empty weight",
+  "today_limit": "In older aircraft every load's wire runs to a breaker panel in the cockpit and back, so much of the wire weight is spent on distance.",
+  "mechanism": "A solid-state power controller is a transistor switch with current sensing that acts as relay, breaker and sensor in one. Remote boxes hold many of them near the loads and are fed by a few heavy feeders. Software sets each trip curve and allows automatic load shedding (EN-043).",
+  "how": "Remote boxes in each zone at 28 V and 270 V, data bus control, and controllers rated about 1 to 25 A.",
+  "depends_on": [
+   "EN-043",
+   "EN-010",
+   "FB-030"
+  ],
+  "status": "Solid-state power controllers and remote power distribution are in service on recent airliners (from memory, not checked against a source in this study).",
+  "evidence": "measured",
+  "gain": "Perhaps 20 to 60 kg, about 4 to 12% of the electrical system's 500 kg (AP-023, likely) (est).",
+  "cargo_effect_kg": [
+   20,
+   60
+  ],
+  "limits": "Transistors can be upset by cosmic rays at height (FB-030), and the boxes need cooling.",
+  "conflicts": "None found.",
+  "our_side": "piggyback",
+  "prepare_now": "Group K1's loads by zone and list their power.",
+  "free_test": "Count wire length for K1's loads with central and with remote distribution in a simple routing model, and convert it to weight.",
+  "later_test": "None planned.",
+  "kill": "A saving under 20 kg.",
+  "rights": "unknown",
+  "rights_note": "The approach is in wide use. Particular controllers are patented by makers. Needs a patent lawyer's check.",
+  "maturity": "in service",
+  "earliest_year": 2027,
+  "sources": [
+   {
+    "title": "AP-023: part-by-part weight of the 17-tonne aircraft (this repository)",
+    "url": "analysis/AP-023_part-by-part-weight/README.md",
+    "opened": true
+   }
+  ],
+  "checker_note": "Gain said 10 to 20% of 500 kg (50 to 100 kg) while cargo said 20 to 60 kg. Gain lowered to match the cargo range."
+ }
+]

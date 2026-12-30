@@ -1,0 +1,2049 @@
+[
+ {
+  "id": "AF-001",
+  "name": "Pod tail that narrows gently enough to keep the flow attached",
+  "breakthrough": "The hydrogen pod's drag falls to about that of a well-shaped external store, because its tail narrows slowly enough for the air to follow the surface to the end, even above the rising pressure on the rear of the wing.",
+  "serves": [
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "pod_drag",
+  "today_limit": "AP-026 gives the 8.2 m by 2.1 m pod about 0.30 m² of drag area. tank.py uses Raymer's shape factor for fuselages, which is 2.02 at this fineness (length over diameter 3.9), and an interference factor of 1.3. Raymer's own factor for nacelles and smooth external stores gives 1.09, and Hoerner's factor for streamlined bodies gives 1.31 (our sums from the textbook formulas). Which one applies depends on whether the flow stays attached on the tail. Nobody has measured our pod.",
+  "mechanism": "Most of a smooth body's drag at 85 m/s is skin friction. The rest is pressure drag, which appears when the air slowing down over the tail thickens the boundary layer (the thin layer of slowed air next to the skin) until it separates and leaves a wake. A tail with a small surface angle slows the air gradually, so the boundary layer stays attached and the pressure on the tail recovers almost to the value on the nose, which cancels most of the pressure drag. Our pod sits over the rear of the wing, where the wing's own pressure is rising, and that adds to the slowing on the pod's tail. Its tail therefore has to be gentler than on an isolated body.",
+  "how": "Keep the cylinder around the tank, give it an elliptical nose 1.5 to 2 m long and a tail cone at least 3 m long whose surface angle stays below about 10 to 12 degrees (est), ending in a point with no flat base. Put the vent mast, valves and pumps inside the pylon or the cone, not as bumps on it. Check the tail by laying the pod's pressure field over the wing's in a panel code and finding where the boundary layer would separate.",
+  "depends_on": [
+   "AF-005 pod position over the wing",
+   "AF-004 clean pylon junction",
+   "HS-026, if the tank carries the pod loads, because its shape then fixes the cylinder"
+  ],
+  "status": "Textbook data on streamlined bodies (Hoerner, Fluid-Dynamic Drag, 1965; not opened in this session) show low pressure drag at fineness 3 to 5 when the tail flow stays attached. We found no measured drag of a pod above a straight high wing at our size.",
+  "evidence": "measured",
+  "gain": "Pod drag area from about 0.285 m² (F2) to about 0.16 to 0.21 m² (est), if its shape factor is 1.1 to 1.3 rather than 2.0",
+  "cargo_effect_kg": [
+   65,
+   128
+  ],
+  "limits": "Skin friction sets the floor: a fully turbulent pod with 43 m² of wetted area cannot go below about 0.12 m² (our sum, friction only). A tail that is too short, or a bump such as a vent, separates the flow, and the drag returns to AP-026's figure or more. Steep climb and takeoff angles make the slowing on the tail worse.",
+  "conflicts": "A longer tail cone adds about 5 to 10 kg of skin (est) and moves weight aft, which works against balance (AF-006). It rules out equipment bulges on the tail.",
+  "our_side": "ours",
+  "prepare_now": "Draw the tail cone in the 17-tonne model with its angle limit, and keep the vent mast and fittings off its surface. Add Hoerner's and Raymer's nacelle shape factors to tank.py as a range, so that results show the spread.",
+  "free_test": "Find a published wind-tunnel measurement of an external store or nacelle of fineness 3 to 5 mounted on a wing (NACA tested many; one is still to be chosen). Save our predicted drag with each of the three shape factors, then read the measurement and see which factor it matches.",
+  "later_test": "A 1:20 printed pod on a wing section in a small open-circuit wind tunnel, with wool tufts on the tail.",
+  "kill": "If published measurements of well-shaped stores on wings match the fuselage factor of about 2 rather than 1.1 to 1.3, the gain disappears.",
+  "rights": "open",
+  "rights_note": "Streamlined body shapes are long-published textbook practice. Specific pod and pylon designs may be patented. Needs a patent lawyer's check.",
+  "maturity": "in service",
+  "earliest_year": 2028,
+  "sources": [
+   {
+    "title": "AP-026: a hydrogen Sea Duck designed for the breakthroughs (this repository)",
+    "url": "analysis/AP-026_breakthrough-sea-duck/README.md",
+    "opened": true
+   },
+   {
+    "title": "AP-026 tank.py, pod drag method (this repository)",
+    "url": "analysis/AP-026_breakthrough-sea-duck/tank.py",
+    "opened": true
+   }
+  ],
+  "checker_note": "Cargo range recomputed from the stated 0.075 to 0.125 m2 at 850 to 1,025 kg of cargo per m2 of drag area (the 1% drag and pod sensitivities)."
+ },
+ {
+  "id": "AF-002",
+  "name": "Laminar nose on the pod",
+  "breakthrough": "Air stays in smooth layers (laminar flow) over the front half of the pod, where turbulent friction would otherwise be several times higher.",
+  "serves": [
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "pod_drag",
+  "today_limit": "tank.py treats the whole pod as turbulent, with 10% added for joints. A pod built of panels with fasteners near the nose would trip the flow to turbulence anyway.",
+  "mechanism": "In laminar flow the air slides in smooth layers, and friction is several times lower than in turbulent flow, where eddies carry fast air down to the skin. Small waves in the boundary layer (Tollmien-Schlichting waves) grow and trip it to turbulence. They grow quickly where pressure rises along the surface and are damped where it falls. A nose shaped so that pressure keeps falling until about 40 to 50% of the length can hold laminar flow back to that point at the pod's length Reynolds number of about 3 x 10^7 (our sum; the Reynolds number measures how unstable the boundary layer becomes), provided that no step or bump trips it first.",
+  "how": "Put the pod's widest point at about 45 to 50% of its length, instead of a long cylinder. Make the forward half of the pod skin one bonded composite piece with no fasteners, steps or gaps, and put the first joint behind the expected transition line. Keep forward-facing steps below about 0.1 to 0.2 mm (est, from a roughness Reynolds number of a few hundred). Check on the model that the pod is outside the propeller slipstream.",
+  "depends_on": [
+   "AF-001 gentle tail",
+   "AF-004 clean pylon",
+   "AF-005 position",
+   "Pod outside the propeller slipstream",
+   "AF-010 or AF-012 to keep insects and salt off the nose"
+  ],
+  "status": "A NASA flight experiment on an OV-1 aircraft held laminar flow on a natural laminar flow nacelle back to the afterbody joint at 50% of its length, and an aft-facing step at that joint tripped it (1987 status report). Lamb, Abeyounis and Patterson (1988) found that mounting laminar nacelles on a wing and pylon did not shorten their laminar run. Both from search summaries.",
+  "evidence": "measured",
+  "gain": "Pod drag area down about 0.03 to 0.06 m² (est)",
+  "cargo_effect_kg": [
+   20,
+   60
+  ],
+  "limits": "Insects, rain, ice crystals and dried salt trip the flow. A barrel-shaped pod holds less tank volume for its length, so it grows slightly. Laminar flow is lost at takeoff angles, which matters little because cruise uses most of the fuel.",
+  "conflicts": "Changes AP-026's cylindrical tank shape (see HS-021 and HS-022 for other tank shapes). Rules out lights, sensors and access panels on the pod nose.",
+  "our_side": "ours",
+  "prepare_now": "Keep the forward half of the pod free of joints, doors and antennas in the drawing, and put the first access panel behind 55% of the length.",
+  "free_test": "Predict the transition point on a published laminar body or nacelle (for example one from the 1988 wing-and-pylon tests) from its shape, with a panel code and a simple transition criterion, before reading the measured value. The OV-1 result is already known to us, so it does not count as blind.",
+  "later_test": "A printed nose cone on a model or drone, with a china-clay or oil-flow picture of where the flow turns turbulent.",
+  "kill": "If the pod must sit in the propeller slipstream, or a blind transition prediction misses by more than a fifth of the length.",
+  "rights": "open",
+  "rights_note": "NASA's natural laminar flow nacelle work is public from the 1980s. Specific nacelle patents may exist. Needs a patent lawyer's check.",
+  "maturity": "flown",
+  "earliest_year": 2030,
+  "sources": [
+   {
+    "title": "NASA report on natural laminar flow nacelles (found in search; which report holds the 50% figure was not checked)",
+    "url": "https://ntrs.nasa.gov/citations/19900003234",
+    "opened": false
+   },
+   {
+    "title": "NASA report on laminar flow nacelles on a wing and pylon (found in search)",
+    "url": "https://ntrs.nasa.gov/citations/19880005567",
+    "opened": false
+   },
+   {
+    "title": "AP-026 tank.py, pod drag method (this repository)",
+    "url": "analysis/AP-026_breakthrough-sea-duck/tank.py",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "AF-004",
+  "name": "Thin pylon with filleted corners, so no junction vortex forms",
+  "breakthrough": "The pod's interference drag, the extra drag made where pod, pylon and wing meet, falls from the 30% that AP-026 assumes to about 5 to 15%.",
+  "serves": [
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "pod_drag",
+  "today_limit": "AP-026 multiplies the pod's drag by 1.3 for interference, with a range of 1.0 to 1.5 (our choice). Where a thick pylon meets a curved body, a corner vortex usually forms.",
+  "mechanism": "When the boundary layer on the pod runs into the front of the pylon, it meets rising pressure ahead of the pylon's nose, rolls up and wraps round the pylon as a horseshoe-shaped vortex that trails back in both corners. The vortex and the thickened corner flow add drag and can separate at the rear of the junction. A small fillet at the front of the junction, or a sharp swept pylon nose, softens that pressure rise so the boundary layer passes without rolling up, and a long rear fillet keeps the corner attached where the pylon thins.",
+  "how": "Pylon thickness 8 to 10% of its chord (est), swept nose, small leading-edge fillets at the pod and wing corners with a radius of a few centimetres (about the local boundary-layer thickness, est), and long rear fillets. Keep the pylon chord short so that less of the wing's upper surface is disturbed. Carry pipes and cables inside the pylon only.",
+  "depends_on": [
+   "AF-001 pod shape",
+   "AF-005 position",
+   "HS-030 soft-pitch pylon, which sets the pylon's stiffness and thickness",
+   "HF-039 break-away pipe joints"
+  ],
+  "status": "Junction vortices, and fillets that weaken them, have been studied in wind tunnels for decades (wing-body junction research; no report opened in this session). Lamb, Abeyounis and Patterson (1988) found that mounting laminar nacelles on a wing and pylon did not change the laminar extent on the nacelles (search summary).",
+  "evidence": "measured",
+  "gain": "Interference factor from 1.3 to about 1.05 to 1.15 (est), pod drag area down about 0.03 to 0.055 m² for F2",
+  "cargo_effect_kg": [
+   20,
+   55
+  ],
+  "limits": "The pylon needs depth for strength and for the flutter-tuned mount, so it cannot be made very thin. At takeoff angles the junction flow changes and can separate.",
+  "conflicts": "HS-030 may want a softer and possibly thicker pylon. Fillets add a few kilograms and must come off for inspection.",
+  "our_side": "ours",
+  "prepare_now": "Set limits on pylon thickness and chord in the pod drawing, with room for fillets.",
+  "free_test": "Run a coarse OpenFOAM case of a published wing-body junction measurement (such as the Rood wing on a flat plate) and predict the corner flow and drag before comparing. Then repeat with a leading-edge fillet and report the predicted change.",
+  "later_test": "A printed pylon and pod section in a small wind tunnel, with oil-flow paint to show the corner flow.",
+  "kill": "If the pylon must be thicker than about 15% of its chord for strength or flutter, and a simulation shows that fillets save less than 0.01 m².",
+  "rights": "open",
+  "rights_note": "Fillets at junctions are old public practice. Specific fillet shapes may be patented. Needs a patent lawyer's check.",
+  "maturity": "in service",
+  "earliest_year": 2029,
+  "sources": [
+   {
+    "title": "AP-026: a hydrogen Sea Duck designed for the breakthroughs (this repository)",
+    "url": "analysis/AP-026_breakthrough-sea-duck/README.md",
+    "opened": true
+   },
+   {
+    "title": "NASA report on laminar flow nacelles on a wing and pylon (found in search)",
+    "url": "https://ntrs.nasa.gov/citations/19880005567",
+    "opened": false
+   }
+  ]
+ },
+ {
+  "id": "AF-005",
+  "name": "Pod height and fore-aft place chosen from the wing's pressure field",
+  "breakthrough": "Placing the pod where its pressure field and the wing's disturb each other least removes most of the remaining interference, much as Honda placed the engines above the HondaJet's wing.",
+  "serves": [
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "pod_drag",
+  "today_limit": "AP-026 places the pod for balance, propeller blade zones and turbine-disc paths, not for drag. Its centre sits about 1.6 m behind the wing's quarter chord (est).",
+  "mechanism": "Air speeds up around the pod's widest part and over the top of the wing. Where the two speed-ups overlap, the channel between pod and wing accelerates the air further, and the slowing behind it becomes steeper, which thickens the boundary layer on both and can separate it at takeoff angles. Moving the pod's widest point away from the wing's suction peak, or raising the pod by about half to one diameter (est), reduces the overlap. At high subsonic speed, Honda found a nacelle position above the wing that even weakened the shock wave; at our Mach number of about 0.27 there is no shock, so the aim is only to reduce the overlap.",
+  "how": "Sweep pylon height from about 0.3 to 1.5 m (est) and the fore-aft station in a panel code coupled with a boundary-layer method, then check the best few in OpenFOAM. Treat AP-026's propeller and turbine zones as hard limits and balance as a third.",
+  "depends_on": [
+   "AF-004 pylon",
+   "AF-006 balance",
+   "HS-031 blade-fragment shields, if the pod moves forward",
+   "HS-030 pylon stiffness, if the pylon grows taller"
+  ],
+  "status": "Honda reports that its over-the-wing engine position raised the HondaJet's drag-divergence Mach number above that of the clean wing (Honda technical review and an ICAS 2004 paper, from search summaries). A 2022 Chalmers study found an over-wing nacelle adding drag compared with an under-wing one in its case, which shows the answer depends on position (search summary).",
+  "evidence": "measured",
+  "gain": "0.01 to 0.05 m² of drag area (est) and a cleaner wing upper surface behind the pylon",
+  "cargo_effect_kg": [
+   7,
+   50
+  ],
+  "limits": "A taller pylon is heavier and lowers the pod's vibration frequencies. The position best for drag may conflict with balance or with the blade zones.",
+  "conflicts": "Moving the pod aft worsens balance (AF-006, AF-007). Moving it forward runs into the propeller plane (HS-031). A tall pylon conflicts with HS-030.",
+  "our_side": "ours",
+  "prepare_now": "Make pod height and station parameters in the 17-tonne model, so that a sweep is a script and not a redraw.",
+  "free_test": "Find a published NACA or NASA low-speed test of a body or nacelle above a straight wing. Save a prediction of its interference drag from a free panel code (for example VSPAERO, part of NASA's OpenVSP), then compare.",
+  "later_test": "A wind-tunnel model with the pod on a movable sting over a fixed wing.",
+  "kill": "If every position allowed by the balance and blade limits gives the same drag within 0.01 m².",
+  "rights": "patented",
+  "rights_note": "Honda patented its over-the-wing engine mount for jets (number not checked). Our case is a fuel pod, not an engine, at low speed, and choosing a position by analysis is ordinary design. Needs a patent lawyer's check.",
+  "maturity": "in service",
+  "earliest_year": 2028,
+  "sources": [
+   {
+    "title": "Honda technical review on the HondaJet over-the-wing engine mount (found in search)",
+    "url": "https://global.honda/en/technical-review/PDF/016-2/016-2_37e.pdf",
+    "opened": false
+   },
+   {
+    "title": "Chalmers ISABE 2022 study of over-wing nacelle installation (found in search)",
+    "url": "https://research.chalmers.se/publication/532877/file/532877_Fulltext.pdf",
+    "opened": false
+   },
+   {
+    "title": "AP-026: a hydrogen Sea Duck designed for the breakthroughs (this repository)",
+    "url": "analysis/AP-026_breakthrough-sea-duck/README.md",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "AF-006",
+  "name": "Balance from where the cargo sits, with a small trim tank for the empty return",
+  "breakthrough": "The aft shift of about 5% of the wing chord that the hydrogen pod causes is cancelled by placing the outbound cargo about 0.6 m further forward, and on the empty return by a small forward water tank, so the wing need not move between versions.",
+  "serves": [
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "operations",
+  "today_limit": "AP-026 puts the balance point about 5% of the chord further aft in F2 and 8% in H1 (rough estimate). Moving the wing to suit hydrogen makes the kerosene version worse, and the reverse.",
+  "mechanism": "Balance is a sum of weight times distance. A shift of 5% of the 2.93 m mean chord on 17,000 kg is about 2,500 kg m (our sum). Moving F2's 3,886 kg of cargo forward by 0.64 m gives the same moment, and the long hold allows it. On the return without cargo, the pod still holds about half its hydrogen, so a forward tank holding a few hundred kilograms of water about 5 m ahead of the balance point (est) does the same job. Gliders carry small tail water tanks to set their balance, and the MD-11 airliner moved fuel to a tail tank in flight for the same reason.",
+  "how": "Floor stops and a loading chart or simple loading program that place pallets by weight. A sealed, drainable ballast tank in the nose bay, filled from a hose at the island and emptied before landing; its water could also serve the fresh-water engine rinse (WAT-028). Size the tank from the balance chart for every load.",
+  "depends_on": [
+   "AP-026 balance chart for every load",
+   "AF-007, if the aft limit can also move",
+   "A procedure that never lets the aircraft fly the return without its ballast"
+  ],
+  "status": "The MD-11 moved its balance point aft in cruise with a tail ballast fuel tank and computer pitch control (Wikipedia, opened). Glider tail ballast tanks are common practice (source not opened in this session).",
+  "evidence": "measured",
+  "gain": "Removes the need to move the wing between versions, for about 200 to 400 kg of water carried on the empty return only (est)",
+  "cargo_effect_kg": null,
+  "limits": "Cargo cannot always go where balance wants it, because dense loads, the ramp and floor strength limit placement. A ballast tank left empty by mistake puts the balance out of limits, so the procedure needs a check. Ballast costs a little hydrogen on the return (est 1 to 3% of the return fuel).",
+  "conflicts": "Takes nose-bay volume. It solves the same problem as AF-007, and the two can be combined.",
+  "our_side": "ours",
+  "prepare_now": "Add cargo position and ballast to the AP-026 balance chart, and leave a nose-bay volume with a drain for a tank.",
+  "free_test": "Compute the balance chart for all six versions with cargo placed by a rule, and show whether every case stays inside the loading limits in docs/decisions.md. Report any case that fails.",
+  "later_test": "Balance checks on the radio-controlled model with movable ballast.",
+  "kill": "If any loading case stays outside the limits with the cargo anywhere in the hold and less than 400 kg of ballast.",
+  "rights": "expired",
+  "rights_note": "Moving weight for balance is old public practice on airliners and gliders.",
+  "maturity": "in service",
+  "earliest_year": 2028,
+  "sources": [
+   {
+    "title": "McDonnell Douglas MD-11 (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/McDonnell_Douglas_MD-11",
+    "opened": true
+   },
+   {
+    "title": "AP-026: a hydrogen Sea Duck designed for the breakthroughs (this repository)",
+    "url": "analysis/AP-026_breakthrough-sea-duck/README.md",
+    "opened": true
+   },
+   {
+    "title": "Decisions and corrections (this repository)",
+    "url": "docs/decisions.md",
+    "opened": true
+   }
+  ],
+  "checker_note": "MD-11 tail ballast tank checked (Wikipedia, opened). No change needed."
+ },
+ {
+  "id": "AF-007",
+  "name": "A smaller tail made safe by computer pitch control",
+  "breakthrough": "A flight computer supplies part of the pitch stability, so the tail is sized for control and trim instead of for natural stability, and the aft balance limit moves back.",
+  "serves": [
+   "K1",
+   "K2",
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "empty weight",
+  "today_limit": "A naturally stable aircraft keeps its balance point ahead of the neutral point (where the tail's restoring effect balances the wing's) by a margin, and the tail must provide that margin at the aft limit. Our tail weighs about 650 kg (likely, AP-023). The neutral point is about 57% of the chord and the rear loading limit 47% (docs/decisions.md).",
+  "mechanism": "If the balance point moves back, a smaller tail gives the same control power, but natural stability shrinks. A computer that senses pitch rate and angle of attack and moves the elevator many times a second makes the aircraft behave as if it were stable. The tail then needs only enough area for trim, for control at the forward limit and for rotation at takeoff, so it can be smaller and lighter, with less wetted area and less trim drag.",
+  "how": "Pitch augmentation with two or three independent sensor and computer channels, plus a fallback that keeps the aircraft flyable with the augmentation off inside a restricted balance range. Size the tail for control at the forward limit and for rotation on the water, using AP-003's stability tool.",
+  "depends_on": [
+   "AF-032 electric actuators or another fast pitch actuator path",
+   "A failure analysis that makes loss of augmentation extremely rare or safe",
+   "Certification special conditions"
+  ],
+  "status": "The MD-11's horizontal tail was 30% smaller than the DC-10-30's, from 120 to 82.8 m², with a computer-assisted pitch stability system and a tail ballast fuel tank. The smaller tail reduced pitch damping and hurt stability in crosswind landings (Wikipedia, opened).",
+  "evidence": "measured",
+  "gain": "Tail area 15 to 30% smaller (est): tail structure 50 to 150 kg lighter and 0.02 to 0.05 m² less drag area (est), less 30 to 80 kg of added computers and actuators (est)",
+  "cargo_effect_kg": [
+   -15,
+   170
+  ],
+  "limits": "If the computer fails, the aircraft must still be safe, which for very relaxed stability needs triple redundancy. Rotation on the water and the hull's pitching may size the tail anyway. Low pitch damping can make gusty and crosswind landings harder, as on the MD-11.",
+  "conflicts": "More certification work and electrical power. Shares the control surfaces with AF-022. Either this card or AF-006 can absorb F2's balance shift.",
+  "our_side": "both",
+  "prepare_now": "Size the tail both ways in AP-003's stability tool, and record which condition sets its size.",
+  "free_test": "Use AP-003's method to predict the tail volume and aft balance limit of the MD-11 and DC-10-30 from published geometry, save the predictions, then compare with published limits.",
+  "later_test": "Fly the radio-controlled model with a simple pitch-augmenting autopilot (ArduPilot) at an aft balance.",
+  "kill": "If rotation on the water or control on one engine at the forward limit sizes the tail, so that the saving is under 10%.",
+  "rights": "expired",
+  "rights_note": "Stability augmentation dates from the 1950s to 1970s. Specific control laws may be patented. Needs a patent lawyer's check.",
+  "maturity": "in service",
+  "earliest_year": 2032,
+  "sources": [
+   {
+    "title": "McDonnell Douglas MD-11 (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/McDonnell_Douglas_MD-11",
+    "opened": true
+   },
+   {
+    "title": "Decisions and corrections (this repository)",
+    "url": "docs/decisions.md",
+    "opened": true
+   },
+   {
+    "title": "AP-023: part-by-part weight (this repository)",
+    "url": "analysis/AP-023_part-by-part-weight/README.md",
+    "opened": true
+   }
+  ],
+  "checker_note": "Cargo range recomputed from the card's own gain: 50 to 150 kg of tail, minus 30 to 80 kg of computers, plus 0.02 to 0.05 m2 of drag. The low end can be a small loss. MD-11 figures checked (Wikipedia, opened)."
+ },
+ {
+  "id": "AF-008",
+  "name": "Wing skin smooth enough for laminar flow over 40 to 60% of the chord",
+  "breakthrough": "The wing outside the propeller slipstream keeps laminar flow over roughly the front 40 to 60% of its chord in cruise, because the skin ahead of that line has no step, gap, fastener or wave large enough to trip it.",
+  "serves": [
+   "K1",
+   "K2",
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "drag",
+  "today_limit": "Our drag sums treat the wing as turbulent, apart from a small laminar share in the hopeful cases of the drag report. A riveted or panel-built leading edge trips the flow within a few percent of the chord. Laminar wing sections alone (AIR-010) do nothing without such a skin.",
+  "mechanism": "Our chord Reynolds number in cruise is about 1.1 x 10^7 (our sum: 2.93 m mean chord at 85 m/s and 5,400 m), in the range where sailplanes hold laminar flow over much of an unswept wing. The flow stays laminar while pressure falls along the surface, and a laminar section keeps it falling back to 40 to 60% of the chord. Any isolated bump or step whose roughness Reynolds number (local speed times height, divided by the air's viscosity) exceeds a few hundred trips it early, which at our cruise is a height of roughly 0.1 to 0.3 mm (our sum). Gentle waves over a few centimetres matter too, because each one makes a small region of rising pressure.",
+  "how": "Build the leading edge back to the front spar as one bonded composite or formed metal piece. Put its joint to the rest of the cover behind the transition line, as a forward-facing step of at most about 0.1 mm (est). No fasteners ahead of 50% chord on the upper surface, and filler and paint to a measured waviness limit. Use a laminar section (AIR-010) on the outer wing, and accept turbulent flow in the slipstream, about a fifth of the span (our sum), unless AF-009 holds.",
+  "depends_on": [
+   "AIR-010 laminar sections",
+   "AF-010 or AF-012 against insects and salt",
+   "AF-009 inside the slipstream",
+   "AF-013 struts that do not disturb the lower surface ahead of transition"
+  ],
+  "status": "NASA studies by Holmes and others in the 1980s found laminar flow on several production aircraft with smooth skins, including a 1983 flight study on the Bellanca Skyrocket II (search summary). Sailplanes routinely fly laminar wings at similar Reynolds numbers (common knowledge, not checked in this session).",
+  "evidence": "measured",
+  "gain": "Wing drag area down about 0.08 to 0.20 m² (est: a turbulent wing with about 196 m² of wetted area has about 0.79 m² of drag area by Raymer's method, and laminar flow on about a third of it cuts its friction by about a quarter)",
+  "cargo_effect_kg": [
+   68,
+   208
+  ],
+  "limits": "Insects, salt crystals, rain and ice crystals trip the flow, and dents and repairs ruin it. Laminar sections give less lift near the stall unless flaps compensate. The gain stops at the slipstream, the struts' wake on the lower surface and the hull junction.",
+  "conflicts": "Stricter repair and painting rules, and possibly a Krueger flap for lift (AF-010). Clashes with rubber de-icing boots, if flight in ice is ever required (docs/decisions.md proposes giving it up).",
+  "our_side": "ours",
+  "prepare_now": "Write a smoothness specification and the leading-edge joint position into the wing drawing, and choose a laminar section in the long-wing model.",
+  "free_test": "With XFOIL or NeuralFoil (AIR-037), predict the drag and transition point of a published laminar section, such as NASA's NLF(1)-0416 at the highest Reynolds number tested, and save the prediction before reading the tunnel data. Then predict the drag with transition forced at 5% chord and compare with the published fixed-transition data.",
+  "later_test": "A laminar test glove on the radio-controlled model, or a china-clay check on a full-size skin sample in a tunnel.",
+  "kill": "If salt from a normal water takeoff leaves enough crystals on the leading edge to trip the flow everywhere, and neither AF-010 nor AF-012 removes them.",
+  "rights": "open",
+  "rights_note": "NASA's laminar sections are public, and smoothness rules are public practice.",
+  "maturity": "flown",
+  "earliest_year": 2030,
+  "sources": [
+   {
+    "title": "Airframe think tank, drag report (this repository)",
+    "url": "docs/research/airframe-think-tank/2-drag.md",
+    "opened": true
+   },
+   {
+    "title": "AP-024: is the longer wing worth keeping? (this repository)",
+    "url": "analysis/AP-024_long-wing/README.md",
+    "opened": true
+   }
+  ],
+  "checker_note": "Cargo range recomputed from 0.08 to 0.20 m2 of drag area with the 1% drag sensitivity."
+ },
+ {
+  "id": "AF-009",
+  "name": "Laminar flow that keeps coming back in the propeller slipstream",
+  "breakthrough": "The wing behind each propeller stays laminar for part of each blade passage, so its drag there sits between laminar and turbulent instead of fully turbulent.",
+  "serves": [
+   "K1",
+   "K2",
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "drag",
+  "today_limit": "We treat the fifth of the span behind the propellers as fully turbulent, because each blade wake that sweeps over the wing trips the boundary layer.",
+  "mechanism": "A blade's wake is a thin sheet of turbulent air. When it passes over the wing it trips the boundary layer, but between passages the falling pressure on a laminar section lets the flow settle back to laminar. With five blades, the wakes pass roughly 80 to 100 times a second (est), and the boundary layer spends part of each cycle laminar. Howard, Miley and Holmes measured this switching with hot-film sensors in flight and in a tunnel.",
+  "how": "Keep a strongly falling pressure behind the propellers, as on a laminar section, and keep the skin there as smooth as elsewhere (AF-008). Place the propeller far enough ahead, about 0.5 to 1 diameter (est), for the blade wakes to mix before they reach the wing. Propeller speed and blade number change the calm interval, at some cost in noise and efficiency.",
+  "depends_on": [
+   "AF-008 smooth laminar wing",
+   "Propeller position in the nacelle drawing",
+   "TP-039 propeller speed for each phase, in the fuel-cell versions"
+  ],
+  "status": "Howard, Miley and Holmes (SAE paper 850859, 1985) found that the boundary layer in the slipstream alternates between laminar and turbulent states because of the blade wakes, which would give significantly lower section drag than a fully turbulent layer (abstract, from a search summary).",
+  "evidence": "measured, source not read",
+  "gain": "0.01 to 0.04 m² of drag area (est)",
+  "cargo_effect_kg": [
+   7,
+   40
+  ],
+  "limits": "Only part of the laminar benefit returns, and less at climb power, when blade wakes are stronger. Spray-roughened blades may strengthen the wakes.",
+  "conflicts": "Moving the propeller forward lengthens the nacelle and changes flutter (AF-029).",
+  "our_side": "both",
+  "prepare_now": "Keep nacelle length a variable in the model.",
+  "free_test": "From NASA's free reports on laminar flow in slipstreams (on the NASA Technical Reports Server; the SAE paper is paid and is not used), choose a measured case, predict its time-averaged laminar share from the blade-passing interval and a published relaxation time, and save the prediction before reading the measured drag.",
+  "later_test": "Hot-film or microphone checks on the radio-controlled model's wing behind its propeller.",
+  "kill": "If NASA's measurements show no drag benefit at a blade-passing rate near ours.",
+  "rights": "open",
+  "rights_note": "Public NASA and university work of the 1980s.",
+  "maturity": "flown",
+  "earliest_year": 2030,
+  "sources": [
+   {
+    "title": "Howard, Miley and Holmes, An investigation of the effects of the propeller slipstream on a laminar wing boundary layer, SAE 850859 (1985), abstract seen in search only; paid paper",
+    "url": "https://saemobilus.sae.org/content/850859",
+    "opened": false
+   }
+  ],
+  "checker_note": "Links to deleted duplicate cards now point to the cards that replaced them."
+ },
+ {
+  "id": "AF-010",
+  "name": "Leading-edge shield and fresh-water wash against insects and salt",
+  "breakthrough": "A Krueger flap (a panel that swings forward from under the leading edge) covers the laminar leading edge during the water run and low flight, and a short fresh-water wash after takeoff dissolves any salt left behind, so laminar flow survives operations at sea.",
+  "serves": [
+   "K1",
+   "K2",
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "drag",
+  "today_limit": "Squashed insects and dried salt crystals tens of micrometres high are enough to trip laminar flow near the leading edge, where the boundary layer is thinnest. A flying boat throws spray onto its propellers and wing at every takeoff.",
+  "mechanism": "Insects and drops hit the leading edge because the air carries them straight into the region where it stops against the wing. A shield standing ahead of and below the leading edge catches them in line of sight, and folds away once the aircraft is above the spray and insect layer. Salt dries into crystals only when the water evaporates, so a rinse with fresh water while it is still damp, or soon after, dissolves it. On NASA's JetStar test, a water spray that kept the surface wet prevented insect build-up, while Teflon tape and silicone sprays did not.",
+  "how": "A Krueger flap on the outer-wing leading edge, which also adds lift at takeoff and landing (laminar sections need it). Spray nozzles along the Krueger's trailing edge or a wetting strip, and about 10 to 30 litres of fresh water per takeoff (est) from a tank refilled at bases.",
+  "depends_on": [
+   "AF-008 laminar wing",
+   "A fresh water supply at the bases",
+   "AF-032 electric actuators for the Krueger flap"
+  ],
+  "status": "On NASA's JetStar leading-edge flight test, first flown in November 1983 and flown for more than three years, the Douglas test article had a retractable Krueger-type shield against insect impacts during takeoff and landing. The test articles kept laminar flow in cruise with no loss from service. Teflon tape and organo-silicone sprays did not prevent contamination, and a water spray that kept the surface wet did. All from a search summary of NASA reports.",
+  "evidence": "measured",
+  "gain": "Keeps most of AF-008's gain in service instead of losing it after each water takeoff (est), for about 40 to 100 kg of flap and wash system (est)",
+  "cargo_effect_kg": [
+   0,
+   80
+  ],
+  "limits": "The shield works only in line of sight, and spray thrown up by the propellers at an angle may reach behind it. Wash water freezes in cold air, and fresh water must be carried.",
+  "conflicts": "Adds weight and a mechanism near spray. Competes with AF-012 for the same job.",
+  "our_side": "both",
+  "prepare_now": "Leave space for a Krueger flap and a wash line in the outer-wing leading-edge drawing.",
+  "free_test": "With the NACA spray method used in AP-020, predict where spray reaches the wing during the water run and whether a Krueger shield of a given size would intercept it. Compare with the spray descriptions in the NACA reports AP-020 used, after saving the prediction.",
+  "later_test": "Runs on a lake with the radio-controlled model, counting salt deposits on bare and shielded leading edges.",
+  "kill": "If the predicted spray reaches the upper surface behind the shield during the takeoff run, or if the wash leaves residues that trip the flow.",
+  "rights": "expired",
+  "rights_note": "Krueger flaps date from the 1940s, and the JetStar results are public NASA work. Modern wash systems may be patented. Needs a patent lawyer's check.",
+  "maturity": "flown",
+  "earliest_year": 2031,
+  "sources": [
+   {
+    "title": "NASA report on the JetStar leading-edge flight test (found in search; which report holds which statement was not checked)",
+    "url": "https://ntrs.nasa.gov/api/citations/19880014364/downloads/19880014364.pdf",
+    "opened": false
+   },
+   {
+    "title": "NASA report on the JetStar leading-edge flight test, second result (found in search)",
+    "url": "https://ntrs.nasa.gov/citations/19900003194",
+    "opened": false
+   },
+   {
+    "title": "AP-020: large hull on water (this repository)",
+    "url": "analysis/AP-020_large-hull-water/README.md",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "AF-011",
+  "name": "Suction through a perforated wing skin for laminar flow over most of the chord",
+  "breakthrough": "Electric pumps draw a little air through very fine holes in the wing skin, which keeps the boundary layer thin and laminar back to 70% of the chord or more, even where the pressure rises.",
+  "serves": [
+   "K1",
+   "K2",
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "drag",
+  "today_limit": "Natural laminar flow (AF-008) ends where pressure starts to rise, at about 40 to 60% of the chord, and is easily tripped by small flaws.",
+  "mechanism": "Sucking away the slowest air at the bottom of the boundary layer fills out its velocity profile, which damps the waves that cause transition, as falling pressure does. With enough suction the flow stays laminar even where pressure rises. Holes drilled by laser or electron beam, about 0.05 to 0.1 mm across (est), pass air into chambers under the skin. The suction power is a few percent of the drag power saved (est).",
+  "how": "Perforated titanium or composite skin from the leading edge to about 70% chord on the outer wing, with chambers and ducts inside the wing box and small electric compressors exhausting at the trailing edge. F2 and F3 have the electric power. Turboprop versions would need bleed air or a generator.",
+  "depends_on": [
+   "AF-008 smooth wing",
+   "AF-010 insect protection",
+   "Electric supply in the wing",
+   "Laser drilling of large skins"
+  ],
+  "status": "Northrop's X-21A first flew on 18 April 1963 with suction through about 800,000 spanwise slots and was retired in 1968. The slots plugged with debris, insects and rain, and ice crystals formed over the cooled laminar surfaces and broke up the laminar flow. The article gives both the plugging and the system's maintenance as reasons the programme ended (Wikipedia, opened). On NASA's JetStar test, the perforated titanium skins were in almost their original condition after three years (search summary).",
+  "evidence": "measured",
+  "gain": "Laminar from about 50% to 70% or more of the chord on the outer wing (est): a further 0.05 to 0.12 m² of drag area (est), less suction power and 60 to 150 kg of skins, ducts and pumps (est)",
+  "cargo_effect_kg": [
+   -100,
+   60
+  ],
+  "limits": "Holes clog with salt and dirt, and salt water drawn into the chambers corrodes them. Suction must be off and the holes sealed during the water run, or spray is drawn in. A failure loses the laminar flow and raises fuel use, so reserves must allow for it.",
+  "conflicts": "Weight, maintenance and power. Competes with AF-008 and AF-012 for the same drag. Salt operations make it the hardest laminar option for a flying boat.",
+  "our_side": "piggyback",
+  "prepare_now": "Keep the outer leading edge separable, and follow airliner programmes.",
+  "free_test": "Predict with a simple suction boundary-layer model the transition delay measured on a published suction test (X-21 or JetStar NASA reports), and save it before reading the result.",
+  "later_test": "None planned.",
+  "kill": "If published or simulated salt-spray tests show perforated skins losing much of their open area after soaking and rinsing.",
+  "rights": "expired",
+  "rights_note": "The X-21 work of the 1960s and NASA's 1980s tests are public. Modern hybrid laminar flow systems are patented by airliner makers. Needs a patent lawyer's check.",
+  "maturity": "flown",
+  "earliest_year": 2036,
+  "sources": [
+   {
+    "title": "Northrop X-21 (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Northrop_X-21",
+    "opened": true
+   },
+   {
+    "title": "NASA report on the JetStar leading-edge flight test (found in search; which report holds which statement was not checked)",
+    "url": "https://ntrs.nasa.gov/api/citations/19880014364/downloads/19880014364.pdf",
+    "opened": false
+   }
+  ],
+  "checker_note": "X-21 article reread: it gives a first flight and a retirement year, not a 1963 to 1968 test period. Wording corrected."
+ },
+ {
+  "id": "AF-012",
+  "name": "Oil-infused leading-edge coating that sheds salt spray before it dries",
+  "breakthrough": "A porous coating soaked with a lubricant lets spray drops slide off the leading edge before they dry into salt crystals, so laminar flow survives water takeoffs without a shield.",
+  "serves": [
+   "K1",
+   "K2",
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "drag",
+  "today_limit": "Drops pin to ordinary paint, dry and leave crystals, and insect remains stick the same way. On the JetStar test, Teflon tape and silicone sprays did not stop insect build-up.",
+  "mechanism": "On a liquid-infused surface a drop rests on a thin film of lubricant held in the pores by capillary forces, not on the solid. With no solid edge for the drop's rim to catch on, its advancing and receding contact angles hardly differ, and a small air force moves it. Spray drops would then blow off in the first seconds of flight, before they dry. Wong and colleagues at Harvard described such slippery surfaces in Nature in 2011.",
+  "how": "A porous fluoropolymer or silicone layer (thickness to be found from published recipes) on the first 10 to 15% of the chord, where drops strike, infused with a low-volatility lubricant and topped up from a small reservoir or at each service.",
+  "depends_on": [
+   "WLD-044 the same coatings against ice",
+   "AF-008 laminar wing",
+   "A rain-erosion test at 85 m/s"
+  ],
+  "status": "Slippery liquid-infused porous surfaces were reported by Wong and others in 2011 (not opened). Laboratory ice tests on oil-soaked silicone are listed in WLD-044. We found no test against salt spray on a wing in flight.",
+  "evidence": "idea",
+  "gain": "Keeps AF-008's gain after water takeoffs (est), for a few kilograms of coating",
+  "cargo_effect_kg": [
+   0,
+   60
+  ],
+  "limits": "The lubricant is used up, washed out by rain and worn by erosion, and drops striking at speed may punch through it to the solid. Salt may change how the lubricant behaves.",
+  "conflicts": "Rival to AF-010. Lubricant creeping back over the wing could itself spoil laminar flow if it forms ridges.",
+  "our_side": "piggyback",
+  "prepare_now": "Write down the conditions for adopting it: it must stay slippery after a set number of salt-spray cycles and rain-erosion runs.",
+  "free_test": "Predict from published contact-angle values the air speed at which a 0.5 mm drop slides on such a coating, save it, then compare with published drop-shedding measurements.",
+  "later_test": "Spray salt water on coated and painted leading-edge samples in a fan's airflow, let them dry and count the crystals.",
+  "kill": "If published rain-erosion tests at aircraft speeds show the coating losing its slipperiness within tens of hours.",
+  "rights": "unknown",
+  "rights_note": "Harvard and its spin-off company hold patents on liquid-infused surfaces (numbers not checked). An older open route is fluid weeping from a porous leading edge, the TKS method of the 1940s named in WLD-044. Needs a patent lawyer's check.",
+  "maturity": "lab",
+  "earliest_year": 2034,
+  "sources": [
+   {
+    "title": "Wong and others, Bioinspired self-repairing slippery surfaces with pressure-stable omniphobicity, Nature 477 (2011)",
+    "url": "https://www.nature.com/articles/nature10447",
+    "opened": false
+   },
+   {
+    "title": "NASA report on the JetStar leading-edge flight test (found in search; which report holds which statement was not checked)",
+    "url": "https://ntrs.nasa.gov/api/citations/19880014364/downloads/19880014364.pdf",
+    "opened": false
+   }
+  ]
+ },
+ {
+  "id": "AF-013",
+  "name": "Laminar wing struts that meet the wing without a separating corner",
+  "breakthrough": "The two wing struts stay laminar over most of their chord and meet the wing in a junction that does not separate, so they cost about half their turbulent drag.",
+  "serves": [
+   "K1",
+   "K2",
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "drag",
+  "today_limit": "A strut about 11 m long with a 0.4 m chord (est) on each side has about 18 m² of wetted area in all, and roughly 0.1 m² of drag area if turbulent (our sum by Raymer's method). Where a strut meets the wing's underside at a sharp angle, the corner tends to separate.",
+  "mechanism": "The strut's chord Reynolds number is only about 1.4 x 10^6 (our sum), where a smooth laminar section stays laminar over 50 to 70% of the chord, as on sailplane wings. At the junction two surfaces meet at an acute angle, and the air in the corner is slowed by both, so it separates easily, especially as pressure rises toward the wing's trailing edge. Curving the strut's end so that it meets the wing nearly at right angles, adding a fillet, and placing the junction where the wing's lower-surface pressure is still falling stop the corner from separating.",
+  "how": "A symmetric laminar section 12 to 16% thick (est) in a one-piece composite fairing with no joints ahead of 60% chord. The strut end curves over its last 0.3 to 0.5 m (est) to meet the wing's underside at about 90 degrees, with a fillet, near the front of the wing box.",
+  "depends_on": [
+   "AF-008 laminar wing",
+   "AF-021 tension-only strut, which allows a thinner strut",
+   "AF-004 junction fillets"
+  ],
+  "status": "Strut- and truss-braced wing studies at Virginia Tech and in NASA programmes examined strut-wing junction drag (not opened in this session). Laminar flow at Reynolds numbers near 10^6 is routine on sailplanes (common knowledge).",
+  "evidence": "measured",
+  "gain": "0.02 to 0.06 m² of drag area (est)",
+  "cargo_effect_kg": [
+   15,
+   60
+  ],
+  "limits": "Where a strut passes through the propeller slipstream it is turbulent. Spray at takeoff leaves salt on the lower strut. A strut that must resist buckling (without AF-021) is thicker and draggier.",
+  "conflicts": "A thick strut for compression loads. Harder inspection under fairings.",
+  "our_side": "ours",
+  "prepare_now": "Set the strut section and junction shape in the long-wing model.",
+  "free_test": "Predict with XFOIL the drag of a laminar strut section at a Reynolds number of 1.4 x 10^6 and compare with published tunnel data for that section. Then run a coarse OpenFOAM junction case and compare with a published junction measurement, saving each prediction first.",
+  "later_test": "A printed strut and wing junction in a small tunnel with oil-flow paint.",
+  "kill": "If the struts must sit mostly in the slipstream, or a junction simulation shows separation at cruise lift with every shape tried.",
+  "rights": "unknown",
+  "rights_note": "Strut-braced wings are old. Boeing and NASA have patents on truss-braced wing details, and a 2025 US patent on a wing strut assembly, 12,195,179, appeared in our search unread. Needs a patent lawyer's check.",
+  "maturity": "flown",
+  "earliest_year": 2030,
+  "sources": [
+   {
+    "title": "Virginia Tech MDO group, AIAA paper 2005-4667 (found in search)",
+    "url": "https://archive.aoe.vt.edu/mason/Mason_f/AIAA2005-4667.pdf",
+    "opened": false
+   },
+   {
+    "title": "US patent 12,195,179, Strut assembly for a wing of an aircraft (appeared in search; claims not read)",
+    "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12195179",
+    "opened": false
+   },
+   {
+    "title": "AP-024: is the longer wing worth keeping? (this repository)",
+    "url": "analysis/AP-024_long-wing/README.md",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "AF-014",
+  "name": "Riblets sized for our cruise and placed where salt does not reach",
+  "breakthrough": "Fine grooves along the flow, about 0.11 to 0.13 mm apart, cut turbulent skin friction by several percent on the parts of the aircraft that stay above the spray.",
+  "serves": [
+   "K1",
+   "K2",
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "drag",
+  "today_limit": "Riblet films (AIR-005, AIR-006) are sized for airliners at higher speed and altitude. Salt crystals and dirt would fill grooves this small, and riblets on laminar areas only do harm.",
+  "mechanism": "Near the wall, turbulent flow is organised into small vortices along the flow that sweep fast air down onto the surface. Grooves about 15 to 17 'wall units' apart (a wall unit is the viscous length of the turbulence, here about 7 to 8 micrometres, our sum) are too narrow for these vortices to enter. They ride on the tips, and the slow air in the valleys sees little shear, so total friction falls. Walsh at NASA Langley and Bechert in Germany measured reductions of about 5 to 10% on test plates (textbook values, not opened in this session).",
+  "how": "V-shaped or blade-shaped grooves 0.11 to 0.13 mm apart and about half as deep, aligned with the local flow and made in the topcoat by a roller or as a film. Apply them to the wing behind the transition line, the upper hull, booms, tail and the pod's rear half, but not to leading edges, laminar areas or the hull below the spray line.",
+  "depends_on": [
+   "AIR-005 and AIR-006 manufacturing routes",
+   "A map of local flow direction from a simulation",
+   "Fresh-water rinse after salt flights (WAT-028)"
+  ],
+  "status": "Riblet films are in airline service (AIR-005). We found no test of riblets on a seaplane.",
+  "evidence": "measured",
+  "gain": "Turbulent friction down 3 to 7% where applied (est): 0.02 to 0.07 m² of drag area (est)",
+  "cargo_effect_kg": [
+   14,
+   70
+  ],
+  "limits": "The wrong spacing loses the benefit (at takeoff the wall unit is about 9 micrometres, est, still close enough). Salt, dirt and paint repairs fill the grooves, and misalignment with the flow by more than about 15 to 20 degrees (est) loses most of the gain.",
+  "conflicts": "More maintenance. Clashes with AF-008 and AF-002 if placed on laminar areas.",
+  "our_side": "piggyback",
+  "prepare_now": "Compute the local wall-unit size over the aircraft from the model's flow, and mark the areas that suit riblets.",
+  "free_test": "Predict with the standard riblet correlation the drag change measured on a published riblet plate at a stated spacing, and compare after saving the prediction.",
+  "later_test": "Riblet tape on the radio-controlled model's booms, with glide tests.",
+  "kill": "If salt-spray and rinse cycles in published or our own tests leave the grooves filled after a few cycles.",
+  "rights": "unknown",
+  "rights_note": "Riblet geometry is public from NASA work in the 1980s. Specific films and processes are patented (AeroSHARK, MicroTau). Needs a patent lawyer's check.",
+  "maturity": "in service",
+  "earliest_year": 2029,
+  "sources": [
+   {
+    "title": "Airframe think tank, drag report (this repository)",
+    "url": "docs/research/airframe-think-tank/2-drag.md",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "AF-015",
+  "name": "Pointed, faired step that still lets air in on the water",
+  "breakthrough": "The hull's step stops acting as a blunt ledge in the air, while water still breaks cleanly from it, so hull air drag falls without making takeoff harder.",
+  "serves": [
+   "K1",
+   "K2",
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "drag",
+  "today_limit": "A transverse step (a straight ledge across the hull bottom) leaves a low-pressure wake behind it in flight. Filling it with a fairing makes water cling to the rear hull at takeoff, because air no longer reaches the area behind the step.",
+  "mechanism": "In flight, the step's wake is a region of low pressure acting on the ledge, plus a thickened boundary layer over the rear hull. A fairing that ramps down to the rear hull closes this wake. On water, the step works only if air reaches the area just behind it. If it does not, the water there stays attached and its suction pulls the hull down and raises the drag at the hump, the speed of greatest water resistance. A pointed step, V-shaped seen from below, sheds water at an angle and opens side paths for air, and ducts from the hull sides above the waterline keep the faired area ventilated.",
+  "how": "A V-shaped step plan, a fairing sloping at about 1 in 8 to 1 in 12 behind it (est), and two or more ducts from above the chine to the foot of the fairing, with duct exits shaped as small aft-facing steps so that they draw little air in flight.",
+  "depends_on": [
+   "WAT-005 feeding air to the step",
+   "AIR-020 or WAT-003, if a movable fairing is needed instead",
+   "AF-016 bow chines"
+  ],
+  "status": "Riebe and Naeseth (NACA RM L7C18, 1947) measured in the Langley 300 mph 7 by 10 ft tunnel that deep-stepped planing-tail hulls with step fairing had up to 44% less minimum drag coefficient than a transverse-stepped hull with an extended afterbody, and only slightly more than a streamlined body of similar length and volume (abstract, opened). NACA tank tests found two pointed-step models better on the water than a conventional hull, and a NACA report by Havens tested step fairings, with ventilated steps among its subjects (search summaries).",
+  "evidence": "measured",
+  "gain": "Hull air drag down 0.05 to 0.15 m² (est), if water performance holds",
+  "cargo_effect_kg": [
+   35,
+   150
+  ],
+  "limits": "A faired step may still raise hump drag or cause porpoising (bouncing). The 1947 figures are for planing-tail hulls, which differ from ours. Ducts can fill with spray.",
+  "conflicts": "With AF-018 if a steeper V changes the step, and AF-020 because ducts take bottom volume.",
+  "our_side": "ours",
+  "prepare_now": "Make the step plan shape and fairing slope parameters in the hull model.",
+  "free_test": "Predict the faired-step drag difference for the NACA hull in Riebe and Naeseth with a coarse OpenFOAM air run before reading its tables (our drag report has used this hull's base figure, so only the difference is blind). For water, predict the hump resistance of a published pointed-step tank model with OpenPlaning (WAT-040) before reading it.",
+  "later_test": "Tow the radio-controlled hull on a lake with step inserts that can be swapped.",
+  "kill": "If published tank tests of faired steps show hump resistance up by more than about 10%, or porpoising inside our trim range.",
+  "rights": "expired",
+  "rights_note": "NACA work of the 1940s. Newer stepped-hull patents on powerboats exist. Needs a patent lawyer's check.",
+  "maturity": "lab",
+  "earliest_year": 2030,
+  "sources": [
+   {
+    "title": "Riebe and Naeseth, Aerodynamic characteristics of three deep-stepped planing-tail flying-boat hulls, NACA 1947 (abstract read through the NTRS search service)",
+    "url": "https://ntrs.nasa.gov/citations/20090022391",
+    "opened": true
+   },
+   {
+    "title": "Airframe think tank, drag report (this repository)",
+    "url": "docs/research/airframe-think-tank/2-drag.md",
+    "opened": true
+   }
+  ],
+  "checker_note": "Abstract reread: the 44% is against a transverse-stepped hull with an extended afterbody. Report number added."
+ },
+ {
+  "id": "AF-016",
+  "name": "Bow chines faired to the cruise airflow",
+  "breakthrough": "The sharp lower edges of the bow, which a flying boat needs for spray, follow the air's path in cruise above the waterline, which a NACA test found worth about 9% of hull drag.",
+  "serves": [
+   "K1",
+   "K2",
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "drag",
+  "today_limit": "Chines (the sharp edges where the bottom meets the side) are shaped for the water. In flight, air crossing them separates into vortices.",
+  "mechanism": "At a small angle of attack, air flows up and around the hull bottom. At a sharp chine it cannot turn the corner and rolls up into a vortex along the edge, which adds drag. A chine that rises along the line the air naturally follows, with a slender bow profile, removes the cross-flow at the edge and the vortex with it. Below the waterline the chine stays sharp for spray control.",
+  "how": "Draw the chine line along computed cruise streamlines from the bow toward the step, and slim the bow profile, keeping the spray-control shape below the static waterline.",
+  "depends_on": [
+   "AF-015 step",
+   "WAT-006 and WAT-007 spray control",
+   "AP-020 spray check"
+  ],
+  "status": "A NACA note found in our search reports a drag reduction equal to 9% of the parent hull's drag from a slender bow with a chine faired to better match the airflow (search summary; the report was not identified or opened).",
+  "evidence": "measured",
+  "gain": "4 to 9% of hull air drag (est): about 0.04 to 0.09 m²",
+  "cargo_effect_kg": [
+   28,
+   90
+  ],
+  "limits": "Changing the bow chine changes spray. AP-020 notes NACA forces about 60% above theory once curved hull edges went under water.",
+  "conflicts": "With spray control and AP-020's warning about curved edges.",
+  "our_side": "ours",
+  "prepare_now": "Compute cruise streamlines on the hull model and mark where the chine line departs from them.",
+  "free_test": "Run a coarse OpenFOAM air case of the hull with and without a faired bow chine. Once the NACA report is identified, predict its 9% case before reading its numbers.",
+  "later_test": "Printed bows towed on a lake and tested in a small tunnel.",
+  "kill": "If spray rules out any change to the chine line above the waterline at takeoff speeds.",
+  "rights": "expired",
+  "rights_note": "NACA work of the 1940s.",
+  "maturity": "lab",
+  "earliest_year": 2030,
+  "sources": [
+   {
+    "title": "Riebe and Naeseth, Aerodynamic characteristics of three deep-stepped planing-tail flying-boat hulls, NACA 1947 (abstract read through the NTRS search service)",
+    "url": "https://ntrs.nasa.gov/citations/20090022391",
+    "opened": true
+   },
+   {
+    "title": "AP-020: large hull on water (this repository)",
+    "url": "analysis/AP-020_large-hull-water/README.md",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "AF-017",
+  "name": "Cargo doors that close the hull rear into a gentle boat tail",
+  "breakthrough": "The hull's rear opening, one of its largest drag sources, closes in flight into a tapered tail with no flat base, so the air follows it to the end.",
+  "serves": [
+   "K1",
+   "K2",
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "drag",
+  "today_limit": "Our drag report found the rear opening (upswept stern and blunt end) worth about 0.40 to 0.54 m² of bare drag area on the 8.6-tonne designs, second only to the hull itself.",
+  "mechanism": "A flat base leaves low pressure behind it, so its drag is roughly the base area times a pressure coefficient of 0.1 to 0.2 (est, textbook range). If the body tapers gradually before it ends, with surface angles below about 12 to 15 degrees (est), the flow stays attached, the pressure recovers and the base shrinks. On an upswept cargo tail the upsweep also makes a pair of vortices that add drag, and keeping the upsweep small with rounded sides weakens them.",
+  "how": "Shape the upper ramp door and side clamshells as the tail cone, closing to a small edge above the ramp, with a low upsweep angle, and add the vortex fins of AIR-001 to AIR-003 if the flow still separates.",
+  "depends_on": [
+   "AIR-001 to AIR-004 rear-fuselage devices",
+   "Hold length for cargo",
+   "Door seals for water (WAT-030)"
+  ],
+  "status": "The drag report lists drawing the blunt rear end to an edge as a proven fix worth 0.14 m² on the 8.6-tonne candidate (our calculation). Base drag and boat-tailing are well measured in textbook data (Hoerner, 1965; not opened in this session).",
+  "evidence": "study",
+  "gain": "0.05 to 0.15 m² of drag area at 17 tonnes (est), if the drawn hull still has a blunt end",
+  "cargo_effect_kg": [
+   35,
+   150
+  ],
+  "limits": "A longer tail adds weight and length, and doors add seals, hinges and failure cases. Clearance above the water at the stern limits the shape.",
+  "conflicts": "With WAT-001 planing-tail shapes and with hold length.",
+  "our_side": "ours",
+  "prepare_now": "Measure the base area and closure angle of the drawn 17-tonne hull.",
+  "free_test": "Predict the drag of a published upswept cargo-tail model with the project's drag method and OpenFOAM, and save it before reading the measurement.",
+  "later_test": "A 1:20 printed rear hull with exchangeable tails in a small wind tunnel.",
+  "kill": "If the drawn 17-tonne hull already closes to an edge, this card adds nothing.",
+  "rights": "open",
+  "rights_note": "Boat-tailing is public. Specific cargo door designs may be patented. Needs a patent lawyer's check.",
+  "maturity": "in service",
+  "earliest_year": 2029,
+  "sources": [
+   {
+    "title": "Airframe think tank, drag report (this repository)",
+    "url": "docs/research/airframe-think-tank/2-drag.md",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "AF-018",
+  "name": "Steeper V at the step, so water landings hit softer",
+  "breakthrough": "Raising the hull bottom's V angle at the step from about 20 to 25 degrees cuts the rule landing load factor by about 15%, enough for about 10% heavier water landings with the same frames.",
+  "serves": [
+   "K1",
+   "K2",
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "empty weight",
+  "today_limit": "Our hull has about 20 degrees of deadrise (the V angle of the bottom) at the step (AP-020 results). The 17-tonne aircraft may land on water at 15,100 kg, so F2 carries about 2,850 kg instead of 3,890 when it delivers on island water, because it arrives heavy.",
+  "mechanism": "When a V-shaped bottom hits water, the water piles up along its sides and the wetted width grows. The force depends on how fast the hull pushes water downward, which is gentler for a steeper V (Wagner's theory of water entry). The rule for hull loads, 14 CFR 25.527, puts this in a formula in which the load factor is proportional to the stall speed squared, divided by tan^(2/3) of the deadrise and by the cube root of the weight. By that formula 25 degrees instead of 20 gives 15% less load factor, and since stall speed squared grows with weight, the same frame loads allow about 10% more landing weight (our sums). The local bottom pressures of 25.533 also fall as the deadrise grows.",
+  "how": "Deadrise 24 to 26 degrees at the step, easing to about 20 at the stern (est), with chine flats (narrow flat strips at the chines) or spray rails to win back planing lift and turn spray down.",
+  "depends_on": [
+   "AF-019 for panel weights",
+   "AP-020 spray and porpoising checks",
+   "WAT-007 spray strips"
+  ],
+  "status": "The formula is in 14 CFR 25.527 (eCFR, not opened in this session; AP-020 and AP-006 already use it). Deep-V planing boats with high deadrise have been in service since the 1960s (common knowledge, not checked).",
+  "evidence": "study",
+  "gain": "Water landing load factor 15% lower at the same weight, or water landing weight about 10% higher (15,100 to about 16,600 kg) with the same frame loads (our sums)",
+  "cargo_effect_kg": [
+   40,
+   150
+  ],
+  "limits": "A steeper V needs more power to plane, rides deeper and may roll more on the water, so spray and hump drag must be rechecked. Waves give real loads far above the rule (AP-020's tank model met 6.4 g). Delivery on island water at full weight is worth up to about 1,000 kg for F2, but stronger frames can also buy it (AP-020 prices such strengthening at about 50 kg of cargo), so the cargo range above counts only the weight saved against that route.",
+  "conflicts": "With AF-015 step shape, and with hold height, because a deeper V takes volume.",
+  "our_side": "ours",
+  "prepare_now": "Make step deadrise a parameter in the hull model, and rerun AP-020's loads and spray scripts at 22.5 and 25 degrees.",
+  "free_test": "Predict with AP-020's scripts the measured impact loads of a published NACA landing test on a hull of higher deadrise (NACA tested several deadrise angles in the 1940s and 1950s; the report is still to be chosen), saving the prediction before reading it.",
+  "later_test": "Drop printed V sections of 20 and 25 degrees into a lake with an accelerometer.",
+  "kill": "If the rerun shows hump resistance above the available thrust at 14,400 kg, or spray reaching the propellers.",
+  "rights": "open",
+  "rights_note": "Deadrise and the rule formula are public.",
+  "maturity": "in service",
+  "earliest_year": 2029,
+  "sources": [
+   {
+    "title": "14 CFR 25.527, hull and main float load factors (eCFR)",
+    "url": "https://www.ecfr.gov/current/title-14/section-25.527",
+    "opened": false
+   },
+   {
+    "title": "AP-020: large hull on water (this repository)",
+    "url": "analysis/AP-020_large-hull-water/README.md",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "AF-019",
+  "name": "Hull bottom panels that give a little, to soften slams",
+  "breakthrough": "Bottom panels designed to flex during a slam take the peak off the water pressure and off the loads passed to the frames, so panels and frames can be lighter than in a rigid design.",
+  "serves": [
+   "K1",
+   "K2",
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "empty weight",
+  "today_limit": "Hull panels are sized for rule pressures as if they were rigid. The hull shell is our second-heaviest part, about 1,911 kg likely (AP-023).",
+  "mechanism": "In a slam, the pressure peak travels outward with the spray root, the line where water meets the bottom. If the panel deflects, the angle between water and panel changes, the spray root moves differently, and the peak is lower and later. The effect depends on the ratio of wetting time to the panel's natural vibration period: it is strong for unstiffened panels and weak for stiff, stiffened ones.",
+  "how": "Wider stiffener spacing and a tough, slightly more flexible sandwich or thin metal skin, tuned so that the ratio of wetting time to panel period falls where the peak drops. Check with a coupled fluid-and-structure simulation.",
+  "depends_on": [
+   "AF-018 deadrise",
+   "AF-020 double bottom",
+   "A coupled solver (CalculiX with OpenFOAM, or DualSPHysics, WAT-041)"
+  ],
+  "status": "A Virginia Tech drop experiment with a flexible wedge bottom measured slightly lower pressure than rigid-plate predictions and lower reactions at the plate edges. A 2025 University of Southampton study found lower pressure on a flexible asymmetric wedge than on a rigid one. Both from search summaries.",
+  "evidence": "measured",
+  "gain": "Peak panel pressure and edge reactions down a few percent, perhaps up to 15% (est): bottom panels and frames 15 to 50 kg lighter (est)",
+  "cargo_effect_kg": [
+   15,
+   50
+  ],
+  "limits": "More flexing means more fatigue cycles and possible core damage. Certification rules assume rigid pressures, so any credit needs the authority's agreement.",
+  "conflicts": "With brittle materials such as thin-ply carbon (AF-023), and with sealing of bottom joints.",
+  "our_side": "ours",
+  "prepare_now": "Record panel natural periods in the hull structure model.",
+  "free_test": "Predict with a coupled simulation on a laptop the pressure reduction measured in the Virginia Tech flexible-wedge drop test, and save it before reading the measured values.",
+  "later_test": "Drop printed flexible and stiff wedges into a lake with pressure sensors.",
+  "kill": "If the coupled simulation predicts less than 5% reduction for any practical panel.",
+  "rights": "open",
+  "rights_note": "Published university research.",
+  "maturity": "lab",
+  "earliest_year": 2031,
+  "sources": [
+   {
+    "title": "Virginia Tech thesis on water entry of a flexible wedge (found in search)",
+    "url": "https://vtechworks.lib.vt.edu/handle/10919/108760",
+    "opened": false
+   },
+   {
+    "title": "University of Southampton 2025 study of hydroelastic slamming on an asymmetric wedge (found in search)",
+    "url": "https://eprints.soton.ac.uk/509123/",
+    "opened": false
+   },
+   {
+    "title": "AP-023: part-by-part weight (this repository)",
+    "url": "analysis/AP-023_part-by-part-weight/README.md",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "AF-020",
+  "name": "Cargo floor as the top of a double bottom",
+  "breakthrough": "The cargo floor, the hull bottom and lengthwise webs between them form closed cells, like a ship's double bottom, so the floor helps carry water loads and hull bending, the bottom panels span less, and the cells give sealed buoyancy.",
+  "serves": [
+   "K1",
+   "K2",
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "empty weight",
+  "today_limit": "Floor, rear deck, cover and inner door weigh about 616 kg likely and the hull shell about 1,911 kg (AP-023), treated as separate parts. The slimmer aircraft also needed about 1.8 m³ of foam or bags to float safely when flooded (docs/decisions.md).",
+  "mechanism": "A closed box is far stiffer in bending and twisting than an open shell with a loose floor, because its walls carry shear all the way round. Joining the floor to the bottom with lengthwise webs makes such boxes. The bottom panels then span a short distance between webs, so they need less thickness for water pressure, and the floor carries part of the hull's bending. Sealed cells keep the hull afloat if the hold floods.",
+  "how": "Lengthwise webs every 0.4 to 0.6 m (est) from keel to floor, floor panels bonded or fastened as structure, drain and inspection ports, and cells foam-filled or sealed and kept dry (AF-036).",
+  "depends_on": [
+   "AF-036 dry bays",
+   "AF-019 flexing panels",
+   "Inspection access",
+   "Floor height set by the ramp and cargo"
+  ],
+  "status": "Double bottoms are standard in ship construction (common knowledge). We did not find a flying boat built this way.",
+  "evidence": "idea",
+  "gain": "Hull and floor 40 to 120 kg lighter (est), with flooding buoyancy and no separate foam",
+  "cargo_effect_kg": [
+   40,
+   120
+  ],
+  "limits": "Closed cells trap water and hide corrosion, the floor sits higher, and inspection is harder.",
+  "conflicts": "With AF-015 vent ducts, and with hold height and the ramp.",
+  "our_side": "ours",
+  "prepare_now": "Model the floor as a structural part in the hull model.",
+  "free_test": "Run CalculiX on a hull section with and without floor-to-bottom webs under AP-020's water loads, and compare the weights at equal stress.",
+  "later_test": "A printed hull section loaded on a lake shore.",
+  "kill": "If the floor must sit too high for the ramp, or the webs make bottom inspection impossible.",
+  "rights": "open",
+  "rights_note": "Ship double bottoms are long-standing public practice.",
+  "maturity": "idea",
+  "earliest_year": 2030,
+  "sources": [
+   {
+    "title": "AP-023: part-by-part weight (this repository)",
+    "url": "analysis/AP-023_part-by-part-weight/README.md",
+    "opened": true
+   },
+   {
+    "title": "Decisions and corrections (this repository)",
+    "url": "docs/decisions.md",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "AF-021",
+  "name": "Wing strut that works only in tension",
+  "breakthrough": "A telescoping sleeve lets the strut go slack in negative-g loads, so it is sized for tension alone and loses the bulk or the extra brace it carries to resist buckling.",
+  "serves": [
+   "K1",
+   "K2",
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "empty weight",
+  "today_limit": "AP-024 found the 35.2 m wing slightly lighter without a strut by our sums (2,348 against 2,414 kg in metal), while the generator takes 18% off for having one. A strut must also push in a -1 g pushover (a nose-down manoeuvre). Inside a slim streamlined fairing about 60 mm thick (est), a tube cannot be made stiff enough against buckling over about 11 m without becoming very heavy, so compression forces a thicker strut, a jury strut (a short brace) or both (our rough sums).",
+  "mechanism": "A strut in tension needs only enough cross-section for its strength, while one in compression must also resist buckling, which falls with the square of its length. A sleeve that slides when pushed and locks when pulled means the wing carries negative loads alone, as a cantilever, while the strut takes the large positive loads. The wing root must then be strong enough for the negative case, about -1 g against +2.6 g.",
+  "how": "A carbon or steel tension member inside a slim laminar fairing (AF-013), with a telescoping sleeve, an end stop and a damper at the wing end so that the strut engages smoothly. Size the wing root for -1 g and negative gusts as a cantilever.",
+  "depends_on": [
+   "AP-024 loads tool for the negative cases",
+   "AF-013 laminar strut",
+   "Flutter checks with the strut slack and engaged, because the two states vibrate differently",
+   "AF-029 flutter masses"
+  ],
+  "status": "Naghshineh-Pour's 1998 Virginia Tech thesis introduced a telescoping sleeve that leaves the strut inactive in negative-g manoeuvres, and a 2005 AIAA paper by the same group used it so that the strut carries only tension and cannot buckle (search summaries). Later studies at Politecnico di Milano and TU Delft used the same idea. It has not flown.",
+  "evidence": "study",
+  "gain": "Strut and jury-strut weight down by perhaps 50 to 200 kg in all, less the added root material (est). A thinner strut also has less drag",
+  "cargo_effect_kg": [
+   0,
+   200
+  ],
+  "limits": "The wing carries negative loads alone, which adds root weight. The change from slack to taut in gusts causes load spikes, so the sleeve needs damping. A stuck sleeve turns it into an ordinary strut that could buckle, so it must fail safe.",
+  "conflicts": "Adds a mechanism to inspect. AF-022 changes the negative cases.",
+  "our_side": "ours",
+  "prepare_now": "Add a tension-only strut case to AP-024's loads and flutter scripts.",
+  "free_test": "Run AP-024's loads.py on the 35.2 m wing with the strut removed in the negative cases, and compare the total wing weight with the two existing results. Then predict the strut-braced wing weight saving reported by the Virginia Tech study before reading it.",
+  "later_test": "A printed model wing with a sliding strut in a loading frame.",
+  "kill": "If root reinforcement for -1 g outweighs the strut saving in AP-024's sizing.",
+  "rights": "unknown",
+  "rights_note": "The 1998 thesis is public prior art. A 2025 US patent on a strut assembly for an aircraft wing, 12,195,179, appeared in our search, and we did not read its claims. Needs a patent lawyer's check.",
+  "maturity": "idea",
+  "earliest_year": 2032,
+  "sources": [
+   {
+    "title": "Naghshineh-Pour, Structural optimization and design of a strut-braced wing aircraft, Virginia Tech thesis 1998 (page did not load)",
+    "url": "https://vtechworks.lib.vt.edu/handle/10919/36142",
+    "opened": false
+   },
+   {
+    "title": "Virginia Tech MDO group, AIAA paper 2005-4667 (found in search)",
+    "url": "https://archive.aoe.vt.edu/mason/Mason_f/AIAA2005-4667.pdf",
+    "opened": false
+   },
+   {
+    "title": "US patent 12,195,179, Strut assembly for a wing of an aircraft (appeared in search; claims not read)",
+    "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12195179",
+    "opened": false
+   },
+   {
+    "title": "AP-024: is the longer wing worth keeping? (this repository)",
+    "url": "analysis/AP-024_long-wing/README.md",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "AF-022",
+  "name": "Moving the lift inboard in pull-ups and gusts",
+  "breakthrough": "Ailerons move up together automatically in a pull-up or gust to shift lift toward the hull, which lowers the wing's design bending by about 10 to 15% (est) and so its weight.",
+  "serves": [
+   "K1",
+   "K2",
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "empty weight",
+  "today_limit": "AP-024 sizes the wing for a 2.61 g pull-up (475 kNm at the strut) and for gusts nearly as large (463 kNm). Without active controls the lift spreads along the span as the wing's shape dictates.",
+  "mechanism": "The bending at any point of the wing is the sum of the lift outboard of it, each part times its distance. If both outer ailerons rise in a pull-up, the outer wing carries less lift and the inner wing more for the same total, so the centre of lift moves inboard and the bending drops. For gusts, a sensor such as an angle-of-attack vane ahead of the wing, or accelerometers, commands the same movement within a fraction of a second. Structure sized for bending shrinks with it.",
+  "how": "Symmetric aileron movement of about 5 to 15 degrees (est) scheduled with load factor, fast actuators, and certification under 14 CFR 25.302 (interaction of systems and structures).",
+  "depends_on": [
+   "AF-032 electric actuators",
+   "AF-007 or another electronic control channel",
+   "A failure analysis",
+   "AP-024 loads with load relief"
+  ],
+  "status": "Lockheed's L-1011-500 flew in airline service from 1979 with active ailerons for wing load relief (Wikipedia, not opened in this session). Later airliners use manoeuvre and gust load relief (common knowledge, not checked). The rule for crediting such systems is 14 CFR 25.302.",
+  "evidence": "measured",
+  "gain": "Design bending at the strut 10 to 15% lower (est): spars, covers and struts 50 to 130 kg lighter (est), less 10 to 30 kg of faster actuators (est)",
+  "cargo_effect_kg": [
+   20,
+   120
+  ],
+  "limits": "Credit depends on reliability: the wing must still survive, at a reduced factor, the loads with the system failed. Ailerons busy with load relief are not fully free for roll. It does nothing for flutter.",
+  "conflicts": "AF-028 lowers the same moment, so the second gives less. Changes AF-021's negative cases.",
+  "our_side": "both",
+  "prepare_now": "Add a load-relief schedule option to AP-024's loads.py.",
+  "free_test": "Predict with AVL the root bending reduction from symmetric aileron movement on a published wing whose loads with and without such a system are given, and save it before reading them.",
+  "later_test": "The radio-controlled model with strain gauges on the wing and an aileron schedule.",
+  "kill": "If the 25.302 failure cases require keeping most of the original strength.",
+  "rights": "expired",
+  "rights_note": "The basic method is public work of the 1970s. Modern control laws are patented. Needs a patent lawyer's check.",
+  "maturity": "in service",
+  "earliest_year": 2032,
+  "sources": [
+   {
+    "title": "14 CFR 25.302, interaction of systems and structures (eCFR)",
+    "url": "https://www.ecfr.gov/current/title-14/section-25.302",
+    "opened": false
+   },
+   {
+    "title": "Lockheed L-1011 TriStar (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Lockheed_L-1011_TriStar",
+    "opened": false
+   },
+   {
+    "title": "AP-024: is the longer wing worth keeping? (this repository)",
+    "url": "analysis/AP-024_long-wing/README.md",
+    "opened": true
+   }
+  ],
+  "checker_note": "Cargo range recomputed from the card's own gain: 50 to 130 kg of structure minus 10 to 30 kg of actuators."
+ },
+ {
+  "id": "AF-023",
+  "name": "Thin-ply carbon that cracks later",
+  "breakthrough": "Carbon plies 0.02 to 0.06 mm thick instead of 0.13 to 0.25 mm hold off cracking between fibres and delamination to higher strain, so wing covers, spars and booms can be designed to work harder.",
+  "serves": [
+   "K1",
+   "K2",
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "empty weight",
+  "today_limit": "Composite designers often cap the working strain because cracks between fibres start early in thick plies, especially in fatigue and temperature cycling. AP-023 counts only half of the calculated carbon saving (about 370 kg) until a part of ours is compared with a real one.",
+  "mechanism": "A crack across a ply grows when the energy it releases exceeds the ply's toughness, and for a given strain that energy grows with ply thickness. Thin plies therefore need more strain to crack, so their 'in-situ' strength (strength inside a laminate) rises as plies get thinner. Thin plies also allow more fibre angles in a thin laminate, so the layup can be closer to ideal.",
+  "how": "Spread-tow carbon tapes about 0.02 to 0.06 mm thick (est) in the wing covers, spar webs, struts and booms, laid by machine, and cured out of an autoclave where possible.",
+  "depends_on": [
+   "AF-024 for impact strength",
+   "Supplier material data (STR-042)",
+   "Machine layup"
+  ],
+  "status": "Amacher, Cugnoni and Botsis (2014) reported that thin plies systematically delay or nearly suppress transverse cracking and delamination growth. A later study found that the established fracture-mechanics model of in-situ strength did not fully match those results. Both from search summaries.",
+  "evidence": "measured",
+  "gain": "Design strain up perhaps 10 to 20% on parts limited by cracking or fatigue (est): 30 to 120 kg of carbon saved (est)",
+  "cargo_effect_kg": [
+   30,
+   120
+  ],
+  "limits": "Thin-ply laminates can be more brittle at holes and after impact, cost more and take longer to lay. The gain appears only where cracking, not fibre strength or buckling, sets the design.",
+  "conflicts": "AF-024, because thin plies change how impact damage grows. Cost.",
+  "our_side": "piggyback",
+  "prepare_now": "Tag each composite part in the weight model by what limits it (strength, buckling, cracking or impact), so that the gain can be counted.",
+  "free_test": "Predict with laminate theory and a published in-situ strength model the strength ratio of thin- to thick-ply laminates in Amacher's tests, and save it before reading their numbers.",
+  "later_test": "Coupons from bought thin-ply tape, tested at a university laboratory.",
+  "kill": "If the parts that matter most are limited by buckling or impact, where thin plies give nothing.",
+  "rights": "unknown",
+  "rights_note": "Spread-tow processes and thin-ply products are patented by their makers (not checked). Buying the material from its maker is the usual route. Needs a patent lawyer's check.",
+  "maturity": "lab",
+  "earliest_year": 2031,
+  "sources": [
+   {
+    "title": "EPFL repository entry found in a search for Amacher, Cugnoni and Botsis (2014), thin-ply composites",
+    "url": "https://infoscience.epfl.ch/handle/20.500.14299/107665",
+    "opened": false
+   },
+   {
+    "title": "DLR 2024 paper on carbon composites with varied ply thickness (found in search)",
+    "url": "https://elib.dlr.de/209265/1/tariq-et-al-2024-evaluating-the-mechanical-behavior-of-carbon-composites-with-varied-ply-thicknesses-using-acoustic.pdf",
+    "opened": false
+   },
+   {
+    "title": "AP-023: part-by-part weight (this repository)",
+    "url": "analysis/AP-023_part-by-part-weight/README.md",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "AF-024",
+  "name": "Tough layers between plies, so a dent does not halve the strength",
+  "breakthrough": "Thin, tough thermoplastic layers between carbon plies keep impact delaminations small, so the compression strength after a dent stays high and the design strain can rise.",
+  "serves": [
+   "K1",
+   "K2",
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "empty weight",
+  "today_limit": "Carbon structure must carry its ultimate load even with barely visible impact damage, a dent that hides splits inside. Compression strength after impact often falls to about half the undamaged value (est), so the allowable strain is held low, often about 0.3 to 0.4% (est).",
+  "mechanism": "An impact splits plies apart inside the laminate (delamination). Under compression the separated layers buckle on their own, and the panel fails early. Delaminations grow by shear between plies, so a tough layer between plies, made of thermoplastic particles or a fine veil, absorbs energy and keeps the splits small. Smaller splits leave the layers supported, and compression after impact rises.",
+  "how": "Prepreg with a thermoplastic particle interlayer, or for resin infusion dry fabric with thin polyamide veils of about 5 to 20 g/m² (est) between plies. Raise the design strain only after coupon tests show the gain.",
+  "depends_on": [
+   "AF-023 thin plies",
+   "Supplier allowables",
+   "AF-026 thermoplastic option"
+  ],
+  "status": "Toughened prepregs with thermoplastic interlayers are in airliner service, and veil interleaving is widely studied (common knowledge; no source opened in this session).",
+  "evidence": "measured",
+  "gain": "Allowable compression strain up perhaps 10 to 25% (est): covers and spar caps 30 to 110 kg lighter (est)",
+  "cargo_effect_kg": [
+   30,
+   110
+  ],
+  "limits": "Interlayers lower hot-wet compression slightly and add a little weight. The gain appears only where impact sets the design.",
+  "conflicts": "AF-023 changes how damage grows. AF-026 may already be tough enough.",
+  "our_side": "piggyback",
+  "prepare_now": "Mark the impact-limited parts in the weight model.",
+  "free_test": "Predict the compression after impact of a published toughened and untoughened laminate from their published delamination sizes with a simple buckling model of the split layers, and save it before reading the measured strengths.",
+  "later_test": "Drop-weight tests on infused panels with and without veils.",
+  "kill": "If the critical parts are limited by buckling, not impact.",
+  "rights": "unknown",
+  "rights_note": "Material makers hold patents on interlayer systems (not checked). Buying certified material is the usual route. Needs a patent lawyer's check.",
+  "maturity": "in service",
+  "earliest_year": 2029,
+  "sources": [
+   {
+    "title": "AP-023: part-by-part weight (this repository)",
+    "url": "analysis/AP-023_part-by-part-weight/README.md",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "AF-025",
+  "name": "Spar caps made of straight pultruded carbon",
+  "breakthrough": "Spar caps built from stacks of pultruded carbon (pulled through a heated die, so every fibre lies straight) carry more compression for their weight than laid-up plies.",
+  "serves": [
+   "K1",
+   "K2",
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "empty weight",
+  "today_limit": "In compression, carbon laminates fail when fibres buckle together in a narrow kink band. Laid-up plies have a small waviness of about 1 to 3 degrees (est), which keeps compression strength well below tension strength.",
+  "mechanism": "Argon and Budiansky showed that the compression strength of a fibre composite is roughly the resin's shear yield strength divided by the sum of the fibres' initial misalignment and the resin's yield shear strain. Halving the misalignment can raise compression strength by a third or more (est). Pultrusion pulls the fibres taut through resin and a heated die, which gives straight fibres, a high fibre content and few voids.",
+  "how": "Flat pultruded planks or rods about 2 to 5 mm thick (est), stacked and bonded into the upper spar caps of the wing and booms, wrapped with plies at plus and minus 45 degrees, with tapered ends where planks stop.",
+  "depends_on": [
+   "AF-024 impact tolerance",
+   "Supplier data",
+   "Bonding qualification"
+  ],
+  "status": "Pultruded carbon spar caps are used in large wind-turbine blades (common knowledge, not checked). NASA's PRSEUS panels use pultruded rods in their stringers (STR-005).",
+  "evidence": "measured",
+  "gain": "Compression-critical spar caps 10 to 25% lighter (est): 25 to 90 kg on the wing and booms (est)",
+  "cargo_effect_kg": [
+   25,
+   90
+  ],
+  "limits": "Straight planks suit straight, gently tapered caps; sharp curves or twist need ordinary plies. Bonded stacks need careful ply drops and inspection.",
+  "conflicts": "Tow steering (STR-020) wants curved fibres in the same place.",
+  "our_side": "piggyback",
+  "prepare_now": "Keep spar caps straight and gently tapered in the wing layout where possible.",
+  "free_test": "Predict with the Argon-Budiansky formula the compression strength of a published pultruded and a laid-up laminate of the same fibre from their reported misalignment, and save it before reading the measured strengths.",
+  "later_test": "Buy a pultruded plank and compress short samples at a university laboratory.",
+  "kill": "If published compression values for pultruded planks are not at least 10% above laid-up tape of the same fibre.",
+  "rights": "unknown",
+  "rights_note": "Wind-turbine makers patented pultruded spar caps (owners and status not checked). The planks themselves are sold. Needs a patent lawyer's check.",
+  "maturity": "in service",
+  "earliest_year": 2030,
+  "sources": [
+   {
+    "title": "AP-024: is the longer wing worth keeping? (this repository)",
+    "url": "analysis/AP-024_long-wing/README.md",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "AF-026",
+  "name": "Thermoplastic resin that does not soak up tropical damp",
+  "breakthrough": "Carbon structure in a high-temperature thermoplastic of the PEKK or PAEK family takes up only a small fraction of the water that epoxy does, so little strength is lost when hot and wet, and less material is needed for the tropics.",
+  "serves": [
+   "K1",
+   "K2",
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "empty weight",
+  "today_limit": "Epoxy composites in humid tropical service absorb about 1 to 1.5% water by weight (est), which softens the resin and lowers compression and shear strength when hot. Designs carry a hot-wet reduction, often 10 to 25% on properties set by the resin (est).",
+  "mechanism": "Water molecules bond to polar groups in epoxy and lower its glass transition temperature, where the resin softens. Semi-crystalline thermoplastics such as PEEK and PEKK have fewer such groups and tightly packed crystalline regions, so they absorb only about 0.1 to 0.3% (est) and keep their stiffness when hot. Properties set by the resin, such as compression and bearing, then lose less.",
+  "how": "Carbon-PEKK or low-melt PAEK tape, laid and consolidated in place, or press-formed and welded together as in STR-006.",
+  "depends_on": [
+   "STR-006 welded thermoplastic",
+   "Material allowables",
+   "Processing at about 300 to 400 C"
+  ],
+  "status": "Welded thermoplastic fuselage sections have been built (STR-006), and thermoplastic composite parts fly on several aircraft (common knowledge). The moisture values above are typical data-sheet figures, not checked in this session.",
+  "evidence": "measured",
+  "gain": "Hot-wet reduction about halved on resin-critical parts (est): 30 to 120 kg (est)",
+  "cargo_effect_kg": [
+   30,
+   120
+  ],
+  "limits": "High processing temperatures need metal tools and large ovens or presses. The material is costly, and there is little experience of field repair.",
+  "conflicts": "With small-printer manufacture, which would need hot printers. Overlaps AF-024.",
+  "our_side": "piggyback",
+  "prepare_now": "List the resin-critical parts in the weight model.",
+  "free_test": "Predict the hot-wet compression reduction of a published epoxy and thermoplastic laminate from moisture uptake and glass transition shift, and save it before reading the published allowables (NCAMP, STR-042).",
+  "later_test": "Soak bought thermoplastic coupons in warm sea water (PRT-036) and test them.",
+  "kill": "If published allowables show less than 5% difference in hot-wet compression.",
+  "rights": "unknown",
+  "rights_note": "Resin makers and part makers hold process patents (not checked). Needs a patent lawyer's check.",
+  "maturity": "in service",
+  "earliest_year": 2031,
+  "sources": [
+   {
+    "title": "AP-023: part-by-part weight (this repository)",
+    "url": "analysis/AP-023_part-by-part-weight/README.md",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "AF-027",
+  "name": "Sandwich covers for the lightly loaded outer wing and tail",
+  "breakthrough": "Where loads are light, skins made of two thin faces on a foam or honeycomb core resist buckling without stringers and with fewer ribs, which is lighter than a stiffened skin.",
+  "serves": [
+   "K1",
+   "K2",
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "empty weight",
+  "today_limit": "Outboard of the strut and in the tail the bending loads are small, so stiffened skins end up at minimum thickness, with stringers there mainly to stop buckling.",
+  "mechanism": "A panel's resistance to buckling depends on its bending stiffness, which grows with the square of the distance between its faces. A light core holds two thin faces apart, so a sandwich resists buckling with much less material than a solid or stringer-stiffened panel when the load per width is low. Structural efficiency charts in textbooks show sandwich winning below a certain load intensity.",
+  "how": "Carbon or glass faces about 0.3 to 0.6 mm thick (est) on closed-cell foam or honeycomb 8 to 15 mm thick (est), rib spacing doubled, and edges closed and sealed against water.",
+  "depends_on": [
+   "AF-036 dry bays, to keep cores dry",
+   "Disbond inspection (STR-030)"
+  ],
+  "status": "Sandwich wings are standard on sailplanes and many composite light aircraft (common knowledge, not checked in this session).",
+  "evidence": "measured",
+  "gain": "Outer wing and tail covers 15 to 70 kg lighter (est)",
+  "cargo_effect_kg": [
+   15,
+   70
+  ],
+  "limits": "Cores take up water when damaged, which adds weight and freezes. Impact damage hides, and repair is harder. It loses where loads are high.",
+  "conflicts": "Water entry is a larger risk on a seaplane.",
+  "our_side": "ours",
+  "prepare_now": "Compute load intensity along the span from AP-024's loads, and mark where sandwich wins.",
+  "free_test": "Predict the weight of a published sailplane wing or composite tailplane with a sandwich sizing script, and save it before reading the real weight.",
+  "later_test": "Buckling tests on printed-core sandwich panels.",
+  "kill": "If the load intensity is above the crossover over most of the outer wing and tail.",
+  "rights": "open",
+  "rights_note": "Sandwich construction is long-standing public practice.",
+  "maturity": "in service",
+  "earliest_year": 2030,
+  "sources": [
+   {
+    "title": "AP-024: is the longer wing worth keeping? (this repository)",
+    "url": "analysis/AP-024_long-wing/README.md",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "AF-028",
+  "name": "Kerosene kept in the outer wing and burned last",
+  "breakthrough": "With fuel in tanks outboard of the strut, used last, its weight presses down where the lift pushes up, so the full-tank pull-up no longer sizes the wing, and the design bending falls to the empty-tank gust case.",
+  "serves": [
+   "K1",
+   "K2"
+  ],
+  "parameter": "empty weight",
+  "today_limit": "In AP-024 the full-tank pull-up gives 475 kNm at the strut and the empty-tank gust 415 kNm. The fuel sits close to the hull, so it gives almost no relief.",
+  "mechanism": "Weight in the wing acts against lift and reduces the bending at every point inboard of it. About 1,000 kg of kerosene per side, about 3 m outboard of the strut junction, relieves roughly 75 kNm in a 2.61 g pull-up (our rough sum), which brings the full-tank case down to the empty-tank gust case. Burning it last keeps the relief for most of the flight, while the empty case still governs and does not change.",
+  "how": "Integral tanks in the outer wing box, about 1.2 m³ per side (rough estimate), with transfer pumps and a burn schedule, possibly built as HS-042 aluminium-lithium tanks.",
+  "depends_on": [
+   "HS-042 wing tanks",
+   "AF-029 flutter check with outer fuel",
+   "Fuel system and lightning protection in the thinner outer wing"
+  ],
+  "status": "Airliners burn centre-tank fuel first and keep wing fuel for bending relief (common practice, not checked in this session).",
+  "evidence": "measured",
+  "gain": "Design bending at the strut 8 to 12% lower (est): 30 to 90 kg of wing structure (est)",
+  "cargo_effect_kg": [
+   30,
+   90
+  ],
+  "limits": "Fuel outboard lowers the wing's twisting frequency and may lower the flutter speed. Outer tank volume is small. The hydrogen versions on the same airframe cannot use it, so a shared wing keeps the heavier design.",
+  "conflicts": "AF-022 lowers the same moment. The plan for one shared airframe for kerosene and hydrogen.",
+  "our_side": "ours",
+  "prepare_now": "Add an outer-tank case to AP-024's loads and flutter_whole scripts.",
+  "free_test": "Run AP-024 with 1,000 kg per side outboard and report the change in sizing moment and flutter speed.",
+  "later_test": "None needed beyond simulation.",
+  "kill": "If the flutter speed with outer fuel falls below the 311 kt that AP-024's check requires.",
+  "rights": "open",
+  "rights_note": "Long-standing public practice.",
+  "maturity": "in service",
+  "earliest_year": 2029,
+  "sources": [
+   {
+    "title": "AP-024: is the longer wing worth keeping? (this repository)",
+    "url": "analysis/AP-024_long-wing/README.md",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "AF-029",
+  "name": "Heavy fuel-cell modules placed ahead of the wing's twist axis",
+  "breakthrough": "The fuel-cell versions keep the long wing's flutter margin without added stiffness by putting the fuel-cell modules where the turboprops' weight used to be, ahead of the wing's twist axis in the nacelles.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "empty weight",
+  "today_limit": "AP-024 passes the 35.2 m wing for flutter by about 10%, with turboprop masses. F2's motors weigh about 190 kg in all (2,308 kW at 12 kW/kg, our sum), far less than turboprops, so nacelle mass that helped set the flutter speed is gone. Nobody has checked F2's wing for flutter.",
+  "mechanism": "Bending-torsion flutter starts when the wing's bending and twisting vibrations couple through the air and draw energy from it. Mass ahead of the wing's elastic axis (the line about which it twists) usually weakens that coupling and raises the flutter speed, and mass behind it lowers it. About 770 kg of fuel cells (2,308 kW at 3 kW/kg, our sum) in nacelles ahead of the wing restore that mass and also help balance (AF-006).",
+  "how": "Fuel-cell modules in the forward nacelles about 1.5 m ahead of the quarter chord, as AP-026 already assumes, on stiff mounts. Check flutter with AP-024's flutter_whole.py for full and empty hydrogen and for the failure of each module mount.",
+  "depends_on": [
+   "AP-024 flutter tool",
+   "FB-036 many fuel-cell modules",
+   "HS-030 pod pylon tuning"
+  ],
+  "status": "Mass balancing against flutter is classic aeroelastic practice (Bisplinghoff, Ashley and Halfman's textbook; not opened). Our flutter tool read 8% high in its blind test (docs/decisions.md).",
+  "evidence": "study",
+  "gain": "Avoids added twisting stiffness that might cost 50 to 150 kg (est)",
+  "cargo_effect_kg": [
+   0,
+   150
+  ],
+  "limits": "Mass far forward on soft mounts can create a new flutter mode of the nacelle itself. Moving modules forward lengthens coolant and power lines.",
+  "conflicts": "With AF-039 pusher propellers, which move mass aft, and with radiator placement.",
+  "our_side": "ours",
+  "prepare_now": "Run AP-024's flutter check with F2's masses.",
+  "free_test": "Run flutter_whole.py with F2's parts list and compare with the K1 result. Then predict the effect of engine mass position on the flutter speed of a published wing with engine masses before reading it, as in the validation cases V-03 and V-04.",
+  "later_test": "A vibration test of the radio-controlled model with movable masses.",
+  "kill": "If no allowed module position keeps the margin, so stiffness must be added.",
+  "rights": "open",
+  "rights_note": "Textbook practice.",
+  "maturity": "in service",
+  "earliest_year": 2028,
+  "sources": [
+   {
+    "title": "AP-024: is the longer wing worth keeping? (this repository)",
+    "url": "analysis/AP-024_long-wing/README.md",
+    "opened": true
+   },
+   {
+    "title": "AP-026: a hydrogen Sea Duck designed for the breakthroughs (this repository)",
+    "url": "analysis/AP-026_breakthrough-sea-duck/README.md",
+    "opened": true
+   },
+   {
+    "title": "Decisions and corrections (this repository)",
+    "url": "docs/decisions.md",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "AF-030",
+  "name": "Wing-tip floats shaped and placed like tip tanks",
+  "breakthrough": "Fixed floats at the very wing tips, shaped as streamlined bodies with their weight ahead of the twist axis, act as small endplates that cut induced drag, need less buoyancy than floats further in, and help flutter instead of hurting it.",
+  "serves": [
+   "K1",
+   "K2",
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "drag",
+  "today_limit": "Our floats weigh about 186 kg (AP-023). Induced drag, the drag of making lift, is about a quarter of cruise drag: about 1.25 m² of equivalent drag area at a lift coefficient of 0.60, aspect ratio 12 and span efficiency 0.8 (our sum).",
+  "mechanism": "A body at the tip blocks part of the air that curls round the tip from the high-pressure underside, so the tip vortex weakens and the wing behaves as if slightly longer. Tip tanks on 1940s and 1950s jets were reported to do this (Hoerner; not opened). On water a float stops the aircraft tipping. Its righting moment is buoyancy times distance from the centre, so a float at the tip needs less volume than one further in. With its weight ahead of the wing's twist axis, a tip mass raises the flutter speed, and behind it lowers it.",
+  "how": "Floats about 4 m long (est) fixed at the tips, with their centre of mass 0.2 to 0.5 m ahead of the elastic axis (est), their own keel for water impact, and no folding mechanism.",
+  "depends_on": [
+   "AF-029 flutter check",
+   "AP-024 tip-float water impact case (271 kNm at the strut)",
+   "WAT-007 spray strips"
+  ],
+  "status": "Tip tanks were reported to raise span efficiency on early jets (Hoerner, not opened). Several flying boats carried floats near the tips on short struts (common knowledge).",
+  "evidence": "study",
+  "gain": "Span efficiency up 2 to 5% (est) and float volume 10 to 30% smaller than for inboard floats (est): net about 0.02 to 0.06 m² of equivalent drag area (est)",
+  "cargo_effect_kg": [
+   15,
+   70
+  ],
+  "limits": "A fixed float has drag that a folding float hides. Water impact at the tip gives large wing loads, and a tip float touches the water after less roll.",
+  "conflicts": "With AIR-019 retracting floats, AIR-011 winglets, and AF-022 if the outer ailerons are used for load relief.",
+  "our_side": "ours",
+  "prepare_now": "Model a tip-float option in AVL and in AP-024.",
+  "free_test": "Predict with AVL the span efficiency change from tip bodies on a published wing with tip tanks, and save it before reading the measurement.",
+  "later_test": "Glide tests of the radio-controlled model with and without tip floats.",
+  "kill": "If AVL, after the project's corrections, shows less than 1% span-efficiency gain and flutter worsens.",
+  "rights": "expired",
+  "rights_note": "Tip tanks and tip floats are old public designs.",
+  "maturity": "in service",
+  "earliest_year": 2029,
+  "sources": [
+   {
+    "title": "AP-023: part-by-part weight (this repository)",
+    "url": "analysis/AP-023_part-by-part-weight/README.md",
+    "opened": true
+   },
+   {
+    "title": "AP-024: is the longer wing worth keeping? (this repository)",
+    "url": "analysis/AP-024_long-wing/README.md",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "AF-031",
+  "name": "Third-generation aluminium-lithium for the hull",
+  "breakthrough": "Hull skins, frames and floor beams of modern aluminium-lithium alloys are a few percent less dense and about 7% stiffer than 2024 or 7075 aluminium, and resist corrosion and crack growth better, so the hull loses weight without changing how it is built.",
+  "serves": [
+   "K1",
+   "K2",
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "empty weight",
+  "today_limit": "The hull shell weighs about 1,911 kg likely (AP-023) in conventional aluminium alloys.",
+  "mechanism": "Each 1% of lithium by weight lowers aluminium's density by about 3% and raises its stiffness by about 6% (handbook rule, est), because lithium is very light and forms fine, stiff particles in the metal. Third-generation alloys use less lithium, about 1 to 2%, with copper, silver, zinc or magnesium, which fixes the poor toughness and direction-dependent strength of earlier ones.",
+  "how": "Alloys such as 2196 or 2099 for extruded frames and stringers, and 2198 or 2050 for sheet and plate (choice est), joined by friction stir welding (STR-007) or riveting as now, with the same paint and sealing.",
+  "depends_on": [
+   "Material allowables from the makers",
+   "AF-037 isolation from carbon",
+   "STR-007 friction stir welding"
+  ],
+  "status": "Third-generation aluminium-lithium alloys are in airliner service (common knowledge, not checked in this session). HS-042 uses them for kerosene tanks.",
+  "evidence": "measured",
+  "gain": "Hull 5 to 8% lighter (est): 60 to 150 kg",
+  "cargo_effect_kg": [
+   60,
+   150
+  ],
+  "limits": "The metal costs more, scrap must be kept separate, and some tempers are sensitive to stress corrosion.",
+  "conflicts": "Rival to a composite hull, and to AF-020 if the double bottom is composite.",
+  "our_side": "piggyback",
+  "prepare_now": "Add aluminium-lithium properties to the hull structure model (AP-006 and AP-020).",
+  "free_test": "Predict with our hull structure method the published weight saving of an aluminium-lithium redesign of a fuselage section (published by makers or NASA), and save it before reading it.",
+  "later_test": "None needed.",
+  "kill": "If our hull is mostly at a minimum thickness set by handling or corrosion, so that lower density saves less than 3%.",
+  "rights": "unknown",
+  "rights_note": "The alloys are patented by their makers (numbers not checked). Buying the metal from them is the usual route. Needs a patent lawyer's check.",
+  "maturity": "in service",
+  "earliest_year": 2028,
+  "sources": [
+   {
+    "title": "AP-023: part-by-part weight (this repository)",
+    "url": "analysis/AP-023_part-by-part-weight/README.md",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "AF-032",
+  "name": "Electric actuators instead of a central hydraulic system",
+  "breakthrough": "Flaps, landing gear, water rudder, ramp and flight controls move by electric actuators fed by cables, so hydraulic pumps, pipes, reservoirs and fluid disappear.",
+  "serves": [
+   "K1",
+   "K2",
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "empty weight",
+  "today_limit": "AP-023 counts 128 kg for hydraulics (likely, 103 to 160), within about 406 kg of controls, instruments and hydraulics read from older turboprops. Hydraulic pipes near salt water corrode and leak.",
+  "mechanism": "A hydraulic system sends power as pressurised fluid from a central pump to every actuator, so pipes and fluid run everywhere and stay pressurised all the time. An electromechanical actuator is a motor, gearbox and screw at the moving part, and an electro-hydrostatic actuator has its own small pump with the fluid sealed inside. Power travels as electricity and flows only when the actuator moves. F2's electrical system already carries megawatts, so a few tens of kilowatts more is easy.",
+  "how": "Ball-screw actuators for flaps, ramp and gear, electro-hydrostatic actuators where a jam would be dangerous (elevator and ailerons), a 270 V or 540 V direct-current supply, and electric brakes. On K1 and K2, two starter-generators of about 30 to 60 kW (est) on the turboprops feed a 270 V DC bus, which carries the same power at about a tenth of the current of 28 V, so its cables are lighter.",
+  "depends_on": [
+   "AF-007 and AF-022, which need fast actuators",
+   "Electrical redundancy (power network cards)",
+   "Jam-tolerant actuator designs",
+   "EN-045",
+   "EN-010"
+  ],
+  "status": "Electro-hydrostatic actuators fly as backups on the A380 and as primary actuators on the F-35, and the Boeing 787 has electric brakes and converts generator power to plus and minus 270 V DC for its largest loads (common knowledge and a Boeing AERO article seen in search, not opened).",
+  "evidence": "measured",
+  "gain": "On the fuel cell versions, perhaps 30 to 100 kg (est), since their electrical system already carries megawatts. On the kerosene versions the net change is perhaps minus 40 to plus 30 kg (est), because new generators and electronics replace the hydraulics. No hydraulic leaks in salt water.",
+  "cargo_effect_kg": [
+   20,
+   100
+  ],
+  "limits": "Screw actuators can jam, which hydraulic ones rarely do. Heavy actuators at the gear add local weight, and motors heat small bays.",
+  "conflicts": "More electrical load on the kerosene versions, which need larger generators.",
+  "our_side": "piggyback",
+  "prepare_now": "List every actuator with its power and duty in the systems weight model.",
+  "free_test": "Predict the hydraulic system weight of a published regional turboprop from its actuator list, and save it before reading its weight breakdown.",
+  "later_test": "The radio-controlled model already uses electric servos.",
+  "kill": "If jam-tolerant flight-control actuators weigh more than the hydraulic system they replace.",
+  "rights": "unknown",
+  "rights_note": "Electric actuation is old, but specific designs are patented. Needs a patent lawyer's check.",
+  "maturity": "in service",
+  "earliest_year": 2030,
+  "sources": [
+   {
+    "title": "AP-023: part-by-part weight (this repository)",
+    "url": "analysis/AP-023_part-by-part-weight/README.md",
+    "opened": true
+   },
+   {
+    "title": "Boeing AERO magazine, fourth quarter 2007: 787 no-bleed systems (copy on Scribd)",
+    "url": "https://www.scribd.com/document/346499088/787-AERO-Q407-article2-pdf",
+    "opened": false
+   }
+  ],
+  "checker_note": "Merged EN-044 (the kerosene-version copy of this card): hydraulic weight from AP-023, the 270 V starter-generators and the smaller net gain for kerosene."
+ },
+ {
+  "id": "AF-033",
+  "name": "Leave the heavy landing gear on the ground: takeoff trolley and beaching wheels",
+  "breakthrough": "The aircraft takes off from the mainland runway on a wheeled trolley that stays behind, lands only on water and comes ashore on small wheels fitted at the slipway, which removes most of its 1,232 kg of folding landing gear.",
+  "serves": [
+   "K1",
+   "K2",
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "empty weight",
+  "today_limit": "The folding wheels, legs, brakes, wells and doors weigh about 1,232 kg likely (AP-023), with a believable range of 1,025 to 1,948 kg. They are needed only for runway takeoffs at 17,000 kg and for runway landings.",
+  "mechanism": "Landing gear is sized by landing: a descent of 3 m/s (10 ft/s) at landing weight (14 CFR 25.473) and the loads of taxiing and braking. A trolley carries only takeoff loads and never flies, so its weight costs nothing in flight. The hull already carries water landing loads, so landing on water needs no gear at all. Beaching wheels, fixed to hull points by ground crew, carry the light aircraft slowly up a slipway.",
+  "how": "A trolley with its own brakes and a steering link, holding the hull at the step and at a nose point, released at liftoff and stopped by its own brakes. Hard points on the hull for beaching wheels, and a keel skid strong enough for an emergency on grass or a runway, about 100 to 200 kg of attachments and keel in all (est).",
+  "depends_on": [
+   "WLD-022 trailer launches as a small-scale precedent",
+   "Water landing sites at the mainland end and at the island",
+   "AF-018 or stronger frames for water landings at higher weight",
+   "Certification of a trolley takeoff"
+  ],
+  "status": "The Arado Ar 234 jet prototypes V1 to V8 took off from a jettisonable trolley and landed on retractable skids, first flying on 30 July 1943. Arado chose this to save weight and fit more fuel, and the skids gave no braking on landing (Wikipedia, opened). Flying boats used beaching gear for decades (common knowledge). No civil aircraft of our size takes off from a trolley.",
+  "evidence": "measured",
+  "gain": "Empty weight down by about 800 to 1,100 kg (est)",
+  "cargo_effect_kg": [
+   800,
+   1100
+  ],
+  "limits": "Every landing, including diversions, must be on water within the 15,100 kg water limit, and an emergency at an airport ends on the keel. A rejected takeoff on a trolley needs trolley brakes and a clear procedure. Both ends need a slipway or a crane.",
+  "conflicts": "With the runway delivery that AP-020 recommends to avoid wave limits at the island, and with the aim of an amphibian that uses airports.",
+  "our_side": "ours",
+  "prepare_now": "Model a flying-boat-only version in the generator with a trolley takeoff, and list water landing sites near the departure airport.",
+  "free_test": "Run the generator with the gear removed and the attachments added, and report cargo on the benchmark with water landings at both ends, counting the usable days from AP-020's wave limits.",
+  "later_test": "Launch the radio-controlled model from a cart, as WLD-022 suggests.",
+  "kill": "If the island water limit and wave days (53% usable at Santa Cruz in AP-020) make deliveries unreliable.",
+  "rights": "expired",
+  "rights_note": "Public practice of the 1940s. Modern trolley designs may be patented. Needs a patent lawyer's check.",
+  "maturity": "flown",
+  "earliest_year": 2031,
+  "sources": [
+   {
+    "title": "Arado Ar 234 (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Arado_Ar_234",
+    "opened": true
+   },
+   {
+    "title": "AP-023: part-by-part weight (this repository)",
+    "url": "analysis/AP-023_part-by-part-weight/README.md",
+    "opened": true
+   },
+   {
+    "title": "AP-020: large hull on water (this repository)",
+    "url": "analysis/AP-020_large-hull-water/README.md",
+    "opened": true
+   },
+   {
+    "title": "Decisions and corrections (this repository)",
+    "url": "docs/decisions.md",
+    "opened": true
+   }
+  ],
+  "checker_note": "Cargo range set equal to the stated 800 to 1,100 kg empty-weight saving (1 kg of empty weight gives about 1 kg of cargo)."
+ },
+ {
+  "id": "AF-034",
+  "name": "Composite leaf-spring main legs with a small damper",
+  "breakthrough": "Each main leg is a tapered glass- or carbon-fibre spring that bends to absorb landing energy, with a small damper to stop the bounce, replacing the long oil-and-gas shock strut and its linkages.",
+  "serves": [
+   "K1",
+   "K2",
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "empty weight",
+  "today_limit": "Oil-and-gas shock struts with folding linkages make up much of the 1,232 kg gear (AP-023), and their steel parts corrode in salt water.",
+  "mechanism": "A spring stores energy as strain, and the material storing most energy per kilogram has a high strength squared divided by stiffness and density. Glass fibre composite scores several times higher than spring steel on this measure, and a tapered leaf that is equally stressed along its length uses the material well. The landing energy at 16,600 kg and 3 m/s of descent is about 77 kJ (our sum, before wing lift and tyre deflection), which a few tens of kilograms of glass fibre could store (est). A spring gives the energy back, so a damper is needed to stop the bounce.",
+  "how": "One tapered glass-and-carbon leaf per side, pivoting into the hull well to retract, with a small friction or hydraulic damper at the root and titanium fittings.",
+  "depends_on": [
+   "AF-032 electric retraction",
+   "A well-predicted published drop test (docs/decisions.md: count no gear saving until then)",
+   "AF-037 corrosion isolation"
+  ],
+  "status": "Spring-steel and composite leaf main legs are used on many light aircraft, for example Cessna singles since the 1950s (common knowledge, not checked). No transport aircraft uses them.",
+  "evidence": "measured",
+  "gain": "Legs 50 to 150 kg lighter (est), if the bounce can be damped by a small unit",
+  "cargo_effect_kg": [
+   0,
+   150
+  ],
+  "limits": "Large deflections change the wheel track and attitude. Without enough damping the aircraft bounces. Taxi loads fatigue the composite, and scaling from aircraft of about 1 tonne to 17 tonnes is unproven.",
+  "conflicts": "AF-033 removes the gear altogether.",
+  "our_side": "ours",
+  "prepare_now": "Add a leaf-spring option to AP-011's legs.py, with energy and fatigue checks.",
+  "free_test": "Predict the published drop-test deflection and load factor of a light aircraft with leaf-spring gear, and save the prediction before reading the test.",
+  "later_test": "Drop tests of leaf gear on the radio-controlled model.",
+  "kill": "If a leaf for 77 kJ plus its damper weighs more than the oil-and-gas leg in legs.py.",
+  "rights": "expired",
+  "rights_note": "Spring gear designs of the 1930s and 1940s are long out of patent (not checked). Composite gear designs may be patented. Needs a patent lawyer's check.",
+  "maturity": "in service",
+  "earliest_year": 2032,
+  "sources": [
+   {
+    "title": "14 CFR 25.473, landing load conditions (eCFR)",
+    "url": "https://www.ecfr.gov/current/title-14/section-25.473",
+    "opened": false
+   },
+   {
+    "title": "AP-023: part-by-part weight (this repository)",
+    "url": "analysis/AP-023_part-by-part-weight/README.md",
+    "opened": true
+   },
+   {
+    "title": "Decisions and corrections (this repository)",
+    "url": "docs/decisions.md",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "AF-035",
+  "name": "Carbon brakes that cannot rust",
+  "breakthrough": "Carbon-carbon brake discs, lighter than steel and free of iron, give wheel brakes that survive repeated wetting in sea water.",
+  "serves": [
+   "K1",
+   "K2",
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "empty weight",
+  "today_limit": "Steel brakes on an amphibian are wetted in salt water at every water landing, rust and must be dried and inspected.",
+  "mechanism": "Carbon-carbon (carbon fibre in a carbon matrix) holds a lot of heat per kilogram and keeps its strength when hot, so a smaller, lighter disc stack absorbs the same braking energy, and it has no iron to rust. Its weak point is oxidation when hot. Sodium and potassium salts speed up the reaction of hot carbon with oxygen, so salt left on hot discs could eat them; airliner carbon brakes have been damaged by potassium-based runway de-icers (industry experience, not checked in this session).",
+  "how": "Carbon discs with an anti-oxidation coating, a fresh-water rinse of the wheel wells after salt-water landings, and braking only at airports when the discs are dry.",
+  "depends_on": [
+   "WAT-028 fresh-water rinse",
+   "Brake supplier",
+   "AF-033 makes this card unnecessary if the gear goes"
+  ],
+  "status": "Carbon brakes are in airliner service (common knowledge). We found no amphibian using them.",
+  "evidence": "measured",
+  "gain": "Brakes 10 to 40 kg lighter in all (est)",
+  "cargo_effect_kg": [
+   10,
+   40
+  ],
+  "limits": "Salt speeds up oxidation, wet carbon brakes poorly until dried, and the discs cost more.",
+  "conflicts": "Salt operations, unless rinsed.",
+  "our_side": "piggyback",
+  "prepare_now": "Ask in the systems list for brakes that can be rinsed after every water landing.",
+  "free_test": "Predict from published oxidation rates the mass loss of carbon at brake temperatures with sodium contamination, and save it before reading published test results.",
+  "later_test": "None.",
+  "kill": "If published data show oxidation from sea salt at normal brake temperatures that rinsing cannot prevent.",
+  "rights": "expired",
+  "rights_note": "Carbon brakes date from the 1970s. Current disc and coating recipes may be patented. Needs a patent lawyer's check.",
+  "maturity": "in service",
+  "earliest_year": 2030,
+  "sources": [
+   {
+    "title": "AP-023: part-by-part weight (this repository)",
+    "url": "analysis/AP-023_part-by-part-weight/README.md",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "AF-036",
+  "name": "Bays kept drier than the point where sea salt stays wet",
+  "breakthrough": "Sealed hull and wing bays breathe only through drying cartridges, or are flushed with dry air in cruise, so their relative humidity stays below about 30%, where even the most water-loving sea salts dry out and corrosion almost stops.",
+  "serves": [
+   "K1",
+   "K2",
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "empty weight",
+  "today_limit": "Corrosion protection, sealing and inspection add weight (part of the 526 kg line for ice protection, seats, trim, anchor and salt protection in AP-023) and still let salt film corrode joints, because sea salt left in a bay stays damp.",
+  "mechanism": "Salt crystals pull water from the air and dissolve when the relative humidity rises above their deliquescence point: about 75% for sodium chloride and about 33% for magnesium chloride, which is part of sea salt (standard physical data). Wet salt is an electrolyte that lets metal corrode, and dry salt is not. Outside air at 5,400 m is very dry once warmed, but on descent the bays breathe in humid sea air unless it passes through a drying agent. CTT Systems sells an aircraft dryer that removes water from airliner insulation with a rotor of silica gel.",
+  "how": "Seal each bay, fit a one-way breather with a silica-gel cartridge (as on oil-filled transformers and some ship spaces), and on the hydrogen versions flush the bays in cruise with dry air from the fuel-cell compressors. Put humidity sensors (WAT-025) in each bay.",
+  "depends_on": [
+   "Sealed bay construction",
+   "WAT-025 humidity and corrosion sensors",
+   "AF-027 sandwich cores that stay dry"
+  ],
+  "status": "CTT Systems' Zonal Drying is standard equipment on the Boeing 787, with two units each, and its trial on Germanwings A319s aimed to remove at least 150 to 200 kg of water from insulation (maker's claims in trade press, from a search summary).",
+  "evidence": "maker's claim",
+  "gain": "Lower corrosion allowances and less water soaked into foams and cores: perhaps 10 to 80 kg (est), for 5 to 20 kg of breathers or a dryer (est)",
+  "cargo_effect_kg": [
+   -10,
+   75
+  ],
+  "limits": "Seals leak, bays opened for maintenance in humid air take in moisture, and cartridges need changing. Salt water entering through a leak or a flooded bay overwhelms the system.",
+  "conflicts": "More sealing work, and a flooded bay must still drain.",
+  "our_side": "ours",
+  "prepare_now": "Draw bays as sealed volumes with a breather point and a drain.",
+  "free_test": "With hourly ERA5 humidity data (WAT-039) and a simple breathing model, predict how many hours a year a vented bay at Santa Cruz spends above 33% and 75% relative humidity, with and without a drying breather. Compare with published corrosion rates at those humidities.",
+  "later_test": "Two sealed boxes with salt-coated aluminium coupons by a lake, one with a drying breather.",
+  "kill": "If the breathing model shows that cartridges would need changing after every flight.",
+  "rights": "unknown",
+  "rights_note": "CTT's products are patented (numbers not checked). Drying breathers on transformers and dry-air preservation of ships are long-standing public practice, which offers an open route. Needs a patent lawyer's check.",
+  "maturity": "in service",
+  "earliest_year": 2029,
+  "sources": [
+   {
+    "title": "Flightglobal: Boeing condensation woes put focus on Zonal Drying system (found in search)",
+    "url": "https://www.flightglobal.com/boeing-condensation-woes-put-focus-on-zonal-drying-system/29321.article",
+    "opened": false
+   },
+   {
+    "title": "Germanwings begins Zonal Drying trial on A319s (found in search)",
+    "url": "https://www.aircraftinteriorsinternational.com/news/airline-news/germanwings-begins-zonal-drying-trial-on-a319s-2.html",
+    "opened": false
+   },
+   {
+    "title": "AP-023: part-by-part weight (this repository)",
+    "url": "analysis/AP-023_part-by-part-weight/README.md",
+    "opened": true
+   }
+  ],
+  "checker_note": "Cargo range recomputed from the card's own gain: 10 to 80 kg saved minus 5 to 20 kg of dryer, so the low end can be a small loss."
+ },
+ {
+  "id": "AF-037",
+  "name": "Carbon kept electrically apart from aluminium",
+  "breakthrough": "A thin glass-fibre layer and sealant at every joint between carbon and aluminium, with titanium fasteners, stops the battery-like corrosion that salt water drives between them, so carbon parts can be joined to an aluminium hull at sea.",
+  "serves": [
+   "K1",
+   "K2",
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "empty weight",
+  "today_limit": "Carbon fibre behaves like the inert electrode of a battery and aluminium like the active one. Joined and wetted with salt water, the aluminium corrodes quickly.",
+  "mechanism": "Two conductors with different electrode potentials, connected to each other and wetted by an electrolyte, form a cell in which the more active one dissolves. Carbon and aluminium are far apart in the galvanic series. Breaking either path stops the cell: an insulating ply blocks the electrical contact, and sealant keeps the electrolyte out. Titanium sits close to carbon in potential, so titanium fasteners in carbon do not corrode.",
+  "how": "One ply of glass fabric, about 0.1 to 0.2 mm (est), on carbon faces that touch aluminium, titanium fasteners installed wet with sealant, no aluminium fasteners in carbon, sealed edges, and the dry bays of AF-036.",
+  "depends_on": [
+   "AF-036 dry bays",
+   "AF-031 or other metal parts",
+   "An inspection plan"
+  ],
+  "status": "This is standard practice on carbon airliners (common knowledge, not checked in this session).",
+  "evidence": "measured",
+  "gain": "Allows the carbon wing, booms and tail (AP-023 counts half of a calculated 737 kg saving) to be used on a metal hull at sea",
+  "cargo_effect_kg": null,
+  "limits": "A scratched glass ply or failed sealant restores the cell, and hidden faces are hard to inspect.",
+  "conflicts": "Titanium fasteners cost more, and the glass plies add a few kilograms.",
+  "our_side": "ours",
+  "prepare_now": "List every carbon-to-aluminium joint in the parts model.",
+  "free_test": "Predict the corrosion current of a carbon-aluminium couple in sea water from published galvanic data, and save it before reading a published measurement.",
+  "later_test": "Soak joined coupons, with and without the glass ply, in lake water with added sea salt.",
+  "kill": "None expected: this is established practice, and the test only sets the details.",
+  "rights": "open",
+  "rights_note": "Long-standing public practice.",
+  "maturity": "in service",
+  "earliest_year": 2028,
+  "sources": [
+   {
+    "title": "AP-023: part-by-part weight (this repository)",
+    "url": "analysis/AP-023_part-by-part-weight/README.md",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "AF-038",
+  "name": "Propeller turning direction and wing twist set to recover the slipstream's swirl",
+  "breakthrough": "The wing behind each propeller is twisted to suit the swirl in the slipstream, and the propellers turn the way that helps, so the wing turns part of the slipstream's wasted rotation into forward force.",
+  "serves": [
+   "K1",
+   "K2",
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "propeller",
+  "today_limit": "A propeller leaves its slipstream spinning, which is lost energy. The wing behind it meets a larger angle of attack on the side where blades rise and a smaller one on the other, and an untwisted wing does not use this.",
+  "mechanism": "On the side where blades rise, the wing meets upwash and its lift tilts forward, which gives a forward force; on the other side the opposite happens. If the local lift is larger on the rising-blade side, the net is a gain. Twisting the wing behind the propeller can even out the lift while keeping the forward tilt (est), so that the wing works like the fixed vanes behind a ship's propeller. TU Delft found the swirl effect larger than the tip-vortex effect in a study of wingtip propellers.",
+  "how": "Local twist changes of a few degrees across the slipstream (est), chosen with a vortex-lattice model that includes the propeller, and propeller rotation chosen per side, inboard-up or outboard-up, from the same model.",
+  "depends_on": [
+   "PRP-017 handed propellers",
+   "PRP-018 wingtip propellers, if chosen",
+   "CCBlade and AcousticAnalogies (PRP-034)",
+   "AF-009 laminar flow in the slipstream"
+  ],
+  "status": "Sinnige and colleagues at TU Delft (2019) measured about 15% less drag for a wingtip-mounted propeller turning inboard-up than for a conventional inboard layout at their test condition. A TU Delft thesis estimated about 20 drag counts saved at a thrust coefficient of 0.05, and the result depends on the lift distribution and can change sign. All from search summaries.",
+  "evidence": "measured, source not read",
+  "gain": "0 to 2% of total drag (est)",
+  "cargo_effect_kg": [
+   0,
+   80
+  ],
+  "limits": "Twist set for cruise is wrong in the climb and with one engine stopped. Gains are small at low thrust, and the sign can flip with the layout.",
+  "conflicts": "Handed propellers need two gearbox versions, and twist changes complicate a laminar wing.",
+  "our_side": "ours",
+  "prepare_now": "Add propeller swirl to the AVL model as an actuator-disc correction.",
+  "free_test": "Predict the TU Delft propeller, wing and flap measurements (open data, PRP-038) with our AVL and CCBlade model, and save the prediction before reading the measured drag change.",
+  "later_test": "Glide and powered tests of the radio-controlled model with reversible propellers.",
+  "kill": "If the blind prediction of the TU Delft data gets the sign wrong.",
+  "rights": "open",
+  "rights_note": "Published university research.",
+  "maturity": "lab",
+  "earliest_year": 2030,
+  "sources": [
+   {
+    "title": "Sinnige and others, wingtip-mounted propellers, TU Delft (found in search)",
+    "url": "https://pure.tudelft.nl/ws/portalfiles/portal/117748313/1.C036338.pdf",
+    "opened": false
+   },
+   {
+    "title": "Contribution of swirl recovery to the induced drag of a propeller-wing system, TU Delft thesis (found in search)",
+    "url": "https://repository.tudelft.nl/record/uuid:5240cddf-e898-48f5-89b9-a0c803ddd359",
+    "opened": false
+   },
+   {
+    "title": "Nederlof, Kooij, Veldhuis and Sinnige, AIAA 2023 paper on propeller position and induced drag (found in search)",
+    "url": "https://research.tudelft.nl/files/154235098/6.2023_3543.pdf",
+    "opened": false
+   }
+  ]
+ },
+ {
+  "id": "AF-039",
+  "name": "Pusher propellers behind a fully laminar wing, for the fuel-cell versions",
+  "breakthrough": "With light electric motors, the propellers can sit behind the wing as pushers, so no slipstream crosses the wing, the whole wing can stay laminar, and the propellers swallow part of the slow air left behind the nacelles.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "drag",
+  "today_limit": "Tractor propellers, which pull from the front, put about a fifth of the span in turbulent slipstream. Turboprops are too heavy to hang behind the wing without balance problems.",
+  "mechanism": "A wing ahead of the propeller meets clean air. A propeller working in the slow air behind a body needs less power for the same thrust, because it speeds up air that is already slow, which is the principle of boundary-layer ingestion (PRP-020). F2's motors weigh about 95 kg each (est, from 12 kW/kg), so putting them behind the wing moves far less mass aft than a turboprop would. The wing and nacelle also shield the propellers from spray thrown up from the bow.",
+  "how": "The motor at the rear of each nacelle and the propeller just behind the wing's trailing edge, clear of booms and flaps, with the fuel cells kept forward in the nacelle (AF-029).",
+  "depends_on": [
+   "AF-008 laminar wing",
+   "AF-029 masses kept forward",
+   "Light motors (electric machine cards)",
+   "A noise and vibration check for blades passing through the wing wake"
+  ],
+  "status": "The Piaggio P.180 Avanti flies with pusher turboprops behind a wing designed for laminar flow (Wikipedia, not opened in this session). Many flying boats of the 1920s and 1930s had pusher engines (common knowledge).",
+  "evidence": "measured, source not read",
+  "gain": "0.03 to 0.10 m² of drag area from laminar flow across the whole wing (est), plus perhaps 1 to 3% of propulsive efficiency from swallowing slow air (est), mostly the nacelle's wake, since the wing's wake is a thin band across the disc, less the loss from blades cutting through the wing's wake",
+  "cargo_effect_kg": [
+   -50,
+   100
+  ],
+  "limits": "Blades pass through the wing and flap wakes, so they vibrate and make more noise. Flaps behind the wing clash with the propeller, the balance moves aft, and a broken blade behind the wing endangers the tail booms.",
+  "conflicts": "F2's aft balance (AF-006, AF-007), HS-031 blade zones near the pod, and the kerosene versions that share the airframe.",
+  "our_side": "both",
+  "prepare_now": "Sketch a pusher nacelle on the F2 model and rerun the balance chart.",
+  "free_test": "Predict the efficiency loss of a published pusher propeller behind a wing (tunnel data still to be chosen), and save it before reading the measurement.",
+  "later_test": "Pusher motors on the radio-controlled model.",
+  "kill": "If balance or flap clearance cannot be met, or the efficiency loss exceeds the laminar gain.",
+  "rights": "expired",
+  "rights_note": "Pusher layouts are old. The P.180's specific design may be patented. Needs a patent lawyer's check.",
+  "maturity": "in service",
+  "earliest_year": 2034,
+  "sources": [
+   {
+    "title": "Piaggio P.180 Avanti (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Piaggio_P.180_Avanti",
+    "opened": false
+   }
+  ],
+  "checker_note": "Gain from swallowing slow air limited to 1 to 3% (est): the wing wake covers only a thin band of a 3.59 m disc."
+ },
+ {
+  "id": "AF-040",
+  "name": "Ribs and fittings printed with continuous carbon along their load paths",
+  "breakthrough": "Ribs, float frames and small fittings printed in nylon or PEKK, with continuous carbon strands laid along their load paths, come close to the weight of moulded carbon parts without needing a mould, which suits building sections on many small printers.",
+  "serves": [
+   "K1",
+   "K2",
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "empty weight",
+  "today_limit": "Printed plastic with chopped fibre is far weaker than carbon laminate, so printed parts are used only where loads are tiny. Moulded carbon ribs need a mould for each rib.",
+  "mechanism": "Strength and stiffness come from the fibres, and only along their length. A printer that lays a continuous carbon strand inside the plastic bead can steer it along the computed lines of principal stress, the way bone grows along its loads, so the material works where it is placed. Voids between beads and weak bonds between layers limit strength through the thickness.",
+  "how": "Rib shapes from topology optimisation, with fibre paths along the principal stresses, printed in nylon or PEKK, pressed hot after printing to close voids (est) and bonded to the skins.",
+  "depends_on": [
+   "PRT-012 teams of small printers",
+   "PRT-035, PRT-036 and PRT-037 printed material data",
+   "A qualification route (PRT-039)"
+  ],
+  "status": "Continuous-fibre printers are sold commercially (maker's claims, not checked in this session). We found no certified primary aircraft structure made this way.",
+  "evidence": "maker's claim",
+  "gain": "Outer-wing and tail ribs and float frames 10 to 60 kg lighter than aluminium (est)",
+  "cargo_effect_kg": [
+   10,
+   60
+  ],
+  "limits": "Strength between layers, voids, and nylon's creep when hot and wet, together with qualification, limit where it can be used.",
+  "conflicts": "Tropical heat and damp (nylon absorbs water), and AF-026 if the structure moves to thermoplastic tape instead.",
+  "our_side": "both",
+  "prepare_now": "Mark the rib and frame shapes that fit a small printer's build volume.",
+  "free_test": "Predict with CalculiX and published continuous-fibre properties the failure load of a published printed bracket test, and save it before reading the result.",
+  "later_test": "Print a rib and load-test it.",
+  "kill": "If published strength between layers is too low for the peel loads between rib and skin.",
+  "rights": "patented",
+  "rights_note": "Makers of continuous-fibre printers hold patents on the process (owners and numbers not checked). Older public work on fibre placement and filament winding may offer an open route. Needs a patent lawyer's check.",
+  "maturity": "lab",
+  "earliest_year": 2031,
+  "sources": [
+   {
+    "title": "AP-023: part-by-part weight (this repository)",
+    "url": "analysis/AP-023_part-by-part-weight/README.md",
+    "opened": true
+   }
+  ]
+ }
+]

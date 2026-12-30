@@ -1,0 +1,1747 @@
+[
+ {
+  "id": "HF-001",
+  "name": "Radio-frequency mass gauge",
+  "breakthrough": "The tank itself becomes the gauge: its radio resonances give the hydrogen mass whether the liquid lies level, tilts in a turn or sloshes after a water landing.",
+  "serves": [
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "certification",
+  "today_limit": "A capacitance probe (two tubes, one inside the other, whose capacitance rises as liquid fills the gap) reads the level only along its own length. Liquid hydrogen's relative permittivity is only about 1.23, against 1.0 for its vapour (textbook value), so the signal is small. When the liquid tilts or sloshes, the probe sees the wrong level, and several probes plus attitude data are needed to turn level into mass.",
+  "mechanism": "A closed metal tank behaves like a microwave cavity: it rings at many natural frequencies. Each frequency falls when material with a higher permittivity sits where that mode's electric field is strong. Different modes sample different parts of the tank, so the set of frequency shifts measures the total amount of liquid with little dependence on where it lies. The gauge compares the measured frequencies with simulated ones for many liquid shapes and picks the best match.",
+  "how": "One or two small antennas pass through the vessel wall near the valve block. An electronics box sweeps radio frequencies, finds the lowest few dozen resonances and matches them with a library of liquid shapes simulated on the ground. For a vessel about 1.8 m across, the lowest modes should lie near 100 MHz (est, from the cavity size). The aluminium-lithium vessel makes a good cavity wall. Baffles, the outlet sump and other internal parts must be in the simulation.",
+  "depends_on": [
+   "A three-dimensional model of the inner vessel and every internal part",
+   "Ground calibration at several fill levels, with liquid nitrogen first",
+   "HF-009 baffles and HF-044 sump, if fitted, must be in the electromagnetic model"
+  ],
+  "status": "NASA Glenn's gauge measured liquid methane in a 50 litre tank on the International Space Station during the RRM3 mission, with a spread of about plus or minus 2% of full-scale mass over four months (conference abstract, seen only in a search summary). A later unit estimated the liquid oxygen and liquid methane on the Intuitive Machines IM-1 lunar lander in 2024 (NASA paper, whose abstract we read and which gives no accuracy figure). No test with hydrogen was found.",
+  "evidence": "measured",
+  "gain": "Mass within about plus or minus 2% of full scale at any attitude and during slosh (measured in space with methane). Hydrogen's lower permittivity may make it less precise (est).",
+  "cargo_effect_kg": null,
+  "limits": "Hydrogen's permittivity contrast (1.23) is lower than methane's (about 1.7, textbook value), so the frequency shifts are smaller. Modes can cross each other near empty, which is when accuracy matters most. The electronics must not become an ignition source; the radio power is small, but the design needs an intrinsic-safety review.",
+  "conflicts": "Metal baffles (HF-009), sumps (HF-044) and internal heat exchangers (HF-006) all complicate the simulation.",
+  "our_side": "both",
+  "prepare_now": "Leave a spare port on the vessel for one antenna, and keep internal parts few and symmetric so that they are easy to model.",
+  "free_test": "Model the vessel as a closed cylinder with a layer of liquid in a free electromagnetic solver (for example openEMS) on a laptop. Work out the shift of the lowest 20 modes for each 1% of fill and for a 10 degree tilt. If tilt shifts the modes more than 1% of fill does, the method needs more modes or another gauge beside it.",
+  "later_test": "Fill a small aluminium tank with liquid nitrogen at five levels, measure its resonances with a network analyser and compare with a prediction saved beforehand.",
+  "kill": "Simulation shows that, for hydrogen in our tank, shifts caused by tilt and slosh cannot be told apart from shifts caused by mass to better than plus or minus 3% of full scale.",
+  "rights": "unknown",
+  "rights_note": "Developed by NASA Glenn. We did not search for patents. Cavity-resonance gauging has a long publication record, which may give an open route. Needs a patent lawyer's check.",
+  "maturity": "flown",
+  "earliest_year": 2031,
+  "sources": [
+   {
+    "title": "Propellant quantity gauging in microgravity using radio frequency tank modes (APS March Meeting 2020 abstract)",
+    "url": "https://meetings-archive.aps.org/mar/2020/l10/1",
+    "opened": false
+   },
+   {
+    "title": "Zimmerli and others: results from the Radio Frequency Mass Gauge demonstration on the Intuitive Machines Nova-C lunar lander (AIAA SciTech 2025)",
+    "url": "https://ntrs.nasa.gov/citations/20240014338",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "HF-002",
+  "name": "Superconducting level wires",
+  "breakthrough": "Thin magnesium diboride wires hung at several places in the tank give a continuous, drift-free level at each place, so the mean level, the tilt of the surface and slosh can all be read from simple resistance.",
+  "serves": [
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "certification",
+  "today_limit": "Point sensors, which switch at fixed heights, give only steps. Capacitance probes drift with temperature and have a weak signal in hydrogen (HF-001).",
+  "mechanism": "Magnesium diboride (MgB2) becomes a superconductor, with no electrical resistance, below about 39 K. Liquid hydrogen at 20 to 25 K cools the wetted part of a wire strongly, so it stays superconducting. A small heater warms the part in the vapour above 39 K, where it becomes resistive. The wire's total resistance is then proportional to its dry length, which gives the level along that wire.",
+  "how": "Four wires (est), at the front, back, left and right of the 8.2 m pod's vessel, each run from top to bottom inside a perforated guide tube. Each carries a small measuring current and has a heater wound round it, as in the published Japanese designs. Four readings give mean level, pitch and roll of the surface, and slosh. The guide tubes can double as stiffeners.",
+  "depends_on": [
+   "A small steady heater power, which adds a little heat to the tank",
+   "Wire feedthroughs in the valve block (HF-033)",
+   "Attitude data from the flight computer to turn level into volume"
+  ],
+  "status": "Japanese research groups have built MgB2 level sensors and tested them in liquid hydrogen, including several sensors in one tank to study sloshing during a marine transport test (search summary, papers not opened). Two patents cover such sensors.",
+  "evidence": "measured, source not read",
+  "gain": "A continuous level at each wire, described as linear and repeatable in the published tests. Volume accuracy for our tank depends on how many wires are used, not yet known.",
+  "cargo_effect_kg": null,
+  "limits": "In cold vapour just above the surface the wire may stay superconducting and read too high; the heater cures this but adds heat. Wires and feedthroughs must survive vibration and the 9 g crash case. Each wire reads only along its own line.",
+  "conflicts": "Heater power raises boil-off slightly. Same internal clutter issue as HF-001. Competes with HF-005 for feedthroughs.",
+  "our_side": "both",
+  "prepare_now": "Put four guide-tube mounting points into the vessel drawing and leave feedthrough holes in the valve block.",
+  "free_test": "Write a one-dimensional heat balance of a heated MgB2 wire half in liquid and half in vapour at 2 bar, and predict the heater power needed to keep the vapour part above 39 K. Compare with the power in the published sensor papers only after saving the prediction.",
+  "later_test": "Liquid nitrogen is too warm (77 K) for MgB2, so any physical test needs liquid hydrogen or liquid neon at a qualified laboratory.",
+  "kill": "Published sensors drift by more than 2% of tank height over the temperature range of a flight, or fail under vibration.",
+  "rights": "patented",
+  "rights_note": "US 10,128,024 (an MgB2 wire for a hydrogen level sensor, owner not checked) and US 7,841,235 (a superconducting level indicator for liquid hydrogen and neon). Open route to study: superconducting level gauges for liquid helium have used niobium-titanium wire for decades (our understanding, not yet backed by a source), and a design that leaves out a feature every independent claim requires, such as the specific wire construction, may be free. Needs a patent lawyer's check.",
+  "maturity": "lab",
+  "earliest_year": 2030,
+  "sources": [
+   {
+    "title": "Paper on an MgB2 level sensor for liquid hydrogen (PMC6263721)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6263721",
+    "opened": false
+   },
+   {
+    "title": "TEION KOGAKU (Journal of the Cryogenics and Superconductivity Society of Japan) 44(8): MgB2 level sensor in hydrogen",
+    "url": "https://www.jstage.jst.go.jp/article/jcsj/44/8/44_8_366/_article/-char/en",
+    "opened": false
+   },
+   {
+    "title": "US 10,128,024: MgB2-based superconducting wire for a liquid hydrogen level sensor",
+    "url": "https://patents.google.com/patent/US10128024",
+    "opened": false
+   },
+   {
+    "title": "US 7,841,235: superconductive level indicator for liquid hydrogen and liquid neon",
+    "url": "https://patents.justia.com/patent/7841235",
+    "opened": false
+   }
+  ]
+ },
+ {
+  "id": "HF-003",
+  "name": "Fuel cell current as the fuel meter",
+  "breakthrough": "The fuel cells themselves count the hydrogen they use, to about 1%, with no flow meter in the cold line.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "operations",
+  "today_limit": "Flow meters that work at 20 K, such as Coriolis meters, lose accuracy when the flow is partly gas, and a hydrogen feed often is. Aircraft fuel-used totals depend on such meters.",
+  "mechanism": "Each hydrogen molecule gives up exactly two electrons at the fuel cell anode. So the hydrogen used equals the stack current times the number of cells in series, divided by twice the Faraday constant (96,485 coulombs per mole). Current is easy to measure well. The hydrogen that leaves without making current, in purges of the anode loop and slow leakage through the membrane, is small and can be measured or modelled.",
+  "how": "Sum the measured current of every stack and multiply by cell count: 1 ampere through one cell uses 0.0376 g of hydrogen per hour (our sum from the Faraday constant). Add each purge valve opening times its calibrated flow, and any vented boil-off. Compare this fuel-used figure with the tank gauges (HF-001, HF-002, HF-004) every minute; a growing difference points to a leak.",
+  "depends_on": [
+   "A current sensor on every stack",
+   "A purge-flow model checked on the ground",
+   "A tank gauge for the cross-check"
+  ],
+  "status": "Textbook electrochemistry (Faraday's law). We did not search for an aircraft that uses it as its certified fuel-used meter.",
+  "evidence": "idea",
+  "gain": "Fuel used known to about plus or minus 1% (est), plus a leak alarm from the difference between fuel used and tank contents.",
+  "cargo_effect_kg": null,
+  "limits": "It counts only what the fuel cells use. Ground venting and leaks are invisible unless measured separately. Leakage through the membrane rises as cells age. The cargo range assumes the hidden reserve can shrink by up to 1% of the hydrogen load (est).",
+  "conflicts": "None known.",
+  "our_side": "ours",
+  "prepare_now": "Require a logged current sensor per stack and logged purge valves in the fuel cell system requirements.",
+  "free_test": "Find a published fuel cell test that reports both current and measured hydrogen flow, predict the flow from the current with Faraday's law before reading the flow column, and record the miss.",
+  "later_test": "Run a small bench fuel cell for an hour and weigh the hydrogen bottle before and after.",
+  "kill": "Purge and membrane losses vary by more than 2% of the flow from run to run and cannot be modelled.",
+  "rights": "open",
+  "rights_note": "Faraday's law has been public since the 1830s. A particular aircraft gauging system might be patented by others; we did not search. Needs a patent lawyer's check.",
+  "maturity": "idea",
+  "earliest_year": 2028,
+  "sources": [
+   {
+    "title": "Faraday's laws of electrolysis (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Faraday%27s_laws_of_electrolysis",
+    "opened": false
+   }
+  ],
+  "checker_note": "cargo_effect_kg set to null: the card gives no reserve or mass saving behind the old [0, 15]."
+ },
+ {
+  "id": "HF-004",
+  "name": "Ullage squeeze gauge",
+  "breakthrough": "A small bellows that squeezes the gas above the liquid by a known volume tells how much gas, and therefore how much liquid, is in the tank, at any attitude.",
+  "serves": [
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "certification",
+  "today_limit": "Level gauges must know the shape of the liquid. In a tank of boiling liquid the pressure alone says nothing about the quantity.",
+  "mechanism": "If the gas space (the ullage) has volume V and is squeezed quickly by a small volume dV, its pressure rises by about dP = gamma x P x dV / V, where gamma, the ratio of specific heats, is about 1.6 to 1.7 for cold hydrogen gas (est, because its molecules hardly rotate when cold). Measuring dP for a known dV gives V. The liquid volume is the tank volume minus V. The hard part is condensation and boiling at the liquid surface during the squeeze, which blur the reading.",
+  "how": "A metal bellows of about 1 litre (est) on the vessel top, driven a few times a second, with a fast pressure sensor. At 10% ullage (1.4 m3) a 1 litre stroke gives a pressure ripple of about 0.1%, about 230 Pa at 2 bar (our sum). Near empty the ripple falls to about 23 Pa, so a larger stroke is needed.",
+  "depends_on": [
+   "A fast pressure sensor that works cold",
+   "A model of condensation and boiling at the surface during the squeeze",
+   "HF-005 temperature rake to give the gas temperature"
+  ],
+  "status": "The gas law method is textbook. We did not check its test history in this round.",
+  "evidence": "idea",
+  "gain": "Liquid quantity independent of attitude; accuracy unknown, best near full and worst near empty (est).",
+  "cargo_effect_kg": null,
+  "limits": "Weakest near empty, when the gas volume is large. Surface condensation blurs the reading. A moving bellows is a fatigue and leak item.",
+  "conflicts": "Adds a moving part to the valve block (HF-033).",
+  "our_side": "ours",
+  "prepare_now": "Keep a flange for a bellows on the vessel top in the drawing.",
+  "free_test": "Simulate the squeeze in a lumped model of gas, liquid surface and wall, using published condensation rates, and find the stroke rate at which condensation spoils the reading least. Runs on a laptop.",
+  "later_test": "A 50 litre liquid nitrogen dewar with a syringe-driven bellows, tested at five fill levels and weighed on a scale.",
+  "kill": "Condensation error near 20% fill exceeds plus or minus 5% of full scale at every stroke rate.",
+  "rights": "unknown",
+  "rights_note": "We did not search for patents. Needs a patent lawyer's check.",
+  "maturity": "idea",
+  "earliest_year": 2030,
+  "sources": []
+ },
+ {
+  "id": "HF-005",
+  "name": "Temperature rake for level and layering",
+  "breakthrough": "A column of small self-heated temperature sensors shows the liquid level and the thickness of the warm layer on top of the liquid, which decides how fast the pressure will rise during a hold.",
+  "serves": [
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "operations",
+  "today_limit": "Hold-time sums usually assume a well-mixed tank. In a still tank a warm layer forms at the liquid surface, so the pressure rises faster than the mixed sum, and a hold planned for 5 hours (HF-007) may end sooner.",
+  "mechanism": "A sensor heated by a fixed small current runs only slightly warmer than its surroundings in liquid, because boiling liquid carries heat away very well, and much warmer in vapour. Its reading therefore says both wet or dry and the local temperature. Pressure in the gas space equals the vapour pressure of the warmest liquid touching the gas, so knowing the top layer's temperature gives the pressure forecast.",
+  "how": "Silicon diode or platinum resistance sensors on a thin glass-fibre strip every 5 cm over the vessel's inner height of about 1.8 m (about 36 sensors, est), read in turn through a multiplexer. One strip near each end of the pod. The readings drive the mixing control of HF-006 and the hold forecast of HF-007.",
+  "depends_on": [
+   "HF-006 or another way to mix the tank when the warm layer grows",
+   "Wire feedthroughs in HF-033"
+  ],
+  "status": "Research tanks use columns of temperature sensors. NASA's spray-bar tests reported full mixing of liquid and gas, which such measurements show (paper abstract, read).",
+  "evidence": "measured",
+  "gain": "Hold forecasts from measured layering instead of an assumption; level resolution about 5 cm, about 3% of height (est).",
+  "cargo_effect_kg": null,
+  "limits": "It reads level only where it hangs. Self-heating adds a little heat. Many wires pass through the cold wall.",
+  "conflicts": "Its wires compete with HF-002 for feedthroughs.",
+  "our_side": "ours",
+  "prepare_now": "Reserve two strip positions and a 40-wire feedthrough in the valve block drawing.",
+  "free_test": "Use a free tank model (HyTank, old card HYD-001, or our own lumped model) to predict how much faster a layered tank's pressure rises than a mixed one, then compare with a published NASA hydrogen self-pressurisation test after saving the prediction.",
+  "later_test": "A rake in a liquid nitrogen dewar left still for 6 hours, to watch the warm layer grow.",
+  "kill": "The warm layer turns out too thin to resolve with 5 cm spacing and finer spacing needs too many wires.",
+  "rights": "open",
+  "rights_note": "Temperature rakes are old public practice. Specific products may be patented. Needs a patent lawyer's check.",
+  "maturity": "ground demo",
+  "earliest_year": 2027,
+  "sources": [
+   {
+    "title": "Hedayat, Bailey, Hastings and Flachbart: test data analysis of a spray bar zero-gravity liquid hydrogen vent system for upper stages (NASA, 2003)",
+    "url": "https://ntrs.nasa.gov/citations/20030106051",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "HF-006",
+  "name": "Spray-bar thermodynamic vent",
+  "breakthrough": "The tank holds a steady pressure by cooling its own liquid with a tiny expanded bleed of liquid, so gas leaves only as measured vapour that the fuel cells can use.",
+  "serves": [
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "tank",
+  "today_limit": "A plain relief valve opens when the pressure reaches its setting. In a layered tank that happens early, and the gas let out is cold, so it carries away less heat per kilogram than it could.",
+  "mechanism": "A small pump draws liquid from the bottom and sprays it from a perforated tube (the spray bar) along the tank, which mixes the liquid and condenses warm gas. When the pressure still rises, part of the pumped liquid passes through a Joule-Thomson valve, a fine restriction where it drops in pressure and therefore in boiling temperature. It boils inside a heat exchanger in contact with the main liquid, cooling it, and leaves as gas. Each kilogram vented this way takes its full latent heat, about 430 kJ/kg at 2 bar (our sum), from the bulk liquid.",
+  "how": "A spray bar along the axis of the 8.2 m vessel, a pump of a few tens of watts (est), a Joule-Thomson valve and a tube heat exchanger running beside the spray bar. In flight the vented gas joins the fuel cell feed; on the ground it goes to HF-012. Control uses the rake of HF-005.",
+  "depends_on": [
+   "A small pump that runs in liquid hydrogen (shares problems with HF-023)",
+   "HF-005 for control",
+   "A use for the vented gas: fuel cells in flight, HF-012 on the ground"
+  ],
+  "status": "NASA Marshall tested a spray-bar system in its Multipurpose Hydrogen Test Bed with liquid hydrogen in 1996 and 1998, at heat leaks of about 20 and 50 W and fill levels of 90, 50 and 25%. It held the pressure within a 7 kPa band (131 to 138 kPa) and fully mixed liquid and gas (NASA paper, abstract read). The abstract does not name who built the spray bar.",
+  "evidence": "measured",
+  "gain": "Pressure held within a 7 kPa band (measured), instead of relief-valve swings. Mixing removes the early venting caused by a warm surface layer.",
+  "cargo_effect_kg": null,
+  "limits": "Tested at 20 to 50 W. Our foam tank leaks about 1,964 W (AP-026), 40 to 100 times more, so the pump, valve and heat exchanger must be scaled up. It does not reduce the heat coming in; it controls where it goes. The pump's own heat adds to the load. The cargo range is for a slightly lower design pressure and fewer early vents (est).",
+  "conflicts": "Adds a pump and heat to the tank, against the simplicity of HF-022.",
+  "our_side": "both",
+  "prepare_now": "Leave room along the vessel axis for a spray bar, and let the mounting rings carry it.",
+  "free_test": "Scale the NASA design to 2 kW of heat leak with a lumped model and predict the vent flow and pump power. Check the model first against the paper's measured vent rates at 50 W.",
+  "later_test": "A spray bar in a liquid nitrogen dewar, with an electric heater standing in for the heat leak.",
+  "kill": "At 2 kW of heat leak, the pump and heat exchanger weigh more than the hydrogen they save in a year of flying.",
+  "rights": "unknown",
+  "rights_note": "1990s NASA and Boeing work; patents from that time would have expired, but later improvements may be covered. Needs a patent lawyer's check.",
+  "maturity": "ground demo",
+  "earliest_year": 2029,
+  "sources": [
+   {
+    "title": "Hedayat, Bailey, Hastings and Flachbart: test data analysis of a spray bar zero-gravity liquid hydrogen vent system for upper stages (NASA, 2003)",
+    "url": "https://ntrs.nasa.gov/citations/20030106051",
+    "opened": true
+   }
+  ],
+  "checker_note": "Status checked against the NASA abstract; the claim that it was a Boeing system is not in that source and was removed. cargo_effect_kg set to null: no mass or hydrogen saving is estimated in the card."
+ },
+ {
+  "id": "HF-007",
+  "name": "Closed hold: fill cold and let the pressure rise",
+  "breakthrough": "If the tank is filled with cold liquid at low pressure and then simply closed, the liquid soaks up the heat leak by warming, so the aircraft can wait about 5 hours with a full load without venting any hydrogen.",
+  "serves": [
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "operations",
+  "today_limit": "AP-026 assumes 16 kg/h of boil-off on the ground and 4% spare hydrogen, which lasts about 2 hours. That limits the island stop.",
+  "mechanism": "Liquid hydrogen boils at 20.3 K at 1 bar and at 24.6 K at 3 bar. A closed tank cannot boil off, so the heat leak warms the liquid instead, and the pressure follows the vapour pressure of the warmest liquid. Warming from saturation at 1.2 bar to saturation at 3 bar absorbs about 44 kJ per kg (our sum with CoolProp). For 821 kg at 1,964 W that is about 5 hours (est). The liquid also expands by about 8% (our sum), so the tank must start with at least that much empty space. Warm liquid gathers at the surface and sets the pressure, so a small mixing pump or the aircraft's rocking on the water spreads the heat and slows the rise.",
+  "how": "Fill to about 88% of the vessel volume with liquid at 1.1 to 1.2 bar, close the vent, and let the pressure rise to the working limit of about 3 bar absolute (2 bar above outside air, as in AP-026's tank). Mix the tank (HF-006) or forecast its layering (HF-005), because a warm surface layer makes the pressure rise faster than the mixed sum. On the island, with about half the load left, the rise to 3 bar covers about 1.3 hours if the tank arrives at 2 bar and about 2.5 hours if it arrives near 1.2 bar (est).",
+  "depends_on": [
+   "Tank working pressure of about 3 bar absolute, as in AP-026",
+   "HF-008 so that no gas is vented in flight",
+   "HF-005 or HF-006 against layering",
+   "A base that can deliver liquid at 1.1 to 1.2 bar"
+  ],
+  "status": "Holding a closed cryogenic tank until its relief pressure is reached is normal for ground tanks and road tankers (our understanding, not yet backed by a source). The hold times here are our own sums, not compared with a test.",
+  "evidence": "study",
+  "gain": "No hydrogen vented for about 5 h with a full load, or about 2.5 h with half a load, at 1,964 W (est).",
+  "cargo_effect_kg": [
+   20,
+   55
+  ],
+  "limits": "Higher pressure lowers the liquid density (65.2 kg/m3 at 3 bar against 67.7 at 2 bar, our sums), so the tank must be a few percent larger for the same fuel. Layering could cut the hold sharply (to be checked). The cargo range assumes the 32 kg of spare hydrogen for a 2-hour stop (2 h at 16 kg/h) is no longer needed, plus its share of tank weight (est).",
+  "conflicts": "Needs more empty space at fill. HF-016 (subcooled fill) does the same job better where a base can supply it. Rival to HF-012 and HF-013.",
+  "our_side": "ours",
+  "prepare_now": "Add the closed-hold case to the AP-026 tank model: fill pressure, ullage and pressure-rise curve for the outbound flight and the island stop.",
+  "free_test": "Run a lumped tank model (or HyTank, old card HYD-001) for a closed tank, predict the pressure rise of a published NASA hydrogen self-pressurisation test, then compare.",
+  "later_test": "Close a 50 litre liquid nitrogen dewar fitted with a pressure gauge and compare its pressure rise with the same model.",
+  "kill": "Layering makes a full tank reach 3 bar in under 2 hours even with mixing.",
+  "rights": "open",
+  "rights_note": "A closed hold is old public practice. Needs a patent lawyer's check.",
+  "maturity": "ground demo",
+  "earliest_year": 2027,
+  "sources": [
+   {
+    "title": "AP-026: a hydrogen Sea Duck designed for the breakthroughs (this repository)",
+    "url": "analysis/AP-026_breakthrough-sea-duck/README.md",
+    "opened": true
+   },
+   {
+    "title": "CoolProp property library, parahydrogen, used for our sums with version 8.2",
+    "url": "http://www.coolprop.org/",
+    "opened": false
+   },
+   {
+    "title": "NASA report on refrigerated liquid hydrogen storage (found via HYD-006)",
+    "url": "https://ntrs.nasa.gov/citations/20180006814",
+    "opened": false
+   }
+  ],
+  "checker_note": "Merged HS-017 (the same closed hold during the island stop), including its point on mixing; its half-load sum (about 2.2 h for 410 kg warming 4 K) agrees with this card's 2.5 h."
+ },
+ {
+  "id": "HF-008",
+  "name": "Draw gas first: the economiser circuit",
+  "breakthrough": "Feeding the fuel cells from the gas space whenever the tank pressure is above a set point means the tank never throws gas away in flight, and the liquid stays near the boiling temperature of that set point.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3",
+   "H1"
+  ],
+  "parameter": "operations",
+  "today_limit": "A tank that feeds only liquid lets pressure rise until the relief opens. A relief valve referenced to outside air also vents as the aircraft climbs and the outside pressure falls.",
+  "mechanism": "When gas is drawn off, the liquid boils to replace it, and each kilogram boiled takes about 430 kJ from the remaining liquid at 2 bar (our sum), so the liquid cools instead of the pressure rising. The gas drawn is fuel for the stacks, not a loss. An economiser valve, a fitting on industrial liquid gas cylinders, does this automatically: above a set pressure it opens the gas line, below it the liquid line.",
+  "how": "Two outlets from the vessel, one from the gas space and one from the bottom, joined at a regulator that prefers the gas line above its set pressure. The set pressure is absolute, not relative to outside air, so the climb does not vent.",
+  "depends_on": [
+   "Fuel cells that accept a supply at about 1.2 bar",
+   "TM-021 vaporiser that accepts gas or liquid"
+  ],
+  "status": "Economiser regulators are used on industrial liquid gas cylinders (our understanding, not yet backed by a source). We found no aircraft use in this round.",
+  "evidence": "idea",
+  "gain": "No gas vented in climb or cruise; the vented share of the 4% allowance in AP-025 falls toward zero in flight (est).",
+  "cargo_effect_kg": null,
+  "limits": "Stacks need enough supply pressure to drive gas round the anode loop; below about 1.2 bar a small booster or ejector may be needed (est). A sudden drop in set point makes the liquid boil hard, which can upset gauges. The cargo effect is small and not counted separately.",
+  "conflicts": "Lower tank pressure leaves less margin at a pump inlet (HF-028), which matters for H1.",
+  "our_side": "ours",
+  "prepare_now": "Draw two outlets on the vessel and specify an absolute-pressure regulator.",
+  "free_test": "Add a gas-draw branch to the lumped tank model and simulate the F2 outbound flight, predicting the tank pressure and liquid temperature at landing.",
+  "later_test": "An economiser valve on a liquid nitrogen dewar feeding a flow meter, to check that the pressure falls as predicted.",
+  "kill": "The fuel cell system cannot run on 1.2 bar without a booster heavier than about 10 kg (est threshold).",
+  "rights": "open",
+  "rights_note": "Economiser circuits are old public practice. Needs a patent lawyer's check.",
+  "maturity": "idea",
+  "earliest_year": 2028,
+  "sources": [
+   {
+    "title": "CoolProp property library, parahydrogen, used for our sums with version 8.2",
+    "url": "http://www.coolprop.org/",
+    "opened": false
+   }
+  ],
+  "checker_note": "References to merged cards changed to the cards that now hold them."
+ },
+ {
+  "id": "HF-009",
+  "name": "Stop slosh from collapsing the tank pressure in waves",
+  "breakthrough": "Baffles, a pressure margin and, if needed, a blocking gas keep the tank pressure from collapsing when a water landing or takeoff in waves throws the liquid about.",
+  "serves": [
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "safety",
+  "today_limit": "Sloshing mixes warm gas and the warm surface layer into colder liquid. The gas condenses and the pressure can fall within seconds, which can starve the feed or a pump. A model of the Albatross hull met up to 6.4 g in waves 0.76 m high (decisions.md), so a flying boat's tank sees harsher slosh than an airliner's.",
+  "mechanism": "The gas-space pressure is set by the temperature of the liquid surface. A still tank keeps a warm skin on its liquid; a breaking wave replaces it with cold liquid from below, and warm gas condenses onto the fresh surface. Published tests show that this condensation drives the pressure drop, that it starts only above a critical slosh amplitude, and that an inert gas in the space slows it, because the inert gas gathers at the surface and keeps vapour from reaching it.",
+  "how": "Perforated ring baffles (est 20 to 40% open area) every 1 to 1.5 m along the 8.2 m vessel to damp the long slosh that a water landing excites. Keep the working pressure at least 0.5 bar above the lowest pressure the feed accepts (est). Option: a few percent of helium in the gas space as a blocking gas.",
+  "depends_on": [
+   "Water-landing accelerations from the hull work (AP-020)",
+   "HF-010 as the backstop",
+   "A slosh model checked on published hydrogen tests"
+  ],
+  "status": "NASA Lewis ran liquid and slush hydrogen slosh tests in a 1,750 litre tank in the 1990s, a NASA team has checked a two-phase computer model against them (AIAA 2024), and a study with a substitute fluid found the largest pressure drops with breaking waves. All from a search summary; we did not open the papers.",
+  "evidence": "measured, source not read",
+  "gain": "Pressure drop in a rough water landing kept inside a set margin (target 0.3 bar, est); not yet calculated for our tank.",
+  "cargo_effect_kg": null,
+  "limits": "Baffles add weight (est 15 to 30 kg) and heat paths. Helium is scarce and dilutes the fuel cells' hydrogen, so anode purges rise.",
+  "conflicts": "HF-001 must model the baffles. The helium option conflicts with HF-018 (hydrogen-only pressurant). HF-016's subcooled liquid makes collapse stronger.",
+  "our_side": "ours",
+  "prepare_now": "Add baffles and a minimum-pressure rule to the tank design, using the water-load accelerations of the hull work.",
+  "free_test": "Predict one published hydrogen slosh test's pressure drop with a lumped condensation model before reading the measured value, then compare with the K-Site model results.",
+  "later_test": "Slosh a small liquid nitrogen tank on a swing and log its pressure.",
+  "kill": "The predicted pressure drop for a 6 g water landing exceeds the tank's working margin even with baffles.",
+  "rights": "open",
+  "rights_note": "Tank baffles are old public practice. Specific baffle designs may be patented. Needs a patent lawyer's check.",
+  "maturity": "ground demo",
+  "earliest_year": 2029,
+  "sources": [
+   {
+    "title": "Kartuzova and Kassemi: computer model of liquid hydrogen pressurisation and sloshing, checked against the K-Site tests (AIAA SciTech 2024)",
+    "url": "https://ntrs.nasa.gov/api/citations/20230017517/downloads/AIAA-SciTech-2024-Kartuzova-K-Site-Sloshing-Final.pdf",
+    "opened": false
+   },
+   {
+    "title": "NASA report 19940030744, listed in our search for liquid and slush hydrogen slosh tests",
+    "url": "https://ntrs.nasa.gov/citations/19940030744",
+    "opened": false
+   },
+   {
+    "title": "ZARM, University of Bremen: sloshing-induced pressure drop in cryogenic tanks",
+    "url": "https://www.zarm.uni-bremen.de/research/fluid-dynamics/multiphase-flows/research-areas/lateral-sloshing/cryogenic.html",
+    "opened": false
+   }
+  ]
+ },
+ {
+  "id": "HF-010",
+  "name": "Protection against low pressure that admits hydrogen, never air",
+  "breakthrough": "Hydrogen gas that flows in automatically when the tank pressure falls protects the thin vessel from being crushed by outside air, without ever letting air inside.",
+  "serves": [
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "safety",
+  "today_limit": "A vessel built to hold 2 bar from inside can be very weak against pressure from outside. Our rough sum for the bare 1.6 mm vessel, 1.8 m across and 6 m long, gives a buckling pressure of only about 1.4 kPa, about 1.4% of an atmosphere (est, ignoring the foam, its skin and any frames). An ordinary vacuum relief valve would let air in, and air freezes solid at 20 K, blocks valves, and as solid oxygen in hydrogen is an explosion hazard.",
+  "mechanism": "Inside pressure stretches the wall and keeps it round; outside pressure can make a thin wall wrinkle inwards at a load that rises with the cube of thickness over radius. Keeping the inside always above the outside removes that case. Warm hydrogen gas from the vaporiser, or from a small bottle, refills the gas space through a regulator whenever the pressure falls toward a floor (est 1.1 bar absolute at sea level).",
+  "how": "A regulator line from the warm side of the vaporiser (TM-021) back to the gas space, plus a small gas bottle (est 0.2 to 1 kg of hydrogen) for when the fuel cells are off. Size it for the worst slosh collapse (HF-009) and for a tank cooling after a warm fill. The tank structure group should first check the real buckling pressure with foam and skin acting as a sandwich; frames may be cheaper than gas.",
+  "depends_on": [
+   "The real buckling pressure from the tank structure work",
+   "HF-009 to limit how fast pressure can fall",
+   "HF-018 warm hydrogen pressurant"
+  ],
+  "status": "Pressure-stabilised balloon tanks, such as those of the Atlas rocket, had to be kept pressurised or they collapsed (our understanding, not yet backed by a source). Our buckling figure is a rough sum.",
+  "evidence": "idea",
+  "gain": "Removes the outside-pressure load case, which may save frames or a thicker wall (not yet sized).",
+  "cargo_effect_kg": null,
+  "limits": "Fails if the gas supply runs out or the regulator sticks. Needs a check valve against backflow. A bottle adds weight (est 5 to 20 kg) if the vaporiser cannot be relied on.",
+  "conflicts": "None known; it supports HF-009 and HF-016.",
+  "our_side": "ours",
+  "prepare_now": "Report the outside-pressure case to the tank structure group, and add a make-up gas line to the valve block.",
+  "free_test": "Calculate the vessel's buckling pressure with and without the foam and outer skin in CalculiX, after first predicting a published thin-cylinder buckling test without looking at its result.",
+  "later_test": "Crush a thin aluminium can under vacuum and compare with a saved prediction.",
+  "kill": "The real buckling pressure with foam and skin is above 1 bar, so the card is not needed.",
+  "rights": "expired",
+  "rights_note": "Pressure-stabilised tanks are old public work. Needs a patent lawyer's check.",
+  "maturity": "idea",
+  "earliest_year": 2027,
+  "sources": [
+   {
+    "title": "AP-026: a hydrogen Sea Duck designed for the breakthroughs (this repository)",
+    "url": "analysis/AP-026_breakthrough-sea-duck/README.md",
+    "opened": true
+   }
+  ],
+  "checker_note": "References to merged cards changed to the cards that now hold them."
+ },
+ {
+  "id": "HF-011",
+  "name": "Warmed vent so the plume rises",
+  "breakthrough": "Warming vented hydrogen above about 25 K before release makes the plume rise at once, instead of rolling across the water and the dock as a cold, heavy fog.",
+  "serves": [
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "safety",
+  "today_limit": "Saturated hydrogen vapour at 1 bar (20.3 K) has a density of 1.34 kg/m3, heavier than air at about 1.23 kg/m3 (our sums). Cold vent gas can therefore sink before it warms, and it chills moist air into a fog that hides where the gas is.",
+  "mechanism": "A gas's density is proportional to pressure over temperature. Hydrogen becomes lighter than air at about 22 K and is less than half as dense at 50 K, 0.50 kg/m3 (our sums). A warm hydrogen jet rises and dilutes below its lower flammable limit of 4% by volume over a short distance. Warming also stops air from liquefying on a cold vent pipe and dripping oxygen-rich liquid.",
+  "how": "Route the vent through a small finned heat exchanger in the pylon, warmed by outside air or fuel cell coolant, to at least 50 K (est). Release upward from a high point clear of the propellers, engine intakes and cabin door. Put the burst disc and relief valve into the same warmed line.",
+  "depends_on": [
+   "HF-012 or the fuel cells for routine flows; this vent is for emergencies and leftover gas"
+  ],
+  "status": "The physics is from standard property data. Industrial vent stacks follow rules in paid standards, which we did not open.",
+  "evidence": "idea",
+  "gain": "A plume that is buoyant from the outlet; the size of the flammable cloud is not yet calculated.",
+  "cargo_effect_kg": null,
+  "limits": "A large emergency vent, such as after insulation damage, may exceed the warmer. Vent fires from lightning or static can still happen.",
+  "conflicts": "The warmer weighs a few kilograms (est).",
+  "our_side": "ours",
+  "prepare_now": "Choose a vent outlet position on the 3D model clear of propellers, intakes and the cabin door.",
+  "free_test": "Use HyRAM+ (old card HYD-035), if it handles cold releases (to be checked), to compare the flammable cloud from a 20 K and a 60 K vent of 16 kg/h in calm air.",
+  "later_test": "None needed before a design exists.",
+  "kill": "HyRAM+ shows no meaningful difference at the dock between cold and warmed vents.",
+  "rights": "open",
+  "rights_note": "Plain physics and old practice. Needs a patent lawyer's check.",
+  "maturity": "idea",
+  "earliest_year": 2027,
+  "sources": [
+   {
+    "title": "CoolProp property library, parahydrogen, used for our sums with version 8.2",
+    "url": "http://www.coolprop.org/",
+    "opened": false
+   },
+   {
+    "title": "HyRAM+ hydrogen risk software (the source of old card HYD-035)",
+    "url": "https://hyram.sandia.gov",
+    "opened": false
+   }
+  ]
+ },
+ {
+  "id": "HF-012",
+  "name": "Boil-off runs a fuel cell during the island stop",
+  "breakthrough": "During the island stop the tank's boil-off runs one fuel cell module at low power, so the gas becomes electricity for the dock, the cargo or the cabin instead of being vented.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "operations",
+  "today_limit": "On the ground, boil-off from the foam tank, about 16 kg/h (AP-026), is vented. Old card HYD-053 uses boil-off as fuel in flight, which stops when the propellers stop.",
+  "mechanism": "16 kg/h of hydrogen carries about 530 kW of chemical energy at 120 MJ/kg (our sum). A fuel cell at low load runs near its best efficiency, so one module can turn this into about 290 kW of electricity at 55% (est). With no airflow on the ground, its radiator needs fans.",
+  "how": "A ground mode for one fuel cell module, with radiator fans; a shore cable to the dock or to cargo refrigeration; the rest for the cabin and battery. The same gas powers water taxiing.",
+  "depends_on": [
+   "A use for up to about 290 kW at the dock",
+   "Radiator fans sized for ground running"
+  ],
+  "status": "Ships carrying liquefied natural gas burn their boil-off in engines and generators (our understanding, not yet backed by a source). We found no aircraft doing this.",
+  "evidence": "idea",
+  "gain": "Up to about 290 kW of electricity from gas that would otherwise be vented (est).",
+  "cargo_effect_kg": null,
+  "limits": "Fans and ground cooling may weigh more than the benefit on short stops. Running hours wear the stacks. It does not save hydrogen; it only uses it.",
+  "conflicts": "HF-007 and HF-016 remove the boil-off this card uses; they are rivals.",
+  "our_side": "ours",
+  "prepare_now": "Add a ground mode to the fuel cell requirements: one module at 10 to 15% power with fan cooling.",
+  "free_test": "Use a published fuel cell polarisation curve to check the 55% efficiency at 13% load, then sum the fan power needed on a hot, still day.",
+  "later_test": "None needed before a design exists.",
+  "kill": "Fan power and weight leave less than 50 kW of useful power.",
+  "rights": "open",
+  "rights_note": "Boil-off use is old public practice in shipping. Needs a patent lawyer's check.",
+  "maturity": "idea",
+  "earliest_year": 2030,
+  "sources": [
+   {
+    "title": "AP-026: a hydrogen Sea Duck designed for the breakthroughs (this repository)",
+    "url": "analysis/AP-026_breakthrough-sea-duck/README.md",
+    "opened": true
+   },
+   {
+    "title": "Ion Tiger 48-hour flight (the source of old card HYD-053)",
+    "url": "https://www.eurekalert.org/news-releases/658254",
+    "opened": false
+   }
+  ]
+ },
+ {
+  "id": "HF-013",
+  "name": "Liquid-nitrogen cooled shield in the foam for stops",
+  "breakthrough": "A loop of tubing inside the foam, fed with liquid nitrogen from a dock cart during stops, intercepts most of the heat before it reaches the hydrogen and cuts ground boil-off by about 60%.",
+  "serves": [
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "operations",
+  "today_limit": "The foam lets about 1,964 W reach the liquid (AP-026), 16 kg/h of boil-off. The ground options so far are venting it, closing the tank (HF-007) or using the gas (HF-012).",
+  "mechanism": "Heat flows through foam in proportion to the temperature difference. A tube net at mid-depth, held at 77 K by boiling liquid nitrogen, leaves only a 54 K difference across the inner half instead of 277 K across the whole thickness. Our sum gives about 770 W reaching the hydrogen (6.2 kg/h of boil-off) and about 57 kg/h of liquid nitrogen used (est). Nitrogen is cheap and can be made from air on site.",
+  "how": "Thin aluminium tubes (est 6 mm) bonded to a foil at mid-foam and connected to a quick coupling on the pylon. A dock cart supplies liquid nitrogen at stops; the loop is drained and purged with dry gas before flight. Added weight est 10 to 20 kg.",
+  "depends_on": [
+   "Liquid nitrogen at the island, by ship or from a small generator",
+   "Foam laid in two layers"
+  ],
+  "status": "Nitrogen-cooled shields were used on liquid hydrogen dewars before multilayer insulation became common (our understanding, not yet backed by a source). NASA's eCryo programme has worked on actively cooled shields for hydrogen tanks (overview paper listed in our search, not read).",
+  "evidence": "idea",
+  "gain": "Ground boil-off from about 16 to about 6 kg/h during stops (est).",
+  "cargo_effect_kg": [
+   0,
+   25
+  ],
+  "limits": "Needs nitrogen at the island. In flight the empty loop is a possible heat bridge. Nitrogen must never leak into the foam next to the 20 K wall, where it would liquefy. The cargo range is hydrogen saved on a 2-hour stop minus 10 to 20 kg of shield (est).",
+  "conflicts": "Adds weight in flight for a ground benefit. Rival to HF-007 and HF-012.",
+  "our_side": "ours",
+  "prepare_now": "Keep the foam as two layers in the design so a shield could go between them later.",
+  "free_test": "Two-dimensional heat sum of the foam with tubes at several spacings, in a free solver, to find the spacing that keeps the shield near 77 K.",
+  "later_test": "A foam panel on a liquid nitrogen plate with a shield loop, measuring the heat reaching a cold plate.",
+  "kill": "The island cannot be supplied with liquid nitrogen, or the shield weighs more than 25 kg.",
+  "rights": "unknown",
+  "rights_note": "Nitrogen-cooled shields are old public practice; newer actively cooled shield designs may be patented. Needs a patent lawyer's check.",
+  "maturity": "idea",
+  "earliest_year": 2029,
+  "sources": [
+   {
+    "title": "NASA eCryo overview paper",
+    "url": "https://www.nasa.gov/sites/default/files/atoms/files/ecryo_overview_paper_final.pdf",
+    "opened": false
+   },
+   {
+    "title": "AP-026: a hydrogen Sea Duck designed for the breakthroughs (this repository)",
+    "url": "analysis/AP-026_breakthrough-sea-duck/README.md",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "HF-014",
+  "name": "Check the para content at the fill point",
+  "breakthrough": "A Raman light probe in the fill line confirms that the hydrogen is almost all para-hydrogen before it enters the tank, so a poorly converted batch cannot add hidden heat of up to about 1 kW.",
+  "serves": [
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "supply",
+  "today_limit": "Hydrogen molecules come in two forms. In ortho-hydrogen the two nuclear spins point the same way; at room temperature 75% of the gas is ortho, while at 20 K almost all of it should be para. Changing ortho to para releases about 527 kJ per kg of normal hydrogen (textbook value), more than the 446 kJ/kg needed to boil it. A liquefier with poor catalysis can deliver liquid with too much ortho, which then converts slowly inside our tank and boils it.",
+  "mechanism": "Without a catalyst, ortho turns into para in liquid hydrogen at roughly 1% per hour (textbook rate, not checked in this round), and the heat goes straight into the liquid. If all 821 kg were normal hydrogen, the first hours would add about 1 kW (est), half again the foam's heat leak; at 95% para the extra is only a few watts (est). Raman spectroscopy shines a laser into the hydrogen and reads the light scattered at two distinct shifts, one for each form, so the ratio is measured directly without a reference sample.",
+  "how": "A sapphire window on the dock fill line, or on the fuel cart, with a fibre-coupled Raman probe. Fuel is accepted only above a set para share (est 97%).",
+  "depends_on": [
+   "Supplier cooperation; the equipment stays on the ground",
+   "A para share written into the fuel specification"
+  ],
+  "status": "The European Spallation Source installed a Raman sampling line with a sapphire window in 2022, designed for 0.1% precision in the para share; thermal conductivity instruments are said to be unsuitable in liquid hydrogen (both from search summaries, papers not opened).",
+  "evidence": "measured, source not read",
+  "gain": "Guards against up to about 1 kW (est) of extra heat in the tank from fuel that is off specification.",
+  "cargo_effect_kg": null,
+  "limits": "Ground equipment has a cost. It measures only what flows past the window.",
+  "conflicts": "None known.",
+  "our_side": "piggyback",
+  "prepare_now": "Put a minimum para share into the fuel specification for the hydrogen versions.",
+  "free_test": "With the textbook conversion rate, work out the extra boil-off over the trip for 90, 95 and 98% para, and check the 75% case against the textbook boil-off figure for normal liquid hydrogen before reading it.",
+  "later_test": "None on our side.",
+  "kill": "Every likely supplier already guarantees more than 98% para, so the probe is not needed by us.",
+  "rights": "unknown",
+  "rights_note": "Raman spectroscopy is old public science; specific probe designs may be patented. Needs a patent lawyer's check.",
+  "maturity": "ground demo",
+  "earliest_year": 2027,
+  "sources": [
+   {
+    "title": "CEC/ICMC 2023 contribution on measuring ortho and para hydrogen for the European Spallation Source moderator",
+    "url": "https://indico.cern.ch/event/1168385/contributions/5355565/contribution.pdf",
+    "opened": false
+   },
+   {
+    "title": "Raman quantification of parahydrogen (White Rose eprint 134335)",
+    "url": "https://eprints.whiterose.ac.uk/134335/",
+    "opened": false
+   },
+   {
+    "title": "Appel and Leachman, 2024: ortho-para measurement in hydrogen systems (OSTI)",
+    "url": "https://www.osti.gov/pages/servlets/purl/2435633",
+    "opened": false
+   }
+  ]
+ },
+ {
+  "id": "HF-016",
+  "name": "Load subcooled liquid at about 16 K",
+  "breakthrough": "Loading liquid hydrogen chilled to about 16 K, well below its boiling point, packs about 11% more fuel into the same tank and gives about 7 hours of heat absorption before anything boils.",
+  "serves": [
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "tank",
+  "today_limit": "AP-026 loads liquid at its boiling point, about 67 kg/m3 near 2 bar. Any heat that enters makes gas at once.",
+  "mechanism": "Liquid hydrogen gets markedly denser as it cools: 67.7 kg/m3 at its boiling point at 2 bar, 75.3 kg/m3 at 16 K and the same pressure (our sums with CoolProp). Liquid below its boiling point cannot boil until it warms up to it, and from 16 K to boiling at 2 bar it absorbs 63 kJ/kg, about 7 hours of our tank's heat leak for a full load (est). The gas space must be filled with warm hydrogen or helium, because the liquid's own vapour pressure at 16 K is only about 0.2 bar.",
+  "how": "The base densifies the liquid with a refrigerator (old card HYD-006) or by pumping down a bath (HF-017) and pumps it in through a single nozzle without a return line (HF-031). The aircraft tank is pressurised with its own warm gas (HF-018). The vessel can be about 10% smaller for the same hydrogen, or carry more.",
+  "depends_on": [
+   "HF-017 or HYD-006 at the base",
+   "HF-018 warm pressurant",
+   "HF-010 against low pressure",
+   "HF-030 and HF-031 for filling"
+  ],
+  "status": "NASA chilled a 125,000 litre hydrogen tank below its normal boiling point with a refrigerator (old card HYD-006). Daimler Truck and Linde's sLH2 process is a different kind of subcooling: the liquid stays at about minus 253 C (about 20 K) and a pump raises its pressure slightly, so it sits below its boiling point at the new pressure. It fills 80 kg in 10 to 15 minutes through one nozzle with no return gas, at a pilot station rated 400 kg/h, and the release says it was standardised in an open ISO process (press release, 7 February 2024, read). So the truck process shows filling without return gas, not loading at 16 K.",
+  "evidence": "measured",
+  "gain": "About 11% more hydrogen per m3 (75.3 against 67.7 kg/m3, our sums) and about 7 h of closed hold at full load (est).",
+  "cargo_effect_kg": [
+   50,
+   90
+  ],
+  "limits": "The base needs densifying equipment. The tank must always be kept pressurised. Warm pressurant condenses on the cold liquid, so more gas is used. The benefit fades as the liquid warms in flight. The cargo range is for H1: a vessel and pod about 7% smaller in surface, about 0.5 to 0.7% less drag, and no ground boil-off spare (est).",
+  "conflicts": "Replaces HF-007 where available. Makes slosh collapse (HF-009) stronger.",
+  "our_side": "both",
+  "prepare_now": "Run the AP-026 tank model at 75 kg/m3 for H1 and F2 and record the cargo change; add a pressurant line to the drawing.",
+  "free_test": "Repeat the AP-026 tank sizing at 16 K, then model the liquid warming over the outbound flight and the island stop with a lumped model.",
+  "later_test": "None on our side; densified hydrogen needs a qualified facility.",
+  "kill": "The warm gas needed to hold pressure over the cold liquid costs more than the density gain, or no departure base will densify.",
+  "rights": "open",
+  "rights_note": "Densified cryogenic propellants are old public rocket work (our understanding, not yet backed by a source). The sLH2 filling method is open through an ISO standard according to Daimler; we did not read the standard. Needs a patent lawyer's check.",
+  "maturity": "ground demo",
+  "earliest_year": 2030,
+  "sources": [
+   {
+    "title": "NASA integrated refrigeration and storage tests (the source of old card HYD-006)",
+    "url": "https://ntrs.nasa.gov/citations/20180006814",
+    "opened": false
+   },
+   {
+    "title": "Daimler Truck and Linde: new standard for liquid hydrogen refuelling technology (press release, 7 February 2024)",
+    "url": "https://www.daimlertruck.com/en/newsroom/pressrelease/safe-fast-and-simple-daimler-truck-and-linde-set-new-standard-for-liquid-hydrogen-refueling-technology-52581266",
+    "opened": true
+   },
+   {
+    "title": "CoolProp property library, parahydrogen, used for our sums with version 8.2",
+    "url": "http://www.coolprop.org/",
+    "opened": false
+   }
+  ],
+  "checker_note": "Status corrected: the Daimler and Linde release gives minus 253 C, so sLH2 is subcooled by pressure, not cooled to 16 K. cargo_effect_kg top lowered from 130 to 90: an 11% smaller tank saves about 30 kg of vessel, foam and skin and about 20 kg of pod drag (our sum), plus some island hold."
+ },
+ {
+  "id": "HF-017",
+  "name": "Densify by pumping on a bath",
+  "breakthrough": "Pumping the gas off a bath of liquid hydrogen makes it boil at low pressure and cool itself to about 16 K, a simple way to make densified fuel without a large helium refrigerator.",
+  "serves": [
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "supply",
+  "today_limit": "Densifying with a helium refrigerator, as in NASA's large tank test (old card HYD-006), needs costly machinery that an island base is unlikely to have.",
+  "mechanism": "A liquid's boiling point falls with pressure: hydrogen boils at 16 K at about 0.215 bar (our sum). Pumping gas away from the surface makes the liquid boil, and the heat taken by the part that boils cools the rest. Cooling from 20.3 K to 16 K boils away about 8% of the liquid (our sum). A coil in the bath then cools the aircraft's fill stream without mixing with it.",
+  "how": "A vacuum-jacketed bath with a coil, a gas pump that draws about 0.2 bar, and a return of the pumped gas to the liquefier or to a fuel cell at the dock. The fill stream passes through the coil at 2 to 3 bar.",
+  "depends_on": [
+   "Gas recovery at the base; otherwise 8% of the liquid is lost",
+   "HF-016 on the aircraft"
+  ],
+  "status": "Evaporative cooling by pumping is textbook cryogenics. We did not find a source for its use with hydrogen at fuelling scale in this round.",
+  "evidence": "idea",
+  "gain": "Liquid at 16 K for about 8% of the bath boiled (our sum), which is recovered if the gas is reused.",
+  "cargo_effect_kg": null,
+  "limits": "Lines below outside pressure can draw air in, which freezes and is dangerous. Pumping hydrogen gas at 0.2 bar needs bulky equipment at high fill rates. The cargo effect is counted in HF-016.",
+  "conflicts": "Rival to refrigerator densification (HYD-006).",
+  "our_side": "piggyback",
+  "prepare_now": "Describe the needed base equipment in the supply plan; nothing on the airframe beyond HF-016.",
+  "free_test": "Energy and gas-pump sizing sum for densifying 821 kg in the time allowed for a fill.",
+  "later_test": "None on our side.",
+  "kill": "The gas pump for one fill weighs or costs more than a small helium refrigerator.",
+  "rights": "expired",
+  "rights_note": "Old public method. Needs a patent lawyer's check.",
+  "maturity": "ground demo",
+  "earliest_year": 2029,
+  "sources": [
+   {
+    "title": "CoolProp property library, parahydrogen, used for our sums with version 8.2",
+    "url": "http://www.coolprop.org/",
+    "opened": false
+   }
+  ]
+ },
+ {
+  "id": "HF-018",
+  "name": "Pressurise with the tank's own warmed hydrogen",
+  "breakthrough": "The tank keeps its pressure as it empties by taking back a little of its own hydrogen after the vaporiser has warmed it, so no helium is needed and the fuel cells never get diluted gas.",
+  "serves": [
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "tank",
+  "today_limit": "As liquid leaves, the gas space grows and pressure falls. A coil that boils more liquid to make gas also warms the tank. Helium does not condense, but it is scarce, needs heavy bottles and collects in the fuel cell anode.",
+  "mechanism": "Warm gas fills the space with less mass than cold gas: at 2 bar, saturated vapour weighs 2.5 kg/m3, gas at 100 K 0.48 kg/m3 and at 300 K 0.16 kg/m3 (our sums). Warm, light gas floats on top of the cold liquid and mixes little, so if it enters slowly through a diffuser it passes little heat down.",
+  "how": "A small line from downstream of the vaporiser (TM-021), through a regulator, to a diffuser at the top of the vessel. At F2's full power about 0.55 litres of liquid leave each second (our sum: 37 g/s over 67.7 kg/m3), which needs about 0.1 to 1.4 g/s of gas, depending on its temperature (our sum).",
+  "depends_on": [
+   "TM-021 vaporiser",
+   "HF-010 low-pressure protection",
+   "HF-019 uses it at the end of the trip"
+  ],
+  "status": "Rocket stages have long pressurised their hydrogen tanks with warm hydrogen taken from the engines, for example the Space Shuttle's external tank (our understanding, not yet backed by a source).",
+  "evidence": "measured, source not read",
+  "gain": "No helium system; pressurant mass per m3 falls from 2.5 kg (saturated vapour) to 0.16 kg (300 K) at 2 bar (our sums).",
+  "cargo_effect_kg": [
+   5,
+   25
+  ],
+  "limits": "Warm gas adds some heat to the liquid surface. Over subcooled liquid (HF-016) much of it condenses. The cargo range compares it with a helium bottle system (est).",
+  "conflicts": "Conflicts with HF-009's helium option.",
+  "our_side": "ours",
+  "prepare_now": "Add the pressurant diffuser and line to the vessel drawing.",
+  "free_test": "Lumped model of the gas needed over the F2 trip, checked first against a published pressurant test on a hydrogen tank, predicted blind.",
+  "later_test": "Liquid nitrogen dewar drained while pressurised with warmed nitrogen, measuring gas use.",
+  "kill": "Heat from the warm gas into the liquid costs more hydrogen than a simple pressure-building coil.",
+  "rights": "expired",
+  "rights_note": "Old public rocket practice. Needs a patent lawyer's check.",
+  "maturity": "flown",
+  "earliest_year": 2028,
+  "sources": [
+   {
+    "title": "CoolProp property library, parahydrogen, used for our sums with version 8.2",
+    "url": "http://www.coolprop.org/",
+    "opened": false
+   }
+  ],
+  "checker_note": "References to merged cards changed to the cards that now hold them."
+ },
+ {
+  "id": "HF-019",
+  "name": "Warm blow-down: leave less gas in the tank",
+  "breakthrough": "Filling the emptying tank with warm gas and lowering its pressure at the end of the return flight cuts the hydrogen left behind as gas from about 4% to under 1%.",
+  "serves": [
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "tank",
+  "today_limit": "AP-025 allows 4% of the hydrogen as lost or left as gas (crossover.py). At the end of the trip a tank of about 13.8 m3 (est: 13.1 m3 of liquid plus 5% space) full of saturated vapour at 2 bar still holds about 34 kg, 4.2% of 821 kg (our sum).",
+  "mechanism": "Gas mass in a fixed space is proportional to pressure over temperature. Our 13.8 m3 tank full of saturated vapour at 2 bar (about 23 K, 2.5 kg/m3) holds about 34 kg. The same space at 100 K holds 6.7 kg, and at 100 K and 1.2 bar 4.0 kg (our sums). Using warm pressurant (HF-018) in the last hour of the return, then drawing the gas down to the fuel cells' lowest supply pressure, leaves much less gas that cannot be used.",
+  "how": "In the last hour of the return flight, switch to pressurant at 100 K or warmer, entering at the top, while the remaining liquid leaves from the bottom outlet; at the end draw the gas down to 1.2 bar through the gas outlet of HF-008. A heater in the gas space is a fallback.",
+  "depends_on": [
+   "HF-018 warm pressurant",
+   "HF-008 gas outlet",
+   "Fuel cells or burners that accept about 1.2 bar",
+   "HF-044 sump to finish the liquid"
+  ],
+  "status": "Basic gas law. Leftover gas is a known item in rocket stage design (our understanding, not yet backed by a source). We found no aircraft study of it in this round.",
+  "evidence": "idea",
+  "gain": "Gas left at the end falls from about 34 kg (4.2%) to about 4 to 7 kg (0.5 to 0.8%) for F2 (our sums).",
+  "cargo_effect_kg": [
+   45,
+   55
+  ],
+  "limits": "AP-025's 4% also covers losses; this card deals only with gas left over. Warm gas boils a little of the last liquid. Whether the fuel cells or burners can use gas at 1.2 bar is not yet known. The cargo range is for H1: about 3% of its 1,431 kg of hydrogen not carried, plus about 0.8 kg of tank per kg (est). For F2 it is about 25 to 45 kg (est).",
+  "conflicts": "Must not be used on the outbound leg, where HF-007 wants cold liquid at the island.",
+  "our_side": "ours",
+  "prepare_now": "Model the end-of-trip tank state in AP-026 instead of a fixed 4%.",
+  "free_test": "Extend the lumped tank model to the whole round trip and compute the leftover gas with cold and warm pressurant.",
+  "later_test": "None needed before the model is done.",
+  "kill": "Heat from the warm gas boils more liquid than the leftover gas it saves.",
+  "rights": "open",
+  "rights_note": "Plain physics. Needs a patent lawyer's check.",
+  "maturity": "idea",
+  "earliest_year": 2028,
+  "sources": [
+   {
+    "title": "AP-025 crossover model, crossover.py (this repository)",
+    "url": "analysis/AP-025_propulsion-crossover/crossover.py",
+    "opened": true
+   },
+   {
+    "title": "CoolProp property library, parahydrogen, used for our sums with version 8.2",
+    "url": "http://www.coolprop.org/",
+    "opened": false
+   }
+  ],
+  "checker_note": "Mechanism now states the tank volume behind the kg figures. cargo_effect_kg set from [40, 80] to [45, 55]: AP-025 carries 4% spare hydrogen (crossover.py), and 27 to 30 kg less of it, with 0.79 kg of tank per kg of hydrogen at 56%, is worth about 48 to 54 kg (our sum)."
+ },
+ {
+  "id": "HF-020",
+  "name": "Slush hydrogen",
+  "breakthrough": "A mix of about half frozen and half liquid hydrogen packs about 20% more fuel into the tank than liquid at 2 bar, and absorbs about 110 kJ/kg of heat before boiling, about 13 hours of our tank's heat leak for a full load.",
+  "serves": [
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "tank",
+  "today_limit": "Liquid at its boiling point has no heat margin, and its density, 67.7 kg/m3 at 2 bar, sets the size of the tank and pod.",
+  "mechanism": "At its triple point, 13.8 K and 0.07 bar, hydrogen can be solid and liquid at once. Solid hydrogen is denser (about 86.5 kg/m3, textbook value) than the liquid there (77.0 kg/m3, our sum), and melting absorbs about 58 kJ/kg (textbook value). A 50% solid slush is about 81.5 kg/m3 (our sum). It is made by repeatedly pumping gas off triple-point liquid until a solid crust forms and breaking it up (the freeze-thaw method), or by scraping solid off a surface cooled with helium (the auger method).",
+  "how": "A mixer keeps the particles suspended; the gas space is held above outside pressure with hydrogen (HF-018) or helium; the outlet screen passes fine particles. Gauging needs a method that senses solid as well as liquid (HF-001 may).",
+  "depends_on": [
+   "A slush plant at the base",
+   "HF-018 pressurant",
+   "HF-010 low-pressure protection",
+   "A gauge that works in slush"
+  ],
+  "status": "NASA Lewis ran 62 slush hydrogen slosh tests in the 1990s (search summary). Our storage report cites a NASA report for slush 16% denser than liquid at 1 bar (measured). We opened neither.",
+  "evidence": "measured, source not read",
+  "gain": "About 20% more hydrogen per m3 than liquid at 2 bar (81.5 against 67.7 kg/m3) and about 110 kJ/kg of heat margin (our sums).",
+  "cargo_effect_kg": [
+   0,
+   170
+  ],
+  "limits": "The triple-point pressure is far below outside pressure, so any leak sucks air in, where it freezes. Particles settle, block valves and confuse gauges. A slush plant is large, and none is sold for aircraft. The benefit fades as the slush melts. The cargo range is for H1: smaller vessel and pod, less the slush equipment (est).",
+  "conflicts": "HF-016 is a simpler rival. HF-002 and HF-005 read badly in slush.",
+  "our_side": "piggyback",
+  "prepare_now": "Keep fuel density as an input in the tank model; nothing on the airframe now.",
+  "free_test": "Run the AP-026 tank sizing at 81.5 kg/m3 with an allowance for slush equipment, and see whether the cargo gain survives.",
+  "later_test": "None on our side.",
+  "kill": "The sizing shows less than 50 kg gain for H1 once the slush equipment is included.",
+  "rights": "expired",
+  "rights_note": "Public work from the 1960s to the 1990s; modern production methods may be patented. Needs a patent lawyer's check.",
+  "maturity": "ground demo",
+  "earliest_year": 2035,
+  "sources": [
+   {
+    "title": "NASA slush hydrogen report 19950017766 (cited by our storage report for 16% higher density)",
+    "url": "https://ntrs.nasa.gov/api/citations/19950017766/downloads/19950017766.pdf",
+    "opened": false
+   },
+   {
+    "title": "NASA report 19940030744, listed in our search for liquid and slush hydrogen slosh tests",
+    "url": "https://ntrs.nasa.gov/citations/19940030744",
+    "opened": false
+   },
+   {
+    "title": "CoolProp property library, parahydrogen, used for our sums with version 8.2",
+    "url": "http://www.coolprop.org/",
+    "opened": false
+   }
+  ]
+ },
+ {
+  "id": "HF-021",
+  "name": "Small supercritical tank for starts and emergencies",
+  "breakthrough": "A small separate tank that holds hydrogen above its critical pressure, as the Apollo spacecraft did, gives a slosh-free supply for starts, emergencies and the final reserve, drawn from any outlet at any attitude.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3",
+   "H1"
+  ],
+  "parameter": "safety",
+  "today_limit": "A liquid tank must keep its outlet covered and its gas separate, which is hard in rough water and unusual attitudes.",
+  "mechanism": "Above about 12.9 bar, the critical pressure of para-hydrogen (our sum: 12.86 bar), hydrogen has no boundary between liquid and gas. The fluid is uniform, so it cannot separate into phases or slosh apart, and its density follows from pressure and temperature. As fluid is drawn off, a heater keeps the pressure up.",
+  "how": "A small high-pressure vessel (est 10 to 30 kg of hydrogen), filled cold and held at about 15 to 17 bar, feeding the start and emergency line through its own regulator. Heaters go on the outside of the wall, not in the fluid, a lesson from Apollo 13's oxygen tank, whose internal heater and fan wiring failed.",
+  "depends_on": [
+   "HF-038 materials for warm hydrogen at pressure",
+   "HF-039 crash valves",
+   "A crash-rated position"
+  ],
+  "status": "Apollo service module fuel cells were fed from supercritical hydrogen tanks at about 15 to 17 bar (220 to 243 psia), with relief at about 21 bar (310 psia), according to Apollo documents found in our search (not opened). A second search did not find the hydrogen tank pressures in a document we could read, so treat them as unconfirmed.",
+  "evidence": "measured, source not read",
+  "gain": "A supply that does not depend on attitude for starts and emergencies; no slosh.",
+  "cargo_effect_kg": null,
+  "limits": "The wall must take about 6 times the pressure of the main tank, so it is heavy per kg of hydrogen (est several times worse than the main tank). Worth it only for a small amount.",
+  "conflicts": "Adds weight. Rival to HF-044 (outlet sump).",
+  "our_side": "both",
+  "prepare_now": "Decide first whether starts and the reserve can come from the main tank with a sump (HF-044); if not, reserve space for a small tank.",
+  "free_test": "Size a 20 kg supercritical tank in aluminium and in composite and compare its weight with the sump approach.",
+  "later_test": "None needed before the comparison.",
+  "kill": "The sump approach (HF-044) meets every attitude and slosh case.",
+  "rights": "expired",
+  "rights_note": "1960s public work. Needs a patent lawyer's check.",
+  "maturity": "flown",
+  "earliest_year": 2030,
+  "sources": [
+   {
+    "title": "Apollo 13 review board report, appendix A (NASA)",
+    "url": "https://www.nasa.gov/wp-content/uploads/static/history/afj/ap13fj/pdf/a13-review-report-app-a-19700078804.pdf",
+    "opened": false
+   },
+   {
+    "title": "CoolProp property library, parahydrogen, used for our sums with version 8.2",
+    "url": "http://www.coolprop.org/",
+    "opened": false
+   }
+  ],
+  "checker_note": "Apollo hydrogen tank pressures could not be confirmed in a second search; marked unconfirmed."
+ },
+ {
+  "id": "HF-022",
+  "name": "Pump-free feed for the fuel cells",
+  "breakthrough": "Fuel cells need hydrogen at only a few bar, so the tank's own pressure can push the liquid to the vaporiser and no pump with cold bearings is needed.",
+  "serves": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "empty weight",
+  "today_limit": "Turbine engines need hydrogen at tens of bar, which needs a pump (HF-023 to HF-027). Pumps in liquid hydrogen are hard because it gives almost no lubrication, as the CHAMP project notes.",
+  "mechanism": "Fuel flows from high to low pressure. With the tank at 2 to 3 bar and the anode supply regulated to about 1.5 bar (est), the difference drives the flow through the line and vaporiser. As the tank empties, the economiser and warm pressurant (HF-008, HF-018) keep the pressure up.",
+  "how": "One bottom outlet with a shut-off valve and an excess-flow valve (HF-039), a vacuum-jacketed line to the vaporiser (TM-021) and a regulator before the stacks. F2's full-power flow of 37 g/s is about 0.55 L/s of liquid (our sum).",
+  "depends_on": [
+   "HF-008 and HF-018 for pressure",
+   "TM-021 vaporiser",
+   "The fuel cells' supply pressure range"
+  ],
+  "status": "The US Navy's Ion Tiger drone flew on liquid hydrogen fed by its tank's own boil-off and pressure (old card HYD-053).",
+  "evidence": "measured, source not read",
+  "gain": "No cold pump: its weight and power are saved (est 5 to 20 kg with its controller).",
+  "cargo_effect_kg": [
+   5,
+   20
+  ],
+  "limits": "If the pressurant system fails the supply pressure falls. Flow is limited by the pressure available. Not suitable for turbines.",
+  "conflicts": "H1 needs pumps; a shared airframe should leave room for both.",
+  "our_side": "ours",
+  "prepare_now": "Set the fuel cell inlet pressure range in the requirements and check the line pressure drop at full power.",
+  "free_test": "Pressure-drop sum for the line from pod to nacelle at 37 g/s with published two-phase flow correlations, predicting whether 1 bar of driving pressure is enough.",
+  "later_test": "None needed before the sum.",
+  "kill": "The two-phase pressure drop at full power exceeds the 1 bar available.",
+  "rights": "open",
+  "rights_note": "Pressure-fed supply is old public practice. Needs a patent lawyer's check.",
+  "maturity": "flown",
+  "earliest_year": 2028,
+  "sources": [
+   {
+    "title": "Ion Tiger 48-hour flight (the source of old card HYD-053)",
+    "url": "https://www.eurekalert.org/news-releases/658254",
+    "opened": false
+   }
+  ],
+  "checker_note": "References to merged cards changed to the cards that now hold them."
+ },
+ {
+  "id": "HF-023",
+  "name": "Electric high-speed pump for the hydrogen turboprop",
+  "breakthrough": "A high-speed electric pump at the tank outlet raises liquid hydrogen to the 40 bar or more that a turboprop's burners need, using a few percent of the power needed to compress the same hydrogen as a gas.",
+  "serves": [
+   "H1"
+  ],
+  "parameter": "turbine_fuel",
+  "today_limit": "No flight-rated liquid hydrogen pump exists. Because the liquid is so light, raising 38 bar equals lifting it about 5,700 m (our sum), so a centrifugal pump must spin very fast. Liquid hydrogen lubricates bearings poorly.",
+  "mechanism": "Pumping a liquid costs its volume flow times the pressure rise, and liquid hydrogen takes up about 400 times less volume than the gas at 2 bar and room temperature (our sums). For H1's take-off flow of 77 g/s (est), pumping from 2 to 40 bar needs about 4.3 kW of hydraulic power, while compressing the gas over the same range at room temperature needs about 285 kW (our sums). A centrifugal pump's pressure rise is proportional to fluid density times blade-tip speed squared, so for hydrogen it needs tip speeds of about 200 to 300 m/s and several stages (est).",
+  "how": "A canned electric motor, whose rotor runs inside a thin sealed can so the shaft needs no sliding seal, cooled by the hydrogen it pumps; copper's resistance falls sharply at 20 K, which helps the motor. Bearings of ceramic balls with self-lubricating cages, or foil bearings that float on a film of hydrogen. An inducer at the inlet (HF-028).",
+  "depends_on": [
+   "HF-028 inlet stage",
+   "HF-038 materials for the warm, high-pressure line",
+   "TM-025 or another vaporiser",
+   "Hydrogen burners from the turboprop work"
+  ],
+  "status": "Eaton leads the four-year, 14.5 million pound CHAMP project with Airbus, Advanced Design Technology, the University of Bath and UCL to develop an electric motor-driven liquid hydrogen pump for aircraft; laboratory component tests are planned for 2027 and a prototype test on liquid hydrogen before the project ends (ADS Advance, 11 December 2026, read). Rolls-Royce began tests of pressurising and pumping liquid hydrogen in 2023 (FlightGlobal headline). DLR says the hydrogen needs up to 100 bar on its way to the turbine (search summary).",
+  "evidence": "target",
+  "gain": "Pump power about 9 kW at take-off (4.3 kW hydraulic at about 50% efficiency, est), against about 285 kW for a gas compressor.",
+  "cargo_effect_kg": null,
+  "limits": "Tiny flow at huge pressure rise makes small centrifugal pumps inefficient. Bearing life in liquid hydrogen is the main unknown. Each engine needs its own pump, so a pump failure stops one engine. No cargo sensitivity is given for the pump; it makes H1 possible.",
+  "conflicts": "Rivals: HF-024, HF-025, HF-026, HF-027.",
+  "our_side": "piggyback",
+  "prepare_now": "Keep a pump bay at the tank outlet in the H1 pylon drawing, and write the pump requirement (flow, pressure, start, dry running) from our engine model.",
+  "free_test": "Use published pump-scaling rules (specific speed and specific diameter) to predict the stages, speed and efficiency for 1.14 L/s and 38 bar; compare with CHAMP or DLR figures when they are published.",
+  "later_test": "None on our side.",
+  "kill": "CHAMP or DLR report bearing lives below a few hundred hours.",
+  "rights": "unknown",
+  "rights_note": "Eaton and partners may patent their designs (not checked). Canned-motor pumps and ceramic bearings are old public practice. Needs a patent lawyer's check.",
+  "maturity": "lab",
+  "earliest_year": 2032,
+  "sources": [
+   {
+    "title": "Eaton CHAMP aircraft hydrogen pump tests (ADS Advance, 11 December 2026)",
+    "url": "https://www.adsadvance.co.uk/eaton-champ-aircraft-hydrogen-pump-tests/",
+    "opened": true
+   },
+   {
+    "title": "Rolls-Royce commences tests on pressurising and pumping liquid hydrogen (FlightGlobal, December 2023)",
+    "url": "https://www.flightglobal.com/engines/2023/12/rolls-royce-commences-tests-on-pressurising-and-pumping-liquid-hydrogen/",
+    "opened": false
+   },
+   {
+    "title": "DLR Future Propulsion Test Facility: pump tests",
+    "url": "https://www.dlr.de/en/at/research-transfer/research-infrastructure/future-propulsion-test-facility/pump-tests",
+    "opened": false
+   },
+   {
+    "title": "University of Bath: cryogenic pumping of liquid hydrogen for aerospace propulsion",
+    "url": "https://researchportal.bath.ac.uk/en/publications/cryogenic-pumping-of-liquid-hydrogen-for-aerospace-propulsion/",
+    "opened": false
+   }
+  ],
+  "checker_note": "References to merged cards changed to the cards that now hold them."
+ },
+ {
+  "id": "HF-024",
+  "name": "Partial-emission pump",
+  "breakthrough": "A simple open impeller with a single small outlet throat gives high pressure at tiny flow more efficiently than an ordinary centrifugal pump, which suits hydrogen's large pressure rise and small flow.",
+  "serves": [
+   "H1"
+  ],
+  "parameter": "turbine_fuel",
+  "today_limit": "Ordinary centrifugal pumps lose efficiency at low specific speed (small flow, large pressure rise), which is where H1's pump sits (HF-023).",
+  "mechanism": "In a partial-emission pump, straight radial blades spin the liquid round a circular casing almost as a solid body, and the liquid leaves through one small diffuser throat, so only a little of the rim flow is drawn off at a time. The pressure rise still depends on tip speed, but the losses of many narrow blade passages are avoided. The design is old public work by U. M. Barske, published around 1960 (our understanding, not yet backed by a source).",
+  "how": "A single high-speed stage (est 60,000 to 100,000 rpm) driven by an electric motor (HF-023) or an expander turbine (HF-027), with an inducer ahead of it (HF-028).",
+  "depends_on": [
+   "HF-023 motor or HF-027 turbine drive",
+   "HF-028 inlet stage"
+  ],
+  "status": "Industrial high-speed single-stage pumps built on this principle are sold for process duty (our understanding, not yet backed by a source). We found no liquid hydrogen example in this round.",
+  "evidence": "idea",
+  "gain": "Better efficiency than a conventional impeller at our very low specific speed (not estimated).",
+  "cargo_effect_kg": null,
+  "limits": "Efficiency is still modest (est 30 to 50%). High speed brings the same bearing problems as HF-023.",
+  "conflicts": "Rival to HF-023, HF-025 and HF-026.",
+  "our_side": "both",
+  "prepare_now": "Include it in the H1 pump comparison.",
+  "free_test": "Predict a partial-emission pump's pressure rise and efficiency at our duty from published design rules, then check the rules against a published water or kerosene test.",
+  "later_test": "A printed nylon impeller run on water at modest speed, compared with a saved prediction.",
+  "kill": "Predicted efficiency at our duty is below that of a piston pump (HF-025).",
+  "rights": "expired",
+  "rights_note": "Barske's work dates from the 1950s and 1960s; modern versions may be patented. Needs a patent lawyer's check.",
+  "maturity": "in service",
+  "earliest_year": 2032,
+  "sources": []
+ },
+ {
+  "id": "HF-025",
+  "name": "Cryogenic piston pump",
+  "breakthrough": "A piston pump delivers a fixed volume per stroke whatever the pressure, so it reaches 40 to 100 bar from liquid hydrogen without high speed.",
+  "serves": [
+   "H1"
+  ],
+  "parameter": "turbine_fuel",
+  "today_limit": "Centrifugal pumps need very high tip speeds for hydrogen (HF-023).",
+  "mechanism": "A positive-displacement pump traps liquid in a cylinder and pushes it out, so the volume it delivers does not depend on the fluid's density. At a few hundred strokes a minute (est) bearings and seals see mild speeds, but the piston seal must slide at 20 K with no lubricant.",
+  "how": "Two or three cylinders submerged in a cold sump at the tank outlet, driven through a crank or a hydraulic drive outside the cold zone. Piston rings of filled PTFE. A pulsation damper on the outlet.",
+  "depends_on": [
+   "HF-034 cold seals",
+   "HF-028 subcooled inlet"
+  ],
+  "status": "Not checked in this round. Our understanding is that piston pumps for liquid hydrogen are sold for ground fuelling stations; this needs a source.",
+  "evidence": "idea",
+  "gain": "Delivery pressure up to about 100 bar if needed (est) from a slow machine; efficiency at our duty unknown.",
+  "cargo_effect_kg": null,
+  "limits": "Pulsing flow; piston seal wear sets the overhaul interval; likely heavier than a turbopump for the same flow (est).",
+  "conflicts": "Rival to HF-023, HF-024 and HF-026.",
+  "our_side": "piggyback",
+  "prepare_now": "Include it in the H1 pump comparison.",
+  "free_test": "Estimate cylinder size, stroke rate and seal sliding distance per flight for 1.14 L/s, and compare with published wear rates for dry PTFE in cryogenic service.",
+  "later_test": "None on our side.",
+  "kill": "The piston seal needs replacing more often than every 100 flight hours (est threshold).",
+  "rights": "unknown",
+  "rights_note": "We did not search. Needs a patent lawyer's check.",
+  "maturity": "ground demo",
+  "earliest_year": 2032,
+  "sources": []
+ },
+ {
+  "id": "HF-026",
+  "name": "Pistonless pump",
+  "breakthrough": "Two small chambers, filled from the tank and emptied in turn by high-pressure gas, deliver steady high-pressure liquid with only valves moving.",
+  "serves": [
+   "H1"
+  ],
+  "parameter": "turbine_fuel",
+  "today_limit": "Rotating pumps in liquid hydrogen face bearing and seal problems (HF-023).",
+  "mechanism": "A chamber below the tank fills through its inlet valve. The inlet then closes, and gas at the delivery pressure pushes the liquid out to the engine. While one chamber delivers, the other vents and refills; overlapping the two cycles keeps the outlet pressure steady. The published tests used helium as the pushing gas.",
+  "how": "For H1's 1.14 L/s, two chambers of a few litres each, cycling every few seconds (est). If hydrogen gas at 40 bar and 300 K did the pushing, it would take about 3.6 g/s, about 5% of the fuel flow (our sum).",
+  "depends_on": [
+   "A supply of high-pressure pushing gas",
+   "HF-035 valves",
+   "A start-up gas supply"
+  ],
+  "status": "Flometrics reports a two-chamber test in liquid nitrogen pushed by helium that delivered an average of 401 psi (about 28 bar) over 25 seconds, with a standard deviation of 4.5 psi (company pages seen in a search summary, not opened). A NASA-funded university test bed used water as a stand-in. No hydrogen test was found.",
+  "evidence": "maker's claim",
+  "gain": "About 28 bar delivery shown in liquid nitrogen (maker's claim), with no high-speed parts.",
+  "cargo_effect_kg": null,
+  "limits": "Warm gas meets cold liquid in the chamber and some condenses, which costs gas and adds heat. Valves cycle millions of times over a life (est). Chambers and valves probably weigh more than a turbopump (est).",
+  "conflicts": "Rival to HF-023, HF-024 and HF-025.",
+  "our_side": "both",
+  "prepare_now": "Include it in the H1 pump comparison; we can design the cycle ourselves.",
+  "free_test": "Simulate one chamber cycle with condensation at the liquid surface, using published condensation rates, and predict the gas used per litre delivered.",
+  "later_test": "A two-chamber model on water and compressed air, then liquid nitrogen at a qualified laboratory.",
+  "kill": "The pushing gas needed, including what condenses, exceeds about 15% of the fuel flow (est threshold).",
+  "rights": "unknown",
+  "rights_note": "Flometrics may hold patents on its pump (not checked). Alternating pressure-fed chambers are an older public idea. Needs a patent lawyer's check.",
+  "maturity": "ground demo",
+  "earliest_year": 2031,
+  "sources": [
+   {
+    "title": "Flometrics: pistonless pump research and development",
+    "url": "https://rocketfuelpump.com/technology/research-and-development/",
+    "opened": false
+   },
+   {
+    "title": "Pistonless pump (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Pistonless_pump",
+    "opened": false
+   }
+  ]
+ },
+ {
+  "id": "HF-027",
+  "name": "Exhaust-heated hydrogen drives its own pump",
+  "breakthrough": "Hydrogen warmed by the engine exhaust spins a small turbine that drives the fuel pump, so the pump needs no electric power or gearbox drive.",
+  "serves": [
+   "H1"
+  ],
+  "parameter": "turbine_fuel",
+  "today_limit": "An electric pump (HF-023) draws about 9 kW (est) at take-off from the electrical system; a gearbox drive ties the pump to the engine.",
+  "mechanism": "After the pump, hydrogen at about 45 bar is heated in the exhaust to, say, 600 K (est). Expanding it to 40 bar through a small turbine releases about 290 kJ/kg (our sum), about 22 kW at the take-off flow, more than the pump needs. The gas then goes on to the burners at a slightly lower pressure. The RL10 rocket engine, flying since the 1960s, uses this cycle, called the expander cycle.",
+  "how": "One shaft carries the pump impeller and the turbine wheel, with a seal or gas buffer between them. An electric starter spins it until the exhaust is hot.",
+  "depends_on": [
+   "TM-025 exhaust heat exchanger",
+   "HF-023 or HF-024 pump stage",
+   "A starter and battery"
+  ],
+  "status": "Expander-cycle rocket engines such as the RL10 have flown since the 1960s (our understanding, not yet backed by a source). We found no aircraft fuel pump using it.",
+  "evidence": "measured, source not read",
+  "gain": "Pump power taken from waste heat: about 22 kW available against about 9 kW needed at take-off (est).",
+  "cargo_effect_kg": null,
+  "limits": "Needs a starter. At idle and in descent the exhaust is cooler and the flow lower, so the drive may fall short. Adds the exhaust heat exchanger's weight.",
+  "conflicts": "Uses exhaust heat that TM-025 wants for preheating the fuel.",
+  "our_side": "both",
+  "prepare_now": "Keep this option in the H1 fuel system study.",
+  "free_test": "Cycle sum over the flight, including idle and descent, to find where the turbine cannot drive the pump.",
+  "later_test": "None on our side.",
+  "kill": "At idle the turbine cannot drive the pump, so a full electric pump is needed anyway.",
+  "rights": "expired",
+  "rights_note": "The expander cycle is 1960s public work. Needs a patent lawyer's check.",
+  "maturity": "flown",
+  "earliest_year": 2033,
+  "sources": [
+   {
+    "title": "RL10 (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/RL10",
+    "opened": false
+   }
+  ],
+  "checker_note": "References to merged cards changed to the cards that now hold them."
+ },
+ {
+  "id": "HF-028",
+  "name": "Inlet stage that tolerates boiling liquid",
+  "breakthrough": "A helical inlet stage, helped by hydrogen's own cooling effect, lets a pump take liquid straight from a tank at its boiling point, so the tank needs no extra pressure for the pump.",
+  "serves": [
+   "H1"
+  ],
+  "parameter": "tank",
+  "today_limit": "Pumps cavitate when the inlet pressure is close to the liquid's vapour pressure: bubbles form and collapse, cutting flow and eroding metal. Raising tank pressure to prevent it costs wall weight.",
+  "mechanism": "An inducer is a screw-shaped axial stage with a few long blades that raises pressure gently before the main impeller and can work with some bubbles present. Hydrogen also resists cavitation better than water. When a bubble forms, the heat to make it comes from the liquid around it, which cools and so lowers its vapour pressure. In hydrogen this effect, called thermodynamic suppression, is strong, because the vapour is unusually dense compared with the liquid (2.5 against 67.7 kg/m3 at 2 bar, our sums).",
+  "how": "An inducer ahead of the main pump stage; a short, well-insulated inlet line with no high points where gas can collect; a small return flow to the tank to keep the line full of liquid. Optionally, subcool the pump inlet with a Joule-Thomson stage like HF-006's.",
+  "depends_on": [
+   "HF-023, HF-024 or HF-025",
+   "Tank pressure policy (HF-008 lowers it near the island)"
+  ],
+  "status": "Hydrogen rocket turbopumps use inducers, and NASA studied the thermodynamic effect on cavitation in the 1960s (our understanding, not yet backed by a source).",
+  "evidence": "measured, source not read",
+  "gain": "The tank pressure can stay at its structural minimum, with no extra 0.5 to 1 bar for the pump (est).",
+  "cargo_effect_kg": null,
+  "limits": "Below a certain inlet margin even an inducer stalls. Starting with warm lines is the worst case.",
+  "conflicts": "HF-008 lowers the tank pressure near the island.",
+  "our_side": "piggyback",
+  "prepare_now": "Place the pump below the tank outlet with a short inlet line in the H1 drawing.",
+  "free_test": "Predict the inlet margin our pump needs with a published thermodynamic-suppression method and hydrogen properties.",
+  "later_test": "None on our side.",
+  "kill": "The predicted margin is more than 0.5 bar above the boiling pressure.",
+  "rights": "expired",
+  "rights_note": "Old public rocket work. Needs a patent lawyer's check.",
+  "maturity": "flown",
+  "earliest_year": 2032,
+  "sources": []
+ },
+ {
+  "id": "HF-029",
+  "name": "Lined pipes that chill down fast",
+  "breakthrough": "A thin plastic lining inside the fill and feed lines makes them cool down far faster, which could save about half the liquid now boiled away just to chill the pipes.",
+  "serves": [
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "supply",
+  "today_limit": "When cold liquid meets a warm pipe, a film of vapour forms and insulates the wall, as when water skates on a hot pan (the Leidenfrost effect). The pipe cools slowly and much liquid boils for nothing.",
+  "mechanism": "A thin layer of low-conductivity material such as PTFE cannot supply heat to its surface as fast as bare metal, so its surface temperature drops quickly. Once the surface is cold enough the vapour film collapses and nucleate boiling, which moves far more heat per square metre, takes over. The metal behind then cools through the thin layer faster than it would through a vapour film. Pulsing the flow adds to the saving.",
+  "how": "Line the inner bore of fill and feed lines with a thin fluoropolymer film (thickness to be taken from the published tests) and pulse the chill-down flow with the fill valve.",
+  "depends_on": [
+   "A lining that stays bonded through thousands of cold cycles and sheds nothing into the fuel cells",
+   "HF-031 coupling"
+  ],
+  "status": "University of Florida ground tests with liquid nitrogen in PTFE-lined tubes reported chill-down efficiency up to 109% higher and nitrogen savings up to 53%, and a microgravity test up to 176% higher efficiency than a bare pipe; a 2023 abstract reports savings above 70% with lining and pulsed flow together. We found no lined-tube test in liquid hydrogen. All from a search summary; we could not open the papers.",
+  "evidence": "measured, source not read",
+  "gain": "Liquid used to chill a line cut by up to about half (liquid nitrogen tests); unknown in hydrogen.",
+  "cargo_effect_kg": null,
+  "limits": "Hydrogen behaves differently from nitrogen, and the lining's life over many cycles is unknown. It saves fuel at the dock, not cargo.",
+  "conflicts": "None known.",
+  "our_side": "piggyback",
+  "prepare_now": "List lined lines as an option in the fuel system.",
+  "free_test": "Predict chill-down time and liquid used for a 10 m feed line (est length), bare and lined, with a published one-dimensional chill-down model; check the model first against a published liquid nitrogen test.",
+  "later_test": "Time the chill-down of a bare and a lined short tube in liquid nitrogen.",
+  "kill": "Hydrogen tests show less than 10% saving.",
+  "rights": "unknown",
+  "rights_note": "University work; we did not check patents. Needs a patent lawyer's check.",
+  "maturity": "ground demo",
+  "earliest_year": 2029,
+  "sources": [
+   {
+    "title": "An advance in transfer line chilldown heat transfer of cryogenic propellants in microgravity using microfilm coating (npj Microgravity, 2021)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8187424",
+    "opened": false
+   },
+   {
+    "title": "Cryogenic propellant transfer line chilldown experiments in 1-g using low thermally conductive coatings (AIChE annual meeting 2023, abstract)",
+    "url": "https://proceedings.aiche.org/conferences/aiche-annual-meeting/2023/proceeding/paper/47a-cryogenic-propellant-transfer-line-chilldown-experiments-1-g-using-low-thermally-conductive",
+    "opened": false
+   }
+  ]
+ },
+ {
+  "id": "HF-030",
+  "name": "Fill without venting, by top spray",
+  "breakthrough": "Spraying the incoming liquid through the gas space condenses the gas as the tank fills, so it can be filled to about 94% without sending any gas back to the dock.",
+  "serves": [
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "operations",
+  "today_limit": "A normal fill vents gas as the liquid displaces it and as the tank chills, which needs a return line or a flare at the dock and loses hydrogen.",
+  "mechanism": "Cold droplets have a large surface. Warm gas condenses on them, and the liquid's spare cooling absorbs the heat released. If the incoming liquid is colder than the tank's boiling temperature, as subcooled supply is, condensation keeps pace with filling and the pressure stays within its limit.",
+  "how": "A spray head at the top of the vessel, fed from the single fill coupling (HF-031). The fill ends at a pressure limit (for example 1.8 bar absolute) or at the ullage needed for HF-007.",
+  "depends_on": [
+   "HF-016 subcooled supply makes it easier",
+   "HF-031 coupling",
+   "The tank's pressure rating"
+  ],
+  "status": "NASA Lewis filled a 175 cubic foot (about 5 m3) flightweight liquid hydrogen tank without venting in 1991: six of nine tests passed 94% full, the best below 26 psia (1.8 bar), and fills worked from wall temperatures up to 227 R (126 K) (paper abstract, read). A smaller series found top spray the most efficient of three inlet methods (search summary, not opened). Daimler and Linde fill trucks without return gas (press release, read).",
+  "evidence": "measured",
+  "gain": "About 94% fill with no gas returned (measured on a 5 m3 tank).",
+  "cargo_effect_kg": null,
+  "limits": "Works best with cold supply; a warm tank takes longer. A completely full tank has no room for expansion, so the fill must stop at the needed ullage.",
+  "conflicts": "None known.",
+  "our_side": "both",
+  "prepare_now": "Draw a spray head and a single fill point into the vessel.",
+  "free_test": "Simulate a top-spray fill of our tank of about 13.8 m3 (est) with a lumped condensation model, after checking the model against the 1991 NASA result.",
+  "later_test": "None on our side.",
+  "kill": "The model shows the pressure limit is reached below 85% fill even with subcooled supply.",
+  "rights": "expired",
+  "rights_note": "1990s NASA work. Needs a patent lawyer's check.",
+  "maturity": "ground demo",
+  "earliest_year": 2029,
+  "sources": [
+   {
+    "title": "Chato: ground testing on the non-vented fill method of orbital propellant transfer, results of initial test series (NASA Lewis, 1991)",
+    "url": "https://ntrs.nasa.gov/citations/19910015234",
+    "opened": true
+   },
+   {
+    "title": "NASA report 19920004183, listed in our search for no-vent fill tests",
+    "url": "https://ntrs.nasa.gov/citations/19920004183",
+    "opened": false
+   },
+   {
+    "title": "Daimler Truck and Linde: new standard for liquid hydrogen refuelling technology (press release, 7 February 2024)",
+    "url": "https://www.daimlertruck.com/en/newsroom/pressrelease/safe-fast-and-simple-daimler-truck-and-linde-set-new-standard-for-liquid-hydrogen-refueling-technology-52581266",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "HF-031",
+  "name": "One dry-break coupling for filling and defuelling",
+  "breakthrough": "One vacuum-jacketed coupling on the pylon both fills and defuels, and its small trapped space is flushed with hydrogen before opening, so no air reaches the cold side.",
+  "serves": [
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "operations",
+  "today_limit": "Separate fill, vent and defuel connections multiply the joints where air can enter and freeze.",
+  "mechanism": "In a bayonet coupling, a long vacuum-jacketed probe slides into a matching socket, so the cold path from outside to the liquid is long and the heat leak small. Self-closing (dry-break) valves on both halves leave only a tiny trapped space when connected, and flushing that space with hydrogen gas before the valves open removes the air.",
+  "how": "The coupling sits in the pylon fairing above the wing, reached from a dock gantry or a boat, with a small vent line from the trapped space to the dock. A single nozzle, as in the truck sLH2 process.",
+  "depends_on": [
+   "HF-030 no-vent fill",
+   "HF-032 purge practice",
+   "Dock equipment"
+  ],
+  "status": "Daimler Truck and Linde fill trucks through a single nozzle with no return gas (press release, read). Vacuum-jacketed bayonet couplings are common in cryogenic plants (our understanding, not yet backed by a source).",
+  "evidence": "measured",
+  "gain": "One cold connection instead of about three (est).",
+  "cargo_effect_kg": null,
+  "limits": "A flying boat refuels on water, so the coupling must stay clear of spray and wave motion, and needs a breakaway in case the boat drifts (HF-039).",
+  "conflicts": "None known.",
+  "our_side": "ours",
+  "prepare_now": "Choose the coupling position on the 3D model, reachable from a floating dock.",
+  "free_test": "Heat-leak sum of a bayonet coupling against its length, and a reach study from a floating dock in waves of 0.45 m.",
+  "later_test": "None needed now.",
+  "kill": "The coupling cannot be reached safely from a floating dock in waves of 0.45 m (the short-wave limit from AP-020).",
+  "rights": "unknown",
+  "rights_note": "Daimler says the sLH2 method is open through an ISO standard; we did not read it. Other couplings may be patented. Needs a patent lawyer's check.",
+  "maturity": "in service",
+  "earliest_year": 2029,
+  "sources": [
+   {
+    "title": "Daimler Truck and Linde: new standard for liquid hydrogen refuelling technology (press release, 7 February 2024)",
+    "url": "https://www.daimlertruck.com/en/newsroom/pressrelease/safe-fast-and-simple-daimler-truck-and-linde-set-new-standard-for-liquid-hydrogen-refueling-technology-52581266",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "HF-032",
+  "name": "Sealed for life, rinsed with hydrogen",
+  "breakthrough": "The tank and lines are never opened to air in their working life; when air must be removed, they are rinsed by pressure swings with warm hydrogen, so no helium is needed and no air can freeze inside.",
+  "serves": [
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "operations",
+  "today_limit": "Nitrogen, the usual purge gas, freezes at 63 K, so it must be removed before liquid hydrogen enters; helium is used instead, and it is scarce and costly. A thin tank like ours may not take a vacuum (HF-010), so it cannot simply be evacuated.",
+  "mechanism": "Filling a space with clean hydrogen from 1 to 3 bar and venting back to 1 bar leaves one third of the impurity each time. Ten cycles bring air down to about 17 parts per million and use about 23 kg of hydrogen gas for a tank of about 13.8 m3 (our sums), which the dock can recover. Afterwards the tank stays at a slight positive pressure of hydrogen, even during maintenance.",
+  "how": "A procedure plus a dock gas supply. Valves and sensors that must be changed sit in small sections with their own isolation valves, so only that section is rinsed. For long moorings, defuel to the dock by pressure transfer through HF-031 and keep the tank under hydrogen gas.",
+  "depends_on": [
+   "HF-010",
+   "HF-031",
+   "HF-033 with isolation valves"
+  ],
+  "status": "Pressure-swing purging is a common industrial method (our understanding, not yet backed by a source).",
+  "evidence": "idea",
+  "gain": "No helium; about 23 kg of hydrogen gas per full rinse (our sum), needed rarely.",
+  "cargo_effect_kg": null,
+  "limits": "A tank full of hydrogen gas in a hangar needs ventilation and leak detection. Dead-end branches rinse poorly.",
+  "conflicts": "None known.",
+  "our_side": "ours",
+  "prepare_now": "Add isolation valves around every serviceable part in the valve block design.",
+  "free_test": "Model the rinsing of a dead-end branch, where mixing is poor, to find how many cycles it needs.",
+  "later_test": "None needed now.",
+  "kill": "Certification rules require helium inerting for maintenance.",
+  "rights": "open",
+  "rights_note": "Old public practice. Needs a patent lawyer's check.",
+  "maturity": "idea",
+  "earliest_year": 2028,
+  "sources": [
+   {
+    "title": "CoolProp property library, parahydrogen, used for our sums with version 8.2",
+    "url": "http://www.coolprop.org/",
+    "opened": false
+   }
+  ]
+ },
+ {
+  "id": "HF-033",
+  "name": "One welded block for all cold valves",
+  "breakthrough": "Putting every cold valve, sensor port and pipe joint into one welded block, with removable joints only on the warm side, removes most leak paths and cuts the weight of the valve box.",
+  "serves": [
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "empty weight",
+  "today_limit": "AP-026 allows 102 kg for valves, pumps and sensors, based on the HEAVEN project's equipment (est). Each separable joint at 20 K is a leak risk, because seals shrink more than the metal and lose their spring.",
+  "mechanism": "A weld is part of the metal and shrinks with it, so it does not open when cold. Grouping the valves in one block also shortens the cold piping, and fewer pipes and supports mean less heat conducted in.",
+  "how": "A machined or printed aluminium or stainless steel block (metal printing is a specialist shop job) with welded-in valve bodies and orbital-welded lines, leak-tested with helium at 77 K. Valves are serviced from the warm side through extended bonnets (HF-035).",
+  "depends_on": [
+   "HF-034 seals for the joints that remain",
+   "HF-035 valves",
+   "HF-038 materials",
+   "HF-032 rinsing of serviced sections"
+  ],
+  "status": "Our storage report proposes one printed manifold and found no published flight example. It quotes HEAVEN's engineers saying the valve box will not be much bigger on larger tanks.",
+  "evidence": "idea",
+  "gain": "Valve and fitting weight down by about 20 to 40% (est, where the storage report's kill threshold is a 40% saving).",
+  "cargo_effect_kg": [
+   15,
+   40
+  ],
+  "limits": "A welded block cannot be taken apart; a failed valve means changing the block or cutting it out. Printed metal must be checked for pores, which hydrogen finds.",
+  "conflicts": "HF-032 needs service access, so weld everything except what must be replaced.",
+  "our_side": "ours",
+  "prepare_now": "Draw the valve block as one part with every function listed, and count the separable cold joints.",
+  "free_test": "Weigh the block from its 3D model against a list of off-the-shelf parts with catalogue weights.",
+  "later_test": "A small printed block, leak-tested cold with helium.",
+  "kill": "The saving is under 40%, the threshold set in the storage report.",
+  "rights": "open",
+  "rights_note": "Welded manifolds are old public practice; specific printed designs may be patented. Needs a patent lawyer's check.",
+  "maturity": "idea",
+  "earliest_year": 2029,
+  "sources": [
+   {
+    "title": "Propulsion think tank report 1: storing hydrogen on a Sea Duck (this repository)",
+    "url": "docs/research/propulsion-think-tank/1-storage-and-carriers.md",
+    "opened": true
+   },
+   {
+    "title": "AP-026: a hydrogen Sea Duck designed for the breakthroughs (this repository)",
+    "url": "analysis/AP-026_breakthrough-sea-duck/README.md",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "HF-034",
+  "name": "Cold seals that keep their grip",
+  "breakthrough": "Seals with a metal spring inside a plastic jacket, or metal rings with a soft plated coating, keep pressing on their surfaces at 20 K, where rubber is glass-hard and plastic has shrunk away.",
+  "serves": [
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "safety",
+  "today_limit": "Rubber O-rings turn hard and brittle far above 20 K. PTFE shrinks about 2% from room temperature to 20 K, against about 0.3% for stainless steel (approximate textbook values), so a plain PTFE seal loosens.",
+  "mechanism": "A spring-energised seal is a PTFE jacket with a metal spring inside; the spring keeps the lips pressed against the surfaces as the jacket shrinks. A metal C-ring or O-ring with a soft silver or indium coating is crushed when the flange is tightened; the coating flows into the surface roughness, and the springy ring keeps the load as everything cools.",
+  "how": "Spring-energised seals where parts move (valve stems that are not bellows-sealed); plated metal rings for flanges; flange finish and bolt load specified for 20 K; as few of either as possible (HF-033).",
+  "depends_on": [
+   "HF-033",
+   "HF-035"
+  ],
+  "status": "Both kinds are sold for cryogenic service (our understanding, not yet backed by a source).",
+  "evidence": "maker's claim",
+  "gain": "Tight cold joints where a weld is not possible (no figure without a test).",
+  "cargo_effect_kg": null,
+  "limits": "Metal rings are single-use. Spring-energised seals wear where parts move. Hydrogen's small molecules find any flaw.",
+  "conflicts": "None known.",
+  "our_side": "piggyback",
+  "prepare_now": "List every remaining separable cold joint and give each a seal type.",
+  "free_test": "Shrinkage sum for each joint, checking that the seal load stays above the maker's minimum from 300 K down to 20 K.",
+  "later_test": "Helium leak test of a flange pair cycled ten times in liquid nitrogen.",
+  "kill": "Any joint loses its minimum seal load in the sum; that joint is then redesigned or welded.",
+  "rights": "open",
+  "rights_note": "Both seal types are old public designs; particular products may be patented. Needs a patent lawyer's check.",
+  "maturity": "in service",
+  "earliest_year": 2027,
+  "sources": []
+ },
+ {
+  "id": "HF-035",
+  "name": "Valves sealed by bellows, with warm stem seals",
+  "breakthrough": "Valve stems sealed by a welded metal bellows, with any backup seal at the end of a long neck at room temperature, remove the sliding seal from the cold side.",
+  "serves": [
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "safety",
+  "today_limit": "The sliding seal round a valve stem is a common leak path in cryogenic valves, because it must move and seal where seal materials are hard.",
+  "mechanism": "In an extended bonnet the stem runs through a long thin neck. Little heat flows along it, so the top stays near room temperature, where ordinary packing works, and a trapped column of gas in the neck insulates. A welded bellows, a thin pleated metal tube joining the stem to the body, flexes as the stem moves, so there is no sliding seal at all.",
+  "how": "Short, thin-walled necks inside the foam or vacuum of the valve block to save weight; bellows of austenitic stainless steel; a second stem seal as backup.",
+  "depends_on": [
+   "HF-033",
+   "HF-038"
+  ],
+  "status": "Both are standard features of cryogenic valves (our understanding, not yet backed by a source).",
+  "evidence": "maker's claim",
+  "gain": "Removes the stem's sliding seal as a leak path.",
+  "cargo_effect_kg": null,
+  "limits": "Bellows have a fatigue life in cycles. Long necks add weight and height.",
+  "conflicts": "Neck length works against the compact block of HF-033.",
+  "our_side": "piggyback",
+  "prepare_now": "Specify bellows-sealed valves in the valve block parts list.",
+  "free_test": "Fatigue sum for a bellows over the valve cycles of 20,000 flights (est life).",
+  "later_test": "None needed now.",
+  "kill": "Bellows life falls below the airframe's design life and there is no way to replace them.",
+  "rights": "open",
+  "rights_note": "Old public valve practice. Needs a patent lawyer's check.",
+  "maturity": "in service",
+  "earliest_year": 2027,
+  "sources": []
+ },
+ {
+  "id": "HF-036",
+  "name": "Double-walled lines with a watched jacket",
+  "breakthrough": "Every hydrogen line near people or the hull runs inside a sealed jacket whose pressure is watched, so a leak is found within seconds and kept out of the cabin.",
+  "serves": [
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "safety",
+  "today_limit": "A single-walled hydrogen line leaks into whatever space it crosses, and hydrogen is hard to see and to detect.",
+  "mechanism": "The jacket space is either evacuated, which also insulates, or swept by a small gas flow to a sensor. A leak from the inner line raises the jacket's pressure or hydrogen reading. A leak in the outer wall lets air in, which an oxygen sensor or a pressure rise shows. Either alarm points to the line concerned.",
+  "how": "Vacuum-jacketed lines from pod to nacelles, with a small pressure gauge on each jacket segment; segments joined by welded bellows. Each jacket has a burst disc venting overboard at a high point.",
+  "depends_on": [
+   "HF-037 same sensing for the pod",
+   "HF-033",
+   "HF-039"
+  ],
+  "status": "Vacuum-jacketed lines are standard cryogenic hardware (our understanding, not yet backed by a source). We did not check how hydrogen aircraft demonstrators route their lines.",
+  "evidence": "idea",
+  "gain": "Leaks found in seconds and contained (no figure without a test).",
+  "cargo_effect_kg": null,
+  "limits": "Roughly doubles the pipe weight (est). A vacuum slowly degrades over years and needs pumping or a getter (a material that soaks up stray gas).",
+  "conflicts": "Weight works against HF-033's saving. Overlaps HF-036, which applies the same double wall in the engine nacelle.",
+  "our_side": "ours",
+  "prepare_now": "Route the lines on the 3D model away from the cabin, and define jacket segments.",
+  "free_test": "Weight sum for a double-walled line from pod to each nacelle, and the jacket's pressure rise for a 1 g/s leak.",
+  "later_test": "None needed now.",
+  "kill": "None expected; it may be replaced only by a better containment method.",
+  "rights": "open",
+  "rights_note": "Old public practice. Needs a patent lawyer's check.",
+  "maturity": "in service",
+  "earliest_year": 2028,
+  "sources": [],
+  "checker_note": "Cross-reference to TP-019 added (same idea in the nacelle)."
+ },
+ {
+  "id": "HF-037",
+  "name": "Watched space between the vessel and its outer skin",
+  "breakthrough": "Sampling the gas in the sealed space between the vessel and its outer skin shows at once whether hydrogen is leaking out or air is leaking in, before either becomes dangerous.",
+  "serves": [
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "safety",
+  "today_limit": "AP-026's foam has a sealed outer skin against salt and damp. If air gets in, it freezes or liquefies on the 20 K wall (called cryopumping); the foam fills with oxygen-rich liquid air and the heat leak rises. If the vessel leaks, hydrogen gathers in the foam.",
+  "mechanism": "Keep the space filled with a little dry hydrogen or helium at slightly above outside pressure and draw a tiny sample to sensors. Rising oxygen or nitrogen means the outer skin leaks. Rising pressure or flow means the vessel leaks. Ships that carry liquefied natural gas watch the space between their two barriers in a similar way (our understanding, not yet backed by a source).",
+  "how": "Small sample tubes from several points of the skin to an oxygen sensor and a pressure gauge in the pylon. Palladium-based or fibre-optic hydrogen sensors avoid electricity in the pod.",
+  "depends_on": [
+   "AP-026's sealed skin",
+   "HF-010 pressure rules"
+  ],
+  "status": "We found no aircraft example in this round.",
+  "evidence": "idea",
+  "gain": "Leaks found early (no figure).",
+  "cargo_effect_kg": null,
+  "limits": "Sample lines and sensors add parts. Gas in the gaps conducts heat, hydrogen better than air, so the gaps must stay thin (est).",
+  "conflicts": "Gas in foam gaps raises the heat leak slightly.",
+  "our_side": "ours",
+  "prepare_now": "Add sample ports to the pod skin design.",
+  "free_test": "Model how fast the oxygen content rises in the space for a 1 mm hole in the skin, and how soon a sensor would see it.",
+  "later_test": "None needed now.",
+  "kill": "The foam must be sealed in many small separate cells, so no shared space exists to sample.",
+  "rights": "open",
+  "rights_note": "Old public practice in other industries. Needs a patent lawyer's check.",
+  "maturity": "idea",
+  "earliest_year": 2029,
+  "sources": [
+   {
+    "title": "AP-026: a hydrogen Sea Duck designed for the breakthroughs (this repository)",
+    "url": "analysis/AP-026_breakthrough-sea-duck/README.md",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "HF-038",
+  "name": "Metal chosen by zone against hydrogen embrittlement",
+  "breakthrough": "Matching each fitting's metal to the temperature and pressure of the hydrogen it touches removes hydrogen embrittlement as a cause of cracked fittings.",
+  "serves": [
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "safety",
+  "today_limit": "Hydrogen atoms enter metals and make them crack at lower stress, especially high-strength steels under repeated load. Fittings are often chosen for room-temperature gas or for cold, not for both.",
+  "mechanism": "Hydrogen molecules split into atoms at a metal surface, dissolve, and gather at crack tips and where the metal deforms, weakening the bonds and concentrating slip. Diffusion is extremely slow at 20 to 80 K, so the cold part of the system mainly needs metals that stay tough when cold, such as austenitic stainless steels and aluminium alloys. The danger zone is warm gas under pressure: from the vaporiser to the burners in H1 (40 bar or more), and less so to the fuel cells (a few bar). In 300-series stainless steels, susceptibility rises as nickel falls, because low nickel lets the steel turn partly into brittle martensite when strained.",
+  "how": "Map every part into three zones: cold (20 to 80 K), warm at low pressure (fuel cell feed) and warm at high pressure (H1 burner feed). Use high-nickel 316L or aluminium alloys in the warm zones; avoid high-strength steels, titanium and nickel superalloys where warm hydrogen touches them unless tested data exist. Check welds and printed parts separately.",
+  "depends_on": [
+   "HF-033",
+   "HF-035",
+   "The H1 high-pressure line (HF-023, TM-025)",
+   "HF-038, which covers the hot hydrogen path inside the engine"
+  ],
+  "status": "Sandia's Technical Reference for Hydrogen Compatibility of Materials gathers test data by alloy. Its sections report that 300-series steels become more susceptible as nickel falls and that Type 316 resists better than most austenitic stainless steels (search summary, not opened). It does not give selection rules.",
+  "evidence": "measured, source not read",
+  "gain": "No embrittlement failures from material choice (no figure).",
+  "cargo_effect_kg": null,
+  "limits": "Data for combined cold and repeated load are sparse. Printed metals behave differently (old card HYD-040).",
+  "conflicts": "Old card HYD-002's printed titanium ends: check titanium wherever warm hydrogen can reach it.",
+  "our_side": "ours",
+  "prepare_now": "Write a materials map for the H1 and F2 fuel systems before choosing any part.",
+  "free_test": "For each warm-zone alloy, predict from the Sandia data whether its fatigue life at our pressure and temperature exceeds the design life, before reading the specific test tables.",
+  "later_test": "None on our side.",
+  "kill": "None expected; the map can only change which metals are used.",
+  "rights": "open",
+  "rights_note": "Material selection from public data. Needs a patent lawyer's check.",
+  "maturity": "in service",
+  "earliest_year": 2027,
+  "sources": [
+   {
+    "title": "Sandia Technical Reference for Hydrogen Compatibility of Materials",
+    "url": "https://www.sandia.gov/matlstechref/",
+    "opened": false
+   },
+   {
+    "title": "Sandia Technical Reference: types 321 and 347 stainless steel",
+    "url": "https://www.sandia.gov/app/uploads/sites/158/2021/12/2104TechRef_321SS_347SS.pdf",
+    "opened": false
+   }
+  ],
+  "checker_note": "Kept beside TP-018: this card covers the whole system by zone, TP-018 the engine path. Cross-reference added. References to merged cards changed to the cards that now hold them."
+ },
+ {
+  "id": "HF-039",
+  "name": "Breakaway valves that seal in a crash",
+  "breakthrough": "Self-sealing valves that split cleanly at a designed weak point, as in crash-resistant helicopter fuel systems, close the tank and the lines if the pod tears loose in a hard water landing.",
+  "serves": [
+   "H1",
+   "F1",
+   "F2",
+   "F3",
+   "K1",
+   "K2"
+  ],
+  "parameter": "certification",
+  "today_limit": "In a crash a torn line empties the tank into the wreck. In German tests, 60 of 75 liquid hydrogen releases on or under water caught fire (decisions.md, old card HYD-034).",
+  "mechanism": "A breakaway coupling has two halves, each with a spring-loaded valve held open by the other half. A weak collar or bolt breaks at a set load before the pipe itself does; the halves separate and both valves snap shut, sealing the tank side and the line side. An excess-flow valve at the tank outlet, a poppet that a sudden high flow pushes shut against its spring, adds a second barrier if a line breaks elsewhere.",
+  "how": "A breakaway valve where each line leaves the pod and where it enters the wing; an excess-flow valve at the tank outlet set at about 1.5 times full-power flow (est). The kerosene versions use the same idea in the wing-to-hull fuel lines. Liquid lines get vacuum-jacketed couplings rated for 20 K and the line's working pressure, with the break load set below the strength of the line and its fittings.",
+  "depends_on": [
+   "Crash loads on the pod mounts (AP-026: 9 g forward)",
+   "HF-036 line routing"
+  ],
+  "status": "Rotorcraft rules ask for crash-resistant fuel systems with self-sealing breakaway fittings (14 CFR 27.952, as we understand it; not opened). US Army helicopters have used crash-resistant fuel systems with self-sealing breakaway valves since about the 1970s, and excess-flow valves are common on gas lines (our understanding, not yet backed by a source). We found no breakaway valve for cryogenic fuel rated for aircraft crashes.",
+  "evidence": "idea",
+  "gain": "Tank sealed after a pod separation or line break (no figure).",
+  "cargo_effect_kg": null,
+  "limits": "A cold breakaway valve must still close when iced; frost can jam it. The excess-flow valve must not shut in normal surges. Each valve adds weight (est 2 to 5 kg).",
+  "conflicts": "Adds weight.",
+  "our_side": "ours",
+  "prepare_now": "Add breakaway points to the pod and line drawings, with their load paths.",
+  "free_test": "Sum the load at which each line would break in the 9 g case, and set the breakaway loads below it.",
+  "later_test": "A breakaway coupling pulled apart at liquid nitrogen temperature on a test rig.",
+  "kill": "None expected; it may be replaced only by a better containment method.",
+  "rights": "unknown",
+  "rights_note": "Helicopter breakaway valves are old public work; specific designs may be patented. Needs a patent lawyer's check.",
+  "maturity": "in service",
+  "earliest_year": 2030,
+  "sources": [
+   {
+    "title": "SH2IFT liquid hydrogen release experiments on water (the source of old card HYD-034)",
+    "url": "https://www.sintef.no/contentassets/0c6cc3afd7cc40bc9a3a7e9eca370a57/sh2ift-liquid-hydrogen-rpt-experiments-gexcon.pdf",
+    "opened": false
+   },
+   {
+    "title": "14 CFR 27.952 Fuel system crash resistance",
+    "url": "https://www.law.cornell.edu/cfr/text/14/27.952",
+    "opened": false
+   }
+  ],
+  "checker_note": "Merged HS-029 (the same breakaway fittings) and its rotorcraft rule source."
+ },
+ {
+  "id": "HF-044",
+  "name": "Outlet sump that stays full",
+  "breakthrough": "A small screened sump at the tank outlet stays full of liquid through gusts, steep turns and water landings, so the feed never swallows gas.",
+  "serves": [
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "safety",
+  "today_limit": "With a low liquid level, sloshing or sudden deceleration on water can uncover the outlet; gas then reaches the pump or vaporiser and the flow falters.",
+  "mechanism": "A fine-mesh screen holds liquid behind it by surface tension up to its bubble point, the pressure difference at which gas pushes through. Liquid hydrogen's surface tension is low (about 2 mN/m, textbook value), so a screen holds only a small head. A sump with one-way flap valves, as in aerobatic aircraft fuel tanks, traps liquid when it surges away. Together they keep a few litres at the outlet for the seconds a slosh lasts.",
+  "how": "A sump of about 20 to 50 litres (est) at the lowest point of the vessel, with flap valves and a fine screen, sized for the longest uncovered time in the water-landing slosh model (HF-009).",
+  "depends_on": [
+   "HF-009 slosh model",
+   "HF-001 must model it"
+  ],
+  "status": "Screen devices are used in spacecraft propellant tanks and flap-valve sumps in aerobatic aircraft (our understanding, not yet backed by a source).",
+  "evidence": "idea",
+  "gain": "Feed uninterrupted through slosh (no figure).",
+  "cargo_effect_kg": null,
+  "limits": "Low surface tension means a small screen capacity. Screens can trap warm gas. The sump leaves some liquid that cannot be used.",
+  "conflicts": "Its leftover liquid works against HF-019. Rival to HF-021.",
+  "our_side": "ours",
+  "prepare_now": "Put a sump at the vessel's lowest point in the drawing.",
+  "free_test": "From the HF-009 slosh model, find how long the outlet would be uncovered in the worst landing, and size the sump.",
+  "later_test": "A clear model tank with a sump, sloshed on a swing with water.",
+  "kill": "None expected; the sump only grows or shrinks.",
+  "rights": "open",
+  "rights_note": "Old public practice. Needs a patent lawyer's check.",
+  "maturity": "idea",
+  "earliest_year": 2028,
+  "sources": []
+ }
+]

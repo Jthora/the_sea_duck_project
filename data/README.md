@@ -6,6 +6,8 @@
 | `group-weights.csv` | Published weights of wings, hulls, tails and other parts |
 | `hull-offsets.csv` | Published hull measurements |
 | `source-log.csv` | Outside sources used directly in our work |
+| `breakthroughs/` | 400 breakthrough cards and their [roster](breakthroughs/roster.md) |
+| `claims/` | The project's main claims, how each was checked, and a script that repeats them |
 | `library/*.csv` | Documents and models collected for study |
 
 ## Before adding outside material

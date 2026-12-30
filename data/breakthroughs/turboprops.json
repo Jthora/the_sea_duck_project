@@ -1,0 +1,1892 @@
+[
+ {
+  "id": "TP-001",
+  "name": "Micromix burner rings shaped for a turboprop combustor",
+  "breakthrough": "Hundreds of hydrogen jets from holes under 1 mm across each mix with a crossing stream of air within a few millimetres, so a turboprop can burn hydrogen with no flashback and with low NOx from idle to takeoff.",
+  "serves": [
+   "H1"
+  ],
+  "parameter": "safety",
+  "today_limit": "A kerosene fuel nozzle running on hydrogen holds the flame right on its tip. Kawasaki found that a natural gas nozzle on hydrogen glowed red hot, and that hydrogen made about 2 to 2.5 times more NOx than natural gas (Kawasaki 2021). The usual low-NOx method, mixing fuel and air well before the flame, risks flashback (the flame running back into the mixing passage), because hydrogen flames travel about five times faster than methane flames (textbook).",
+  "mechanism": "Hydrogen leaves small holes as jets across a fast stream of air and mixes within a few millimetres, so there is no long premixed passage for a flame to run back into. Behind each row of holes, a small step or guide plate makes a pair of eddies that hold each tiny flame in place, away from the metal. Each flame is small and the hot gas leaves its hottest zone quickly. Thermal NOx (the Zeldovich route, where nitrogen and oxygen in the air join at high temperature) grows with both temperature and time, so the short stay keeps NOx low.",
+  "how": "Concentric rings of injection holes in a burner face, each ring fed by its own manifold so rings can be switched on as power rises, as on Kawasaki's 2 MW burner. At takeoff a 1,394 kW engine needs about 0.04 kg/s of hydrogen (est, from the CT7's 0.280 kg/kWh of kerosene at 43.2 MJ/kg, scaled to hydrogen's 120 MJ/kg). Arrange the burner as a ring of segments to fit the annular or reverse-flow combustor of a turboprop. Size holes and air gates with reacting flow simulation, then check flame position and metal temperature segment by segment.",
+  "depends_on": [
+   "HYD-028 (micromix burner, older card)",
+   "TP-010 choked metering so every ring gets a steady flow",
+   "TM-025 or a start vaporiser so hydrogen arrives as gas",
+   "TP-004 staging logic",
+   "HF-038 materials for the warm hydrogen manifold"
+  ],
+  "status": "Kawasaki, with FH Aachen and B&B-AGEMA, tested a micromix combustor for its 2 MW class gas turbine at engine inlet pressure and temperature on a rig. NOx stayed under 35 ppm (at 16% oxygen) from 50 to 100% load, and the combustor began running in a Kobe power plant in May 2020 (Kawasaki 2021). A 2021 conference abstract reports no flashback or strong oscillation in the engine run. We know of no micromix aircraft engine that has flown.",
+  "evidence": "measured",
+  "gain": "Makes hydrogen combustion in a turboprop possible, with NOx near or below kerosene levels. No direct fuel saving, since combustion efficiency is above 99% on either fuel (est).",
+  "cargo_effect_kg": null,
+  "limits": "Holes this small can block with debris or ice, so the fuel must be filtered and dry. Aachen found that burners loaded more heavily made more NOx (HYD-028). Flames from neighbouring rows merge if they sit too close. As we understand it, ICAO's NOx limits apply to turbojet and turbofan engines rather than turboprops (not checked in this work), so the driving need for us is durability and flashback safety more than an emissions rule.",
+  "conflicts": "Many small holes raise the fuel pressure drop and the part count. Rival of TP-002. Hot air from a recuperator (TP-021) shortens the safe mixing time (TP-007).",
+  "our_side": "both",
+  "prepare_now": "Leave room in the nacelle and engine mount for a combustor of a different shape, and carry combustor pressure loss and hydrogen supply pressure as inputs in the H1 engine model.",
+  "free_test": "With Cantera (ENG-049) and a published hydrogen reaction set, model one micromix flame as a well-stirred flame zone followed by a plug-flow zone. Predict NOx against air-to-fuel ratio for the atmospheric rig in Funke and co-workers (GT2011-45305), save the prediction, then read the measured curve and record the miss.",
+  "later_test": "A printed single micromix segment on a university burner rig at atmospheric pressure, filmed for OH light, then a pressurised sector test with an engine maker.",
+  "kill": "A sector test at turboprop combustor pressure and inlet temperature shows flashback or burner-face overheating that no change of hole size or spacing cures.",
+  "rights": "patented",
+  "rights_note": "Kawasaki cites its Japanese Patent No. 6285081, Combustor of a gas turbine engine (Kawasaki 2021). Aachen published micromix from the 1990s, so early patents, if any, should have expired, but none was checked. Open route: use the jet-in-crossflow layout of the older Aachen papers and leave out features claimed in newer patents. Needs a patent lawyer's check.",
+  "maturity": "ground demo",
+  "earliest_year": 2032,
+  "sources": [
+   {
+    "title": "Horikawa and co-workers, Hydrogen utilization: development of hydrogen fueled power generation technologies, Kawasaki Technical Review No. 182 (February 2021)",
+    "url": "https://global.kawasaki.com/en/corp/rd/magazine/182/pdf/n182en08.pdf",
+    "opened": true
+   },
+   {
+    "title": "Kawasaki and partners, engine demonstration of a 2 MW class dry low NOx micromix hydrogen combustor, ICOPE 2021 (abstract seen in a search result)",
+    "url": "https://www.jstage.jst.go.jp/article/jsmeicope/2021.15/0/2021.15_2021-0222/_article/-char/en",
+    "opened": false
+   },
+   {
+    "title": "Funke and co-workers, micromix hydrogen combustor rig tests, ASME paper GT2011-45305",
+    "url": "https://torroja.dmt.upm.es/congresos/asme_2011/data/pdfs/trk-4/GT2011-45305.pdf",
+    "opened": false
+   },
+   {
+    "title": "Older technology cards for hydrogen, including HYD-028 and HYD-029 (this repository)",
+    "url": "data/technologies/cards/hydrogen.json",
+    "opened": true
+   }
+  ],
+  "checker_note": "Checked against the Kawasaki review (opened): under 35 ppm NOx at 16% oxygen from 50 to 100% load on a rig at 2 MW-class inlet conditions, plant operation from May 2020, Japanese Patent 6285081. No change to the claims. Links to deleted duplicate cards now point to their replacements."
+ },
+ {
+  "id": "TP-002",
+  "name": "Lean direct injection through many small swirlers",
+  "breakthrough": "An array of small injectors, each with its own air swirler, puts hydrogen straight into the burning zone, so fuel and air mix in a fraction of a millisecond without any premixing tube for a flame to enter.",
+  "serves": [
+   "H1"
+  ],
+  "parameter": "safety",
+  "today_limit": "A single large fuel nozzle makes a diffusion flame, where fuel and air meet at the flame edge and burn near the hottest mixture, which gives high NOx. Premixing upstream lowers NOx but invites flashback with hydrogen.",
+  "mechanism": "In lean direct injection (LDI), fuel enters at the exit of each swirler, so a burnable mixture exists only where the flame already sits. Splitting the fuel among many small elements (multipoint injection) shortens each mixing length, so the gas burns close to the lean average mixture rather than in hot pockets near the chemically correct ratio. NOx falls nearly as far as with premixing, while flashback has nowhere to go.",
+  "how": "A plate of about 9 to 25 elements per combustor sector (est), each a few millimetres across, fed from two or three circuits for staging. NASA Glenn tested gaseous hydrogen injectors of this kind in a flame tube with inlet air at 600 to 1,000 °F (about 590 to 810 K).",
+  "depends_on": [
+   "TP-010",
+   "TP-004",
+   "TP-006 dampers",
+   "ENG-049 Cantera for modelling"
+  ],
+  "status": "Marek, Smith and Kundu at NASA Glenn measured NOx from hydrogen LDI injectors in a flame tube and reported, for some layouts, NOx comparable with the best kerosene LDI concepts (AIAA paper 2005-3776; abstract seen in a search result, full text not opened).",
+  "evidence": "measured, source not read",
+  "gain": "NOx similar to kerosene LDI, in a combustor no longer than today's (est).",
+  "cargo_effect_kg": null,
+  "limits": "Swirling flow can form a slow or reversed core on its axis, along which a flame can creep upstream (combustion-induced vortex breakdown). Many small elements multiply parts and possible leak paths.",
+  "conflicts": "Rival of TP-001. Swirling flames are prone to combustion oscillations (TP-006).",
+  "our_side": "piggyback",
+  "prepare_now": "Treat the combustor as a replaceable module in the H1 layout, so whichever burner wins can be fitted.",
+  "free_test": "With a Cantera reactor network, predict the NOx emission index of NASA's hydrogen LDI flame tube at 810 K inlet air and the reported pressure, save it, then read the NASA measurements and record the miss.",
+  "later_test": "A printed nine-element LDI plate on an atmospheric burner rig at a university.",
+  "kill": "No element layout keeps the flame off the injector face at full power and combustor pressure in a sector test.",
+  "rights": "unknown",
+  "rights_note": "NASA published LDI in public reports. Makers may hold patents on particular injector layouts, not searched. Needs a patent lawyer's check.",
+  "maturity": "lab",
+  "earliest_year": 2033,
+  "sources": [
+   {
+    "title": "Marek, Smith and Kundu, Low emission hydrogen combustors for gas turbines using lean direct injection, AIAA paper 2005-3776 (NASA Glenn)",
+    "url": "https://ntrs.nasa.gov/citations/20050196674",
+    "opened": false
+   },
+   {
+    "title": "Turns, An Introduction to Combustion (textbook)",
+    "url": "",
+    "opened": false
+   }
+  ],
+  "checker_note": "Replaced a search-results link with the NASA record of AIAA paper 2005-3776, found by search (not opened)."
+ },
+ {
+  "id": "TP-003",
+  "name": "Flashback margin set by the speed gradient at the wall",
+  "breakthrough": "A design rule taken from the critical velocity gradient sizes every hydrogen passage so that the air next to its walls always moves faster than a flame can travel back against it.",
+  "serves": [
+   "H1"
+  ],
+  "parameter": "safety",
+  "today_limit": "Flames flash back where flow is slowest: in the thin layer next to a wall and in dead zones behind bodies. Hydrogen burns at about 2 to 3 m/s near the best mixture at room conditions, about five times faster than methane (textbook), and faster still in hot compressed air, so passages sized for kerosene or natural gas can let the flame in.",
+  "mechanism": "Lewis and von Elbe showed that a flame runs back along a wall when the rate at which flow speed grows with distance from the wall (the velocity gradient) drops below a critical value, roughly flame speed divided by flame thickness. Hydrogen's critical gradient is far higher than that of hydrocarbons, so the wall layer must be thinner and faster. Turbulent wall layers behave differently from smooth ones, so Eichler and co-workers measured new limits for hydrogen in ducts.",
+  "how": "For each mixing passage, compute the wall shear rate at the lowest-power and hottest condition and keep it above the measured critical gradient by a factor of about 2 (est). Use smooth, rounded inlets with no steps, inject fuel away from walls, and avoid swirl that leaves a slow core.",
+  "depends_on": [
+   "TP-001 or TP-002",
+   "ENG-049 Cantera for flame speed",
+   "a reacting flow code for wall shear"
+  ],
+  "status": "Eichler, Baumgartner and Sattelmayer measured turbulent boundary-layer flashback limits for hydrogen-air flames in ducts (2012, not opened). The critical-gradient idea is in Lewis and von Elbe's textbook (not opened).",
+  "evidence": "measured",
+  "gain": "A margin against flashback that can be computed for every passage and shown to a certifying authority.",
+  "cargo_effect_kg": null,
+  "limits": "Limits shift with pressure, preheat, wall temperature and turbulence. Data at turboprop combustor pressure of about 16 bar (GE Catalyst datasheet: 16:1) are scarce, so the rule must be extended beyond its tests.",
+  "conflicts": "Faster passages raise pressure loss, costing perhaps 0.2 to 0.5% fuel per point of combustor pressure loss (est).",
+  "our_side": "ours",
+  "prepare_now": "Write a small Python checker that takes passage size and flow and reports the wall-gradient margin, for every injector we draw.",
+  "free_test": "From Cantera flame speeds and thicknesses, predict the critical gradient for the hydrogen-air mixtures in Eichler and co-workers' duct tests, save it, then read their measured limits.",
+  "later_test": "A printed transparent duct with a hydrogen-air flame at atmospheric pressure at a university laboratory.",
+  "kill": "Predicted limits miss published ones by more than a factor of 2 in either direction, so the rule cannot be trusted for design.",
+  "rights": "open",
+  "rights_note": "Textbook physics published decades ago. Open.",
+  "maturity": "lab",
+  "earliest_year": 2027,
+  "sources": [
+   {
+    "title": "Lewis and von Elbe, Combustion, Flames and Explosions of Gases (textbook)",
+    "url": "",
+    "opened": false
+   },
+   {
+    "title": "Eichler, Baumgartner and Sattelmayer, Experimental investigation of turbulent boundary layer flashback limits for premixed hydrogen-air flames confined in ducts, J. Eng. Gas Turbines Power (2012)",
+    "url": "",
+    "opened": false
+   },
+   {
+    "title": "GE Aerospace, Catalyst advanced turboprop engine datasheet (2023)",
+    "url": "https://www.geaerospace.com/sites/default/files/GECatalyst-Datasheet.pdf",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "TP-004",
+  "name": "Staged fuel circuits that keep each flame at its best mixture",
+  "breakthrough": "Hydrogen flows to only as many injector rings or groups as the power needs, so the burning groups run at nearly the same lean mixture from idle to takeoff.",
+  "serves": [
+   "H1"
+  ],
+  "parameter": "safety",
+  "today_limit": "In a burner with one fuel circuit, the local mixture follows power. At takeoff it runs hot and makes NOx, and at idle it is so lean that burning becomes incomplete or unsteady. The Sea Duck cruises at about 600 kW per engine at the start of cruise, under half of its 1,394 kW rating (est, from a run of the AP-025 model), so the burner spends most of its life away from its design point.",
+  "mechanism": "NOx rises steeply with flame temperature, and flame temperature is set by the local fuel-to-air ratio. Switching groups on and off holds the burning groups near one ratio while total fuel flow changes by about 4 to 1 between idle and takeoff (est). Hydrogen burns in air from about 4 to 75% by volume (textbook), so a new group lights easily, but the switch must be smooth to avoid a jump in power.",
+  "how": "Three or four separately metered circuits, each with a choked metering nozzle (TP-010). The engine computer picks circuits from fuel flow, combustor inlet temperature and pressure, with a dead band so circuits do not flicker on and off.",
+  "depends_on": [
+   "TP-001 or TP-002",
+   "TP-010",
+   "engine computer (FADEC) software"
+  ],
+  "status": "Kawasaki's 2 MW micromix burner changes the number of active rings with hydrogen flow, for good burning at start and low load and low NOx at high load (Kawasaki 2021). Staged kerosene combustors have flown on large turbofans (general knowledge, not checked here).",
+  "evidence": "measured",
+  "gain": "Steady NOx and combustion efficiency from idle to takeoff, and less risk of the flame going out after a sudden power cut.",
+  "cargo_effect_kg": null,
+  "limits": "Each extra circuit adds valves, weight and failure cases. Hydrogen must never pass unburnt through an unlit group into the hot gas.",
+  "conflicts": "More valves mean more joints that can leak (HF-036).",
+  "our_side": "both",
+  "prepare_now": "Write the staging table into our open engine control model, built on pyCycle (ENG-051) and a control script, for H1.",
+  "free_test": "In a simple Python model with Cantera flame temperatures per group, simulate a cut from takeoff to idle with and without staging, and report the mixture range each group sees.",
+  "later_test": "A three-ring printed burner on an atmospheric rig, switched through a power sweep.",
+  "kill": "Switching a group causes power steps larger than the engine and propeller control can absorb, or the flame goes out at idle in spray on the water.",
+  "rights": "unknown",
+  "rights_note": "Fuel staging is old public practice. Specific hydrogen staging schemes may be patented, not searched. Needs a patent lawyer's check.",
+  "maturity": "ground demo",
+  "earliest_year": 2032,
+  "sources": [
+   {
+    "title": "Horikawa and co-workers, Hydrogen utilization: development of hydrogen fueled power generation technologies, Kawasaki Technical Review No. 182 (February 2021)",
+    "url": "https://global.kawasaki.com/en/corp/rd/magazine/182/pdf/n182en08.pdf",
+    "opened": true
+   },
+   {
+    "title": "Turns, An Introduction to Combustion (textbook)",
+    "url": "",
+    "opened": false
+   }
+  ],
+  "checker_note": "Kawasaki statement that the number of burning rings changes with hydrogen flow checked (opened). Links to deleted duplicate cards now point to their replacements."
+ },
+ {
+  "id": "TP-005",
+  "name": "Short combustor that uses hydrogen's fast burning",
+  "breakthrough": "Because gaseous hydrogen needs no evaporation and burns completely in a fraction of kerosene's time, the combustor can be made much shorter, which cuts NOx-forming time and saves length and weight.",
+  "serves": [
+   "H1"
+  ],
+  "parameter": "empty weight",
+  "today_limit": "Kerosene combustors must be long enough to evaporate droplets, mix, and finish burning soot and carbon monoxide, a few milliseconds of travel (est). On hydrogen that extra length only gives NOx more time to form.",
+  "mechanism": "Hydrogen reacts much faster than hydrocarbons and leaves no soot or carbon monoxide to burn out. Thermal NOx forms roughly in proportion to the time the gas spends above about 1,800 K (Zeldovich route, textbook), so halving the stay roughly halves NOx at the same temperature. A shorter combustor also shortens the shaft between compressor and turbine, which stiffens the rotor.",
+  "how": "Size the combustor for a stay of about 1 to 2 ms (est) against perhaps 3 to 5 ms for kerosene (est), and check that burning is complete with reacting flow simulation. Shorten the liner and its casing to suit.",
+  "depends_on": [
+   "TP-001 or TP-002",
+   "TP-017 turbine matching",
+   "a new engine design rather than a conversion"
+  ],
+  "status": "Compact combustion is a stated aim of micromix research (HYD-028; ENABLEH2 summary seen in a search result). We found no weighed example.",
+  "evidence": "study",
+  "gain": "Perhaps 5 to 15 kg less per engine (est) and roughly half the thermal NOx at the same flame temperature (est).",
+  "cargo_effect_kg": [
+   10,
+   30
+  ],
+  "limits": "Too short a combustor leaves hot streaks at the turbine entry, because there is less length to even out temperature. Liner cooling still needs room.",
+  "conflicts": "Hot streaks raise turbine blade temperature (TP-027, TP-029). Needs a new engine, so it does not fit the converted engine of TP-042.",
+  "our_side": "piggyback",
+  "prepare_now": "Keep engine length as a variable in the nacelle and boom layout.",
+  "free_test": "With a Cantera plug-flow model, predict NOx against residence time for hydrogen at turboprop combustor conditions, then compare its slope with the NOx correlation in a published micromix or LDI paper, read after the prediction is saved.",
+  "later_test": "A short sector rig run by an engine maker.",
+  "kill": "The temperature spread at the combustor exit stays above about 10% of the mean (est) unless the lost length is restored.",
+  "rights": "open",
+  "rights_note": "The physics is textbook and open. Particular short combustor designs may be patented. Needs a patent lawyer's check before copying any.",
+  "maturity": "idea",
+  "earliest_year": 2035,
+  "sources": [
+   {
+    "title": "Turns, An Introduction to Combustion (textbook)",
+    "url": "",
+    "opened": false
+   },
+   {
+    "title": "ENABLEH2: enabling cryogenic hydrogen-based CO2-free air transport, EU project 769241 (CORDIS)",
+    "url": "https://cordis.europa.eu/project/id/769241",
+    "opened": false
+   },
+   {
+    "title": "Older technology cards for hydrogen, including HYD-028 and HYD-029 (this repository)",
+    "url": "data/technologies/cards/hydrogen.json",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "TP-006",
+  "name": "Acoustic dampers and uneven injector spacing against combustion oscillation",
+  "breakthrough": "Tuned cavities on the liner and deliberately uneven injector groups stop a lean hydrogen combustor from building up a pressure oscillation that can crack its liner within hours.",
+  "serves": [
+   "H1"
+  ],
+  "parameter": "safety",
+  "today_limit": "A lean flame can feed energy into the chamber's sound waves when its heat release rises and falls in step with pressure (the Rayleigh criterion). Hydrogen flames are short and fast, so they respond at higher frequencies than kerosene flames and can excite sound patterns that kerosene combustors never had to suppress (est).",
+  "mechanism": "A Helmholtz resonator, a cavity with a neck like a bottle, absorbs sound near its tuned frequency by pumping air back and forth through the neck, where the motion loses energy. Spreading injector spacing or fuel split around the ring breaks the symmetry that lets a single spinning wave grow. Both lower the gain of the feedback loop between flame and sound.",
+  "how": "Compute the chamber's sound patterns with a low-order network model, fit two to six printed resonators tuned to the riskiest ones, purge them with a little cooling air, and use two or three different injector groups around the ring. Fast pressure sensors warn of growth in service.",
+  "depends_on": [
+   "TP-001 or TP-002",
+   "TP-004"
+  ],
+  "status": "Helmholtz dampers are used on low-NOx industrial gas turbines (Lieuwen and Yang, 2005, not opened). Kawasaki reports no strong oscillation in its 2 MW hydrogen micromix engine run (ICOPE 2021 abstract).",
+  "evidence": "measured, source not read",
+  "gain": "Allows lean, low-NOx hydrogen burning without liner damage.",
+  "cargo_effect_kg": null,
+  "limits": "Each damper works over a narrow band of frequencies and drifts as temperature changes the speed of sound. Each adds perhaps 0.5 to 2 kg (est).",
+  "conflicts": "Staging (TP-004) changes flame shape and so the frequencies, so dampers must be tuned for every staging mode.",
+  "our_side": "both",
+  "prepare_now": "Build a low-order acoustic model of an annular turboprop combustor in Python, so any burner we draw can be checked.",
+  "free_test": "Choose a published hydrogen or hydrogen-rich laboratory combustor that reports its geometry and measured unstable frequency. Predict the frequency from geometry with the low-order model, save it, then read the measurement.",
+  "later_test": "A combustor sector with dampers on a pressurised rig at an engine maker.",
+  "kill": "At some operating point the oscillation exceeds about 1 to 2% of mean pressure (est) and dampers within the space available cannot remove it.",
+  "rights": "open",
+  "rights_note": "Helmholtz resonators are 19th-century physics and open. Particular damper designs for combustors may be patented. Needs a patent lawyer's check.",
+  "maturity": "ground demo",
+  "earliest_year": 2032,
+  "sources": [
+   {
+    "title": "Lieuwen and Yang (editors), Combustion Instabilities in Gas Turbine Engines, AIAA (2005)",
+    "url": "",
+    "opened": false
+   },
+   {
+    "title": "Kawasaki and partners, engine demonstration of a 2 MW class dry low NOx micromix hydrogen combustor, ICOPE 2021 (abstract seen in a search result)",
+    "url": "https://www.jstage.jst.go.jp/article/jsmeicope/2021.15/0/2021.15_2021-0222/_article/-char/en",
+    "opened": false
+   }
+  ]
+ },
+ {
+  "id": "TP-007",
+  "name": "Hydrogen injection that tolerates very hot recuperated air",
+  "breakthrough": "Hydrogen is mixed with air so quickly and so close to the flame that the mixture never waits long enough to ignite by itself, even when a recuperator heats the air to about 800 to 900 K.",
+  "serves": [
+   "H1"
+  ],
+  "parameter": "turbine_fuel",
+  "today_limit": "Hydrogen ignites by itself at about 585 °C (858 K) at atmospheric pressure (textbook), and the delay before it ignites shortens as pressure and temperature rise. A recuperator (TP-021) can heat the combustor air close to that temperature, so any premixing passage becomes a place where the mixture can light early and burn the hardware.",
+  "mechanism": "The risk is set by two times: how long hydrogen and air stay mixed before they reach the flame, and the self-ignition delay at that temperature and pressure. If mixing happens within a small fraction of the delay, the mixture burns only where intended. Micromix and LDI already mix within millimetres, which at 50 to 100 m/s is well under a millisecond (est).",
+  "how": "At every design point, compute the self-ignition delay with Cantera at combustor inlet conditions and require the mixing time to be below about one tenth of it (est). Inject only at the burner face, keep fuel manifolds cooled and walled off from hot air, and avoid recirculating pockets in the air feed.",
+  "depends_on": [
+   "TP-001 or TP-002",
+   "TP-021 or TP-022",
+   "ENG-049 Cantera"
+  ],
+  "status": "NASA's hydrogen LDI flame-tube tests used inlet air up to about 810 K (1,000 °F) (abstract seen in a search result). We found no test of a recuperated hydrogen aircraft engine.",
+  "evidence": "study",
+  "gain": "Lets a hydrogen engine use recuperation, worth several percent of fuel (TP-021).",
+  "cargo_effect_kg": null,
+  "limits": "Hotter inlet air also raises flame temperature and NOx and makes flashback easier.",
+  "conflicts": "Recuperation and low NOx pull in opposite directions. Steam injection (TP-016) can help with both.",
+  "our_side": "ours",
+  "prepare_now": "Add a self-ignition check to our hydrogen engine model, so that every recuperated case reports its margin.",
+  "free_test": "Compute self-ignition delay for hydrogen-air at 16 bar and 850 K with two published reaction sets in Cantera, save the spread, then compare with a published shock-tube measurement near those conditions chosen before reading it.",
+  "later_test": "A recuperated-air burner rig at a university or engine maker.",
+  "kill": "The self-ignition delay at our conditions is shorter than any achievable mixing time, below about 0.1 ms (est).",
+  "rights": "open",
+  "rights_note": "Physics and published methods. Open.",
+  "maturity": "idea",
+  "earliest_year": 2035,
+  "sources": [
+   {
+    "title": "Marek, Smith and Kundu, Low emission hydrogen combustors for gas turbines using lean direct injection, AIAA paper 2005-3776 (NASA Glenn)",
+    "url": "https://ntrs.nasa.gov/citations/20050196674",
+    "opened": false
+   },
+   {
+    "title": "Turns, An Introduction to Combustion (textbook)",
+    "url": "",
+    "opened": false
+   }
+  ],
+  "checker_note": "Replaced a search-results link with the NASA record of AIAA paper 2005-3776, found by search (not opened)."
+ },
+ {
+  "id": "TP-008",
+  "name": "Ultraviolet sensing of the hydrogen flame inside the combustor",
+  "breakthrough": "Ultraviolet photodiodes looking into the combustor see the nearly invisible hydrogen flame directly, so the engine computer knows at once whether it is lit.",
+  "serves": [
+   "H1"
+  ],
+  "parameter": "safety",
+  "today_limit": "Hydrogen flames give almost no visible light and much less infrared than carbon fuels, because there is no glowing soot or carbon dioxide, so flame checks used on kerosene engines see a hydrogen flame poorly (est).",
+  "mechanism": "In a hydrogen flame, OH molecules form in excited states and give off ultraviolet light near 306 to 310 nm as they relax (chemiluminescence). Inside the combustor no sunlight enters, so a silicon carbide photodiode, which is blind to visible and infrared light, can watch that band directly. The signal falls as soon as the flame goes out, faster than any temperature reading. Fires outside the engine are watched by the two-band detectors of SC-004.",
+  "how": "Two ultraviolet photodiodes per combustor behind cooled sapphire windows, with built-in test lamps, wired to the engine computer for flame-out detection and relight logic.",
+  "depends_on": [
+   "SC-004 for fires outside the combustor",
+   "TP-011 light-off sequence"
+  ],
+  "status": "Ultraviolet flame detectors are sold for industrial hydrogen and gas plants (general industry practice; no product checked). We found no certified aircraft use.",
+  "evidence": "maker's claim",
+  "gain": "Detection of a hydrogen flame or of a flame-out within about a second (est).",
+  "cargo_effect_kg": null,
+  "limits": "The igniter's spark also emits ultraviolet, so the logic must ignore it during light-off. Windows next to hot gas foul and need cooling (est).",
+  "conflicts": "None found.",
+  "our_side": "both",
+  "prepare_now": "Reserve sensor ports and window positions on the combustor case.",
+  "free_test": "From a published OH emission spectrum of a hydrogen flame, predict the photodiode current through a sapphire window 0.1 m from the flame, save it, then compare with a published measurement of OH emission from a hydrogen burner.",
+  "later_test": "A bench test with a small hydrogen burner and a silicon carbide photodiode.",
+  "kill": "A published engine test shows the windows fouling or overheating within a service interval, or igniter signals that the logic cannot separate from flame.",
+  "rights": "open",
+  "rights_note": "Ultraviolet flame detection is decades old and open. Particular sensor products may be patented. We would buy, not copy.",
+  "maturity": "in service",
+  "earliest_year": 2030,
+  "sources": [
+   {
+    "title": "Turns, An Introduction to Combustion (textbook)",
+    "url": "",
+    "opened": false
+   }
+  ],
+  "checker_note": "Narrowed to flame sensing inside the combustor. The nacelle fire detection part repeated SC-004 and now lives there, with corrected solar-blind physics."
+ },
+ {
+  "id": "TP-010",
+  "name": "Choked-nozzle metering of warm hydrogen gas",
+  "breakthrough": "Hydrogen gas is metered through nozzles where it reaches the speed of sound, so the flow depends only on upstream pressure and temperature and cannot be shaken by pressure waves in the combustor.",
+  "serves": [
+   "H1"
+  ],
+  "parameter": "safety",
+  "today_limit": "Kerosene is metered as a dense liquid. Hydrogen gas at combustor pressure is hundreds of times less dense than kerosene (est), so the same energy needs much larger valves. With an ordinary valve, a pressure swing in the combustor changes the fuel flow, which can feed an oscillation (TP-006).",
+  "mechanism": "When the upstream pressure is more than about 1.9 times the downstream pressure (the critical ratio for a gas like hydrogen, textbook), the flow at the throat reaches the speed of sound. Disturbances downstream cannot then travel upstream through the throat, and mass flow is set by throat area times upstream pressure divided by the square root of upstream temperature. Measuring upstream pressure and temperature therefore gives the flow directly. The pumped liquid is kept above hydrogen's critical pressure, about 13 bar (textbook), while it warms, so it turns from a dense liquid into a gas without boiling and the nozzle always meets one phase.",
+  "how": "A servo valve sets the pressure ahead of one sonic nozzle per staging circuit, with supply pressure about twice the highest combustor pressure (est) and fast pressure and temperature sensors on each line.",
+  "depends_on": [
+   "HF-023 for supply pressure",
+   "TM-025 for warm gas",
+   "TP-004"
+  ],
+  "status": "Sonic nozzles are a standard way of measuring gas flow (international standard ISO 9300, not opened). Industrial turbines meter gaseous hydrogen (Kawasaki 2021, valve details not given).",
+  "evidence": "measured",
+  "gain": "Fuel flow is isolated from combustor pressure swings, and the meter has no moving parts.",
+  "cargo_effect_kg": null,
+  "limits": "Needs high supply pressure, which costs a little pump work (small with HF-023). Fuel temperature changes alter the flow, so temperature must be measured quickly.",
+  "conflicts": "Higher line pressure raises the consequence of a leak (HF-036).",
+  "our_side": "ours",
+  "prepare_now": "Include choked metering in our engine control simulation.",
+  "free_test": "In a lumped Python model, apply a 5% combustor pressure oscillation at 200 Hz (est) and compare fuel flow fluctuation through a choked nozzle and through a valve with a 20% pressure drop.",
+  "later_test": "A bench test with compressed air or nitrogen through printed sonic nozzles.",
+  "kill": "The supply pressure needed exceeds what the pump and lines can give safely.",
+  "rights": "open",
+  "rights_note": "Textbook gas dynamics and public measurement practice. Open.",
+  "maturity": "in service",
+  "earliest_year": 2030,
+  "sources": [
+   {
+    "title": "Horikawa and co-workers, Hydrogen utilization: development of hydrogen fueled power generation technologies, Kawasaki Technical Review No. 182 (February 2021)",
+    "url": "https://global.kawasaki.com/en/corp/rd/magazine/182/pdf/n182en08.pdf",
+    "opened": true
+   },
+   {
+    "title": "Turns, An Introduction to Combustion (textbook)",
+    "url": "",
+    "opened": false
+   }
+  ],
+  "checker_note": "Took over the supercritical-warming point from the deleted TP-009, which otherwise repeated HF-023."
+ },
+ {
+  "id": "TP-011",
+  "name": "Purged, timed light-off on hydrogen gas",
+  "breakthrough": "Each start or relight purges the engine with air, admits a measured small hydrogen flow, and shuts it off within a fixed time unless a flame is confirmed, so unburnt hydrogen can never gather in the engine.",
+  "serves": [
+   "H1"
+  ],
+  "parameter": "operations",
+  "today_limit": "At start there is no exhaust heat to warm the fuel, and hydrogen gathered in the combustor or exhaust before ignition can burn violently when it lights (a hard start).",
+  "mechanism": "Hydrogen needs very little energy to ignite, about 0.02 mJ against roughly 0.2 to 0.3 mJ for hydrocarbon vapours (textbook), so lighting is easy if the mixture is right. The danger is quantity, so the sequence limits how much hydrogen enters before flame is proven, and an air purge clears any left from a failed attempt. Gas from a small electric vaporiser gives a single-phase flow from the first second.",
+  "how": "Starter turns the engine, air purge of several combustor volumes, one staging circuit opened with a small gas flow from an electric vaporiser of a few kW (est), spark, flame confirmed by ultraviolet sensors (TP-008) within a set time (for example 2 s, est), otherwise shut off and purge again. Once the exhaust is hot, switch to the exhaust-heated path (TM-025).",
+  "depends_on": [
+   "TP-008",
+   "TP-010",
+   "TM-025",
+   "battery or ground power for the vaporiser"
+  ],
+  "status": "Industrial gas turbines on gas fuel purge before every light-off (common practice). Rolls-Royce ran a converted AE 2100-A turboprop engine on hydrogen gas in 2022 (Rolls-Royce press release; start details not given).",
+  "evidence": "measured",
+  "gain": "Safe starts and in-flight relights on hydrogen.",
+  "cargo_effect_kg": null,
+  "limits": "Purging takes seconds, which delays an in-flight relight after a flame-out. The vaporiser needs power from the battery or the other engine.",
+  "conflicts": "None found.",
+  "our_side": "ours",
+  "prepare_now": "Write the start and relight sequence and its fault tree for H1.",
+  "free_test": "A simple Python model of hydrogen filling the combustor and exhaust for each fault in the sequence, reporting the largest unburnt hydrogen mass and comparing it with a limit we set before running.",
+  "later_test": "Start trials on a small hydrogen-fuelled turbine at a laboratory.",
+  "kill": "Some branch of the fault tree lets more hydrogen than the set limit reach the exhaust before shut-off, and no added check closes it.",
+  "rights": "open",
+  "rights_note": "Purge-before-light-off is long-standing public practice. Open.",
+  "maturity": "ground demo",
+  "earliest_year": 2032,
+  "sources": [
+   {
+    "title": "Rolls-Royce press release, Rolls-Royce and easyJet set new aviation world first with successful hydrogen engine run (28 November 2022)",
+    "url": "https://www.rolls-royce.com/media/press-releases/2022/28-11-2022-rr-and-easyjet-set-new-aviation-world-first-with-successful-hydrogen-engine-run.aspx",
+    "opened": true
+   },
+   {
+    "title": "Turns, An Introduction to Combustion (textbook)",
+    "url": "",
+    "opened": false
+   }
+  ],
+  "checker_note": "Links to deleted duplicate cards now point to the cards that replaced them."
+ },
+ {
+  "id": "TP-013",
+  "name": "Hydrogen-cooled intercooler between compressor sections",
+  "breakthrough": "Cold hydrogen cools the air between the low- and high-pressure compressors, so the second compressor needs less work and the engine burns about 2 to 4% less fuel.",
+  "serves": [
+   "H1"
+  ],
+  "parameter": "turbine_fuel",
+  "today_limit": "Compressing hot air takes more work than compressing cool air. A kerosene turboprop could only intercool with a large air-to-air cooler, whose drag and weight cancel the gain.",
+  "mechanism": "For a given pressure ratio, compressor work is proportional to the absolute temperature of the air entering it. Removing heat between stages lowers the entry temperature of the later stages, so less turbine work goes to compression and more reaches the propeller. With hydrogen the removed heat is not lost: it warms the fuel and returns in the combustor. At the start of cruise one engine's hydrogen can take about 70 kW warming from 20 to 300 K (est), enough to cool about 3 kg/s of air by about 20 K (est). Because the heat taken from the air goes into the fuel and enters the combustor with it, the cooler air leaving the compressor does not have to be made up with extra fuel, which is the drawback when an intercooler dumps its heat overboard.",
+  "how": "Split the compressor into a low- and a high-pressure section with a compact exchanger between them. Use an intermediate gas loop such as helium (est) so air never touches surfaces cold enough to freeze its moisture, and so a hydrogen leak cannot pass straight into the engine air.",
+  "depends_on": [
+   "HF-023",
+   "TM-025 (warms the fuel further)",
+   "HF-038",
+   "a new or heavily changed engine"
+  ],
+  "status": "ENABLEH2 studied intercooling with liquid hydrogen as the cold sink, and Chalmers researchers estimated about 8% better fuel burn from intercooling, micromix and exhaust recuperation together for a turbofan (CORDIS and Chalmers summaries seen in a search result). Not built.",
+  "evidence": "study",
+  "gain": "About 2 to 4% less fuel at cruise (est), on top of TM-025.",
+  "cargo_effect_kg": [
+   20,
+   100
+  ],
+  "limits": "Heat removal is capped by the hydrogen flow, which is small at low power. Frost blocks the air path if surfaces are too cold. Pressure loss through the exchanger eats into the gain.",
+  "conflicts": "Uses the same cold that TP-014 and TP-015 want. Lower compressor exit temperature helps a recuperator (TP-021). Range in kg: H1 gains about 30 kg per 1% less fuel (AP-026: 300 kg for 10%), minus 10 to 20 kg of exchanger per engine (est). Pod skin cooling (TM-035) wants the same hydrogen cold, so each kilowatt can be spent only once.",
+  "our_side": "piggyback",
+  "prepare_now": "Add an intercooler option to our pyCycle hydrogen model.",
+  "free_test": "With pyCycle, predict the intercooling gain the Chalmers and ENABLEH2 work reports for its engine before reading the figure, then run the same change on our turboprop.",
+  "later_test": "None planned. An engine maker would run it.",
+  "kill": "At turboprop size, exchanger pressure loss and weight cancel the gain in the model.",
+  "rights": "unknown",
+  "rights_note": "Intercooling is old public art (for example the WR-21 marine engine). Hydrogen-cooled versions may be patented by engine makers, not searched. Needs a patent lawyer's check.",
+  "maturity": "idea",
+  "earliest_year": 2035,
+  "sources": [
+   {
+    "title": "ENABLEH2: enabling cryogenic hydrogen-based CO2-free air transport, EU project 769241 (CORDIS)",
+    "url": "https://cordis.europa.eu/project/id/769241",
+    "opened": false
+   },
+   {
+    "title": "Rompokos and co-workers, Synergistic technology combinations for future commercial aircraft using liquid hydrogen, J. Eng. Gas Turbines Power (2021)",
+    "url": "https://research.chalmers.se/en/publication/524556",
+    "opened": false
+   }
+  ],
+  "checker_note": "Mechanism now explains why a hydrogen-cooled intercooler avoids the extra fuel that a normal intercooler needs. Conflict with TM-035 added. TM-027 in thermal.json repeats this card. Links to deleted duplicate cards now point to their replacements. Cargo range recomputed: 2 to 4% less fuel at about 30 kg per 1% for H1, minus 20 to 40 kg of exchangers for two engines."
+ },
+ {
+  "id": "TP-014",
+  "name": "Turbine cooling air chilled by hydrogen",
+  "breakthrough": "Air taken from the compressor to cool the turbine blades is chilled by hydrogen first, so less of it is needed, or the turbine can run hotter.",
+  "serves": [
+   "H1"
+  ],
+  "parameter": "turbine_fuel",
+  "today_limit": "Air taken from the compressor exit at several hundred °C cools the first turbine stage. It bypasses the combustor and does less work, so each percent of core air used costs perhaps 0.5 to 1% of fuel (est).",
+  "mechanism": "Blade metal settles at a temperature between the hot gas and its coolant. Cooler coolant gives the same blade life with less coolant flow, or a hotter gas with the same flow. The heat taken from the cooling air passes into the hydrogen and returns to the cycle in the combustor.",
+  "how": "A small hydrogen-to-air exchanger in the line feeding the first nozzle and blades, lowering coolant temperature by about 100 to 150 K (est), through an intermediate loop or double walls so that a leak can never send hydrogen into the turbine cooling passages.",
+  "depends_on": [
+   "HF-038",
+   "TM-025",
+   "HF-036"
+  ],
+  "status": "Cooling the cooling air is a studied idea for kerosene engines (general literature, not opened). Hydrogen heat management work such as ENABLEH2 lists engine cooling as a use for the fuel's cold (CORDIS summary seen in a search result). We found no engine test.",
+  "evidence": "study",
+  "gain": "About 1 to 3% less fuel (est).",
+  "cargo_effect_kg": [
+   20,
+   80
+  ],
+  "limits": "A leak would be next to the hottest parts of the engine. Hydrogen flow is small at low power.",
+  "conflicts": "Competes with TP-013 and TP-015 for the cold. Rival of TP-027, which removes cooling air altogether. Pod skin cooling (TM-035) wants the same cold.",
+  "our_side": "piggyback",
+  "prepare_now": "Carry the cooling air share as an input in our engine model.",
+  "free_test": "With pyCycle, compute fuel use against cooling air share for a CT7-class engine, after first checking the model against the CT7-9D's published 0.416 lb/hp/h at 15,000 ft (AP-021).",
+  "later_test": "None planned.",
+  "kill": "The safety analysis cannot accept a hydrogen exchanger in the turbine cooling circuit.",
+  "rights": "unknown",
+  "rights_note": "Not searched. Engine makers may hold patents on hydrogen-cooled cooling air. Needs a patent lawyer's check.",
+  "maturity": "idea",
+  "earliest_year": 2035,
+  "sources": [
+   {
+    "title": "ENABLEH2: enabling cryogenic hydrogen-based CO2-free air transport, EU project 769241 (CORDIS)",
+    "url": "https://cordis.europa.eu/project/id/769241",
+    "opened": false
+   },
+   {
+    "title": "AP-021: engine and cruise height, CT7-9C fuel model (this repository)",
+    "url": "analysis/AP-021_engine-and-altitude/README.md",
+    "opened": true
+   }
+  ],
+  "checker_note": "Added TM-035 to the cards that compete for the same hydrogen cold. Links to deleted duplicate cards now point to their replacements."
+ },
+ {
+  "id": "TP-015",
+  "name": "Gearbox and bearing oil cooled by the hydrogen fuel",
+  "breakthrough": "Hydrogen takes the heat from the gearbox and bearing oil, so the air-cooled oil cooler, its inlet and its drag can be removed.",
+  "serves": [
+   "H1"
+  ],
+  "parameter": "drag",
+  "today_limit": "A turboprop's reduction gearbox and bearings turn about 1.5 to 2.5% of shaft power into heat in the oil (est), about 20 to 35 kW per engine at takeoff. It usually leaves through an air cooler with its own inlet and duct, which add drag.",
+  "mechanism": "Many kerosene turbine engines already cool their oil with fuel (common practice). Hydrogen can absorb far more: about 70 kW per engine at the start of cruise, warming to 300 K (est), more than the oil heat. The oil heat then also warms the fuel, a small extra gain.",
+  "how": "A double-walled fuel-oil exchanger with a vented, monitored gap between hydrogen and oil, so a leak in either wall is detected and the fluids cannot mix. A bypass valve keeps oil above its pour point, since the hydrogen enters very cold.",
+  "depends_on": [
+   "HF-023",
+   "HF-036",
+   "HF-038"
+  ],
+  "status": "Fuel-cooled oil coolers are common on kerosene turbine engines (general knowledge, not checked for the CT7). We found no test with hydrogen.",
+  "evidence": "idea",
+  "gain": "Removes the oil cooler drag, perhaps 0.5 to 1% of aircraft drag (est), and 5 to 10 kg of cooler per engine (est).",
+  "cargo_effect_kg": [
+   25,
+   60
+  ],
+  "limits": "At idle on the water, hydrogen flow is small and may not carry all the oil heat, so a small backup air cooler or a time limit is needed.",
+  "conflicts": "Competes with TP-013 and TP-014 for the cold. Range in kg uses 1% less drag for about 35 to 40 kg of cargo. Pod skin cooling (TM-035) wants the same cold.",
+  "our_side": "ours",
+  "prepare_now": "In the H1 nacelle drawing, leave out the main oil-cooler inlet but reserve space for a small backup duct.",
+  "free_test": "A Python energy balance over the whole benchmark mission, phase by phase from taxi to descent, comparing oil heat with the hydrogen's capacity at the power settings of AP-025.",
+  "later_test": "A bench exchanger with liquid nitrogen and hot oil.",
+  "kill": "In some phase longer than about 10 minutes (est), oil heat exceeds what the hydrogen can take.",
+  "rights": "open",
+  "rights_note": "Fuel-oil heat exchangers are old public art. Specific double-wall designs may be patented. Needs a patent lawyer's check.",
+  "maturity": "idea",
+  "earliest_year": 2032,
+  "sources": [
+   {
+    "title": "AP-025: when would hydrogen beat kerosene? (this repository)",
+    "url": "analysis/AP-025_propulsion-crossover/README.md",
+    "opened": true
+   },
+   {
+    "title": "Brewer, Hydrogen Aircraft Technology, CRC Press (1991)",
+    "url": "",
+    "opened": false
+   }
+  ],
+  "checker_note": "Added TM-035 to the cards that compete for the same hydrogen cold. Links to deleted duplicate cards now point to their replacements."
+ },
+ {
+  "id": "TP-016",
+  "name": "Steam injection using water recovered from hydrogen exhaust",
+  "breakthrough": "Part of the water in hydrogen exhaust is condensed, boiled back to steam with exhaust heat and injected into the combustor, which cuts NOx sharply and raises shaft power per kg of fuel.",
+  "serves": [
+   "H1"
+  ],
+  "parameter": "turbine_fuel",
+  "today_limit": "Water injection against NOx, or for extra power, needs a tank of pure water (HYD-029, ENG-010), which is heavy. Kerosene exhaust carries little water, so recovering it needs a large condenser (ENG-011).",
+  "mechanism": "Burning 1 kg of hydrogen makes 9 kg of water, about 0.075 kg per MJ, against about 0.029 kg per MJ for kerosene (est, from the chemistry), so hydrogen exhaust carries about 2.6 times more water per unit of energy. Steam in the combustor lowers the peak flame temperature, which cuts NOx, and adds mass flow through the turbine for little compression work, because the water is pumped as a liquid. The exhaust heat that boils the water comes back as turbine work, as in the steam-injected Cheng cycle (ENG-012).",
+  "how": "A condenser after the power turbine, cooled by ram air or by cold hydrogen, a water separator, a pump, an exhaust-heated evaporator and steam lines to the combustor. Pratt & Whitney's version also sends steam to an intercooler between the compressors.",
+  "depends_on": [
+   "ENG-011",
+   "ENG-012",
+   "TP-013",
+   "TP-001 or TP-002"
+  ],
+  "status": "Pratt & Whitney's HySIITE project, funded by ARPA-E (US$3.8 million from 2022 according to a DOE document, not opened), reports a 99.3% NOx reduction and up to 35% better energy efficiency; the AIN article of January 2025 (opened) does not name the baseline. It says the technology may not be ready to commercialise until about 2050.",
+  "evidence": "maker's claim",
+  "gain": "Up to 35% claimed, baseline not stated. For our slow turboprop, perhaps 5 to 15% less fuel before condenser weight and drag (est).",
+  "cargo_effect_kg": [
+   0,
+   400
+  ],
+  "limits": "The condenser must reject a lot of heat to air, which costs drag and weight, worst on a hot day. Water freezes when parked at cold airports. Salt must be kept out of the water loop.",
+  "conflicts": "Condenser drag and weight. Competes with TM-025 and TP-021 for exhaust heat. Range in kg: H1 gains about 30 kg per 1% less fuel (AP-026: 300 kg for 10%), net of condenser (est).",
+  "our_side": "piggyback",
+  "prepare_now": "Keep a ram-air duct option and nacelle volume in H1 layout studies, without committing to it.",
+  "free_test": "Build a steam-injected hydrogen turboprop cycle in pyCycle and first predict the power gain per kg of steam for a published Cheng-cycle industrial engine (ENG-012) before reading it.",
+  "later_test": "None planned. This is engine-maker work.",
+  "kill": "The condenser for our engine weighs and drags more than the fuel it saves on the benchmark trip.",
+  "rights": "unknown",
+  "rights_note": "RTX may hold patents on HySIITE, none searched. The Cheng steam-injected cycle dates from the 1970s, so its patents have expired by age. Open route: a Cheng-type cycle with water recovered from exhaust, leaving out any features RTX claims. Needs a patent lawyer's check.",
+  "maturity": "lab",
+  "earliest_year": 2040,
+  "sources": [
+   {
+    "title": "AIN, Pratt & Whitney hydrogen engine project shows promise of steam injection (28 January 2025); most of the article is for members only",
+    "url": "https://ainonline.com/aviation-news/futureflight/2025-01-28/pratt-whitney-hydrogen-engine-projects-shows-promise-steam",
+    "opened": true
+   },
+   {
+    "title": "US Department of Energy, CX-026091: Pratt and Whitney, Hydrogen Steam Injected Intercooled Turbine Engine (HySIITE), 2022",
+    "url": "https://www.energy.gov/sites/default/files/2022-07/CX-026091.pdf",
+    "opened": false
+   },
+   {
+    "title": "Aviation Week, Pratt outlines hydrogen steam-injection engine concept",
+    "url": "https://aviationweek.com/aerospace/aircraft-propulsion/pratt-outlines-hydrogen-steam-injection-engine-concept",
+    "opened": false
+   },
+   {
+    "title": "Water injection with a 100% hydrogen fuel nozzle (OSTI report 2397214)",
+    "url": "https://www.osti.gov/servlets/purl/2397214",
+    "opened": false
+   },
+   {
+    "title": "Older technology cards for engines (this repository)",
+    "url": "data/technologies/cards/engines.json",
+    "opened": true
+   }
+  ],
+  "checker_note": "AIN article opened: 99.3% and 35% confirmed, but it names no baseline, so 'against geared turbofans' was removed. Links to deleted duplicate cards now point to their replacements."
+ },
+ {
+  "id": "TP-017",
+  "name": "Turbine re-matched for steam-rich hydrogen combustion gas",
+  "breakthrough": "The turbine's flow areas and blade angles are redesigned for hydrogen's combustion gas, which carries more energy per kg, so the engine gets more shaft work from the same turbine entry temperature.",
+  "serves": [
+   "H1"
+  ],
+  "parameter": "turbine_fuel",
+  "today_limit": "A converted engine keeps turbine nozzles sized for kerosene's gas. Hydrogen's gas has about 2.6 times more water vapour per unit of energy (est), a higher heat capacity and a lower molecular weight, so it flows and expands differently and the engine runs away from its best operating line (est).",
+  "mechanism": "Water vapour holds about twice as much heat per kg per degree as nitrogen (textbook), so the gas gives up more energy for each degree it cools through the turbine. With nozzles resized to pass the new flow at the right pressure ratio, the turbine extracts more work per kg of air at the same entry temperature, perhaps 1 to 3% more shaft efficiency (est). The steam also carries heat into the blades faster, which cooling design must allow for.",
+  "how": "Compute hydrogen combustion gas properties with NASA CEA (ENG-050) or Cantera, rematch nozzle throat areas in a pyCycle model, and recheck blade cooling with the higher heat transfer from the gas.",
+  "depends_on": [
+   "ENG-050",
+   "ENG-051",
+   "TP-027 or TP-029"
+  ],
+  "status": "Hydrogen turbine cycle studies account for the changed gas (for example the MDPI PW127 hydrogen study, not opened by us). We found no tested rematched turboprop turbine.",
+  "evidence": "study",
+  "gain": "About 1 to 3% better shaft efficiency (est).",
+  "cargo_effect_kg": [
+   30,
+   90
+  ],
+  "limits": "More steam also speeds oxidation of coatings and ceramics (TP-028). A converted engine cannot change its nozzles freely.",
+  "conflicts": "TP-028. A changed turbine needs its own certification. Range in kg: H1 gains about 30 kg per 1% less fuel (AP-026: 300 kg for 10%).",
+  "our_side": "ours",
+  "prepare_now": "Add hydrogen combustion gas properties to our engine model.",
+  "free_test": "With CEA, compute turbine work per kg for kerosene and hydrogen gas at the same entry temperature and pressure ratio, save it, then compare with the change reported in a published hydrogen cycle study.",
+  "later_test": "None planned.",
+  "kill": "The model shows under 0.5% gain once cooling penalties are included.",
+  "rights": "open",
+  "rights_note": "Thermodynamics and public methods. Open.",
+  "maturity": "idea",
+  "earliest_year": 2034,
+  "sources": [
+   {
+    "title": "Hydrogen PW127-class turboprop cycle study in the MDPI journal Hydrogen, volume 7, issue 2, article 74, as read in our propulsion report",
+    "url": "https://www.mdpi.com/2673-4141/7/2/74",
+    "opened": false
+   },
+   {
+    "title": "Older technology cards for engines (this repository)",
+    "url": "data/technologies/cards/engines.json",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "TP-020",
+  "name": "Separate hydrogen and kerosene passages for a dual-fuel engine",
+  "breakthrough": "Each fuel nozzle carries its own hydrogen and kerosene passages, so the engine can switch fuel in flight, for example for a kerosene reserve or at airports with no hydrogen.",
+  "serves": [
+   "H1"
+  ],
+  "parameter": "supply",
+  "today_limit": "No certified turboprop burns both fuels. One passage cannot serve both: hydrogen needs large gas passages and kerosene needs small liquid atomisers.",
+  "mechanism": "The switch moves flow from one circuit to the other in steps, keeping total heat release steady so turbine temperature does not jump. Hydrogen lights so easily that the flame stays anchored while kerosene is reduced. Switching back needs the kerosene atomisers warm and wetted first. Unused kerosene passages are purged with air to stop coking.",
+  "how": "A concentric nozzle with micromix or LDI hydrogen holes around a central kerosene atomiser, or alternating hydrogen and kerosene injectors around the ring, with two fuel controls under one engine computer.",
+  "depends_on": [
+   "TP-001 or TP-002",
+   "TP-010"
+  ],
+  "status": "A NACA B-57 bomber took off on jet fuel and switched one engine to hydrogen in flight in 1957 (NASA, not opened). Industrial turbines run on gas and liquid fuel with dual-fuel nozzles (common practice).",
+  "evidence": "measured",
+  "gain": "Flexibility: flights without hydrogen at the island, or a kerosene reserve.",
+  "cargo_effect_kg": null,
+  "limits": "Two fuel systems weigh more, and neither burner is at its best. The switch is a risky moment for flame-out or flashback. AP-025 found that a kerosene reserve carries about 130 kg less than all-hydrogen with breakthrough parts, so this card is for flexibility rather than cargo.",
+  "conflicts": "Rival of all-hydrogen burners. Works against the AP-025 finding on the kerosene reserve.",
+  "our_side": "piggyback",
+  "prepare_now": "Keep a kerosene line route as an option in the H1 layout.",
+  "free_test": "From heat release, predict the fuel flow ratio needed at constant power when switching, save it, then read the 1957 B-57 report's account of the switch.",
+  "later_test": "One hundred fuel switches on a combustor rig, as proposed in our propulsion summary.",
+  "kill": "More than about 1 switch in 100 on a rig causes flame-out or turbine over-temperature (est threshold).",
+  "rights": "open",
+  "rights_note": "The 1957 work is public, and dual-fuel nozzles are old public art. Newer nozzle designs may be patented. Needs a patent lawyer's check.",
+  "maturity": "flown",
+  "earliest_year": 2034,
+  "sources": [
+   {
+    "title": "NASA, the 1957 B-57 flights with one engine switched to liquid hydrogen",
+    "url": "https://www.nasa.gov/?p=551465",
+    "opened": false
+   },
+   {
+    "title": "NACA and NASA report on the B-57 hydrogen flight tests",
+    "url": "https://ntrs.nasa.gov/citations/19680068699",
+    "opened": false
+   },
+   {
+    "title": "AP-025: when would hydrogen beat kerosene? (this repository)",
+    "url": "analysis/AP-025_propulsion-crossover/README.md",
+    "opened": true
+   },
+   {
+    "title": "Propulsion think tank summary (this repository)",
+    "url": "docs/research/propulsion-think-tank/README.md",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "TP-021",
+  "name": "Foil recuperator sized for cruise power",
+  "breakthrough": "A recuperator built from thin folded metal foil, like those on industrial microturbines, returns exhaust heat to the compressed air and cuts fuel use by about 15 to 25% at our cruise power.",
+  "serves": [
+   "K2",
+   "H1"
+  ],
+  "parameter": "turbine_fuel",
+  "today_limit": "A simple turboprop throws its exhaust heat away, and its efficiency falls at part power. The Sea Duck starts cruise at about 600 kW per engine, under half of takeoff power (est, AP-025 model run). Older recuperators were heavy: a 1977 US study expected 50 to 60% more engine weight for 22% less fuel at 60% power (ENG-013).",
+  "mechanism": "Hot exhaust flows past thin walls with compressed air on the other side, so the air reaches the combustor hotter and needs less fuel. The gain is largest at low pressure ratio and part power, where exhaust is much hotter than compressor exit air. In a primary-surface design the separating sheet itself is the heat transfer surface, folded into fine passages without brazed fins, which saves weight and joints.",
+  "how": "Stainless or nickel foil about 0.1 mm thick (est), pressed into corrugations and welded at the edges into air cells, stacked in a ring around the exhaust. Aim for an effectiveness of about 0.85, meaning 85% of the possible heat is passed across (est), and a total pressure loss of 4 to 6% (est).",
+  "depends_on": [
+   "ENG-013 (recuperated turboshaft, older card)",
+   "TP-024 variable nozzle",
+   "TP-034 wash scheduling",
+   "TP-007 for the hydrogen version"
+  ],
+  "status": "A 5,500 hp class regenerative turboprop test engine by Allison, the basis of its T78 programme, showed 36% lower specific fuel consumption at its cruise test point than production turboprops without regenerators (SAE 640429 abstract, search summary, not opened). The T78 itself ran to 85% of rated power by 1965 and was not produced (Wikipedia, search summary). The AGT1500 gas turbine of about 1,100 kW in the M1 tank is recuperated (Wikipedia, not opened). Primary-surface recuperators are used on industrial microturbines (general knowledge, not checked).",
+  "evidence": "measured",
+  "gain": "15 to 25% less fuel at cruise power (est), for 40 to 60% more engine weight with older designs and perhaps 25 to 35% with foil (est).",
+  "cargo_effect_kg": [
+   150,
+   600
+  ],
+  "limits": "Thin foil cracks from repeated heating and cooling, worst during fast throttle changes. Salt and soot block fine passages. The exchanger takes a lot of nacelle volume.",
+  "conflicts": "Raises combustor entry temperature, which raises NOx and, on hydrogen, self-ignition risk (TP-007). Its gain falls as pressure ratio rises (TP-025). Rival of TP-022 and TP-023. Range in kg: K1 gains about 38 kg per 1% less fuel (AP-026: 379 kg for 10%), minus 180 to 440 kg of added engine weight for both engines (est).",
+  "our_side": "both",
+  "prepare_now": "Keep nacelle length and exhaust duct shape open so a ring recuperator could fit, and carry it as an option in the K2 model.",
+  "free_test": "With pyCycle, predict the 1977 US study's fuel saving at 60% power from its stated cycle before reading its figure, then run our CT7-class case.",
+  "later_test": "A printed foil cell in the exhaust of a small used turbine with salt spray, recording pressure loss over 20 hours (the ENG-013 test).",
+  "kill": "Foil cells crack within a few thousand simulated flight cycles (est), or salt raises pressure loss by half within one maintenance interval.",
+  "rights": "unknown",
+  "rights_note": "Recuperators and primary-surface designs date from the 1960s to 1990s, so early patents have expired by age. Newer foil and printed designs may be patented. Needs a patent lawyer's check.",
+  "maturity": "in service",
+  "earliest_year": 2033,
+  "sources": [
+   {
+    "title": "US regenerative turboshaft engine study, 1977 (NASA report server)",
+    "url": "https://ntrs.nasa.gov/api/citations/19770011211/downloads/19770011211.pdf",
+    "opened": false
+   },
+   {
+    "title": "Allison T78 regenerative turboprop paper, SAE 640429 (1964); catalogue listing only, not loaded",
+    "url": "https://saemobilus.sae.org/content/640429/",
+    "opened": false
+   },
+   {
+    "title": "Wikipedia, Honeywell AGT1500",
+    "url": "https://en.wikipedia.org/wiki/Honeywell_AGT1500",
+    "opened": false
+   },
+   {
+    "title": "Propulsion think tank, part 2: power conversion and motors (this repository)",
+    "url": "docs/research/propulsion-think-tank/2-power-conversion-and-motors.md",
+    "opened": true
+   },
+   {
+    "title": "Older technology cards for engines (this repository)",
+    "url": "data/technologies/cards/engines.json",
+    "opened": true
+   },
+   {
+    "title": "Wikipedia, Allison T78",
+    "url": "https://en.wikipedia.org/wiki/Allison_T78",
+    "opened": false
+   }
+  ],
+  "checker_note": "The 36% result belongs to a 5,500 hp-class test engine that led to the T78, not to the T78; the T78 was never produced. Status corrected from a search."
+ },
+ {
+  "id": "TP-022",
+  "name": "Rotating ceramic regenerator from 1960s car turbines",
+  "breakthrough": "A slowly turning disc of porous ceramic carries heat from the exhaust side to the air side, recovering most of the exhaust heat in a small volume.",
+  "serves": [
+   "K2",
+   "H1"
+  ],
+  "parameter": "turbine_fuel",
+  "today_limit": "Fixed recuperators need a large surface, and their weight is why they lost in aircraft (TP-021).",
+  "mechanism": "Exhaust heats the disc's fine honeycomb channels as it flows through one half. The disc turns slowly into the cold compressed air, which picks up the stored heat. Each channel serves both streams in turn, so the disc packs a very large surface into a small volume. Ceramic that barely expands with heat, such as cordierite or glass-ceramic, survives the temperature swings.",
+  "how": "One or two discs about 0.4 to 0.6 m across (est) beside the engine, turned by a small gear, with rubbing seals between the high-pressure air and the low-pressure exhaust.",
+  "depends_on": [
+   "TP-024",
+   "seal materials",
+   "TP-033 to keep salt out"
+  ],
+  "status": "Chrysler's turbine cars, about 50 of which were lent to the public from 1963 to 1966, used rotating regenerators (Wikipedia, not opened). The US automotive gas turbine programmes of the 1980s used ceramic regenerators (general knowledge, not checked). None has flown that we know of.",
+  "evidence": "measured",
+  "gain": "Fuel savings like TP-021's (est), possibly in less volume.",
+  "cargo_effect_kg": [
+   150,
+   600
+  ],
+  "limits": "Seals leak some compressed air into the exhaust and wear. Our compressor delivers about 16 bar if it matches the newest turboprop (GE Catalyst datasheet), far above the few bar of car turbines (est), so leakage would be harder to stop.",
+  "conflicts": "Rival of TP-021. Salt and soot clog the matrix. Range in kg as TP-021 (est).",
+  "our_side": "both",
+  "prepare_now": "Same nacelle provision as TP-021.",
+  "free_test": "Predict regenerator effectiveness with the standard effectiveness and transfer-unit method for a published Chrysler or 1980s regenerator geometry, save it, then read the measured effectiveness.",
+  "later_test": "A small printed or bought ceramic disc in a model turbine's exhaust.",
+  "kill": "Published or rig data show seal leakage above about 5% of air flow at 16 bar (est threshold).",
+  "rights": "expired",
+  "rights_note": "Chrysler and Ford regenerator patents from the 1950s and 1960s have expired by age. Later seal designs may be patented. Needs a patent lawyer's check.",
+  "maturity": "ground demo",
+  "earliest_year": 2036,
+  "sources": [
+   {
+    "title": "Wikipedia, Chrysler turbine engines",
+    "url": "https://en.wikipedia.org/wiki/Chrysler_turbine_engines",
+    "opened": false
+   },
+   {
+    "title": "GE Aerospace, Catalyst advanced turboprop engine datasheet (2023)",
+    "url": "https://www.geaerospace.com/sites/default/files/GECatalyst-Datasheet.pdf",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "TP-023",
+  "name": "Intercooled and recuperated turboprop",
+  "breakthrough": "Cooling the air partway through compression and recovering exhaust heat together keep fuel use per kWh nearly flat from full power down to cruise power.",
+  "serves": [
+   "K2",
+   "H1"
+  ],
+  "parameter": "turbine_fuel",
+  "today_limit": "Recuperation alone helps less as pressure ratio rises, because compressor exit air gets hot and close to exhaust temperature.",
+  "mechanism": "Intercooling lowers both compressor work and compressor exit temperature, so the recuperator has a wider temperature gap to use. Together they let an engine of moderate pressure ratio reach high efficiency. On kerosene the intercooler must dump heat to air; on hydrogen it can use the fuel (TP-013).",
+  "how": "A two-spool core with an intercooler between the spools, a recuperator in the exhaust, and a variable power turbine nozzle (TP-024) to hold temperatures at part power.",
+  "depends_on": [
+   "TP-013",
+   "TP-021",
+   "TP-024"
+  ],
+  "status": "Rolls-Royce's WR-21, a 25 MW intercooled and recuperated marine engine, entered service on UK Type 45 destroyers. The same article reports power failures in warm seas that were linked to the intercooler system (Wikipedia, not opened).",
+  "evidence": "measured, source not read",
+  "gain": "Perhaps 20 to 30% less fuel at cruise against a simple turboprop (est), for more weight and volume than TP-021.",
+  "cargo_effect_kg": [
+   100,
+   650
+  ],
+  "limits": "Two exchangers add weight and, with an air-cooled intercooler, drag at 150 kt. Heat cycling cracks thin walls.",
+  "conflicts": "Rival of TP-021 and TP-022. Drag for the kerosene version. Range in kg: K1 gains about 38 kg per 1% less fuel (AP-026: 379 kg for 10%), net of exchanger weight (est).",
+  "our_side": "piggyback",
+  "prepare_now": "Model the cycle in pyCycle beside TP-021.",
+  "free_test": "With pyCycle, predict the shape of the WR-21's published part-power fuel curve from its basic cycle data, save it, then compare.",
+  "later_test": "None planned.",
+  "kill": "With realistic exchanger weights, pyCycle shows no cargo gain over TP-021 alone.",
+  "rights": "unknown",
+  "rights_note": "The WR-21 dates from the 1990s, so its early patents should have expired, but none was checked. Needs a patent lawyer's check.",
+  "maturity": "in service",
+  "earliest_year": 2038,
+  "sources": [
+   {
+    "title": "Wikipedia, Rolls-Royce WR-21",
+    "url": "https://en.wikipedia.org/wiki/Rolls-Royce_WR-21",
+    "opened": false
+   },
+   {
+    "title": "Rompokos and co-workers, Synergistic technology combinations for future commercial aircraft using liquid hydrogen, J. Eng. Gas Turbines Power (2021)",
+    "url": "https://research.chalmers.se/en/publication/524556",
+    "opened": false
+   }
+  ]
+ },
+ {
+  "id": "TP-024",
+  "name": "Variable-area power turbine nozzle for efficient cruise power",
+  "breakthrough": "Adjustable vanes ahead of the power turbine keep the gas generator hot and efficient when the propeller needs only 40 to 60% of takeoff power.",
+  "serves": [
+   "K1",
+   "K2",
+   "H1"
+  ],
+  "parameter": "turbine_fuel",
+  "today_limit": "In a fixed free-turbine turboprop, cutting power lowers both turbine entry temperature and pressure ratio, so efficiency falls. A CT7 burns about 23.5% of its full-power fuel just to keep turning (AP-021, est).",
+  "mechanism": "Closing the vanes ahead of the power turbine raises the back pressure on the gas generator, which keeps its turbine entry temperature higher at reduced power. Cycle efficiency rises with turbine entry temperature at a given pressure ratio, so part-power fuel use improves. With a recuperator the effect is larger, because hotter exhaust gives the recuperator more to return.",
+  "how": "A ring of pivoting nozzle vanes before the free power turbine, moved by an actuator under the engine computer, scheduled for the least fuel at each power.",
+  "depends_on": [
+   "TP-021",
+   "engine computer (FADEC)",
+   "ENG-051 pyCycle"
+  ],
+  "status": "The AGT1500 tank gas turbine pairs a recuperator with a variable-area power turbine nozzle (Wikipedia, not opened).",
+  "evidence": "measured",
+  "gain": "Perhaps 3 to 8% less fuel at 40 to 60% power for a simple engine, more with a recuperator (est).",
+  "cargo_effect_kg": [
+   110,
+   300
+  ],
+  "limits": "Moving vanes in hot gas wear and leak at their ends, and the actuator adds weight.",
+  "conflicts": "Adds parts and a new failure case. Range in kg: K1 gains about 38 kg per 1% less fuel (AP-026: 379 kg for 10%) (est).",
+  "our_side": "piggyback",
+  "prepare_now": "Model it in pyCycle for a CT7-class engine.",
+  "free_test": "With pyCycle, model a CT7-class engine, check its part-power fuel against the CT7-9D at 15,000 ft (AP-021), then add a variable nozzle and report the cruise change.",
+  "later_test": "None planned.",
+  "kill": "The model gives under 2% gain at our cruise power.",
+  "rights": "unknown",
+  "rights_note": "Variable turbine nozzles are decades old in ground engines. Specific designs may be patented. Needs a patent lawyer's check.",
+  "maturity": "in service",
+  "earliest_year": 2034,
+  "sources": [
+   {
+    "title": "Wikipedia, Honeywell AGT1500",
+    "url": "https://en.wikipedia.org/wiki/Honeywell_AGT1500",
+    "opened": false
+   },
+   {
+    "title": "AP-021: engine and cruise height, CT7-9C fuel model (this repository)",
+    "url": "analysis/AP-021_engine-and-altitude/README.md",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "TP-025",
+  "name": "Small core compressor reaching 20 to 25 to 1",
+  "breakthrough": "A compact compressor reaching about 20 to 25 to 1, against 16 to 1 in the newest turboprop, lifts shaft efficiency by several points without losing efficiency to its tiny last blades.",
+  "serves": [
+   "K2",
+   "H1"
+  ],
+  "parameter": "turbine_fuel",
+  "today_limit": "Higher pressure ratio gives higher cycle efficiency, but in a 1.4 MW engine the last compressor blades become only millimetres tall (est). Gaps at their tips and their edge thickness then waste a growing share of the flow.",
+  "mechanism": "Ideal cycle efficiency is 1 minus the pressure ratio to the power of about minus 0.286, rising from about 55% at 16 to 1 to about 60% at 25 to 1 (ideal, est). Real gains are smaller because small blades lose more to tip leakage and friction. A final centrifugal stage, as in the Catalyst's four axial stages plus one centrifugal, copes with small size better than axial blades.",
+  "how": "Five or six axial stages with blades shaped in three dimensions, two or more rows of variable stator vanes, then a centrifugal stage, with abradable casings and tight tip gaps (TP-026).",
+  "depends_on": [
+   "TP-026",
+   "TP-027 or TP-029 for the hotter turbine"
+  ],
+  "status": "GE announced FAA certification of the Catalyst on 27 February 2025 (GE press release, search summary). Its datasheet (opened) gives a 16:1 pressure ratio from four axial stages and one centrifugal stage, variable stators, an 850 to 1,600 shp family and 'lower fuel consumption of up to 20%', without naming the baseline (maker's claim).",
+  "evidence": "maker's claim",
+  "gain": "Perhaps 3 to 6% less fuel per kWh going from 16 to 25 to 1 (est).",
+  "cargo_effect_kg": [
+   110,
+   230
+  ],
+  "limits": "Small cores lose efficiency with every millimetre of tip gap, the margin against compressor stall narrows, and hotter exit air limits materials.",
+  "conflicts": "Works against recuperation (TP-021), whose gain shrinks as pressure ratio rises. K2 already assumes 10% less fuel in total. Range in kg: K1 gains about 38 kg per 1% less fuel (AP-026: 379 kg for 10%) (est).",
+  "our_side": "piggyback",
+  "prepare_now": "Keep an engine mount that can take a newer engine of similar power, as already planned for the PW120A (decisions log).",
+  "free_test": "With pyCycle, see whether a 16:1 ratio and a plausible turbine temperature alone explain the Catalyst's claimed gain over a CT7-class engine.",
+  "later_test": "None planned.",
+  "kill": "The model gives under 2% gain from 16 to 25 to 1 at turboprop size.",
+  "rights": "unknown",
+  "rights_note": "The physics is open. Engine makers hold patents on their compressors. We would buy an engine, not copy one.",
+  "maturity": "in service",
+  "earliest_year": 2035,
+  "sources": [
+   {
+    "title": "GE Aerospace, Catalyst advanced turboprop engine datasheet (2023)",
+    "url": "https://www.geaerospace.com/sites/default/files/GECatalyst-Datasheet.pdf",
+    "opened": true
+   },
+   {
+    "title": "Wikipedia, General Electric Catalyst (FAA certification in February 2025, as summarised in a search result)",
+    "url": "https://en.wikipedia.org/wiki/General_Electric_Catalyst",
+    "opened": false
+   },
+   {
+    "title": "GE Aerospace press release: Catalyst turboprop engine achieves FAA certification (27 February 2025)",
+    "url": "https://www.geaerospace.com/news/press-releases/catalyst-turboprop-engine-achieves-faa-certification",
+    "opened": false
+   }
+  ],
+  "checker_note": "Datasheet opened: it does not say 'two variable stator stages' or 'than rivals', so both were removed. Certification date confirmed by search."
+ },
+ {
+  "id": "TP-026",
+  "name": "Tip gap control in a small core",
+  "breakthrough": "Casings that grow and shrink in step with the rotor, or are adjusted actively, hold blade tip gaps close to 1% of blade height through every power change.",
+  "serves": [
+   "K1",
+   "K2",
+   "H1"
+  ],
+  "parameter": "turbine_fuel",
+  "today_limit": "Rotor blades grow quickly with speed and heat, casings slowly. Gaps must be large enough for the worst moment, often a fast power increase soon after a cut, so in steady cruise they are larger than needed.",
+  "mechanism": "Air leaking over blade tips does no work and disturbs the main flow. A common rule of thumb is about 1 to 2% efficiency lost per 1% of gap relative to blade height (est). The same gap is a larger share of a small blade, so small engines gain most.",
+  "how": "Casing rings of an alloy chosen to match the rotor's growth, warmed or cooled by air on a schedule, or abradable coatings that let blades cut their own track. Large turbofans blow fan air on the turbine casing in cruise.",
+  "depends_on": [
+   "engine computer (FADEC)",
+   "TP-025"
+  ],
+  "status": "Active clearance control is in service on large turbofans, and NASA reviewed current practice and future options (Lattime and Steinetz, NASA TM-2002-211794, not opened).",
+  "evidence": "measured, source not read",
+  "gain": "Perhaps 1 to 3% less fuel in cruise (est).",
+  "cargo_effect_kg": [
+   40,
+   110
+  ],
+  "limits": "Blades rub if gaps close too far in a hard manoeuvre or a rough water landing. Abradable linings wear over life.",
+  "conflicts": "Water landing loads on the rotor need some gap. Range in kg: K1 gains about 38 kg per 1% less fuel (AP-026: 379 kg for 10%) (est).",
+  "our_side": "piggyback",
+  "prepare_now": "Record expected water landing loads on the engine mount, so an engine maker can set gaps.",
+  "free_test": "Using the rule of thumb in pyCycle, estimate the cruise fuel change for a gap change of 0.5% of blade height, save it, then compare with the fuel sensitivity stated in the NASA review.",
+  "later_test": "None planned.",
+  "kill": "Published data show under 0.5% fuel gain for turboprop cores.",
+  "rights": "unknown",
+  "rights_note": "Many clearance control patents exist (not searched). Needs a patent lawyer's check.",
+  "maturity": "in service",
+  "earliest_year": 2032,
+  "sources": [
+   {
+    "title": "Lattime and Steinetz, Turbine engine clearance control systems: current practices and future directions, NASA TM-2002-211794",
+    "url": "",
+    "opened": false
+   }
+  ]
+ },
+ {
+  "id": "TP-027",
+  "name": "Uncooled ceramic-composite turbine vanes and blades in a small engine",
+  "breakthrough": "First-stage turbine vanes, and later blades, made of silicon carbide fibres in a silicon carbide body run at about 1,300 °C without cooling air, returning that air to the cycle.",
+  "serves": [
+   "K2",
+   "H1"
+  ],
+  "parameter": "turbine_fuel",
+  "today_limit": "Nickel superalloys lose strength at the temperatures in a modern turbine, so blades are cooled with compressor air through internal passages. Small engines struggle to fit those passages, and the cooling air does less work.",
+  "mechanism": "SiC/SiC ceramic matrix composites (CMC) hold strength up to about 1,300 °C (ORNL, for the LEAP shroud) at about a third of the density of nickel alloys (est). Fibres bridge cracks, so the part does not shatter like plain ceramic. Without cooling, the 10 to 20% of core air often used for cooling in small engines (est) can pass through the combustor and do work.",
+  "how": "Melt-infiltrated SiC/SiC vanes first, where loads are lower, then blades, all with an environmental barrier coating (TP-028).",
+  "depends_on": [
+   "TP-028",
+   "engine maker manufacturing"
+  ],
+  "status": "CMC shrouds fly in CFM LEAP engines (ORNL, not opened). We found no small turboprop with CMC vanes or blades.",
+  "evidence": "measured",
+  "gain": "Perhaps 3 to 6% less fuel (est) and a few kg less per engine.",
+  "cargo_effect_kg": [
+   110,
+   230
+  ],
+  "limits": "Steam and salt attack bare SiC (TP-028). Debris strikes chip it. It is costly to make.",
+  "conflicts": "Hydrogen exhaust's extra steam (TP-017) speeds CMC loss. Rival of TP-014 and TP-029. Range in kg: K1 gains about 38 kg per 1% less fuel (AP-026: 379 kg for 10%) (est).",
+  "our_side": "piggyback",
+  "prepare_now": "Nothing to design now beyond keeping the engine choice open.",
+  "free_test": "With pyCycle, compute the fuel saving from removing cooling flows of 5 to 15% of core air in a CT7-class model.",
+  "later_test": "None planned.",
+  "kill": "Published tests show coated CMC life in steam-rich gas below one engine overhaul interval.",
+  "rights": "unknown",
+  "rights_note": "Engine makers hold many CMC patents (not searched). Basic SiC/SiC composites have been published since the 1980s. Needs a patent lawyer's check.",
+  "maturity": "in service",
+  "earliest_year": 2038,
+  "sources": [
+   {
+    "title": "ORNL, Ceramic matrix composites take flight in LEAP jet engine",
+    "url": "https://www.ornl.gov/news/ceramic-matrix-composites-take-flight-leap-jet-engine",
+    "opened": false
+   },
+   {
+    "title": "Older technology cards for engines (this repository)",
+    "url": "data/technologies/cards/engines.json",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "TP-028",
+  "name": "Barrier coating that keeps steam and sea salt off ceramic composites",
+  "breakthrough": "A rare-earth silicate coating over a silicon bond layer stops steam and molten sea salt from eating away silicon carbide parts, which matters more on hydrogen.",
+  "serves": [
+   "H1",
+   "K2"
+  ],
+  "parameter": "operations",
+  "today_limit": "Silicon carbide protects itself with a thin silica skin. In hot, fast, steam-rich gas that skin reacts to form a volatile silicon hydroxide and blows away, so the part thins steadily (Opila and Hann, 1997, not opened). Sea salt dissolves the silica and makes this worse.",
+  "mechanism": "The rate of thinning rises roughly with the square of the water vapour pressure, divided by the square root of total pressure, and with the square root of gas speed (the published relation for silica loss in steam, from Opila and co-workers, not opened). Hydrogen exhaust carries about 2.6 times more water per unit of energy (est), so at equal pressure the rate could be several times higher (est). Rare-earth silicates such as ytterbium disilicate barely react with steam and expand with heat at nearly the same rate as SiC, so they stay attached.",
+  "how": "A silicon bond coat of about 0.1 mm and an ytterbium disilicate top coat of 0.1 to 0.3 mm (est) by plasma spray.",
+  "depends_on": [
+   "TP-027"
+  ],
+  "status": "Environmental barrier coatings of this family are reviewed by Lee (2000) and later work (not opened).",
+  "evidence": "measured, source not read",
+  "gain": "Gives CMC parts a useful life in hydrogen exhaust and salt air. Without it, TP-027 does not work.",
+  "cargo_effect_kg": null,
+  "limits": "Silicon bond coats melt at about 1,414 °C (textbook). Cracks let steam through, and molten sand attacks the coating.",
+  "conflicts": "None found.",
+  "our_side": "piggyback",
+  "prepare_now": "Add coating life in hydrogen exhaust to our list of developments to watch.",
+  "free_test": "With the published thinning relation, predict SiC loss for a published burner rig test, save it, then read the measured loss.",
+  "later_test": "None planned.",
+  "kill": "Published hydrogen-combustion rig tests show coated CMC life below about 5,000 hours (est threshold).",
+  "rights": "unknown",
+  "rights_note": "Not searched. Coating makers hold patents. Needs a patent lawyer's check.",
+  "maturity": "in service",
+  "earliest_year": 2035,
+  "sources": [
+   {
+    "title": "Opila and Hann, Paralinear oxidation of CVD SiC in water vapor, J. Am. Ceram. Soc. (1997)",
+    "url": "",
+    "opened": false
+   },
+   {
+    "title": "Lee, Current status of environmental barrier coatings for Si-based ceramics, Surface and Coatings Technology (2000)",
+    "url": "",
+    "opened": false
+   }
+  ],
+  "checker_note": "The recession relation (rate rising with water pressure squared, gas speed to the half, and falling with total pressure to the half) is the standard published one; wording no longer says 'as we recall'."
+ },
+ {
+  "id": "TP-029",
+  "name": "Printed turbine blades with cooling channels close to the surface",
+  "breakthrough": "Laser-printed nickel blades contain cooling channels too fine and too close to the surface to cast, so a small engine's turbine can run hotter or with less cooling air.",
+  "serves": [
+   "K2",
+   "H1"
+  ],
+  "parameter": "turbine_fuel",
+  "today_limit": "Cast blades need ceramic cores to form cooling passages, which limits how fine and how close to the surface the passages can be, especially in small blades.",
+  "mechanism": "Cooling works best when coolant flows just under the hot surface, so heat crosses only a thin wall. Printing builds the blade layer by layer, so channels under about 1 mm (est) can follow the surface and end in shaped holes that spread a film of cool air over it.",
+  "how": "Powder-bed laser printing of a high-temperature nickel alloy, hot isostatic pressing to close pores (PRT-024), heat treatment, then a thermal barrier coating (TP-030).",
+  "depends_on": [
+   "PRT-024",
+   "TP-030"
+  ],
+  "status": "Siemens ran printed polycrystalline nickel blades with a revised internal cooling design in a 13 MW SGT-400 at 13,000 rpm and above 1,250 °C in 2017 (IMechE report, not opened). GE's Catalyst uses printed parts (GE datasheet).",
+  "evidence": "measured",
+  "gain": "Perhaps 1 to 3% less fuel through less cooling air (est).",
+  "cargo_effect_kg": [
+   40,
+   110
+  ],
+  "limits": "Printed polycrystalline alloys creep faster than cast single crystals. Channel walls are rough, and loose powder can stay inside.",
+  "conflicts": "Rival of TP-027. Range in kg: K1 gains about 38 kg per 1% less fuel (AP-026: 379 kg for 10%) (est).",
+  "our_side": "piggyback",
+  "prepare_now": "Nothing beyond watching. Our printing cards cover the method.",
+  "free_test": "A one-dimensional heat conduction and film-cooling estimate in Python for moving channels closer to the surface, compared afterwards with a published near-wall cooling experiment chosen before the run.",
+  "later_test": "None planned.",
+  "kill": "Published creep life of printed blades stays below about a third of cast single crystals at engine conditions (est threshold).",
+  "rights": "unknown",
+  "rights_note": "Printing processes and cooling layouts are heavily patented by makers (not searched). Needs a patent lawyer's check.",
+  "maturity": "ground demo",
+  "earliest_year": 2032,
+  "sources": [
+   {
+    "title": "IMechE news, Siemens trials 3D-printed turbine blades (2017)",
+    "url": "https://www.imeche.org/news/news-article/siemens-trials-3d-printed-turbine-blades",
+    "opened": false
+   },
+   {
+    "title": "GE Aerospace, Catalyst advanced turboprop engine datasheet (2023)",
+    "url": "https://www.geaerospace.com/sites/default/files/GECatalyst-Datasheet.pdf",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "TP-030",
+  "name": "Thermal barrier coating with lower conductivity that resists sand and salt",
+  "breakthrough": "A ceramic coating that conducts heat less than standard zirconia, with a top layer that reacts with molten sand and salt to seal itself, keeps blade metal well below the gas temperature.",
+  "serves": [
+   "K2",
+   "H1"
+  ],
+  "parameter": "turbine_fuel",
+  "today_limit": "Standard yttria-stabilised zirconia coatings conduct about 1 to 2 W/m K (est, range from reviews) and are attacked by molten silicate sand and salt deposits.",
+  "mechanism": "Heat flows through a coating in proportion to its conductivity, so lower conductivity gives a bigger temperature drop for the same thickness. Rare-earth zirconates such as gadolinium zirconate scatter the vibrations that carry heat more strongly, and react with molten sand to form a crystalline layer that stops it soaking in.",
+  "how": "A two-layer coating, zirconia underneath for toughness and gadolinium zirconate on top, by plasma spray or electron beam, over a chromium-rich bond coat (TP-043).",
+  "depends_on": [
+   "TP-043"
+  ],
+  "status": "Padture and co-workers (2002) review coating mechanisms and newer low-conductivity materials (not opened). We did not check which engines use zirconate top coats.",
+  "evidence": "measured, source not read",
+  "gain": "Perhaps 1 to 2% less fuel through less cooling or a hotter gas (est).",
+  "cargo_effect_kg": [
+   40,
+   75
+  ],
+  "limits": "Zirconates are less tough and can crack and flake off under heat cycling.",
+  "conflicts": "Range in kg: K1 gains about 38 kg per 1% less fuel (AP-026: 379 kg for 10%) (est).",
+  "our_side": "piggyback",
+  "prepare_now": "Nothing to design now.",
+  "free_test": "Predict the temperature drop across a 0.3 mm coat for a given heat flux and compare with a published measurement on a coated sample.",
+  "later_test": "None planned.",
+  "kill": "Published heat-cycling life of the zirconate top coat stays below that of standard zirconia.",
+  "rights": "unknown",
+  "rights_note": "Not searched. Coating makers hold patents. Needs a patent lawyer's check.",
+  "maturity": "ground demo",
+  "earliest_year": 2032,
+  "sources": [
+   {
+    "title": "Padture and co-workers, Thermal barrier coatings for gas-turbine engine applications, Science (2002)",
+    "url": "",
+    "opened": false
+   }
+  ]
+ },
+ {
+  "id": "TP-031",
+  "name": "Molybdenum-silicon-boron alloy for uncooled hot turbines",
+  "breakthrough": "Turbine parts made of molybdenum with silicide phases, protected by a self-forming borosilicate glass, run uncooled hotter than nickel alloys can stand.",
+  "serves": [
+   "K2",
+   "H1"
+  ],
+  "parameter": "turbine_fuel",
+  "today_limit": "Nickel superalloys already work close to their melting range, so further gains in turbine temperature need ever more cooling air.",
+  "mechanism": "Molybdenum melts above 2,600 °C (textbook). Mixed with Mo3Si and Mo5SiB2 phases it gains creep strength. When heated in air, the silicon and boron form a borosilicate glass that flows over the surface and seals it against oxygen, which avoids the rapid oxidation that destroys plain molybdenum in air (Perepezko, 2009).",
+  "how": "Powder metallurgy or printing of Mo-Si-B vanes and blades, with a glass-forming coating.",
+  "depends_on": [
+   "TP-030 or its own coating"
+  ],
+  "status": "Laboratory research (Perepezko, Science 2009, not opened). We found no engine use.",
+  "evidence": "measured, source not read",
+  "gain": "Perhaps 5 to 10% less fuel by removing cooling air and raising turbine temperature (est).",
+  "cargo_effect_kg": [
+   190,
+   380
+  ],
+  "limits": "Brittle at room temperature, and dense, about 9 to 10 g/cm3 (est), so blades and discs get heavier. Oxidation at middle temperatures remains a problem.",
+  "conflicts": "Weight of rotating parts. Range in kg: K1 gains about 38 kg per 1% less fuel (AP-026: 379 kg for 10%) (est).",
+  "our_side": "piggyback",
+  "prepare_now": "Nothing to design now.",
+  "free_test": "With pyCycle, compute the fuel gain if turbine entry temperature rises by 200 K with no cooling air.",
+  "later_test": "None planned.",
+  "kill": "No alloy combines enough toughness at room temperature with oxidation resistance across the engine's temperature range.",
+  "rights": "unknown",
+  "rights_note": "University and maker patents likely exist (not searched). Needs a patent lawyer's check.",
+  "maturity": "lab",
+  "earliest_year": 2045,
+  "sources": [
+   {
+    "title": "Perepezko, The hotter the engine, the better, Science (2009)",
+    "url": "",
+    "opened": false
+   }
+  ]
+ },
+ {
+  "id": "TP-032",
+  "name": "Sulfur-free fuel to stop sulfate attack in salt air",
+  "breakthrough": "Hydrogen and fully synthetic paraffinic kerosene contain almost no sulfur, so sea salt drawn into the engine cannot pick up fuel sulfur and turn into the molten sodium sulfate that eats turbine blades.",
+  "serves": [
+   "K1",
+   "K2",
+   "H1"
+  ],
+  "parameter": "operations",
+  "today_limit": "Ordinary jet fuel contains some sulfur. In salt air, sodium chloride reacts with sulfur oxides from the fuel to form sodium sulfate, which deposits on hot blades and attacks them (hot corrosion; Eliaz and co-workers, 2002, not opened).",
+  "mechanism": "Sodium sulfate melts at 884 °C (textbook), and mixed with other sulfates it forms liquids at lower temperatures (low-temperature or Type II hot corrosion). The melt dissolves the protective chromium and aluminium oxide skins. Without fuel sulfur, sulfate can come only from the sulfate already in sea salt, so deposits should build much more slowly (est).",
+  "how": "Burn hydrogen (H1) or 100% synthetic paraffinic kerosene (TP-035), keep salt out of the inlet (TP-033), and track deposits with a borescope at each inspection.",
+  "depends_on": [
+   "TP-033",
+   "TP-035",
+   "SC-041"
+  ],
+  "status": "Hot corrosion is a known problem for marine gas turbines, and fuel sulfur is a known factor (Eliaz and co-workers, 2002, not opened). We found no measurement of turbine life on sulfur-free fuel in salt air.",
+  "evidence": "study",
+  "gain": "Longer hot-section life and fewer inspections in salt air (est).",
+  "cargo_effect_kg": null,
+  "limits": "Sea salt contains some sulfate itself, and sodium chloride alone also attacks some alloys.",
+  "conflicts": "None found.",
+  "our_side": "both",
+  "prepare_now": "Plan maintenance records so that hot-section condition can be compared by fuel type.",
+  "free_test": "With NASA CEA (ENG-050), compute the sodium sulfate condensation temperature in combustion gas for an ordinary and a near-zero fuel sulfur content at a given salt intake, then compare with a published marine turbine dew-point curve read afterwards.",
+  "later_test": "Coupons in the exhaust of a small turbine run on each fuel with salt spray.",
+  "kill": "Published data show hot corrosion rates unchanged with sulfur-free fuel at the same salt intake.",
+  "rights": "open",
+  "rights_note": "Fuel choice and published chemistry. Open.",
+  "maturity": "lab",
+  "earliest_year": 2030,
+  "sources": [
+   {
+    "title": "Eliaz, Shemesh and Latanision, Hot corrosion in gas turbine components, Engineering Failure Analysis (2002)",
+    "url": "",
+    "opened": false
+   }
+  ],
+  "checker_note": "Links to deleted duplicate cards now point to the cards that replaced them."
+ },
+ {
+  "id": "TP-033",
+  "name": "Inlet that flings out spray, with a salt filter",
+  "breakthrough": "A curved inlet throws heavy spray drops aside and a fibre filter catches fine salt mist, so most sea salt never reaches the compressor and turbine.",
+  "serves": [
+   "K1",
+   "K2",
+   "H1"
+  ],
+  "parameter": "operations",
+  "today_limit": "Sea spray and salt mist enter the engine, build up in the compressor, which raises fuel use, and feed hot corrosion. A daily fresh-water rinse (ENG-030, WAT-028) removes salt only after it has entered.",
+  "mechanism": "Drops larger than about 10 micrometres (est) cannot follow a sharp bend in the air path, so they hit the wall or are thrown into a side duct (inertial separation). Smaller particles and fine mist are caught by a fibre filter that merges droplets into larger drops that drain away (coalescing). Marine gas turbines use stages like these (Meher-Homji and Bromley, 2004, not opened).",
+  "how": "A separator built into the inlet duct, with about 10 to 20% of the air (est) dumped overboard to carry drops away, plus an optional filter with a bypass door for icing or blockage. Aim for a pressure loss under 1 kPa (est).",
+  "depends_on": [
+   "ENG-030",
+   "WAT-028"
+  ],
+  "status": "Inertial separators and barrier filters are used on helicopters and marine gas turbines (general practice, not checked).",
+  "evidence": "measured",
+  "gain": "Slower compressor fouling and less hot corrosion (est).",
+  "cargo_effect_kg": [
+   -40,
+   0
+  ],
+  "limits": "Inlet pressure loss costs power, perhaps about 1% per 1 kPa (est). Filters can ice up and must bypass.",
+  "conflicts": "Power and weight. The cargo range is negative because it costs a little cargo to save maintenance (est).",
+  "our_side": "ours",
+  "prepare_now": "Draw the nacelle inlet with room for a separator and a side outlet for the scavenge air.",
+  "free_test": "Track 5 to 50 micrometre drops through a two-dimensional inlet with OpenFOAM, after first checking the method against a published separator test.",
+  "later_test": "A printed inlet section with a spray nozzle and fan in the workshop.",
+  "kill": "Useful capture costs more than 2% of engine power.",
+  "rights": "open",
+  "rights_note": "Inertial separation and coalescing filters are old public art. Products may be patented. Needs a patent lawyer's check before copying any.",
+  "maturity": "in service",
+  "earliest_year": 2030,
+  "sources": [
+   {
+    "title": "Meher-Homji and Bromley, Gas turbine axial compressor fouling and washing, 33rd Turbomachinery Symposium (2004)",
+    "url": "",
+    "opened": false
+   },
+   {
+    "title": "Older technology cards for engines (this repository)",
+    "url": "data/technologies/cards/engines.json",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "TP-034",
+  "name": "Gas-path analysis to wash and repair when needed",
+  "breakthrough": "Comparing measured engine temperatures, speeds and fuel flow with a model of the clean engine shows which part has fouled or worn, so salt washes and repairs are done when needed.",
+  "serves": [
+   "K1",
+   "K2",
+   "H1"
+  ],
+  "parameter": "operations",
+  "today_limit": "Salt and dirt raise fuel use by small amounts that a single gauge reading does not show. Fixed wash intervals may wash too often or too late.",
+  "mechanism": "Each fault, such as compressor fouling, turbine erosion or nozzle wear, changes the pattern of small deviations in the measurements in its own way. A linear model of these influences can be reversed to estimate the health of each part from a set of readings (Urban, 1973, not opened).",
+  "how": "Record engine data every flight, run a free engine model (pyCycle, ENG-051) tuned to the engine, estimate compressor efficiency loss after each flight, and wash when it passes a threshold such as 1% (est).",
+  "depends_on": [
+   "ENG-051",
+   "ENG-052"
+  ],
+  "status": "Gas-path analysis has been used for engine health monitoring since the 1970s (Urban, 1973, not opened). NASA's simulated N-CMAPSS data set allows free testing (ENG-052).",
+  "evidence": "measured",
+  "gain": "Avoids a fouling penalty of perhaps 1 to 3% of fuel (est).",
+  "cargo_effect_kg": [
+   40,
+   110
+  ],
+  "limits": "Small engines have few sensors, so only a few faults can be told apart. Sensor noise hides small changes.",
+  "conflicts": "None found. Range in kg: K1 gains about 38 kg per 1% less fuel (AP-026: 379 kg for 10%) (est).",
+  "our_side": "ours",
+  "prepare_now": "Specify engine sensors and data recording in the avionics list.",
+  "free_test": "Train and test a gas-path estimator on N-CMAPSS and report how well it isolates compressor fouling from turbine wear.",
+  "later_test": "Run it on recorded data from a small turbine in the workshop, if one is ever available.",
+  "kill": "It cannot detect a 1% efficiency loss with the sensors a turboprop carries.",
+  "rights": "open",
+  "rights_note": "Published since the 1970s. Open.",
+  "maturity": "in service",
+  "earliest_year": 2028,
+  "sources": [
+   {
+    "title": "Urban, Gas path analysis applied to turbine engine condition monitoring, Journal of Aircraft (1973)",
+    "url": "",
+    "opened": false
+   },
+   {
+    "title": "Older technology cards for engines (this repository)",
+    "url": "data/technologies/cards/engines.json",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "TP-035",
+  "name": "Paraffinic sustainable fuel with more energy per kilogram",
+  "breakthrough": "Fully synthetic paraffinic kerosene carries about 2% more energy per kg than Jet A, so the same trip needs about 2% less fuel weight.",
+  "serves": [
+   "K1",
+   "K2"
+  ],
+  "parameter": "turbine_fuel",
+  "today_limit": "Jet A contains ring-shaped aromatic molecules, which have fewer hydrogen atoms per carbon and so carry less energy per kg.",
+  "mechanism": "Hydrogen releases far more energy per kg than carbon when it burns. Straight and branched paraffins have about two hydrogen atoms per carbon, aromatics about one. Fuel without aromatics therefore holds more energy per kg: a National Academies table gives 44.1 MJ/kg for 100% synthetic paraffinic kerosene against 43.2 MJ/kg for Jet A (search summary). It is less dense, so it holds less energy per litre.",
+  "how": "Use 100% HEFA (made from waste oils and fats) or Fischer-Tropsch synthetic paraffinic kerosene, with seals that suit it (SC-041). Allow more tank volume for the lower density, about 0.76 against 0.80 kg/L (est).",
+  "depends_on": [
+   "SC-041",
+   "ENG-046 (unblended sustainable fuel, older card)",
+   "fuel supply at the base"
+  ],
+  "status": "A CFM56-7B test with bio-SPK blends found fuel flow fell 0.7% at 25% blend and 1.2% at 50%, tracking heating value (report on CORE; seen in a search summary, not opened). An ATR 72 flew on 100% sustainable fuel in both PW127M engines in 2022 (ENG-046).",
+  "evidence": "measured",
+  "gain": "About 2% less fuel mass for the same energy (est, from 44.1 against 43.2 MJ/kg).",
+  "cargo_effect_kg": [
+   60,
+   90
+  ],
+  "limits": "About 3% more volume for the same energy (est), so tank volume may limit. Supply in Ecuador is unknown.",
+  "conflicts": "Seals (SC-041) and cost. Range in kg: K1 gains about 38 kg per 1% less fuel (AP-026: 379 kg for 10%) (est).",
+  "our_side": "both",
+  "prepare_now": "Size the kerosene tanks with about 5% spare volume (est) for paraffinic fuel.",
+  "free_test": "Predict the mission fuel change in the DLR HEFA study from heating value and density alone, save it, then read the study's figure.",
+  "later_test": "None needed.",
+  "kill": "Approved 100% sustainable fuel specifications cap energy content at Jet A's, or supply cannot reach the base.",
+  "rights": "open",
+  "rights_note": "Buying and burning an approved fuel raises no patent issue for us. Production processes belong to fuel makers.",
+  "maturity": "flown",
+  "earliest_year": 2030,
+  "sources": [
+   {
+    "title": "National Academies Press, report 14531, chapter 5: fuel property table giving Jet A 43.2 MJ/kg and synthetic paraffinic kerosene 44.1 MJ/kg (as summarised in a search result; the page blocked our reader)",
+    "url": "https://www.nap.edu/read/14531/chapter/5",
+    "opened": false
+   },
+   {
+    "title": "CFM56-7B engine test with bio-SPK blends (report on CORE)",
+    "url": "https://core.ac.uk/download/74410747.pdf",
+    "opened": false
+   },
+   {
+    "title": "DLR, a model-based assessment of the added values of HEFA synthetic paraffinic kerosene",
+    "url": "https://elib.dlr.de/217667/1/a-model-based-assessment-of-the-added-values-of-hydroprocessed-esters-and-fatty-acids-synthetic-paraffinic-kerosene.pdf",
+    "opened": false
+   },
+   {
+    "title": "Older technology cards for engines (this repository)",
+    "url": "data/technologies/cards/engines.json",
+    "opened": true
+   }
+  ],
+  "checker_note": "Links to deleted duplicate cards now point to the cards that replaced them."
+ },
+ {
+  "id": "TP-037",
+  "name": "Kerosene with its oxygen removed, so it can carry more heat",
+  "breakthrough": "Taking the dissolved oxygen out of kerosene lets it be heated far above today's limit without forming deposits, so it can absorb heat from oil and cooling air and return it to the cycle.",
+  "serves": [
+   "K1",
+   "K2"
+  ],
+  "parameter": "turbine_fuel",
+  "today_limit": "Air-saturated jet fuel starts forming varnish and coke at about 120 to 150 °C (patent text seen in a search result), so engines keep fuel cool and dump much waste heat to air.",
+  "mechanism": "Dissolved oxygen reacts with hot fuel molecules to form radicals that join into gums and deposits (autoxidation). Below about 2 ppm of oxygen this chain hardly starts (patent text), so the fuel can be heated much hotter before it breaks down on its own. A membrane with a vacuum or sweep gas on its far side draws the oxygen out of the fuel.",
+  "how": "A membrane deoxygenation unit, or nitrogen bubbled through the fuel (an older method), followed by fuel-cooled oil and cooling-air exchangers and hot injection. Heating kerosene a further 150 to 300 K returns about 0.3 to 0.7 MJ/kg (our sum, at about 2.2 kJ per kg per K), about 0.8 to 1.5% of its 43.2 MJ/kg.",
+  "depends_on": [
+   "TP-014 (same idea with kerosene as the cold side)",
+   "TP-015"
+  ],
+  "status": "US patents describe membrane fuel deoxygenation units (for example US 7,153,343 and US 8,741,029; owners not shown in the search results). We found no turboprop that uses one.",
+  "evidence": "study",
+  "gain": "Perhaps 0.8 to 2% less fuel through heat recovery and cooler cooling air (est), before the unit's weight.",
+  "cargo_effect_kg": [
+   30,
+   75
+  ],
+  "limits": "Membranes, vacuum pumps and housings add weight. At high enough temperature the fuel still cracks.",
+  "conflicts": "Weight. Range in kg: K1 gains about 38 kg per 1% less fuel (AP-026: 379 kg for 10%) (est).",
+  "our_side": "piggyback",
+  "prepare_now": "Nothing to design now.",
+  "free_test": "With pyCycle and a heat balance, estimate how much oil and cooling-air heat a CT7-class engine could put into its fuel if the fuel could reach 300 °C.",
+  "later_test": "None planned.",
+  "kill": "The unit's weight per kg/s of fuel exceeds the fuel it saves on the benchmark trip.",
+  "rights": "patented",
+  "rights_note": "US 7,153,343, US 8,741,029 and others cover membrane units. The oldest may have expired by age, not checked. Open route: nitrogen bubbling, an older public method, if it reaches about 2 ppm. Needs a patent lawyer's check.",
+  "maturity": "lab",
+  "earliest_year": 2036,
+  "sources": [
+   {
+    "title": "US patent 7,153,343, Fuel deoxygenation system",
+    "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/7153343",
+    "opened": false
+   },
+   {
+    "title": "US patent 8,741,029 B2, Fuel deoxygenation using surface-modified porous membranes",
+    "url": "https://patents.google.com/patent/US8741029B2",
+    "opened": false
+   }
+  ],
+  "checker_note": "HF-043 in hydrogen-handling.json repeats this card; its heat-return sum is folded in here, with K1 added and the cargo range widened to match 0.8 to 2%."
+ },
+ {
+  "id": "TP-038",
+  "name": "Turboprop core sized for cruise, with electric boost for takeoff",
+  "breakthrough": "An electric motor of about 0.3 to 1 MW on each turboprop gearbox adds power for takeoff and climb, so a smaller gas turbine runs closer to its best point in cruise, and the aircraft can taxi on electricity.",
+  "serves": [
+   "K1",
+   "K2",
+   "H1"
+  ],
+  "parameter": "turbine_fuel",
+  "today_limit": "Engines are sized for takeoff and for climbing with one engine failed, then start cruise at under half of their power (est), where they are less efficient.",
+  "mechanism": "A turbine's fuel per kWh falls as it works closer to its rated power, because the fuel spent just keeping it turning (about 23.5% of full-power fuel for the CT7, AP-021, est) is spread over more output. At part power the turbine also runs cooler, and cycle efficiency falls with turbine entry temperature. A motor covers the few minutes of high power, and the battery is recharged in cruise or descent. The battery must give high power for a few minutes, so its kW per kg matters more than its energy per kg.",
+  "how": "A motor of about 300 to 600 kW per side (est), up to the 1 MW of RTX's demonstrator, on the reduction gearbox input or the propeller shaft, a battery sized for takeoff and the one-engine-failed climb, and a smaller core. On our long trip cruise dominates fuel use, so the gain depends on how much smaller the turbine can be.",
+  "depends_on": [
+   "EM-010",
+   "EM-028",
+   "EM-016",
+   "power network and battery cards (EN-035, EN-039)",
+   "ENG-033"
+  ],
+  "status": "RTX announced on 21 July 2026 ground testing of the flight-standard propulsion system and propeller in Longueuil, Quebec, for a Dash 8-100 test aircraft: a Pratt & Whitney Canada engine with a 1 MW Collins motor and controller and an H55 battery. It aims for up to 30% better fuel efficiency on a typical 250 nautical mile regional mission, with first flight expected in 2027 (RTX, opened). The baseline is not named, and our trip is 2.6 times longer, so a smaller share of it is takeoff and climb.",
+  "evidence": "target",
+  "gain": "Perhaps 3 to 15% less fuel on our trip (est), against motor, battery and cable weight.",
+  "cargo_effect_kg": [
+   -400,
+   300
+  ],
+  "limits": "The battery must cover the climb after an engine failure, which makes it large: at about 1 kW/kg today, a 1 MW boost pack alone weighs about a tonne (est). Our long trip gains less than short regional hops. Certification of the battery and motor adds work.",
+  "conflicts": "AP-025 found that a takeoff battery gave under 170 kg in every fuel cell case, and the same weight problem applies here. The range runs from a loss to a gain because battery weight is uncertain (est).",
+  "our_side": "piggyback",
+  "prepare_now": "Leave a mounting pad and shaft access on each turboprop gearbox in the kerosene layout, and run the AP-025 model with a smaller turboprop, a motor and a battery before any design change.",
+  "free_test": "Predict the fuel saving of a parallel hybrid on our 650 nm trip with the AP-021 engine model inside AP-025, at batteries of 1, 2 and 4 kW/kg, and save it. When RTX publishes flight results for its 250 nm mission, run the same method on that mission and compare.",
+  "later_test": "None planned.",
+  "kill": "With a 4 kW/kg, 300 Wh/kg pack the model still shows less than 50 kg of cargo gain.",
+  "rights": "unknown",
+  "rights_note": "Parallel hybrids are old public work. RTX and others likely hold patents on their parallel hybrid turboprops (not searched). Needs a patent lawyer's check.",
+  "maturity": "ground demo",
+  "earliest_year": 2033,
+  "sources": [
+   {
+    "title": "RTX, Pratt & Whitney Canada advances hybrid-electric technology development (21 July 2026)",
+    "url": "https://rtx.com/news/news-center/2026/07/21/rtxs-pratt-whitney-canada-advances-hybrid-electric-technology-development",
+    "opened": true
+   },
+   {
+    "title": "AP-025: when would hydrogen beat kerosene? (this repository)",
+    "url": "analysis/AP-025_propulsion-crossover/README.md",
+    "opened": true
+   },
+   {
+    "title": "AP-021: engine and cruise height, CT7-9C fuel model (this repository)",
+    "url": "analysis/AP-021_engine-and-altitude/README.md",
+    "opened": true
+   },
+   {
+    "title": "RTX: hybrid-electric plane is one step closer to the sky (3 March 2026)",
+    "url": "https://www.rtx.com/news/2026/03/03/rtxs-hybrid-electric-plane-is-one-step-closer-to-the-sky",
+    "opened": false
+   },
+   {
+    "title": "Interesting Engineering: RTX hybrid engine, Dash 8 flight in 2027",
+    "url": "https://interestingengineering.com/transportation/rtx-hybrid-engine-2027-dash-8-flight",
+    "opened": false
+   }
+  ],
+  "checker_note": "Merged EM-039 (same boost-motor idea) into this card and added K1. RTX page opened: it announces ground tests but gives no start date, and its 30% is for a 250 nm mission. The 200 kWh battery size in EM-039 was not in the opened page and was dropped."
+ },
+ {
+  "id": "TP-039",
+  "name": "Slower propeller in cruise, from a power turbine or motor that tolerates it",
+  "breakthrough": "A power turbine or electric motor that stays efficient over a wide speed range lets the propeller slow to about 75 to 80% of takeoff speed in cruise, cutting shock losses at the blade tips and blade friction.",
+  "serves": [
+   "K1",
+   "K2",
+   "H1",
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "parameter": "propeller",
+  "today_limit": "At about 1,400 rpm (est) the 3.59 m propeller's tips move at about 263 m/s. With about 78 m/s of forward speed at 5,400 m (est, from AP-022's 115 kt equivalent airspeed), the tips meet the air at about Mach 0.85 (our sum), where shock waves add drag and noise; 1,200 rpm gives about 0.75 and 1,000 rpm about 0.64 (our sums). Turboprops usually hold propeller speed nearly fixed and change pitch, and a free power turbine loses efficiency far below its design speed.",
+  "mechanism": "The power lost to blade friction rises roughly with the cube of tip speed. Slowing the propeller lets each blade work at a higher lift coefficient, nearer its best lift-to-drag ratio, and keeps the tips below the speed where shocks form. A power turbine's efficiency depends on the ratio of blade speed to gas speed, and vanes shaped to accept a wide range of flow angles keep it efficient at lower speed. An electric motor with field weakening, which lowers the magnets' effective voltage at high speed, or with a wide constant-power range, gives rated power over a span of speeds, so on the fuel cell versions propeller speed becomes a free choice in each phase, alongside pitch.",
+  "how": "A cruise propeller speed of about 1,050 to 1,150 rpm (est), blades designed for that point, a power turbine with vanes that tolerate a wide range of flow angles, and a speed schedule in the engine computer. On F1 to F3, a motor designed for constant power from about 900 to 1,300 propeller rpm (est), keeping the variable-pitch hub for feathering and reverse, with speed and pitch picked from a map.",
+  "depends_on": [
+   "V-13 propeller method",
+   "PRP-036 (XROTOR)",
+   "ENG-051 pyCycle",
+   "EM-017",
+   "EM-018",
+   "EM-028"
+  ],
+  "status": "GE's Catalyst datasheet (opened) says its integrated control automatically optimises fuel flow, propeller pitch and speed, bleed valves and variable stators. Regional turboprops commonly cruise at reduced propeller speed (general knowledge, not checked). The project's propeller method passed a blind thrust test in climb-like conditions (validation V-13), but fast tips and 5-blade propellers were not tested.",
+  "evidence": "maker's claim",
+  "gain": "Perhaps 1 to 3 points of cruise propeller efficiency (est).",
+  "cargo_effect_kg": [
+   40,
+   130
+  ],
+  "limits": "A slower propeller needs more blade area for the same thrust, and gearbox torque rises at the same power. Blade vibration speeds must be avoided. On the electric versions, more torque at low speed means more current and a heavier motor and inverter.",
+  "conflicts": "Gearbox torque. TP-041 is a rival way to cut tip losses. Range in kg assumes 1 point of propeller efficiency gives about 1.2% less fuel (est) and K1 gains about 38 kg per 1% less fuel (AP-026: 379 kg for 10%). Low-speed torque raises motor mass (EM-017). On F2 a point of propeller efficiency is worth about as much as a point of electrical loss, about 22 kg (est), so 20 to 80 kg there.",
+  "our_side": "both",
+  "prepare_now": "Run our propeller model at several cruise speeds and choose a blade design point.",
+  "free_test": "With the V-13 method or XROTOR, predict cruise efficiency at 100%, 85% and 75% propeller speed for our propeller, after first checking the method against NACA Report 640 points at high advance ratio.",
+  "later_test": "A scaled printed propeller on a bench motor rig at two speeds. On a model seaplane, log power at constant thrust for two propeller speeds.",
+  "kill": "With compressibility modelled, the gain is under 0.5 point, or the best cruise speed is within 5% of the takeoff speed.",
+  "rights": "open",
+  "rights_note": "Propeller theory is open, and choosing a cruise speed is operation, not invention. Open.",
+  "maturity": "in service",
+  "earliest_year": 2028,
+  "sources": [
+   {
+    "title": "V-13: how much thrust does a real propeller give? (this repository)",
+    "url": "validation/V-13_propeller/README.md",
+    "opened": true
+   },
+   {
+    "title": "GE Aerospace, Catalyst advanced turboprop engine datasheet (2023)",
+    "url": "https://www.geaerospace.com/sites/default/files/GECatalyst-Datasheet.pdf",
+    "opened": true
+   },
+   {
+    "title": "NACA Report 640 (1938), full-scale propeller tests used in V-13",
+    "url": "https://ntrs.nasa.gov/citations/19930091715",
+    "opened": false
+   },
+   {
+    "title": "McCormick, Aerodynamics, Aeronautics and Flight Mechanics (textbook)",
+    "url": "",
+    "opened": false
+   },
+   {
+    "title": "Wikipedia: Field weakening",
+    "url": "https://en.wikipedia.org/wiki/Field_weakening",
+    "opened": false
+   }
+  ],
+  "checker_note": "Merged EM-021 (same propeller physics for the electric versions) into this card and widened it to all six versions. Tip Mach numbers rechecked (0.86 at 1,400 rpm, 0.75 at 1,200, 0.64 at 1,000). GE datasheet wording checked."
+ },
+ {
+  "id": "TP-040",
+  "name": "Larger propeller placed clear of the bow spray",
+  "breakthrough": "A propeller of about 4.0 m instead of 3.59 m, set high enough to stay out of the spray, gives more thrust per kW in the climb and on the water.",
+  "serves": [
+   "K1",
+   "K2",
+   "H1"
+  ],
+  "parameter": "propeller",
+  "today_limit": "V-13 found that diameter matters more than blade count: at 1,475 kW the likely climb factor rises from 0.81 at 3.6 m to 0.85 at 4.0 m with 5 blades. A flying boat cannot easily grow its propellers, because spray and hull clearance limit them.",
+  "mechanism": "By momentum theory, a larger disc makes the same thrust by speeding up more air by less, which wastes less energy in the slipstream. At the start of cruise our ideal efficiency is about 0.93 (est, from about 6.9 kN of thrust per propeller on a 10.1 m2 disc at 78 m/s and 0.70 kg/m3), and a larger disc raises it further.",
+  "how": "Raise the thrust line or move the engines outboard on the booms. Check the hull spray envelope and tip clearance to hull and water. Allow for a heavier propeller and gearbox.",
+  "depends_on": [
+   "water and hull spray studies",
+   "V-13",
+   "airframe layout"
+  ],
+  "status": "Our V-13 propeller method passed a blind test against NACA Report 640 measurements (this repository).",
+  "evidence": "study",
+  "gain": "About +0.04 in the climb thrust factor (V-13) and perhaps 1 point in cruise (est).",
+  "cargo_effect_kg": [
+   30,
+   120
+  ],
+  "limits": "Tip speed rises at the same rpm (TP-039 helps). Weight, ground and water clearance, and spray erosion of the blades.",
+  "conflicts": "Layout and structure. Tips nearer the hull raise noise and spray erosion (PRP-030). Range in kg is our estimate from climb and cruise gains.",
+  "our_side": "ours",
+  "prepare_now": "Draw the spray envelope against propeller discs of 3.6, 3.8 and 4.0 m.",
+  "free_test": "Run the V-13 method for 3.6 to 4.0 m at cruise and climb, then compare our spray envelope method with a published flying boat spray test chosen before running.",
+  "later_test": "Spray tests with the radio-controlled seaplane model, if it is built.",
+  "kill": "No position keeps a 4.0 m disc out of the predicted spray envelope at the water takeoff weight.",
+  "rights": "open",
+  "rights_note": "Our own layout using open theory. Open.",
+  "maturity": "in service",
+  "earliest_year": 2028,
+  "sources": [
+   {
+    "title": "V-13: how much thrust does a real propeller give? (this repository)",
+    "url": "validation/V-13_propeller/README.md",
+    "opened": true
+   },
+   {
+    "title": "NACA Report 640 (1938), full-scale propeller tests used in V-13",
+    "url": "https://ntrs.nasa.gov/citations/19930091715",
+    "opened": false
+   }
+  ]
+ },
+ {
+  "id": "TP-041",
+  "name": "Thin swept blade tips for high tip speeds",
+  "breakthrough": "Blade tips that sweep back and thin out keep the air crossing them below the speed of sound, cutting shock losses on tips moving at about Mach 0.85.",
+  "serves": [
+   "K1",
+   "K2",
+   "H1"
+  ],
+  "parameter": "propeller",
+  "today_limit": "At full propeller speed in cruise our tips meet the air at about Mach 0.85 (est), where shock waves form on ordinary blade sections.",
+  "mechanism": "As with a swept airliner wing, a swept tip meets the air at an angle, so only the part of the flow that crosses the blade feels compressibility. Thinner sections also raise the Mach number at which shocks start. Both delay the rise in drag.",
+  "how": "Sweep the outer 20 to 30% of span by about 20 to 35° (est) and thin the tip sections to about 4 to 6% of chord (est), in a composite blade.",
+  "depends_on": [
+   "PRP-003 (curved tips, older card)",
+   "composite blade makers"
+  ],
+  "status": "Swept propeller blades fly on the Airbus A400M, and NASA's propfan tests of the 1980s took sweep to Mach 0.8 flight (general knowledge, not checked).",
+  "evidence": "measured",
+  "gain": "Perhaps 0.5 to 2 points of cruise propeller efficiency at our tip speeds (est).",
+  "cargo_effect_kg": [
+   20,
+   80
+  ],
+  "limits": "Swept blades twist under load, which raises flutter and vibration risk, and they are harder to make.",
+  "conflicts": "Rival of TP-039. Together they give less than the sum. Range in kg as in TP-039 (est).",
+  "our_side": "both",
+  "prepare_now": "Include tip Mach number in our propeller model and report it at every point.",
+  "free_test": "Predict the compressibility loss at our tip Mach number with a propeller method that corrects for Mach number, save it, then compare with published NACA high-speed propeller data.",
+  "later_test": "None planned.",
+  "kill": "The prediction shows no gain at tip Mach numbers of 0.85 or below.",
+  "rights": "open",
+  "rights_note": "Swept propellers are public art from the 1940s to the 1980s. Particular blade shapes may be patented. Needs a patent lawyer's check.",
+  "maturity": "in service",
+  "earliest_year": 2030,
+  "sources": [
+   {
+    "title": "McCormick, Aerodynamics, Aeronautics and Flight Mechanics (textbook)",
+    "url": "",
+    "opened": false
+   },
+   {
+    "title": "V-13: how much thrust does a real propeller give? (this repository)",
+    "url": "validation/V-13_propeller/README.md",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "TP-042",
+  "name": "Existing turboprop converted to hydrogen with a new burner and fuel system",
+  "breakthrough": "A certified turboprop keeps its compressor, turbines and gearbox and receives only a hydrogen combustor, fuel manifold and controls, giving a hydrogen engine years before an all-new design.",
+  "serves": [
+   "H1"
+  ],
+  "parameter": "certification",
+  "today_limit": "H1 needs a turboprop that burns hydrogen, and none is certified. An all-new engine takes many years (est).",
+  "mechanism": "At the same turbine entry temperature and similar flows, the compressor and turbines work close to their kerosene design point on hydrogen gas, though the gas differs a little (TP-017). Most certified parts can therefore stay, while the combustor, fuel nozzles, metering and fire protection change.",
+  "how": "Start from a CT7, PW100 or AE 2100 class engine. Replace the fuel nozzles with micromix or LDI segments in the existing liner space (TP-001, TP-002), feed pumped hydrogen (HF-023) warmed by exhaust (TM-025), and add ultraviolet flame sensing (TP-008), double-walled lines (HF-036) and nacelle ventilation (SC-006).",
+  "depends_on": [
+   "TP-001 or TP-002",
+   "TP-008",
+   "HF-023",
+   "TP-010",
+   "HF-036",
+   "SC-006"
+  ],
+  "status": "Rolls-Royce ran a converted AE 2100-A regional turboprop engine on green hydrogen at Boscombe Down, UK, as an early concept demonstrator (press release of 28 November 2022). A later easyJet announcement describes a full-scale hydrogen test across a full flight cycle (seen in a search result; the page refused access). AECC's AEP100, a megawatt-class hydrogen turboprop, flew a 7.5-tonne uncrewed cargo aircraft for 16 minutes at Zhuzhou, Hunan, on 4 April 2026, reaching about 300 m (Xinhua-based reports, search summary, not opened).",
+  "evidence": "measured",
+  "gain": "A hydrogen engine at about today's efficiency. AP-026 finds that H1 still carries about 2,730 kg with such an engine, against 3,028 kg with one 10% better.",
+  "cargo_effect_kg": null,
+  "limits": "The existing combustor space may be too small for low-NOx hydrogen burners. The changed engine still needs a full certification programme.",
+  "conflicts": "Fixes efficiency near today's, while TM-025 and TP-013 to TP-017 need a new or heavily changed engine.",
+  "our_side": "piggyback",
+  "prepare_now": "Design the H1 nacelle around a CT7-sized engine with room for hydrogen fuel equipment.",
+  "free_test": "With CEA and a simple engine model, predict how fuel flow and turbine entry temperature change for a CT7-class engine at constant power when it switches from kerosene to hydrogen. Compare with any published AE 2100 or Pearl hydrogen results when they appear.",
+  "later_test": "None planned. Engine makers run this work.",
+  "kill": "Published conversion tests show the existing turbine cannot hold its power or temperature limits on hydrogen.",
+  "rights": "unknown",
+  "rights_note": "Engine makers own their engines' designs and likely their conversions. Our open contribution would be the nacelle and fuel system around the engine. Needs a patent lawyer's check.",
+  "maturity": "ground demo",
+  "earliest_year": 2030,
+  "sources": [
+   {
+    "title": "Rolls-Royce press release, Rolls-Royce and easyJet set new aviation world first with successful hydrogen engine run (28 November 2022)",
+    "url": "https://www.rolls-royce.com/media/press-releases/2022/28-11-2022-rr-and-easyjet-set-new-aviation-world-first-with-successful-hydrogen-engine-run.aspx",
+    "opened": true
+   },
+   {
+    "title": "easyJet, easyJet and Rolls-Royce complete successful 100% hydrogen aero engine test (the page refused access; date not confirmed)",
+    "url": "https://www.easyjet.com/en/news/airline/story/easyjet-and-rolls-royce-complete-successful-100-hydrogen-aero-engine-test-advancing-sustainable-flight-technology",
+    "opened": false
+   },
+   {
+    "title": "Air Journal, a 7.5-tonne Chinese cargo aircraft completes a first hydrogen turboprop test flight (7 April 2026), as cited in our propulsion summary",
+    "url": "https://www.air-journal.fr/en/2026-04-07-hydrogen-propulsion-a-7-5-tonne-chinese-cargo-aircraft-completes-a-first-of-its-kind-test-flight-5283723.html",
+    "opened": false
+   },
+   {
+    "title": "AP-026: a hydrogen Sea Duck designed for the breakthroughs (this repository)",
+    "url": "analysis/AP-026_breakthrough-sea-duck/README.md",
+    "opened": true
+   },
+   {
+    "title": "Propulsion think tank summary (this repository)",
+    "url": "docs/research/propulsion-think-tank/README.md",
+    "opened": true
+   }
+  ],
+  "checker_note": "Chinese flight details added from a search (engine AEP100, 4 April 2026). Links to deleted cards now point to TM-025, HF-023 and HF-036."
+ },
+ {
+  "id": "TP-043",
+  "name": "Chromium-rich and platinum-aluminide coatings against salt attack",
+  "breakthrough": "Coatings rich in chromium, or aluminide coatings with platinum, grow oxide skins that molten salts dissolve only slowly, so turbine blades last longer in sea air.",
+  "serves": [
+   "K1",
+   "K2",
+   "H1"
+  ],
+  "parameter": "operations",
+  "today_limit": "Blade alloys designed for strength contain little chromium and suffer hot corrosion in salt air.",
+  "mechanism": "Chromium oxide resists dissolving in molten sulfate at the lower hot-corrosion temperatures, and aluminium oxide protects at higher ones. Platinum makes the aluminium oxide grow slowly and stick firmly. A coating can carry much more chromium than the blade alloy without weakening the blade beneath (Eliaz and co-workers, 2002, not opened).",
+  "how": "An MCrAlY overlay (M stands for nickel, cobalt or both) with about 20 to 30% chromium (est) by plasma spray, or a platinum-modified aluminide made by plating and diffusion.",
+  "depends_on": [
+   "TP-032",
+   "TP-033"
+  ],
+  "status": "Both families are used on marine and aircraft gas turbines (Eliaz and co-workers, 2002, review, not opened).",
+  "evidence": "measured, source not read",
+  "gain": "Longer hot-section life in salt air (est).",
+  "cargo_effect_kg": null,
+  "limits": "Coatings wear through and mix with the blade metal over time.",
+  "conflicts": "None found.",
+  "our_side": "piggyback",
+  "prepare_now": "Ask for marine coatings in our engine requirements.",
+  "free_test": "From published oxide solubility curves, predict whether chromium oxide or aluminium oxide dissolves faster in molten sodium sulfate at about 700 °C, then compare with the review's account.",
+  "later_test": "Coated coupons in a small turbine's exhaust with salt spray.",
+  "kill": "None expected. These coatings are already in service.",
+  "rights": "expired",
+  "rights_note": "MCrAlY and platinum-aluminide coatings date from the 1970s, so their basic patents have expired by age. Newer versions may be patented. Needs a patent lawyer's check.",
+  "maturity": "in service",
+  "earliest_year": 2026,
+  "sources": [
+   {
+    "title": "Eliaz, Shemesh and Latanision, Hot corrosion in gas turbine components, Engineering Failure Analysis (2002)",
+    "url": "",
+    "opened": false
+   }
+  ]
+ }
+]
