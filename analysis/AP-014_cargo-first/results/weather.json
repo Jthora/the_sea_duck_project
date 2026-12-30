@@ -1,0 +1,306 @@
+{
+ "status": "wave model, not measurements",
+ "source": "Open-Meteo marine model, hourly 2023-2025",
+ "places": {
+  "Bahamas bank": {
+   "place": [
+    24.5,
+    -77.0
+   ],
+   "hours": 26304,
+   "missing": 0,
+   "limit 0.6 m, leave below 0.6 m": {
+    "days": 1094,
+    "usable_days_pct": 53.7,
+    "longest_wait_days": 21,
+    "too_rough_on_arrival_pct": 5.19,
+    "too_rough_before_leaving_pct": 2.75
+   },
+   "limit 0.6 m, leave below 0.4 m": {
+    "days": 1094,
+    "usable_days_pct": 27.6,
+    "longest_wait_days": 34,
+    "too_rough_on_arrival_pct": 0.26,
+    "too_rough_before_leaving_pct": 0.32
+   },
+   "limit 1.0 m, leave below 1.0 m": {
+    "days": 1094,
+    "usable_days_pct": 87.5,
+    "longest_wait_days": 11,
+    "too_rough_on_arrival_pct": 1.42,
+    "too_rough_before_leaving_pct": 0.84
+   },
+   "limit 1.0 m, leave below 0.8 m": {
+    "days": 1094,
+    "usable_days_pct": 79.3,
+    "longest_wait_days": 14,
+    "too_rough_on_arrival_pct": 0.12,
+    "too_rough_before_leaving_pct": 0.47
+   },
+   "limit 1.5 m, leave below 1.5 m": {
+    "days": 1094,
+    "usable_days_pct": 97.8,
+    "longest_wait_days": 3,
+    "too_rough_on_arrival_pct": 0.64,
+    "too_rough_before_leaving_pct": 0.48
+   },
+   "limit 1.5 m, leave below 1.3 m": {
+    "days": 1094,
+    "usable_days_pct": 96.3,
+    "longest_wait_days": 3,
+    "too_rough_on_arrival_pct": 0.1,
+    "too_rough_before_leaving_pct": 0.24
+   }
+  },
+  "Santa Cruz, Galapagos, sheltered north side": {
+   "place": [
+    -0.45,
+    -90.3
+   ],
+   "hours": 26304,
+   "missing": 0,
+   "limit 0.6 m, leave below 0.6 m": {
+    "days": 1094,
+    "usable_days_pct": 91.0,
+    "longest_wait_days": 5,
+    "too_rough_on_arrival_pct": 2.37,
+    "too_rough_before_leaving_pct": 1.86
+   },
+   "limit 0.6 m, leave below 0.4 m": {
+    "days": 1094,
+    "usable_days_pct": 47.4,
+    "longest_wait_days": 21,
+    "too_rough_on_arrival_pct": 0.0,
+    "too_rough_before_leaving_pct": 0.08
+   },
+   "limit 1.0 m, leave below 1.0 m": {
+    "days": 1094,
+    "usable_days_pct": 99.9,
+    "longest_wait_days": 1,
+    "too_rough_on_arrival_pct": 0.02,
+    "too_rough_before_leaving_pct": 0.0
+   },
+   "limit 1.0 m, leave below 0.8 m": {
+    "days": 1094,
+    "usable_days_pct": 99.2,
+    "longest_wait_days": 2,
+    "too_rough_on_arrival_pct": 0.0,
+    "too_rough_before_leaving_pct": 0.0
+   },
+   "limit 1.5 m, leave below 1.5 m": {
+    "days": 1094,
+    "usable_days_pct": 100.0,
+    "longest_wait_days": 0,
+    "too_rough_on_arrival_pct": 0.0,
+    "too_rough_before_leaving_pct": 0.0
+   },
+   "limit 1.5 m, leave below 1.3 m": {
+    "days": 1094,
+    "usable_days_pct": 100.0,
+    "longest_wait_days": 0,
+    "too_rough_on_arrival_pct": 0.0,
+    "too_rough_before_leaving_pct": 0.0
+   }
+  },
+  "Santa Cruz-Floreana channel, Galapagos": {
+   "place": [
+    -1.0,
+    -90.4
+   ],
+   "hours": 26304,
+   "missing": 0,
+   "limit 0.6 m, leave below 0.6 m": {
+    "days": 1094,
+    "usable_days_pct": 1.8,
+    "longest_wait_days": 651,
+    "too_rough_on_arrival_pct": 10.32,
+    "too_rough_before_leaving_pct": 7.94
+   },
+   "limit 0.6 m, leave below 0.4 m": {
+    "days": 1094,
+    "usable_days_pct": 0.0,
+    "longest_wait_days": 1094,
+    "too_rough_on_arrival_pct": null,
+    "too_rough_before_leaving_pct": null
+   },
+   "limit 1.0 m, leave below 1.0 m": {
+    "days": 1094,
+    "usable_days_pct": 50.1,
+    "longest_wait_days": 36,
+    "too_rough_on_arrival_pct": 4.62,
+    "too_rough_before_leaving_pct": 3.67
+   },
+   "limit 1.0 m, leave below 0.8 m": {
+    "days": 1094,
+    "usable_days_pct": 25.2,
+    "longest_wait_days": 184,
+    "too_rough_on_arrival_pct": 0.21,
+    "too_rough_before_leaving_pct": 0.28
+   },
+   "limit 1.5 m, leave below 1.5 m": {
+    "days": 1094,
+    "usable_days_pct": 96.6,
+    "longest_wait_days": 3,
+    "too_rough_on_arrival_pct": 0.76,
+    "too_rough_before_leaving_pct": 0.38
+   },
+   "limit 1.5 m, leave below 1.3 m": {
+    "days": 1094,
+    "usable_days_pct": 90.0,
+    "longest_wait_days": 6,
+    "too_rough_on_arrival_pct": 0.0,
+    "too_rough_before_leaving_pct": 0.02
+   }
+  },
+  "San Cristobal-Santa Cruz channel, Galapagos": {
+   "place": [
+    -0.8,
+    -89.9
+   ],
+   "hours": 26304,
+   "missing": 0,
+   "limit 0.6 m, leave below 0.6 m": {
+    "days": 1094,
+    "usable_days_pct": 0.0,
+    "longest_wait_days": 1094,
+    "too_rough_on_arrival_pct": null,
+    "too_rough_before_leaving_pct": null
+   },
+   "limit 0.6 m, leave below 0.4 m": {
+    "days": 1094,
+    "usable_days_pct": 0.0,
+    "longest_wait_days": 1094,
+    "too_rough_on_arrival_pct": null,
+    "too_rough_before_leaving_pct": null
+   },
+   "limit 1.0 m, leave below 1.0 m": {
+    "days": 1094,
+    "usable_days_pct": 10.2,
+    "longest_wait_days": 240,
+    "too_rough_on_arrival_pct": 12.15,
+    "too_rough_before_leaving_pct": 6.28
+   },
+   "limit 1.0 m, leave below 0.8 m": {
+    "days": 1094,
+    "usable_days_pct": 1.5,
+    "longest_wait_days": 570,
+    "too_rough_on_arrival_pct": 0.0,
+    "too_rough_before_leaving_pct": 0.0
+   },
+   "limit 1.5 m, leave below 1.5 m": {
+    "days": 1094,
+    "usable_days_pct": 70.4,
+    "longest_wait_days": 14,
+    "too_rough_on_arrival_pct": 2.65,
+    "too_rough_before_leaving_pct": 2.22
+   },
+   "limit 1.5 m, leave below 1.3 m": {
+    "days": 1094,
+    "usable_days_pct": 51.0,
+    "longest_wait_days": 37,
+    "too_rough_on_arrival_pct": 0.03,
+    "too_rough_before_leaving_pct": 0.13
+   }
+  },
+  "Cocos Island, north side": {
+   "place": [
+    5.6,
+    -87.05
+   ],
+   "hours": 26304,
+   "missing": 0,
+   "limit 0.6 m, leave below 0.6 m": {
+    "days": 1094,
+    "usable_days_pct": 0.0,
+    "longest_wait_days": 1094,
+    "too_rough_on_arrival_pct": null,
+    "too_rough_before_leaving_pct": null
+   },
+   "limit 0.6 m, leave below 0.4 m": {
+    "days": 1094,
+    "usable_days_pct": 0.0,
+    "longest_wait_days": 1094,
+    "too_rough_on_arrival_pct": null,
+    "too_rough_before_leaving_pct": null
+   },
+   "limit 1.0 m, leave below 1.0 m": {
+    "days": 1094,
+    "usable_days_pct": 6.0,
+    "longest_wait_days": 274,
+    "too_rough_on_arrival_pct": 11.57,
+    "too_rough_before_leaving_pct": 6.99
+   },
+   "limit 1.0 m, leave below 0.8 m": {
+    "days": 1094,
+    "usable_days_pct": 0.7,
+    "longest_wait_days": 687,
+    "too_rough_on_arrival_pct": 0.0,
+    "too_rough_before_leaving_pct": 5.26
+   },
+   "limit 1.5 m, leave below 1.5 m": {
+    "days": 1094,
+    "usable_days_pct": 65.1,
+    "longest_wait_days": 18,
+    "too_rough_on_arrival_pct": 3.24,
+    "too_rough_before_leaving_pct": 2.05
+   },
+   "limit 1.5 m, leave below 1.3 m": {
+    "days": 1094,
+    "usable_days_pct": 41.4,
+    "longest_wait_days": 37,
+    "too_rough_on_arrival_pct": 0.0,
+    "too_rough_before_leaving_pct": 0.16
+   }
+  },
+  "The Minch, Scotland": {
+   "place": [
+    58.1,
+    -6.0
+   ],
+   "hours": 26304,
+   "missing": 0,
+   "limit 0.6 m, leave below 0.6 m": {
+    "days": 1094,
+    "usable_days_pct": 18.2,
+    "longest_wait_days": 53,
+    "too_rough_on_arrival_pct": 10.9,
+    "too_rough_before_leaving_pct": 6.92
+   },
+   "limit 0.6 m, leave below 0.4 m": {
+    "days": 1094,
+    "usable_days_pct": 8.8,
+    "longest_wait_days": 119,
+    "too_rough_on_arrival_pct": 0.62,
+    "too_rough_before_leaving_pct": 1.44
+   },
+   "limit 1.0 m, leave below 1.0 m": {
+    "days": 1094,
+    "usable_days_pct": 42.6,
+    "longest_wait_days": 37,
+    "too_rough_on_arrival_pct": 7.1,
+    "too_rough_before_leaving_pct": 4.39
+   },
+   "limit 1.0 m, leave below 0.8 m": {
+    "days": 1094,
+    "usable_days_pct": 34.3,
+    "longest_wait_days": 44,
+    "too_rough_on_arrival_pct": 0.63,
+    "too_rough_before_leaving_pct": 2.42
+   },
+   "limit 1.5 m, leave below 1.5 m": {
+    "days": 1094,
+    "usable_days_pct": 66.9,
+    "longest_wait_days": 15,
+    "too_rough_on_arrival_pct": 3.8,
+    "too_rough_before_leaving_pct": 2.3
+   },
+   "limit 1.5 m, leave below 1.3 m": {
+    "days": 1094,
+    "usable_days_pct": 63.1,
+    "longest_wait_days": 15,
+    "too_rough_on_arrival_pct": 0.84,
+    "too_rough_before_leaving_pct": 1.83
+   }
+  }
+ }
+}

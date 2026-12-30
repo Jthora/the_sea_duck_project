@@ -7,6 +7,8 @@
 
 Before running anything, we called an option **significant** if it added 100 kg of cargo over 300 nm (nautical miles) on a normal or a 30 °C day, added 10% range, or cut landing speed by 10%.
 
+*Update: with cargo now the priority, [AP-014](../AP-014_cargo-first/README.md) compares engines and wings again. The PT6A-65B's normal-day cargo is 1,032 kg, not 1,048 kg.*
+
 ## What makes a real difference
 
 The aircraft now carries 1,115 kg over 300 nm on a normal day. On a 30 °C day that drops to **about 730 kg**, because it must still climb on one engine. All changes below are estimates: likely value first, cautious to hopeful in brackets.
