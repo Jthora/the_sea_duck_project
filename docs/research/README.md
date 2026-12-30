@@ -19,6 +19,7 @@ New here? Read the two marked "Start here", then follow what interests you.
 | Report | Main answer | Last edited (CST) |
 |---|---|---|
 | [Certification path](certification-path.md) | Fly prototypes as experimental, then certify under Part 23 at or below 19,000 lb, using certified engines | 2026-12-29 14:54 |
+| [Could we design our own open engine?](own-engine.md) | Yes as a long-term project, starting with motors and engine models. The first aircraft should use bought engines. A crew-and-cargo aircraft may qualify for a simpler engine approval | 2026-12-29 21:08 |
 | [Engineering software](engineering-tools.md) | Free tools are good enough to design, size and compare shapes | 2026-12-29 14:53 |
 | [Evidence packages](toolchain/1-evidence-packages.md) | What to hand over at each step so that someone else can check it | 2026-12-29 14:48 |
 | [Design and manufacturing](toolchain/2-design-and-manufacturing.md) | Keep the design as scripts and release frozen files for building | 2026-12-29 14:47 |
