@@ -31,8 +31,9 @@ A patent must be new and not obvious on the day it is filed. Anything made publi
 2. **Act as a rival.** Someone else, a person or an AI agent, asks: "Which narrow version could I still patent?" Add text that closes each gap, with values and a way to build it.
 3. **Check** it with `python3 tools/prior_art.py`. This finds unfilled template text and missing sections, and updates the [index](index.md) and the file fingerprints in `manifest.json`.
 4. **Push** it. The push makes it public.
-5. **Copy** it to dated archives. A maintainer approves each copy to an outside service.
-   - The Internet Archive's Wayback Machine. US examiners accept its dates. `python3 tools/prior_art.py --archive` sends the files' addresses there.
+5. **Copy** it to dated archives.
+   - The Internet Archive's Wayback Machine, after every push of new disclosures. US examiners accept its dates. `python3 tools/prior_art.py --archive` sends the files' addresses there and records the copies in `archive-log.csv`. The owner has approved this step in advance.
+   - The others below need a maintainer to approve each copy.
    - [Software Heritage](https://archive.softwareheritage.org/save/) for the whole repository, using its web form.
    - [Zenodo](https://about.zenodo.org/policies/), which gives each GitHub release a permanent identifier. It needs the owner's account.
    - [Technical Disclosure Commons](https://www.tdcommons.org/faq.html) for the strongest ideas. It is free, and it says Google Patents can search it.
