@@ -1,0 +1,18 @@
+{
+  "note": "size is the smallest cell near the hull (S-40) or the share of the tutorial's cells per direction (DTC). Pass marks were set before the first full run.",
+  "order": ["dam-break", "dtc-coarse", "s40-hump-coarse", "s40-fast-coarse", "dtc-medium", "s40-hump-medium", "s40-fast-medium", "dtc-full", "s40-hump-full", "s40-fast-full"],
+  "jobs": {
+    "dam-break": {"cells_estimate": 2300, "case": "dam", "question": "Does OpenFOAM work on this computer?", "pass": "Finishes, and the amount of water stays within 0.1% until the splash leaves the open top at about 0.3 s"},
+    "dtc-coarse": {"cells_estimate": 115000, "case": "dtc", "size": 0.5, "iterations": 4000, "question": "Can a coarse grid find the drag of a ship model that was measured in a tank?"},
+    "dtc-medium": {"cells_estimate": 300000, "case": "dtc", "size": 0.7, "iterations": 4000, "question": "Does the answer change with a finer grid?"},
+    "dtc-full": {"cells_estimate": 850000, "case": "dtc", "size": 1.0, "iterations": 4000, "question": "Is the drag within 10% of the tank at the grid OpenFOAM's makers chose?"},
+    "s40-hump-coarse": {"cells_estimate": 300000, "case": "s40", "size": 0.012, "iterations": 4000, "point": [5, 60, 21.0], "question": "First look at our flying-boat test hull near its hump speed"},
+    "s40-hump-medium": {"cells_estimate": 600000, "case": "s40", "size": 0.0085, "iterations": 5000, "point": [5, 60, 21.0], "question": "Does the answer change with a finer grid?"},
+    "s40-hump-full": {"cells_estimate": 1800000, "case": "s40", "size": 0.006, "iterations": 6000, "point": [5, 60, 21.0], "question": "Are drag and lift within 15% of the 1933 tank test?"},
+    "s40-fast-coarse": {"cells_estimate": 300000, "case": "s40", "size": 0.012, "iterations": 4000, "point": [5, 40, 45.0], "question": "First look near takeoff speed, where the simple formulas miss most of the drag"},
+    "s40-fast-medium": {"cells_estimate": 600000, "case": "s40", "size": 0.0085, "iterations": 5000, "point": [5, 40, 45.0], "question": "Does the answer change with a finer grid?"},
+    "s40-fast-full": {"cells_estimate": 1800000, "case": "s40", "size": 0.006, "iterations": 6000, "point": [5, 40, 45.0], "question": "Does simulation find the spray drag that the formulas miss?"}
+  },
+  "dtc": {"speed": 1.668, "drag_N": 31.83, "source": "el Moctar, Shigunov and Zorn 2012, Table 4", "pass_percent": 10},
+  "s40": {"pass_percent": 15, "source": "NACA TN 512, Table II"}
+}

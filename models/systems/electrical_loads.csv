@@ -1,0 +1,61 @@
+id,item,system,qty,watts_each,peak_watts_each,bus,priority,essential,duty_preflight,duty_start,duty_taxi_water,duty_takeoff_climb,duty_cruise_day,duty_cruise_night_ice,duty_approach_landing,duty_emergency_flight,duty_loading,duty_parked,duty_moored,duty_after_ditching,evidence,source,note
+AV01,Pilot flight display,Avionics,1,45,45,ESS1,E,yes,1,1,1,1,1,1,1,1,0,0,0,0,Estimate,Our estimate; replace with a supplier figure,A 270 mm (10.6 in) touch display draws 28 W (Garmin table 2-2). Allowance added for a larger certified screen
+AV02,Copilot flight display,Avionics,1,45,45,RIGHT,2,no,1,1,1,1,1,1,1,0,0,0,0,0,Estimate,Our estimate; replace with a supplier figure,As AV01
+AV03,"Centre display: engines, map, alerts",Avionics,1,45,45,ESS2,E,yes,1,1,1,1,1,1,1,1,0,0,0,0,Estimate,Our estimate; replace with a supplier figure,As AV01
+AV04,Standby instrument with its own battery,Avionics,1,10,20,ESS2,E,yes,1,1,1,1,1,1,1,1,0,0,0,0,Estimate,Our estimate; replace with a supplier figure,Own battery is an extra layer and is not counted in the endurance sum
+AV05,"Air data, attitude and heading unit 1",Avionics,1,22.4,22.4,ESS1,E,yes,1,1,1,1,1,1,1,1,0,0,0,0,Data sheet,"Garmin G3X install manual table 2-2 (manualslib 1211812 p.35), 28 V column","GSU 73 class, 0.80 A maximum"
+AV06,"Air data, attitude and heading unit 2",Avionics,1,22.4,22.4,RIGHT,2,no,1,1,1,1,1,1,1,0,0,0,0,0,Data sheet,"Garmin G3X install manual table 2-2 (manualslib 1211812 p.35), 28 V column",As AV05
+AV07,Engine and airframe data units,Avionics,2,5.9,5.9,ESS2,E,yes,1,1,1,1,1,1,1,1,0,0,0,0,Data sheet,"Garmin G3X install manual table 2-2 (manualslib 1211812 p.35), 28 V column","GEA 24 class, 0.21 A maximum"
+AV08,"Navigator 1: GPS, map and VOR/ILS receiver",Avionics,1,30,45,ESS2,E,yes,1,1,1,1,1,1,1,1,0,0,0,0,Estimate,Our estimate; replace with a supplier figure,"X-57 lists 8.3 W for the navigation part of a smaller unit, itself an estimate"
+AV09,Navigator 2,Avionics,1,30,45,RIGHT,2,no,1,1,1,1,1,1,1,0,0,0,0,0,Estimate,Our estimate; replace with a supplier figure,As AV08
+AV10,"Aviation radio 1, listening",Avionics,1,6.2,6.2,ESS1,E,yes,1,1,1,1,1,1,1,1,.5,0,0,.5,Estimate in source,NASA X-57 load sheet ANLYS-CEPT-020 Rev D p.7 (NTRS 20230015691),
+AV11,"Aviation radio 1, extra while transmitting",Avionics,1,72,72,ESS1,E,yes,.1,.1,.1,.15,.05,.05,.2,.2,.05,0,0,.1,Estimate in source,NASA X-57 load sheet ANLYS-CEPT-020 Rev D p.7 (NTRS 20230015691),78.1 W transmitting minus 6.2 W listening. X-57 allowed 4 minutes in 20
+AV12,"Aviation radio 2, listening",Avionics,1,6.2,78,RIGHT,2,no,1,1,1,1,1,1,1,0,0,0,0,0,Estimate in source,NASA X-57 load sheet ANLYS-CEPT-020 Rev D p.7 (NTRS 20230015691),
+AV13,Audio panel and intercom,Avionics,1,30.4,30.4,ESS1,E,yes,1,1,1,1,1,1,1,1,.5,0,0,.5,Data sheet,NASA X-57 load sheet ANLYS-CEPT-020 Rev D p.7 (NTRS 20230015691),
+AV14,Transponder with ADS-B,Avionics,1,21.8,44.4,ESS2,E,yes,0,0,1,1,1,1,1,1,0,0,0,0,Data sheet,NASA X-57 load sheet ANLYS-CEPT-020 Rev D p.7 (NTRS 20230015691),Kept on so rescuers and traffic can see the aircraft
+AV15,Weather radar,Avionics,1,120,150,RIGHT,2,no,0,0,0,1,1,1,1,0,0,0,0,0,Estimate,Our estimate; replace with a supplier figure,"40 W is the transmit power of a Garmin GWX 75, not its total draw"
+AV16,Radio altimeter,Avionics,1,15,20,ESS2,E,yes,0,0,1,1,1,1,1,1,0,0,0,0,Estimate,Our estimate; replace with a supplier figure,Feeds the wheels-and-water warning
+AV17,Terrain and traffic computer,Avionics,1,25,30,LEFT,2,no,0,0,1,1,1,1,1,0,0,0,0,0,Estimate,Our estimate; replace with a supplier figure,
+AV18,Satellite tracker and messenger,Avionics,1,12,30,SURV,E,yes,1,1,1,1,1,1,1,1,.25,.02,.02,.25,Estimate,Our estimate; replace with a supplier figure,Mostly idle while parked: about one report an hour
+AV19,Voice and flight data recorder,Avionics,1,25,30,LEFT,2,no,1,1,1,1,1,1,1,0,0,0,0,0,Estimate,Our estimate; replace with a supplier figure,Would need its own short backup battery
+AV20,Autopilot computers and four servos,Avionics,1,40,125,ESS1,E,yes,0,0,0,1,1,1,1,1,0,0,0,0,Estimate,Our estimate; replace with a supplier figure,"Servo figure 5.6 W typical, 25 W maximum each (Garmin table 2-2, row uncertain). Kept for single-pilot workload"
+AV21,"Warning computers: gear, ramp, hull, power",Avionics,2,10,12,ESS1+ESS2,E,yes,1,1,1,1,1,1,1,1,1,0,0,.1,Estimate,Our estimate; replace with a supplier figure,Two independent units
+AV22,Stall warning,Avionics,1,12.6,12.6,ESS1,E,yes,0,0,0,1,1,1,1,1,0,0,0,0,Measured,NASA X-57 load sheet ANLYS-CEPT-020 Rev D p.7 (NTRS 20230015691),
+AV23,Avionics cooling fans,Avionics,2,27.6,27.9,LEFT,2,no,1,1,1,1,1,1,1,0,0,0,0,0,Measured,NASA X-57 load sheet ANLYS-CEPT-020 Rev D p.7 (NTRS 20230015691),X-57 cabin fan used as a stand-in
+AV24,Ramp and hull cameras,Avionics,3,4,5,LEFT,2,no,1,1,1,0,0,0,1,0,1,0,0,0,Estimate,Our estimate; replace with a supplier figure,
+AV25,Emergency locator beacon,Avionics,1,0,0,OWN,E,yes,0,0,0,0,0,0,0,0,0,0,0,0,By design,Self-contained battery,No draw on the aircraft. Listed so nobody forgets it
+LT01,Position lights,Lights,3,4.8,4.8,ESS2,E,yes,0,0,1,1,0,1,1,1,0,0,0,0,Catalogue,Whelen catalogue figures seen in a web search; maker sheet not opened,0.17 A at 28 V
+LT02,Anti-collision strobes,Lights,3,14,70,ESS2,E,yes,0,1,1,1,1,1,1,1,0,0,0,.1,Catalogue,Whelen catalogue figures seen in a web search; maker sheet not opened,0.5 A average. Can flash briefly as a distress signal
+LT03,Landing light,Lights,2,75.6,75.6,RIGHT,2,no,0,0,.5,1,0,0,1,0,0,0,0,0,Catalogue,Whelen catalogue figures seen in a web search; maker sheet not opened,2.7 A at 28 V
+LT04,Emergency landing light,Lights,1,75.6,75.6,ESS2,E,yes,0,0,0,0,0,0,0,.2,0,0,0,0,Catalogue,Whelen catalogue figures seen in a web search; maker sheet not opened,Third lamp on the essential side
+LT05,Cockpit lighting,Lights,1,10,15,ESS2,E,yes,1,1,1,1,0,1,1,1,.5,0,0,.3,Estimate,Our estimate; replace with a supplier figure,
+LT06,Cargo hold lighting,Lights,6,10,10,LEFT,1,no,1,0,0,0,0,.2,0,0,1,0,0,0,Estimate,Our estimate; replace with a supplier figure,
+LT07,Anchor light,Lights,1,3,3,SURV,E,yes,0,0,0,0,0,0,0,0,0,0,.5,.5,Estimate,Our estimate; replace with a supplier figure,"LED, dark hours only"
+LT08,Emergency cabin and exit lights,Lights,4,5,5,SURV,E,yes,0,0,0,0,0,0,0,.1,0,0,0,.5,Estimate,Our estimate; replace with a supplier figure,
+IC01,Heated pitot tubes,Ice protection,2,122,336,ESS1+ESS2,E,yes,0,0,0,1,.5,1,1,1,0,0,0,0,"Maker figure, second hand","Garmin GAP 26 warm draw 4.36 A, 12 A cold (manualslib 1211812 p.34, seen in search text)",Voltage for the 4.36 A figure not confirmed; assumed 28 V
+IC02,Pilot windshield heat,Ice protection,1,1000,1300,LEFT,2,no,0,0,0,0,0,1,.5,0,0,0,0,0,Estimate,Our estimate; replace with a supplier figure,"0.2 square metres at 5,000 W per square metre"
+IC03,Copilot windshield heat,Ice protection,1,1000,1300,RIGHT,1,no,0,0,0,0,0,1,.5,0,0,0,0,0,Estimate,Our estimate; replace with a supplier figure,As IC02
+IC04,"Propeller heat, one propeller at a time",Ice protection,1,630,770,RIGHT,2,no,0,0,0,0,0,1,.5,0,0,0,0,0,Scaled,"King Air Magazine: 4 to 5 A per boot, timer alternates sides (kingairmagazine.com/article/prop-heat)",Five blades x 4.5 A x 28 V
+IC05,Wing boot timers and engine inlet valves,Ice protection,1,60,120,LEFT,2,no,0,0,0,0,0,1,.5,0,0,0,0,0,Estimate,Our estimate; replace with a supplier figure,Air comes from the engines
+IC06,Windshield wipers,Ice protection,2,80,150,LEFT,1,no,0,0,.5,.1,0,.1,.3,0,0,0,0,0,Estimate,Our estimate; replace with a supplier figure,
+FU01,"Fuel boost pump, left tank",Fuel and engine,1,150,200,LEFT,2,no,0,1,1,1,0,0,1,0,0,0,0,0,Estimate,Our estimate; replace with a supplier figure,Engine-driven pumps must work without it
+FU02,"Fuel boost pump, right tank",Fuel and engine,1,150,200,ESS1,E,yes,0,1,1,1,0,0,1,.2,0,0,0,0,Estimate,Our estimate; replace with a supplier figure,
+FU03,Engine igniters,Fuel and engine,2,60,100,ESS1,E,yes,0,.3,0,.2,0,.5,.5,.1,0,0,0,0,Estimate,Our estimate; replace with a supplier figure,
+FU04,"Engine start, both engines in turn",Fuel and engine,1,9600,24000,BATT,START,no,0,.2,0,0,0,0,0,0,0,0,0,0,Estimate,Our estimate; replace with a supplier figure,"400 A average at 24 V for 30 s each. Battery or ground power, not generators"
+FU05,Battery recharge after start,Fuel and engine,2,560,1120,BOTH,1,no,0,0,1,.5,0,0,0,0,0,0,0,0,Estimate,Our estimate; replace with a supplier figure,20 A each. Shed first when a generator fails
+AC01,Landing gear power pack,Actuation,1,2030,3740,ESS1,E,yes,0,0,.02,.01,0,0,.013,.013,0,0,0,0,Scaled,NASA X-57 load sheet ANLYS-CEPT-020 Rev D p.7 (NTRS 20230015691); 289.8 W average and 38.7 A peak for 12 s,"Scaled by takeoff weight, 8,618 / 1,230 kg. Emergency share covers one 24 s retraction so the hull can land on water"
+AC02,Flap motor,Actuation,1,242,363,ESS1,E,yes,0,0,.02,.01,0,0,.013,.007,0,0,0,0,Scaled,NASA X-57 load sheet ANLYS-CEPT-020 Rev D p.7 (NTRS 20230015691),"34.5 W typical, 51.8 W peak, scaled the same way"
+AC03,Trim motors,Actuation,3,15.2,20.7,ESS2,E,yes,0,0,0,.1,.05,.05,.1,.1,0,0,0,0,Measured,NASA X-57 load sheet ANLYS-CEPT-020 Rev D p.7 (NTRS 20230015691),One rudder trim motor measured; three assumed
+AC04,Cargo ramp power pack,Actuation,1,1500,2500,RIGHT,1,no,.02,0,0,0,0,0,0,0,.1,0,0,0,Estimate,Our estimate; replace with a supplier figure,Needs a hand pump as backup
+AC05,Water rudder actuator,Actuation,1,50,100,ESS1,E,yes,0,0,.1,0,0,0,.05,.02,0,0,0,0,Estimate,Our estimate; replace with a supplier figure,
+AC06,Anchor winch,Actuation,1,1000,1500,RIGHT,1,no,0,0,0,0,0,0,0,0,.05,0,0,0,Estimate,Our estimate; replace with a supplier figure,
+WA01,"Bilge pumps, one per hull compartment",Bilge,6,96,163,SURV,E,yes,0,0,.02,0,0,0,0,.02,.01,.002,.01,1,Data sheet,"Rule Model 12, 24 V: 4.0 A, 5.5 m3/h at 1.0 m lift; 6.0 A at 27.2 V","Six compartments assumed. Commercial boat pump used as a size guide, not approved for aircraft"
+WA02,"Hull water detectors, two types per compartment",Water,12,0.5,0.5,SURV,E,yes,1,1,1,1,1,1,1,1,1,1,1,1,Estimate,Our estimate; replace with a supplier figure,
+WA03,"Ramp, door, lock and seal sensors",Water,1,10,10,ESS2,E,yes,1,1,1,1,1,1,1,1,1,0,.1,1,Estimate,Our estimate; replace with a supplier figure,
+WA04,"Marine radio, listening",Water,1,14,14,SURV,E,yes,0,0,1,0,0,0,.2,.5,.2,0,0,.5,Data sheet,"Icom IC-M330: 1 A maximum listening at 13.8 V (rigpix.com, seen in search text)",
+WA05,"Marine radio, extra while transmitting",Water,1,55,55,SURV,E,yes,0,0,.1,0,0,0,.05,.1,.02,0,0,.05,Data sheet,Icom IC-M330: 5 A transmitting at 13.8 V,
+WA06,AIS ship-tracking transponder,Water,1,5,8,SURV,E,yes,0,0,1,0,0,0,0,1,1,0,1,1,Estimate,Our estimate; replace with a supplier figure,
+WA07,Engine rinse pump,Water,1,300,400,RIGHT,1,no,0,0,0,0,0,0,0,0,.05,0,0,0,Estimate,Our estimate; replace with a supplier figure,
+CB01,Cabin and hold fans,Cabin,2,150,200,LEFT,1,no,1,.5,1,1,1,1,1,0,1,0,0,0,Estimate,Our estimate; replace with a supplier figure,Cabin heat comes from the engines
+CB02,Outlets for tablets or medical kit,Cabin,1,300,500,RIGHT,1,no,0,0,0,0,.5,.5,0,0,.5,0,0,0,Estimate,Our estimate; replace with a supplier figure,
+CB03,Power system monitoring while switched off,Cabin,1,1.5,2,SURV,E,yes,1,1,1,1,1,1,1,1,1,1,1,1,Estimate,Our estimate; replace with a supplier figure,"Battery monitor, clock and remote on switch"

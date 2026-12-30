@@ -1,0 +1,6 @@
+{
+ "Arava 201": {"published": 3999, "note": "Published empty, Wikipedia and secondary sources; data/comparable-aircraft.csv"},
+ "Twin Otter, wheels": {"Series 300": 3363, "Series 400, no seats or interior": 3221, "note": "Wikipedia: 7,415 lb and 7,100 lb. A dealer listing gives 7,000 lb and a NOAA research aircraft weighs 8,100 lb"},
+ "Seastar CD2, 4,600 kg": {"derived from ramp weight less useful load": 3289, "note": "data/comparable-aircraft.csv; not a directly published empty weight"},
+ "Seastar new version, 5,100 kg": {"maker's approximate basic empty, 9 seats": 3800, "note": "data/comparable-aircraft.csv; pre-certification brochure"}
+}

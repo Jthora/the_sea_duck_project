@@ -1,0 +1,1407 @@
+[
+ {
+  "id": "AIE-001",
+  "name": "Text-to-CAD through CadQuery scripts",
+  "group": "Drawing and shaping parts with AI",
+  "what": "A language model writes a short Python program that draws a solid part from a written description. The script can be read, edited and rerun like any other code.",
+  "benefit": "In a 600-part test, the best general model gave no valid shape for 11% of simple parts. On advanced parts one model failed 13% and the others 68 to 92%. In a second test the best passed every check on 62.5% of detailed jobs, with feedback.",
+  "use": "Brackets, jigs, test rigs and simple fittings, with the script kept beside the drawing.",
+  "catch": "A valid shape can still be the wrong shape. The testers found that running without errors, matching the geometry and being a good design are largely separate.",
+  "first_test": "Ask a model for ten real brackets with known dimensions. Measure volume, hole positions and wall thickness automatically.",
+  "evidence": "B",
+  "evidence_note": "Text2CAD-Bench tested models made by others. It is a 2026 preprint, and its evaluation code was not yet public.",
+  "rights": "mixed",
+  "rights_note": "CadQuery itself is Apache-2.0. The Text-to-CadQuery page links public code, but we found no licence for that code or its training data.",
+  "ready": "now",
+  "when": "design tool",
+  "problems": [],
+  "ai_or_printing": "ai",
+  "sources": [
+   {
+    "title": "Text2CAD-Bench: benchmark for text-to-parametric CAD",
+    "url": "https://arxiv.org/html/2605.18430v1",
+    "opened": true
+   },
+   {
+    "title": "Text-to-CadQuery",
+    "url": "https://arxiv.org/html/2505.06507v1",
+    "opened": true
+   },
+   {
+    "title": "CADTestBench: executable tests for text-to-CAD",
+    "url": "https://arxiv.org/html/2605.07807v3",
+    "opened": true
+   }
+  ],
+  "open_route": "Write our own CadQuery scripts with any language model and check them with our own dimension tests. CadQuery is Apache-2.0, so nothing else is needed.",
+  "checker_note": "Opened all sources. Failure figures corrected: one model did far better on advanced parts. Added a second test and confirmed the CadQuery licence."
+ },
+ {
+  "id": "AIE-002",
+  "name": "CAD-Recode: from a 3D scan to an editable model",
+  "group": "Drawing and shaping parts with AI",
+  "what": "A small language model reads a cloud of scanned points and writes the Python script that rebuilds the part as an editable computer model.",
+  "benefit": "Its developers report that it clearly beats earlier methods on three public collections, including real scans. The abstract we read gives no percentages.",
+  "use": "Turning scanned fittings, hull models or museum parts into editable shapes for study.",
+  "catch": "It was trained on a million computer-made parts, so large curved hull surfaces may be outside what it knows.",
+  "first_test": "Scan one simple fitting with a phone, run the public demo, and compare the result with caliper measurements.",
+  "evidence": "C",
+  "evidence_note": "Developer results in a peer-reviewed vision conference paper. We found no independent repeat.",
+  "rights": "mixed",
+  "rights_note": "The model page says CC BY-NC 4.0, so commercial use is not allowed.",
+  "ready": "now",
+  "when": "design tool",
+  "problems": [],
+  "ai_or_printing": "ai",
+  "sources": [
+   {
+    "title": "CAD-Recode paper",
+    "url": "https://arxiv.org/abs/2412.14042",
+    "opened": true
+   },
+   {
+    "title": "CAD-Recode model page",
+    "url": "https://huggingface.co/filapro/cad-recode",
+    "opened": true
+   }
+  ],
+  "open_route": "Trace scans by hand into parametric scripts, or train a new model on parts we generate ourselves. An existing model with a commercial licence was not found.",
+  "checker_note": "Opened the abstract and model page. The abstract gives no percentages. Non-commercial licence confirmed."
+ },
+ {
+  "id": "AIE-003",
+  "name": "PicoGK open geometry engine",
+  "group": "Drawing and shaping parts with AI",
+  "what": "Free software for building shapes from tiny volume cells instead of surfaces. It suits lattices, cooling channels and other shapes that ordinary drawing programs handle badly.",
+  "benefit": "LEAP 71 builds its rocket engine designs on it, and several were printed and fired. We found no measured comparison of speed or accuracy with other geometry tools.",
+  "use": "Printed coolers, ducts, lattice cores and sensor mounts whose shape comes from a formula.",
+  "catch": "It creates shapes but does not check strength. The project page lists no limits, so memory use on large parts is unknown.",
+  "first_test": "Generate a small lattice sandwich block, print it in plastic, and compare its mass with the computed value.",
+  "evidence": "C",
+  "evidence_note": "The use in fired engines is reported by its developer.",
+  "rights": "open",
+  "rights_note": "Apache-2.0, as shown on the project page.",
+  "ready": "now",
+  "when": "design tool",
+  "problems": [
+   "P8"
+  ],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "PicoGK on GitHub",
+    "url": "https://github.com/leap71/PicoGK",
+    "opened": true
+   },
+   {
+    "title": "LEAP 71 interview on Noyron and PicoGK",
+    "url": "https://3dprintingindustry.com/news/interview-leap-71-bets-on-code-driven-engineering-to-accelerate-advanced-manufacturing-241680/",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened the GitHub page; Apache-2.0 confirmed. The interview was not reopened, so engine use rests on the developer."
+ },
+ {
+  "id": "AIE-004",
+  "name": "Noyron computer-designed aerospike rocket engine",
+  "group": "Computer-designed parts that were built",
+  "what": "A copper rocket engine drawn by software that stores engineering rules and formulas. Headlines call it AI, but its maker describes fixed logic that gives the same answer each time.",
+  "benefit": "LEAP 71 reports 5,000 N of thrust in December 2024 from an engine designed in weeks. In 2025 two 20,000 N engines went from specification to firing in under three weeks.",
+  "use": "The method is the lesson: put our own sizing rules into code so that a changed requirement redraws the part.",
+  "catch": "The 2024 engine ran hotter than planned. The 2025 aerospike completed only one burn because of start-up trouble.",
+  "first_test": "Write one rule-based generator, such as an engine mount, and regenerate it for three different loads.",
+  "evidence": "C",
+  "evidence_note": "Real firings, reported by the company and trade press. No independent performance report was found.",
+  "rights": "mixed",
+  "rights_note": "Noyron is proprietary; the PicoGK engine under it is Apache-2.0. Patents were not checked.",
+  "ready": "soon",
+  "when": "design tool",
+  "problems": [
+   "P8"
+  ],
+  "ai_or_printing": "both",
+  "sources": [
+   {
+    "title": "TCT: aerospike hot fire",
+    "url": "https://www.tctmagazine.com/leap71-successfully-hot-fire-tests-aerospike-engine/",
+    "opened": true
+   },
+   {
+    "title": "VoxelMatters: two methane engines",
+    "url": "https://www.voxelmatters.com/leap-71-hot-fires-two-orbital-class-methalox-engines/",
+    "opened": true
+   },
+   {
+    "title": "LEAP 71 interview",
+    "url": "https://3dprintingindustry.com/news/interview-leap-71-bets-on-code-driven-engineering-to-accelerate-advanced-manufacturing-241680/",
+    "opened": true
+   }
+  ],
+  "open_route": "Write our own rule-based part generators on PicoGK or CadQuery, using published formulas.",
+  "checker_note": "Opened both firing reports; thrust, dates and problems match. Searched for independent tests and found none."
+ },
+ {
+  "id": "AIE-005",
+  "name": "NASA Evolved Structures",
+  "group": "Computer-designed parts that were built",
+  "what": "NASA engineers state the loads, bolt holes and keep-out zones, and commercial design software grows a bone-like bracket. Ordinary shops then mill it from metal.",
+  "benefit": "NASA's own team reports up to two-thirds less mass than traditional parts, with designs in an hour or two. One example cut development time and cost more than tenfold.",
+  "use": "Secondary brackets, equipment racks and test fixtures, where a failure would not endanger the aircraft.",
+  "catch": "Left alone, the software can make parts too thin. The savings depend on how good the original part was.",
+  "first_test": "Redesign one existing bracket, mill or print both versions, and pull each to failure.",
+  "evidence": "C",
+  "evidence_note": "Figures come from the NASA developer. We found no side-by-side test data in the pages we read.",
+  "rights": "mixed",
+  "rights_note": "The NASA papers may be used publicly. The design software is commercial, and its patents were not checked.",
+  "ready": "now",
+  "when": "test aircraft",
+  "problems": [
+   "P1",
+   "P8"
+  ],
+  "ai_or_printing": "ai",
+  "sources": [
+   {
+    "title": "NASA: AI-designed mission hardware",
+    "url": "https://www.nasa.gov/technology/nasa-turns-to-ai-to-design-mission-hardware/",
+    "opened": true
+   },
+   {
+    "title": "Generative design for spaceflight optical structures (SPIE 2022)",
+    "url": "https://ntrs.nasa.gov/citations/20220012523",
+    "opened": true
+   }
+  ],
+  "open_route": "Follow the published NASA process with an open topology optimiser and our own strength checks. A comparison of open tools on one bracket is still needed.",
+  "checker_note": "Opened both NASA pages. Both say 'up to' or describe one example. The papers also claim over 3 times better structural performance."
+ },
+ {
+  "id": "AIE-006",
+  "name": "NASA ST5 evolved antenna",
+  "group": "Computer-designed parts that were built",
+  "what": "A bent-wire antenna whose odd shape was bred by a computer: thousands of designs were simulated, and the best were combined and changed again.",
+  "benefit": "NASA's team reports about three person-months of work against five for a conventional design. When the orbit changed, a new antenna was evolved in a few weeks.",
+  "use": "Custom radio antennas for small test aircraft, shaped around the real airframe.",
+  "catch": "It works where a fast, accurate simulator exists. Many aircraft design problems lack one.",
+  "first_test": "Evolve a small wire antenna with a free antenna simulator, bend it from wire, and measure its match.",
+  "evidence": "C",
+  "evidence_note": "It flew on three NASA satellites in 2006, but the comparison figures come from its developers.",
+  "rights": "unknown",
+  "rights_note": "The NASA papers allow public use. We searched briefly for a patent on the method and found none, which does not settle it.",
+  "ready": "now",
+  "when": "test aircraft",
+  "problems": [],
+  "ai_or_printing": "ai",
+  "sources": [
+   {
+    "title": "Automated antenna design with evolutionary algorithms",
+    "url": "https://ntrs.nasa.gov/citations/20060024675",
+    "opened": true
+   },
+   {
+    "title": "NASA brief: evolved antennas on ST5",
+    "url": "https://ntrs.nasa.gov/citations/20100023362",
+    "opened": true
+   }
+  ],
+  "open_route": "Use the method as published in the 2003 to 2006 NASA papers, with our own code and a different antenna shape. A patent search is still needed.",
+  "checker_note": "Opened the first NASA record. It says redesign took 'a few weeks', so 'about a month' was changed. No patent search done."
+ },
+ {
+  "id": "AIE-007",
+  "name": "Airbus and Bucher bionic cabin partition",
+  "group": "Computer-designed parts that were built",
+  "what": "A cabin wall that carries a folding crew seat. Software modelled on bone and cell growth decided where the material goes.",
+  "benefit": "Airbus reported its printed version as 45% (30 kg) lighter than current designs. Bucher claims over 30% for the version now fitted to A320s.",
+  "use": "Shows how a computer-shaped part got through approval: start with interior walls and seat supports.",
+  "catch": "The approved product uses carbon fibre and honeycomb, not the famous printed metal. We did not find the printed version in airline service.",
+  "first_test": "Optimise one bulkhead panel as cut sandwich sheet, then compare its mass and stiffness with a plain panel.",
+  "evidence": "C",
+  "evidence_note": "Both savings are makers' figures. Bucher says its part passed qualification with loads above 16 g.",
+  "rights": "unknown",
+  "rights_note": "Patents on the partition and its design method were not checked.",
+  "ready": "now",
+  "when": "first aircraft",
+  "problems": [
+   "P1"
+  ],
+  "ai_or_printing": "both",
+  "sources": [
+   {
+    "title": "Airbus: pioneering bionic 3D printing",
+    "url": "https://www.airbus.com/en/newsroom/news/2016-03-pioneering-bionic-3d-printing",
+    "opened": true
+   },
+   {
+    "title": "Bucher bionic partition release",
+    "url": "https://www.airframer.com/news/release/the-new-and-ultralight-bionic-partition-from-bucher-leichtbau-ndash",
+    "opened": true
+   }
+  ],
+  "open_route": "Use ordinary published topology optimisation to place reinforcement in our own sandwich panels, without copying the cell-growth pattern.",
+  "checker_note": "Opened both pages. 45% (30 kg), over 30% and the 16 g figure are all makers' statements."
+ },
+ {
+  "id": "AIE-008",
+  "name": "Divergent printed and robot-assembled structures",
+  "group": "Computer-designed parts that were built",
+  "what": "Software shapes metal nodes, large laser printers make them, and robots bond them together without part-specific fixtures.",
+  "benefit": "General Atomics reports a small drone airframe with over 95% fewer parts, assembled by robots in under 20 minutes. It went from print-ready design to airframe in under two days.",
+  "use": "A model for joining many printed sections with little tooling. The drone was under 500 lb, so our size is a large step.",
+  "catch": "The release gives no strength, fatigue or salt-water results. The patent also reaches software that decides how to split a product into printed parts, which matters for our sections.",
+  "first_test": "Print four aluminium or plastic nodes, bond them to tubes, and compare with a bolted frame in bending.",
+  "evidence": "C",
+  "evidence_note": "Numbers come from the two companies involved. The release said qualification work was still under way.",
+  "rights": "patented",
+  "rights_note": "US 12,111,638, filed 2021-06-09 with priority from June 2020. It could run to June 2041 if fees are paid. Divergent holds others.",
+  "ready": "soon",
+  "when": "later aircraft",
+  "problems": [
+   "P1",
+   "P8"
+  ],
+  "ai_or_printing": "both",
+  "sources": [
+   {
+    "title": "General Atomics on the Divergent partnership",
+    "url": "https://www.ga.com/ga-asi-partners-with-divergent-technologies-inc",
+    "opened": true
+   },
+   {
+    "title": "3DPrint: Aston Martin DBR22 rear frame",
+    "url": "https://3dprint.com/293410/aston-martins-dbr22-features-fully-3d-printed-rear-assembly/",
+    "opened": true
+   },
+   {
+    "title": "US12111638B2 Adaptive production system",
+    "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12111638",
+    "opened": true
+   },
+   {
+    "title": "Chopper: splitting models into printable parts (2012)",
+    "url": "https://dspace.mit.edu/handle/1721.1/90389",
+    "opened": true
+   }
+  ],
+  "open_route": "Have people choose the joints, not software that splits and scores the design. Published 2012 work on splitting models for printing (Chopper) is older. A lawyer must compare both.",
+  "checker_note": "Read the patent's first page and main claims. The old open route avoided the wrong feature: two claims cover software that chooses where to split a printed product."
+ },
+ {
+  "id": "AIE-009",
+  "name": "Printed heat exchanger shaped by topology optimisation",
+  "group": "Computer-designed parts that were built",
+  "what": "A computer decides where metal and passages should go inside a heat exchanger while respecting what a laser metal printer can make without internal supports.",
+  "benefit": "A University of Wisconsin team built and tested both versions. The optimised one gave 27% more heat transfer per kilogram than a straight-channel design.",
+  "use": "Oil, battery or fuel-cell coolers, where a lighter core also means a smaller air scoop.",
+  "catch": "Fine passages may clog with salt or powder. The article gives no temperatures, flow rates or pressure loss.",
+  "first_test": "Print two small plastic or metal cores of equal size. Measure water-to-water heat transfer and pressure loss.",
+  "evidence": "C",
+  "evidence_note": "Measured on real hardware, but by the same university that designed it.",
+  "rights": "patented",
+  "rights_note": "US 10,525,628, granted 2020-01-07 to the university's foundation (WARF). It limits undercut in the design. Claims and end date not read.",
+  "ready": "soon",
+  "when": "later aircraft",
+  "problems": [
+   "P10"
+  ],
+  "ai_or_printing": "both",
+  "sources": [
+   {
+    "title": "University of Wisconsin: high-performing heat exchanger",
+    "url": "https://engineering.wisc.edu/news/tapping-a-new-toolbox-engineers-buck-tradition-in-new-high-performing-heat-exchanger",
+    "opened": true
+   },
+   {
+    "title": "US 10,525,628 on controlling support structures",
+    "url": "https://patents.justia.com/patent/10525628",
+    "opened": false
+   }
+  ],
+  "open_route": "Use printable passage families such as gyroids and vary only their size, so no support measure is optimised. Performance against this result needs a test.",
+  "checker_note": "Opened the article. It says 27% higher 'power density'; another report says this is per unit of mass. Patent found by search, its claims not read."
+ },
+ {
+  "id": "AIE-010",
+  "name": "Quilter automatic circuit board layout",
+  "group": "Computer-designed parts that were built",
+  "what": "Software that places parts and copper tracks on a circuit board, checking the electrical physics as it goes. Engineers set the rules and clean up the result.",
+  "benefit": "The company reports a working 843-part Linux computer after 38.5 hours of human work, against a quoted 428 hours. It started up on its first try.",
+  "use": "Data loggers, sensor boards and test-rig electronics for uncrewed aircraft.",
+  "catch": "One board starting up says little about vibration, heat, moisture or repeat production. Safety electronics need far more evidence.",
+  "first_test": "Lay out one simple sensor board by hand and by software. Compare hours, errors and electrical noise.",
+  "evidence": "C",
+  "evidence_note": "The company demonstrated a real board. The article did not verify the claims independently.",
+  "rights": "unknown",
+  "rights_note": "A commercial service. VentureBeat reports free access for hobbyists and small firms. Patents were not checked.",
+  "ready": "now",
+  "when": "test aircraft",
+  "problems": [],
+  "ai_or_printing": "ai",
+  "sources": [
+   {
+    "title": "VentureBeat: AI-designed 843-part computer",
+    "url": "https://venturebeat.com/technology/quilters-ai-just-designed-an-843-part-linux-computer-that-booted-on-the",
+    "opened": true
+   }
+  ],
+  "open_route": "Lay out boards in open circuit board software with an open autorouter. We have not compared those tools here.",
+  "checker_note": "Opened. All figures are the company's. The two boards had 98% automatic routing and people still checked and finished them."
+ },
+ {
+  "id": "AIE-011",
+  "name": "AeroSandbox whole-aircraft optimiser",
+  "group": "Whole-design search tools",
+  "what": "A free Python toolbox that adjusts wing, tail, weight, power and flight path together. It calculates how each change affects the goal, so it finds good designs quickly.",
+  "benefit": "Its author reports solving problems with tens of thousands of variables in seconds on a laptop. It sized a solar aircraft that flew in 2022, and the page shows a design for a 4 m (13 ft) solar seaplane.",
+  "use": "Quick studies of span, wing area, weight and range before any detailed simulation.",
+  "catch": "The project page shows no comparison with flight data. An optimiser will exploit any mistake in our weight or drag estimates.",
+  "first_test": "Rebuild our sizing case in it, then predict a known twin-engine aircraft without looking at the answer.",
+  "evidence": "C",
+  "evidence_note": "Speed and use on a real aircraft are reported by the author, in a thesis and on the project page.",
+  "rights": "open",
+  "rights_note": "MIT licence.",
+  "ready": "now",
+  "when": "design tool",
+  "problems": [
+   "P1",
+   "P9"
+  ],
+  "ai_or_printing": "ai",
+  "sources": [
+   {
+    "title": "AeroSandbox on PyPI",
+    "url": "https://pypi.org/project/AeroSandbox/",
+    "opened": true
+   },
+   {
+    "title": "MIT thesis: AeroSandbox",
+    "url": "https://dspace.mit.edu/handle/1721.1/140023",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened both pages. Added the small solar seaplane shown on the project page; we found no flight report for it."
+ },
+ {
+  "id": "AIE-012",
+  "name": "Optimize Any Topology (OAT)",
+  "group": "Whole-design search tools",
+  "what": "An image-style AI trained on 2.2 million finished designs. It guesses in one step where material should go in a flat part, a job that normally takes many stress calculations.",
+  "benefit": "The developers report 0.5 s against about 69 s for the usual method on a fine grid. Alone, 39% of its answers to random problems were poor. Ten ordinary steps cut that to 16% and took 3.3 s in all.",
+  "use": "Fast first sketches for ribs, frames and brackets, followed by a normal optimiser.",
+  "catch": "It handles flat, simple stiffness problems only. Buckling, fatigue and peak stress, which decide aircraft parts, are left out.",
+  "first_test": "Give it ten rib problems and finish each with ten normal steps. Compare stiffness and total time.",
+  "evidence": "C",
+  "evidence_note": "Developer results that openly report failures. A 2022 review by topology experts warned of overconfidence in this field.",
+  "rights": "unknown",
+  "rights_note": "Code and data are public, but we saw no licence on the GitHub page or the Hugging Face overview.",
+  "ready": "now",
+  "when": "design tool",
+  "problems": [
+   "P1"
+  ],
+  "ai_or_printing": "ai",
+  "sources": [
+   {
+    "title": "Optimize Any Topology paper",
+    "url": "https://arxiv.org/html/2510.23667v1",
+    "opened": true
+   },
+   {
+    "title": "OAT code",
+    "url": "https://github.com/ahnobari/OptimizeAnyTopology",
+    "opened": true
+   },
+   {
+    "title": "Critical review: neural networks in topology optimisation",
+    "url": "https://arxiv.org/abs/2208.02563",
+    "opened": true
+   }
+  ],
+  "open_route": "Run a conventional topology optimiser from the published literature. It is slower but more dependable, and flat ribs take only minutes.",
+  "checker_note": "Opened the paper and code page. Added the failure rate after refinement. No licence is stated."
+ },
+ {
+  "id": "AIE-013",
+  "name": "JAX-FEM stress solver that works backwards",
+  "group": "Whole-design search tools",
+  "what": "A stress simulator that also reports how the answer changes when any input changes. That lets it work backwards from test results to material properties.",
+  "benefit": "Its developers report about 10 times the speed of a commercial program on one tensile problem with 7.7 million unknowns, using a graphics processor.",
+  "use": "Fitting material models to printed test pieces, and shaping small parts for strength.",
+  "catch": "One speed comparison is not general proof. The large cases need a graphics card that our small computer lacks.",
+  "first_test": "Reproduce a plate with a hole, compare with the textbook stress, then recover stiffness from a printed bar test.",
+  "evidence": "C",
+  "evidence_note": "The speed figure is the developers' own, for one problem, and depends on the computer used.",
+  "rights": "open",
+  "rights_note": "GPL-3.0. The project asks commercial users to contact an author, so check how that fits.",
+  "ready": "now",
+  "when": "design tool",
+  "problems": [
+   "P8"
+  ],
+  "ai_or_printing": "ai",
+  "sources": [
+   {
+    "title": "JAX-FEM on GitHub",
+    "url": "https://github.com/deepmodeling/jax-fem",
+    "opened": true
+   },
+   {
+    "title": "JAX-FEM paper",
+    "url": "https://arxiv.org/abs/2212.00964",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened the abstract and code page. The 10 times speed is now confirmed from the abstract, on one problem."
+ },
+ {
+  "id": "AIE-014",
+  "name": "SMT 2.0: mixing cheap and costly simulations",
+  "group": "Whole-design search tools",
+  "what": "A free toolbox that learns a quick stand-in from a few expensive calculations and many cheap ones. It also handles choices such as three or four propeller blades.",
+  "benefit": "Its authors describe it as the first open toolbox to handle both number choices and either-or choices in one model. They give no single time-saving figure.",
+  "use": "Combining quick hull and wing formulas with a few rented flow simulations.",
+  "catch": "Stand-ins can be confidently wrong outside the sampled range. Every chosen design needs a full simulation.",
+  "first_test": "Fit it to 20 cheap wing cases and 5 detailed ones. Predict 5 hidden cases and record the error.",
+  "evidence": "C",
+  "evidence_note": "Published and used in aircraft studies, but we read only the developers' account.",
+  "rights": "open",
+  "rights_note": "BSD 3-Clause licence.",
+  "ready": "now",
+  "when": "design tool",
+  "problems": [
+   "P2",
+   "P9"
+  ],
+  "ai_or_printing": "ai",
+  "sources": [
+   {
+    "title": "SMT 2.0 paper",
+    "url": "https://arxiv.org/abs/2305.13998",
+    "opened": true
+   },
+   {
+    "title": "SMT on GitHub",
+    "url": "https://github.com/SMTorg/smt",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened both. The authors say 'to the best of our knowledge' about being first. Licence confirmed."
+ },
+ {
+  "id": "AIE-015",
+  "name": "Ax: letting software choose the next experiment",
+  "group": "Whole-design search tools",
+  "what": "A free planner that looks at the results so far and suggests which test to run next. It balances trying new ideas against improving good ones.",
+  "benefit": "Meta reports that within two rounds its suggested concrete mixes beat standard low-carbon mixes on strength and speed. One was then used in a building slab.",
+  "use": "Choosing printer settings, coupon tests, propeller shapes or tank-model runs when each test costs time or money.",
+  "catch": "It only improves what we measure. A poor goal, such as strength without fatigue, leads to a poor answer.",
+  "first_test": "Tune three printer settings for bending strength in 20 bars. Compare with 20 bars chosen by a fixed grid.",
+  "evidence": "C",
+  "evidence_note": "Laboratory and site tests were real, but Meta and its project partners reported them.",
+  "rights": "open",
+  "rights_note": "MIT licence.",
+  "ready": "now",
+  "when": "ground",
+  "problems": [
+   "P8"
+  ],
+  "ai_or_printing": "ai",
+  "sources": [
+   {
+    "title": "Ax on GitHub",
+    "url": "https://github.com/facebook/Ax",
+    "opened": true
+   },
+   {
+    "title": "Meta: AI for lower-carbon concrete",
+    "url": "https://engineering.fb.com/2025/07/16/data-center-engineering/ai-make-lower-carbon-faster-curing-concrete/",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened both. Two rounds, 'with minor human adjustments', and use in one building slab are confirmed as Meta's report."
+ },
+ {
+  "id": "AIE-016",
+  "name": "AircraftVerse: 27,714 small aircraft designs",
+  "group": "Whole-design search tools",
+  "what": "A free collection of computer-generated battery aircraft. Each has a parts list, a 3D model, a mass and calculated range and hover time.",
+  "benefit": "It gives 27,714 complete examples in one format. The authors checked them with physics models; we found no evidence that they were flown.",
+  "use": "Practice material for our weight and sizing tools, and ideas for uncrewed test aircraft layouts.",
+  "catch": "The aircraft are small, electric and simulated. Weight trends from them would mislead at 8,618 kg.",
+  "first_test": "Use the 74 kB parts list and a few samples only. Check whether our tool can predict their listed mass.",
+  "evidence": "C",
+  "evidence_note": "The performance numbers are simulated by the dataset's authors.",
+  "rights": "open",
+  "rights_note": "The Zenodo page says CC BY 4.0, while the paper says CC BY-SA. Follow the stricter one until this is cleared up.",
+  "ready": "now",
+  "when": "design tool",
+  "problems": [
+   "P1"
+  ],
+  "ai_or_printing": "ai",
+  "sources": [
+   {
+    "title": "AircraftVerse on Zenodo",
+    "url": "https://zenodo.org/records/6525446",
+    "opened": true
+   },
+   {
+    "title": "AircraftVerse paper",
+    "url": "https://arxiv.org/abs/2306.05562",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened both. 27,714 designs confirmed. The two pages really do name different licences."
+ },
+ {
+  "id": "AIE-017",
+  "name": "SuperWing open library of wing airflows",
+  "group": "Fast airflow prediction",
+  "what": "A free set of 28,856 computed airflows over 4,239 different swept wings, made to train AI that predicts wing pressure.",
+  "benefit": "The authors' AI models missed drag by about 2.5 counts (0.00025 in drag coefficient) on wings they had not seen.",
+  "use": "Starting material for a wing predictor that we retrain with a small number of low-speed cases of our own.",
+  "catch": "It covers Mach 0.75 to 0.90, much faster than our aircraft. The full set is 3.49 TB, so take only small parts.",
+  "first_test": "Train on a small sample, add 20 low-speed wings, and test on five hidden ones against a plain formula.",
+  "evidence": "C",
+  "evidence_note": "Developer results, compared with simulation and not with a wind tunnel.",
+  "rights": "open",
+  "rights_note": "CC BY-SA 4.0. Shared adaptations need the same licence.",
+  "ready": "now",
+  "when": "design tool",
+  "problems": [],
+  "ai_or_printing": "ai",
+  "sources": [
+   {
+    "title": "SuperWing paper",
+    "url": "https://arxiv.org/abs/2512.14397",
+    "opened": true
+   },
+   {
+    "title": "SuperWing dataset page",
+    "url": "https://huggingface.co/datasets/yunplus/SuperWing",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened both. Counts, 2.5 drag counts, Mach range, size and licence all match."
+ },
+ {
+  "id": "AIE-018",
+  "name": "Learned warm starts for airflow simulation",
+  "group": "Fast airflow prediction",
+  "what": "AI guesses the airflow first, and a normal simulator then finishes the job. The final answer still comes from the trusted equations.",
+  "benefit": "The authors report 2 to 4 times fewer solver steps on unseen wings. Counting training time, the whole campaign ran about 2.1 to 2.3 times faster.",
+  "use": "Large batches of similar wing or hull runs on rented computers.",
+  "catch": "The work covers fast swept wings. Fewer than 2% of runs missed the target accuracy. Water surfaces were not tested.",
+  "first_test": "Start a new run from the nearest finished case, without any AI. Count the solver steps saved.",
+  "evidence": "C",
+  "evidence_note": "A November 2026 preprint by the developers. It fairly includes training cost in the total.",
+  "rights": "unknown",
+  "rights_note": "The paper is CC BY 4.0. We found no code link or code licence on its page.",
+  "ready": "soon",
+  "when": "design tool",
+  "problems": [
+   "P2"
+  ],
+  "ai_or_printing": "ai",
+  "sources": [
+   {
+    "title": "Learned warm starts for steady transonic simulations",
+    "url": "https://arxiv.org/abs/2611.01240",
+    "opened": true
+   }
+  ],
+  "open_route": "Reuse the nearest finished solution as the starting point, or train a small predictor of our own from the published description.",
+  "checker_note": "Opened the abstract. Both speed figures match. We found no repeat by others."
+ },
+ {
+  "id": "AIE-019",
+  "name": "PhysicsNeMo airflow AI toolkit",
+  "group": "Fast airflow prediction",
+  "what": "NVIDIA's free toolkit for training AI to imitate flow and heat simulations. It includes several ready-made network types for vehicle shapes.",
+  "benefit": "In NVIDIA's own test on 48 car cases, its best model matched drag and lift closely (0.98 and 0.97 out of 1). The weakest of three scored 0.92 and only 0.52.",
+  "use": "Later, once we own hundreds of consistent hull and airframe simulations to learn from.",
+  "catch": "It needs strong graphics cards and many training runs. NVIDIA warns that common accuracy scores can hide errors.",
+  "first_test": "Run the smallest tutorial on a rented computer and record its cost and its worst error, not only the average.",
+  "evidence": "C",
+  "evidence_note": "NVIDIA tested its own models. We found no independent test on aircraft like ours.",
+  "rights": "open",
+  "rights_note": "Apache-2.0 for the code. Downloaded models and data have separate terms.",
+  "ready": "now",
+  "when": "design tool",
+  "problems": [
+   "P2"
+  ],
+  "ai_or_printing": "ai",
+  "sources": [
+   {
+    "title": "PhysicsNeMo on GitHub",
+    "url": "https://github.com/NVIDIA/physicsnemo",
+    "opened": true
+   },
+   {
+    "title": "NVIDIA benchmark on car aerodynamics",
+    "url": "https://arxiv.org/html/2507.10747v1",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened both. The old text showed only the worst lift score; the best model did well on lift too, so it was corrected."
+ },
+ {
+  "id": "AIE-020",
+  "name": "MMGP: a small model that beat the deep networks",
+  "group": "Fast airflow prediction",
+  "what": "A predictor from the engine maker Safran. It stretches every shape onto one common grid and then uses classical statistics, which also give an uncertainty for each answer.",
+  "benefit": "It won a 2024 airflow contest that about 240 teams had joined, scoring 84.7 out of 100. The best neural network scored 77.5, and the ordinary flow solver 82.5.",
+  "use": "Predicting pressure on wing sections or hull panels from about a hundred simulations.",
+  "catch": "Shapes must be similar enough to stretch onto one another. The score mixed accuracy with speed and used simple wing sections.",
+  "first_test": "Train it on 100 of our own section runs and check whether its stated uncertainty covers the true errors.",
+  "evidence": "B",
+  "evidence_note": "The contest organisers scored all teams under the same rules and published the results.",
+  "rights": "open",
+  "rights_note": "BSD 3-Clause, as shown on the project's GitLab page.",
+  "ready": "now",
+  "when": "design tool",
+  "problems": [
+   "P2",
+   "P5"
+  ],
+  "ai_or_printing": "ai",
+  "sources": [
+   {
+    "title": "ML4CFD contest results",
+    "url": "https://arxiv.org/html/2506.08516v1",
+    "opened": true
+   },
+   {
+    "title": "MMGP paper",
+    "url": "https://arxiv.org/abs/2305.12871",
+    "opened": true
+   },
+   {
+    "title": "MMGP code",
+    "url": "https://gitlab.com/drti/mmgp",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened the contest paper and licence page. Scores match. About 240 is the number registered, not finalists."
+ },
+ {
+  "id": "AIE-021",
+  "name": "Fair-comparison rules for AI flow solvers",
+  "group": "Checks on AI claims",
+  "what": "A review by two physicists of papers that claim AI solves flow equations better than standard programs, with rules for making an honest comparison.",
+  "benefit": "Of 76 papers claiming a win, 60 (79%) compared AI with a weak or outdated method. The review also found that poor results often go unpublished.",
+  "use": "A checklist for any tool offering huge speed gains: compare at equal accuracy with a good modern solver.",
+  "catch": "It covers one group of equation problems, so it does not prove that every AI flow tool is slow.",
+  "first_test": "Take one claimed speed-up and rerun the ordinary solver on a coarser grid at the same accuracy.",
+  "evidence": "B",
+  "evidence_note": "An independent review published in Nature Machine Intelligence in 2024.",
+  "rights": "open",
+  "rights_note": "The preprint is CC BY 4.0.",
+  "ready": "now",
+  "when": "design tool",
+  "problems": [],
+  "ai_or_printing": "ai",
+  "sources": [
+   {
+    "title": "Weak baselines and reporting biases",
+    "url": "https://arxiv.org/abs/2407.07218",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened. 60 of 76 (79%) and the licence are confirmed."
+ },
+ {
+  "id": "AIE-022",
+  "name": "Machine-learned turbulence models",
+  "group": "Checks on AI claims",
+  "what": "Airflow programs use simplified rules for turbulence. Researchers train AI to correct those rules so that separated flow is predicted better.",
+  "benefit": "In a 2022 NASA-led challenge, five entries improved on typical models for flow behind a hump. No approach did well on all five test flows.",
+  "use": "Possible later help with flow behind our upswept stern. For now, use standard models and wind-tunnel checks.",
+  "catch": "NASA's report said users had not yet received anything usable from this work. Some entries gave jagged or very different answers.",
+  "first_test": "Run the public NASA hump and NACA 0012 cases with two standard models before trying a learned one.",
+  "evidence": "X",
+  "evidence_note": "The shared challenge contradicts the claim of general improvement. Narrow successes exist, and newer models may do better.",
+  "rights": "mixed",
+  "rights_note": "The NASA report is free for public use. Each team's model has its own terms, which were not checked.",
+  "ready": "watch",
+  "when": "design tool",
+  "problems": [
+   "P2"
+  ],
+  "ai_or_printing": "ai",
+  "sources": [
+   {
+    "title": "NASA TM-20220015595 symposium report",
+    "url": "https://ntrs.nasa.gov/api/citations/20220015595/downloads/NASA-TM-20220015595final.pdf",
+    "opened": true
+   },
+   {
+    "title": "NASA challenge cases",
+    "url": "https://tmbwg.github.io/turbmodels/turb-prs2022.html",
+    "opened": true
+   }
+  ],
+  "open_route": "Use published standard turbulence models, which are already in open flow solvers, and measure their error on the NASA cases.",
+  "checker_note": "Read the NASA report. The hump result, the narrow successes and the 'not yet anything usable' statement match. Newer papers claim gains but are their developers' own."
+ },
+ {
+  "id": "AIE-023",
+  "name": "Physics-informed neural networks (PINNs)",
+  "group": "Checks on AI claims",
+  "what": "A neural network trained to obey a physics equation directly, without a grid of small cells. It is often presented as a replacement for ordinary simulation.",
+  "benefit": "A University of Cambridge-led comparison found it did not beat the standard finite element method on time and accuracy in any overall sense. Some finished networks gave answers faster.",
+  "use": "Perhaps for filling gaps in sparse sensor data. It is not a sensible main solver for stress or airflow here.",
+  "catch": "Each new problem usually means training again. Training can settle on a wrong answer that looks smooth.",
+  "first_test": "Solve one heated plate both ways and record the total time needed to reach 1% error.",
+  "evidence": "X",
+  "evidence_note": "An independent study contradicts the claim of beating standard solvers on the equations it tried.",
+  "rights": "unknown",
+  "rights_note": "This is a broad method with many codes. No single licence or patent was checked.",
+  "ready": "watch",
+  "when": "design tool",
+  "problems": [],
+  "ai_or_printing": "ai",
+  "sources": [
+   {
+    "title": "Can physics-informed neural networks beat the finite element method?",
+    "url": "https://arxiv.org/abs/2302.04107",
+    "opened": true
+   }
+  ],
+  "open_route": "Use the ordinary finite element method, which is decades old and available in free programs.",
+  "checker_note": "Opened the abstract. It supports the card for the few equations tried. Some trained networks did answer faster."
+ },
+ {
+  "id": "AIE-024",
+  "name": "The AI Scientist",
+  "group": "Checks on AI claims",
+  "what": "A system meant to invent an idea, write code, run the experiment and draft the paper by itself.",
+  "benefit": "An outside team found that 42% of its experiments failed from coding errors. Papers cost about $6 to $15 each and took about 3.5 hours of human work.",
+  "use": "Useful as a warning for our own AI research: keep raw logs, rerun the code and check every source.",
+  "catch": "It called known ideas new. A newer version had one paper pass workshop review in 2025, but its makers still report weak ideas and wrong citations.",
+  "first_test": "Give an AI agent one of our solved calculations. Count its errors before trusting it with an open question.",
+  "evidence": "X",
+  "evidence_note": "Independent testing contradicts the claim of dependable research without people.",
+  "rights": "mixed",
+  "rights_note": "Its own source code licence, based on a Responsible AI licence. Users must say that AI wrote the paper.",
+  "ready": "watch",
+  "when": "design tool",
+  "problems": [],
+  "ai_or_printing": "ai",
+  "sources": [
+   {
+    "title": "Independent evaluation of the AI Scientist",
+    "url": "https://arxiv.org/abs/2502.14297",
+    "opened": true
+   },
+   {
+    "title": "Sakana AI on its 2026 Nature paper",
+    "url": "https://sakana.ai/ai-scientist-nature/",
+    "opened": true
+   },
+   {
+    "title": "AI Scientist code and licence terms",
+    "url": "https://github.com/SakanaAI/AI-Scientist",
+    "opened": true
+   }
+  ],
+  "open_route": "Use small scripted steps with saved logs and a person checking each result. This needs no special system.",
+  "checker_note": "Opened the test and the maker's 2026 page. Added the newer version and its licence. No outside audit of the new version was found."
+ },
+ {
+  "id": "AIE-025",
+  "name": "Foam-Agent: airflow simulations from plain words",
+  "group": "AI help with simulations and documents",
+  "what": "An AI assistant that writes the setup files for the free flow program OpenFOAM, runs it, reads the errors and tries again.",
+  "benefit": "Its developers now report results close to the reference in 82% of 126 cases, but 62.5% of the 16 hard ones. A 2025 benchmark had found 34% at best on the basic cases.",
+  "use": "Setting up routine wing, duct and hull runs, with a person checking the mesh, boundaries and forces.",
+  "catch": "About one case in five is still wrong, even when it runs. Benchmark cases resemble tutorials more than real aircraft.",
+  "first_test": "Give it a flat plate and a known wing section. Compare drag with published values before trying our shapes.",
+  "evidence": "C",
+  "evidence_note": "The new score is the developers' own. A separate 2026 preprint found that a simpler single agent did as well or better.",
+  "rights": "open",
+  "rights_note": "MIT licence. It also needs access to a language model, which may cost money.",
+  "ready": "now",
+  "when": "design tool",
+  "problems": [
+   "P2"
+  ],
+  "ai_or_printing": "ai",
+  "sources": [
+   {
+    "title": "Foam-Agent on GitHub",
+    "url": "https://github.com/csml-rpi/Foam-Agent",
+    "opened": true
+   },
+   {
+    "title": "CFDLLMBench benchmark",
+    "url": "https://arxiv.org/html/2509.20374v2",
+    "opened": true
+   },
+   {
+    "title": "What do simulation agents really need?",
+    "url": "https://arxiv.org/abs/2609.03718",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened all three. 82% is the mean over easy and hard cases; the 16 hard ones reached 62.5%. The simpler agent scored 96.4% in its own paper."
+ },
+ {
+  "id": "AIE-026",
+  "name": "DesignQA: can AI read engineering rules?",
+  "group": "AI help with simulations and documents",
+  "what": "A test of 1,451 questions built from a student racing car's rulebook, drawings and computer models. It asks AI to find rules and judge whether a design meets them.",
+  "benefit": "The testers found that leading 2024 models struggled to find the right rules, recognise parts in images and read engineering drawings.",
+  "use": "A pattern for our own exam before letting AI help check requirements and drawings.",
+  "catch": "The models tested are now old, so current scores may be much better. Racing rules are simpler than aircraft rules.",
+  "first_test": "Write 50 questions from our own requirements with known answers. Score any AI assistant before using it.",
+  "evidence": "B",
+  "evidence_note": "University and Autodesk researchers tested several other companies' models and published the results.",
+  "rights": "unknown",
+  "rights_note": "Questions and code are public, but the project page states no licence.",
+  "ready": "now",
+  "when": "design tool",
+  "problems": [],
+  "ai_or_printing": "ai",
+  "sources": [
+   {
+    "title": "DesignQA paper",
+    "url": "https://arxiv.org/abs/2404.07917",
+    "opened": true
+   },
+   {
+    "title": "DesignQA code and questions",
+    "url": "https://github.com/anniedoris/design_qa/",
+    "opened": true
+   }
+  ],
+  "open_route": "Write our own question set from our own requirements. The idea of an exam needs none of their material.",
+  "checker_note": "Opened both. 1,451 questions confirmed and no licence shown. Newer models were not looked for."
+ },
+ {
+  "id": "AIE-027",
+  "name": "AI-assisted hazard analysis (STPA)",
+  "group": "AI help with simulations and documents",
+  "what": "STPA is a structured way to ask how a system's controls could cause harm. Here a language model suggests hazards and a safety engineer reviews them.",
+  "benefit": "A study of car braking and electricity demand control found ChatGPT unreliable alone. With careful guidance and people involved, it could match or beat the human experts used.",
+  "use": "A second pair of eyes on ramp, fuel, propeller and water-landing hazards after our own list is finished.",
+  "catch": "A long, neat list can hide a missing hazard. AI output cannot count as approval or proof of safety.",
+  "first_test": "Analyse the cargo ramp by hand first, then with AI. Count useful additions, errors and missed hazards.",
+  "evidence": "C",
+  "evidence_note": "One research group studied two systems with an older version of ChatGPT.",
+  "rights": "open",
+  "rights_note": "The paper is CC BY 4.0, and the method can be used with any language model.",
+  "ready": "now",
+  "when": "design tool",
+  "problems": [
+   "P3"
+  ],
+  "ai_or_printing": "ai",
+  "sources": [
+   {
+    "title": "Safety analysis with STPA and ChatGPT",
+    "url": "https://arxiv.org/abs/2304.01246",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened the abstract. It says results 'may' beat experts with careful design. The second system was electricity demand control."
+ },
+ {
+  "id": "AIE-028",
+  "name": "NASA FRET requirements checker",
+  "group": "AI help with simulations and documents",
+  "what": "A free NASA program for writing requirements in restricted English. It turns each one into exact logic, shows it as a picture and looks for conflicts.",
+  "benefit": "It checks requirements for contradictions and creates test cases automatically. We found no measured figure for errors caught or hours saved.",
+  "use": "Rules for landing gear, ramp, fuel transfer and engine controls, where timing and conditions matter.",
+  "catch": "It suits behaviour such as \"when A, do B within 2 seconds\". Weight, shape and strength need other tools.",
+  "first_test": "Enter ten ramp and landing-gear rules, add one deliberate contradiction, and see whether it is found.",
+  "evidence": "C",
+  "evidence_note": "The functions are documented by NASA, its developer. We did not find an independent measurement.",
+  "rights": "open",
+  "rights_note": "Apache-2.0.",
+  "ready": "now",
+  "when": "design tool",
+  "problems": [
+   "P3"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "FRET on GitHub",
+    "url": "https://github.com/NASA-SW-VnV/fret",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened. Conflict checking, test creation and the Apache-2.0 licence are confirmed."
+ },
+ {
+  "id": "AIE-029",
+  "name": "olmOCR: turning old reports into usable text",
+  "group": "AI help with simulations and documents",
+  "what": "A free AI model that reads page images and writes out text, tables and formulas in the right order.",
+  "benefit": "Its developers report 82.4 out of 100 overall and 84.9 on tables, for under $200 per million pages. Old scans scored only 47.7.",
+  "use": "Making public NACA and Navy reports searchable, so that hull and propeller tables can be reused.",
+  "catch": "A single misread digit can spoil a design curve. No model on its page passed 51 out of 100 on old scans, so every table needs checking.",
+  "first_test": "Convert ten scanned NACA pages and compare every table value with the page image.",
+  "evidence": "C",
+  "evidence_note": "The developers wrote both the model and the benchmark, and they publish scores where rivals win.",
+  "rights": "open",
+  "rights_note": "Apache-2.0. The reports being read have their own rights.",
+  "ready": "now",
+  "when": "design tool",
+  "problems": [
+   "P2"
+  ],
+  "ai_or_printing": "ai",
+  "sources": [
+   {
+    "title": "olmOCR on GitHub",
+    "url": "https://github.com/allenai/olmocr",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened. The scores match, but no model on the page did 'far' better on old scans; the best had 50.4. Corrected."
+ },
+ {
+  "id": "AIE-030",
+  "name": "MAMA BEAR self-running crush laboratory",
+  "group": "Materials and robot laboratories",
+  "what": "A robot at Boston University that prints small plastic shapes, crushes them, learns from the result and chooses the next shape.",
+  "benefit": "After more than 25,000 printed shapes, the best absorbed 75% of the ideal crushing energy. The university gives about 71% as the earlier record.",
+  "use": "Crushable seat bases, cargo stops and sub-floor blocks that soften a hard water landing.",
+  "catch": "The parts were about 2 to 3 cm tall. We saw no results for full size, impact speed, heat or sea water.",
+  "first_test": "Print five simple cup shapes, crush them with a press, and compare energy per gram with foam.",
+  "evidence": "C",
+  "evidence_note": "Measured by one laboratory and published in Nature Communications. We could open only the university's account.",
+  "rights": "unknown",
+  "rights_note": "Licences for the shapes, data and any patent were not found.",
+  "ready": "soon",
+  "when": "later aircraft",
+  "problems": [
+   "P5"
+  ],
+  "ai_or_printing": "both",
+  "sources": [
+   {
+    "title": "Boston University: a robot on a mission",
+    "url": "https://www.bu.edu/articles/2024/a-robot-on-a-mission",
+    "opened": true
+   },
+   {
+    "title": "Nature Communications paper",
+    "url": "https://www.nature.com/articles/s41467-024-48534-4",
+    "opened": false
+   }
+  ],
+  "open_route": "Run our own search over simple printed tubes and cones with Ax, a cheap printer and a load cell. This avoids their shapes.",
+  "checker_note": "Opened the university article. The best shape was 2.64 cm tall. The journal page would not open; a search confirms 75.2%."
+ },
+ {
+  "id": "AIE-031",
+  "name": "A-Lab autonomous materials laboratory",
+  "group": "Materials and robot laboratories",
+  "what": "A Berkeley laboratory where AI picks recipes, robots mix and heat powders, and software decides from X-ray patterns what was made.",
+  "benefit": "The team first reported 41 new compounds in 17 days. Outside chemists found none was new. In a 2026 correction the team kept 36 of 40 as correctly made, and said 'new' meant new to its software.",
+  "use": "The robot routine could still test coatings or powders faster. Discovery claims need a human expert's check.",
+  "catch": "Critics say automatic X-ray reading is not yet reliable. The team rechecked its patterns by hand and found four could not be settled.",
+  "first_test": "For any AI-suggested alloy, make one sample and have an outside laboratory identify it before going further.",
+  "evidence": "X",
+  "evidence_note": "The outside review contradicts the claim of new materials, and the team now says it was not meant that way. The robot work itself took place.",
+  "rights": "unknown",
+  "rights_note": "The critique is CC BY 4.0. Rights to the laboratory's software were not checked.",
+  "ready": "watch",
+  "when": "ground",
+  "problems": [],
+  "ai_or_printing": "ai",
+  "sources": [
+   {
+    "title": "Challenges in autonomous synthesis (PRX Energy 2024)",
+    "url": "https://par.nsf.gov/servlets/purl/10532478",
+    "opened": true
+   },
+   {
+    "title": "Chemistry World on the dispute",
+    "url": "https://www.chemistryworld.com/news/new-materials-discovered-by-ai-and-robots-are-not-new-say-critics/4018791.article",
+    "opened": true
+   },
+   {
+    "title": "Author correction, Nature, January 2026",
+    "url": "https://escholarship.org/content/qt4kb4s6pg/qt4kb4s6pg.pdf",
+    "opened": true
+   }
+  ],
+  "open_route": "Choose test recipes with open planners such as Ax, make samples by hand, and have an outside laboratory confirm them.",
+  "checker_note": "Read the critique and the 2026 correction. Added the correction: the team now claims new to its software, and 36 confirmed products."
+ },
+ {
+  "id": "AIE-032",
+  "name": "Machine-learned printable aluminium from MIT",
+  "group": "Materials and robot laboratories",
+  "what": "An aluminium alloy found by combining metal physics with machine learning. Laser printing cools it fast enough to form very fine strengthening particles.",
+  "benefit": "MIT reports five times the strength of the same mix when cast. After ageing at 400 C, it was 50% stronger than the best printable alloy used for comparison.",
+  "use": "Hot printed parts such as engine-bay brackets or coolers, if later tests are good.",
+  "catch": "Printed strength was similar to ordinary 7075, so \"five times\" needs care. Fatigue and sea-water results were not in what we read.",
+  "first_test": "Ask a public materials database for fatigue and corrosion data before paying for any powder.",
+  "evidence": "C",
+  "evidence_note": "The developers and their partners tested samples. We found no independent repeat.",
+  "rights": "unknown",
+  "rights_note": "The articles mention no patent, and we did not complete a patent search.",
+  "ready": "later",
+  "when": "later aircraft",
+  "problems": [
+   "P1",
+   "P8"
+  ],
+  "ai_or_printing": "both",
+  "sources": [
+   {
+    "title": "MIT: printable aluminium alloy sets records",
+    "url": "https://meche.mit.edu/node/4284",
+    "opened": true
+   },
+   {
+    "title": "Alloy design preprint",
+    "url": "https://arxiv.org/abs/2406.17457",
+    "opened": true
+   }
+  ],
+  "open_route": "Start with an established printable aluminium that has public data. Use the same published search method if a new mix is ever needed.",
+  "checker_note": "Opened both. Five times is against the cast version; strength is like wrought 7075. A brief patent search found nothing."
+ },
+ {
+  "id": "AIE-033",
+  "name": "Oak Ridge printer images with marked defects",
+  "group": "Watching and proving printed parts",
+  "what": "A free collection of pictures taken after each layer of metal printing. People marked the faults so that software can learn to spot them.",
+  "benefit": "It holds about 108 GB in 43,273 files from three printers, with example AI predictions. The page gives no detection rate.",
+  "use": "Learning to build a camera record for each printed aircraft part.",
+  "catch": "It covers steels and a nickel alloy, not aluminium. A visible layer fault does not tell us the part's final strength.",
+  "first_test": "Use a small sample to train a detector, then test it on images from a printer it has never seen.",
+  "evidence": "C",
+  "evidence_note": "The data and markings come from the laboratory itself. Links to strength need separate evidence.",
+  "rights": "unknown",
+  "rights_note": "Neither page we read states a licence.",
+  "ready": "now",
+  "when": "ground",
+  "problems": [
+   "P8"
+  ],
+  "ai_or_printing": "both",
+  "sources": [
+   {
+    "title": "Peregrine v2022-10 dataset",
+    "url": "https://doi.ccs.ornl.gov/dataset/f0456fe5-7a07-5c8c-a5ee-abb6cab9f6b1",
+    "opened": true
+   },
+   {
+    "title": "OSTI record",
+    "url": "https://www.osti.gov/biblio/1896716",
+    "opened": true
+   }
+  ],
+  "open_route": "Photograph our own layers with a fixed camera and mark the faults ourselves. Ask the laboratory for terms only with the owner's approval.",
+  "checker_note": "Opened both. Size, files and printers match. Neither page states a licence or a detection rate. See also PRT-027."
+ },
+ {
+  "id": "AIE-034",
+  "name": "Obico print failure watcher",
+  "group": "Watching and proving printed parts",
+  "what": "Free software that watches a plastic printer through a webcam and can pause it when the print comes loose or turns into a tangle.",
+  "benefit": "It can save material and time by stopping a failed print. The project page gives no detection or false-alarm rate.",
+  "use": "Many small plastic printers making tools, moulds and test models, with one person watching over them.",
+  "catch": "It sees large failures. It will not find weak layers, small gaps or wrong dimensions.",
+  "first_test": "Run it for 50 prints, cause five safe failures on purpose, and count hits and false alarms.",
+  "evidence": "D",
+  "evidence_note": "Widely shared and usable, but we found no adequate measurement of its accuracy.",
+  "rights": "open",
+  "rights_note": "AGPL-3.0, as shown on the project page.",
+  "ready": "now",
+  "when": "ground",
+  "problems": [
+   "P8"
+  ],
+  "ai_or_printing": "both",
+  "sources": [
+   {
+    "title": "Obico server on GitHub",
+    "url": "https://github.com/TheSpaghettiDetective/obico-server",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened. Licence confirmed and no accuracy figure given."
+ },
+ {
+  "id": "AIE-035",
+  "name": "NIST AM-Bench blind printing contests",
+  "group": "Watching and proving printed parts",
+  "what": "The US standards institute prints and measures metal samples, then asks modellers to predict the results before they are released.",
+  "benefit": "The 2025 round set 19 challenges, including strength, base-plate bending and fatigue life. Hidden answers show which prediction tools can be trusted.",
+  "use": "Known-answer tests for our printing simulations before we use them on real joints.",
+  "catch": "The 2025 metals are nickel, titanium and steel types. We saw no aluminium challenge on the page.",
+  "first_test": "Predict one published warping or melt-pool case without looking, then compare it with NIST's answer.",
+  "evidence": "B",
+  "evidence_note": "NIST makes the measurements independently of the modelling teams.",
+  "rights": "open",
+  "rights_note": "A search result showed a NIST open licence for one 2025 dataset. Check the terms of each one.",
+  "ready": "now",
+  "when": "design tool",
+  "problems": [
+   "P8"
+  ],
+  "ai_or_printing": "both",
+  "sources": [
+   {
+    "title": "AM-Bench 2025 measurements and challenges",
+    "url": "https://www.nist.gov/ambench/am-bench-2025-measurements-and-challenge-problems",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened. 19 challenges confirmed, one on plastic. 'Warping' here means the bending of a base plate. See also PRT-030."
+ },
+ {
+  "id": "AIE-036",
+  "name": "Learning stability from free-form flight data",
+  "group": "Learning in tests and in flight",
+  "what": "A statistical model learns how an aircraft responds in pitch while the pilot flies smooth up-and-down manoeuvres. Exact repeated test points are not needed.",
+  "benefit": "From one T-38 jet flight, about five minutes of data predicted nearly as well as four historical sources. At high air loads, frequency error was 30%, against 26% for the older data.",
+  "use": "Cheaper stability testing on uncrewed aircraft, with an uncertainty shown for every estimate.",
+  "catch": "The authors call it a proof of concept. Their hoped-for sixfold time saving is a projection, and flutter was not covered.",
+  "first_test": "Fly a small model with standard and free-form manoeuvres. Compare the two estimates of its pitch response.",
+  "evidence": "C",
+  "evidence_note": "Real flight data, but one sortie and one group of authors.",
+  "rights": "unknown",
+  "rights_note": "The code is public without a stated licence. One paper is CC BY-NC-ND 4.0.",
+  "ready": "soon",
+  "when": "test aircraft",
+  "problems": [
+   "P7"
+  ],
+  "ai_or_printing": "ai",
+  "sources": [
+   {
+    "title": "T-38C flight test paper",
+    "url": "https://arxiv.org/html/2506.02315v1",
+    "opened": true
+   },
+   {
+    "title": "Physics-informed Gaussian processes",
+    "url": "https://arxiv.org/html/2501.01000v1",
+    "opened": true
+   },
+   {
+    "title": "Code repository",
+    "url": "https://github.com/josh0tt/PIGPSEE",
+    "opened": true
+   }
+  ],
+  "open_route": "Write our own Gaussian process model, a standard statistical method found in textbooks, starting from our own aircraft equations.",
+  "checker_note": "Opened the paper and code page. Added that older data had almost the same frequency error. No licence is shown."
+ },
+ {
+  "id": "AIE-037",
+  "name": "Neural-Fly: learning to handle wind",
+  "group": "Learning in tests and in flight",
+  "what": "A drone controller that learns the general effect of wind from past flights, then adjusts a few numbers in real time as the wind changes.",
+  "benefit": "Caltech reports path errors 66%, 42% and 35% smaller on average than three standard controllers, in winds up to 43.6 km/h. It learned from 12 minutes of flight data.",
+  "use": "Small uncrewed test aircraft that must hold a path or approach in gusts.",
+  "catch": "It was shown on a small multirotor in a wind tunnel. Certifying a controller that changes itself is much harder.",
+  "first_test": "Replay logged flights in simulation and compare it with a simple wind estimator before any flight.",
+  "evidence": "C",
+  "evidence_note": "Developer tests in a wind tunnel, published in Science Robotics. We found no independent repeat.",
+  "rights": "mixed",
+  "rights_note": "The code and data are for personal and educational use only unless the authors give written permission.",
+  "ready": "soon",
+  "when": "test aircraft",
+  "problems": [],
+  "ai_or_printing": "ai",
+  "sources": [
+   {
+    "title": "Neural-Fly paper",
+    "url": "https://arxiv.org/abs/2205.06908",
+    "opened": true
+   },
+   {
+    "title": "Neural-Fly code",
+    "url": "https://github.com/aerorobotics/neural-fly",
+    "opened": true
+   },
+   {
+    "title": "Neural-Fly full text",
+    "url": "https://ar5iv.arxiv.org/html/2205.06908",
+    "opened": true
+   }
+  ],
+  "open_route": "Write a fixed-structure wind estimator from textbook adaptive control, without a learned network, and test it against a standard autopilot.",
+  "checker_note": "Opened the paper and code page. Added the percentages from the full text. Use limits confirmed; no patent found in a brief search."
+ },
+ {
+  "id": "AIE-038",
+  "name": "Camera landing guidance tested with the FAA",
+  "group": "Learning in tests and in flight",
+  "what": "A camera and neural network find the runway and show the pilot where to steer. Daedalean and the FAA studied how such learned software could be approved.",
+  "benefit": "In 18 approaches in Florida, it spotted a runway it had not been trained on from almost 5 km. The release gives no error or miss rate.",
+  "use": "A later backup when satellite navigation fails, and a guide to the evidence learned software needs.",
+  "catch": "Two test flights are few. Open water has no painted runway, so water landing would need new data and methods.",
+  "first_test": "Record landings from a test aircraft and score an offline runway finder on places it has not seen.",
+  "evidence": "C",
+  "evidence_note": "The FAA took part, but the numbers we read come from the company's press release.",
+  "rights": "unknown",
+  "rights_note": "Company software. Its patents and licence were not checked.",
+  "ready": "later",
+  "when": "later aircraft",
+  "problems": [],
+  "ai_or_printing": "ai",
+  "sources": [
+   {
+    "title": "AVweb: Daedalean and FAA project",
+    "url": "https://avweb.com/press-releases/daedalean-concluded-a-joint-research-project-with-the-faa-on-neural-network-based-runway-landing-guidance-for-general-aviation/",
+    "opened": true
+   },
+   {
+    "title": "FAA report DOT/FAA/TC-21/48",
+    "url": "https://rosap.ntl.bts.gov/view/dot/62210/dot_62210_DS1.pdf",
+    "opened": false
+   }
+  ],
+  "open_route": "Use painted or lit markers and ordinary camera geometry, which leaves out the learned network. Range and weather limits need a test.",
+  "checker_note": "Opened the press release. 18 approaches, two flights and almost 5 km match. The FAA report was not opened."
+ },
+ {
+  "id": "AIE-039",
+  "name": "Tow-tank experiments run by a learning agent",
+  "group": "Learning in tests and in flight",
+  "what": "An AI repeatedly towed a cylinder through water, changed the spin of two small cylinders behind it, and learned which settings cut drag.",
+  "benefit": "MIT found settings close to the best manual ones in tens of runs. Drag coefficient fell from about 1.17 to 0.72, roughly 38% by our sum.",
+  "use": "Automating model tests of flaps, trim or air jets, where each run is short and repeatable.",
+  "catch": "One of three set-ups failed to find the low drag in 200 runs. A cylinder has far more drag to remove than a good hull, so the 38% does not carry over.",
+  "first_test": "Let Ax tune one flap angle on a small towed model, and compare with an evenly spaced sweep.",
+  "evidence": "C",
+  "evidence_note": "Real experiments by the developers, published in PNAS in 2020.",
+  "rights": "unknown",
+  "rights_note": "The article is under publisher copyright. Code terms and patents were not checked.",
+  "ready": "soon",
+  "when": "ground",
+  "problems": [
+   "P2"
+  ],
+  "ai_or_printing": "ai",
+  "sources": [
+   {
+    "title": "Reinforcement learning for flow control in experiments",
+    "url": "https://ar5iv.labs.arxiv.org/html/2003.03419",
+    "opened": true
+   },
+   {
+    "title": "MIT repository record",
+    "url": "https://dspace.mit.edu/handle/1721.1/139731",
+    "opened": true
+   }
+  ],
+  "open_route": "Use the open Ax planner to choose tow-tank settings. It leaves out reinforcement learning and suits a small number of runs.",
+  "checker_note": "Opened the paper. Drag figures match, but one of three set-ups never reached the low drag, so this was added."
+ },
+ {
+  "id": "AIE-040",
+  "name": "Digital twin that tracks one aircraft's damage",
+  "group": "Learning in tests and in flight",
+  "what": "A computer copy of one particular aircraft. It is corrected with that aircraft's test data, then updated by sensors as the structure ages or is damaged.",
+  "benefit": "Researchers matched a model to a real uncrewed aircraft with a 12 ft wing. It then followed a damage event, but that damage was simulated.",
+  "use": "A record for each printed section: measured mass, stiffness, repairs and strain in service.",
+  "catch": "Its success on real, unexpected damage was not shown. Bad sensors could give false confidence.",
+  "first_test": "Load a printed wing spar, cut one small notch, and see whether strain readings reveal where it is.",
+  "evidence": "C",
+  "evidence_note": "Calibration used a real aircraft. The in-flight damage case was a simulation.",
+  "rights": "unknown",
+  "rights_note": "The paper page gives no code link or licence. Patents were not checked.",
+  "ready": "later",
+  "when": "test aircraft",
+  "problems": [
+   "P8"
+  ],
+  "ai_or_printing": "ai",
+  "sources": [
+   {
+    "title": "A probabilistic foundation for digital twins",
+    "url": "https://arxiv.org/abs/2012.05841",
+    "opened": true
+   }
+  ],
+  "open_route": "Start with a shared spreadsheet or database of measured part data and a normal beam model updated by hand after each load test.",
+  "checker_note": "Opened the abstract. Real calibration and simulated damage are confirmed. The 12 ft wing is not on that page and was not confirmed."
+ },
+ {
+  "id": "AIE-041",
+  "name": "AIFS: Europe's working AI weather forecast",
+  "group": "AI weather and sea forecasts",
+  "what": "An AI weather model used every day by the European forecasting centre since February 2025, beside its traditional physics model.",
+  "benefit": "The centre reports up to 20% better results on some measures, including tropical storm tracks. Each forecast uses about 1,000 times less energy.",
+  "use": "Planning flights and choosing calmer days for water tests, using ready-made public forecasts.",
+  "catch": "Its 28 km grid is too coarse for one bay. The centre found that it put the peak winds of tropical storms about 29 knots too low before a correction.",
+  "first_test": "Compare its wind forecasts with a local buoy for a month, beside the forecast we would normally use.",
+  "evidence": "A",
+  "evidence_note": "In daily operation at a major weather centre. The 20% and energy figures are the centre's own.",
+  "rights": "open",
+  "rights_note": "Model weights are CC BY 4.0 and scripts are Apache-2.0.",
+  "ready": "now",
+  "when": "ground",
+  "problems": [],
+  "ai_or_printing": "ai",
+  "sources": [
+   {
+    "title": "ECMWF: AI forecasts become operational",
+    "url": "https://www.ecmwf.int/en/about/media-centre/news/2025/ecmwfs-ai-forecasts-become-operational",
+    "opened": true
+   },
+   {
+    "title": "AIFS model page",
+    "url": "https://huggingface.co/ecmwf/aifs-single-1.0",
+    "opened": true
+   },
+   {
+    "title": "ECMWF: correcting tropical storm strength (2026)",
+    "url": "https://ecmwf.int/en/about/media-centre/aifs-blog/2026/ai-tropical-cyclone-forecasts",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened. Added the centre's own 2026 figures on storm strength. We found no fully independent study of this model."
+ },
+ {
+  "id": "AIE-042",
+  "name": "Aurora ocean wave forecasts",
+  "group": "AI weather and sea forecasts",
+  "what": "Microsoft's general weather AI, with a version retrained to forecast ocean waves.",
+  "benefit": "Microsoft reports that it matched or beat the current standard in 86% of wave comparisons over one year.",
+  "use": "Studying which days and places offer waves low enough for water operations.",
+  "catch": "Its developers warn against direct operational use. Open-ocean results do not describe short waves inside a harbour.",
+  "first_test": "Compare one month of past wave forecasts with a public buoy, counting missed rough days separately.",
+  "evidence": "C",
+  "evidence_note": "The result is Microsoft's own, linked to a 2025 Nature paper that we did not open.",
+  "rights": "open",
+  "rights_note": "The model page says MIT. The code page asks commercial users to make contact, so check before relying on it.",
+  "ready": "now",
+  "when": "ground",
+  "problems": [
+   "P6"
+  ],
+  "ai_or_printing": "ai",
+  "sources": [
+   {
+    "title": "Microsoft on Aurora",
+    "url": "https://news.microsoft.com/source/features/ai/microsofts-aurora-ai-foundation-model-goes-beyond-weather-forecasting/",
+    "opened": true
+   },
+   {
+    "title": "Aurora code and warnings",
+    "url": "https://github.com/microsoft/aurora",
+    "opened": true
+   },
+   {
+    "title": "Aurora model page",
+    "url": "https://huggingface.co/microsoft/aurora",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened all three. 86% is Microsoft's own statement. The model page says MIT; the Nature paper was not opened."
+ }
+]

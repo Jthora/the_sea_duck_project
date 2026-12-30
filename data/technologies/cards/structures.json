@@ -1,0 +1,1481 @@
+[
+ {
+  "id": "STR-001",
+  "name": "Crushing-tube seat retrofit",
+  "group": "Crash and water impact",
+  "what": "Two thin aluminium tubes fold up in a controlled way under a seat during a crash. They use up energy that would otherwise reach the person's spine.",
+  "benefit": "In NASA drop tests at 32.5 ft/s, average pelvis acceleration was 17.5 g and peak spine load 1,500 lb. The original seat gave 34 g and 1,936 lb in a gentler 25.7 ft/s drop.",
+  "use": "Crew and passenger seats, and perhaps the supports of a cargo floor.",
+  "catch": "Only straight-down impacts were tested. A water landing also pushes forwards and sideways, which can make a sliding seat jam.",
+  "first_test": "Crush a few aluminium tubes in a press, with and without a starting wrinkle, and compare the force curves.",
+  "evidence": "C",
+  "evidence_note": "NASA drop-tested its own design and published the full report. We found no repeat by another laboratory.",
+  "rights": "unknown",
+  "rights_note": "The report is public. We did not search for patents on this tube and trigger design.",
+  "ready": "now",
+  "when": "first aircraft",
+  "problems": [
+   "P5"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "NASA/CR-2002-212132: Energy absorbing seat system for an agricultural aircraft",
+    "url": "https://ntrs.nasa.gov/api/citations/20030002376/downloads/20030002376.pdf",
+    "opened": true
+   }
+  ],
+  "open_route": "Crushing metal tubes are an old, widely published idea. Design our own tube and trigger from the public NASA data, then drop-test it.",
+  "checker_note": "Report opened; the loads and speeds match. The new seat was tested at a higher speed than the old one, which favors the claim."
+ },
+ {
+  "id": "STR-002",
+  "name": "Fold-out honeycomb crash cushion",
+  "group": "Crash and water impact",
+  "what": "A Kevlar honeycomb that is stored flat and opens under the belly before a crash, a bit like an external airbag that needs no gas.",
+  "benefit": "NASA crashed the same MD-500 helicopter type with and without it. Vertical load fell from about 40 g to about 15 g, and injury risk went from high to low.",
+  "use": "Emergency protection for uncrewed test aircraft on land. It might also cushion a hard belly landing.",
+  "catch": "The helicopter weighed about 1,315 kg, far less than ours. On water the hull must plane, so an open honeycomb could dig in.",
+  "first_test": "Fold a small honeycomb from cloth and resin, then drop a weighted box on it from 2 m with a phone accelerometer.",
+  "evidence": "C",
+  "evidence_note": "Two full-scale NASA crash tests, run by the organisation where the idea was developed.",
+  "rights": "expired",
+  "rights_note": "US 6,755,453 was filed 29 Aug 2002, so it should have ended in 2022. The related US 6,976,729 is listed as expired. Confirm with the patent office.",
+  "ready": "soon",
+  "when": "test aircraft",
+  "problems": [
+   "P5"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "NASA: Comparative analysis of two full-scale MD-500 helicopter crash tests",
+    "url": "https://ntrs.nasa.gov/api/citations/20110012870/downloads/20110012870.pdf",
+    "opened": true
+   },
+   {
+    "title": "NASA: Full-scale crash test of an MD-500 with deployable energy absorbers",
+    "url": "https://ntrs.nasa.gov/api/citations/20100019313/downloads/20100019313.pdf",
+    "opened": true
+   },
+   {
+    "title": "Justia: US 6,976,729, a related patent",
+    "url": "https://patents.justia.com/patent/6976729",
+    "opened": false
+   }
+  ],
+  "checker_note": "Both NASA papers opened; 40 g and 15 g confirmed. Google lists the related US 6,976,729 as expired, in search results."
+ },
+ {
+  "id": "STR-003",
+  "name": "Crushable composite floor beams (TRACT 2)",
+  "group": "Crash and water impact",
+  "what": "Wavy or cone-shaped carbon and Kevlar beams under a cabin floor. They are meant to crush steadily and soften a crash.",
+  "benefit": "The goal was 25 to 40 g at the floor. In NASA's full helicopter crash the peaks were 70 g and 55 g above two of the beams, against less than 40 g for the original floor.",
+  "use": "A warning for our hull floor. Such beams must stay upright while the aircraft is still moving forwards.",
+  "catch": "The beams sheared over lengthwise before they could crush, and part of the floor came loose. Wetter soil also made this test harsher.",
+  "first_test": "Crush a small wavy beam straight down, then again while sliding it forwards, and compare the energy absorbed.",
+  "evidence": "X",
+  "evidence_note": "Full-scale test missed the design goal, although smaller tests had looked good. NASA ran the test and also designed two of the three beams.",
+  "rights": "unknown",
+  "rights_note": "NASA reports are public. Patents on the individual beam shapes were not checked.",
+  "ready": "watch",
+  "when": "later aircraft",
+  "problems": [
+   "P5"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "NASA: Evaluation of the TRACT 2 full-scale crash test",
+    "url": "https://ntrs.nasa.gov/api/citations/20160005922/downloads/20160005922.pdf",
+    "opened": true
+   },
+   {
+    "title": "NASA: Sinusoidal foam sandwich energy absorber",
+    "url": "https://ntrs.nasa.gov/citations/20160006281",
+    "opened": false
+   }
+  ],
+  "open_route": "Use older public corrugated-beam work, and add lengthwise stiffness so the beams stay upright. Prove it with an angled drop test.",
+  "checker_note": "Paper opened; 70 g and 55 g confirmed. X kept: the full-scale crash contradicts the smaller tests, though NASA tested its own design."
+ },
+ {
+  "id": "STR-004",
+  "name": "Moving-pressure method for hull panels",
+  "group": "Crash and water impact",
+  "what": "A way to size boat panels using a narrow band of high pressure that sweeps across them, instead of one even pressure over the whole panel.",
+  "benefit": "In Auckland simulations of a racing-yacht panel, the worst strain error fell to 33.6%, from 65.8% with one even pressure, the approach used in the ISO small-boat rule.",
+  "use": "Sizing bottom skin and stiffeners before we pay for drop tests.",
+  "catch": "The comparison is against detailed simulation, not a sea trial. An error of a third is still large, and our landing speeds are higher.",
+  "first_test": "Apply both pressure patterns to one of our hull panels in a free solver and see where the highest strain moves.",
+  "evidence": "C",
+  "evidence_note": "A 2026 university simulation study. Separate Southampton panel tests also found that flexing moves pressure from the centre to the edges.",
+  "rights": "open",
+  "rights_note": "The method is published in an open-access paper. We did not check for related patents.",
+  "ready": "now",
+  "when": "design tool",
+  "problems": [
+   "P5"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Pearson and others 2026: Stringer-stiffened hull structures under slamming loads",
+    "url": "https://www.open-access.bcu.ac.uk/17090/1/Pearson_et_al_InnovSail2026.pdf",
+    "opened": true
+   },
+   {
+    "title": "Southampton: Water impact of flexible composite hull structures",
+    "url": "https://www.southampton.ac.uk/smmi/news/seminars/2013/04/30_water_impact_of_flexible_composite_hull_structures.page",
+    "opened": true
+   }
+  ],
+  "checker_note": "Paper opened. Both figures are the worst errors at one point, not averages, so wording changed."
+ },
+ {
+  "id": "STR-005",
+  "name": "Stitched carbon panels (PRSEUS)",
+  "group": "Stitched, welded and one-piece panels",
+  "what": "Dry carbon cloth, stiffeners and frames are sewn together before resin is added. The stitches stop layers from peeling apart, so few bolts are needed.",
+  "benefit": "NASA loaded a 30 ft Boeing-built section beyond flight loads until it broke. Deliberate damage stopped where it was meant to. We could not confirm a weight-saving figure.",
+  "use": "Wide, flat-sided cargo hull panels, where peeling stiffeners are a main worry.",
+  "catch": "It needs large sewing machines and moulds, and NASA noted that lightning protection had not been tested.",
+  "first_test": "Stitch a small T-joint with aramid thread before adding resin. Pull it apart beside an unstitched one.",
+  "evidence": "B",
+  "evidence_note": "NASA tested an article that Boeing built. NASA also paid for the programme, so it was not fully independent.",
+  "rights": "unknown",
+  "rights_note": "Boeing developed it. We did not search for its patents.",
+  "ready": "later",
+  "when": "later aircraft",
+  "problems": [
+   "P1",
+   "P5"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "NASA: PRSEUS composite survives torturous testing",
+    "url": "https://www.nasa.gov/aeronautics/ultra-efficient-aviation/prseus-composite-survives-torturous-testing/",
+    "opened": true
+   },
+   {
+    "title": "NASA: Tension and bending tests of a stitched T-cap joint",
+    "url": "https://ntrs.nasa.gov/api/citations/20160007731/downloads/20160007731.pdf",
+    "opened": true
+   }
+  ],
+  "open_route": "Sewing cloth stacks before adding resin is old boat and aircraft practice. Design our own T-joint without the pultruded rod, then have a lawyer check it.",
+  "checker_note": "NASA page and joint paper opened and they match. NASA has published calculated weight savings, but we could not confirm a figure."
+ },
+ {
+  "id": "STR-006",
+  "name": "Welded thermoplastic fuselage (MFFD)",
+  "group": "Stitched, welded and one-piece panels",
+  "what": "An 8 m fuselage section made from carbon fibre in a plastic that melts. Large pieces were joined by laser, ultrasonic and resistance welding instead of rivets.",
+  "benefit": "The European partners project about 10% less weight and up to 10% lower cost at high production rates. Stiffeners were welded at 1.44 m a minute, and 730 welds joined the frames.",
+  "use": "Joining hull sections without drilling thousands of holes that could leak or corrode.",
+  "catch": "Small gaps along the seam had to be filled afterwards. The savings assume airliner production rates, and we found no strength test of the full section.",
+  "first_test": "Weld two small carbon and nylon strips with a heated plate, then pull them apart beside a glued pair.",
+  "evidence": "C",
+  "evidence_note": "Savings come from the project partners. Smaller welded tails are reported in service on the Gulfstream G650, but those pages would not open.",
+  "rights": "unknown",
+  "rights_note": "Many partners hold rights in the welding tools. KVE is reported to hold patents on induction welding. Not checked in detail.",
+  "ready": "later",
+  "when": "later aircraft",
+  "problems": [
+   "P1",
+   "P3",
+   "P8"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Fraunhofer IFAM: Clean Sky 2 MFFD completed",
+    "url": "https://www.ifam.fraunhofer.de/content/dam/ifam/en/documents/Press_Releases/20240503_PI_Fraunhofer_IFAM_Abschluss_CleanSky2_MFFD_EN_Formatiert_final.pdf",
+    "opened": true
+   },
+   {
+    "title": "Fuselage demonstrator results, ICAS 2024",
+    "url": "https://www.icas.org/icas_archive/icas2024/data/papers/icas2024_0091_paper.pdf",
+    "opened": true
+   },
+   {
+    "title": "GKN: Thermoplastic rudder and elevator in the G650 tail",
+    "url": "https://www.gknaerospace.com/news-insights/news/thermoplastic-rudder-and-elevator-in-g650-empennage/",
+    "opened": false
+   }
+  ],
+  "open_route": "Start with plain resistance welding, using a heated mesh left in the joint, and search for expired patents on it. Then test our own joint.",
+  "checker_note": "Press release and paper opened. The old printing card on the same fuselage (PRT-018) was merged here. The 10% is a projection."
+ },
+ {
+  "id": "STR-007",
+  "name": "Friction stir welding",
+  "group": "Stitched, welded and one-piece panels",
+  "what": "A spinning tool stirs two metal edges together without melting them. It joins aluminium plates that are hard to weld with an arc.",
+  "benefit": "TWI says the Eclipse 500 jet used 128 m of it in place of about 7,000 rivets. One aircraft maker estimated about 1 kg saved per metre of weld.",
+  "use": "Watertight aluminium hull seams, floors and tanks, with fewer holes for salt water to enter.",
+  "catch": "Airbus Atlantic measured about 25% lower tensile strength than the weaker parent metal, and half the stretch before breaking. Printed alloys need their own tests.",
+  "first_test": "Pay a job shop to weld two plates of our alloy, then test strength and salt-spray corrosion.",
+  "evidence": "A",
+  "evidence_note": "Used on production aircraft, ships and rockets. The weight figure is an estimate passed on by the inventor's own institute.",
+  "rights": "expired",
+  "rights_note": "US 5,460,317, the basic TWI patent, shows as expired in search results. Over 1,800 later filings exist, so check the tool and joint used.",
+  "ready": "now",
+  "when": "first aircraft",
+  "problems": [
+   "P1",
+   "P3",
+   "P8"
+  ],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "TWI: Friction stir welding of airframe structures",
+    "url": "https://www.twi-global.com/who-we-are/who-we-work-with/industry-sectors/aerospace/joining-of-airframe-structures/friction-stir-welding-of-airframe-structures",
+    "opened": true
+   },
+   {
+    "title": "Airbus Atlantic, ICAS 2022: Friction stir welding on primary structure",
+    "url": "https://www.icas.org/ICAS_ARCHIVE/ICAS2022/data/papers/ICAS2022_0005_paper.pdf",
+    "opened": true
+   },
+   {
+    "title": "TWI: Friction stir welding patents, a stirring story",
+    "url": "https://www.twi-global.com/media-and-events/insights/friction-stir-welding-patents-a-stirring-story",
+    "opened": true
+   },
+   {
+    "title": "US5460317 Friction welding",
+    "url": "https://patents.google.com/patent/US5460317",
+    "opened": false
+   }
+  ],
+  "checker_note": "Three sources opened; figures match. Google lists the basic patent as expired, in search results. Replaces duplicate PRT-016."
+ },
+ {
+  "id": "STR-008",
+  "name": "Isogrid panels",
+  "group": "Stitched, welded and one-piece panels",
+  "what": "A metal skin with triangular ribs cut or printed on one side. It behaves almost the same in every direction, which makes it easy to calculate.",
+  "benefit": "Used for rocket tanks and payload shrouds, where one sealed skin and its ribs are a single part. We found no fair weight comparison with a riveted aircraft panel.",
+  "use": "Hatches, bulkheads and printed hull sections where a watertight one-piece skin helps.",
+  "catch": "Machining wastes most of the plate. A one-piece panel has no separate parts to stop a crack, and NASA advises a buckling factor of 0.65 for heavier ribs.",
+  "first_test": "Print a plastic isogrid panel and a flat one of equal weight, then compare the load at which each buckles.",
+  "evidence": "A",
+  "evidence_note": "In regular use on launch vehicles. That proves the panel works, not that it is lighter for our hull.",
+  "rights": "expired",
+  "rights_note": "Patented in the 1970s, so expired by age. NASA lists the design handbook as public use permitted.",
+  "ready": "now",
+  "when": "first aircraft",
+  "problems": [
+   "P1",
+   "P3",
+   "P8"
+  ],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "NASA CR-124075: Isogrid Design Handbook",
+    "url": "https://ntrs.nasa.gov/citations/19730011184",
+    "opened": true
+   },
+   {
+    "title": "NASA SP-8007: Buckling of thin-walled circular cylinders, 2020",
+    "url": "https://ntrs.nasa.gov/api/citations/20205011530/downloads/20205011530%20Rev%202FINALa%201-2023.pdf",
+    "opened": true
+   },
+   {
+    "title": "Wikipedia: Isogrid",
+    "url": "https://en.wikipedia.org/wiki/Isogrid",
+    "opened": true
+   }
+  ],
+  "checker_note": "All three sources opened. The 1975 patent date, public-use note and 0.65 factor are confirmed."
+ },
+ {
+  "id": "STR-009",
+  "name": "Skins with thick and thin bands",
+  "group": "Stitched, welded and one-piece panels",
+  "what": "Skin thickness is varied in bands so that a growing crack repeatedly runs into thicker metal and slows down. Researchers call it crenellation.",
+  "benefit": "German Hereon work, using a computer model checked by tests, aims for slower cracks at no extra weight. In tests with loads in two directions, one crenellated panel lasted less than a plain one.",
+  "use": "One-piece printed or welded skins, which lack the natural crack barriers of riveted joints.",
+  "catch": "The pattern can make things worse if the crack turns. The right shape depends on the alloy and the load.",
+  "first_test": "Machine two aluminium strips of equal weight, one banded and one flat. Cycle both and photograph the crack.",
+  "evidence": "C",
+  "evidence_note": "One research group reports both good and bad results. We read the abstracts, not the full tables.",
+  "rights": "unknown",
+  "rights_note": "Airbus-type patents on banded skins exist, such as US 6,712,315. Their status was not checked.",
+  "ready": "soon",
+  "when": "later aircraft",
+  "problems": [
+   "P8"
+  ],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "Hereon: Geometry and fatigue of crenellated fuselage panels",
+    "url": "https://publications.hereon.de/id/34428",
+    "opened": true
+   },
+   {
+    "title": "Hereon, ICAS 2014: Laser-welded fuselage structures with crenellations",
+    "url": "https://publications.hereon.de/id/32568/index.php",
+    "opened": true
+   },
+   {
+    "title": "US 6,712,315 Metal structural component resistant to crack propagation",
+    "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/6712315",
+    "opened": false
+   }
+  ],
+  "open_route": "Bonded or riveted crack-stopper straps are long-established public practice and can be added to a one-piece skin.",
+  "checker_note": "Both abstracts opened. One study is a computer model checked by tests, so wording changed. The patent page was blocked."
+ },
+ {
+  "id": "STR-010",
+  "name": "Basket-weave airframe (Vickers Wellington)",
+  "group": "Lattices and open frameworks",
+  "what": "Curved strips cross in a spiral basket pattern and carry the load in the outer shell. The covering was fabric. Barnes Wallis used it on Second World War bombers.",
+  "benefit": "A 2012 Russian review says the Wellington's frame was about 30% lighter than comparable aluminium ones. About 11,000 aircraft were built, and they were known for surviving damage.",
+  "use": "Learning how to give a printed frame many load paths. The boom and tail structure could be studied first.",
+  "catch": "It took longer to build, and cutting doors was difficult. Our hull needs a stiff watertight skin and a large ramp opening.",
+  "first_test": "Print a small tube with crossed ribs and one with rings and stringers at equal weight. Twist both, then cut one rib and repeat.",
+  "evidence": "A",
+  "evidence_note": "Proven in service. The 30% figure is quoted by later authors without test details, and others question it.",
+  "rights": "expired",
+  "rights_note": "1930s design, so its patents have expired by age. We did not look up the numbers.",
+  "ready": "now",
+  "when": "design tool",
+  "problems": [
+   "P1",
+   "P4"
+  ],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "Vasiliev and Razin, ICAS 2012: Development of geodesic composite aircraft structures",
+    "url": "https://icas.org/ICAS_ARCHIVE/ICAS2012/PAPERS/319.PDF",
+    "opened": true
+   },
+   {
+    "title": "Barnes Wallis Foundation: Geodetic aircraft design",
+    "url": "https://www.barneswallisfoundation.co.uk/life-and-work/geodetic-aircraft-design/",
+    "opened": true
+   },
+   {
+    "title": "Wikipedia: Vickers Wellington",
+    "url": "https://en.wikipedia.org/wiki/Vickers_Wellington",
+    "opened": true
+   }
+  ],
+  "checker_note": "Three sources opened. The 30% is one line in a Russian review with no test behind it. Historians dispute the weight advantage."
+ },
+ {
+  "id": "STR-011",
+  "name": "Wound carbon lattice shells",
+  "group": "Lattices and open frameworks",
+  "what": "Carbon strands are wound into grooves to make a spiral and ring-shaped rib cage with a thin skin. Russia uses such shells in rockets.",
+  "benefit": "Used in Russian rockets. For heavily loaded aircraft wings and fuselages, its own developers wrote in 2012 that ordinary composites had not yet saved weight, and they propose this as the answer.",
+  "use": "Round, lightly pierced parts such as the tail booms.",
+  "catch": "Aircraft use remains experimental. A single broken rib is hard to repair, and door openings interrupt the ribs.",
+  "first_test": "Wind a small lattice tube by hand on a grooved silicone mould and crush it beside a plain tube of equal weight.",
+  "evidence": "C",
+  "evidence_note": "Developer papers only. We found no confirmed weight saving on an aircraft.",
+  "rights": "unknown",
+  "rights_note": "Not checked. The groove-and-wind method has been public for decades, but newer patents may cover details.",
+  "ready": "later",
+  "when": "later aircraft",
+  "problems": [
+   "P1",
+   "P4"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Vasiliev and Razin, ICAS 2012: Development of geodesic composite aircraft structures",
+    "url": "https://icas.org/ICAS_ARCHIVE/ICAS2012/PAPERS/319.PDF",
+    "opened": true
+   },
+   {
+    "title": "Vasiliev and others 2012: Anisogrid composite lattice structures",
+    "url": "https://www.bohrium.com/paper-details/anisogrid-composite-lattice-structures-development-and-aerospace-applications/813364752137846785-3809",
+    "opened": false
+   }
+  ],
+  "open_route": "Older published filament-winding methods and the 1930s crossed-rib layout do the same job. Build ribs with our own tooling and check newer claims.",
+  "checker_note": "2012 paper opened; its admission of no saving in heavily loaded parts is confirmed. Launch count removed: not on any page we could read."
+ },
+ {
+  "id": "STR-012",
+  "name": "Snap-together lattice wing (NASA and MIT)",
+  "group": "Lattices and open frameworks",
+  "what": "A wing built from many identical small plastic frames bolted together, with a thin overlapping skin. Changing a few frames changes how it bends.",
+  "benefit": "NASA and MIT tested a 4.27 m span wing in the Langley tunnel. The lattice weighed 5.6 kg per cubic metre and 12.7 with skin and controls. Tuned frames improved lift for drag.",
+  "use": "Large, cheap wind-tunnel or uncrewed test models that can be altered or repaired one block at a time.",
+  "catch": "It was a low-speed research model. Hundreds of joints, water trapped inside and hail or bird strikes are unsolved for a working aircraft.",
+  "first_test": "Mould or print 50 identical blocks, bolt them into a beam, load it, replace one broken block and load it again.",
+  "evidence": "C",
+  "evidence_note": "A published test by the developers. The 746 kg per cubic metre they quote for an airliner wing is not a like-for-like comparison.",
+  "rights": "patented",
+  "rights_note": "A related NASA patent, US 12,103,676, was filed in 2020. MIT patents on digital materials probably exist but were not checked.",
+  "ready": "later",
+  "when": "test aircraft",
+  "problems": [
+   "P1"
+  ],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "Cramer and others 2019: Elastic shape morphing of ultralight structures",
+    "url": "https://cba.mit.edu/docs/papers/19.03.MADCAT.pdf",
+    "opened": true
+   },
+   {
+    "title": "US 12,103,676",
+    "url": "https://patents.google.com/patent/US12103676",
+    "opened": false
+   }
+  ],
+  "open_route": "Bolted space frames and ball-and-socket trusses are old public designs. Use continuous spars with replaceable ribs instead of identical lattice cells.",
+  "checker_note": "Paper opened; 4.27 m, 5.6 and 12.7 kg per cubic metre confirmed. The two patent statements were not confirmed."
+ },
+ {
+  "id": "STR-013",
+  "name": "Robots that build lattice structures (ARMADAS)",
+  "group": "Lattices and open frameworks",
+  "what": "Small robots crawl over a structure, carry identical blocks into place and bolt them together. NASA wants it for building in space.",
+  "benefit": "Three NASA robots assembled a 256-block shelter in about 100 hours of running time. The lattice weighed 10.3 kg per cubic metre.",
+  "use": "A lesson in designing parts that a simple robot can align, fasten, inspect and undo.",
+  "catch": "Worn parts and batteries were changed by people, and faults caused restarts. The structure is far weaker than an aircraft hull.",
+  "first_test": "Design one self-aligning joint for our printed sections and time how fast a person, then a hobby robot arm, can close it.",
+  "evidence": "C",
+  "evidence_note": "Peer-reviewed in Science Robotics, but by the team that built the system.",
+  "rights": "unknown",
+  "rights_note": "The accepted paper is free to read. Patent and software rights were not checked.",
+  "ready": "watch",
+  "when": "ground",
+  "problems": [
+   "P8"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "NASA author copy: Ultra-light, strong, self-reprogrammable mechanical metamaterials",
+    "url": "https://ntrs.nasa.gov/api/citations/20230005194/downloads/SciRobotics-ARMADAS_System_Paper_Distribution.pdf",
+    "opened": true
+   }
+  ],
+  "open_route": "Tapered guide pins and captive bolts are ordinary public hardware. Use them with a standard robot arm in place of crawling robots and lattice blocks.",
+  "checker_note": "Paper opened. The build took 4.2 days of running time, which is about 100 hours. Battery swaps and restarts confirmed."
+ },
+ {
+  "id": "STR-014",
+  "name": "Gyroid printed cores",
+  "group": "Lattices and open frameworks",
+  "what": "A smooth, wavy sponge-like shape that printers make easily. It became famous through MIT's 2017 claim of a material ten times stronger than steel at 5% of its density.",
+  "benefit": "Results conflict. In a UK nylon-core test, ordinary aluminum honeycomb had the best strength and stiffness for its weight. A German study also favored honeycomb, while another UK test ranked gyroid first among printed cores.",
+  "use": "Printed parts loaded from many directions, or cooled by fluid. It is not the lightest choice for floors.",
+  "catch": "The ten-times figure came from computer models of graphene. The authors themselves found that it weakens faster than foam as it gets lighter.",
+  "first_test": "Print gyroid, honeycomb and foam-filled beams of equal weight. Bend all three to failure.",
+  "evidence": "B",
+  "evidence_note": "Several university groups tested small samples with different materials. No fair test on aircraft-size panels was found.",
+  "rights": "unknown",
+  "rights_note": "The gyroid shape is public mathematics from 1970. Graphene versions and particular products were not checked.",
+  "ready": "now",
+  "when": "test aircraft",
+  "problems": [
+   "P1"
+  ],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "Central Lancashire: printed sandwich cores, 2019",
+    "url": "https://clok.uclan.ac.uk/29867/1/main.pdf",
+    "opened": true
+   },
+   {
+    "title": "DLR 2026: Mechanical models for triply periodic structures",
+    "url": "https://elib.dlr.de/210363/1/1-s2.0-S2590048X25001827-main.pdf",
+    "opened": true
+   },
+   {
+    "title": "MIT News 2017: One of the strongest, lightest materials known",
+    "url": "https://news.mit.edu/2017/3-D-graphene-strongest-lightest-materials-0106",
+    "opened": true
+   },
+   {
+    "title": "Central Lancashire: seven printed cores compared",
+    "url": "https://clok.uclan.ac.uk/35999/1/Journal%20Paper%20V3.pdf",
+    "opened": false
+   }
+  ],
+  "open_route": "The plain shape can be drawn from its public formula. Ordinary honeycomb or foam is the better open choice where load comes from one direction.",
+  "checker_note": "X changed to B: tests disagree. The main source is marked \"withdrawn\" by its university, so it was replaced."
+ },
+ {
+  "id": "STR-015",
+  "name": "Tensegrity wing structure",
+  "group": "Lattices and open frameworks",
+  "what": "A wing frame made of struts held apart by tight cables, so each part is only pushed or pulled.",
+  "benefit": "A 2020 Dayton thesis calculated bending similar to a Van's RV-4 aluminium wing at a fraction of its weight. A small model was built to study assembly.",
+  "use": "Ideas for light internal bracing or a wing that changes shape on a small drone.",
+  "catch": "The result is a computer study. Losing one cable could be serious, and cables stretch, wear and corrode in salt air.",
+  "first_test": "Build a 1 m tensegrity beam from carbon tubes and cord. Load it, cut one cable and record what happens.",
+  "evidence": "C",
+  "evidence_note": "One student thesis using simulation at 2 g. We found no flight test or independent check.",
+  "rights": "unknown",
+  "rights_note": "Tensegrity dates from the mid-1900s. Patents on wing versions were not checked.",
+  "ready": "watch",
+  "when": "test aircraft",
+  "problems": [
+   "P1"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "University of Dayton: The structural suitability of tensegrity aircraft wings",
+    "url": "https://ecommons.udayton.edu/graduate_theses/6922",
+    "opened": true
+   }
+  ],
+  "open_route": "Wire-braced wings are a century-old public design that uses the same principle with fewer parts. Compare one before going further.",
+  "checker_note": "Thesis page opened and it matches: \"comparable\" bending at \"a fraction of its weight\", in calculation only."
+ },
+ {
+  "id": "STR-016",
+  "name": "Folded origami cores",
+  "group": "Lattices and open frameworks",
+  "what": "A sheet is folded into a zigzag pattern and glued between two skins. Its open channels let air and water drain, unlike the closed cells of honeycomb.",
+  "benefit": "Researchers propose it because it avoids trapped moisture. A computer study found that small folding flaws cut stiffness by 20% but left strength unchanged.",
+  "use": "Drained floors, hatches and fairings on an aircraft that lives in salt spray.",
+  "catch": "Several studies found honeycomb stronger for its weight. Folded-core panels are rarely sold, so we would have to make our own.",
+  "first_test": "Fold a card or aramid-paper core by hand, glue on skins, soak it for a week and compare its weight and bending strength.",
+  "evidence": "C",
+  "evidence_note": "Research and simulation. We found no measurement of moisture in service.",
+  "rights": "unknown",
+  "rights_note": "The Miura fold is public, and one paper used here is CC BY 4.0. Manufacturing patents were not checked.",
+  "ready": "soon",
+  "when": "test aircraft",
+  "problems": [
+   "P1",
+   "P3"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Realistic FE simulation of foldcore sandwich structures (CC BY 4.0)",
+    "url": "https://link.springer.com/article/10.1186/s40712-015-0041-z",
+    "opened": true
+   },
+   {
+    "title": "Oxford thesis file on folded cores",
+    "url": "https://ora.ox.ac.uk/objects/uuid:d6cca0fd-f5e4-4df4-88e3-8f05af5e6db1/files/m2c778c178c7c6fbdc3fdf8241f804230",
+    "opened": false
+   }
+  ],
+  "open_route": "Fold the public Miura pattern with our own hand or press tooling. Corrugated sheet with open ends is an even older alternative that also drains.",
+  "checker_note": "Neither source would open for the checker, so the 20% figure is not confirmed. The paper's CC BY 4.0 licence is."
+ },
+ {
+  "id": "STR-017",
+  "name": "Flax and carbon hybrid parts",
+  "group": "Fibres and resins",
+  "what": "Woven flax plant fibre replaces part of the carbon in lightly loaded parts. Flax grows on farms and absorbs vibration well.",
+  "benefit": "A German team's helicopter door used 30% plant-based material with similar strength. Calculated damping was about 30% better, but the door was heavier than the carbon one.",
+  "use": "Cabin doors, linings and fairings, where quiet and low cost matter more than weight.",
+  "catch": "Flax takes up water, which is a serious drawback on a seaplane, and it burns unless treated.",
+  "first_test": "Make small flax, glass and hybrid panels. Weigh them, soak them in salt water for a month, then bend and tap them.",
+  "evidence": "C",
+  "evidence_note": "One university project. Damping came from a calculation. A maker's claim of 250% better damping was not confirmed by any test we found.",
+  "rights": "open",
+  "rights_note": "The door paper is CC BY 4.0. Flax cloth is sold freely, although some ribbed products may be patented. Not checked.",
+  "ready": "soon",
+  "when": "later aircraft",
+  "problems": [],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "CEAS Aeronautical Journal 2023: Bio-based hybrid cabin door",
+    "url": "https://link.springer.com/content/pdf/10.1007/s13272-022-00617-y.pdf",
+    "opened": true
+   }
+  ],
+  "checker_note": "Abstract read: 30% plant content and similar strength confirmed. The damping and weight figures were not confirmed."
+ },
+ {
+  "id": "STR-018",
+  "name": "Basalt fibre",
+  "group": "Fibres and resins",
+  "what": "Fibre drawn from melted volcanic rock. It is often sold as a tougher, more corrosion-proof replacement for glass fibre in boats.",
+  "benefit": "Ifremer in France found bare fibres lost about 40% of their strength within a month in 15 °C seawater. Inside epoxy, the loss was 20% after 7.5 years at 40 °C.",
+  "use": "A possible glass substitute for non-critical parts, if the resin seals every fibre.",
+  "catch": "The bare fibre is not seawater-proof. Cut edges and scratches need sealing. A separate study reports ageing only slightly better than glass.",
+  "first_test": "Age basalt and glass samples side by side in warm salt water for 30 days, some with cut edges left open. Bend both.",
+  "evidence": "B",
+  "evidence_note": "Measured by a national ocean laboratory and published. A basalt cloth maker was a co-author.",
+  "rights": "unknown",
+  "rights_note": "Basalt fibre is an ordinary commercial material. Patents on particular coatings were not checked.",
+  "ready": "now",
+  "when": "later aircraft",
+  "problems": [
+   "P5"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Ifremer 2024: Basalt fibre degradation in seawater",
+    "url": "https://archimer.ifremer.fr/doc/00872/98401/",
+    "opened": true
+   },
+   {
+    "title": "Limerick 2025: Seawater ageing of fibre-reinforced composites",
+    "url": "https://pure.ul.ie/en/publications/hygrothermal-ageing-effects-on-failure-behaviour-of-fibre-reinfor/",
+    "opened": false
+   }
+  ],
+  "open_route": "Standard E-glass or S-glass with epoxy does the same job, has public design data and is easier to certify.",
+  "checker_note": "Abstract opened; 40% and 20% confirmed. In 40 °C water bare fibres lost about 60%. The Limerick page was blocked."
+ },
+ {
+  "id": "STR-019",
+  "name": "Elium resin that can be re-melted",
+  "group": "Fibres and resins",
+  "what": "A liquid acrylic resin that soaks into cloth like boat epoxy but sets into a plastic that can be heated, reshaped and welded.",
+  "benefit": "Sheffield tests found glass panels gained 0.54% weight in water with one grade and 1.00% with another. Other studies report strength close to epoxy at first.",
+  "use": "Hull panels that could be welded together, repaired with heat and recycled.",
+  "catch": "Results conflict. One test, seen in search results, lost half its strength after 18 months in 60 °C seawater. Ifremer blames the glass coating, not the resin. Liquid resin is flammable.",
+  "first_test": "Infuse two small panels, weld them with a hot plate, soak half in salt water and compare the pull strength.",
+  "evidence": "B",
+  "evidence_note": "Water uptake measured by UK universities. Ifremer found the resin lost less than a common epoxy (abstract read).",
+  "rights": "unknown",
+  "rights_note": "Elium is an Arkema brand. We did not check its patents.",
+  "ready": "soon",
+  "when": "test aircraft",
+  "problems": [
+   "P5",
+   "P8"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Sheffield, OMAE 2025: Water ageing of acrylic and epoxy composites",
+    "url": "https://eprints.whiterose.ac.uk/id/eprint/234115/1/IS_OMAE_2025_Water_Ageing_Resin_Comparison__190325.pdf",
+    "opened": true
+   },
+   {
+    "title": "Ifremer 2017: Sea water aging of acrylic matrix composites",
+    "url": "https://archimer.ifremer.fr/doc/00347/45815",
+    "opened": true
+   },
+   {
+    "title": "Edinburgh: Seawater ageing of acrylic hybrid composites",
+    "url": "https://www.research.ed.ac.uk/en/publications/seawater-ageing-of-thermoplastic-acrylic-hybrid-matrix-composites/",
+    "opened": false
+   }
+  ],
+  "open_route": "Buying the resin gives normal use of it. Ordinary marine epoxy with bolted or glued joints is the open alternative.",
+  "checker_note": "Opened. The heavy loss was in glass cloth at 60 °C. The resin itself did better than epoxy, so the catch was made fairer."
+ },
+ {
+  "id": "STR-020",
+  "name": "Curved carbon tapes (tow steering)",
+  "group": "Fibres and resins",
+  "what": "A machine lays carbon tape along curved paths, so a wing twists in a helpful way as it bends. NASA calls this passive tailoring.",
+  "benefit": "NASA computer studies suggest up to 14% less wing-box weight. In a 39 ft test wing the models got the trends right but were up to 17% off on bending.",
+  "use": "Later wings and booms, where matching bend and twist could delay flutter.",
+  "catch": "It needs an expensive tape-laying machine. Loading stopped near 90% of the planned maximum after a control-system fault.",
+  "first_test": "Compare straight and curved fibre paths on our boom in a free composite solver before making anything.",
+  "evidence": "C",
+  "evidence_note": "NASA and Aurora built and tested the wing. The weight saving is calculated, and no flutter test was found.",
+  "rights": "unknown",
+  "rights_note": "NASA reports are public. Patents on tow steering were not checked.",
+  "ready": "later",
+  "when": "later aircraft",
+  "problems": [
+   "P1",
+   "P4"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "NASA: Static loads testing of a high aspect ratio tow-steered wingbox",
+    "url": "https://ntrs.nasa.gov/api/citations/20200002774/downloads/20200002774.pdf",
+    "opened": true
+   },
+   {
+    "title": "NASA: Aeroelastic tailoring of transport wings",
+    "url": "https://ntrs.nasa.gov/citations/20140007306",
+    "opened": true
+   }
+  ],
+  "open_route": "Tilting ordinary straight layers also makes a wing twist as it bends. This is older public practice, used on the X-29 aircraft.",
+  "checker_note": "Both NASA sources opened; 14%, 17% and the stop near 90% load are confirmed. The 14% is from a separate computer study."
+ },
+ {
+  "id": "STR-021",
+  "name": "Printed metal pins inside carbon joints",
+  "group": "Joints and bonding",
+  "what": "Metal fittings are printed with rows of small arrow-shaped pins. The pins are pushed into uncured carbon cloth and lock both parts together.",
+  "benefit": "APWORKS reports about twice the strength of a glued joint in pure shear and about 6.5 times where the joint also peels.",
+  "use": "Attaching booms, engine mounts or gear fittings to composite sections without drilling.",
+  "catch": "Pins can hide damage and make inspection hard. Aluminium pins touching carbon would corrode in salt water, so titanium is likely.",
+  "first_test": "Print a small pinned plate and a smooth one. Embed both in glass and epoxy, then pull and peel them.",
+  "evidence": "C",
+  "evidence_note": "Maker's figures in a trade magazine. An Airbus-funded Bath thesis found similar gains. No fully independent repeat was found.",
+  "rights": "patented",
+  "rights_note": "CompositesWorld says the developers hold numerous patents. We did not find numbers or expiry dates.",
+  "ready": "soon",
+  "when": "later aircraft",
+  "problems": [
+   "P8"
+  ],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "CompositesWorld: Hyperjoint, additive metal and composites",
+    "url": "https://www.compositesworld.com/articles/hyperjoint-additive-metal-composites-stronger-tougher-joints",
+    "opened": true
+   },
+   {
+    "title": "University of Bath thesis on pinned joints",
+    "url": "https://researchportal.bath.ac.uk/en/studentTheses/metal-composite-joining-using-hybrid-penetrative-reinforcement/",
+    "opened": false
+   }
+  ],
+  "open_route": "Use a stepped, bonded metal fitting with a few through-bolts, which is long-established. It leaves out printed pins with arrow heads.",
+  "checker_note": "Article opened; figures match and are the company's. A Bath University thesis paid for by Airbus also reports up to 6.5 times."
+ },
+ {
+  "id": "STR-022",
+  "name": "Thick, flexible acrylic glue for hulls",
+  "group": "Joints and bonding",
+  "what": "A methacrylate glue used in thick layers to join metal and composite parts of boats and ships. It stretches instead of cracking.",
+  "benefit": "European ship researchers aged large joints in warm salt water for 10 weeks, then cycled some about 3.5 million times. Strength stayed well above the design need.",
+  "use": "Watertight joints between printed sections and between metal and composite, with bolts as a backup.",
+  "catch": "The glue became less stretchy with age. Another study found that seawater lowers its softening temperature. It is heavier than a thin aircraft glue line.",
+  "first_test": "Glue printed aluminium strips with a thick bond line, soak them in warm salt water for a month and pull them apart.",
+  "evidence": "B",
+  "evidence_note": "A university and industry ship project tested five large ageing or fatigue specimens and one or two unaged ones.",
+  "rights": "unknown",
+  "rights_note": "Sold by several makers. Patents on individual recipes were not checked.",
+  "ready": "now",
+  "when": "first aircraft",
+  "problems": [
+   "P3",
+   "P5",
+   "P8"
+  ],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "Chalmers: Durability of a bonded steel hull and sandwich joint",
+    "url": "https://research.chalmers.se/en/publication/538447",
+    "opened": true
+   },
+   {
+    "title": "Heliyon 2023: Combined effect of seawater and load on methacrylate adhesive",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10073833/",
+    "opened": true
+   }
+  ],
+  "open_route": "Buy it from any of several suppliers and design our own joint shape. Certified epoxy film glue plus bolts is the older alternative.",
+  "checker_note": "Both opened. The test water was 50 °C salt solution. Joints failed by the composite splitting, not the glue line."
+ },
+ {
+  "id": "STR-023",
+  "name": "Bolts that stop a glued joint unzipping",
+  "group": "Joints and bonding",
+  "what": "A few fasteners are placed along a glued joint. If the glue starts to fail, they clamp it and slow or stop the crack.",
+  "benefit": "University of Washington work for the FAA found that bolts help by holding the gap shut. In some cases bolts alone could not stop the crack completely.",
+  "use": "Joints between hull sections. The bolts offer one route to showing that a glued joint is safe with damage.",
+  "catch": "Bolts add weight and holes. A loose hole delays the help, and a crack can steer around the bolt.",
+  "first_test": "Make long glued strips with zero, one and two bolts. Peel them slowly and mark how far the crack runs.",
+  "evidence": "B",
+  "evidence_note": "University research sponsored by the FAA with Boeing taking part. It includes both tests and limits.",
+  "rights": "open",
+  "rights_note": "General engineering practice, published for the FAA. We did not search for patents on special fasteners.",
+  "ready": "now",
+  "when": "first aircraft",
+  "problems": [
+   "P3",
+   "P8"
+  ],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "University of Washington: Disbond arrest features in composite structures",
+    "url": "https://www.amtas.washington.edu/wordpress/wp-content/uploads/2022/05/Richard.pdf",
+    "opened": true
+   },
+   {
+    "title": "UW thesis: Delamination arrestment by fasteners",
+    "url": "https://digital.lib.washington.edu/researchworks/items/5bb2eac1-0807-4493-a01e-3044c23b2488/full",
+    "opened": true
+   }
+  ],
+  "checker_note": "Both sources opened. The thesis is more positive: bolts are \"highly capable\" of stopping or slowing the crack."
+ },
+ {
+  "id": "STR-024",
+  "name": "Pre-squeezed fastener holes",
+  "group": "Joints and bonding",
+  "what": "An oversized tapered pin is pulled through a hole before the bolt goes in. The metal around the hole stays squeezed, which slows cracks.",
+  "benefit": "It is a common way to extend fatigue life in aircraft metal. One company-led study tested over 400 aluminium specimens and reported large gains.",
+  "use": "The main bolted joints between printed metal sections, where cracks are most likely to begin.",
+  "catch": "Printed metal has rougher surfaces and tiny pores, so gains measured on rolled plate may not carry over.",
+  "first_test": "Drill holes in printed aluminium strips, squeeze half of them with a hired tool, and cycle both sets until they crack.",
+  "evidence": "A",
+  "evidence_note": "In regular aircraft use, as the NASA-published paper notes. Its authors were a company and a consultant, not an outside laboratory.",
+  "rights": "expired",
+  "rights_note": "Basic patents such as US 3,892,121 and US 4,164,807 date from the 1970s, so expired by age. Newer tools may be covered.",
+  "ready": "now",
+  "when": "first aircraft",
+  "problems": [
+   "P8"
+  ],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "NASA/FAA symposium 1994: Split mandrel versus split sleeve coldworking",
+    "url": "https://ntrs.nasa.gov/citations/19950013084",
+    "opened": true
+   },
+   {
+    "title": "US4557033 Method of cold expanding and sizing fastener holes",
+    "url": "https://patents.google.com/patent/US4557033",
+    "opened": false
+   }
+  ],
+  "checker_note": "NASA record opened; \"common practice\" and over 400 specimens confirmed. Patent expiry rests on age only."
+ },
+ {
+  "id": "STR-025",
+  "name": "Glued boron patches on metal",
+  "group": "Repair and healing",
+  "what": "Thin layers of stiff boron fibre are glued over a crack or weak corner in aluminium skin. No new holes are drilled.",
+  "benefit": "Sandia's team put one on a Delta L-1011 in 1997 with FAA approval. Sandia says the patch can be three times stronger than a riveted aluminium one of similar thickness.",
+  "use": "Repairs at hatch and door corners, and local strengthening found necessary during tests.",
+  "catch": "Surface cleaning decides whether the glue lasts, and a weak bond is hard to detect. Salt water makes both harder.",
+  "first_test": "Crack two aluminium strips, patch one with glass or boron tape, cycle both and compare crack growth.",
+  "evidence": "A",
+  "evidence_note": "Used on airliners after FAA-supported tests. The three-times figure is Sandia's own.",
+  "rights": "unknown",
+  "rights_note": "Government reports are public. Patents on patch materials were not checked.",
+  "ready": "now",
+  "when": "first aircraft",
+  "problems": [
+   "P5"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Sandia: New aircraft repair technique receives FAA certification",
+    "url": "https://newsreleases.sandia.gov/new-aircraft-repair-technique-receives-faa-certification-delta-l-1011-returned-to-trans-atlantic-service/",
+    "opened": true
+   },
+   {
+    "title": "Sandia 2007: Bonded composite doubler repairs for commercial aircraft",
+    "url": "https://www.sandia.gov/research/publications/details/development-and-validation-of-bonded-composite-doubler-repairs-for-commerci-2007-07-01/",
+    "opened": true
+   }
+  ],
+  "open_route": "Follow the published Sandia method with standard boron, glass or carbon tape. A riveted patch is the older alternative.",
+  "checker_note": "Both Sandia pages opened. \"Can be three times stronger\" is a statement in a press release, not a test table."
+ },
+ {
+  "id": "STR-026",
+  "name": "Composite that heals itself with heat",
+  "group": "Repair and healing",
+  "what": "A meltable plastic pattern is 3D-printed between carbon or glass layers. Thin heaters melt it, and it flows into cracks and sticks them shut.",
+  "benefit": "NC State cracked and healed one laboratory sample type 1,000 times. Peel resistance began at 175% of plain composite, stayed above it for at least 500 cycles and ended near 60%.",
+  "use": "Areas that peel after repeated water impacts, if it survives salt water.",
+  "catch": "It heals layers that have separated, not broken fibres. The tests used small samples. Power, added weight and hot, wet ageing remain open questions.",
+  "first_test": "Print a nylon or EMAA pattern on glass cloth, add resin, peel it apart, reheat it under a clamp and peel it again.",
+  "evidence": "C",
+  "evidence_note": "Developers' peer-reviewed work. The claim that parts could last for centuries is a projection.",
+  "rights": "patented",
+  "rights_note": "US 11,613,088 is listed to North Carolina State University and licensed to Structeryx. It was probably filed in 2020, so it could run to about 2040.",
+  "ready": "later",
+  "when": "later aircraft",
+  "problems": [
+   "P5"
+  ],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "NC State: Self-healing composite can make components last for centuries",
+    "url": "https://news.ncsu.edu/?p=1532193",
+    "opened": true
+   },
+   {
+    "title": "Nature Communications 2022: In situ self-healing of fibre composites",
+    "url": "https://www.nature.com/articles/s41467-022-33936-z",
+    "opened": true
+   },
+   {
+    "title": "US 11,613,088",
+    "url": "https://patents.google.com/patent/US11613088",
+    "opened": false
+   }
+  ],
+  "open_route": "Use a weldable plastic resin throughout, or plain film layers re-melted with an outside heat blanket. This leaves out printed patterns and built-in heaters.",
+  "checker_note": "Opened. Added the fall to 60% after 1,000 repairs, and the patent number. Both were read in search extracts."
+ },
+ {
+  "id": "STR-027",
+  "name": "Vacuum crack sensors (CVM)",
+  "group": "Inspection and sensing",
+  "what": "A thin plastic patch with tiny air channels is stuck over a likely crack site. If a crack opens beneath it, the vacuum leaks and a reader shows it.",
+  "benefit": "In Sandia helicopter tests it found cracks by 0.31 inch with 90% detection at 95% confidence, against a need of 0.75 inch. Over 200 tests gave no false alarms.",
+  "use": "Hidden hull frames, boom joints and wing fittings that are slow to open up for inspection.",
+  "catch": "It watches only the exact spot it covers. Seawater and paint around the patch need their own trials.",
+  "first_test": "Stick a home-made channel patch on an aluminium strip, attach a small vacuum gauge and grow a crack under it.",
+  "evidence": "A",
+  "evidence_note": "The maker says it is fitted to 26 Delta 737s with FAA approval. The detection figures were measured by Sandia, not the maker.",
+  "rights": "unknown",
+  "rights_note": "Made by Structural Monitoring Systems. Early patents may have expired, but we could not check them.",
+  "ready": "now",
+  "when": "first aircraft",
+  "problems": [
+   "P4",
+   "P8"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Sandia 2017: Probability of detection from SHM sensor networks",
+    "url": "https://www.osti.gov/servlets/purl/1431763",
+    "opened": true
+   },
+   {
+    "title": "OSTI: Certification of CVM sensors on the 737 wing box fitting",
+    "url": "https://www.osti.gov/biblio/1660800",
+    "opened": true
+   },
+   {
+    "title": "AviationPros: CVM approval wins award",
+    "url": "https://www.aviationpros.com/tools-equipment/inspection-testing/ndt-ndi/press-release/53073398/cvm-approval-wins-a4a-sae-nondestructive-testing-innovation-award",
+    "opened": true
+   }
+  ],
+  "open_route": "A thin printed wire that breaks when a crack crosses it does a similar job without a vacuum. Crack wires are an old public method.",
+  "checker_note": "Opened. 0.31 inch, the 0.75 inch need and no false calls in over 200 tests are confirmed. One maker's release lists 26 airliners."
+ },
+ {
+  "id": "STR-028",
+  "name": "NASA fibre-optic strain system (FOSS)",
+  "group": "Inspection and sensing",
+  "what": "A hair-thin glass fibre glued along a wing measures stretch at thousands of points. Software turns this into bending, twist and load.",
+  "benefit": "NASA says sensors can sit every quarter inch and be read up to 100 times a second. It flew on the Ikhana drone with more than 2,000 readings at once.",
+  "use": "Strength tests, boom bending and first flights of the uncrewed aircraft.",
+  "catch": "The reader unit is costly. Fibre is easily broken, and temperature changes can look like strain.",
+  "first_test": "Rent a reader or borrow one from a university, glue one fibre beside ordinary strain gauges on a beam and compare.",
+  "evidence": "C",
+  "evidence_note": "NASA developed and flew it. We did not find a published accuracy figure from an outside group.",
+  "rights": "mixed",
+  "rights_note": "NASA lists 12 patents and offers licences. US 7,520,176 (shape method) is listed as expired for unpaid fees. US 8,700,358 and others may be active.",
+  "ready": "now",
+  "when": "test aircraft",
+  "problems": [
+   "P4",
+   "P5"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "NASA T2 Portal: Fiber optic sensing technologies",
+    "url": "https://technology.nasa.gov/patent/DRC-TOPS-37",
+    "opened": true
+   },
+   {
+    "title": "NASA fact sheet: Fiber Optic Sensing System",
+    "url": "https://www.nasa.gov/wp-content/uploads/2021/09/fs-110_afrc.pdf",
+    "opened": true
+   },
+   {
+    "title": "NASA: Fiber optic wing shape sensing on Ikhana",
+    "url": "https://ntrs.nasa.gov/citations/20080012474",
+    "opened": true
+   }
+  ],
+  "open_route": "Use ordinary foil gauges or widely sold fibre readers, and calculate bending with standard beam formulas instead of NASA's patented methods.",
+  "checker_note": "NASA pages opened. One of the patents is shown as expired for unpaid fees. Same system as AVI-037."
+ },
+ {
+  "id": "STR-029",
+  "name": "Open ultrasound boards (un0rick, pic0rick)",
+  "group": "Inspection and sensing",
+  "what": "Small open circuit boards that send a sound pulse into a part and record the echo. Echo timing shows thickness and hidden gaps.",
+  "benefit": "The un0rick samples at 65 million readings a second and was listed at about $489. We found no test of how small a flaw it can find in aircraft parts.",
+  "use": "Learning ultrasonic inspection and scanning our own printed coupons.",
+  "catch": "It is a learning kit, not approved inspection equipment. The operator must build the scanning and calibration.",
+  "first_test": "Drill flat-bottomed holes of known depth in a printed block. See which ones the board detects.",
+  "evidence": "D",
+  "evidence_note": "The board's figures come from its maker, and we found no inspection accuracy data.",
+  "rights": "open",
+  "rights_note": "un0rick: TAPR Open Hardware License, GPL v3 or later software, CC BY-SA 3.0 documents, certified FR000005.",
+  "ready": "now",
+  "when": "ground",
+  "problems": [
+   "P8"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "GitHub: kelu124/un0rick",
+    "url": "https://github.com/kelu124/un0rick",
+    "opened": true
+   },
+   {
+    "title": "GitHub: kelu124/pic0rick",
+    "url": "https://github.com/kelu124/pic0rick",
+    "opened": true
+   }
+  ],
+  "checker_note": "Both project pages opened; licences, price and sampling rate confirmed."
+ },
+ {
+  "id": "STR-030",
+  "name": "Low-cost pulsed heat inspection",
+  "group": "Inspection and sensing",
+  "what": "A part is warmed in slow pulses and a small infrared camera watches the surface. Hidden gaps show up because they delay the heat.",
+  "benefit": "Southampton found a miniature camera detected defects about as well overall as a cooled laboratory camera, using an Arduino-controlled heat source.",
+  "use": "Checking composite skins, glued patches and trapped water without removing panels.",
+  "catch": "In this study the heater was built into the part. It sees shallow flaws best and struggles with shiny metal.",
+  "first_test": "Put paper squares between glass layers, heat the panel with a lamp on a timer and film it with a phone thermal camera.",
+  "evidence": "C",
+  "evidence_note": "One university study by the method's developers. They compared cameras side by side.",
+  "rights": "unknown",
+  "rights_note": "The paper describes the circuit. We did not find a licence for the code, or check patents.",
+  "ready": "now",
+  "when": "ground",
+  "problems": [
+   "P5",
+   "P8"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Southampton: Lock-in thermography using miniature infra-red cameras",
+    "url": "https://eprints.soton.ac.uk/452812/",
+    "opened": true
+   },
+   {
+    "title": "Bristol record of the same paper",
+    "url": "https://research-information.bris.ac.uk/en/publications/lock-in-thermography-using-miniature-infra-red-cameras-and-integr/",
+    "opened": false
+   }
+  ],
+  "open_route": "Outside lamps with a timed signal are an older published version. Write our own processing code and release it under our licence.",
+  "checker_note": "The university page blocked the checker. A search extract of the abstract supports \"similar overall performance\"."
+ },
+ {
+  "id": "STR-031",
+  "name": "Open Guided Waves test data",
+  "group": "Inspection and sensing",
+  "what": "Free recordings of ultrasonic waves crossing a carbon panel with a stiffener, both healthy and partly unglued. They can train or test AI damage finders.",
+  "benefit": "One set covers three conditions and several sound frequencies, about 18 GB in all, recorded by European research laboratories. It gives everyone the same test.",
+  "use": "Trying our damage-finding software before buying sensors.",
+  "catch": "The panel is not our material or shape. A program that works here may fail on a wet, painted hull.",
+  "first_test": "Use one small file first. Train on half of the data and see whether the program finds the unglued part in the rest.",
+  "evidence": "C",
+  "evidence_note": "The data are published and described in a journal. They do not prove that any detection method works in service.",
+  "rights": "open",
+  "rights_note": "Creative Commons Attribution 4.0, shown on the Zenodo record.",
+  "ready": "now",
+  "when": "design tool",
+  "problems": [
+   "P8"
+  ],
+  "ai_or_printing": "ai",
+  "sources": [
+   {
+    "title": "Zenodo: Guided wavefield of a CFRP plate with an omega stringer",
+    "url": "https://zenodo.org/records/5105861",
+    "opened": true
+   },
+   {
+    "title": "Scientific Data 2019: Temperature effects on guided waves in a CFRP plate",
+    "url": "https://www.nature.com/articles/s41597-019-0208-1",
+    "opened": false
+   }
+  ],
+  "checker_note": "Data page opened: 18.1 GB, three conditions, CC BY 4.0. The files were not downloaded."
+ },
+ {
+  "id": "STR-032",
+  "name": "Small bouncing-mass flutter damper",
+  "group": "Vibration and flutter",
+  "what": "A light mass on a special spring that stiffens as it moves. It takes vibration energy from a wing and turns it into heat. No computer is needed.",
+  "benefit": "In a low-speed tunnel, a university team raised the speed at which a rigid test wing began to shake from 9 to 11 m/s, a gain of 22%.",
+  "use": "A backup damper inside a boom or tail surface, once our flutter speed is known.",
+  "catch": "It was tested on a small rigid wing on springs. The weight, tuning and safety after a failure are unknown at our size.",
+  "first_test": "Hang a ruler-sized wing on springs in front of a fan. Add a small mass on slack rubber bands and note when shaking starts.",
+  "evidence": "C",
+  "evidence_note": "Wind-tunnel result from the group that proposed the idea. We found no flight test.",
+  "rights": "unknown",
+  "rights_note": "The papers are public. We did not check for patents.",
+  "ready": "later",
+  "when": "later aircraft",
+  "problems": [
+   "P4"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Lee and others 2007: Wing-flutter mitigation by targeted energy transfers",
+    "url": "https://orbi.uliege.be/bitstream/2268/22794/1/C37_2007_Palermo_MDP.pdf",
+    "opened": true
+   }
+  ],
+  "open_route": "Balancing control surfaces and stiffening the booms are older public answers and should come first. Test ordinary tuned dampers alongside.",
+  "checker_note": "Paper opened; 9 to 11 m/s (22%) is confirmed for one rigid wing section in a small tunnel."
+ },
+ {
+  "id": "STR-033",
+  "name": "Control surfaces that calm flutter",
+  "group": "Vibration and flutter",
+  "what": "Sensors feel the wing begin to shake and a computer moves the flaps or ailerons to damp it. Minnesota flew small flexible drones to learn how.",
+  "benefit": "University papers report that two of three controllers flew safely beyond the speed where the uncontrolled drone would flutter. We did not find the speed gain.",
+  "use": "Tests on an uncrewed scale model. The first aircraft should not depend on it.",
+  "catch": "If the computer, sensor or actuator fails beyond the flutter speed, the aircraft could break up within seconds.",
+  "first_test": "Run the published flight data through our own flutter tool and see whether it predicts the measured shaking.",
+  "evidence": "C",
+  "evidence_note": "Developer papers seen as search summaries. The NASA page we opened covers a later design that had been simulated only.",
+  "rights": "unknown",
+  "rights_note": "The university shares flight data in its public archive. The archive blocked us, so licence and patents are unchecked.",
+  "ready": "later",
+  "when": "test aircraft",
+  "problems": [
+   "P4"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "NASA: Active flutter suppression control for wind-tunnel testing",
+    "url": "https://ntrs.nasa.gov/citations/20250010913",
+    "opened": true
+   },
+   {
+    "title": "Minnesota: Flight testing flutter suppression on a small flexible aircraft",
+    "url": "https://experts.umn.edu/en/publications/flight-testing-flutter-suppression-on-a-small-flexible-flying-win/",
+    "opened": false
+   },
+   {
+    "title": "Minnesota digital archive: mAEWing1 collection",
+    "url": "https://conservancy.umn.edu/collections/9ce5e812-af93-4a1d-aad5-41e7eca5a87e",
+    "opened": false
+   }
+  ],
+  "open_route": "Design the airframe to be free of flutter without any computer. Use our own simple damping controller only as an experiment on a drone.",
+  "checker_note": "NASA page opened. A NASA slide deck in search results supports two of three controllers flying beyond flutter. Archive blocked."
+ },
+ {
+  "id": "STR-034",
+  "name": "Pazy wing flutter test case",
+  "group": "Vibration and flutter",
+  "what": "A very flexible wing built to give researchers shared test data. The open files compare its measured bending and twist with computer predictions.",
+  "benefit": "It covers static bending, twisting, vibration and flutter predictions for a wing that bends a lot. Several universities use it to compare tools.",
+  "use": "Checking our flutter tools on a wing that bends a lot, before we model our twin booms.",
+  "catch": "It is a single small wing with no booms or tail, so passing it does not prove our layout.",
+  "first_test": "Download the 9.5 MB file and try to match the measured bending and vibration rates with our own tools.",
+  "evidence": "C",
+  "evidence_note": "Published by the developing universities. The flutter folders we saw hold predictions. Measured flutter data must be found separately.",
+  "rights": "open",
+  "rights_note": "Open Database License 1.0 for the data set.",
+  "ready": "now",
+  "when": "design tool",
+  "problems": [
+   "P4"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Zenodo: Pre-Pazy wing results from the third Aeroelastic Prediction Workshop",
+    "url": "https://zenodo.org/records/4946323",
+    "opened": true
+   },
+   {
+    "title": "GitHub: ngoiz/pazy-aepw3-results",
+    "url": "https://github.com/ngoiz/pazy-aepw3-results",
+    "opened": true
+   }
+  ],
+  "checker_note": "Both pages opened. The 9.5 MB size and licence are confirmed; bending and twist are measured, flutter is predicted."
+ },
+ {
+  "id": "STR-035",
+  "name": "pyOMA2 vibration finder",
+  "group": "Vibration and flutter",
+  "what": "Free Python software that finds a structure's natural shaking rates and damping from ordinary vibration recordings. No measured hammer or shaker is needed.",
+  "benefit": "It turns recordings from simple accelerometers into the numbers a flutter model must match. We found no published accuracy test on an aircraft.",
+  "use": "Shake tests of booms and tails, and tracking damping during flights of the test aircraft.",
+  "catch": "It assumes fairly random shaking. A propeller's steady beat can look like a natural vibration of the structure.",
+  "first_test": "Tape three cheap accelerometers to a clamped metal beam, tap it at random and compare with the textbook frequency.",
+  "evidence": "C",
+  "evidence_note": "Peer-reviewed as software. Its use on an aircraft is our suggestion.",
+  "rights": "open",
+  "rights_note": "MIT licence on GitHub.",
+  "ready": "now",
+  "when": "design tool",
+  "problems": [
+   "P4"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "GitHub: dagghe/pyOMA2",
+    "url": "https://github.com/dagghe/pyOMA2",
+    "opened": true
+   },
+   {
+    "title": "Journal of Open Source Software: pyOMA2",
+    "url": "https://joss.theoj.org/papers/10.21105/joss.07656",
+    "opened": true
+   }
+  ],
+  "checker_note": "GitHub page opened; MIT licence confirmed. Journal page opened too. No aircraft accuracy test found."
+ },
+ {
+  "id": "STR-036",
+  "name": "Printed parts that trap powder to stop shaking",
+  "group": "Vibration and flutter",
+  "what": "Sealed pockets of loose metal powder are left inside a printed part. The grains rub together and soak up vibration.",
+  "benefit": "Oak Ridge measured more damping in printed aluminium cylinders as the powder pocket grew. Other groups report gains of ten to twenty times in small beams.",
+  "use": "Printed brackets near the engines and propellers that would otherwise shake and crack.",
+  "catch": "A pocket is also a hole that weakens the part. Damping depends on how hard it shakes, and trapped powder is difficult to inspect.",
+  "first_test": "Print two plastic beams with a cavity, fill one with fine sand, tap both and compare how long they ring.",
+  "evidence": "C",
+  "evidence_note": "A national laboratory showed the effect. We did not verify the ten and twenty times figures, which come from search summaries.",
+  "rights": "patented",
+  "rights_note": "US 11,305,352, filed 13 Mar 2019, claims a way of placing internal damping features in powder-fused parts. Owner and full claims not checked.",
+  "ready": "soon",
+  "when": "test aircraft",
+  "problems": [
+   "P4",
+   "P8"
+  ],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "ORNL: Increased damping through captured powder additive manufacturing",
+    "url": "https://www.ornl.gov/publication/increased-damping-through-captured-powder-additive-manufacturing",
+    "opened": true
+   },
+   {
+    "title": "US 11,305,352 Powder fused components with unique internal structures",
+    "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/11305352",
+    "opened": false
+   }
+  ],
+  "open_route": "A separate, bolted-on can of sand or metal shot is an older kind of damper. It leaves out unfused powder sealed inside the printed part.",
+  "checker_note": "Abstract opened; more powder gave more damping. Added the filing date. The patent text itself was blocked."
+ },
+ {
+  "id": "STR-037",
+  "name": "Copper mesh lightning skin",
+  "group": "Fire and lightning",
+  "what": "A very thin copper mesh sits under the paint of a carbon panel. It spreads a lightning strike sideways so the carbon does not burn through.",
+  "benefit": "In NASA tests up to 100,000 amps, protected carbon panels had shallower and smaller damage than bare ones. The tested number of panels was small.",
+  "use": "Any carbon skin on the wing, tail or hull. Metal skins need much less help.",
+  "catch": "It adds weight and must connect across every joint. Copper beside aluminium in salt water needs careful sealing.",
+  "first_test": "Ask a lightning laboratory for the price of a panel test, and use NASA's free test guide to design the panel.",
+  "evidence": "B",
+  "evidence_note": "NASA ran the strikes and another institute cut up the panels. NASA said more panels were needed for firm numbers.",
+  "rights": "unknown",
+  "rights_note": "Plain expanded mesh is long established. Newer foils are patented, for example US 10,351,259. Status was not checked.",
+  "ready": "now",
+  "when": "first aircraft",
+  "problems": [
+   "P8"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "NASA: Lightning strike protection characterization technique",
+    "url": "https://ntrs.nasa.gov/api/citations/20140002740/downloads/20140002740.pdf",
+    "opened": true
+   },
+   {
+    "title": "US 10,351,259 Ultra-thin metallic foil for lightning protection",
+    "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/10351259",
+    "opened": false
+   }
+  ],
+  "open_route": "Buy standard expanded copper or aluminium mesh, the older product. It leaves out the new thin perforated foils.",
+  "checker_note": "NASA paper opened. It asks for more panels because the results are few. The newer foil patent was not confirmed."
+ },
+ {
+  "id": "STR-038",
+  "name": "Ceramic-like resin that does not burn",
+  "group": "Fire and lightning",
+  "what": "Geopolymer is a mineral resin that sets at low heat, somewhat like cement. It can hold carbon fibre together in a fire.",
+  "benefit": "In FAA tests the carbon and geopolymer panel did not ignite or smoke. It kept 63% of its 245 MPa bending strength after a simulated large fire.",
+  "use": "Firewalls, battery boxes and panels behind the engines.",
+  "catch": "It is brittle and weaker than normal aircraft composite when new. How it handles salt water and vibration must be checked.",
+  "first_test": "Make a small tile with geopolymer and basalt or carbon cloth. Hold a gas torch on it and measure the temperature behind.",
+  "evidence": "B",
+  "evidence_note": "Tested by the FAA in 1996 on material from its developer. We found no evidence of wide use in aircraft since.",
+  "rights": "unknown",
+  "rights_note": "The FAA report is public. The original Géopolymère patents are probably old enough to have expired, but were not checked.",
+  "ready": "soon",
+  "when": "first aircraft",
+  "problems": [
+   "P10"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "FAA DOT/FAA/AR-TN95/22: Fire response of geopolymer structural composites",
+    "url": "https://rosap.ntl.bts.gov/view/dot/89534",
+    "opened": true
+   }
+  ],
+  "open_route": "Thin stainless steel or titanium with ceramic wool is the accepted older firewall. General geopolymer recipes are also published.",
+  "checker_note": "FAA summary opened: no ignition or smoke at 50 kW per square metre, and 63% of 245 MPa kept. All confirmed."
+ },
+ {
+  "id": "STR-039",
+  "name": "Bone-like wing by supercomputer",
+  "group": "Design software and shared data",
+  "what": "Software starts with a solid block and removes material that carries little load. Danish researchers used it on the inside of a whole airliner wing.",
+  "benefit": "The authors estimate a wing structure 2 to 5% lighter than today's. They used 1.1 billion small cells, and also released an open code for smaller problems.",
+  "use": "Finding good rib and frame layouts, then redrawing them as simple printable parts.",
+  "catch": "The authors said the wing would be very hard to build. Buckling, cracks and repair also need separate checks.",
+  "first_test": "Run the open code on one bulkhead at coarse detail, redraw the result simply and check it in a normal solver.",
+  "evidence": "C",
+  "evidence_note": "A Nature paper by the method's authors. The saving is calculated, and the wing was not built.",
+  "rights": "mixed",
+  "rights_note": "TopOpt_in_PETSc is called open source by its authors, but its GitHub page shows no detected licence. Ask before reusing code.",
+  "ready": "now",
+  "when": "design tool",
+  "problems": [
+   "P1",
+   "P8"
+  ],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "GitHub: TopOpt_in_PETSc",
+    "url": "https://github.com/topopt/TopOpt_in_PETSc",
+    "opened": true
+   },
+   {
+    "title": "Nature 2017: Giga-voxel computational morphogenesis",
+    "url": "https://www.nature.com/articles/nature23911",
+    "opened": true
+   },
+   {
+    "title": "Nature News 2017 on the wing design",
+    "url": "https://www.nature.com/articles/nature.2017.22759",
+    "opened": true
+   }
+  ],
+  "open_route": "TACS from Georgia Tech can also do this kind of optimization and has an Apache 2.0 licence on GitHub.",
+  "checker_note": "Opened all three. 2 to 5% is an estimate, and Nature says the design is too intricate for present manufacturing."
+ },
+ {
+  "id": "STR-040",
+  "name": "TACS wing-box solver",
+  "group": "Design software and shared data",
+  "what": "Free software from Georgia Tech and Michigan that calculates stress in thin shells such as wings, then adjusts thickness or fibre angles to save weight.",
+  "benefit": "It can handle thousands of design choices at once, because it works out how each one affects the result. We found no weight saving proven on a built aircraft.",
+  "use": "Sizing wing, boom and hull skins part by part, which would replace guesses in our empty weight.",
+  "catch": "Setup needs programming skill. Optimized parts often sit close to several limits at once, so an independent check is needed.",
+  "first_test": "Size one flat panel with a known textbook answer, then compare the two results before trying a wing.",
+  "evidence": "C",
+  "evidence_note": "Developed and published by two university groups. We did not find an outside accuracy study in this search.",
+  "rights": "open",
+  "rights_note": "Apache 2.0 licence on GitHub.",
+  "ready": "now",
+  "when": "design tool",
+  "problems": [
+   "P1",
+   "P4"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "GitHub: smdogroup/tacs",
+    "url": "https://github.com/smdogroup/tacs",
+    "opened": true
+   },
+   {
+    "title": "TACS example: composite plate optimization",
+    "url": "https://smdogroup.github.io/tacs/examples/Example-Composite_Optimization.html",
+    "opened": true
+   }
+  ],
+  "checker_note": "Both pages opened; Apache 2.0 and the two universities are confirmed. No independent accuracy study was found."
+ },
+ {
+  "id": "STR-041",
+  "name": "OpenCourant crash and splash solver",
+  "group": "Design software and shared data",
+  "what": "Free software that simulates very fast events such as crashes and water impact. Volunteers copied it from OpenRadioss after Siemens closed that project in October 2026.",
+  "benefit": "It continues a long-used commercial code with methods for water and metal or composite damage. We found no published check for a seaplane landing.",
+  "use": "Hull drop tests, seat crushing and bird or debris strikes, checked against real panel tests.",
+  "catch": "The community fork is only months old. One needed file reader is closed source, and large runs need a rented computer.",
+  "first_test": "Repeat one published water-drop test at coarse detail and report how far the peak pressure is from the measurement.",
+  "evidence": "C",
+  "evidence_note": "Its makers describe the features. The fork itself has little public testing record.",
+  "rights": "open",
+  "rights_note": "GNU AGPL version 3. One bundled input reader is reported as closed source.",
+  "ready": "now",
+  "when": "design tool",
+  "problems": [
+   "P5"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "GitHub: OpenCourant",
+    "url": "https://github.com/OpenCourant/OpenCourant",
+    "opened": true
+   },
+   {
+    "title": "It's FOSS: Siemens takes down OpenRadioss, but a fork is live",
+    "url": "https://itsfoss.com/news/siemens-openradioss-fork/",
+    "opened": true
+   },
+   {
+    "title": "Wikipedia: Radioss",
+    "url": "https://en.wikipedia.org/wiki/Radioss",
+    "opened": true
+   }
+  ],
+  "checker_note": "All three opened: AGPL-3.0 and the October 2026 removal confirmed. The closed part is described only by Wikipedia."
+ },
+ {
+  "id": "STR-042",
+  "name": "Shared aircraft material data (NCAMP)",
+  "group": "Design software and shared data",
+  "what": "Wichita State University tests aircraft materials and publishes the strength data. A builder then runs a smaller set of tests to prove its parts match.",
+  "benefit": "The FAA accepts this route, and NCAMP says it is quicker and cheaper than testing a material from scratch. We found no figure for the saving.",
+  "use": "Choosing our first carbon cloth or printing plastic from the list, so we start with accepted data.",
+  "catch": "The data only count if we follow the same material and process. They do not cover our joints, thick parts or saltwater ageing.",
+  "first_test": "Pick one listed printing plastic, ask what matching tests are required and price them.",
+  "evidence": "A",
+  "evidence_note": "In use for aircraft certification with the FAA. The cost claim is NCAMP's own.",
+  "rights": "mixed",
+  "rights_note": "Much of the data can be viewed publicly, but some entries are private. Read the terms before loading any report into AI.",
+  "ready": "now",
+  "when": "first aircraft",
+  "problems": [
+   "P1",
+   "P8"
+  ],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "Wichita State University: NCAMP",
+    "url": "https://www.wichita.edu/industry_and_defense/NIAR/research/ncamp.php",
+    "opened": true
+   }
+  ],
+  "open_route": "Use only the entries marked public. Where none fits, run our own tests and publish the results under CC BY 4.0.",
+  "checker_note": "The page blocked the checker. Search extracts support the FAA route and \"quicker and cheaper\", but give no saving."
+ }
+]

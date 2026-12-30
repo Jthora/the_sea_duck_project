@@ -1,0 +1,63 @@
+{
+ "frozen_at": "2026-12-29T16:38:46-06:00",
+ "sha256": {
+  "analysis/AP-001_empty-weight/weights_v1.py": "e6df58dc0a38eb0d59d8f9dc530d6a1956d552a7338a21d995061c70955cf555",
+  "analysis/AP-001_empty-weight/inputs/calibration.json": "2cb512550f265fecde5e4a8d5c4df7436ac908968552174853bf34be40600039",
+  "data/group-weights.csv": "bd4028b0c1189ca66c82b0c00f3f63d697cd476c005127d7aa16ddda442542e8"
+ },
+ "factors": {
+  "engines": 1.0,
+  "wing": 1.312131990566357,
+  "tail": 1.4275267982419093,
+  "body": 0.7676524506676966,
+  "gear": 0.43016633502020307,
+  "nacelles": 0.5103643016890871,
+  "propellers": 0.7649991995396374,
+  "propulsion_systems": 0.3576546435321594,
+  "fuel_system": 0.49977018614218455,
+  "controls": 0.3794539469297079,
+  "instruments": 0.1114958102092012,
+  "electrical": 0.9009025725823586,
+  "avionics": 0.44984091841175144,
+  "hydraulics": 0.22308163304989537,
+  "furnishings": 0.5616370549971625,
+  "air_and_ice": 1.745739016448758,
+  "floats": 0.01573597937056082,
+  "mooring": 0.0041243798350248054,
+  "hull": 1.49228591400068,
+  "amphibian_gear": 1.695990676597214,
+  "boom_lb_ft2": 1.9573630831479032
+ },
+ "scatter": {
+  "engines": 0.03,
+  "wing": 0.22028000774415685,
+  "tail": 0.34636739628076924,
+  "body": 0.1,
+  "gear": 0.1,
+  "nacelles": 0.15982692614581034,
+  "propellers": 0.27406123187110265,
+  "propulsion_systems": 0.1,
+  "fuel_system": 0.6434927406202966,
+  "controls": 0.3107446922805838,
+  "instruments": 0.3074693901100427,
+  "electrical": 0.10287738846476413,
+  "avionics": 0.1,
+  "hydraulics": 0.2583807474096042,
+  "furnishings": 0.35459843223349435,
+  "air_and_ice": 0.40463125848982795,
+  "floats": 0.2,
+  "mooring": 0.2,
+  "hull": 0.2,
+  "amphibian_gear": 0.15,
+  "boom": 0.25,
+  "cargo_body": 0.3
+ },
+ "rules_set_before_the_test": [
+  "Compare with published empty weight. Miss = (predicted - published) / maximum takeoff weight.",
+  "Test aircraft: IAI Arava 201, Twin Otter on wheels at 5,670 kg, Seastar CD2 as certified and new version.",
+  "Arava: freight body, no passenger seats. Twin Otter: 19 seats. Seastar: 12 seats, hull factor from the PBY-5A, no saving for composites.",
+  "No growth allowance, because these aircraft are finished.",
+  "Target: within 3 points on each. No change to version 1 afterwards."
+ ],
+ "prior_exposure": "Not perfectly blind. The AI author may remember published weights of all three aircraft. Before freezing it had seen the Seastar's empty weight in tools/sizing (3,800 kg at 5,100 kg), and the Twin Otter 300's equipment (1,780 lb) and landing-gear (606 lb) lines in GASP. These were not used to set any factor."
+}

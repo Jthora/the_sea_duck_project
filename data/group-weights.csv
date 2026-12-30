@@ -1,0 +1,88 @@
+aircraft,group,weight_kg,source,page,notes
+"PBY-5A (actual, 1941)",wing,2060.8,Consolidated ZW-28-052 (LIB-BP-024),PDF 9,"4,543.3 lb. Incl. struts 225.4 lb and ailerons 134.1 lb; 1,400 sq ft"
+"PBY-5A (actual, 1941)",tail,234.2,Consolidated ZW-28-052 (LIB-BP-024),PDF 10,516.4 lb. 280 sq ft
+"PBY-5A (actual, 1941)",hull,1932.7,Consolidated ZW-28-052 (LIB-BP-024),PDF 11-12,"4,260.9 lb. Incl. armour; sum of the hull lines is on PDF 11-12"
+"PBY-5A (actual, 1941)",landing gear (wheels),890.4,Consolidated ZW-28-052 (LIB-BP-024),PDF 13,"1,963.1 lb. Main 1490.8, nose 276.6, retraction 195.7"
+"PBY-5A (actual, 1941)",tip floats and retraction,208.7,Consolidated ZW-28-052 (LIB-BP-024),PDF 13,"460.1 lb. Floats 180.0, bracing 198.2, retraction 81.9; each float displaces 3,240 lb"
+"PBY-5A (actual, 1941)",nacelles / engine section,225.3,Consolidated ZW-28-052 (LIB-BP-024),PDF 14,496.8 lb. Incl. structural oil tank 169.2
+"PBY-5A (actual, 1941)",engines,1326.8,Consolidated ZW-28-052 (LIB-BP-024),PDF 5-6,"2,925 lb. Two R-1830-82"
+"PBY-5A (actual, 1941)",engine accessories,128.1,Consolidated ZW-28-052 (LIB-BP-024),PDF 5-6,282.5 lb.
+"PBY-5A (actual, 1941)",engine controls,49.9,Consolidated ZW-28-052 (LIB-BP-024),PDF 5-6,110.0 lb.
+"PBY-5A (actual, 1941)",propellers,371.2,Consolidated ZW-28-052 (LIB-BP-024),PDF 5-6,818.4 lb.
+"PBY-5A (actual, 1941)",starting system,53.3,Consolidated ZW-28-052 (LIB-BP-024),PDF 5-6,117.6 lb.
+"PBY-5A (actual, 1941)",lubricating system,10.2,Consolidated ZW-28-052 (LIB-BP-024),PDF 5-6,22.4 lb.
+"PBY-5A (actual, 1941)",fuel system,555.5,Consolidated ZW-28-052 (LIB-BP-024),PDF 5-6,"1,224.6 lb. Leakproof cells: heavier than a civil system"
+"PBY-5A (actual, 1941)",instruments,57.0,Consolidated ZW-28-052 (LIB-BP-024),PDF 5-6,125.7 lb.
+"PBY-5A (actual, 1941)",surface controls,191.6,Consolidated ZW-28-052 (LIB-BP-024),PDF 5-6,422.3 lb.
+"PBY-5A (actual, 1941)",furnishings,559.8,Consolidated ZW-28-052 (LIB-BP-024),PDF 5-6,"1,234.2 lb."
+"PBY-5A (actual, 1941)",electrical,352.0,Consolidated ZW-28-052 (LIB-BP-024),PDF 5-6,776.1 lb.
+"PBY-5A (actual, 1941)","anchor, towing and hoist gear",54.7,Consolidated ZW-28-052 (LIB-BP-024),PDF 5-6,120.6 lb.
+"PBY-5A (actual, 1941)",TOTAL empty,9262.4,Consolidated ZW-28-052 (LIB-BP-024),PDF 5-6,"20,420 lb. Groups add up to the printed total within rounding. Gross 29,239 to 32,743 lb"
+"PBY-5A hull detail (actual, 1941)",bottom plating,151.0,Consolidated ZW-28-052 (LIB-BP-024),PDF 11-12,332.8 lb. Part of the hull line; list is not complete.
+"PBY-5A hull detail (actual, 1941)",side and deck plating,187.4,Consolidated ZW-28-052 (LIB-BP-024),PDF 11-12,413.1 lb. Part of the hull line; list is not complete.
+"PBY-5A hull detail (actual, 1941)",watertight bulkheads,142.5,Consolidated ZW-28-052 (LIB-BP-024),PDF 11-12,314.1 lb. Part of the hull line; list is not complete.
+"PBY-5A hull detail (actual, 1941)",non-watertight bulkheads,112.4,Consolidated ZW-28-052 (LIB-BP-024),PDF 11-12,247.9 lb. Part of the hull line; list is not complete.
+"PBY-5A hull detail (actual, 1941)",belt frames,127.4,Consolidated ZW-28-052 (LIB-BP-024),PDF 11-12,280.8 lb. Part of the hull line; list is not complete.
+"PBY-5A hull detail (actual, 1941)",deck stringers,72.5,Consolidated ZW-28-052 (LIB-BP-024),PDF 11-12,159.9 lb. Part of the hull line; list is not complete.
+"PBY-5A hull detail (actual, 1941)",bottom stringers,78.0,Consolidated ZW-28-052 (LIB-BP-024),PDF 11-12,172.0 lb. Part of the hull line; list is not complete.
+"PBY-5A hull detail (actual, 1941)",keel and rubbing strip,23.8,Consolidated ZW-28-052 (LIB-BP-024),PDF 11-12,52.5 lb. Part of the hull line; list is not complete.
+"PBY-5A hull detail (actual, 1941)",centreline bulkhead,28.6,Consolidated ZW-28-052 (LIB-BP-024),PDF 11-12,63.1 lb. Part of the hull line; list is not complete.
+"PBY-5A hull detail (actual, 1941)",chine and spray strip,14.1,Consolidated ZW-28-052 (LIB-BP-024),PDF 11-12,31.0 lb. Part of the hull line; list is not complete.
+"PBY-5A hull detail (actual, 1941)",step,4.6,Consolidated ZW-28-052 (LIB-BP-024),PDF 11-12,10.2 lb. Part of the hull line; list is not complete.
+"PBY-5A hull detail (actual, 1941)",watertight doors (4),11.9,Consolidated ZW-28-052 (LIB-BP-024),PDF 11-12,26.3 lb. Part of the hull line; list is not complete.
+"PBY-5A hull detail (actual, 1941)",main wheel well,100.1,Consolidated ZW-28-052 (LIB-BP-024),PDF 11-12,220.6 lb. Part of the hull line; list is not complete.
+"PBY-5A hull detail (actual, 1941)",nose wheel well,24.9,Consolidated ZW-28-052 (LIB-BP-024),PDF 11-12,55.0 lb. Part of the hull line; list is not complete.
+"PBY-5A hull detail (actual, 1941)",nose wheel door and controls,43.3,Consolidated ZW-28-052 (LIB-BP-024),PDF 11-12,95.4 lb. Part of the hull line; list is not complete.
+"PBY-5A hull detail (actual, 1941)",flooring and walkways,85.6,Consolidated ZW-28-052 (LIB-BP-024),PDF 11-12,188.7 lb. Part of the hull line; list is not complete.
+"PBY-5A hull detail (actual, 1941)",hatches,30.2,Consolidated ZW-28-052 (LIB-BP-024),PDF 11-12,66.6 lb. Part of the hull line; list is not complete.
+"PBY-5A hull detail (actual, 1941)",windows,17.4,Consolidated ZW-28-052 (LIB-BP-024),PDF 11-12,38.4 lb. Part of the hull line; list is not complete.
+"PBY-5A hull detail (actual, 1941)",paint and water-stop,28.6,Consolidated ZW-28-052 (LIB-BP-024),PDF 11-12,63.0 lb. Part of the hull line; list is not complete.
+"PBY-5A hull detail (actual, 1941)",rivets and bolts,26.2,Consolidated ZW-28-052 (LIB-BP-024),PDF 11-12,57.8 lb. Part of the hull line; list is not complete.
+"PBY-5A hull detail (actual, 1941)",armour,136.9,Consolidated ZW-28-052 (LIB-BP-024),PDF 11-12,301.9 lb. Part of the hull line; list is not complete. Four entries added; a civil aircraft has none
+Swearingen Metro II (actual),wing,619.5,NASA CR-152364 (LIB-BP-012),PDF 23-24,"1,365.7 lb."
+Swearingen Metro II (actual),tail,169.0,NASA CR-152364 (LIB-BP-012),PDF 23-24,372.6 lb.
+Swearingen Metro II (actual),body,655.0,NASA CR-152364 (LIB-BP-012),PDF 23-24,"1,444 lb."
+Swearingen Metro II (actual),landing gear,282.8,NASA CR-152364 (LIB-BP-012),PDF 23-24,623.4 lb. Printed digit unclear (623.x); value from the subtotal
+Swearingen Metro II (actual),surface controls,64.8,NASA CR-152364 (LIB-BP-012),PDF 23-24,142.9 lb.
+Swearingen Metro II (actual),nacelles,185.6,NASA CR-152364 (LIB-BP-012),PDF 23-24,409.2 lb.
+Swearingen Metro II (actual),engines,324.8,NASA CR-152364 (LIB-BP-012),PDF 23-24,716.1 lb.
+Swearingen Metro II (actual),propellers,137.2,NASA CR-152364 (LIB-BP-012),PDF 23-24,302.5 lb.
+Swearingen Metro II (actual),propulsion systems,116.7,NASA CR-152364 (LIB-BP-012),PDF 23-24,257.3 lb. Print unclear; value from the subtotal
+Swearingen Metro II (actual),fuel system,26.7,NASA CR-152364 (LIB-BP-012),PDF 23-24,58.9 lb.
+Swearingen Metro II (actual),instruments,19.1,NASA CR-152364 (LIB-BP-012),PDF 23-24,42.0 lb.
+Swearingen Metro II (actual),hydraulic and pneumatic,45.4,NASA CR-152364 (LIB-BP-012),PDF 23-24,100.1 lb.
+Swearingen Metro II (actual),electrical,217.7,NASA CR-152364 (LIB-BP-012),PDF 23-24,480.0 lb. Print unclear; value from the subtotal
+Swearingen Metro II (actual),avionics,110.2,NASA CR-152364 (LIB-BP-012),PDF 23-24,243.0 lb.
+Swearingen Metro II (actual),furnishings,391.7,NASA CR-152364 (LIB-BP-012),PDF 23-24,863.6 lb.
+Swearingen Metro II (actual),air conditioning and anti-ice,133.3,NASA CR-152364 (LIB-BP-012),PDF 23-24,293.8 lb.
+Swearingen Metro II (actual),TOTAL empty,3499.5,NASA CR-152364 (LIB-BP-012),PDF 23-24,"7,715.1 lb. Max takeoff 12,500 lb. Pressurized cabin; no hull"
+Convair CV-600 (actual),wing,1845.1,NASA CR-152364 (LIB-BP-012),PDF 20-21,"4,067.8 lb."
+Convair CV-600 (actual),horizontal tail,283.0,NASA CR-152364 (LIB-BP-012),PDF 20-21,623.9 lb.
+Convair CV-600 (actual),vertical tail,215.0,NASA CR-152364 (LIB-BP-012),PDF 20-21,474.1 lb.
+Convair CV-600 (actual),body,1824.9,NASA CR-152364 (LIB-BP-012),PDF 20-21,"4,023.2 lb."
+Convair CV-600 (actual),landing gear,721.1,NASA CR-152364 (LIB-BP-012),PDF 20-21,"1,589.7 lb."
+Convair CV-600 (actual),surface controls,270.3,NASA CR-152364 (LIB-BP-012),PDF 20-21,596.0 lb.
+Convair CV-600 (actual),nacelles,660.4,NASA CR-152364 (LIB-BP-012),PDF 20-21,"1,455.9 lb."
+Convair CV-600 (actual),engines,1448.8,NASA CR-152364 (LIB-BP-012),PDF 20-21,"3,194.0 lb."
+Convair CV-600 (actual),propellers,625.9,NASA CR-152364 (LIB-BP-012),PDF 20-21,"1,379.9 lb. Print reads about 1,334-1,339, but the subtotal needs 1,379.9: check before use"
+Convair CV-600 (actual),propulsion systems,515.8,NASA CR-152364 (LIB-BP-012),PDF 20-21,"1,137.2 lb."
+Convair CV-600 (actual),fuel system,110.0,NASA CR-152364 (LIB-BP-012),PDF 20-21,242.5 lb.
+Convair CV-600 (actual),instruments,78.2,NASA CR-152364 (LIB-BP-012),PDF 20-21,172.3 lb.
+Convair CV-600 (actual),hydraulic,156.4,NASA CR-152364 (LIB-BP-012),PDF 20-21,344.7 lb.
+Convair CV-600 (actual),electrical,586.1,NASA CR-152364 (LIB-BP-012),PDF 20-21,"1,292.2 lb."
+Convair CV-600 (actual),avionics,262.0,NASA CR-152364 (LIB-BP-012),PDF 20-21,577.6 lb.
+Convair CV-600 (actual),furnishings,1632.5,NASA CR-152364 (LIB-BP-012),PDF 20-21,"3,599.1 lb."
+Convair CV-600 (actual),air conditioning and anti-ice,480.5,NASA CR-152364 (LIB-BP-012),PDF 20-21,"1,059.4 lb."
+Convair CV-600 (actual),TOTAL empty,11715.4,NASA CR-152364 (LIB-BP-012),PDF 20-21,"25,828 lb. Max takeoff 46,200 lb"
+Sikorsky S-38 (1928),wing,604.2,NACA AC 79 (LIB-BP-007),PDF 13,"1,332 lb."
+Sikorsky S-38 (1928),tail,76.7,NACA AC 79 (LIB-BP-007),PDF 13,169 lb.
+Sikorsky S-38 (1928),body,1048.3,NACA AC 79 (LIB-BP-007),PDF 13,"2,311 lb. The circular does not say where booms and landing gear are counted"
+Sikorsky S-38 (1928),power plant,841.9,NACA AC 79 (LIB-BP-007),PDF 13,"1,856 lb."
+Sikorsky S-38 (1928),fixed equipment,93.9,NACA AC 79 (LIB-BP-007),PDF 13,207 lb.
+Sikorsky S-38 (1928),TOTAL empty,2664.9,NACA AC 79 (LIB-BP-007),PDF 13,"5,875 lb. Gross 9,200 lb. Nearest layout to ours: twin-boom amphibian"
+Savoia S.55 (1920s),TOTAL empty,3700.0,NACA AC 33 (LIB-BP-008),PDF 5,"8,157.1 lb. Printed as 3,700 kg. Total only"
+Short Calcutta (1928),TOTAL empty,5715.3,NACA AC 68 (LIB-BP-009),PDF 9,"12,600 lb. Total only"
+"Canadair CL-215 (weighed, 1972)",TOTAL basic weight,12763.6,US Army evaluation (LIB-BP-010),PDF 31,"28,139 lb. Weighed before testing. Includes 298 lb of test instruments, full oil and trapped fuel; total only"
+Canadair CL-215 (1970 brochure figure),TOTAL typical operating empty,12247.0,Forest Service evaluation (LIB-BP-011),PDF 20,"27,000 lb. Includes crew and operating items; total only"
+Fairchild R4Q-1 / C-119 (1949 estimate),TOTAL empty,17096.4,Navy SAC (LIB-BP-014),PDF 3,"37,691 lb. Total only; design gross 64,000 lb at 3.0 g"
+Convair R3Y-1 (1952),TOTAL empty,36582.2,Navy SAC (LIB-BP-015),PDF 3,"80,650 lb. Total only; design gross 145,500 lb at 3.0 g"

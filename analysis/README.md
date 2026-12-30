@@ -1,0 +1,26 @@
+# Analysis packages
+
+Each folder here answers one question in a way that another person can repeat. All are early drafts that no qualified person has checked.
+
+| Package | Question | Answer so far |
+|---|---|---|
+| [AP-001](AP-001_empty-weight/README.md) | How heavy is it empty? | About 7,220 kg, which is too heavy |
+| [AP-002](AP-002_hull-and-takeoff/README.md) | Does it leave the water? | Yes in the base case, with only 3% thrust to spare |
+| [AP-003](AP-003_stability-and-loads/README.md) | Is it stable and strong? | Stable on paper; the bare boom skin is too thin |
+| [AP-005](AP-005_closure/README.md) | Does one design pass everything? | No. The best trial still misses four checks |
+
+The airframe group is still writing AP-006 to AP-010.
+
+To start one, copy `_template/` to a name such as `AP-001_empty-weight/`. Add the folders you need: `inputs/`, `model/`, `environment/`, `verification/`, `validation/`, `results/` and `review/`.
+
+How much proof a package needs depends on what it will be used for:
+
+| Class | Use | What to include |
+|---|---|---|
+| **A. Explore** | Comparing ideas | A README, the inputs and the software versions |
+| **B. Decide** | Fixing a shape, building a model or booking a test | Class A, a check that a finer calculation gives the same answer, a hand check, and a repeat by a second person |
+| **C. Prove** | Flight safety or certification | Class B, a comparison with a real test, the uncertainty, and review by a qualified independent engineer |
+
+When the design changes, mark every affected package as out of date.
+
+The reasoning behind these classes is in the [evidence report](../docs/research/toolchain/1-evidence-packages.md).

@@ -1,0 +1,2004 @@
+[
+ {
+  "id": "HYD-001",
+  "name": "HyTank liquid hydrogen tank model",
+  "group": "Liquid hydrogen tanks",
+  "what": "Free Python code that predicts how fast liquid hydrogen boils away in a tank, how much heat leaks in and what the tank weighs.",
+  "benefit": "Its authors report good agreement with ground tests of a real aircraft hydrogen tank, and about 2,000 times faster runs than common optimisation methods in their example.",
+  "use": "Size a wing pod or cabin tank and see how much hydrogen is lost while the aircraft waits at its mooring.",
+  "catch": "The test data came from an unnamed company, so outsiders cannot repeat that comparison. It does not cover valves, pipes or crash loads.",
+  "first_test": "Install it, then try to predict published NASA tank pressure tests before using it on our own tank.",
+  "evidence": "C",
+  "evidence_note": "Developer's own paper, checked against one company's tank data. We have not run it.",
+  "rights": "open",
+  "rights_note": "MIT licence, confirmed in the code repository on 2026-12-29.",
+  "ready": "now",
+  "when": "design tool",
+  "problems": [
+   "P10"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "HyTank code and instructions",
+    "url": "https://github.com/eytanadler/HyTank",
+    "opened": true
+   },
+   {
+    "title": "Adler and Martins, liquid hydrogen tank boil-off model",
+    "url": "https://mdolab.engin.umich.edu/bibliography/Adler2025b",
+    "opened": true
+   }
+  ],
+  "checker_note": "Checked both pages; licence, 2,000 times and \"good agreement\" confirmed. No accuracy percentage is given."
+ },
+ {
+  "id": "HYD-002",
+  "name": "Thin-ply tank with printed titanium ends",
+  "group": "Liquid hydrogen tanks",
+  "what": "A liquid hydrogen pressure vessel with no inner metal or plastic liner. Very thin carbon fibre layers resist tiny cracks, and 3D-printed titanium caps close the ends.",
+  "benefit": "Two 0.3 m by 0.9 m vessels went through 20 fills with liquid nitrogen at 4 bar with no sign of leaks. One later burst at almost 30 bar. Measured by the Swedish team that built them.",
+  "use": "A pattern for a light inner tank whose difficult end fittings are printed.",
+  "catch": "It was tested with liquid nitrogen at -196 °C, not hydrogen at -253 °C. The outer vacuum jacket was not part of the work.",
+  "first_test": "Print one small metal end cap, bond it to a wound tube and leak-test it with helium after 20 dips in liquid nitrogen.",
+  "evidence": "C",
+  "evidence_note": "A single peer-reviewed study by the makers. Only 20 cycles.",
+  "rights": "unknown",
+  "rights_note": "The paper is CC BY 4.0, confirmed on its page. We did not check for patents on the thin layers or the printed end caps.",
+  "ready": "later",
+  "when": "later aircraft",
+  "problems": [
+   "P8",
+   "P10"
+  ],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "Linerless composite tank for liquid hydrogen, Chalmers record",
+    "url": "https://research.chalmers.se/en/publication/?id=540516",
+    "opened": true
+   },
+   {
+    "title": "Journal article",
+    "url": "https://link.springer.com/article/10.1007/s10443-024-10219-y",
+    "opened": true
+   }
+  ],
+  "checker_note": "Checked the paper; 20 fills and the burst figure confirmed. The paper is CC BY 4.0, which does not cover patents.",
+  "open_route": "Use the test method in the CC BY paper, and NASA's public 1965 report on a fibreglass hydrogen tank (TN D-3068). Search patents before copying the end caps."
+ },
+ {
+  "id": "HYD-003",
+  "name": "Printed nylon tank cooled by its own vapour",
+  "group": "Liquid hydrogen tanks",
+  "what": "A small liquid hydrogen tank printed in nylon plastic. Cold gas leaving the tank flows through channels in the wall and carries heat away before it reaches the liquid.",
+  "benefit": "The university reports hydrogen at 14.5% of the full tank's weight, with 55% of the outside volume usable. Liquid nitrogen boil-off tests were used to check its model.",
+  "use": "A low-cost tank idea for an uncrewed test aircraft.",
+  "catch": "The summary gives no boil-off or leak figures. It had one hydrogen fill; boil-off was tested with nitrogen. Plastic turns brittle when very cold and hydrogen seeps through it.",
+  "first_test": "Print a one-litre version and weigh it every hour while liquid nitrogen boils away, with the vapour channels open and then blocked.",
+  "evidence": "C",
+  "evidence_note": "A doctoral thesis by the developer. We read the summary, not the full thesis.",
+  "rights": "patented",
+  "rights_note": "The author is an inventor on US 10,422,478, held by the university. A search lists it as active. We have not read its claims.",
+  "ready": "later",
+  "when": "test aircraft",
+  "problems": [
+   "P8",
+   "P10"
+  ],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "Washington State University thesis on nylon tanks",
+    "url": "https://rex.libraries.wsu.edu/esploro/outputs/doctoral/Use-of-nylon-blends-for-lightweight/99900581828501842",
+    "opened": true
+   }
+  ],
+  "checker_note": "Checked the thesis summary; 14.5% and 55% confirmed. The same authors hold a US patent on the idea, so rights changed to patented.",
+  "open_route": "Leave out the vapour channels in the liner and use outside foam. NASA's public foam tests for hydrogen aircraft, CR-3404 and CR-158920, are a starting point."
+ },
+ {
+  "id": "HYD-004",
+  "name": "Catalyst fabric that makes hydrogen vapour colder",
+  "group": "Liquid hydrogen tanks",
+  "what": "Hydrogen molecules come in two forms, and changing from one to the other absorbs heat. A fabric dusted with iron oxide or ruthenium oxide speeds that change in the escaping vapour.",
+  "benefit": "Laboratory flow tests reached 35% more cooling from the same vapour than without a catalyst. The theoretical limit is 50%. Measured by Washington State University.",
+  "use": "Line the vapour channels around a tank so that less liquid is lost at the mooring.",
+  "catch": "The 35% is extra cooling in a test rig. It is not a 35% cut in boil-off from a complete tank.",
+  "first_test": "Use HyTank to add 35% to the vapour cooling and see whether the saved hydrogen is worth the added weight.",
+  "evidence": "C",
+  "evidence_note": "One university laboratory. The 35% is quoted in the thesis summary from its earlier tests.",
+  "rights": "patented",
+  "rights_note": "Washington State University's US 10,422,478, filed 11 Sep 2017, describes catalyst in vapour channels. Listed as active; claims not read.",
+  "ready": "later",
+  "when": "later aircraft",
+  "problems": [
+   "P10"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Conversion on catalyst-loaded fabric, WSU thesis",
+    "url": "https://rex.libraries.wsu.edu/esploro/outputs/graduate/Parahydrogen-orthohydrogen-conversion-on-catalyst-loaded-scrim/99900525053801842",
+    "opened": true
+   },
+   {
+    "title": "Vapor cooled shielding liner patent",
+    "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/10422478",
+    "opened": false
+   }
+  ],
+  "checker_note": "Checked the thesis summary; 35% and 50% confirmed. The patent also describes catalyst in vapour channels, so rights changed.",
+  "open_route": "Use plain vapour cooling without the catalyst, or outside foam from NASA's public tests (CR-3404). More liquid will be lost. Have the patent claims read first."
+ },
+ {
+  "id": "HYD-005",
+  "name": "Glass bubble tank insulation",
+  "group": "Liquid hydrogen tanks",
+  "what": "Hollow glass beads, finer than sand, poured into the gap between the inner and outer walls of a cold tank. Air is then pumped out of the gap.",
+  "benefit": "NASA replaced the older perlite powder in a 218,000-litre liquid hydrogen tank and measured about 50% less boil-off.",
+  "use": "Insulation for a shore or barge tank. It may suit an aircraft tank with an awkward shape, because the beads flow into corners.",
+  "catch": "Proven on ground tanks. A bead-filled gap may weigh more than wrapped foil insulation, and we have no aircraft figure.",
+  "first_test": "Fill the gap of a steel vacuum flask with beads and compare its liquid nitrogen loss with perlite.",
+  "evidence": "B",
+  "evidence_note": "Measured by NASA, which does not make the beads, on one full-size tank.",
+  "rights": "unknown",
+  "rights_note": "The NASA paper is a US government work. Patents on the beads or their use were not checked.",
+  "ready": "now",
+  "when": "ground",
+  "problems": [
+   "P10"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "NASA vibration and field results for bulk insulation",
+    "url": "https://ntrs.nasa.gov/citations/20110014398",
+    "opened": true
+   },
+   {
+    "title": "Glass bubbles field demonstration",
+    "url": "https://ntrs.nasa.gov/citations/20130011367",
+    "opened": true
+   }
+  ],
+  "checker_note": "Checked both NASA records. The old perlite was in perfect condition, so the comparison is fair. About 50% confirmed.",
+  "open_route": "Use the older perlite powder, which is widely sold and long proven. It loses about twice as much liquid. Bubbles can also be bought from more than one maker."
+ },
+ {
+  "id": "HYD-006",
+  "name": "Refrigerated hydrogen store with no boil-off",
+  "group": "Liquid hydrogen tanks",
+  "what": "A refrigerator connected to a coil inside a liquid hydrogen tank. It removes heat as fast as it leaks in, so no gas has to be vented.",
+  "benefit": "NASA ran a 125,000-litre tank this way during about two years of tests. It met its goals for loss-free storage, making liquid from gas, and chilling hydrogen below its normal boiling point.",
+  "use": "An island base that receives hydrogen only now and then and must keep it for weeks.",
+  "catch": "It needs steady electricity and a costly helium refrigerator. It is far too heavy to carry.",
+  "first_test": "Work out the refrigerator power for a 1,000 kg island store and compare its cost with simply losing the boil-off.",
+  "evidence": "C",
+  "evidence_note": "NASA tested its own system. The large scale and long run make this a strong single study.",
+  "rights": "unknown",
+  "rights_note": "The report is a US government work. Patents on the equipment were not checked.",
+  "ready": "later",
+  "when": "ground",
+  "problems": [
+   "P10"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Final test results of NASA's hydrogen ground unit",
+    "url": "https://ntrs.nasa.gov/citations/20180006814",
+    "opened": true
+   }
+  ],
+  "checker_note": "Checked the NASA record; tank size, two years and all goals met are confirmed. No power use was given there.",
+  "open_route": "Follow NASA's public report and buy a standard refrigerator. Search patents on the coil inside the tank before building."
+ },
+ {
+  "id": "HYD-007",
+  "name": "Printed no-loss cryogenic filling nozzle",
+  "group": "Liquid hydrogen tanks",
+  "what": "A NASA nozzle for filling a cold tank. A small heat exchanger built into it turns boil-off back into liquid during filling. It can be printed as one metal part.",
+  "benefit": "NASA says it needs about 5 to 15% less liquid to fill a tank and can fill it to nearly 100%. The page names no test behind those figures.",
+  "use": "Refuelling an aircraft afloat, where vented hydrogen is a fire risk as well as a loss.",
+  "catch": "No published test was found. NASA describes the patent as pending and would expect a licence.",
+  "first_test": "Ask for the test report through the owner, then build a clear plastic model and watch the flow with water.",
+  "evidence": "D",
+  "evidence_note": "The figures come from a licensing page with no test data.",
+  "rights": "patented",
+  "rights_note": "NASA lists it as patent pending, case MFS-33787-1. Current status was not checked.",
+  "ready": "watch",
+  "when": "ground",
+  "problems": [
+   "P10"
+  ],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "NASA 3D-printed injector for cryogenic fluids",
+    "url": "https://technology.nasa.gov/patent/MFS-TOPS-104",
+    "opened": true
+   }
+  ],
+  "checker_note": "Checked the NASA page; the 5 to 15% is there with no test behind it. Grade D is right.",
+  "open_route": "Chill the tank slowly with a plain spray bar and catch the vented gas for a fuel cell. It leaves out the built-in cooler, and wastes more gas."
+ },
+ {
+  "id": "HYD-008",
+  "name": "Insulated pressure tank for cold or liquid hydrogen",
+  "group": "Gas and solid hydrogen storage",
+  "what": "A strong pressure tank inside a vacuum jacket. It can hold warm gas, cold dense gas or liquid. As it warms, pressure rises for days before anything must be vented.",
+  "benefit": "A BMW tank rated at 350 bar was put through more than 1,000 fills by a US national laboratory. We could not read the detailed results.",
+  "use": "One tank that accepts whichever form of hydrogen an island can supply.",
+  "catch": "It is heavier than a low-pressure liquid tank, and it brings both high pressure and deep cold.",
+  "first_test": "Compare weight and holding time with a plain liquid tank for a 60 kg hydrogen load, using HyTank and published data.",
+  "evidence": "C",
+  "evidence_note": "Tested by the laboratory that invented the idea. We read only the report's summary page.",
+  "rights": "mixed",
+  "rights_note": "US 6,708,502 was filed on 2002-09-27 and is listed as expired. BMW and others hold later patents, not checked.",
+  "ready": "later",
+  "when": "later aircraft",
+  "problems": [
+   "P10"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "US 6,708,502, cryogenic-compatible pressure vessels",
+    "url": "https://patents.google.com/patent/US6708502B1/en",
+    "opened": true
+   },
+   {
+    "title": "1,000+ cycles of a 350 bar cryo-compressed vessel",
+    "url": "https://www.osti.gov/biblio/1476216",
+    "opened": true
+   }
+  ],
+  "checker_note": "Checked the report record, which gives no results. The patent site refused visits, but a search confirms the 2002 filing.",
+  "open_route": "Work only from the expired US 6,708,502, which shows the basic tank inside a vacuum jacket. Avoid later improvements until a patent search is done."
+ },
+ {
+  "id": "HYD-009",
+  "name": "Folded hose-shaped hydrogen tank",
+  "group": "Gas and solid hydrogen storage",
+  "what": "A long corrugated plastic tube wrapped in woven fibre and folded like a hose. It can fit odd spaces where a round cylinder cannot.",
+  "benefit": "A US-funded prototype burst at 33,731 psi (about 2,330 bar), above the goal of 3.1 times its 700 bar working pressure.",
+  "use": "Hydrogen storage in tail booms or wing roots, away from the cargo hold.",
+  "catch": "It leaked 1 g per hour for each kg of hydrogen at 1,800 psi, 20 times the project limit. Other plastic blends cracked at lower pressure.",
+  "first_test": "Pressurise a short braided hose with helium inside a dummy boom and measure leakage after repeated bending.",
+  "evidence": "C",
+  "evidence_note": "The developers' final report to the US Department of Energy, including the failed leak tests.",
+  "rights": "unknown",
+  "rights_note": "The report is public. Patents were not checked. Noble Gas Systems sells a similar idea.",
+  "ready": "later",
+  "when": "later aircraft",
+  "problems": [
+   "P7",
+   "P10"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Conformable hydrogen storage vessel, final report",
+    "url": "https://www.osti.gov/servlets/purl/1459184",
+    "opened": true
+   },
+   {
+    "title": "Noble Gas Systems tank tests",
+    "url": "https://compositesworld.com/news/noble-gas-systems-350-bar-conformable-pressure-vessels-pass-hgv2-standard-tests",
+    "opened": false
+   }
+  ],
+  "checker_note": "Checked the report; burst pressure and the 1.0 g per hour leak confirmed. That leak is 20 times the project limit.",
+  "open_route": "Use several slim, ordinary round cylinders side by side in the same space. They hold less but can be bought already tested."
+ },
+ {
+  "id": "HYD-010",
+  "name": "Hydrogen from borohydride solution",
+  "group": "Gas and solid hydrogen storage",
+  "what": "Sodium borohydride is a salt that dissolves in alkaline water. When the liquid passes over a catalyst it gives off hydrogen, so no pressure tank is needed.",
+  "benefit": "Small drones have flown on it. A search summary of one project gives nearly 4 hours with a 200 W fuel cell and batteries together. We did not open that study.",
+  "use": "A fuel cartridge for a small uncrewed scale model.",
+  "catch": "Spent liquid stays on board, so the aircraft hardly gets lighter. The chemical is costly to remake and the solution is caustic.",
+  "first_test": "In a qualified laboratory, measure how much hydrogen 100 g of solution gives and what the complete reactor weighs.",
+  "evidence": "C",
+  "evidence_note": "The process is well known, but we opened only the patent and not a flight report.",
+  "rights": "mixed",
+  "rights_note": "US 6,534,033 was filed on 2000-01-07 and is listed as expired. Later catalyst patents were not checked.",
+  "ready": "now",
+  "when": "test aircraft",
+  "problems": [
+   "P10"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "US 6,534,033, system for hydrogen generation",
+    "url": "https://patents.google.com/patent/US6534033B1/en",
+    "opened": true
+   },
+   {
+    "title": "Boron-based hydrogen and fuel cell system for a small drone",
+    "url": "https://research.itu.edu.tr/en/publications/development-of-boron-based-hydrogen-and-fuel-cell-system-for-smal/",
+    "opened": false
+   }
+  ],
+  "checker_note": "The patent site and the drone study both refused visits. Filing date confirmed by search. The flight time remains unconfirmed.",
+  "open_route": "Work from the expired US 6,534,033, which covers the basic liquid and catalyst system. Later catalyst patents still need a search."
+ },
+ {
+  "id": "HYD-011",
+  "name": "Solid hydrogen pellets",
+  "group": "Gas and solid hydrogen storage",
+  "what": "Small dry pellets that release hydrogen when warmed. About 100 of them sat in an unpressurised cartridge and fed a fuel cell.",
+  "benefit": "A drone flew for about 10 minutes in Scotland in January 2016. The maker said the unit was lighter than the battery it replaced and held about two hours of fuel.",
+  "use": "Fuel for a small test drone that must be shipped without pressure bottles.",
+  "catch": "The two hours were never flown. The recipe is secret, used pellets cannot simply be refilled, and we found no news after 2016.",
+  "first_test": "Search for later flight or weighing data. If there is none, keep this only as background.",
+  "evidence": "C",
+  "evidence_note": "A real but short flight, reported by the companies involved.",
+  "rights": "unknown",
+  "rights_note": "The material is described as proprietary. Patents were not checked.",
+  "ready": "watch",
+  "when": "test aircraft",
+  "problems": [
+   "P10"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Cella Energy drone flight",
+    "url": "https://newatlas.com/cella-energy-fuel-cell-drone/41718/",
+    "opened": true
+   },
+   {
+    "title": "Solid-state hydrogen reservoir powers UAV flight",
+    "url": "https://www.theengineer.co.uk/content/news/solid-state-hydrogen-reservoir-powers-uav-flight",
+    "opened": false
+   }
+  ],
+  "checker_note": "Checked the article; a 10-minute flight and a claimed two-hour supply are confirmed. No later test was found.",
+  "open_route": "Use the borohydride solution on card HYD-010, whose basic patent has expired, or a small approved gas bottle."
+ },
+ {
+  "id": "HYD-012",
+  "name": "POWERPASTE magnesium hydrogen paste",
+  "group": "Gas and solid hydrogen storage",
+  "what": "A grey paste of magnesium hydride. It makes hydrogen when mixed with water, and about half of that hydrogen comes from the water itself.",
+  "benefit": "Its developer states about 10% hydrogen by weight and 1.6 kWh of electricity per kg of paste, after conversion losses. The figure leaves out the container and added water.",
+  "use": "Emergency electricity for radios and pumps. Our aircraft usually has water underneath it.",
+  "catch": "If the water is carried too, 1.6 falls to about 0.84 kWh per kg before counting the fuel cell and box. Seawater may behave differently. No outside test was found.",
+  "first_test": "Ask whether samples are sold, then compare fresh water and filtered seawater at gram scale in a laboratory.",
+  "evidence": "C",
+  "evidence_note": "All figures come from the Fraunhofer institute that developed it.",
+  "rights": "patented",
+  "rights_note": "Fraunhofer says it holds related patents and describes the paste as patent pending. Numbers not checked.",
+  "ready": "watch",
+  "when": "test aircraft",
+  "problems": [
+   "P10"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Fraunhofer IFAM POWERPASTE page",
+    "url": "https://www.ifam.fraunhofer.de/en/Aboutus/Locations/Dresden/HydrogenTechnology/powerpaste.html",
+    "opened": true
+   },
+   {
+    "title": "CleanTechnica criticism: water and system weight (opinion article)",
+    "url": "https://cleantechnica.com/2026/03/18/hydrogen-paste-meets-reality-energy-in-energy-out-and-whats-missing/",
+    "opened": true
+   }
+  ],
+  "checker_note": "Checked the maker page and looked for criticism. No outside test found. Added the effect of carrying the water.",
+  "open_route": "Test plain magnesium hydride or treated magnesium with water. US 4,072,514 from the 1970s describes magnesium mixes that make hydrogen, and is old enough to have expired."
+ },
+ {
+  "id": "HYD-013",
+  "name": "Hydrogen from scrap aluminium and seawater",
+  "group": "Gas and solid hydrogen storage",
+  "what": "A gallium-indium alloy breaks the protective skin on aluminium. The bare metal then reacts with seawater and gives off hydrogen and heat.",
+  "benefit": "Adding a compound found in caffeine cut the reaction from about two hours to five minutes. MIT estimates 1.45 kg of CO2 per kg of hydrogen, against 11 kg for hydrogen from fossil fuel.",
+  "use": "Backup hydrogen at a remote water base, carried as metal pellets instead of gas.",
+  "catch": "MIT's estimated cost is about $9 per kg. Gallium and indium must be recovered, and wet aluminium waste would be heavy in flight.",
+  "first_test": "In a laboratory, weigh everything needed to make 10 g of hydrogen: pellets, water, reactor, cooler and waste.",
+  "evidence": "C",
+  "evidence_note": "One university's laboratory work and its own life-cycle estimate.",
+  "rights": "unknown",
+  "rights_note": "Patents and licences were not checked.",
+  "ready": "later",
+  "when": "ground",
+  "problems": [
+   "P10"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "MIT recipe with cans, seawater and caffeine",
+    "url": "https://news.mit.edu/2024/recipe-for-zero-emissions-fuel-with-cans-seawater-caffeine-0725",
+    "opened": true
+   },
+   {
+    "title": "MIT life-cycle study",
+    "url": "https://news.mit.edu/2025/study-shows-making-hydrogen-soda-cans-seawater-scalable-sustainable-0603",
+    "opened": true
+   }
+  ],
+  "checker_note": "Checked both pages; the reaction times, 1.45 kg and $9 are confirmed. These are the inventors' own estimates.",
+  "open_route": "Try treated magnesium in seawater, described in 1970s patents old enough to have expired. It avoids costly gallium but makes a different waste."
+ },
+ {
+  "id": "HYD-014",
+  "name": "Army fast-reacting aluminium powder",
+  "group": "Gas and solid hydrogen storage",
+  "what": "An aluminium alloy powder with a special fine structure. It reacts with plain water at room temperature without added acid or heat.",
+  "benefit": "The US Army laboratory that found it reports 75% of the possible hydrogen in one minute and all of it in three. It quotes 4.4 kWh of energy per kg of powder.",
+  "use": "A dry emergency energy pack that needs only water to start.",
+  "catch": "The 4.4 kWh counts energy released, not electricity delivered. Fine metal powder is a fire hazard, and seawater results were not given.",
+  "first_test": "Find a licensed supplier and ask for test data with seawater before planning any experiment.",
+  "evidence": "C",
+  "evidence_note": "Reported by the discovering laboratory. We found no outside measurement.",
+  "rights": "patented",
+  "rights_note": "US 11,198,923, filed 23 July 2018. The Army gave notice of exclusive licences to H2 Power (2018) and Hydronergy (2023).",
+  "ready": "watch",
+  "when": "test aircraft",
+  "problems": [
+   "P10"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Army plans to license nanogalvanic aluminium powder",
+    "url": "https://www.army.mil/article/207175/army_plans_to_license_nanogalvanic_aluminum_powder_discovery",
+    "opened": true
+   },
+   {
+    "title": "Federal Register notice naming the patent, 2023",
+    "url": "https://public-inspection.federalregister.gov/2023-11056.pdf",
+    "opened": true
+   }
+  ],
+  "checker_note": "Checked the Army page and two licence notices. Added the patent number and dates. No outside measurement was found.",
+  "open_route": "Use magnesium mixes from expired 1970s patents such as US 4,072,514. They leave out the special aluminium alloy, but will need their own weight and speed test."
+ },
+ {
+  "id": "HYD-015",
+  "name": "Printed low-pressure hydrogen pack for drones",
+  "group": "Gas and solid hydrogen storage",
+  "what": "A lightweight 3D-printed metal hydrogen store built for a drone. The company says it works at about 1% of the usual tank pressure.",
+  "benefit": "The makers say it can give up to 90 minutes, against under 25 for typical batteries, and cut total weight by up to 15%. They flew it in Boston in August 2019 but gave no flight time.",
+  "use": "A model for a printed fuel pack in a small test aircraft.",
+  "catch": "The announcement mixes test results with sales claims. It does not give the hydrogen load or the pack's weight.",
+  "first_test": "Look for a paper or patent that gives hydrogen mass and total mass. Those two numbers decide whether it is useful.",
+  "evidence": "C",
+  "evidence_note": "A press notice from the developers. A search found no flight log or outside test.",
+  "rights": "unknown",
+  "rights_note": "Commercial product. No patent or licence was checked.",
+  "ready": "watch",
+  "when": "test aircraft",
+  "problems": [
+   "P8",
+   "P10"
+  ],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "H2GO Power printed hydrogen drone flight",
+    "url": "https://www.adsgroup.org.uk/news/member-news/h2go-power-achieves-world-s-first-3d-printed-hydrogen-powered-drone-flight/",
+    "opened": true
+   }
+  ],
+  "checker_note": "Checked the notice. The 90 minutes is what the system \"can\" do, not a reported flight time. Wording corrected.",
+  "open_route": "Print our own aluminium holder with cooling fins and fill it with a metal powder bought from a supplier. Search patents on the holder shape first."
+ },
+ {
+  "id": "HYD-016",
+  "name": "Hydrogen carried in an oily liquid (MCH)",
+  "group": "Gas and solid hydrogen storage",
+  "what": "Hydrogen is bonded to toluene to make a liquid called MCH, which keeps at normal temperature and pressure. A hot catalyst releases the hydrogen later.",
+  "benefit": "Chiyoda reports more than 95% hydrogen yield, over 8,000 hours of catalyst life in the laboratory and a further 10,000 hours of demonstration plant operation.",
+  "use": "Shipping hydrogen to an island in ordinary fuel tanks and releasing it on shore.",
+  "catch": "The catalyst runs at about 350 °C, which takes a lot of energy. The toluene must be shipped back, and it is toxic and flammable.",
+  "first_test": "Compare the energy delivered to an island by MCH, methanol and liquid hydrogen, including the return trip.",
+  "evidence": "C",
+  "evidence_note": "The company's own slides about its own plant.",
+  "rights": "unknown",
+  "rights_note": "The process and catalyst belong to Chiyoda. Patents were not checked.",
+  "ready": "later",
+  "when": "ground",
+  "problems": [
+   "P10"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Chiyoda hydrogen carrier presentation, 2018",
+    "url": "https://www.energy.gov/sites/prod/files/2018/10/f56/fcto-infrastructure-workshop-2018-32-kurosaki.pdf",
+    "opened": true
+   }
+  ],
+  "checker_note": "Checked the slides; 95% yield, 8,000 and 10,000 hours confirmed. All come from the company.",
+  "open_route": "Ship hydrogen as ordinary methanol or ammonia, or make it at the base. The chemistry of MCH is old, but its best catalysts need a patent search."
+ },
+ {
+  "id": "HYD-017",
+  "name": "Ammonia split into fuel cell hydrogen",
+  "group": "Other clean fuels",
+  "what": "Ammonia turns liquid at modest pressure and contains no carbon. A heated reactor splits it into nitrogen and hydrogen, and the hydrogen runs a fuel cell.",
+  "benefit": "US firm Amogy has shown it on a small drone, a tractor and a truck. It then fitted a 1 MW system to a tugboat. No system weight was published in the article we read.",
+  "use": "A later power unit for a cargo version, if its complete weight proves low enough.",
+  "catch": "Ammonia is poisonous to people and sea life, so a leak inside a cabin or harbour is serious. Small amounts of NOx were found in tests.",
+  "first_test": "Write a one-page leak study for a moored aircraft before doing any performance work.",
+  "evidence": "C",
+  "evidence_note": "Company demonstrations reported by an engineering society magazine. No independent performance data.",
+  "rights": "unknown",
+  "rights_note": "Commercial technology. Patents were not checked.",
+  "ready": "later",
+  "when": "later aircraft",
+  "problems": [
+   "P10"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Smoother Sailing with Ammonia, ASME",
+    "url": "https://www.asme.org/Topics-Resources/Content/Smoother-Sailing-with-Ammonia",
+    "opened": true
+   },
+   {
+    "title": "Amogy tugboat first voyage",
+    "url": "https://www.marinelog.com/technology/video-amogys-nh3-kraken-sails-worlds-first-carbon-free-ammonia-powered-demo-trip/",
+    "opened": false
+   }
+  ],
+  "checker_note": "Checked the article; drone, tractor, truck and 1 MW tug confirmed. The tug voyage page refused visits.",
+  "open_route": "Splitting ammonia with a hot nickel catalyst is long-established chemistry. Build a small bench unit from textbook methods, on land and away from people."
+ },
+ {
+  "id": "HYD-018",
+  "name": "Methanol conversion with 3D-printed parts",
+  "group": "Other clean fuels",
+  "what": "An existing gas turbine based on an aircraft engine was changed to burn methanol, a liquid alcohol. New parts for the change were 3D printed.",
+  "benefit": "The partners report 80% less NOx, a harmful exhaust gas, than with traditional fuels. The test ran in Aberdeen on a Siemens Energy SGT-A35.",
+  "use": "A liquid clean fuel that needs no cold or high-pressure tank. This is a useful guide for a later engine programme.",
+  "catch": "Methanol holds less than half the energy of kerosene per kg. It can attack some seals and metals, and its flame is hard to see.",
+  "first_test": "Soak our likely seals, sealants and printed plastics in methanol for 30 days and measure swelling and strength.",
+  "evidence": "C",
+  "evidence_note": "Result reported by the companies involved. An industrial engine, not a flying turboprop.",
+  "rights": "unknown",
+  "rights_note": "The new parts belong to Siemens Energy. No licence or patent was checked.",
+  "ready": "later",
+  "when": "later aircraft",
+  "problems": [
+   "P10"
+  ],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "Retrofitted turbine runs on methanol",
+    "url": "https://www.power-eng.com/gas/turbines/retrofitted-gas-turbine-runs-on-methanol-with-80-less-nox-emissions/",
+    "opened": true
+   }
+  ],
+  "checker_note": "Checked the article; 80% less NOx and printed parts confirmed. The baseline fuel is not named.",
+  "open_route": "Design our own methanol nozzle and test it on a small ground turbine. Water injection and methanol burning are both described in older public work."
+ },
+ {
+  "id": "HYD-019",
+  "name": "Dimethyl ether as a soot-free fuel",
+  "group": "Other clean fuels",
+  "what": "Dimethyl ether, or DME, is a gas that turns liquid under light pressure, much like propane. It can be made from methanol, waste gas or plants.",
+  "benefit": "In a US-funded test of a Volvo truck, soot in steady cruise was about 9 times below the US 2010 limit without a filter. The authors judged engine efficiency similar to diesel.",
+  "use": "Clean fuel for a diesel generator or ground vehicle at a base. Turbine use would need its own research.",
+  "catch": "In a varied drive, unburned fuel was about 100 times and carbon monoxide about 10 times the diesel truck. It holds 27.6 MJ per kg against 42.5. No aircraft turbine test was found.",
+  "first_test": "Calculate range with DME in light pressure tanks and compare it with methanol at the same takeoff weight.",
+  "evidence": "B",
+  "evidence_note": "Tests planned by Oak Ridge and run in Penn State's laboratory. Volvo supplied the truck.",
+  "rights": "unknown",
+  "rights_note": "The fuel is a common chemical. Engine and fuel system patents were not checked.",
+  "ready": "soon",
+  "when": "ground",
+  "problems": [
+   "P10"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Oak Ridge report on the DME truck",
+    "url": "https://afdc.energy.gov/files/u/publication/ornl_dme_tm-2014-59.pdf",
+    "opened": true
+   }
+  ],
+  "checker_note": "Checked the report. The soot result holds, but it also shows far more unburned fuel and carbon monoxide. Added to the card.",
+  "open_route": "The fuel is a common chemical. Convert an ordinary generator with standard propane parts and new seals, and publish the measured exhaust."
+ },
+ {
+  "id": "HYD-020",
+  "name": "Jet fuel made from seawater",
+  "group": "Other clean fuels",
+  "what": "An electric cell draws carbon dioxide and hydrogen out of seawater. Catalysts then join them into liquid fuel similar to kerosene.",
+  "benefit": "The US Navy laboratory reports removing 92% of the carbon dioxide from seawater. In 2014 it flew a radio-controlled model with an unmodified two-stroke engine on the fuel.",
+  "use": "In the long run, a floating base with plentiful power could make fuel for ordinary turboprops.",
+  "catch": "It needs far more electricity than is left in the fuel. The laboratory gave no fuel output, and its $3 to $6 per gallon was a forecast.",
+  "first_test": "Calculate the electricity and seawater needed for one 500 kg refuelling, using published reaction limits.",
+  "evidence": "C",
+  "evidence_note": "The developer's own laboratory results and a model flight.",
+  "rights": "patented",
+  "rights_note": "The Navy says its iron catalyst is patented. Patent numbers and dates were not checked.",
+  "ready": "watch",
+  "when": "ground",
+  "problems": [
+   "P10"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Navy seawater fuel release",
+    "url": "https://www.eurekalert.org/news-releases/862247",
+    "opened": true
+   },
+   {
+    "title": "Seawater fuel details",
+    "url": "https://www.sciencedaily.com/releases/2014/04/140409075907.htm",
+    "opened": true
+   }
+  ],
+  "checker_note": "Checked both releases; 92%, the model flight and the $3 to $6 forecast confirmed. No energy use is given.",
+  "open_route": "Turn captured carbon dioxide into carbon monoxide, then make fuel with the 1920s Fischer-Tropsch process. Both steps are old public chemistry, but need a lot of power."
+ },
+ {
+  "id": "HYD-021",
+  "name": "Kerosene made with concentrated sunlight",
+  "group": "Other clean fuels",
+  "what": "Mirrors heat a ceramic reactor to about 1,500 °C. The reactor turns water and carbon dioxide into a gas that can be made into normal jet fuel.",
+  "benefit": "A solar tower in Spain turned 4.1% of the sunlight's energy into fuel gas. This was measured by the ETH Zurich team that built it.",
+  "use": "A cleaner fuel that would work in certified turboprops without changing the aircraft.",
+  "catch": "More than half of the solar heat was lost. The 4.1% stops at fuel gas, so finished kerosene would score lower. It needs strong direct sun.",
+  "first_test": "Ask fuel suppliers for a price and a certificate of quality before counting on any solar kerosene.",
+  "evidence": "C",
+  "evidence_note": "One research team's result at pilot scale.",
+  "rights": "unknown",
+  "rights_note": "Synhelion is commercialising it. Patents were not checked.",
+  "ready": "later",
+  "when": "first aircraft",
+  "problems": [],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "Solar-to-jet-fuel system, IEEE Spectrum",
+    "url": "https://spectrum.ieee.org/solar-to-jet-fuel-system-readies-for-take-off",
+    "opened": true
+   }
+  ],
+  "checker_note": "Checked the article; 4.1% stops at fuel gas, and over half the heat was rejected. Both confirmed.",
+  "open_route": "Buy approved sustainable jet fuel. For open research, make hydrogen with solar panels and an electrolyser, then use older public fuel-making methods."
+ },
+ {
+  "id": "HYD-022",
+  "name": "Methanol fuel cell battery charger",
+  "group": "Fuel cells",
+  "what": "A small quiet box that turns liquid methanol straight into electricity. It switches itself on when a battery runs low.",
+  "benefit": "Units are sold for yachts and camping. One seller lists a 40 W model weighing under 19 lb (8.6 kg), including for use below freezing.",
+  "use": "Keeps radios, bilge pumps and tracking alive for weeks while the aircraft is moored, without running an engine.",
+  "catch": "Its 40 W is tiny beside flight power. It needs fresh air, gives off some carbon dioxide, and methanol is poisonous.",
+  "first_test": "Add up the aircraft's true power need at anchor, then price a methanol cell against extra solar panels and batteries.",
+  "evidence": "A",
+  "evidence_note": "A product in regular use on boats. The figures come from a seller.",
+  "rights": "patented",
+  "rights_note": "Commercial product from SFC Energy. We assume patents apply and did not check numbers.",
+  "ready": "now",
+  "when": "ground",
+  "problems": [],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "EFOY marine fuel cell, Fisheries Supply",
+    "url": "https://www.fisheriessupply.com/efoy-technology",
+    "opened": true
+   },
+   {
+    "title": "EFOY range for leisure boats",
+    "url": "https://britishmarine.co.uk/news/2024/November/lower-emissions-and-reduce-fuel-costs-efoy-range-leisure-boats",
+    "opened": true
+   }
+  ],
+  "checker_note": "Checked both pages; weight and marine use confirmed. The seller page itself says patented ideas are used. The 40 W was not confirmed.",
+  "open_route": "Use a solar panel and a buffer battery with the open Libre Solar board on card ELE-026. This gives no power in long dark spells, so size it for them."
+ },
+ {
+  "id": "HYD-023",
+  "name": "Propane solid oxide fuel cell",
+  "group": "Fuel cells",
+  "what": "A ceramic fuel cell that works very hot and accepts propane, a common camping fuel. A battery supplies short bursts of power.",
+  "benefit": "The production Stalker VXE drone flies more than 8 hours with one. With an extra tank, a modified aircraft flew 39 hours 17 minutes in February 2022.",
+  "use": "Long flights by small uncrewed test aircraft using fuel sold almost anywhere.",
+  "catch": "The unit makes only about 450 W. Ceramic cells are slow to warm up and can crack, and burning propane still releases carbon dioxide.",
+  "first_test": "Compare its weight and cost with a small petrol generator for a 12-hour test drone flight.",
+  "evidence": "A",
+  "evidence_note": "Fitted to a drone in production. The 39-hour figure was reported by the maker and awaited record approval.",
+  "rights": "unknown",
+  "rights_note": "Commercial product. No patent number was found or checked.",
+  "ready": "now",
+  "when": "test aircraft",
+  "problems": [
+   "P10"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Stalker VXE endurance flight, AVweb",
+    "url": "https://avweb.com/aviation-news/lockheed-martin-uas-completes-record-endurance-flight/",
+    "opened": true
+   },
+   {
+    "title": "Maker's description of the 450 W cell",
+    "url": "https://rdw.com/?p=527",
+    "opened": true
+   }
+  ],
+  "checker_note": "Checked both pages; over 8 hours and 39 h 17 min confirmed. Patents had only been assumed, so rights changed to unknown.",
+  "open_route": "Use a small petrol generator with a buffer battery. It is noisier, but simple and cheap. Ceramic fuel cells date from the 1960s, so older patents deserve a search."
+ },
+ {
+  "id": "HYD-024",
+  "name": "Hot-running ion-pair fuel cell",
+  "group": "Fuel cells",
+  "what": "A fuel cell membrane that keeps working at 80 to 160 °C. Hotter waste heat is easier to remove, so the radiator can be smaller.",
+  "benefit": "In a harsh heating and cooling test, a commercial hot membrane failed within 70 cycles. The new one ran 500 cycles. Measured by the Los Alamos team that made it.",
+  "use": "A later electric version, where large radiators would add much drag.",
+  "catch": "These were small cells. It lost 40% of its acid in that test, and its power on air was about half its power on pure oxygen.",
+  "first_test": "Model radiator size at 80 °C and 160 °C for one megawatt during a hot-day takeoff.",
+  "evidence": "C",
+  "evidence_note": "The developer's laboratory tests, published in a scientific journal.",
+  "rights": "unknown",
+  "rights_note": "Los Alamos and Advent Technologies have worked on it. We searched for a patent number and found none.",
+  "ready": "later",
+  "when": "later aircraft",
+  "problems": [
+   "P10"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Los Alamos ion-pair fuel cell paper",
+    "url": "https://www.osti.gov/pages/servlets/purl/1329902",
+    "opened": true
+   },
+   {
+    "title": "Later paper on acid retention",
+    "url": "https://www.osti.gov/biblio/1906036",
+    "opened": true
+   }
+  ],
+  "checker_note": "Checked the 2016 paper; 70 and 500 cycles, the 40% acid loss and the drop on air are all confirmed. No outside repeat was found.",
+  "open_route": "Use an ordinary low-temperature fuel cell and spread its heat into the hull skin. The open JRC test cell on card HYD-049 lets us compare membranes fairly."
+ },
+ {
+  "id": "HYD-025",
+  "name": "Water-boosted fuel cell cooling for takeoff",
+  "group": "Fuel cells",
+  "what": "Spraying water that evaporates carries away far more heat than air alone. It would be used only during takeoff, so the radiator can be sized for cruise.",
+  "benefit": "German researchers calculate about 62 kg of water per megawatt to absorb half of the heat for 5 minutes. They say cooling drag can be 20 to 25% of total drag without such help.",
+  "use": "Our aircraft takes off from water, so it could refill between flights and carry smaller radiators.",
+  "catch": "Seawater would leave salt on hot parts, so the water must be clean. The authors had not yet done their scaled tests.",
+  "first_test": "Spray filtered water on a car radiator in a fan duct and measure the extra heat removed and any deposits.",
+  "evidence": "C",
+  "evidence_note": "A calculation study. Its experiments were planned for 2026.",
+  "rights": "mixed",
+  "rights_note": "The article is CC BY 4.0. Intelligent Energy says water injection inside its cells is patented. No numbers were checked.",
+  "ready": "later",
+  "when": "later aircraft",
+  "problems": [
+   "P9",
+   "P10"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Water-evaporation cooling for aircraft fuel cells",
+    "url": "https://www.mdpi.com/2673-4591/133/1/145",
+    "opened": true
+   },
+   {
+    "title": "Intelligent Energy flight systems",
+    "url": "https://intelligent-energy.com/?p=175",
+    "opened": true
+   }
+  ],
+  "checker_note": "Checked the paper through a reading tool; 62 kg, 5 minutes and 20 to 25% confirmed. All are calculations.",
+  "open_route": "Spray clean water on the outside of the radiator. Do not inject it into the cell, which is what Intelligent Energy says it has patented."
+ },
+ {
+  "id": "HYD-026",
+  "name": "Sodium and air fuel cell",
+  "group": "Fuel cells",
+  "what": "Liquid sodium metal reacts with oxygen from the air through a ceramic wall and makes electricity. It is refuelled with sodium instead of being recharged.",
+  "benefit": "MIT measured more than 1,500 Wh per kg in small laboratory cells. It estimates over 1,000 for a complete system, against about 300 for today's car batteries.",
+  "use": "A possible later source of electric cruise power with no cold tank.",
+  "catch": "Sodium reacts violently with water, which is a serious matter in a flying boat. The exhaust becomes caustic soda, and no large unit has been shown.",
+  "first_test": "Follow the promised brick-sized unit of about 1,000 Wh and look for its complete weighed energy per kg.",
+  "evidence": "C",
+  "evidence_note": "One team's tests on small cells. The full-system figure is an estimate.",
+  "rights": "unknown",
+  "rights_note": "The spin-off company is Propel Aero. Patents were not checked.",
+  "ready": "watch",
+  "when": "later aircraft",
+  "problems": [
+   "P10"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "MIT sodium-air fuel cell",
+    "url": "https://news.mit.edu/2025/new-fuel-cell-could-enable-electric-aviation-0527",
+    "opened": true
+   },
+   {
+    "title": "MIT Technology Review on open questions",
+    "url": "https://www.technologyreview.com/2025/05/27/1117456/sodium-fuel-cell/amp/",
+    "opened": true
+   }
+  ],
+  "checker_note": "Checked both pages; 1,500 and 1,000 Wh per kg confirmed. Another expert named safety with water as a key problem.",
+  "open_route": "None is ready. The first open step would be a safety test: how a small sodium cell behaves when its case is flooded with salt water."
+ },
+ {
+  "id": "HYD-027",
+  "name": "Superconducting motor cooled by hydrogen",
+  "group": "Fuel cells",
+  "what": "Some materials carry electricity with almost no loss when very cold. Liquid hydrogen fuel could provide that cold on its way to the engine.",
+  "benefit": "Airbus powered up a 500 kW cold drive system on the ground in November 2023. It says the design improves electrical efficiency by at least 4 to 5%, without giving test data.",
+  "use": "Makes use of cold that would otherwise be thrown away in a later liquid hydrogen version.",
+  "catch": "The published cable tests used liquid nitrogen. If cooling fails, motor power can vanish quickly, so backup is essential.",
+  "first_test": "List every part that could use the fuel's cold, then calculate how much cooling the cruise fuel flow really offers.",
+  "evidence": "C",
+  "evidence_note": "Airbus's own report. We could not open the paper with detailed measurements.",
+  "rights": "unknown",
+  "rights_note": "Airbus and its partners own the work. Patents were not checked.",
+  "ready": "watch",
+  "when": "later aircraft",
+  "problems": [
+   "P10"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Airbus ASCEND results",
+    "url": "https://www.airbus.com/en/newsroom/stories/2023-12-ascending-to-new-heights-with-cryogenic-superconductivity",
+    "opened": true
+   },
+   {
+    "title": "Performance of the 500 kW superconducting links",
+    "url": "https://research.utwente.nl/en/publications/performance-of-the-500-kw-superconducting-dc-and-ac-links-of-the-/",
+    "opened": false
+   }
+  ],
+  "checker_note": "Checked the Airbus page; 500 kW and 4 to 5% confirmed. The page does not say the 4 to 5% was measured.",
+  "open_route": "Cool ordinary copper or aluminium windings with cold hydrogen gas. They keep working if cooling fails, though they are heavier."
+ },
+ {
+  "id": "HYD-028",
+  "name": "Micromix hydrogen burner",
+  "group": "Burning hydrogen",
+  "what": "Hundreds of tiny hydrogen flames replace one large flame. Hot gas spends less time at peak temperature, which limits harmful NOx.",
+  "benefit": "Rig tests in Aachen worked at 5 to 15 MW per square metre per bar. The 5 MW version kept NOx low over the widest range. The larger ones made more as fuel flow rose.",
+  "use": "The starting point for a hydrogen engine burner. The many small holes suit metal printing.",
+  "catch": "The tests were at normal air pressure, not engine pressure. A certified engine cannot be altered without a major approval programme.",
+  "first_test": "Print a small burner block, check every hole for size and blockage, and flow-test it with air only.",
+  "evidence": "C",
+  "evidence_note": "Tested by the university that developed it, with Siemens. We read the 2011 paper.",
+  "rights": "unknown",
+  "rights_note": "Work dates from the 1990s, so early patents may have expired. We did not find or check the numbers.",
+  "ready": "later",
+  "when": "later aircraft",
+  "problems": [
+   "P8",
+   "P10"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Low-NOx micromix combustor tests, GT2011-45305",
+    "url": "https://torroja.dmt.upm.es/congresos/asme_2011/data/pdfs/trk-4/GT2011-45305.pdf",
+    "opened": true
+   }
+  ],
+  "checker_note": "Checked the 2011 paper; three power levels and tests at normal air pressure confirmed.",
+  "open_route": "Work from papers and patents published before about 2005, when the first versions were described. Print our own injector and test it at pressure."
+ },
+ {
+  "id": "HYD-029",
+  "name": "Water injection for a 100% hydrogen burner",
+  "group": "Burning hydrogen",
+  "what": "Water sprayed into the flame cools it and holds down NOx. Engineers tried this with a standard fuel nozzle from a power turbine based on a jet engine.",
+  "benefit": "The nozzle ran on 100% hydrogen at about 275 psi. NOx came down to the natural gas level once the water-to-fuel ratio was tripled. RTX, whose group developed the burner, ran the test.",
+  "use": "Suggests that some existing burners need only modest changes for hydrogen.",
+  "catch": "The water is heavy to carry; this test needed about 30% more than on natural gas. The nozzle cap was slightly damaged when water flow dropped for a moment.",
+  "first_test": "Calculate how much water a five-minute takeoff would need, and whether it could be collected from clean lake water.",
+  "evidence": "C",
+  "evidence_note": "Developer's rig test of a single burner section, funded partly by the US Department of Energy.",
+  "rights": "unknown",
+  "rights_note": "The paper is publicly released. The hardware belongs to RTX and Mitsubishi. Patents were not checked.",
+  "ready": "later",
+  "when": "later aircraft",
+  "problems": [
+   "P9",
+   "P10"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "FT4000 single nozzle on high hydrogen, GT2024-121321",
+    "url": "https://www.osti.gov/servlets/purl/2397214",
+    "opened": true
+   }
+  ],
+  "checker_note": "Checked the paper and corrected the pressure: 400 psi was for gas blends, and 275 psi for pure hydrogen. Matching natural gas NOx took three times the water ratio.",
+  "open_route": "Water injection is decades old in public work. Design our own nozzle and leave out the RTX swirler and cap until patents are searched."
+ },
+ {
+  "id": "HYD-030",
+  "name": "Hydrogen engine that reuses its own water",
+  "group": "Burning hydrogen",
+  "what": "Burning hydrogen makes steam. This engine concept condenses the steam, turns it back to steam with waste heat and injects it into the burner.",
+  "benefit": "Pratt & Whitney reports 99.3% less NOx in a burner test and up to 35% better energy efficiency for the concept. The complete engine was not built.",
+  "use": "A long-term idea for a new engine, and a reminder that exhaust water has value.",
+  "catch": "The condenser would be large and could add drag. The company's own expert said it may not be on sale until about 2050.",
+  "first_test": "Estimate condenser size and drag at our cruise speed before spending time on the engine cycle.",
+  "evidence": "C",
+  "evidence_note": "The developer's separate part tests and an efficiency calculation.",
+  "rights": "patented",
+  "rights_note": "US 11,933,217, filed by RTX, covers watching the condition of recovered water. RTX holds related patents. Claims were not read.",
+  "ready": "watch",
+  "when": "later aircraft",
+  "problems": [
+   "P10"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Pratt & Whitney steam injection project, AIN",
+    "url": "https://ainonline.com/aviation-news/futureflight/2025-01-28/pratt-whitney-hydrogen-engine-projects-shows-promise-steam",
+    "opened": true
+   },
+   {
+    "title": "US 11,933,217, water condition monitoring",
+    "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/11933217",
+    "opened": false
+   }
+  ],
+  "checker_note": "Checked the article; 99.3% and \"up to 35%\" confirmed. Reports differ on whether 35% means efficiency or fuel use.",
+  "open_route": "Inject clean water from a tank for takeoff only. That leaves out the exhaust condenser and water sensor. Water injection for takeoff is on card ENG-010."
+ },
+ {
+  "id": "HYD-031",
+  "name": "Flameless hydrogen heater",
+  "group": "Burning hydrogen",
+  "what": "Hydrogen and air meet inside a ceramic foam coated with platinum. They react and give heat without an open flame.",
+  "benefit": "Swiss researchers measured 0.007 to 0.37 mg of NOx per kWh at 0.9 to 2.7 kW. The European limit for gas heaters is 56 mg per kWh.",
+  "use": "Cabin heat, windscreen warming or a crew stove that uses vented hydrogen at the mooring.",
+  "catch": "Platinum is costly and salt may poison it. Unburned hydrogen must never collect in the cabin.",
+  "first_test": "Expose a coated foam sample to salt spray, then check in a laboratory whether it still starts at room temperature.",
+  "evidence": "C",
+  "evidence_note": "One research group's published test of its own burner.",
+  "rights": "unknown",
+  "rights_note": "Patents and design files were not checked.",
+  "ready": "later",
+  "when": "later aircraft",
+  "problems": [
+   "P10"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Ultra-low NOx from catalytic hydrogen combustion",
+    "url": "https://econpapers.repec.org/RePEc:eee:appene:v:213:y:2018:i:c:p:334-342",
+    "opened": true
+   },
+   {
+    "title": "Empa hydrogen stove",
+    "url": "https://empa.ch/web/s313/catalytic-hydrogen-burner/stove-development",
+    "opened": false
+   }
+  ],
+  "checker_note": "Checked the paper summary; NOx range, power and the 56 mg limit confirmed.",
+  "open_route": "Use an ordinary electric or fuel-burning cabin heater. Flameless platinum heaters are very old, so expired camping-heater patents are the place to look first."
+ },
+ {
+  "id": "HYD-032",
+  "name": "HHO or Brown's gas fuel savers",
+  "group": "Burning hydrogen",
+  "what": "A small electric cell makes a mix of hydrogen and oxygen from water. Sellers say that feeding this gas to an engine saves far more fuel than it costs to make.",
+  "benefit": "Magazine tests of retail kits found no saving. A 2026 Polish generator test saved a little diesel at some loads, but making the gas took more energy than was saved.",
+  "use": "No use on our aircraft as a fuel saver. The same gas does work in cutting torches.",
+  "catch": "The engine must make the electricity, with losses at each step. The gas mixture is also explosive.",
+  "first_test": "If someone offers a kit, measure fuel by weight on a generator at fixed load, with the cell powered by that generator.",
+  "evidence": "X",
+  "evidence_note": "A university bench test in Poland found a net energy loss. Another test found petrol use went up. Several kit tests found no saving.",
+  "rights": "unknown",
+  "rights_note": "Many patents and sellers exist. None were checked.",
+  "ready": "watch",
+  "when": "ground",
+  "problems": [],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Summary of several HHO kit tests, Jalopnik",
+    "url": "https://jalopnik.com/this-is-what-happens-when-you-use-an-hho-generator-in-a-1846912155",
+    "opened": true
+   },
+   {
+    "title": "Brown's gas on a diesel generator, Olsztyn, 2026",
+    "url": "https://czasopisma.uwm.edu.pl/index.php/ts/article/download/12677/9122/57592",
+    "opened": true
+   },
+   {
+    "title": "HHO on a four-stroke petrol engine, MDPI",
+    "url": "https://www.mdpi.com/2673-4591/63/1/3",
+    "opened": true
+   },
+   {
+    "title": "Oxyhydrogen uses and claims",
+    "url": "https://en.wikipedia.org/wiki/Oxyhydrogen",
+    "opened": true
+   }
+  ],
+  "checker_note": "Two more test papers checked; both show no net saving, so X stands. Card ENG-003 covers the same subject.",
+  "open_route": "None is needed. For a real gain, use daily engine washing or water injection, which have their own cards in the engine field."
+ },
+ {
+  "id": "HYD-033",
+  "name": "Stanley Meyer's water fuel cell",
+  "group": "Making hydrogen",
+  "what": "A 1980s device said to split water with less energy than normal, so that a car could run on water alone.",
+  "benefit": "Meyer claimed a car could cross the United States on about 22 gallons of water. Three expert witnesses found only ordinary electrolysis, and a court ruled it a fraud in 1996.",
+  "use": "None as an energy source. The drawings are a useful lesson in how to check a large claim.",
+  "catch": "Water is what remains after hydrogen has burned. Splitting it always takes at least the energy that burning gives back.",
+  "first_test": "For any similar device, measure electricity in and hydrogen out for one hour with calibrated meters.",
+  "evidence": "X",
+  "evidence_note": "Court-appointed experts contradicted the claim. We read a summary, not the court file.",
+  "rights": "expired",
+  "rights_note": "An encyclopedia says his US patents have expired. Individual numbers were not checked.",
+  "ready": "watch",
+  "when": "ground",
+  "problems": [],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Water fuel cell, history and court case",
+    "url": "https://en.wikipedia.org/wiki/Water_fuel_cell",
+    "opened": true
+   }
+  ],
+  "checker_note": "Checked the encyclopedia page; three experts and the 1996 ruling confirmed. The court file was not read."
+ },
+ {
+  "id": "HYD-034",
+  "name": "Liquid hydrogen spilled on water: 75 tests",
+  "group": "Hydrogen safety",
+  "what": "German and Norwegian teams released liquid hydrogen above and below the surface of a test pool to see what a ship accident might do.",
+  "benefit": "The gas cloud caught fire in 60 of 75 releases with no known spark. Blasts reached several hundred mbar in air and several bar under water. Boiling alone made only small pressure waves.",
+  "use": "Directly relevant to a hydrogen flying boat. It shapes tank position, emergency dumping and mooring rules.",
+  "catch": "The jets came from a road tanker at about 10 bar, so they were forceful. A small slow leak may behave differently.",
+  "first_test": "Use the published rates to map a danger zone around a moored aircraft, then ask an expert to review it.",
+  "evidence": "B",
+  "evidence_note": "Large tests at Germany's materials safety institute, published in a journal. The cause of ignition was not found.",
+  "rights": "unknown",
+  "rights_note": "The findings can be cited. Reuse terms for the slides and paper were not checked.",
+  "ready": "now",
+  "when": "design tool",
+  "problems": [
+   "P10"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Releasing liquid hydrogen onto or under water, slides",
+    "url": "https://www.sintef.no/contentassets/0c6cc3afd7cc40bc9a3a7e9eca370a57/sh2ift-liquid-hydrogen-rpt-experiments-gexcon.pdf",
+    "opened": true
+   },
+   {
+    "title": "Journal paper on the same 75 releases",
+    "url": "https://cris.unibo.it/bitstream/11585/1004618/1/PUBLICATION.pdf",
+    "opened": true
+   }
+  ],
+  "checker_note": "Checked both sources; 60 of 75 confirmed. The paper calls 46 releases reliable, and 32 of those ignited (about 70%).",
+  "open_route": "The findings can be cited freely as facts. We should publish our own small spill tests with liquid nitrogen first, then hydrogen at a specialist site."
+ },
+ {
+  "id": "HYD-035",
+  "name": "HyRAM+ hydrogen accident calculator",
+  "group": "Hydrogen safety",
+  "what": "Free software from Sandia National Laboratories. It estimates how a hydrogen leak spreads, how far a flame reaches and what harm could follow.",
+  "benefit": "It combines leak, flame, blast and risk calculations in one package and includes tests against experimental data. No accuracy figure was given on the page we read.",
+  "use": "Early safety distances for a refuelling dock, a tank bay or a test stand.",
+  "catch": "It was built mainly for ground equipment. It does not replace a review by hydrogen safety specialists.",
+  "first_test": "Run one leak from a 350 bar bottle and compare the flame length with a published experiment.",
+  "evidence": "C",
+  "evidence_note": "Developed and checked by the same laboratory. We have not run it.",
+  "rights": "open",
+  "rights_note": "GPL-3.0 licence, confirmed in the code repository. Changed versions that are shared must stay open.",
+  "ready": "now",
+  "when": "design tool",
+  "problems": [
+   "P10"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "HyRAM+ source code",
+    "url": "https://www.github.com/sandialabs/hyram",
+    "opened": true
+   },
+   {
+    "title": "HyRAM+ home page",
+    "url": "https://hyram.sandia.gov",
+    "opened": true
+   }
+  ],
+  "checker_note": "Checked the repository and home page; licence confirmed. The software was not run."
+ },
+ {
+  "id": "HYD-036",
+  "name": "Colour-changing hydrogen leak tape",
+  "group": "Hydrogen safety",
+  "what": "Tape wrapped round a joint turns from beige to black where hydrogen is escaping. It needs no power.",
+  "benefit": "NASA reports a clear change in under three minutes at 0.1% hydrogen, far below the 4% needed to burn. It pinpointed a real leak at a Shuttle launch pad in 2007.",
+  "use": "Cheap leak checks on every hydrogen fitting, including while the aircraft is moored in salt air.",
+  "catch": "It marks a leak only where the tape is and does not sound an alarm. We found no shelf-life figure in the page we read.",
+  "first_test": "Tape a test fitting, leave samples outdoors by the sea for three months, then expose them to 1% hydrogen.",
+  "evidence": "A",
+  "evidence_note": "Used at a launch site and sold to industry. The figures come from NASA, which helped invent it.",
+  "rights": "patented",
+  "rights_note": "NASA and University of Central Florida patents, licensed to HySense Technology. Expiry dates were not checked.",
+  "ready": "now",
+  "when": "test aircraft",
+  "problems": [
+   "P10"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "NASA hydrogen leak detection tape",
+    "url": "https://www.nasa.gov/technology/innovative-hydrogen-leak-detection-tape-earns-prestigious-awards",
+    "opened": true
+   },
+   {
+    "title": "NASA presentation on its commercial use",
+    "url": "https://ntrs.nasa.gov/citations/20140012641",
+    "opened": true
+   }
+  ],
+  "checker_note": "Checked both NASA pages; under three minutes, 0.1% and the 2007 use confirmed. No outside accuracy test was found.",
+  "open_route": "Use soap solution, a helium leak test and an ordinary electronic hydrogen sensor. They need more work or power. Search older colour-change films for expired patents."
+ },
+ {
+  "id": "HYD-037",
+  "name": "Powerless hydrogen remover",
+  "group": "Hydrogen safety",
+  "what": "An open box with platinum or palladium plates. Stray hydrogen reacts with air on the plates and becomes steam. The warm steam rises and draws in more air.",
+  "benefit": "Used in nuclear power stations. It starts at about 1 to 2% hydrogen, below the 4% that can burn, and one large model removes about 5 kg per hour.",
+  "use": "A backup for closed hull spaces, battery bays and tank bays if fans or power fail.",
+  "catch": "It gets hot, so a large leak could turn it into a source of ignition. Salt could spoil the catalyst.",
+  "first_test": "Test a small catalyst plate in a vented box at 1% hydrogen, before and after salt spray, with expert supervision.",
+  "evidence": "A",
+  "evidence_note": "In regular use at nuclear plants. We read an encyclopedia summary, not maker test reports.",
+  "rights": "mixed",
+  "rights_note": "US 5,740,217, first filed in 1995, is listed as expired. Current products were not checked.",
+  "ready": "now",
+  "when": "later aircraft",
+  "problems": [
+   "P3",
+   "P10"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Passive autocatalytic recombiner",
+    "url": "https://en.wikipedia.org/wiki/Passive_autocatalytic_recombiner",
+    "opened": true
+   },
+   {
+    "title": "US 5,740,217, passive emergency hydrogen mitigation",
+    "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/5740217",
+    "opened": false
+   }
+  ],
+  "checker_note": "Checked the page; 1 to 2% start and just over 5 kg per hour confirmed. The large rate is at 4% hydrogen.",
+  "open_route": "Start from US 3,658,996 or US 5,740,217, both old enough to have expired. Print our own open box and use a catalyst plate bought from a supplier."
+ },
+ {
+  "id": "HYD-038",
+  "name": "Pocket Schlieren gas-flow camera app",
+  "group": "Hydrogen safety",
+  "what": "An Android app that shows invisible moving gas. It compares video frames of a patterned background and marks where light has been bent.",
+  "benefit": "Its authors filmed flows from a candle, a lighter, a soldering iron and a heater using only a phone. They did not test hydrogen.",
+  "use": "A very cheap way to look at hot exhaust, vents and perhaps large gas leaks during ground tests.",
+  "catch": "Its smallest visible leak is unknown, so it cannot be used to declare a joint safe.",
+  "first_test": "Film a small helium leak in front of a speckled board and note the lowest flow that can be seen.",
+  "evidence": "C",
+  "evidence_note": "The developers' own demonstrations. Leak finding is only a suggested use.",
+  "rights": "mixed",
+  "rights_note": "Free to use under CC BY-NC 4.0, which forbids commercial use without permission.",
+  "ready": "now",
+  "when": "ground",
+  "problems": [
+   "P10"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Pocket Schlieren paper",
+    "url": "https://arxiv.org/abs/2404.16060",
+    "opened": true
+   },
+   {
+    "title": "Pocket Schlieren download and licence",
+    "url": "https://zenodo.org/records/10949272",
+    "opened": true
+   }
+  ],
+  "checker_note": "Checked both pages; Android app and non-commercial licence confirmed. No hydrogen test is described.",
+  "open_route": "Write our own version. The background-pattern method has been published for decades and can be built with free image software such as OpenCV."
+ },
+ {
+  "id": "HYD-039",
+  "name": "AI that maps a hydrogen leak in a closed space",
+  "group": "Hydrogen safety",
+  "what": "A neural network reads a few gas sensors and estimates how fast hydrogen is leaking. It then draws a map of where the gas will go and how sure it is.",
+  "benefit": "Its authors report an average error of 0.052 g per second for the leak rate, using an open set of releases in confined spaces.",
+  "use": "Faster warnings in a hull, hangar or refuelling barge, alongside simple certified alarms.",
+  "catch": "It has learned from only a few room shapes. The authors say it must not replace an automatic shutdown system.",
+  "first_test": "Train a simple model on the same open data and see how far it fails on a room it has never seen.",
+  "evidence": "C",
+  "evidence_note": "A preprint by the developers, dated October 2026 and not yet independently checked.",
+  "rights": "open",
+  "rights_note": "The paper is CC BY 4.0. We found no code link and did not check the dataset licence.",
+  "ready": "soon",
+  "when": "ground",
+  "problems": [
+   "P10"
+  ],
+  "ai_or_printing": "ai",
+  "sources": [
+   {
+    "title": "AI framework for hydrogen dispersion in confined spaces",
+    "url": "https://arxiv.org/abs/2610.23515",
+    "opened": true
+   }
+  ],
+  "checker_note": "Checked the summary page; 0.052 g per second and the CC BY licence confirmed. No code link was found."
+ },
+ {
+  "id": "HYD-040",
+  "name": "Printed steel that resists hydrogen",
+  "group": "Hydrogen safety",
+  "what": "Hydrogen can make metal brittle. Researchers compared 3D-printed 316L stainless steel with the ordinary kind after soaking both with hydrogen.",
+  "benefit": "At -50 °C, printed steel that had been hot-pressed to close its pores stretched nearly twice as far before breaking as normal 316L. Measured by one university team.",
+  "use": "Printed valves, pipe fittings and heat exchangers for a hydrogen system.",
+  "catch": "The coldest test was -50 °C, not -253 °C. Results changed with print direction and later treatment, and these were not fatigue tests.",
+  "first_test": "Print test bars in two directions, treat half of them, and have a laboratory pull them after hydrogen exposure.",
+  "evidence": "C",
+  "evidence_note": "One research team's tests on one alloy. Each printer and powder needs its own data.",
+  "rights": "unknown",
+  "rights_note": "The paper is free to read on arXiv. The alloy is common, and we did not check process patents.",
+  "ready": "soon",
+  "when": "test aircraft",
+  "problems": [
+   "P8",
+   "P10"
+  ],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "Hydrogen embrittlement of printed 316L",
+    "url": "https://arxiv.org/abs/2404.01573",
+    "opened": true
+   }
+  ],
+  "checker_note": "Checked the summary page; \"nearly double\" at -50 °C is confirmed. Free to read, but the arXiv licence does not allow general reuse.",
+  "open_route": "316L is a common steel and any shop may print it. Run our own tests on our own printer and publish the results under CC BY 4.0."
+ },
+ {
+  "id": "HYD-041",
+  "name": "Five-euro printed electrolyser test cells",
+  "group": "Making hydrogen",
+  "what": "Researchers printed small plastic cells that split water into hydrogen and oxygen. They could change the flow path and test a new version quickly.",
+  "benefit": "The Eindhoven team reports a reaction rate seven times higher after improving the inlet and electrodes. Each cell used about €5 of plastic, against about €3,000 for a usual test set.",
+  "use": "A cheap way for volunteers to learn hydrogen production and printed flow channels.",
+  "catch": "These are laboratory cells, not safe hydrogen makers for daily use. Plastic can soften or crack in strong alkali.",
+  "first_test": "Print three inlet shapes, pump dyed water through them and compare the flow on video. No hydrogen is needed.",
+  "evidence": "C",
+  "evidence_note": "One doctoral project, described by its university.",
+  "rights": "unknown",
+  "rights_note": "We did not find design files or a licence.",
+  "ready": "now",
+  "when": "ground",
+  "problems": [
+   "P10"
+  ],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "Eindhoven printed electrolysis",
+    "url": "https://tue.nl/en/news-and-events/news-overview/05-04-2022-affordable-and-productive-electrolysis-from-the-3d-printer",
+    "opened": true
+   }
+  ],
+  "checker_note": "Checked the page; seven times, five euros and 3,000 euros confirmed. No files or licence are given.",
+  "open_route": "Use the open JRC cell on card HYD-049, or build from the CC BY paper on the low-cost Swansea electrolyser on card HYD-063."
+ },
+ {
+  "id": "HYD-042",
+  "name": "Bubble-free electrolyser",
+  "group": "Making hydrogen",
+  "what": "Water creeps up a thin sponge between two electrodes, like oil up a lamp wick. Gas leaves without forming bubbles that block the surface.",
+  "benefit": "The developers report 98% cell efficiency, or 40.4 kWh per kg of hydrogen, against about 47.5 for commercial cells. University College London repeated the cell result with them.",
+  "use": "Less electricity for each kg of hydrogen at a solar-powered base.",
+  "catch": "The 98% uses the more flattering of two energy measures and comes from a small cell at 85 °C. We found no published outside result for the claimed 95% full system.",
+  "first_test": "Ask for measured electricity per kg from the 5 MW demonstration, including pumps, drying and compression.",
+  "evidence": "C",
+  "evidence_note": "Journal paper by the developers. The London repeat was co-written by the inventor, so it is not fully independent.",
+  "rights": "unknown",
+  "rights_note": "The paper is CC BY 4.0. Hysata is commercialising the cell. We searched for patents but confirmed none.",
+  "ready": "soon",
+  "when": "ground",
+  "problems": [
+   "P10"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "High-performance capillary-fed electrolysis cell",
+    "url": "https://www.nature.com/articles/s41467-022-28953-x",
+    "opened": true
+   },
+   {
+    "title": "Hysata efficient electrolysis, New Atlas",
+    "url": "https://newatlas.com/energy/hysata-efficient-hydrogen-electrolysis/",
+    "opened": true
+   },
+   {
+    "title": "Bubble study that repeated the result, University College London",
+    "url": "https://discovery.ucl.ac.uk/10181007/1/Bubble%20Detection%20on%20the%20Cathode%20and%20Anode%20of%20a%20High%20...%20.pdf",
+    "opened": true
+   }
+  ],
+  "checker_note": "Checked the paper, which now opens. A London laboratory repeated the result, but with the inventor as co-author. Grade stays C.",
+  "open_route": "Build from the Swansea paper on card HYD-063. It uses a normal bubbling cell with no wick. It is less efficient (84%) but cheap and openly described."
+ },
+ {
+  "id": "HYD-043",
+  "name": "Hydrogen straight from seawater",
+  "group": "Making hydrogen",
+  "what": "A water-repelling membrane lets only water vapour pass from the sea into the cell. Salt stays outside, so no separate desalination plant is needed.",
+  "benefit": "A floating unit ran for 240 hours at a Chinese wind farm in 2023, through strong wind and one-metre waves. An earlier unit ran for 3,200 hours. Reported by the developers.",
+  "use": "Making hydrogen at a mooring where there is no fresh water.",
+  "catch": "The report we read gives no hydrogen output or energy use. Ordinary desalination takes little energy, so the saving may be small.",
+  "first_test": "Float a water-repelling membrane pouch in seawater for a month, then measure water passed, salt leakage and slime.",
+  "evidence": "C",
+  "evidence_note": "Developer statements passed on by news media. No independent measurement was found.",
+  "rights": "unknown",
+  "rights_note": "Patents and licences were not checked.",
+  "ready": "later",
+  "when": "ground",
+  "problems": [
+   "P10"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Seawater hydrogen trial, RenewEconomy",
+    "url": "https://reneweconomy.com.au/scientists-produce-green-hydrogen-directly-from-seawater-at-offshore-wind-farm/amp/",
+    "opened": true
+   },
+   {
+    "title": "Trial at Xinghua Bay wind farm",
+    "url": "https://www.offshorewind.biz/2023/06/06/china-tests-hydrogen-production-through-direct-seawater-electrolysis-at-xinghua-bay-owf",
+    "opened": false
+   }
+  ],
+  "checker_note": "Checked the article; 240 hours, 3,200 hours and one-metre waves confirmed. No hydrogen output is given.",
+  "open_route": "Use a small desalination unit followed by an ordinary electrolyser such as HYD-063. It leaves out the special membrane, and both parts can be repaired separately."
+ },
+ {
+  "id": "HYD-044",
+  "name": "Battery that makes hydrogen when full",
+  "group": "Making hydrogen",
+  "what": "A nickel and iron battery, a type Edison sold over a century ago. When it is full, extra electricity splits water and makes hydrogen.",
+  "benefit": "The Delft inventors measured 80 to 90% overall energy efficiency. A British university team testing nickel-iron cells found voltage efficiency limited to 75%, and less at high current.",
+  "use": "A tough shore store for solar power that never wastes a sunny afternoon.",
+  "catch": "Nickel-iron batteries are heavy and leak charge, so this stays on the ground. The gas must be separated and vented safely.",
+  "first_test": "Compare one week of simulated solar power stored this way with a lithium battery and a small electrolyser.",
+  "evidence": "C",
+  "evidence_note": "The inventors' laboratory results from 2017. A separate 2020 study measured lower efficiency on its own cells.",
+  "rights": "mixed",
+  "rights_note": "The basic battery is long out of patent. US 11,552,352, \"Hybrid battery and electrolyser\", turned up in a search. Its owner and claims were not checked.",
+  "ready": "soon",
+  "when": "ground",
+  "problems": [
+   "P10"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Battolyser paper, TU Delft",
+    "url": "https://repository.tudelft.nl/record/uuid:d72daf4c-d030-4d7d-97ee-42d9f8a2c2cc",
+    "opened": true
+   },
+   {
+    "title": "British test of a nickel-iron battery and electrolyser, 2020",
+    "url": "https://www.frontiersin.org/journals/energy-research/articles/10.3389/fenrg.2020.509052/full",
+    "opened": true
+   }
+  ],
+  "checker_note": "Found an outside test with a much lower result and added it. The 80 to 90% has not been repeated elsewhere.",
+  "open_route": "Use a plain nickel-iron battery and collect the gas it gives off. The battery is over a century old. Leave out the Delft electrode layout until patents are read."
+ },
+ {
+  "id": "HYD-045",
+  "name": "Sunlight-to-hydrogen catalyst sheets",
+  "group": "Making hydrogen",
+  "what": "Flat water-filled panels coated with a powder that splits water when sunlight hits it. No wires or solar cells are needed.",
+  "benefit": "A 100 square metre array in Japan ran outdoors for months. At best it turned 0.76% of sunlight into hydrogen and it survived deliberate ignition of its gas.",
+  "use": "Mainly a lesson in handling mixed hydrogen and oxygen safely over a large area.",
+  "catch": "Solar panels feeding an electrolyser do far better. The authors say the plant used more energy than it produced.",
+  "first_test": "Calculate the area needed for one refuelling at 0.76% and compare it with ordinary solar panels.",
+  "evidence": "C",
+  "evidence_note": "Reported by the research team. The low efficiency is stated openly.",
+  "rights": "unknown",
+  "rights_note": "Patents and licences were not checked.",
+  "ready": "watch",
+  "when": "ground",
+  "problems": [
+   "P10"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Photocatalytic hydrogen on a 100 m2 scale, University of Tokyo",
+    "url": "https://www.t.u-tokyo.ac.jp/en/press/foee/press/setnws_202109031148045484967776.html",
+    "opened": true
+   }
+  ],
+  "checker_note": "Checked the page; 0.76%, the ignition test and \"energy negative\" confirmed.",
+  "open_route": "Use solar panels with an ordinary electrolyser. This avoids the coated sheets and makes far more hydrogen from the same area."
+ },
+ {
+  "id": "HYD-046",
+  "name": "Open Catalyst experiments and AI models",
+  "group": "AI and open design tools",
+  "what": "AI models search for cheaper materials that help make hydrogen. The team released both its predictions and real laboratory results, including failures.",
+  "benefit": "It screened about 20,000 materials and tested 572 samples. The AI named platinum as a top choice without having seen platinum test data, a good sign.",
+  "use": "Ideas for lower-cost electrolyser and fuel cell catalysts, and an example of honest AI testing.",
+  "catch": "Fewer than 25% of the samples came out as intended. We found no confirmed low-cost replacement for platinum.",
+  "first_test": "Take ten predictions from the open data and check how well they match the measured results.",
+  "evidence": "C",
+  "evidence_note": "Results published by the developers at Meta, Toronto and VSParticle.",
+  "rights": "open",
+  "rights_note": "The paper is CC BY 4.0. Check the separate licences for the data and for each AI model before use.",
+  "ready": "now",
+  "when": "design tool",
+  "problems": [
+   "P10"
+  ],
+  "ai_or_printing": "ai",
+  "sources": [
+   {
+    "title": "Open Catalyst Experiments 2024 paper",
+    "url": "https://arxiv.org/abs/2411.11783",
+    "opened": true
+   },
+   {
+    "title": "Meta's description and limits",
+    "url": "https://ai.meta.com/blog/open-catalyst-simulations-experiments/",
+    "opened": true
+   }
+  ],
+  "checker_note": "Checked both pages. The paper lists 572 samples and about 20,000 materials screened. Licence confirmed."
+ },
+ {
+  "id": "HYD-047",
+  "name": "AI-designed metals that store hydrogen",
+  "group": "AI and open design tools",
+  "what": "Some metals soak up hydrogen like a sponge at low pressure. An AI model invents new metal recipes that might do it better.",
+  "benefit": "It produced 1,000 candidates and kept six that were new. Four of those looked promising in computer physics checks. None has been made in a laboratory.",
+  "use": "A low-pressure store for ground equipment. For flight it would first have to become much lighter.",
+  "catch": "Metal stores are usually heavy, and looking stable in a computer does not mean the metal can be made or refilled.",
+  "first_test": "Set a minimum hydrogen weight share for flight, then reject any candidate that cannot reach it even on paper.",
+  "evidence": "C",
+  "evidence_note": "A simulation study in a preprint, with no physical sample.",
+  "rights": "unknown",
+  "rights_note": "The paper is CC BY-NC-ND 4.0, which forbids altered or commercial copies. No code link was found.",
+  "ready": "watch",
+  "when": "design tool",
+  "problems": [
+   "P10"
+  ],
+  "ai_or_printing": "ai",
+  "sources": [
+   {
+    "title": "Generative model for metal hydrides",
+    "url": "https://arxiv.org/abs/2601.20892",
+    "opened": true
+   }
+  ],
+  "checker_note": "Checked the summary page; 1,000, six and four confirmed. No physical sample exists.",
+  "open_route": "Train our own model on open materials data and publish the code. Have a university make one candidate before claiming anything."
+ },
+ {
+  "id": "HYD-048",
+  "name": "AlphaPEM and openFuelCell2 simulators",
+  "group": "AI and open design tools",
+  "what": "Two free programs for fuel cells. AlphaPEM quickly models a whole cell. openFuelCell2 calculates detailed gas, heat and electrical flow.",
+  "benefit": "AlphaPEM's authors say it was checked against experiments. Version pages warn that newer calibration work is still in progress. No single accuracy figure was found.",
+  "use": "Early sizing of a fuel cell and its cooling before paying for a real one.",
+  "catch": "A model tuned to one cell can be wrong for another. Pumps and other helper equipment are not all included.",
+  "first_test": "Reproduce one published power curve with AlphaPEM without adjusting it, and record the error.",
+  "evidence": "C",
+  "evidence_note": "Developer publications. We have not run either program.",
+  "rights": "open",
+  "rights_note": "AlphaPEM: BSD 3-Clause. openFuelCell2: its code page says GPL-3.0 or later, although its older website says BSD 2-Clause.",
+  "ready": "now",
+  "when": "design tool",
+  "problems": [
+   "P10"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "AlphaPEM code",
+    "url": "https://github.com/gassraphael/AlphaPEM",
+    "opened": true
+   },
+   {
+    "title": "AlphaPEM paper",
+    "url": "https://arxiv.org/abs/2407.12373",
+    "opened": true
+   },
+   {
+    "title": "openFuelCell2 code and licence",
+    "url": "https://github.com/openFuelCell2/openFuelCell2",
+    "opened": true
+   }
+  ],
+  "checker_note": "Checked all pages. The openFuelCell2 code page says GPL-3.0 or later, which settles the conflict. Wording corrected."
+ },
+ {
+  "id": "HYD-049",
+  "name": "Open test cells for fuel cells and electrolysers",
+  "group": "AI and open design tools",
+  "what": "Two government laboratories have released drawings for small test cells. One tests fuel cell membranes, the other splits water under pressure.",
+  "benefit": "They let different laboratories use the same hardware, so results can be compared. The European cell is designed to hold temperature within 1 °C at high current.",
+  "use": "A shared test rig if we ever work with a university on membranes or salt damage.",
+  "catch": "These are precision parts for trained users. A test cell does not make useful power for an aircraft.",
+  "first_test": "Ask a machine shop for a price from the drawings, and check whether a partner university already has one.",
+  "evidence": "C",
+  "evidence_note": "Design targets and documents from the developers. We did not find outside comparison results.",
+  "rights": "open",
+  "rights_note": "European ZERO-gradient cell: CERN-OHL-W v2. NREL calls its cell open source but its page names no licence.",
+  "ready": "now",
+  "when": "ground",
+  "problems": [
+   "P10"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "JRC zero-gradient cell design files",
+    "url": "https://data.mendeley.com/datasets/c7bffdv7yb/1",
+    "opened": true
+   },
+   {
+    "title": "NREL high-pressure electrolysis cell files",
+    "url": "https://www.osti.gov/dataexplorer/biblio/dataset/2205626",
+    "opened": true
+   }
+  ],
+  "checker_note": "Checked both pages; the European licence and 1 °C design target confirmed. The US page still shows no licence."
+ },
+ {
+  "id": "HYD-050",
+  "name": "MV Sea Change hydrogen ferry",
+  "group": "Hydrogen craft to learn from",
+  "what": "A 75-passenger ferry in San Francisco that runs on compressed hydrogen and fuel cells. It entered public service in 2024.",
+  "benefit": "Sandia measured 45.7% average fuel cell efficiency on a five-hour trip. One refuelling moved 82 kg in 65 minutes, but the whole stop took 2 hours 15 minutes.",
+  "use": "Real figures for refuelling time, crew procedures and coast guard approval on the water.",
+  "catch": "A boat can carry heavy tanks that an aircraft cannot. Its 246 kg of hydrogen came by road trailer.",
+  "first_test": "Copy its refuelling steps into a timed plan for our dock, then see how long the aircraft would stand idle.",
+  "evidence": "A",
+  "evidence_note": "A working passenger ferry, with performance analysed by a national laboratory.",
+  "rights": "unknown",
+  "rights_note": "The Sandia report is public. The vessel design is not offered as open source.",
+  "ready": "now",
+  "when": "ground",
+  "problems": [
+   "P10"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Sandia report on the Sea Change",
+    "url": "https://www.sandia.gov/app/uploads/sites/273/2025/02/Sea-Change-DOE-Report.pdf",
+    "opened": true
+   },
+   {
+    "title": "Sandia publication page",
+    "url": "https://www.sandia.gov/research/publications/details/mv-sea-change-fuel-cell-emissions-and-hydrogen-fueling-performance-2024-09-01/",
+    "opened": true
+   }
+  ],
+  "checker_note": "Checked the Sandia report; 45.7%, 82 kg, 65 minutes and 2 h 15 min all confirmed.",
+  "open_route": "Use the public Sandia report as a guide to procedure. Our tanks and dock equipment would be our own design, reviewed by a hydrogen safety specialist."
+ },
+ {
+  "id": "HYD-051",
+  "name": "Energy Observer hydrogen catamaran",
+  "group": "Hydrogen craft to learn from",
+  "what": "A boat covered in solar panels, with wing sails, batteries and equipment that makes hydrogen from seawater. It sailed for seven years.",
+  "benefit": "On one 24-day trip solar gave 52% of its energy, the sails 42% and hydrogen 6%. Its hydrogen system weighed 1,700 kg and held about 1,000 kWh. A 1,760 kg battery held 100 kWh.",
+  "use": "Shows what sun, wind and hydrogen can really do for a craft at anchor.",
+  "catch": "It had 168 square metres of panels, about five times our usable area. Its hydrogen maker needed most of the solar power and could not run under way.",
+  "first_test": "Put our 34 square metres of panels into the same energy budget and see what is left after pumps and radios.",
+  "evidence": "C",
+  "evidence_note": "Figures from the project, reported by the press.",
+  "rights": "unknown",
+  "rights_note": "We did not find open design files or check patents.",
+  "ready": "now",
+  "when": "ground",
+  "problems": [
+   "P10"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Energy Observer energy figures, Engadget",
+    "url": "https://www.engadget.com/2019-10-08-energy-observer-solar-hydrogen-power-boat.html",
+    "opened": true
+   },
+   {
+    "title": "Toyota on the seven-year voyage",
+    "url": "https://pressroom.toyota.com/how-energy-observer-set-sail-with-a-toyota-fuel-cell/",
+    "opened": true
+   }
+  ],
+  "checker_note": "Checked both articles; energy shares confirmed. The battery comparison was wrong: 126 kWh was all batteries aboard, and the 1,760 kg one held 100 kWh.",
+  "open_route": "Copy the idea of recording every energy source, not the hardware. Build our own small solar and battery mooring kit and publish a season of data."
+ },
+ {
+  "id": "HYD-052",
+  "name": "NederDrone hydrogen ship drone",
+  "group": "Hydrogen craft to learn from",
+  "what": "A Dutch university drone with 12 propellers. It takes off straight up, then flies on its wings. A gas bottle and fuel cell supply cruise power.",
+  "benefit": "It flew 3 hours 38 minutes at sea and took off from and landed on a small moving ship. The university team that built it reported the flight.",
+  "use": "A pattern for our first small hydrogen test aircraft and for flying around salt water.",
+  "catch": "It carries very little load. Vertical takeoff needs a battery as well as the fuel cell.",
+  "first_test": "Copy its power split in a spreadsheet: battery for takeoff, fuel cell for cruise. Then size it for a 25 kg model.",
+  "evidence": "C",
+  "evidence_note": "The developers' own paper on a real flight.",
+  "rights": "unknown",
+  "rights_note": "The paper is free to read on arXiv. We could not confirm open design files.",
+  "ready": "now",
+  "when": "test aircraft",
+  "problems": [
+   "P10"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "The NederDrone paper",
+    "url": "https://arxiv.org/abs/2011.03991",
+    "opened": true
+   },
+   {
+    "title": "New Atlas on the sea flight",
+    "url": "https://newatlas.com/drones/hydrogen-powered-vtol-drone",
+    "opened": true
+   }
+  ],
+  "checker_note": "Checked the summary and news page; 3 h 38 min at sea confirmed. The arXiv licence does not allow general reuse.",
+  "open_route": "Build our own aircraft with the open Paparazzi or ArduPilot autopilot. Buy an approved gas bottle and fuel cell."
+ },
+ {
+  "id": "HYD-053",
+  "name": "Ion Tiger: using boil-off as the fuel flow",
+  "group": "Hydrogen craft to learn from",
+  "what": "A small US Navy drone with a fuel cell and a liquid hydrogen tank. The tank was designed so that hydrogen boiled off about as fast as the aircraft needed it.",
+  "benefit": "It flew 48 hours and 1 minute in 2013. With compressed gas in the same aircraft the best was 26 hours and 2 minutes. Reported by the Navy laboratory.",
+  "use": "A good rule for a test aircraft: let leaking heat do the job of a fuel pump.",
+  "catch": "It works only while the engine is running. On the ground the same boil-off is wasted and must be vented safely.",
+  "first_test": "Match the predicted boil-off of a small tank to the cruise fuel use of a 15 kg drone, using HyTank.",
+  "evidence": "C",
+  "evidence_note": "Flown and reported by its developer.",
+  "rights": "unknown",
+  "rights_note": "US Navy work. Patents on the tank were not checked.",
+  "ready": "soon",
+  "when": "test aircraft",
+  "problems": [
+   "P10"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Ion Tiger 48-hour flight",
+    "url": "https://www.eurekalert.org/news-releases/658254",
+    "opened": true
+   }
+  ],
+  "checker_note": "Checked the release; 48 h 1 min and 26 h 2 min confirmed. It also says boil-off was matched to fuel use.",
+  "open_route": "Size our own tank with the open HyTank model. NACA's public 1955 report on aircraft hydrogen tanks, RM E55F22, already discusses boil-off matched to cruise."
+ },
+ {
+  "id": "HYD-054",
+  "name": "Monterey Bay wave-power buoy",
+  "group": "Energy harvesting",
+  "what": "A buoy that turns the rise and fall of waves into electricity for ocean instruments. Its simulator lets anyone try control ideas before sea trials.",
+  "benefit": "The institute that runs it reports an average of about 250 W, taken over seasons and weather, during six-month deployments.",
+  "use": "Power for a permanent mooring that keeps the aircraft's battery and pumps going.",
+  "catch": "It is far too large to carry aboard. A calm harbour, where the aircraft would prefer to sit, has little wave energy.",
+  "first_test": "Run the free simulator with half-metre waves and see how many watts remain.",
+  "evidence": "C",
+  "evidence_note": "Long sea use, reported by the owner.",
+  "rights": "open",
+  "rights_note": "Its simulator repositories use Apache 2.0, confirmed on GitHub. Hardware terms were not checked.",
+  "ready": "now",
+  "when": "ground",
+  "problems": [],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "MBARI wave energy converter documentation",
+    "url": "https://osrf.github.io/mbari_wec/dev/",
+    "opened": true
+   },
+   {
+    "title": "Simulator code",
+    "url": "https://github.com/osrf/mbari_wec_gz",
+    "opened": true
+   }
+  ],
+  "checker_note": "Checked both pages; 250 W average and the Apache licence confirmed."
+ },
+ {
+  "id": "HYD-055",
+  "name": "WEC-Sim wave energy simulator",
+  "group": "Energy harvesting",
+  "what": "Free code that calculates how a floating machine moves in waves and how much power it makes. US national laboratories maintain it.",
+  "benefit": "Its developers have compared it with commercial programs. We did not find one accuracy figure to quote.",
+  "use": "Predict how the moored aircraft rocks, how hard the lines pull and whether that motion could make useful power.",
+  "catch": "The code is free but needs MATLAB, which is not. It was made for wave machines, not aircraft hulls.",
+  "first_test": "Model a simple 8-tonne box on a mooring in half-metre waves and compare its rolling with a bathtub model.",
+  "evidence": "C",
+  "evidence_note": "Checked by its own developers. We have not run it.",
+  "rights": "open",
+  "rights_note": "Apache 2.0, confirmed in the code repository.",
+  "ready": "now",
+  "when": "design tool",
+  "problems": [],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "WEC-Sim code",
+    "url": "https://github.com/WEC-Sim/WEC-Sim",
+    "opened": true
+   },
+   {
+    "title": "WEC-Sim developments",
+    "url": "https://tethys-engineering.pnnl.gov/publications/recent-developments-wec-sim-open-source-design-tool",
+    "opened": false
+   }
+  ],
+  "checker_note": "Checked the repository page; licence confirmed. Capytaine, also Apache-2.0, is a free Python option for part of the job."
+ },
+ {
+  "id": "HYD-056",
+  "name": "Makani energy kite archive",
+  "group": "Energy harvesting",
+  "what": "Google's sister company built tethered aircraft that made electricity from wind. When it closed, it released its code, flight logs and a three-part report.",
+  "benefit": "The largest kite flew off Norway. Tests showed it was hard to fly at the best speed, so it did not reach its planned peak power.",
+  "use": "Free lessons on tether loads, flight control, composite wings and motors over the sea.",
+  "catch": "The code is archived and some private parts were removed, so it may not build. A kite beside a moored aircraft would add hazards.",
+  "first_test": "Read the report's chapters on failures and list ten lessons for our uncrewed test aircraft.",
+  "evidence": "C",
+  "evidence_note": "The developers' own candid records. The company closed for cost reasons.",
+  "rights": "open",
+  "rights_note": "Code is Apache 2.0. A pledge promises not to enforce the patents, but we did not read its exact terms.",
+  "ready": "now",
+  "when": "design tool",
+  "problems": [
+   "P4"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Makani code archive",
+    "url": "https://github.com/google/makani",
+    "opened": true
+   },
+   {
+    "title": "Makani collection",
+    "url": "https://www.x.company/collection/makani",
+    "opened": true
+   },
+   {
+    "title": "Makani closes and opens its patents",
+    "url": "https://spectrum.ieee.org/exclusive-airborne-wind-energy-company-closes-shop-opens-patents",
+    "opened": true
+   }
+  ],
+  "checker_note": "Checked all three pages. Archive and Apache licence confirmed. The pledge text itself was not read, so a lawyer should."
+ },
+ {
+  "id": "HYD-057",
+  "name": "Small marine wind generator",
+  "group": "Energy harvesting",
+  "what": "A little wind turbine of the kind fitted to sailing yachts. It charges a battery day and night while the boat is at anchor.",
+  "benefit": "A sailing magazine compared five units for four days in winds averaging 12.6 knots. The Superwind 350 won, and a rival came within 6 amp-hours a day of the best unit.",
+  "use": "Night and storm power at the mooring, when solar panels give little.",
+  "catch": "In an older test no unit averaged over 10 amp-hours a day, about 0.12 kWh at 12 V. Blades are noisy and dangerous near people.",
+  "first_test": "Put a cheap wind logger at the planned mooring for a month before buying a turbine.",
+  "evidence": "B",
+  "evidence_note": "Independent magazine test, but from 2007. Current products may differ.",
+  "rights": "unknown",
+  "rights_note": "Ordinary commercial products. Patents were not checked.",
+  "ready": "now",
+  "when": "ground",
+  "problems": [],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Marine wind generator test, Practical Sailor",
+    "url": "https://www.practical-sailor.com/sails-rigging-deckgear/marine-wind-generator-test",
+    "opened": true
+   }
+  ],
+  "checker_note": "Checked the test; averages and ranking confirmed. It dates from 2007, and one tested unit was a prototype.",
+  "open_route": "Small wind turbines are old and simple. Build one from public home-build plans, or buy one. A propeller locked as a windmill is another test to try."
+ },
+ {
+  "id": "HYD-058",
+  "name": "Mud-powered seabed battery",
+  "group": "Energy harvesting",
+  "what": "Microbes in seabed mud release electrons as they feed. One electrode in the mud and one in the water collect a small steady current.",
+  "benefit": "A 16 kg unit gave about 36 mW and ran a weather buoy. An earlier unit weighed 230 kg and gave 24 mW. Measured by its US Navy developers.",
+  "use": "A mooring marker or water sensor that could run for years without a battery change.",
+  "catch": "It would take thousands of units to run a radio. It must stay in the mud and cannot travel with the aircraft.",
+  "first_test": "Bury a piece of carbon felt in harbour mud, connect a second in the water and log the voltage for two months.",
+  "evidence": "C",
+  "evidence_note": "The developers' published field results.",
+  "rights": "mixed",
+  "rights_note": "US 10,374,235 on a cable version runs to about 2037. Earlier basic patents were not checked.",
+  "ready": "now",
+  "when": "ground",
+  "problems": [],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Microbial fuel cell powering a weather buoy",
+    "url": "https://digitalcommons.uri.edu/oce_facpubs/495",
+    "opened": true
+   },
+   {
+    "title": "US 10,374,235, linear seabed fuel cell",
+    "url": "https://patents.google.com/patent/US10374235",
+    "opened": true
+   }
+  ],
+  "checker_note": "Checked the paper summary; weights and power confirmed. The patent filing date was confirmed by search.",
+  "open_route": "Use the earlier published design with separate plates, which leaves out the long cable layout of US 10,374,235. A small solar panel is usually simpler."
+ },
+ {
+  "id": "HYD-059",
+  "name": "Static-electricity wave harvester",
+  "group": "Energy harvesting",
+  "what": "Surfaces rub or touch as a buoy rocks and make electricity, like a balloon on hair. The device is light and can be printed or moulded.",
+  "benefit": "A US laboratory reports a peak of 22 mW but an average of only 2.5 mW, measured on a machine that copies buoy motion.",
+  "use": "At most, power for a tiny sensor on a mooring line or float.",
+  "catch": "Headlines often quote the peak, here about nine times the average. The sea trial checked motion, not power output.",
+  "first_test": "Build a palm-sized demonstrator, rock it by hand and measure the average energy stored over ten minutes.",
+  "evidence": "C",
+  "evidence_note": "One laboratory's results for its own device.",
+  "rights": "unknown",
+  "rights_note": "Patents were not checked.",
+  "ready": "watch",
+  "when": "ground",
+  "problems": [],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Arctic wave-energy buoy, PNNL",
+    "url": "https://www.pnnl.gov/publications/modeling-and-sea-trial-self-powered-ocean-buoy-harvesting-arctic-ocean-wave-energy",
+    "opened": true
+   }
+  ],
+  "checker_note": "Checked the page; 22 mW peak and 2.5 mW average confirmed. The sea trial checked motion only.",
+  "open_route": "Use a small solar cell, or a magnet sliding in a coil. Both are old, simple and likely to give more power."
+ },
+ {
+  "id": "HYD-060",
+  "name": "Electricity from turboshaft exhaust heat",
+  "group": "Energy harvesting",
+  "what": "Special solid materials make electricity when one side is hot and the other cold. A European project tried to use this on a helicopter engine.",
+  "benefit": "The project found no practical way to fit it. A 1 MW engine wastes about 2 MW of heat, but too little could be passed into the material at every power setting.",
+  "use": "A warning before we try the same on our turboprops. It may still suit a small sensor.",
+  "catch": "To work at low power the unit had to be greatly oversized. Its cooling ducts were too heavy.",
+  "first_test": "Estimate the watts needed by one wireless exhaust sensor and see whether a postage-stamp device could supply it.",
+  "evidence": "C",
+  "evidence_note": "The developers' own final report, with a negative result.",
+  "rights": "unknown",
+  "rights_note": "The project's patents were not checked.",
+  "ready": "watch",
+  "when": "later aircraft",
+  "problems": [],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "THETAGEN final report summary",
+    "url": "https://cordis.europa.eu/project/id/255853/reporting",
+    "opened": true
+   }
+  ],
+  "checker_note": "Checked the final report; no practical design was found. The 2 MW is its example for a 1 MW engine. ENG-016 uses the same source.",
+  "open_route": "None is needed for our engines. For a small sensor, a standard bought module on a warm pipe would do."
+ },
+ {
+  "id": "HYD-062",
+  "name": "Light-released hydrogen film",
+  "group": "Gas and solid hydrogen storage",
+  "what": "A thin coated film said to absorb hydrogen at normal pressure and release it when light shines on it. It would be used in swappable cartridges.",
+  "benefit": "Plasma Kinetics claims storage 30% lighter than a lithium battery for each kWh. We found no published measurement of hydrogen per kg of complete cartridge.",
+  "use": "If proven, safe swappable cartridges for a dock with no compressor.",
+  "catch": "The company says it is heavier and larger than hydrogen gas stored above 350 bar. It would also be far heavier than fuel. The maker's recharge times do not agree.",
+  "first_test": "Ask for one independently weighed cartridge: total mass, hydrogen released and energy used by the light.",
+  "evidence": "D",
+  "evidence_note": "All numbers come from the company. No independent test was found.",
+  "rights": "patented",
+  "rights_note": "The company says it has five US patents. The article gave no numbers, so we could not check them.",
+  "ready": "watch",
+  "when": "ground",
+  "problems": [
+   "P10"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Plasma Kinetics claims, NextBigFuture",
+    "url": "https://www.nextbigfuture.com/2021/04/plasma-kinetics-light-activated-hydrides.html",
+    "opened": true
+   }
+  ],
+  "checker_note": "Checked the article; the 30% claim is confirmed as a claim. A new search found no outside test.",
+  "open_route": "Use a small approved gas bottle, or buy a standard metal hydride canister. Both leave out the light-driven film and can be tested today."
+ },
+ {
+  "id": "HYD-063",
+  "name": "Swansea low-cost electrolyser",
+  "group": "Making hydrogen",
+  "what": "A small stack of six cells that splits water with electricity. Its metal plates are spot-welded instead of machined, which makes it cheap. The paper explains the design in detail.",
+  "benefit": "Swansea University measured 84% voltage efficiency at 65 °C and a moderate current, and 75% at double the current. Materials for the 0.5 kW unit cost under £50 at 2022 prices.",
+  "use": "An open starting point for making small amounts of hydrogen at a shore base from solar power.",
+  "catch": "It uses hot, strong caustic liquid. The cost covers materials only, not pumps, gas drying, compression or safety equipment.",
+  "first_test": "Build one cell and run it on plain electrolyte outdoors with a trained supervisor. Compare its voltage with the paper.",
+  "evidence": "C",
+  "evidence_note": "Measured by the university team that designed it. We found no outside copy or long-life test.",
+  "rights": "open",
+  "rights_note": "The paper is CC BY 4.0, which allows reuse with credit. Patents on the plate design were not checked.",
+  "open_route": "This is itself an open route for the patented or secret electrolysers on other cards. A quick patent search on the welded plate is still needed.",
+  "ready": "soon",
+  "when": "ground",
+  "problems": [
+   "P10"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Low-cost, scalable 0.5 kW alkaline electrolyser, Swansea University (2022)",
+    "url": "https://cronfa.swansea.ac.uk/Record/cronfa60700/Download/60700__25088__cbc9beac35174b2b848e799e19447a3e.pdf",
+    "opened": true
+   }
+  ],
+  "checker_note": "Added by the checker, who checked the paper. The efficiency covers the cells only, not pumps and heating."
+ }
+]

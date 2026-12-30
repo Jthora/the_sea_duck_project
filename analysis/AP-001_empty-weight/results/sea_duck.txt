@@ -1,0 +1,60 @@
+Group weights, kg (version 2, before allowances)
+  body                               1424  16.5%  x  6.65 m
+  wing                               1264  14.7%  x  8.70 m
+  gear                                639   7.4%  x  8.30 m
+  engines                             442   5.1%  x  6.95 m
+  booms                               398   4.6%  x 13.30 m
+  cargo_body                          363   4.2%  x 10.20 m
+  furnishings                         315   3.7%  x  4.00 m
+  propellers                          300   3.5%  x  5.84 m
+  tail                                296   3.4%  x 18.70 m
+  electrical                          291   3.4%  x  5.50 m
+  air_and_ice                         211   2.4%  x  6.80 m
+  propulsion_systems                  158   1.8%  x  7.50 m
+  nacelles                            149   1.7%  x  7.90 m
+  avionics                            145   1.7%  x  2.30 m
+  floats                              136   1.6%  x  8.65 m
+  controls                            123   1.4%  x 10.00 m
+  hydraulics                           72   0.8%  x  8.20 m
+  salt_protection_paint_sealant        40   0.5%  x  8.80 m
+  fuel_system                          39   0.4%  x  8.40 m
+  instruments                          36   0.4%  x  1.90 m
+  mooring                              36   0.4%  x  1.50 m
+  added up                           6876  79.8%
+  growth 5%                          +344
+  EMPTY, central                     7220  83.8%
+  misses on ten aircraft: average +2.6, spread 8.5 points; group scatter alone 5.9 points
+  80% range 6226 to 8226 kg (72 to 95%)
+
+Balance, percent of average chord (chord 2.709 m, leading edge 7.567 m from nose)
+  empty                                        7220 kg   20.8%
+  crew only                                    7420 kg   15.6%
+  crew, full tanks, no cargo                   8618 kg   18.5%
+  crew, low fuel, no cargo                     7590 kg   16.1%
+  1,000 kg forward, fuel to weight limit       8618 kg   14.0%
+  1,000 kg forward, low fuel                   8590 kg   13.9%
+  1,000 kg aft, fuel to weight limit           8618 kg   25.5%
+  1,000 kg aft, low fuel                       8590 kg   25.5%
+  cargo centre must sit between 7.06 and 10.55 m from the nose to stay within 12-27% on low fuel
+
+Payload in kg at 8,618 kg, 130 kt, 10 kt headwind, full reserves
+                              empty    100 nm    200 nm    300 nm    400 nm    600 nm
+  light, 10% chance lower      6226      1541      1339      1138       940       549
+  added up, no allowances      6876       891       689       488       290      -101
+  central                      7220       548       345       144       -54      -445
+  heavy, 10% chance higher     8226      -459      -661      -862     -1060     -1451
+  Empty weight needed for 1,000 kg over 600 nm: 5775 kg (67.0%). Chance in this model: 3%
+  Farthest trip with 1,000 kg at central weight: 0 nm; with 500 kg: 120 nm; with 300 kg: 220 nm
+  Same, drag area 1.8 / 2.4 m2, payload at 600 nm: -365 / -524 kg; at 115 kt -486 kg
+  Trip fuel 600 nm 1203 kg; with reserves 1645 kg
+
+What would help (version 2, one change at a time; same 8,618 kg)
+  concept as drawn                                 7220 kg  83.8%  payload at 600 nm   -445 kg, at 200 nm    345 kg
+  narrower hull, 2.6 x 2.8 m                       6702 kg  77.8%  payload at 600 nm     73 kg, at 200 nm    863 kg
+  braced wing                                      6981 kg  81.0%  payload at 600 nm   -206 kg, at 200 nm    584 kg
+  smaller wing, 50 m2 at 20.7 m                    7026 kg  81.5%  payload at 600 nm   -318 kg, at 200 nm    502 kg
+  four-blade propellers, 3.0 m                     7153 kg  83.0%  payload at 600 nm   -378 kg, at 200 nm    412 kg
+  no freight floor or ramp                         6839 kg  79.4%  payload at 600 nm    -64 kg, at 200 nm    726 kg
+  fixed floats                                     7186 kg  83.4%  payload at 600 nm   -411 kg, at 200 nm    379 kg
+  narrow hull + braced + small wing + 4 blades     6236 kg  72.4%  payload at 600 nm    472 kg, at 200 nm   1292 kg
+  takeoff weight at which 1,000 kg over 600 nm works: {'concept as drawn': 11450, 'all four changes': 9600}

@@ -1,0 +1,17 @@
+# Everything is stored in plain Git, so a normal clone gets every file at no cost.
+# Do not commit a file over 5 MB. Commit the script that makes it instead.
+*.step  -diff -merge -text
+*.stp   -diff -merge -text
+*.stl   -diff -merge -text
+*.3mf   binary
+*.egads binary
+*.FCStd binary
+*.blend binary
+*.msh   -diff -merge -text
+*.vsp3  -diff -merge -text
+*.pdf   binary
+*.png   binary
+*.jpg   binary
+*.ttf   binary
+*.sh    text eol=lf
+*.csm   text eol=lf

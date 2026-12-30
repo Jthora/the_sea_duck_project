@@ -1,0 +1,1683 @@
+[
+ {
+  "id": "WLD-001",
+  "name": "Rotating cylinder flap",
+  "group": "Spinning and moving surfaces",
+  "what": "A spinning tube set in the hinge line of a wing flap. It drags air around the bend, so the flow follows a steeply lowered flap instead of breaking away.",
+  "benefit": "NASA flew it on a twin-boom YOV-10A. Approaches at 55 to 65 knots reached a lift coefficient of 4.5, helped by propeller wash over the wing. A plain flapped wing manages about 2 to 3 (our estimate).",
+  "use": "Slower landings and shorter takeoffs from water. The test aircraft had our general layout, with twin booms and two turboprops.",
+  "catch": "Stability and control got worse at the steepest flap angles, so landings there were not tried. The spinning tubes need power, bearings and salt protection.",
+  "first_test": "Read both flight reports, then test a printed wing section with a motor-driven tube in a small wind tunnel.",
+  "evidence": "B",
+  "evidence_note": "Flight-tested and measured by NASA Ames. We read the abstracts, not the full reports.",
+  "rights": "mixed",
+  "rights_note": "The NASA reports are free to use. Patents on the hardware were not searched; most from the 1970s have ended by age.",
+  "open_route": "Work from the public NASA reports of 1972 and 1973. Check for later patents on the drive and seals before building.",
+  "ready": "later",
+  "when": "test aircraft",
+  "problems": [
+   "P9"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Takeoff and landing performance and noise of a STOL airplane with rotating cylinder flaps",
+    "url": "https://ntrs.nasa.gov/citations/19740005607",
+    "opened": true
+   },
+   {
+    "title": "Flight tests of a rotating cylinder flap on a YOV-10",
+    "url": "https://ntrs.nasa.gov/citations/19730004293",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened both abstracts. 55 to 65 knots and 4.5 match, but propeller wash helped too, so the cylinder did not do it alone. Added."
+ },
+ {
+  "id": "WLD-002",
+  "name": "Spinning cylinder in place of a wing",
+  "group": "Spinning and moving surfaces",
+  "what": "A long spinning drum makes lift as air passes, the same effect that curves a spinning ball. In 1930 an aircraft with drums instead of wings was built in New York State.",
+  "benefit": "Press accounts of 1930 say the Plymouth A-A-2004 flew over Long Island Sound. We found no measured lift, drag or spinning power for it.",
+  "use": "A lesson, not a main wing. The useful descendants are small spinning tubes inside a normal wing or flap.",
+  "catch": "If the drum drive stops, the lift fades away even with the engine running. The aircraft could not glide home.",
+  "first_test": "Spin a cardboard tube with a drill motor in front of a fan and weigh the lift against the electric power used.",
+  "evidence": "D",
+  "evidence_note": "Rests on 1930 press reports. NACA tested bare cylinders in a tunnel, but not this aircraft.",
+  "rights": "expired",
+  "rights_note": "By age, any patent from that time has ended. We did not search for the patents themselves.",
+  "ready": "watch",
+  "when": "design tool",
+  "problems": [],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Flettner airplane",
+    "url": "https://en.wikipedia.org/wiki/Flettner_airplane",
+    "opened": true
+   },
+   {
+    "title": "NACA: Tests of Rotating Cylinders",
+    "url": "https://ntrs.nasa.gov/citations/19930080991",
+    "opened": true
+   },
+   {
+    "title": "Naval aviation oddity (US Naval Institute)",
+    "url": "https://www.usni.org/magazines/naval-history/2021/june/naval-aviation-oddity",
+    "opened": false
+   }
+  ],
+  "checker_note": "Opened both main sources. The story matches. No patent was looked up, so expired rests on age alone."
+ },
+ {
+  "id": "WLD-003",
+  "name": "Rotor sails on cargo ships",
+  "group": "Spinning and moving surfaces",
+  "what": "Tall spinning columns on a ship's deck that turn side wind into forward push. Anton Flettner showed the idea in the 1920s and it is now sold again.",
+  "benefit": "Two 30 m rotor sails saved 8.2% of fuel on a 109,647-tonne tanker over a year, September 2018 to September 2019. The partners say Lloyd's Register checked the data against a measured baseline.",
+  "use": "Ideas for a support ship. It also shows where spinning cylinders do work: when free side wind supplies the energy.",
+  "catch": "Savings depend on the route and the wind. It gives an aircraft in cruise nothing, because there is no free side wind.",
+  "first_test": "Estimate the saving for a possible support vessel from open wind records before talking to any supplier.",
+  "evidence": "A",
+  "evidence_note": "In commercial use. The partners say Lloyd's Register reviewed the 8.2%. Separate ICCT modelling gives 1 to 12% per rotor.",
+  "rights": "mixed",
+  "rights_note": "The 1920s rotor idea is long out of patent. Modern makers may hold patents, which we did not check.",
+  "open_route": "Flettner's own 1920s rotor design, published and out of patent by age.",
+  "ready": "now",
+  "when": "ground",
+  "problems": [],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Rotor sails confirmed savings of 8.2% in Maersk Pelican project",
+    "url": "https://www.norsepower.com/post/norsepower-rotor-sails-confirmed-savings-of-8-2-fuel-and-associated-co2-in-maersk-pelican-project/",
+    "opened": true
+   },
+   {
+    "title": "ICCT, rotors and bubbles, 2019",
+    "url": "https://theicct.org/wp-content/uploads/2021/06/Rotors_and_bubbles_2019_05_12.pdf",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened the source, and independent modelling that gives 1 to 12% per rotor depending on ship and route. Range added."
+ },
+ {
+  "id": "WLD-004",
+  "name": "Cyclorotor (paddle-wheel thruster)",
+  "group": "Spinning and moving surfaces",
+  "what": "A turning drum of small wings whose angles change on every turn. It can point its push in any direction almost at once. Ships use the related Voith thruster.",
+  "benefit": "A University of Maryland thesis measured slightly more lift per unit of power than a small ordinary rotor at the same loading. That was at toy-drone size.",
+  "use": "Sideways control when docking, or on a small uncrewed test craft. The water version may suit harbour handling better than the air version.",
+  "catch": "Heavy moving parts and high forces on the blades. We found no published full-size efficiency figures, even from the firm now flying a demonstrator.",
+  "first_test": "Print a hand-sized cyclorotor and compare its push per watt with a drone propeller on a kitchen scale.",
+  "evidence": "C",
+  "evidence_note": "One university's measurements at small scale. A company demonstrator flew in 2025 without published efficiency data.",
+  "rights": "mixed",
+  "rights_note": "CycloTech reportedly holds at least six patents (one application is US 2019/0023393). Patents from the 1920s and 1930s have ended by age.",
+  "open_route": "The University of Maryland thesis gives a complete four-blade geometry, and early cyclogyro patents such as Caldwell's of 1927 are out of force.",
+  "ready": "later",
+  "when": "test aircraft",
+  "problems": [
+   "P9"
+  ],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "Fundamental understanding of the cycloidal-rotor concept (University of Maryland)",
+    "url": "https://drum.lib.umd.edu/items/b185b6a7-be38-4220-83be-5c41c17a155f/full",
+    "opened": true
+   },
+   {
+    "title": "CycloTech compound helicopter",
+    "url": "https://evtol.news/cyclotech-compound-helicopter",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened both sources. The thesis says slightly better, at small scale only. No full-size efficiency figure was found."
+ },
+ {
+  "id": "WLD-005",
+  "name": "Shaft joining the left and right propellers",
+  "group": "Powered lift and safer engine failure",
+  "what": "A shaft along the wing links all the propellers, so if one engine stops, the others keep every propeller turning and the aircraft does not swing sideways.",
+  "benefit": "NASA flew the Breguet 941 in the early 1960s. It took off and landed over obstacles in under 1,000 feet (305 m), and NASA judged slow flight safe because of the linked propellers.",
+  "use": "Keeps thrust even on both sides if an engine fails during a water takeoff, and could allow one engine to drive both propellers in cruise.",
+  "catch": "Adds shafts, gearboxes and clutches along the wing, all needing inspection. A failure in the shaft itself becomes a new hazard to design for.",
+  "first_test": "Estimate the shaft weight for our span, then compare it with an electric link between the two propellers.",
+  "evidence": "B",
+  "evidence_note": "NASA flight study of another maker's aircraft. We read the summary of the full report.",
+  "rights": "open",
+  "rights_note": "NASA technical note, public use permitted. Original Breguet patents would have ended by age and were not searched.",
+  "ready": "later",
+  "when": "later aircraft",
+  "problems": [
+   "P9"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "NASA flight investigation of a STOL transport with four interconnected propellers",
+    "url": "https://ntrs.nasa.gov/citations/19640007812",
+    "opened": true
+   },
+   {
+    "title": "Army flying qualities report on the Breguet 941",
+    "url": "https://apps.dtic.mil/sti/pdfs/ADA951590.pdf",
+    "opened": false
+   }
+  ],
+  "checker_note": "Opened the full NASA report. The short takeoff figures match, and it calls the joining shaft the reason it was safe."
+ },
+ {
+  "id": "WLD-006",
+  "name": "Blowing engine air under the wing to lift off",
+  "group": "Powered lift and safer engine failure",
+  "what": "Propellers or jets ahead of a low wing push air beneath it. The trapped air lifts the craft before it is moving fast. Soviet sea-skimming craft used it for takeoff.",
+  "benefit": "It carries weight at very low speed, but NASA found that trapping the air cost about a third of the thrust available for speeding up.",
+  "use": "Could ease the hull off the water during the hardest part of takeoff, when drag peaks.",
+  "catch": "Needs a low wing close to the water, while our propellers and wing sit high to escape spray. Trapped air also throws spray about.",
+  "first_test": "Tow or power a foam model with a fan ahead of a low flap and measure how much weight leaves the water.",
+  "evidence": "B",
+  "evidence_note": "NASA wind tunnel tests. We read the abstract.",
+  "rights": "open",
+  "rights_note": "NASA report, public use permitted. Patents on particular craft were not checked.",
+  "ready": "watch",
+  "when": "test aircraft",
+  "problems": [
+   "P6",
+   "P9"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Powered low-aspect-ratio wing in ground effect characteristics",
+    "url": "https://ntrs.nasa.gov/citations/19790022970",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened the NASA abstract; the third of thrust matches. The 1976 lift figure could not be confirmed and was removed."
+ },
+ {
+  "id": "WLD-007",
+  "name": "Avrocar flying saucer",
+  "group": "Powered lift and safer engine failure",
+  "what": "A round US and Canadian aircraft of 1959 that blew air from a central fan out around its rim, using the way air clings to curved surfaces, called the Coanda effect.",
+  "benefit": "It was planned to reach 225 knots and 10,000 feet. In tests it managed about 35 mph (30 knots) and could not leave a cushion of air about 3 feet deep.",
+  "use": "A warning for any idea that rides on trapped air. Stable near the surface does not mean stable just above it.",
+  "catch": "Above about 3 feet it began an uncontrollable wobble. Hot exhaust was also drawn back into the engines, which cut their thrust.",
+  "first_test": "Use its test story as a checklist: measure stability at several heights before believing any hover or air-cushion result.",
+  "evidence": "X",
+  "evidence_note": "Tests including NASA's wind tunnel contradicted the planned speed and height by a wide margin.",
+  "rights": "expired",
+  "rights_note": "By age, any patent from that time has ended. We did not search for the patents themselves.",
+  "ready": "watch",
+  "when": "design tool",
+  "problems": [],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Avro Canada VZ-9 Avrocar",
+    "url": "https://en.wikipedia.org/wiki/Avro_Canada_VZ-9_Avrocar",
+    "opened": true
+   },
+   {
+    "title": "US Air Force museum fact sheet",
+    "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/195801/avro-canada-vz-9av-avrocar/",
+    "opened": false
+   }
+  ],
+  "checker_note": "Opened the main source. Planned and actual speeds match, and grade X is fair. Expired rests on age alone."
+ },
+ {
+  "id": "WLD-008",
+  "name": "Steering with blown air instead of flaps (MAGMA)",
+  "group": "Powered lift and safer engine failure",
+  "what": "Air taken from the engine is blown through thin slots at the back of the wing. Changing the blowing steers the aircraft without moving surfaces.",
+  "benefit": "BAE Systems and the University of Manchester report that their small MAGMA jet was manoeuvred this way in Wales in May 2019. They gave no control-strength figures.",
+  "use": "A possible second way to steer if a control surface jams. Fewer hinges also means fewer places for salt to attack.",
+  "catch": "Control fades when the engine fails, exactly when it is needed. Bleeding air from a turboprop costs power.",
+  "first_test": "Print a wing section with a slot fed by a small fan and measure the side force for each watt used.",
+  "evidence": "C",
+  "evidence_note": "Announced by its developers. No published numbers were found in this search.",
+  "rights": "unknown",
+  "rights_note": "Military-linked project. Patents were not checked.",
+  "open_route": "Older public work on circulation-control wings from NASA. We need to pick a report and check that nothing newer covers it.",
+  "ready": "watch",
+  "when": "later aircraft",
+  "problems": [],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "MAGMA: the future of flight",
+    "url": "https://www.baesystems.com/en/article/magma-the-future-of-flight",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened the source. The description matches and is the developers' account."
+ },
+ {
+  "id": "WLD-009",
+  "name": "Burnelli lifting fuselage",
+  "group": "Forgotten airframe shapes",
+  "what": "A wide body shaped like a thick wing, so the cabin helps carry the aircraft. Vincent Burnelli built several from the 1920s to the 1940s.",
+  "benefit": "A student airflow simulation found that the body of the 1945 CBY-3 made about 30% of the lift. The same study found that a DC-3 made more lift overall in similar conditions.",
+  "use": "Our hull is wide too. Some careful shaping might earn a little lift from it instead of only drag.",
+  "catch": "Fans claim large advantages in safety and economy, but no production order followed. The UB-14 failed a British test, partly for its long takeoff run and poor build quality.",
+  "first_test": "Simulate our hull with a flat and a wing-shaped top at the same volume, and compare drag at the same total lift.",
+  "evidence": "C",
+  "evidence_note": "One student simulation. NACA also tested a similar body in 1937. A summary sounds favourable, but we have not read the full report.",
+  "rights": "expired",
+  "rights_note": "By age, any patent from that time has ended. We did not search for the patents themselves.",
+  "ready": "watch",
+  "when": "design tool",
+  "problems": [
+   "P2"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "CFD analysis of the Burnelli CBY-3 Loadmaster (WPI)",
+    "url": "https://digital.wpi.edu/concern/student_works/9w032651k?locale=en",
+    "opened": true
+   },
+   {
+    "title": "Burnelli CBY-3",
+    "url": "https://en.wikipedia.org/wiki/Burnelli_CBY-3",
+    "opened": true
+   },
+   {
+    "title": "NACA wing-fuselage interference tests",
+    "url": "https://ntrs.nasa.gov/citations/19930092656",
+    "opened": false
+   },
+   {
+    "title": "Burnelli UB-14",
+    "url": "https://en.wikipedia.org/wiki/Burnelli_UB-14",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened the study and two history pages. 30% matches. The UB-14 failure had other causes, now stated."
+ },
+ {
+  "id": "WLD-010",
+  "name": "Free wing that swivels with gusts",
+  "group": "Forgotten airframe shapes",
+  "what": "The wing pivots freely on a spanwise hinge and trims itself like a weathervane. When a gust hits, it turns instead of jolting the cabin.",
+  "benefit": "A 1970 NASA-funded study calculated more than a 4 to 1 cut in the load peak from an upward 10 ft/s (3 m/s) gust, and about 2.5 to 1 for a downward one, compared with a fixed wing.",
+  "use": "Smoother low flying over rough seas, and lower gust loads on long wings and booms. Worth trying first on an uncrewed model.",
+  "catch": "The hinge carries the whole aircraft. It gives less help from flaps, so the 1972 follow-up study added slats and a fixed centre section.",
+  "first_test": "Build a small foam glider with a pivoting wing and log its bumps beside an identical one with a fixed wing.",
+  "evidence": "C",
+  "evidence_note": "Mostly calculation, with limited wind tunnel tests in a follow-up. We read both reports' summaries.",
+  "rights": "mixed",
+  "rights_note": "The NASA contractor reports are free to use. Later free-wing patents were not checked.",
+  "open_route": "Use the pivot and trim-tab layout in the 1970 and 1972 NASA reports, which predate any patent still in force.",
+  "ready": "later",
+  "when": "test aircraft",
+  "problems": [
+   "P4"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Gust alleviation and handling of a free-wing aircraft (1970)",
+    "url": "https://ntrs.nasa.gov/citations/19700014919",
+    "opened": true
+   },
+   {
+    "title": "Applying the free-wing principle to light aircraft (1972)",
+    "url": "https://ntrs.nasa.gov/citations/19720019346",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened both report summaries. Over 4 to 1 matches for an upward gust, but only about 2.5 to 1 for a downward one. Added."
+ },
+ {
+  "id": "WLD-011",
+  "name": "Telescoping wing",
+  "group": "Forgotten airframe shapes",
+  "what": "Outer wing panels slide out for takeoff and landing and slide in for fast flight. Ivan Makhonine flew one in France in 1931.",
+  "benefit": "His Mak-10 was designed to change span from 42 ft 8 in to 69 ft (13 to 21 m) and wing area from 230 to 360 square feet. The figures come from historical accounts, not independent tests.",
+  "use": "Longer wings for a heavy water takeoff, and shorter ones to fit a dock or hangar.",
+  "catch": "Sliding panels add weight and leave less room for fuel. We found no published weight penalty. Salt and sand in the slides would be a problem.",
+  "first_test": "Compare the weight of a sliding tip with a hinged folding tip in our sizing tool before drawing anything.",
+  "evidence": "C",
+  "evidence_note": "It flew, but the performance is known only from accounts by its maker and historians.",
+  "rights": "expired",
+  "rights_note": "By age, any patent from that time has ended. We did not search for the patents themselves.",
+  "ready": "watch",
+  "when": "later aircraft",
+  "problems": [
+   "P9"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Telescoping wing airplanes (HistoryNet)",
+    "url": "https://historynet.com/telescoping-wing-airplanes-an-unusual-approach-to-variable-geometry/",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened the source. The sizes are those of the proposed design, not measurements. Corrected. Expired rests on age alone."
+ },
+ {
+  "id": "WLD-012",
+  "name": "Blackburn B-20 retractable hull",
+  "group": "Forgotten airframe shapes",
+  "what": "A British flying boat of 1940 whose whole lower hull dropped about 5 ft 8 in (1.7 m) on hydraulic arms for the water and folded up snugly for flight.",
+  "benefit": "It unofficially reached 345 mph (555 km/h) on its last test. Accounts say drag fell compared with a normal deep hull, but we found no measured drag figure.",
+  "use": "Raises the wing and propellers clear of spray, then hides the extra depth in cruise. It speaks to both our spray and drag problems.",
+  "catch": "The lifting gear adds weight, leaks and failure cases. The prototype was lost to aileron flutter, not the hull. A follow-on was cancelled because its range beat the Sunderland by too little.",
+  "first_test": "Sketch a shallow drop-down planing bottom for our hull and estimate its weight against the drag it saves.",
+  "evidence": "C",
+  "evidence_note": "A handful of flights in 1940. No independent drag comparison was found.",
+  "rights": "expired",
+  "rights_note": "British patent GB 433,925, filed 1935 by J. D. Rennie of Blackburn. Out of force by age.",
+  "ready": "watch",
+  "when": "later aircraft",
+  "problems": [
+   "P2",
+   "P6"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Blackburn B-20 experimental flying boat (Old Machine Press)",
+    "url": "https://oldmachinepress.com/2021/01/20/blackburn-b-20-experimental-flying-boat/",
+    "opened": true
+   },
+   {
+    "title": "Blackburn B-20",
+    "url": "https://en.wikipedia.org/wiki/Blackburn_B-20",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened both sources. Speed, drop height and patent match. Found that a follow-on type was cancelled, now added."
+ },
+ {
+  "id": "WLD-013",
+  "name": "Dornier side sponsons",
+  "group": "Forgotten airframe shapes",
+  "what": "Short stub wings at the waterline that keep a flying boat upright without floats under the wings. Claudius Dornier used them from the First World War on.",
+  "benefit": "They steady the boat, add some lift during takeoff and give room for fuel or wheels. We found no measured drag comparison with wingtip floats in this search.",
+  "use": "An alternative to wingtip floats, and a handy step for loading cargo from a small boat.",
+  "catch": "They add drag in flight and make it harder to come alongside a dock. Wheels inside sponsons may touch patents already flagged by this project.",
+  "first_test": "Tow our hull model with sponsons and then with tip floats, and compare both steadiness and drag.",
+  "evidence": "A",
+  "evidence_note": "Used in service on Dornier flying boats and the Boeing 314. The benefits are described, not measured, in our sources.",
+  "rights": "expired",
+  "rights_note": "US 1,591,475, Dornier, filed 1921 and granted 1926. Out of force by age. Newer sponson patents exist.",
+  "ready": "now",
+  "when": "first aircraft",
+  "problems": [
+   "P2",
+   "P3"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Sponson",
+    "url": "https://en.wikipedia.org/wiki/Sponson",
+    "opened": true
+   },
+   {
+    "title": "US 1,591,475 Flying boat",
+    "url": "https://patents.google.com/patent/US1591475",
+    "opened": false
+   }
+  ],
+  "checker_note": "Opened the main source. The patent dates were confirmed only in a search extract."
+ },
+ {
+  "id": "WLD-014",
+  "name": "Vortex fins that lie down in cold air",
+  "group": "Air flow without big moving parts",
+  "what": "Small fins that keep air attached to the wing at low speed. A memory-metal hinge folds them flat in the cold of high flight and raises them again lower down.",
+  "benefit": "On a Boeing 777 test in 2019 they folded flat at cruise and rose again near 15,000 feet with no power supply. Boeing and NASA predict 0.2 to 0.5% less drag; that is not a measured saving.",
+  "use": "Better low-speed control for water landings without the cruise drag. Other self-moving parts such as vents could use the same metal.",
+  "catch": "They need air well below freezing to fold. Our aircraft cruises lower and often in the tropics, so the metal would need a different switching temperature.",
+  "first_test": "Buy memory-metal wire that switches near 10 degrees C and see if it can move a printed fin in a freezer.",
+  "evidence": "C",
+  "evidence_note": "Working was shown in flight by the developers. The drag saving is only a prediction.",
+  "rights": "unknown",
+  "rights_note": "Boeing and NASA project. Patents were not checked and are likely.",
+  "open_route": "Plain fixed vortex fins do most of the job and are long public. Any memory-metal hinge needs a patent search first.",
+  "ready": "soon",
+  "when": "later aircraft",
+  "problems": [],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "Testing vortex generators that get out of the way (Aerospace America)",
+    "url": "https://aerospaceamerica.aiaa.org/departments/testing-vortex-generators-that-get-out-of-the-way/",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened the source. 0.2 to 0.5% is a prediction and the card says so."
+ },
+ {
+  "id": "WLD-015",
+  "name": "Plasma strips on the wing edge",
+  "group": "Air flow without big moving parts",
+  "what": "Thin copper strips on tape carry a high voltage and nudge the nearby air. This can delay the point where flow breaks away, with no moving parts.",
+  "benefit": "On a 2 m uncrewed aircraft, 246 pairs of flights were compared. The aircraft reached a higher nose angle before stalling in 59% of pairs with the strips on, and a lower one in 41%.",
+  "use": "Possibly a little extra stall margin for small uncrewed test aircraft.",
+  "catch": "The gain was small and mixed, and the kit was 11% of the aircraft's weight. The effect weakens at higher speeds. Salt spray and 7,000 volts do not mix well.",
+  "first_test": "Repeat the test on a printed wing section in a small tunnel, first dry and then lightly sprayed with salt water.",
+  "evidence": "C",
+  "evidence_note": "One published university flight study with many repeats and an honest account of wind effects.",
+  "rights": "mixed",
+  "rights_note": "The paper is CC BY 4.0. Many plasma actuator patents exist and were not sorted by date.",
+  "open_route": "Compare with plain vortex fins, which are simpler and free to use. Research tests can follow the CC BY paper once patents are sorted by date.",
+  "ready": "watch",
+  "when": "test aircraft",
+  "problems": [],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Flight tests of stall improvement by a plasma actuator (Aerospace, 2022)",
+    "url": "https://www.mdpi.com/2226-4310/9/3/144/html",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened the source. The figures match."
+ },
+ {
+  "id": "WLD-016",
+  "name": "Ion wind aeroplane",
+  "group": "Air flow without big moving parts",
+  "what": "Wires at 40,000 volts charge the air and pull it backwards, which pushes the aircraft forward silently. MIT flew one with no propeller or turbine in 2018.",
+  "benefit": "The 5 pound (2.3 kg), 5 m aircraft flew about 60 m indoors, ten times over. MIT reports this as the first sustained flight of its kind.",
+  "use": "Not for main propulsion. Silent, still air movers for cooling electronics are a more realistic use of the same effect.",
+  "catch": "Push per square metre is tiny, so the wires must be huge. It can make ozone, and damp salty air invites sparks.",
+  "first_test": "Build a small desk version as a cooling fan and compare air moved per watt with a normal fan. Mind the high voltage.",
+  "evidence": "C",
+  "evidence_note": "Published in Nature by the team that built it. Short indoor flights only.",
+  "rights": "unknown",
+  "rights_note": "Patents and licences were not checked.",
+  "open_route": "The basic effect has been published for decades. A cooling fan built from that older work still needs a patent check.",
+  "ready": "watch",
+  "when": "design tool",
+  "problems": [],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "MIT engineers fly first-ever plane with no moving parts",
+    "url": "https://news.mit.edu/2018/first-ionic-wind-plane-no-moving-parts-1121",
+    "opened": true
+   },
+   {
+    "title": "Flight of an aeroplane with solid-state propulsion",
+    "url": "https://www.doi.org/10.1038/S41586-018-0707-9",
+    "opened": false
+   }
+  ],
+  "checker_note": "Opened the source. The figures match and come from the developers."
+ },
+ {
+  "id": "WLD-017",
+  "name": "Towed landing mat for flying boats",
+  "group": "Help with takeoff and range",
+  "what": "In the 1930s Lufthansa mail ships trailed a large cloth sheet behind them. A flying boat taxied onto it, and a crane then lifted the aircraft aboard.",
+  "benefit": "It was part of a regular Atlantic mail service. The sheet acted as a floating ramp, and the ship refuelled and catapulted the aircraft at a weight it could not have lifted from open water.",
+  "use": "Recovering or servicing the aircraft in open sea from a modest ship. A smaller mat could help load cargo or recover uncrewed craft.",
+  "catch": "Needs a moving ship and a crane. We found no records of the wave limits or the accident rate.",
+  "first_test": "Tow a tarpaulin with floats behind a small boat and drive a radio-controlled seaplane model onto it.",
+  "evidence": "A",
+  "evidence_note": "Used in scheduled mail service in the 1930s. The details come from a modern history article.",
+  "rights": "expired",
+  "rights_note": "By age, any patent from that time has ended. We did not search for the patents themselves.",
+  "ready": "now",
+  "when": "ground",
+  "problems": [
+   "P7"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "South Atlantic airmail 1934: catapult ship Westfalen",
+    "url": "https://migflug.com/afterburner/lufthansa-south-atlantic-airmail-1934-catapult-ship-westfalen-dornier-wal/",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened the source. The story matches. No patent was looked up, so expired rests on age alone."
+ },
+ {
+  "id": "WLD-018",
+  "name": "Piggyback launch (Short Mayo Composite)",
+  "group": "Help with takeoff and range",
+  "what": "A lightly loaded flying boat carried a heavily fuelled seaplane into the air on its back and let it go. Britain flew the pair in 1938.",
+  "benefit": "The upper aircraft could take off alone at 15,500 lb (7,031 kg), but was air-launched at 26,800 lb (12,160 kg). It then flew 6,045 miles (9,728 km), a seaplane distance record.",
+  "use": "Shows how much range is lost to the takeoff limit. A small uncrewed aircraft could ride on ours and launch at sea.",
+  "catch": "Two aircraft and two crews for one load, and a risky parting. Better engines and refuelling in flight soon replaced it.",
+  "first_test": "Calculate how far our design could fly if takeoff weight were not the limit. That shows what other takeoff aids are worth.",
+  "evidence": "B",
+  "evidence_note": "Well documented record flight. Weights are from a secondary source.",
+  "rights": "expired",
+  "rights_note": "By age, any patent from that time has ended. We did not search for the patents themselves.",
+  "ready": "watch",
+  "when": "later aircraft",
+  "problems": [
+   "P9"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Short Mayo Composite",
+    "url": "https://en.wikipedia.org/wiki/Short_Mayo_Composite",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened the source. The weights and distance match. No patent was looked up, so expired rests on age alone."
+ },
+ {
+  "id": "WLD-019",
+  "name": "Refuelling a flying boat just after takeoff",
+  "group": "Help with takeoff and range",
+  "what": "The aircraft leaves the water light, then takes on fuel from another aircraft through a hose. Short Empire flying boats did this on Atlantic mail flights in 1939.",
+  "benefit": "The boats were limited to 46,000 lb (21,000 kg) at takeoff, but reached 53,000 lb (24,000 kg) after filling up in the air. Tank and hose weight cut the payload.",
+  "use": "Long over-water ferry flights later on, or uncrewed relief aircraft topped up by a second one.",
+  "catch": "Needs a tanker, trained crews and its own approval. Three converted bombers were needed for one small mail route.",
+  "first_test": "Practise the hose contact with two small uncrewed aircraft in simulation, then with a dangling string in flight.",
+  "evidence": "A",
+  "evidence_note": "Used in service in 1939 and routine in air forces today.",
+  "rights": "expired",
+  "rights_note": "The looped-hose method dates from the 1930s and is out of patent by age. Modern gear may be patented.",
+  "ready": "later",
+  "when": "later aircraft",
+  "problems": [
+   "P9"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Short Empire",
+    "url": "https://en.wikipedia.org/wiki/Short_Empire",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened the source. The description matches."
+ },
+ {
+  "id": "WLD-020",
+  "name": "Refuelling a light aircraft from a moving truck",
+  "group": "Help with takeoff and range",
+  "what": "Two men kept a Cessna 172 flying for 64 days in 1958 and 1959. They winched up a hose from a truck driving along a desert road.",
+  "benefit": "The aircraft stayed up 64 days, 22 hours and 19 minutes and was refuelled more than 128 times, taking about three minutes each. Its engine ran 1,559 hours without stopping.",
+  "use": "Very long engine or sensor trials with an uncrewed test aircraft, topped up from a fast boat or truck.",
+  "catch": "Low, slow flying beside a vehicle is risky. Carbon in the engine cut its power near the end.",
+  "first_test": "Fly a small electric drone over a moving cart and practise picking up a light line automatically.",
+  "evidence": "B",
+  "evidence_note": "Recorded by Guinness World Records and described in detail by AOPA.",
+  "rights": "open",
+  "rights_note": "A published method with nothing to license. Patents on modern hose drones were not checked.",
+  "ready": "soon",
+  "when": "test aircraft",
+  "problems": [],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Endurance test, circa 1958 (AOPA)",
+    "url": "https://www.aopa.org/news-and-media/all-news/2008/march/pilot/endurance-test-circa-1958",
+    "opened": true
+   },
+   {
+    "title": "Longest time flying an aircraft (Guinness)",
+    "url": "https://guinnessworldrecords.com/world-records/63093-longest-time-flying-an-aircraft",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened both sources. 64 days, 22 hours and 19 minutes matches Guinness World Records."
+ },
+ {
+  "id": "WLD-021",
+  "name": "Rocket bottles for takeoff (JATO)",
+  "group": "Help with takeoff and range",
+  "what": "Short-burning rockets fixed to the sides of an aircraft and dropped after use. The US Navy and Coast Guard used them on flying boats from the 1940s.",
+  "benefit": "Each solid bottle gave about 1,000 lb (4.4 kN) for 14 seconds. A Coast Guard pilot recalled that takeoff was about halved. That is experience, not a measured test.",
+  "use": "Rescue from rough or short water, or an overload flight. A modern version could be a burst of battery power instead.",
+  "catch": "Heat, hazardous cargo and training. Cracked propellant could burst a case, and one liquid unit tore loose on landing.",
+  "first_test": "Add a 14-second thrust boost to our water takeoff calculation and see how much distance or weight it buys.",
+  "evidence": "A",
+  "evidence_note": "Widely used in service. The halving figure is one pilot's account.",
+  "rights": "expired",
+  "rights_note": "By age, any patent from that time has ended. We did not search for the patents themselves. Rocket motors are tightly regulated.",
+  "ready": "now",
+  "when": "later aircraft",
+  "problems": [
+   "P9"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "JATO: the early days (Coast Guard Aviation Association)",
+    "url": "https://cgaviationhistory.org/historical-narrative/jato-the-early-days/",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened the source. The thrust and burn time match. Halved takeoff is one pilot's memory. Expired rests on age alone."
+ },
+ {
+  "id": "WLD-022",
+  "name": "Taking off from a towed trailer",
+  "group": "Help with takeoff and range",
+  "what": "A floatplane sits on a trailer pulled down a runway by a pickup truck. Both speed up together and the aircraft lifts off.",
+  "benefit": "One US operator has launched about a dozen pilots a year for some 15 years. In the reported launch the aircraft lifted off at about 70 mph (113 km/h).",
+  "use": "Early flights of an uncrewed scale model with no wheels, or an inland first flight of a hull still waiting for its landing gear.",
+  "catch": "Not a method for an 8-tonne aircraft without serious engineering. Early trailers failed because the aircraft could not steer at the start.",
+  "first_test": "Launch a radio-controlled hull model from a cart with a release at the balance point.",
+  "evidence": "A",
+  "evidence_note": "A regular practice with light floatplanes, reported by a pilots' association.",
+  "rights": "open",
+  "rights_note": "A published method. No patent search was done.",
+  "ready": "now",
+  "when": "test aircraft",
+  "problems": [
+   "P9"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Water lacking, floatplanes launch from trailer (AOPA)",
+    "url": "https://www.aopa.org/news-and-media/all-news/2014/april/24/floatplane-trailer-takeoff",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened the source. It says about a dozen pilots a year, which the card counts as launches. Wording corrected."
+ },
+ {
+  "id": "WLD-023",
+  "name": "Towed cargo glider",
+  "group": "Help with takeoff and range",
+  "what": "An engine-less cargo aircraft is pulled on a rope behind a powered one. Armies did it in the 1940s, and a US start-up wants self-flying gliders for freight.",
+  "benefit": "Aerolane claims up to 65% lower cost and two to three times the payload. We found no measured fuel data from its flights. Wake riding by two C-17s reportedly saved a double-digit share of fuel.",
+  "use": "Carrying bulky loads that do not fit the hull, or landing cargo on water where the towing aircraft cannot stop.",
+  "catch": "The towing aircraft needs far more takeoff thrust, which is already our weak point on water. Rules for unpowered freight do not exist yet.",
+  "first_test": "Tow a foam glider behind a radio-controlled aircraft and measure battery use with and without it.",
+  "evidence": "D",
+  "evidence_note": "The large numbers are the company's own projections. No independent test was found.",
+  "rights": "patented",
+  "rights_note": "US 11,952,137 is reported to belong to Edge Logistics, trading as Aerolane, with at least three later patents. We did not read the claims.",
+  "open_route": "A plain fixed-length rope and hook, as used on 1940s military gliders. It leaves out the automatic change of cable length described in the patent.",
+  "ready": "watch",
+  "when": "later aircraft",
+  "problems": [
+   "P9"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Towed cargo gliders (New Atlas)",
+    "url": "https://newatlas.com/aircraft/towed-cargo-gliders",
+    "opened": true
+   },
+   {
+    "title": "US 11,952,137 B2 Aircraft tow system",
+    "url": "https://patents.google.com/patent/US11952137",
+    "opened": false
+   }
+  ],
+  "checker_note": "Opened the article. 65% is the company's claim and no fuel data was found. Patent owner is from a search extract."
+ },
+ {
+  "id": "WLD-024",
+  "name": "Aircraft joined at the wingtips",
+  "group": "Help with takeoff and range",
+  "what": "Two or more aircraft link tips in flight and act as one long wing, which wastes less energy. The US tried it with a bomber and two jet fighters in the early 1950s.",
+  "benefit": "A B-29 reportedly lost only a few percent of its range while carrying two F-84 fighters on its tips with their engines off.",
+  "use": "A lesson for any plan to share lift between aircraft, and a warning for flexible wings and automatic controls.",
+  "catch": "In April 1953 a fighter flipped onto the bomber's wing just after its automatic control was switched on. Everyone aboard both aircraft died.",
+  "first_test": "Study it in simulation only. If tried at all, use foam models with tips that let go under light load.",
+  "evidence": "C",
+  "evidence_note": "Range figure from historical accounts. The fatal accident is well documented.",
+  "rights": "expired",
+  "rights_note": "By age, any patent from that time has ended. We did not search for the patents themselves.",
+  "ready": "watch",
+  "when": "design tool",
+  "problems": [
+   "P4"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Project Tip-Tow (HistoryNet)",
+    "url": "https://historynet.com/project-tip-tow/",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened the source. The range loss and the April 1953 accident match. Expired rests on age alone."
+ },
+ {
+  "id": "WLD-025",
+  "name": "Turning a stranded flying boat into a sailing boat",
+  "group": "Sea survival and using the waves",
+  "what": "In 1925 a US Navy flying boat ran out of fuel short of Hawaii. The crew cut cloth from the lower wing, rigged it as sails and hung floorboards over the side to steer.",
+  "benefit": "They covered about 450 miles (720 km) in roughly nine days and reached Kauai alive. That is an average of nearly 2 knots (our calculation).",
+  "use": "Our fallback after fuel loss at sea: a small stowed sail or kite, side boards and fixing points planned in from the start.",
+  "catch": "It is slow and needs a hull that stays dry for days. Modern crews would normally wait for rescue with a beacon.",
+  "first_test": "Fit a sail and side boards to our floating scale model and see which way it can be steered in wind.",
+  "evidence": "B",
+  "evidence_note": "A well recorded Navy event. The details come from a history article, not the Navy's own report.",
+  "rights": "open",
+  "rights_note": "A historical method, nothing to license.",
+  "ready": "now",
+  "when": "first aircraft",
+  "problems": [
+   "P3"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "PN-9 flying boat: the 1925 flight that sailed to Hawaii",
+    "url": "https://migflug.com/afterburner/pn-9-flying-boat-1925-john-rodgers-sailed-to-hawaii-kauai/",
+    "opened": true
+   },
+   {
+    "title": "Ten days lost at sea (US Naval Institute)",
+    "url": "https://www.usni.org/magazines/naval-history/2019/february/ten-days-lost-sea-first-flight-and-voyage-hawaii",
+    "opened": false
+   }
+  ],
+  "checker_note": "Opened the source. The story matches."
+ },
+ {
+  "id": "WLD-026",
+  "name": "Towing kite for ships",
+  "group": "Sea survival and using the waves",
+  "what": "A large steerable kite flies high ahead of a ship, where the wind is stronger, and pulls it along. SkySails fitted kites of 160 square metres to a few ships.",
+  "benefit": "A European project estimated savings of about 5.5% of yearly fuel on windy routes. The maker advertised 10 to 35%.",
+  "use": "Emergency propulsion for a drifting aircraft. A kite packs smaller than a sail and needs no mast.",
+  "catch": "Sold poorly, and the first company went bankrupt in 2016. Launching a kite from a wet, rolling hull is hard.",
+  "first_test": "Tow a small boat with a sport kite and record the pull and direction for a given wind.",
+  "evidence": "C",
+  "evidence_note": "The project estimate involved the developer. A search extract of its page gives about 5% on a mixed route and 10 to 12% on favourable ones.",
+  "rights": "mixed",
+  "rights_note": "Kites themselves are free to use. Automatic launch and control systems may be patented; not checked.",
+  "open_route": "A hand-flown sport or rescue kite with a simple bridle, which leaves out the automatic launch and control pod.",
+  "ready": "soon",
+  "when": "later aircraft",
+  "problems": [],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "SkySails",
+    "url": "https://en.wikipedia.org/wiki/SkySails",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened the source; 5.5% matches. A search extract of the EU project gives 5% on a mixed route and 10 to 12% on good ones."
+ },
+ {
+  "id": "WLD-027",
+  "name": "Bow foils that turn waves into thrust",
+  "group": "Sea survival and using the waves",
+  "what": "Small underwater wings at a ship's bow. As waves lift and drop the bow, the foils flap like a tail, pushing the ship forward and softening its motion.",
+  "benefit": "The maker, Wavefoil, reported 9% less fuel over six months on a 45 m Faroe Islands ferry. No independent check was found.",
+  "use": "Slow travel or station keeping at sea without engines, and a calmer ride while floating with the doors open.",
+  "catch": "In calm water the foils only add drag, so they must retract. They could be torn off in a landing.",
+  "first_test": "Fix a spring-hinged foil under the bow of a floating model and see if waves alone push it forward.",
+  "evidence": "C",
+  "evidence_note": "The 9% was stated by the maker's chief executive. The Southampton tank tests were not opened.",
+  "rights": "unknown",
+  "rights_note": "Described as patent pending in 2019 and 2020. Current status was not checked.",
+  "open_route": "A fixed or hand-lowered flapping foil without the retracting module. Older wave-powered boat work needs to be found and dated.",
+  "ready": "soon",
+  "when": "later aircraft",
+  "problems": [],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "Bow foil operational results reveal fuel savings (The Motorship)",
+    "url": "https://www.motorship.com/news/energy-saving-devices/bow-foil-operational-results-reveal-fuel-savings/",
+    "opened": true
+   },
+   {
+    "title": "Evaluation of bow foils using model tests (Southampton)",
+    "url": "https://eprints.soton.ac.uk/456692/",
+    "opened": false
+   }
+  ],
+  "checker_note": "Opened the article and updated its link. The 9% is a statement by the company's chief executive."
+ },
+ {
+  "id": "WLD-028",
+  "name": "Oil film that calms breaking waves",
+  "group": "Sea survival and using the waves",
+  "what": "A few litres of fish or plant oil spread into a film one molecule thick or so. The film smooths the small ripples that wind grips, so fewer waves break.",
+  "benefit": "In an 1883 rescue about 5 gallons (19 litres) of fish oil reportedly calmed breakers within 20 minutes, after oily bilge water did little. In a modern tank, a film stopped wind of about 6 m/s from raising new waves.",
+  "use": "Last-resort help for boarding a raft or landing beside a ship in trouble.",
+  "catch": "It does not flatten long swell: long waves in the tank grew the same with or without oil. Releasing oil is restricted by law in most waters.",
+  "first_test": "In a small test tank with a fan, add one drop of cooking oil and film the ripples before and after.",
+  "evidence": "B",
+  "evidence_note": "Independent tank measurements support ripple damping. The storm effect rests mainly on one historical account.",
+  "rights": "open",
+  "rights_note": "The 2019 research article is CC BY 4.0. The method is centuries old.",
+  "ready": "now",
+  "when": "first aircraft",
+  "problems": [
+   "P5"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Wave damping by thin fish oil films (Ocean Science, 2019)",
+    "url": "https://os.copernicus.org/articles/15/725/2019/",
+    "opened": true
+   },
+   {
+    "title": "Analysis of 1883 sea rescue (Scripps)",
+    "url": "https://scripps.ucsd.edu/news/research-highlight-analysis-1883-sea-rescue-leads-new-understanding-wave-energy",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened both sources. Fish oil worked in 1883, oily bilge water did not, and long waves were not reduced. Wording corrected."
+ },
+ {
+  "id": "WLD-029",
+  "name": "Bubble curtain that breaks waves",
+  "group": "Sea survival and using the waves",
+  "what": "A pipe on the seabed releases air. The rising bubbles drag water up, making a surface current that can trip incoming waves.",
+  "benefit": "Tests at the University of Minnesota in the 1950s showed that it does weaken waves, and the power needed rises with wave length. A 1968 analysis called the air needed for real waves extreme.",
+  "use": "Possibly calming short chop at a small dock. A floating barrier is likely to be cheaper.",
+  "catch": "It works on short waves only, and the compressors are large. The power bill rules it out for a whole landing area.",
+  "first_test": "Lay a pierced garden hose with a pump in a pool and measure how much smaller the ripples are behind it.",
+  "evidence": "C",
+  "evidence_note": "The two main reports are known only from abstracts. A tank study we read, using water jets instead of air, cut short waves but let long ones pass.",
+  "rights": "expired",
+  "rights_note": "By age, any patent from that time has ended. We did not search for the patents themselves.",
+  "ready": "watch",
+  "when": "ground",
+  "problems": [],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Experimental studies of pneumatic and hydraulic breakwaters",
+    "url": "https://conservancy.umn.edu/items/a854843d-9db5-449b-a898-1a5e0b1f434d",
+    "opened": false
+   },
+   {
+    "title": "The theory and design of bubble breakwaters",
+    "url": "https://trid.trb.org/View/10686",
+    "opened": false
+   },
+   {
+    "title": "Williams and Wiegel, wind waves and a hydraulic breakwater",
+    "url": "https://icce-ojs-tamu.tdl.org/icce/article/download/2278/1969/10030",
+    "opened": true
+   }
+  ],
+  "checker_note": "The two cited reports would not open. Opened a related tank study of surface water jets, which let long waves pass. Added."
+ },
+ {
+  "id": "WLD-030",
+  "name": "Slippery polymer fed under the hull",
+  "group": "Sea survival and using the waves",
+  "what": "A tiny amount of very long molecules, much like fish slime, is released into the water beside the hull. It calms the swirls that cause friction.",
+  "benefit": "On a 12.9 m plate in a US Navy water tunnel, local skin friction fell by up to 65% on a smooth surface. The effect faded with distance and speed, and vanished on a rough one at 20 m/s.",
+  "use": "A short burst while the hull is hardest to pull through the water on takeoff.",
+  "catch": "It must be mixed and carried, and it breaks down quickly at speed. Releasing it into the sea needs environmental approval. Spray and wave drag stay the same.",
+  "first_test": "Tow a flat plate with and without a little food-grade polymer in the water and compare the pull.",
+  "evidence": "B",
+  "evidence_note": "Large university experiments in a US Navy facility. The percentages come from the abstract of a conference talk.",
+  "rights": "mixed",
+  "rights_note": "Common polymers such as polyethylene oxide are sold freely. Some injection patents exist and were not checked.",
+  "open_route": "Simple slot injection of plain polymer solution as published by the US Navy and universities since the 1960s.",
+  "ready": "later",
+  "when": "test aircraft",
+  "problems": [
+   "P2",
+   "P9"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Drag-reducing polymers over a rough wall (APS talk, 2008)",
+    "url": "https://meetings-archive.aps.org/dfd/2008/ba/3/",
+    "opened": true
+   },
+   {
+    "title": "Friction reduction from wall-injected polymer solutions (J. Fluid Mech. 2009)",
+    "url": "https://www.cambridge.org/core/product/DF789EDACA64FFEEC7A6386C3A23EC58",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened the source. 65% on smooth and 75% on rough surfaces are the best local values, not a whole hull."
+ },
+ {
+  "id": "WLD-031",
+  "name": "Riding the air over waves like a pelican",
+  "group": "Free energy from the air",
+  "what": "Sea swell pushes up the air in front of each wave. Pelicans glide along that moving slope and hardly flap.",
+  "benefit": "A 2021 model estimated 60 to 70% less energy than flying low over flat water, for 2 m waves and flight about 2 m up. No one measured the birds or a drone doing it.",
+  "use": "Small uncrewed scouts that patrol along swell. It is far too low for a crewed 8-tonne aircraft.",
+  "catch": "Needs flight within a couple of metres of moving waves. One late correction means a crash.",
+  "first_test": "Fly a small foam glider with a laser height sensor along a beach swell line and log its battery use.",
+  "evidence": "C",
+  "evidence_note": "A single theoretical model. The paper also says up to 100% could be offset in slightly bigger swell, still from the model.",
+  "rights": "open",
+  "rights_note": "The method is published science. The licence of the paper was not confirmed.",
+  "ready": "later",
+  "when": "test aircraft",
+  "problems": [],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "The wave beneath their wings (Scripps)",
+    "url": "https://scripps.ucsd.edu/news/wave-beneath-their-wings",
+    "opened": true
+   },
+   {
+    "title": "Wave-slope soaring of the brown pelican",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7983403",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened the paper this time. 60 to 70% is confirmed and is compared with flying low, not high. It is only a model."
+ },
+ {
+  "id": "WLD-032",
+  "name": "Dynamic soaring like an albatross",
+  "group": "Free energy from the air",
+  "what": "Wind is slower near the sea than a few metres up. By looping between the two layers, an albatross gains speed and crosses oceans with little flapping.",
+  "benefit": "A 2025 paper tested its wind-sensing and steering parts in real flights and full loops in simulation. It says full self-flown dynamic soaring has not yet been shown on a real aircraft.",
+  "use": "Ocean scouts and wave or weather drones launched from our aircraft. It will not power the aircraft itself.",
+  "catch": "Needs steady wind, sharp banked turns close to the water and strong small wings.",
+  "first_test": "Run the published method in a free flight simulator with wind records for our waters.",
+  "evidence": "C",
+  "evidence_note": "One research group. Key parts were flown, but the full energy gain was only simulated.",
+  "rights": "unknown",
+  "rights_note": "The paper is on arXiv under its standard licence. No code link was found.",
+  "open_route": "Write our own controller from the published equations and run it on ArduPilot, which is open source.",
+  "ready": "later",
+  "when": "test aircraft",
+  "problems": [],
+  "ai_or_printing": "ai",
+  "sources": [
+   {
+    "title": "Robust optimization-based autonomous dynamic soaring",
+    "url": "https://arxiv.org/abs/2512.06610",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened the source. It says full self-flown soaring has not yet been shown on a real aircraft."
+ },
+ {
+  "id": "WLD-033",
+  "name": "ArduSoar: free autopilot that rides thermals",
+  "group": "Free energy from the air",
+  "what": "A feature of the ArduPilot drone autopilot. When it senses rising air it stops the motor, circles to climb, and then glides on.",
+  "benefit": "Its Microsoft Research authors flew it on small gliders and report that it worked even in poor, windy conditions. They give no simple figure for the time gained.",
+  "use": "Longer flights for uncrewed scouts and survey models, at no extra hardware cost.",
+  "catch": "Suits light gliders with an airspeed sensor. A loaded cargo aircraft gains almost nothing.",
+  "first_test": "Switch it on in a cheap foam glider and compare flight time over ten flights with it on and off.",
+  "evidence": "C",
+  "evidence_note": "Flight tests by its own developers. It is included in a widely used autopilot.",
+  "rights": "open",
+  "rights_note": "ArduPilot is released under the GPLv3 licence, which requires sharing changes to the code you distribute.",
+  "ready": "now",
+  "when": "test aircraft",
+  "problems": [],
+  "ai_or_printing": "ai",
+  "sources": [
+   {
+    "title": "ArduSoar: an open-source thermalling controller",
+    "url": "https://arxiv.org/abs/1802.08215",
+    "opened": true
+   },
+   {
+    "title": "ArduPilot soaring guide",
+    "url": "https://ardupilot.org/plane/docs/soaring.html",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened the source. The description and open licence match."
+ },
+ {
+  "id": "WLD-034",
+  "name": "Glider that taught itself to soar",
+  "group": "Free energy from the air",
+  "what": "Researchers let a 2 m glider learn from trial and error in real air how to bank inside rising currents. This is reinforcement learning, a kind of AI.",
+  "benefit": "After about 15 days of flying, the learned method climbed 0.35 m/s faster (median) than random banking, over repeated 3-minute trials.",
+  "use": "A recipe for letting small uncrewed models learn hard tasks, such as handling gusts near the water, from short real flights.",
+  "catch": "It was compared with random control, not with a good pilot or a normal soaring program. A learned controller is hard to certify.",
+  "first_test": "Repeat the method in simulation against ArduSoar, so that the comparison is a fair one.",
+  "evidence": "C",
+  "evidence_note": "One peer-reviewed study in Nature with clear statistics. We read the paper.",
+  "rights": "unknown",
+  "rights_note": "The paper is public through the US science foundation. We did not find or check a code licence.",
+  "open_route": "Rebuild the simple learning table described in the paper on ArduPilot, using our own code.",
+  "ready": "later",
+  "when": "test aircraft",
+  "problems": [],
+  "ai_or_printing": "ai",
+  "sources": [
+   {
+    "title": "Glider soaring via reinforcement learning in the field",
+    "url": "https://par.nsf.gov/servlets/purl/10078615",
+    "opened": true
+   },
+   {
+    "title": "Physicists train robotic gliders to soar like birds (Salk)",
+    "url": "https://www.salk.edu/news-release/physicists-train-robotic-gliders-to-soar-like-birds/",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened the source. The figures match and come from one research group."
+ },
+ {
+  "id": "WLD-035",
+  "name": "Collecting water from engine exhaust",
+  "group": "Water and heat from the engines",
+  "what": "Burning fuel makes water vapour. In the 1920s US airships cooled their exhaust in thin tubes to collect it as ballast, so they did not have to release helium.",
+  "benefit": "The US Bureau of Standards collected water equal to 92.5% of the fuel's weight in a 90-hour ground test, and 79% on average in flight.",
+  "use": "Emergency drinking water, or water for rinsing engines. A small unit on one exhaust would be enough.",
+  "catch": "Our turboprops use far more air per kilogram of fuel, so the vapour is thinner and harder to condense. The cooler adds drag and weight. The water needs cleaning.",
+  "first_test": "Run exhaust from a small engine through a finned tube in a cold airstream and weigh the water.",
+  "evidence": "B",
+  "evidence_note": "Careful government measurements, on piston engines only. We read the full report.",
+  "rights": "expired",
+  "rights_note": "US government report. Patents of the period have ended by age.",
+  "ready": "later",
+  "when": "later aircraft",
+  "problems": [],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Condensation of water from engine exhaust for airship ballasting (NBS T293)",
+    "url": "https://nvlpubs.nist.gov/nistpubs/nbstechnologic/nbstechnologicpaperT293.pdf",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened the full report. 92.5% on the ground and 79% in flight match."
+ },
+ {
+  "id": "WLD-036",
+  "name": "Ceramic tubes that drink water from exhaust",
+  "group": "Water and heat from the engines",
+  "what": "Tubes with pores so fine that water vapour turns to liquid inside them, even when the exhaust is still warm. The pores also keep out much of the dirt.",
+  "benefit": "Oak Ridge National Laboratory reports recovering 65 to 85% of the water in exhaust. A US energy department sheet gives only 40 to 45% for related ceramic tubes in factory flue gas.",
+  "use": "Drinking water at a remote base from the ground generator, and perhaps later on board.",
+  "catch": "Soot can clog the pores, and the ceramic is brittle. The quoted range comes without test details in what we could open.",
+  "first_test": "Pass moist warm air through a small porous ceramic filter tube and weigh the water that comes through.",
+  "evidence": "C",
+  "evidence_note": "Reported by the laboratory that developed it. We did not find an outside check.",
+  "rights": "patented",
+  "rights_note": "US 8,511,072, UT-Battelle, filed March 2011, granted August 2013 and extended by 309 days. US 9,394,672 also came up. Claims were not read.",
+  "open_route": "The 1920s finned-tube cooler from the US Bureau of Standards. It condenses water on cold metal and uses no porous membrane.",
+  "ready": "later",
+  "when": "ground",
+  "problems": [],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Turning diesel fuel into drinking water (US Department of Energy)",
+    "url": "https://science.osti.gov/Science-Features/News-Archive/Featured-Articles/2011/06-23-11",
+    "opened": true
+   },
+   {
+    "title": "Military H2O from diesel (Oak Ridge)",
+    "url": "https://www.ornl.gov/news/military-h2o-diesel",
+    "opened": true
+   },
+   {
+    "title": "US Department of Energy, water recovery membranes",
+    "url": "https://www1.eere.energy.gov/manufacturing/industries_technologies/imf/pdfs/advanced_membrane_separation.pdf",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened the first page of the patent. An energy department sheet gives only 40 to 45% for related tubes. Both added."
+ },
+ {
+  "id": "WLD-037",
+  "name": "Free-piston Stirling generator",
+  "group": "Water and heat from the engines",
+  "what": "A sealed engine that turns any steady heat into electricity. Gas moves a piston back and forth on springs or a gas film, so nothing rubs and nothing needs oil.",
+  "benefit": "NASA Glenn reports that three units have each passed 17 years of running. The best small units turned over 33.5% of heat into electricity.",
+  "use": "A quiet standby generator that can burn kerosene, hydrogen or anything else, for pumps and radios after an engine failure.",
+  "catch": "Heavy for its power, and it needs a large cooler. The long-life units make only tens of watts.",
+  "first_test": "Compare the weight of a Stirling unit per kilowatt-hour with our separate emergency battery for a 24-hour drift at sea.",
+  "evidence": "B",
+  "evidence_note": "Long-running NASA tests of hardware built by contractors. The tests were on the ground, not in an aircraft.",
+  "rights": "mixed",
+  "rights_note": "The basic Stirling cycle is public. Particular converters may be patented; not checked.",
+  "open_route": "Older free-piston designs from the 1960s and 1970s, plus NASA's public reports. A patent check on seals and springs is still needed.",
+  "ready": "soon",
+  "when": "later aircraft",
+  "problems": [
+   "P10"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Update on Stirling research at NASA Glenn (2025)",
+    "url": "https://ntrs.nasa.gov/api/citations/20250003224/downloads/Stang_PPR_StirlingUpdate_NETS2025_20250003224.pdf",
+    "opened": true
+   },
+   {
+    "title": "Stirling convertor testing at NASA Glenn",
+    "url": "https://ntrs.nasa.gov/citations/20120016063",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened both sources. 17 years and 33.5% match. The statement about electric heaters was not confirmed."
+ },
+ {
+  "id": "WLD-038",
+  "name": "Moving heat with sound (NASA TREES)",
+  "group": "Water and heat from the engines",
+  "what": "Strong sound waves in a pipe of helium can pump heat from one place to another. There are no pumps and almost no moving parts.",
+  "benefit": "In a NASA laboratory rig the sound still held a 29 degree C gap between hot and cold ends after a 10 m pipe, against 34 degrees with a 0.2 m pipe.",
+  "use": "Carrying waste heat from motors or electronics to where it helps, such as an icy wing edge.",
+  "catch": "Early laboratory work. Pipes hold high-pressure helium, and overall efficiency on an aircraft is not shown.",
+  "first_test": "Build a small sound-driven cooler from a loudspeaker and a printed tube, and log the temperature at each end.",
+  "evidence": "C",
+  "evidence_note": "Measured by NASA on its own rig. We read the 2025 paper.",
+  "rights": "patented",
+  "rights_note": "NASA lists US 10,507,934 and US 11,371,431 for this family, available for licence. Claims were not read.",
+  "open_route": "Ordinary sealed heat pipes, invented decades ago, do the same job with no sound source. Compare them first.",
+  "ready": "watch",
+  "when": "later aircraft",
+  "problems": [
+   "P10"
+  ],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "Thermal Recovery Exergy Efficient System (NASA, 2025)",
+    "url": "https://ntrs.nasa.gov/api/citations/20240015017/downloads/Rodriguez_Paper_TREES_2025SciTech_20240015017_3.pdf",
+    "opened": true
+   },
+   {
+    "title": "NASA licence listing LEW-TOPS-110",
+    "url": "https://technology.nasa.gov/patent/LEW-TOPS-110",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened both sources. The gaps of 29 and 34 degrees and the patent numbers match."
+ },
+ {
+  "id": "WLD-039",
+  "name": "Tesla bladeless turbine",
+  "group": "Water and heat from the engines",
+  "what": "A stack of smooth discs. Gas spirals between them and drags them round by friction, so no blades are needed. Nikola Tesla patented it in 1913.",
+  "benefit": "Theory and fans promise 80% efficiency or more. A review of published tests lists about 25% for one, 36.5% for a tiny one and 36 to 41% for the well-known work by Rice.",
+  "use": "Not for main power. It may suit small dirty-water pumps, where simple flat discs resist grit.",
+  "catch": "Most of the loss happens at the nozzles that feed the discs. Discs turning very fast can also warp or burst.",
+  "first_test": "Print a small disc turbine or pump and measure shaft power against air power.",
+  "evidence": "X",
+  "evidence_note": "Independent experiments fall far below the very high efficiency that is often repeated.",
+  "rights": "expired",
+  "rights_note": "Tesla's own 1913 patent ended long ago. The Berkeley thesis may be copied for study only.",
+  "ready": "watch",
+  "when": "design tool",
+  "problems": [],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "Design and fabrication of cm-scale Tesla turbines (Berkeley)",
+    "url": "https://www2.eecs.berkeley.edu/Pubs/TechRpts/2015/EECS-2015-161.pdf",
+    "opened": true
+   },
+   {
+    "title": "Review of Tesla turbine research (Eng, MDPI)",
+    "url": "https://www.mdpi.com/2673-4117/7/1/30",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened the thesis and a review listing tests at 25 to 41%. The blocked Genoa link was replaced. Grade X stands."
+ },
+ {
+  "id": "WLD-040",
+  "name": "Vortex tube cooler",
+  "group": "Water and heat from the engines",
+  "what": "A plain tube with no moving parts. Compressed air blown in sideways spins and splits into a cold stream and a hot stream.",
+  "benefit": "Factories use it for spot cooling. An Oxford study measured less than 0.1 unit of cooling for each unit of work, while a normal refrigerator gives several units (our comparison).",
+  "use": "Emergency cooling of a hot electronics box or battery, using air already compressed by the engine.",
+  "catch": "Very wasteful, so only for short or rare use. It is noisy.",
+  "first_test": "Buy or print a small tube, feed it from a workshop compressor and log the cold air temperature.",
+  "evidence": "B",
+  "evidence_note": "Independent university measurements with full design details published.",
+  "rights": "expired",
+  "rights_note": "The 1930s invention is long out of patent. The Oxford paper is CC BY-NC-ND 4.0, so its text and drawings may not be sold or altered.",
+  "ready": "now",
+  "when": "ground",
+  "problems": [
+   "P10"
+  ],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "Performance characteristics of a divergent vortex tube (Oxford)",
+    "url": "https://ora.ox.ac.uk/objects/uuid:12fb7661-8430-4089-85b2-84f87eaa2bab",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened the source. The best measured value was 0.097, so less than 0.1 is right. Licence found and added."
+ },
+ {
+  "id": "WLD-041",
+  "name": "Magnetic gears that never touch",
+  "group": "Water and heat from the engines",
+  "what": "Gear wheels with magnets instead of teeth. They pass on turning force through a gap, so there is no wear and no oil, and they slip safely when overloaded.",
+  "benefit": "NASA's second prototype measured 83 to 90% efficiency at only 8% of full load. A later prototype measured over 98.7% at higher load.",
+  "use": "Quiet, sealed drives for electric motors, or for a water rudder that must not jam when it hits something.",
+  "catch": "Heavier than toothed gears for the same force, with costly magnets. Steel debris sticks to them.",
+  "first_test": "Print a small gear with set-in magnets and measure the force at which it slips.",
+  "evidence": "C",
+  "evidence_note": "NASA's tests of its own prototypes, with a careful error estimate. No outside test was found.",
+  "rights": "unknown",
+  "rights_note": "NASA reports are public. Patents on particular gear layouts were not checked.",
+  "open_route": "Follow the published NASA prototype papers, after checking that the basic ring layout is out of patent.",
+  "ready": "later",
+  "when": "later aircraft",
+  "problems": [
+   "P10"
+  ],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "Dynamic testing of a high-specific-torque magnetic gear",
+    "url": "https://ntrs.nasa.gov/citations/20190026647",
+    "opened": true
+   },
+   {
+    "title": "Results of NASA's magnetic gear program to date",
+    "url": "https://ntrs.nasa.gov/citations/20190033112",
+    "opened": true
+   },
+   {
+    "title": "High speed testing of a magnetic gear (NASA Glenn, 2019)",
+    "url": "https://ntrs.nasa.gov/api/citations/20190032574/downloads/20190032574.pdf",
+    "opened": true
+   }
+  ],
+  "checker_note": "Out of date. A later NASA prototype was measured at over 98.7%. Corrected and source added."
+ },
+ {
+  "id": "WLD-042",
+  "name": "Printed ring that blocks sound but not air",
+  "group": "Quiet and ice-free",
+  "what": "A plastic ring with spiral channels around an open centre. Sound through the channels comes out of step with sound in the middle, and the two cancel.",
+  "benefit": "Boston University reported that a 3D-printed ring blocked 94% of a loudspeaker tone at the end of a pipe with about 60% of the opening clear. In 2026 it used AI to design shapes covering over 830 Hz of tones.",
+  "use": "Quieter cabin air vents, cooling fans or intakes, without choking the flow.",
+  "catch": "The first ring works on a narrow band of tones. Real fans and propellers make many. Fast airflow was not part of the reported test.",
+  "first_test": "Print one ring for a computer fan's main tone and record the sound with and without it.",
+  "evidence": "C",
+  "evidence_note": "Reported by the inventors from a laboratory pipe test.",
+  "rights": "patented",
+  "rights_note": "US 10,947,876, Boston University, filed August 2019 by search extract, with later patents 11,846,217 and 12,352,190. Claims were not read.",
+  "open_route": "Side chambers tuned to one tone (Helmholtz or quarter-wave), textbook acoustics for over a century. They leave out the ring of spiral channels.",
+  "ready": "soon",
+  "when": "first aircraft",
+  "problems": [],
+  "ai_or_printing": "both",
+  "sources": [
+   {
+    "title": "Making the world a lot quieter (Boston University)",
+    "url": "https://www.bu.edu/eng/2019/02/28/making-the-world-a-lot-quieter/",
+    "opened": true
+   },
+   {
+    "title": "US 10,947,876 B2",
+    "url": "https://patents.google.com/patent/US10947876",
+    "opened": false
+   },
+   {
+    "title": "A new way to design silence (Boston University, 2026)",
+    "url": "https://www.bu.edu/photonics/2026/09/24/a-new-way-to-design-silence/",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened the sources. 94% matches for one tone. Newer versions cover more tones. No test with fan airflow was found."
+ },
+ {
+  "id": "WLD-043",
+  "name": "Rubber skin that kicks ice off (EESS)",
+  "group": "Quiet and ice-free",
+  "what": "Flat copper strips sit in pairs inside a rubber sheet on the wing edge. A sudden pulse of current throws them apart and shatters the ice.",
+  "benefit": "Its NASA inventor said it uses a thousandth of the power of electric heating. NASA's 1990 tunnel trials tested eight pulse and air systems for power, leftover ice and size of ice pieces.",
+  "use": "Ice protection for wings, tail and booms without large electric heaters or hot engine air.",
+  "catch": "Some ice stays, and thrown pieces can hit propellers or tails. A later patent says that the first design suffered from cracked conductors.",
+  "first_test": "Mount copper tape in silicone on a printed wing edge, freeze it and fire it from a safe low-energy capacitor.",
+  "evidence": "C",
+  "evidence_note": "The power claim is the inventor's. We read only the abstract of NASA's comparison test.",
+  "rights": "expired",
+  "rights_note": "US 4,690,353, NASA, filed 1985 and granted 1987, so it has ended by age. Later patents such as US 4,875,644 and 4,982,121 should be checked.",
+  "ready": "soon",
+  "when": "later aircraft",
+  "problems": [
+   "P10"
+  ],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "Breaking the ice (NASA Spinoff)",
+    "url": "https://ntrs.nasa.gov/citations/20020087657",
+    "opened": true
+   },
+   {
+    "title": "Advanced ice protection systems test, NASA Lewis",
+    "url": "https://ntrs.nasa.gov/citations/19910013870",
+    "opened": true
+   },
+   {
+    "title": "US 4,690,353",
+    "url": "https://patents.justia.com/patent/4690353",
+    "opened": false
+   },
+   {
+    "title": "NASA record of US 4,690,353",
+    "url": "https://ntrs.nasa.gov/citations/19870019400",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened the NASA pages. A thousandth of the power is the inventor's claim. The patent filing date was not rechecked."
+ },
+ {
+  "id": "WLD-044",
+  "name": "Oily slippery coatings that shed ice",
+  "group": "Quiet and ice-free",
+  "what": "A porous or rubbery coating soaked with oil, copied from the slick rim of the pitcher plant. Ice cannot grip the liquid layer well.",
+  "benefit": "One 2019 study measured ice grip rising only from 29 to 41 kPa over 20 freeze cycles, against over 60 kPa for plain rubber. A review, not opened, is said to report a jump from about 60 to 700 kPa.",
+  "use": "Areas that are hard to heat, such as struts, antennas and float edges, as a helper to a proper system.",
+  "catch": "The oil is used up, and rain and salt spray wear it away. It does not replace certified ice protection.",
+  "first_test": "Coat printed samples, freeze water on them, and measure the pull-off force after 1, 10 and 50 cycles and a salt soak.",
+  "evidence": "C",
+  "evidence_note": "Several laboratories measured it, but results differ widely and few tests used an icing tunnel.",
+  "rights": "unknown",
+  "rights_note": "The 2019 recipe paper is CC BY. Patents on oil-soaked surfaces exist and were not checked.",
+  "open_route": "Fluid seeping from a porous wing edge, the older weeping-wing method. It needs no special surface. Dates of any live patents should be checked.",
+  "ready": "later",
+  "when": "test aircraft",
+  "problems": [
+   "P8"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Slippery silicone coating for icing (Coatings, 2019)",
+    "url": "https://www.mdpi.com/2079-6412/9/10/602/html",
+    "opened": true
+   },
+   {
+    "title": "Review of icephobic durability",
+    "url": "https://par.nsf.gov/servlets/purl/10207426",
+    "opened": false
+   }
+  ],
+  "checker_note": "Opened the 2019 paper. 29 to 41 kPa against 61 kPa matches. The 700 kPa figure was not confirmed, now stated."
+ },
+ {
+  "id": "WLD-045",
+  "name": "Shaking ice off with piezo crystals",
+  "group": "Quiet and ice-free",
+  "what": "Small crystals glued inside the skin vibrate when a voltage is applied. At the right pitch the skin shivers and cracks the ice loose.",
+  "benefit": "On small spinning blades in an icing tunnel, it used about 32 kW per square metre against 39 to 43 kW for heating. That is at most 25% less, and the authors doubted it was worth the complexity.",
+  "use": "Low-power ice protection for an electric or hybrid version, where every kilowatt counts.",
+  "catch": "Each panel must be tuned. Repeated shaking may tire the skin, a special worry for printed metal. A 2024 test at -16 degrees C found the crystals' own heat gave little extra help.",
+  "first_test": "Glue a cheap piezo disc to a frozen metal plate, sweep the pitch and film when the ice lets go.",
+  "evidence": "C",
+  "evidence_note": "One university's 2021 icing tunnel test and a 2024 bench study, both read. Much larger savings quoted from bench tests were not confirmed.",
+  "rights": "mixed",
+  "rights_note": "Early piezo de-icing patents, such as US 4,545,553 from the 1980s, have ended by age. Newer ones exist.",
+  "open_route": "Start from the expired 1980s piezo patents and avoid the newer tuning methods until a lawyer has read them.",
+  "ready": "later",
+  "when": "later aircraft",
+  "problems": [
+   "P8",
+   "P10"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Piezoelectric stack heating and aircraft de-icing (ICAS, 2024)",
+    "url": "https://www.icas.org/icas_archive/icas2024/data/papers/icas2024_0279_paper.pdf",
+    "opened": true
+   },
+   {
+    "title": "Piezoelectric de-icing of rotor blades (Applied Sciences, 2021)",
+    "url": "https://www.mdpi.com/2076-3417/11/21/9869",
+    "opened": true
+   }
+  ],
+  "checker_note": "The old comparison mixed two unlike tests and was removed. An icing tunnel test shows at most 25% less power."
+ },
+ {
+  "id": "WLD-046",
+  "name": "Inflatable wing that opens in flight",
+  "group": "Soft, floating and shape-changing craft",
+  "what": "A fabric wing packed into a small space and filled with gas in moments. Goodyear flew a whole inflatable aeroplane in the 1950s.",
+  "benefit": "NASA flew a small craft with one in 2001. It inflated in flight three times, stayed steady, and made lift like a stiff wing of the same size.",
+  "use": "Emergency floats, a rescue raft wing, or small scouts packed in a cargo box. The same fabric know-how helps with flotation bags.",
+  "catch": "It needs constant pressure, and it bends and can buckle under heavy load. Holes, sun and salt age the fabric.",
+  "first_test": "Sew a small ripstop wing with inner walls, inflate it with a bike pump and hang weights until it folds.",
+  "evidence": "B",
+  "evidence_note": "Measured in flight by NASA at small scale (15 to 25 lb class). We read the abstract.",
+  "rights": "open",
+  "rights_note": "NASA report, public use permitted. Patents on modern inflatable wings were not checked.",
+  "ready": "soon",
+  "when": "test aircraft",
+  "problems": [
+   "P3"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Ground and flight evaluation of an inflatable-winged aircraft",
+    "url": "https://ntrs.nasa.gov/citations/20020039162",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened the abstract. Three inflations in flight match."
+ },
+ {
+  "id": "WLD-047",
+  "name": "Phoenix: flying by getting heavier and lighter",
+  "group": "Soft, floating and shape-changing craft",
+  "what": "A helium-filled craft that pumps in air to sink and releases it to rise. Its wings turn the up and down movement into forward flight, with no propeller.",
+  "benefit": "The 15 m prototype flew repeatedly over 120 m indoors in Portsmouth in March 2019, under automatic control. Endurance claims have not been shown.",
+  "use": "A long-staying radio relay above a disaster area, fed by solar cells. It also shows how underwater gliders work.",
+  "catch": "Very slow, bulky and easily blown about. It cannot carry useful cargo.",
+  "first_test": "Build a small underwater version in a pool: a printed glider that changes weight with a syringe.",
+  "evidence": "C",
+  "evidence_note": "Announced by the project team. Indoor flights only, with no published speed or energy data found.",
+  "rights": "unknown",
+  "rights_note": "Partly paid for by UK public money. Patents and data rights were not checked.",
+  "open_route": "Underwater gliders have used the same principle for decades and are widely published. Build from that work.",
+  "ready": "watch",
+  "when": "later aircraft",
+  "problems": [],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "UK team trials new ultra-endurance air vehicle",
+    "url": "https://uhi.ac.uk/en/media/news-archive/2019/uk-team-trials-new-ultra-endurance-air-vehicle.html",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened the source. The description matches and is the developers' account."
+ },
+ {
+  "id": "WLD-048",
+  "name": "Airlander 10 hybrid airship",
+  "group": "Soft, floating and shape-changing craft",
+  "what": "A huge craft that gets part of its lift from helium and part from its wing-like shape. It is meant to land without a runway, even on water.",
+  "benefit": "It flew several tests in 2016 and 2017. The maker promises much lower fuel use than aircraft, but we found no independent measurements.",
+  "use": "Mostly lessons in handling. A hanging rope and crowded ground work can wreck a sound aircraft.",
+  "catch": "On its second flight a loose mooring line forced a high approach. The craft pitched down and hit the ground. In 2017 it broke loose from its mast and deflated.",
+  "first_test": "Read the UK accident report and add rope, mooring and ground-crew hazards to our own hazard list.",
+  "evidence": "D",
+  "evidence_note": "It has flown, but the claimed savings lack public measurements. The accident report is independent.",
+  "rights": "unknown",
+  "rights_note": "Patents were not checked.",
+  "open_route": "Older public airship research and expired hybrid airship patents. None has been selected yet.",
+  "ready": "watch",
+  "when": "design tool",
+  "problems": [],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "AAIB investigation to HAV Airlander 10, G-PHRG",
+    "url": "https://www.gov.uk/aaib-reports/aaib-investigation-to-hav-airlander-10-g-phrg",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened the source. The savings are the company's own forecasts. No independent fuel test was found, so D is right."
+ },
+ {
+  "id": "WLD-049",
+  "name": "AquaMAV: a drone that dives and leaps out again",
+  "group": "Soft, floating and shape-changing craft",
+  "what": "A 200 g drone from Imperial College London. It folds its wings to dive like a gannet, then shoots out of the water on a jet of gas like a flying fish.",
+  "benefit": "The team reports about 30 mph (48 km/h) from an underwater start, even through a rough surface.",
+  "use": "Water sampling, hull inspection or search ahead of a landing. The burst launch is also a model for getting a small craft out of waves.",
+  "catch": "One gas charge gives one leap. The method does not scale to a heavy aircraft.",
+  "first_test": "Launch a printed bottle rocket from under water in a pool and film its exit speed and angle.",
+  "evidence": "C",
+  "evidence_note": "Reported by its developers, with published tunnel and field tests we could not open.",
+  "rights": "unknown",
+  "rights_note": "Patents and design licences were not checked.",
+  "open_route": "A water-bottle rocket made from public hobby plans, with a folding wing of our own design.",
+  "ready": "later",
+  "when": "test aircraft",
+  "problems": [
+   "P5"
+  ],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "New drone dives like a bird and leaps like a flying fish (Imperial)",
+    "url": "https://www.imperial.ac.uk/news/176306/new-drone-dives-like-bird-leaps/",
+    "opened": true
+   },
+   {
+    "title": "Wind and water tunnel testing of a plunge-diving vehicle",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5206604",
+    "opened": false
+   }
+  ],
+  "checker_note": "Opened the source. The figures match and come from the developers."
+ },
+ {
+  "id": "WLD-050",
+  "name": "Compass that reads the sky like a desert ant",
+  "group": "Senses from animals and old crews",
+  "what": "Sunlight makes a hidden pattern of polarised light across the sky. Desert ants steer by it. French researchers built a two-pixel sensor that does the same.",
+  "benefit": "It measured direction to within 0.4 degrees in clear or cloudy weather. A walking robot using it came home within about 1 cm after 14 m.",
+  "use": "A backup compass for ocean flights that needs no satellites and is not upset by metal or electric motors.",
+  "catch": "Tested on a slow walking robot, not on a banking aircraft. It needs daylight and a view of the sky.",
+  "first_test": "Build a sensor from two light sensors and polarising film, and compare it with a phone compass for a day.",
+  "evidence": "C",
+  "evidence_note": "Reported by the national research centre that built it. Published in Science Robotics.",
+  "rights": "unknown",
+  "rights_note": "No open design files were found. Patents were not checked.",
+  "open_route": "Sky compasses were used on polar flights decades ago. A camera with polarising film and our own code is a likely open route.",
+  "ready": "soon",
+  "when": "test aircraft",
+  "problems": [],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "The first walking robot that moves without GPS (CNRS)",
+    "url": "https://www.cnrs.fr/en/press/first-walking-robot-moves-without-gps",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened the source. The figures match and come from the developers."
+ },
+ {
+  "id": "WLD-051",
+  "name": "Why bees crash on glassy water",
+  "group": "Senses from animals and old crews",
+  "what": "Bees judge height by how fast the ground seems to slide past. Over mirror-smooth water nothing slides past, so they sink until they hit it.",
+  "benefit": "A 1963 lake study saw this, and a French team repeated it in 2022 with mirrors in a tunnel. The researchers link the same loss of cues to pilots over snow, desert and lakes.",
+  "use": "A design rule: never let a camera be the only height sensor for landing. Also a cheap test for landing software.",
+  "catch": "It explains the danger but does not fix it. A radar, laser or sound height sensor is still needed.",
+  "first_test": "Fly a camera-guided drone over a mirror or still pool and see whether it drifts down.",
+  "evidence": "B",
+  "evidence_note": "Seen by two separate teams about 60 years apart.",
+  "rights": "open",
+  "rights_note": "Published science, free to apply. The article text has its own copyright.",
+  "ready": "now",
+  "when": "design tool",
+  "problems": [
+   "P5"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "A bee flying over a mirror loses altitude and crashes",
+    "url": "https://infuse.univ-amu.fr/en/discoveries/a-bee-flying-a-mirror-loses-altitude-crashes",
+    "opened": true
+   },
+   {
+    "title": "Landing strategies in honeybees and possible uses in aircraft",
+    "url": "https://openresearch-repository.anu.edu.au/items/35ddbe5f-0397-444a-a8bc-9371239d6c4b",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened the source. The findings match."
+ },
+ {
+  "id": "WLD-052",
+  "name": "Two crossing spotlights as a height gauge",
+  "group": "Senses from animals and old crews",
+  "what": "Two lamps under the aircraft are angled so that their spots meet on the water at one chosen height. If the spots drift apart, you are too high or too low.",
+  "benefit": "British Lancaster crews used it in 1943 to hold 60 feet (18 m) over water at night, when no altimeter was good enough. No accuracy figure was found.",
+  "use": "A nearly free visual backup for night landings on calm water, with narrow LED or laser spots.",
+  "catch": "The scout read that rough sea spoiled earlier trials on patrol aircraft, but we could not confirm it. Very smooth clear water may not show the spots at all.",
+  "first_test": "Tape two laser pointers to a pole, aim them to cross at 3 m, and try it over a pool, a pond and choppy water.",
+  "evidence": "A",
+  "evidence_note": "Used on wartime operations. Its accuracy is not documented in what we read.",
+  "rights": "expired",
+  "rights_note": "By age, any patent from that time has ended. We did not search for the patents themselves.",
+  "ready": "now",
+  "when": "first aircraft",
+  "problems": [
+   "P5"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Seeing the lights (Aerial Combat)",
+    "url": "https://aerialcombat.co.uk/aviation/seeing-the-lights/",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened the source. The rough sea story was not found there, now labelled. The spots sat side by side in a figure of eight."
+ },
+ {
+  "id": "WLD-053",
+  "name": "Sensors powered by the aircraft's own shaking",
+  "group": "Senses from animals and old crews",
+  "what": "Tiny strips turn vibration or bending into electricity, enough to run a small radio sensor without a battery or wires.",
+  "benefit": "On a Bell 412 helicopter in 2007, a strain sensor on spinning parts ran without batteries on about 0.25 thousandths of a watt. The maker says it agreed closely with wired gauges.",
+  "use": "Watching strain in booms, propeller hubs and other places that are hard to wire.",
+  "catch": "Gives thousandths of a watt at best, so it cannot charge the aircraft. Smooth turboprop flight may shake too little.",
+  "first_test": "Glue a piezo strip to a running engine mount and measure the power over one hour.",
+  "evidence": "C",
+  "evidence_note": "Maker's own flight test and press release. No independent test was found.",
+  "rights": "patented",
+  "rights_note": "US 8,638,217 and 9,090,339 belong to LORD Corporation. They date back to September 2006, but extensions may keep them in force.",
+  "open_route": "A plain battery-powered open radio sensor changed at each inspection. It leaves out the energy harvester altogether.",
+  "ready": "soon",
+  "when": "test aircraft",
+  "problems": [
+   "P4"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "US 8,638,217",
+    "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/8638217",
+    "opened": true
+   },
+   {
+    "title": "MicroStrain release on the first flight test, 2007",
+    "url": "https://www.airframer.com/news/release/first-successful-flight-test-of-energy-harvesting-wireless-sensor-nodes-by",
+    "opened": true
+   }
+  ],
+  "checker_note": "Replaced a blocked link with the maker's release, which confirms the flight. Read the first pages of both patents."
+ }
+]

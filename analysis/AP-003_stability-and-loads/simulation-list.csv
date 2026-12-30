@@ -1,0 +1,22 @@
+stage,question,tool,main_input,computer_time,memory,effort_estimate,real_test_that_checks_it,this_mac,status_2026-12-29
+threshold,How do wing sections lift and drag?,XFOIL and NeuralFoil,section shape,2 s measured,0.13 GB measured,minutes AI + 2 h engineer,V-07 wind tunnel,yes,ran; two of four checks missed
+threshold,What is water drag at the hump?,OpenPlaning,hull width; V angle; balance,2 s measured,0.15 GB measured,minutes AI + 4 h engineer,V-01 S-40 tank test,yes,ran; good near the hump only
+threshold,Does it leave the water and in what distance?,takeoff.py with S-40 tank data,weight; thrust; lift; hull width,9 s measured,0.34 GB measured,minutes AI + 8 h engineer,S-40 takeoff time; later a tank model,yes,ran; repeats NACA within 1%
+threshold,Is it stable and can the tail balance it?,AVL plus hull formulas,outer shape,25 s measured,0.61 GB measured,minutes AI + 8 h engineer,published twin-boom wind-tunnel data not yet found,yes,ran; not validated
+threshold,Can the rudder hold one stopped engine?,AVL,outer shape; thrust,included above,included above,included above,wind tunnel then flight test,yes,ran; not validated
+threshold,Do wing and booms carry limit load?,hand beams and CalculiX,loads; skin sizes,6 s measured,0.29 GB measured,minutes AI + 20 h engineer,V-05 and V-06 then printed samples,yes,ran; hand and computer agree
+threshold,Does it float with two spaces flooded and tilted?,own hydrostatics script,hull shape; walls; weights,seconds,under 1 GB,hours AI + 8 h engineer,S-40 drafts then a floating model,yes,level case only; done by member 1
+threshold,How far does it fly with what cargo?,sizing tool and AP-001,weight; drag; engine,seconds,under 1 GB,hours AI + 8 h engineer,published ranges of real aircraft,yes,done by member 2
+threshold,What drag does the hull really have near liftoff?,OpenFOAM free surface,sealed hull; mass; balance,300-1080 core-hours per fixed run,about 20-40 GB estimate,1-2 weeks AI and engineer estimate,V-01 near takeoff speed then a towing tank,no,not done
+threshold,Can the tools find flutter at all?,SDPM and PyPK,published wing models,7 s for own case measured,0.35 GB measured,1-2 days AI + specialist review,V-03 AGARD 445.6 and V-04 TR 966,yes,own cases pass; V-03 and V-04 open
+threshold,Can it be flown in a simulator?,JSBSim,tables from the rows above,faster than real time,0.03 GB measured on a ball drop,days AI + pilot review,compare with a known aircraft model,yes,tool only
+prototype,What do propellers do to wing and tail?,VSPAERO or CFD with propeller disks,shape; thrust,minutes to an hour estimate,2-6 GB estimate,1-2 weeks,powered wind-tunnel model,maybe,VSPAERO not installed
+prototype,When and how does it stall? What is hull air drag?,OpenFOAM or SU2,sealed outer shape,500-2000 core-hours a point estimate,20-60 GB estimate,1-2 months,wind tunnel,no,not done
+prototype,Does it porpoise?,CFD with free motion then simulator,shape; inertia,300-1080 core-hours times 3 to 5 estimate,20-60 GB estimate,1-2 months,towing tank with free model,no,not done
+prototype,How hard does it hit waves?,load script then OpenFOAM or DualSPHysics,speed; angle; bottom shape,10-60 h per graphics-card case estimate,24 GB graphics card,1-2 months,JRS-1 landing data then panel drops,script only,not done
+prototype,Where does spray go?,DualSPHysics then model,shape; propellers,10-60 h per case estimate,24 GB graphics card,1 month,powered tank model,no,not done
+prototype,Does the whole aircraft flutter?,MYSTRAN with SDPM and PyPK then commercial check,structure; mass; controls,hours estimate,4-8 GB estimate,3-6 months with a specialist,ground vibration test and flight flutter test,early trend only,boom alone ran
+prototype,Does every part have margin?,MYSTRAN and CalculiX,all load cases,hours estimate,4-32 GB estimate,1-3 years with engineers,static test to ultimate load,parts only,not done
+prototype,How do cracks grow in printed parts?,AFGROW or NASGRO,measured material data,hours estimate,under 4 GB,6-12 months,fatigue samples and full parts,no (Windows),not done
+prototype,Do printed parts warp or crack while being made?,CalculiX or commercial,machine settings,hours to days estimate,8-64 GB estimate,3-6 months,measured test prints,small parts,not done
+prototype,Do ice; lightning; heat and electrical systems stay safe?,several,system design,varies,varies,1-2 years with specialists,laboratory tests,partly,not done

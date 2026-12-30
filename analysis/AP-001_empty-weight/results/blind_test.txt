@@ -1,0 +1,22 @@
+fingerprint matches
+                                 predicted published miss, points
+Arava 201                             3677      3999         -4.7  published
+Twin Otter, wheels                    3327      3363         -0.6  Series 300
+Twin Otter, wheels                    3327      3221         +1.9  Series 400, no seats or interior
+Seastar CD2, 4,600 kg                 3259      3289         -0.6  derived from ramp weight less useful load
+Seastar new version, 5,100 kg         3391      3800         -8.0  maker's approximate basic empty, 9 seats
+miss in points of takeoff weight   version 1 version 2
+Arava 201                               -4.7      -3.0
+Twin Otter, wheels                      -0.6      -0.6
+Seastar CD2, 4,600 kg                   -0.6      -0.6
+Seastar new version, 5,100 kg           -8.0      -8.0
+
+                                       predicted published   share  miss v2  miss v1
+Grumman G-21 Goose, JRF-5                   3218      2461     68%    +20.8    +20.8
+Grumman G-73 Mallard, G-73 piston           4838      4241     73%    +10.3    +10.3
+Grumman HU-16 Albatross, HU-16B long wing     10337     10380     61%     -0.3     -0.3
+Canadair CL-215, CL-215-1A10               12340     12160     62%     +0.9     +0.9
+Cessna SkyCourier, 408 Freighter            4640      5080     59%     -5.1     -5.1
+CASA C-212, Series 300                      4386      3780     47%     +7.6     +7.6
+Short Skyvan, SC.7 Series 3                 3296      3331     59%     -0.6     -0.6
+average, four amphibians +8.0; three freighters +0.6 points

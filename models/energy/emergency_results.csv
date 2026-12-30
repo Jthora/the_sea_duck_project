@@ -1,0 +1,269 @@
+section,item,quantity,unit,low,middle,high,note
+glide,feathered,glide ratio,-,11.094,12.04,13.695,
+glide,unfeathered,glide ratio,-,4.122,5.148,8.752,
+glide,feathered,speed at sea level,kt,97.317,97.614,101.001,
+glide,feathered,sink at sea level,m/s,4.513,4.171,3.794,
+glide,feathered from 500 m,still-air distance,km,5.547,6.02,6.848,
+glide,feathered from 500 m,time,min,1.832,1.981,2.176,
+glide,feathered from 500 m,distance after wind and height kept back,km,1.763,4.214,5.478,
+glide,unfeathered from 500 m,still-air distance,km,2.061,2.574,4.376,
+glide,unfeathered from 500 m,time,min,0.698,0.895,1.556,
+glide,unfeathered from 500 m,distance after wind and height kept back,km,0.651,1.802,3.501,
+glide,feathered from 1000 m,still-air distance,km,11.094,12.04,13.695,
+glide,feathered from 1000 m,time,min,3.62,3.914,4.3,
+glide,feathered from 1000 m,distance after wind and height kept back,km,6.19,10.234,12.326,
+glide,unfeathered from 1000 m,still-air distance,km,4.122,5.148,8.752,
+glide,unfeathered from 1000 m,time,min,1.378,1.768,3.075,
+glide,unfeathered from 1000 m,distance after wind and height kept back,km,2.285,4.375,7.877,
+glide,feathered from 2000 m,still-air distance,km,22.187,24.079,27.39,
+glide,feathered from 2000 m,time,min,7.066,7.641,8.394,
+glide,feathered from 2000 m,distance after wind and height kept back,km,15.124,22.273,26.021,
+glide,unfeathered from 2000 m,still-air distance,km,8.243,10.295,17.504,
+glide,unfeathered from 2000 m,time,min,2.691,3.452,6.003,
+glide,unfeathered from 2000 m,distance after wind and height kept back,km,5.584,9.523,16.629,
+glide,feathered from 3000 m,still-air distance,km,33.281,36.119,41.086,
+glide,feathered from 3000 m,time,min,10.344,11.185,12.287,
+glide,feathered from 3000 m,distance after wind and height kept back,km,24.163,34.313,39.716,
+glide,unfeathered from 3000 m,still-air distance,km,12.365,15.443,26.256,
+glide,unfeathered from 3000 m,time,min,3.938,5.053,8.787,
+glide,unfeathered from 3000 m,distance after wind and height kept back,km,8.924,14.671,25.381,
+glide,"3000 m, 524 nm crossing",share of route within a glide of either end,%,4.98,7.072,8.185,
+thrust,level flight,battery power,kW,565.235,473.959,397.218,at best glide speed
+thrust,level flight,battery energy per km,kWh/km,3.136,2.622,2.124,
+thrust,stretch 5 km from 500 m,battery energy,kWh,15.681,13.109,10.618,
+thrust,stretch 5 km from 500 m,least battery power,kW,270.111,216.903,169.214,
+thrust,stretch 5 km from 500 m,pack weight,kg,1098.011,271.128,89.06,
+thrust,stretch 5 km from 1000 m,battery energy,kWh,15.681,13.109,10.618,
+thrust,stretch 5 km from 1000 m,least battery power,kW,179.163,141.977,108.536,
+thrust,stretch 5 km from 1000 m,pack weight,kg,728.305,177.471,57.124,
+thrust,stretch 5 km from 2000 m,battery energy,kWh,15.681,13.109,10.618,
+thrust,stretch 5 km from 2000 m,least battery power,kW,108.66,85.237,64.183,
+thrust,stretch 5 km from 2000 m,pack weight,kg,441.708,106.546,50.515,
+thrust,stretch 5 km from 3000 m,battery energy,kWh,15.681,13.109,10.618,
+thrust,stretch 5 km from 3000 m,least battery power,kW,79.079,61.77,46.225,
+thrust,stretch 5 km from 3000 m,pack weight,kg,321.458,104.077,50.515,
+thrust,stretch 5 km,kerosene for the same distance,kg,7.056,4.876,3.561,
+thrust,stretch 10 km from 500 m,battery energy,kWh,31.362,26.217,21.236,
+thrust,stretch 10 km from 500 m,least battery power,kW,366.481,298.409,237.989,
+thrust,stretch 10 km from 500 m,pack weight,kg,1489.76,373.011,125.257,
+thrust,stretch 10 km from 1000 m,battery energy,kWh,31.362,26.217,21.236,
+thrust,stretch 10 km from 1000 m,least battery power,kW,273.389,219.535,171.267,
+thrust,stretch 10 km from 1000 m,pack weight,kg,1111.337,274.419,101.031,
+thrust,stretch 10 km from 2000 m,battery energy,kWh,31.362,26.217,21.236,
+thrust,stretch 10 km from 2000 m,least battery power,kW,183.561,145.463,111.201,
+thrust,stretch 10 km from 2000 m,pack weight,kg,746.185,208.153,101.031,
+thrust,stretch 10 km from 3000 m,battery energy,kWh,31.362,26.217,21.236,
+thrust,stretch 10 km from 3000 m,least battery power,kW,139.886,110.146,83.402,
+thrust,stretch 10 km from 3000 m,pack weight,kg,568.643,208.153,101.031,
+thrust,stretch 10 km,kerosene for the same distance,kg,14.113,9.753,7.121,
+thrust,stretch 20 km from 500 m,battery energy,kWh,62.723,52.435,42.471,
+thrust,stretch 20 km from 500 m,least battery power,kW,446.052,367.447,298.689,
+thrust,stretch 20 km from 500 m,pack weight,kg,1813.221,459.309,202.061,
+thrust,stretch 20 km from 1000 m,battery energy,kWh,62.723,52.435,42.471,
+thrust,stretch 20 km from 1000 m,least battery power,kW,370.929,302.03,240.878,
+thrust,stretch 20 km from 1000 m,pack weight,kg,1507.84,416.307,202.061,
+thrust,stretch 20 km from 2000 m,battery energy,kWh,62.723,52.435,42.471,
+thrust,stretch 20 km from 2000 m,least battery power,kW,280.1,224.925,175.472,
+thrust,stretch 20 km from 2000 m,pack weight,kg,1138.62,416.307,202.061,
+thrust,stretch 20 km from 3000 m,battery energy,kWh,62.723,52.435,42.471,
+thrust,stretch 20 km from 3000 m,least battery power,kW,227.263,181.037,139.497,
+thrust,stretch 20 km from 3000 m,pack weight,kg,1023.862,416.307,202.061,
+thrust,stretch 20 km,kerosene for the same distance,kg,28.225,19.506,14.243,
+thrust,go around,battery energy,kWh,48.63,41.376,35.141,
+thrust,go around,battery power,kW,733.252,636.415,550.075,
+thrust,go around,pack weight,kg,2980.7,795.518,289.513,
+thrust,go around,"motor system weight, turboprop only",kg,733.252,374.362,220.03,
+thrust,last 100 m at 0.76 m/s (150 ft/min),battery energy,kWh,17.18,14.167,11.61,
+thrust,last 100 m at 0.76 m/s (150 ft/min),battery power,kW,470.046,387.598,317.648,
+thrust,last 100 m at 0.76 m/s (150 ft/min),pack weight,kg,1910.756,484.498,167.183,
+thrust,last 100 m at 0.76 m/s (150 ft/min),"motor system weight, turboprop only",kg,470.046,227.999,127.059,
+thrust,last 30 m at 0.76 m/s (150 ft/min),battery energy,kWh,5.154,4.25,3.483,
+thrust,last 30 m at 0.76 m/s (150 ft/min),battery power,kW,470.046,387.598,317.648,
+thrust,last 30 m at 0.76 m/s (150 ft/min),pack weight,kg,1910.756,484.498,167.183,
+thrust,last 30 m at 0.76 m/s (150 ft/min),"motor system weight, turboprop only",kg,470.046,227.999,127.059,
+thrust,100 kW extra with one engine out,extra climb,ft/min,157.168,173.234,188.02,
+taxi,main propellers,battery power,kW,30.245,18.269,10.466,
+taxi,main propellers,distance per usable kWh,km,0.298,0.493,0.86,
+taxi,two 1 m fans,battery power,kW,88.783,52.458,29.159,
+taxi,two 1 m fans,distance per usable kWh,km,0.101,0.172,0.309,
+taxi,main propellers at 1.5 m/s,distance per usable kWh,km,0.606,1.194,2.389,
+pack,5 kWh,weight if built from small certified batteries sold today,kg,102.041,102.041,102.041,
+pack,5 kWh,weight,kg,34.965,28.409,21.277,
+pack,5 kWh,usable energy,kWh,2.142,3.578,4.472,
+pack,5 kWh,dependable power,kW,8.601,22.727,40.426,
+pack,5 kWh,motor system to use that power,kg,8.601,13.369,16.17,
+pack,5 kWh from 500 m,extra glide,km,0.085,0.3,0.768,
+pack,5 kWh from 1000 m,extra glide,km,0.168,0.593,1.515,
+pack,5 kWh from 2000 m,extra glide,km,0.328,1.157,2.106,
+pack,5 kWh from 3000 m,extra glide,km,0.48,1.365,2.106,
+pack,5 kWh,"essential loads, no sun",h,1.727,4.552,7.58,
+pack,5 kWh,taxi distance at 2.5 m/s,km,0.637,1.763,3.846,
+pack,5 kWh,sink taken off while it lasts,%,1.522,4.795,10.177,
+pack,10 kWh,weight if built from small certified batteries sold today,kg,204.082,204.082,204.082,
+pack,10 kWh,weight,kg,69.93,56.818,42.553,
+pack,10 kWh,usable energy,kWh,4.284,7.156,8.944,
+pack,10 kWh,dependable power,kW,17.203,45.455,80.851,
+pack,10 kWh,motor system to use that power,kg,17.203,26.738,32.34,
+pack,10 kWh from 500 m,extra glide,km,0.173,0.633,1.73,
+pack,10 kWh from 1000 m,extra glide,km,0.341,1.248,3.407,
+pack,10 kWh from 2000 m,extra glide,km,0.665,2.431,4.212,
+pack,10 kWh from 3000 m,extra glide,km,0.973,2.73,4.212,
+pack,10 kWh,"essential loads, no sun",h,3.455,9.105,15.16,
+pack,10 kWh,taxi distance at 2.5 m/s,km,1.275,3.525,7.692,
+pack,10 kWh,sink taken off while it lasts,%,3.043,9.59,20.354,
+pack,20 kWh,weight if built from small certified batteries sold today,kg,408.163,408.163,408.163,
+pack,20 kWh,weight,kg,139.86,113.636,85.106,
+pack,20 kWh,usable energy,kWh,8.568,14.313,17.888,
+pack,20 kWh,dependable power,kW,34.406,90.909,161.702,
+pack,20 kWh,motor system to use that power,kg,34.406,53.476,64.681,
+pack,20 kWh from 500 m,extra glide,km,0.356,1.414,4.628,
+pack,20 kWh from 1000 m,extra glide,km,0.704,2.785,8.424,
+pack,20 kWh from 2000 m,extra glide,km,1.372,5.407,8.424,
+pack,20 kWh from 3000 m,extra glide,km,2.005,5.459,8.424,
+pack,20 kWh,"essential loads, no sun",h,6.91,18.21,30.319,
+pack,20 kWh,taxi distance at 2.5 m/s,km,2.55,7.051,15.383,
+pack,20 kWh,sink taken off while it lasts,%,6.087,19.181,40.709,
+pack,40 kWh,weight if built from small certified batteries sold today,kg,816.327,816.327,816.327,
+pack,40 kWh,weight,kg,279.72,227.273,170.213,
+pack,40 kWh,usable energy,kWh,17.136,28.625,35.777,
+pack,40 kWh,dependable power,kW,68.811,181.818,323.404,
+pack,40 kWh,motor system to use that power,kg,68.811,106.952,129.362,
+pack,40 kWh from 500 m,extra glide,km,0.762,3.695,16.848,
+pack,40 kWh from 1000 m,extra glide,km,1.503,7.248,16.848,
+pack,40 kWh from 2000 m,extra glide,km,2.925,10.919,16.848,
+pack,40 kWh from 3000 m,extra glide,km,4.268,10.919,16.848,
+pack,40 kWh,"essential loads, no sun",h,13.819,36.419,60.639,
+pack,40 kWh,taxi distance at 2.5 m/s,km,5.099,14.102,30.767,
+pack,40 kWh,sink taken off while it lasts,%,12.174,38.362,81.417,
+solar,flight,power,kW,0.739,2.599,11.411,
+solar,flight,panel weight,kg,61.6,79.17,42.96,
+solar,"flight, day",solar / essential load,-,0.596,3.307,19.341,
+solar,"8 m2, flight, day",solar / essential load,-,0.31,0.969,2.881,
+solar,sun straight to motors from 3000 m,extra glide,m,40.683,185.744,1130.68,
+solar,glide from 3000 m,energy gathered,kWh,0.127,0.484,2.337,
+solar,panels parked,days to refill a flat 20 kWh pack,days,10.657,1.587,0.374,
+solar,parked,area to replace standby drain,m2,4.274,0.477,0.221,
+afloat,"radios, lights, sensors, one pump part-time, water",use,kWh/day,2.682,2.286,2.021,
+afloat,all panels,solar,kWh/day,0.807,8.128,45.994,
+afloat,8 m2,solar,kWh/day,0.419,2.382,6.852,
+solar,panels against a battery of equal weight,hours of essential load it would carry,h,3.043,12.687,15.305,panels win only in sun and after this long
+solar,panels against a battery of equal weight,days afloat to break even,days,4.675,1.227,0.196,
+afloat,1.16 kWh,days on battery alone,days,0.185,0.363,0.513,
+afloat,1.16 kWh + all panels,days,days,0.265,no limit,no limit,
+afloat,1.16 kWh + 8 m2,days,days,0.22,no limit,no limit,
+afloat,5 kWh,days on battery alone,days,0.799,1.565,2.213,
+afloat,5 kWh + all panels,days,days,1.143,no limit,no limit,
+afloat,5 kWh + 8 m2,days,days,0.947,no limit,no limit,
+afloat,10 kWh,days on battery alone,days,1.597,3.131,4.426,
+afloat,10 kWh + all panels,days,days,2.285,no limit,no limit,
+afloat,10 kWh + 8 m2,days,days,1.893,no limit,no limit,
+afloat,20 kWh,days on battery alone,days,3.195,6.261,8.852,
+afloat,20 kWh + all panels,days,days,4.57,no limit,no limit,
+afloat,20 kWh + 8 m2,days,days,3.787,no limit,no limit,
+afloat,40 kWh,days on battery alone,days,6.389,12.522,17.704,
+afloat,40 kWh + all panels,days,days,9.14,no limit,no limit,
+afloat,40 kWh + 8 m2,days,days,7.573,no limit,no limit,
+alternatives,"ram-air turbine, 1000 W",diameter,m,0.288,0.242,0.206,
+alternatives,"ram-air turbine, 1000 W",glide lost,%,1.048,0.81,0.713,
+alternatives,"ram-air turbine, 2000 W",diameter,m,0.407,0.342,0.291,
+alternatives,"ram-air turbine, 2000 W",glide lost,%,2.097,1.62,1.425,
+alternatives,whole-aircraft parachute,diameter,m,39.033,39.033,39.033,"scaled from a 16.5 m canopy for 1,540 kg, seen only in a search excerpt"
+alternatives,whole-aircraft parachute,weight,kg,344.72,215.45,129.27,"estimate, share of takeoff weight"
+failure table,turboprop / no fuel,"day, open sea, 200 km out",text,,from 1000 m: lands on water; from 3000 m: lands on water,,power: 18 h from separate battery; middle-case solar carries essentials in sun
+failure table,turboprop / no fuel,"day, 20 km from an island",text,,from 1000 m: lands on water; from 3000 m: reaches island,,power: 18 h from separate battery; middle-case solar carries essentials in sun
+failure table,turboprop / no fuel,"night, open sea, 200 km out",text,,from 1000 m: lands on water; from 3000 m: lands on water,,power: 18 h from separate battery
+failure table,turboprop / no fuel,"night, 20 km from an island",text,,from 1000 m: lands on water; from 3000 m: reaches island,,power: 18 h from separate battery
+failure table,turboprop / one engine,"day, open sea, 200 km out",text,,flies on,,power: normal
+failure table,turboprop / one engine,"day, 20 km from an island",text,,flies on,,power: normal
+failure table,turboprop / one engine,"night, open sea, 200 km out",text,,flies on,,power: normal
+failure table,turboprop / one engine,"night, 20 km from an island",text,,flies on,,power: normal
+failure table,turboprop / both engines,"day, open sea, 200 km out",text,,from 1000 m: lands on water; from 3000 m: lands on water,,power: 18 h from separate battery; middle-case solar carries essentials in sun
+failure table,turboprop / both engines,"day, 20 km from an island",text,,from 1000 m: lands on water; from 3000 m: reaches island,,power: 18 h from separate battery; middle-case solar carries essentials in sun
+failure table,turboprop / both engines,"night, open sea, 200 km out",text,,from 1000 m: lands on water; from 3000 m: lands on water,,power: 18 h from separate battery
+failure table,turboprop / both engines,"night, 20 km from an island",text,,from 1000 m: lands on water; from 3000 m: reaches island,,power: 18 h from separate battery
+failure table,turboprop / both generators,"day, open sea, 200 km out",text,,flies on,,power: 18 h from separate battery; middle-case solar carries essentials in sun
+failure table,turboprop / both generators,"day, 20 km from an island",text,,flies on,,power: 18 h from separate battery; middle-case solar carries essentials in sun
+failure table,turboprop / both generators,"night, open sea, 200 km out",text,,flies on,,power: 18 h from separate battery
+failure table,turboprop / both generators,"night, 20 km from an island",text,,flies on,,power: 18 h from separate battery
+failure table,turboprop / main battery,"day, open sea, 200 km out",text,,flies on,,power: generators
+failure table,turboprop / main battery,"day, 20 km from an island",text,,flies on,,power: generators
+failure table,turboprop / main battery,"night, open sea, 200 km out",text,,flies on,,power: generators
+failure table,turboprop / main battery,"night, 20 km from an island",text,,flies on,,power: generators
+failure table,turboprop / all electrics,"day, open sea, 200 km out",text,,flies on,,power: own-battery standby instrument and beacon only
+failure table,turboprop / all electrics,"day, 20 km from an island",text,,flies on,,power: own-battery standby instrument and beacon only
+failure table,turboprop / all electrics,"night, open sea, 200 km out",text,,flies on,,power: own-battery standby instrument and beacon only
+failure table,turboprop / all electrics,"night, 20 km from an island",text,,flies on,,power: own-battery standby instrument and beacon only
+failure table,all-electric / no fuel,"day, open sea, 200 km out",text,,from 1000 m: lands on water; from 3000 m: lands on water,,power: 18 h from separate battery; middle-case solar carries essentials in sun; separate battery also turns the motors
+failure table,all-electric / no fuel,"day, 20 km from an island",text,,from 1000 m: lands on water; from 3000 m: reaches island,,power: 18 h from separate battery; middle-case solar carries essentials in sun; separate battery also turns the motors
+failure table,all-electric / no fuel,"night, open sea, 200 km out",text,,from 1000 m: lands on water; from 3000 m: lands on water,,power: 18 h from separate battery; separate battery also turns the motors
+failure table,all-electric / no fuel,"night, 20 km from an island",text,,from 1000 m: lands on water; from 3000 m: reaches island,,power: 18 h from separate battery; separate battery also turns the motors
+failure table,all-electric / one engine,"day, open sea, 200 km out",text,,flies on,,power: normal
+failure table,all-electric / one engine,"day, 20 km from an island",text,,flies on,,power: normal
+failure table,all-electric / one engine,"night, open sea, 200 km out",text,,flies on,,power: normal
+failure table,all-electric / one engine,"night, 20 km from an island",text,,flies on,,power: normal
+failure table,all-electric / both engines,"day, open sea, 200 km out",text,,from 1000 m: lands on water; from 3000 m: lands on water,,power: 18 h from separate battery; middle-case solar carries essentials in sun
+failure table,all-electric / both engines,"day, 20 km from an island",text,,from 1000 m: lands on water; from 3000 m: reaches island,,power: 18 h from separate battery; middle-case solar carries essentials in sun
+failure table,all-electric / both engines,"night, open sea, 200 km out",text,,from 1000 m: lands on water; from 3000 m: lands on water,,power: 18 h from separate battery
+failure table,all-electric / both engines,"night, 20 km from an island",text,,from 1000 m: lands on water; from 3000 m: reaches island,,power: 18 h from separate battery
+failure table,all-electric / main battery,"day, open sea, 200 km out",text,,from 1000 m: lands on water; from 3000 m: lands on water,,power: 18 h from separate battery; middle-case solar carries essentials in sun; separate battery also turns the motors
+failure table,all-electric / main battery,"day, 20 km from an island",text,,from 1000 m: lands on water; from 3000 m: reaches island,,power: 18 h from separate battery; middle-case solar carries essentials in sun; separate battery also turns the motors
+failure table,all-electric / main battery,"night, open sea, 200 km out",text,,from 1000 m: lands on water; from 3000 m: lands on water,,power: 18 h from separate battery; separate battery also turns the motors
+failure table,all-electric / main battery,"night, 20 km from an island",text,,from 1000 m: lands on water; from 3000 m: reaches island,,power: 18 h from separate battery; separate battery also turns the motors
+failure table,all-electric / all electrics,"day, open sea, 200 km out",text,,from 1000 m: lands on water; from 3000 m: lands on water,,power: own-battery standby instrument and beacon only
+failure table,all-electric / all electrics,"day, 20 km from an island",text,,from 1000 m: lands on water; from 3000 m: reaches island,,power: own-battery standby instrument and beacon only
+failure table,all-electric / all electrics,"night, open sea, 200 km out",text,,from 1000 m: lands on water; from 3000 m: lands on water,,power: own-battery standby instrument and beacon only
+failure table,all-electric / all electrics,"night, 20 km from an island",text,,from 1000 m: lands on water; from 3000 m: reaches island,,power: own-battery standby instrument and beacon only
+failure table,hydrogen hybrid / no fuel,"day, open sea, 200 km out",text,,from 1000 m: lands on water; from 3000 m: lands on water,,power: 18 h from separate battery; middle-case solar carries essentials in sun; separate battery also turns the motors
+failure table,hydrogen hybrid / no fuel,"day, 20 km from an island",text,,from 1000 m: lands on water; from 3000 m: reaches island,,power: 18 h from separate battery; middle-case solar carries essentials in sun; separate battery also turns the motors
+failure table,hydrogen hybrid / no fuel,"night, open sea, 200 km out",text,,from 1000 m: lands on water; from 3000 m: lands on water,,power: 18 h from separate battery; separate battery also turns the motors
+failure table,hydrogen hybrid / no fuel,"night, 20 km from an island",text,,from 1000 m: lands on water; from 3000 m: reaches island,,power: 18 h from separate battery; separate battery also turns the motors
+failure table,hydrogen hybrid / one engine,"day, open sea, 200 km out",text,,flies on,,power: normal
+failure table,hydrogen hybrid / one engine,"day, 20 km from an island",text,,flies on,,power: normal
+failure table,hydrogen hybrid / one engine,"night, open sea, 200 km out",text,,flies on,,power: normal
+failure table,hydrogen hybrid / one engine,"night, 20 km from an island",text,,flies on,,power: normal
+failure table,hydrogen hybrid / both engines,"day, open sea, 200 km out",text,,from 1000 m: lands on water; from 3000 m: lands on water,,power: 18 h from separate battery; middle-case solar carries essentials in sun
+failure table,hydrogen hybrid / both engines,"day, 20 km from an island",text,,from 1000 m: lands on water; from 3000 m: reaches island,,power: 18 h from separate battery; middle-case solar carries essentials in sun
+failure table,hydrogen hybrid / both engines,"night, open sea, 200 km out",text,,from 1000 m: lands on water; from 3000 m: lands on water,,power: 18 h from separate battery
+failure table,hydrogen hybrid / both engines,"night, 20 km from an island",text,,from 1000 m: lands on water; from 3000 m: reaches island,,power: 18 h from separate battery
+failure table,hydrogen hybrid / main battery,"day, open sea, 200 km out",text,,flies on,,power: fuel cell
+failure table,hydrogen hybrid / main battery,"day, 20 km from an island",text,,flies on,,power: fuel cell
+failure table,hydrogen hybrid / main battery,"night, open sea, 200 km out",text,,flies on,,power: fuel cell
+failure table,hydrogen hybrid / main battery,"night, 20 km from an island",text,,flies on,,power: fuel cell
+failure table,hydrogen hybrid / hydrogen shut,"day, open sea, 200 km out",text,,from 1000 m: lands on water; from 3000 m: lands on water,,power: 18 h from separate battery; middle-case solar carries essentials in sun; separate battery also turns the motors
+failure table,hydrogen hybrid / hydrogen shut,"day, 20 km from an island",text,,from 1000 m: lands on water; from 3000 m: reaches island,,power: 18 h from separate battery; middle-case solar carries essentials in sun; separate battery also turns the motors
+failure table,hydrogen hybrid / hydrogen shut,"night, open sea, 200 km out",text,,from 1000 m: lands on water; from 3000 m: lands on water,,power: 18 h from separate battery; separate battery also turns the motors
+failure table,hydrogen hybrid / hydrogen shut,"night, 20 km from an island",text,,from 1000 m: lands on water; from 3000 m: reaches island,,power: 18 h from separate battery; separate battery also turns the motors
+failure table,hydrogen hybrid / all electrics,"day, open sea, 200 km out",text,,from 1000 m: lands on water; from 3000 m: lands on water,,power: own-battery standby instrument and beacon only
+failure table,hydrogen hybrid / all electrics,"day, 20 km from an island",text,,from 1000 m: lands on water; from 3000 m: reaches island,,power: own-battery standby instrument and beacon only
+failure table,hydrogen hybrid / all electrics,"night, open sea, 200 km out",text,,from 1000 m: lands on water; from 3000 m: lands on water,,power: own-battery standby instrument and beacon only
+failure table,hydrogen hybrid / all electrics,"night, 20 km from an island",text,,from 1000 m: lands on water; from 3000 m: reaches island,,power: own-battery standby instrument and beacon only
+assumption,propeller_diameter_m,input,,3.32,3.32,3.32,"0.145 x span, models/concept/concept.py"
+assumption,feathered_drag_per_disc,input,,0.015,0.01,0.005,"estimate, drag area / propeller disc area"
+assumption,unfeathered_drag_per_disc,input,,0.5,0.39,0.15,"middle: worked back from an AOPA Caravan flight, see caravan_check(); others estimates"
+assumption,max_lift_clean,input,,1.3,1.4,1.5,"estimate, same as range.py; the glide is never flown slower than 1.2 x stall"
+assumption,headwind_kt,input,,20,0,0,estimate
+assumption,height_kept_back_m,input,,300,150,100,"estimate: noticing the failure, turning into wind, flaring"
+assumption,pack_wh_kg,input,,143,176,235,docs/research/future-energy/2-batteries-and-electric.md: flown packs
+assumption,certified_small_battery_wh_kg,input,,49,49,49,"models/systems/electrical_sizing.py: True Blue Power TB44, 1.16 kWh in 23.5 kg"
+assumption,pack_kw_kg,input,,0.41,1.0,2.0,docs/research/propulsion-think-tank/3-batteries-and-electric-architecture.md: Velis; flown demonstrators; unproven target
+assumption,keep_age,input,,0.8,0.9,0.97,estimate: share left after ageing
+assumption,keep_cold,input,,0.7,0.9,0.98,estimate: share left when cold
+assumption,keep_rate,input,,0.85,0.93,0.97,estimate: share left at a fast discharge
+assumption,keep_floor,input,,0.9,0.95,0.97,estimate: share the pack's protection lets you use
+assumption,power_when_cold_or_low,input,,0.6,0.8,0.95,estimate: share of rated power near empty or cold
+assumption,motor_system_kw_kg,input,,1.0,1.7,2.5,"estimate: motor, controller, gearing, cables, cooling. EASA lists one certified motor with its controller at 51.6 kg for 114 kW, 2.2 kW/kg"
+assumption,flight_sun_w_m2,input,,400,700,1000,estimate
+assumption,flight_system_factor,input,,0.75,0.8,0.85,"estimate, same as range.py"
+assumption,sun_afloat_kwh_m2_day,input,,1.26,4.17,5.71,docs/research/future-energy/5-solar-surfaces.md: St. Louis worst 1 day in 10; St. Louis year; Galapagos year
+assumption,afloat_system_factor,input,,0.65,0.7,0.75,docs/research/future-energy/5-solar-surfaces.md
+assumption,panels_still_working_afloat,input,,0.4,0.6,0.8,"estimate: salt, tilt, wet or broken panels"
+assumption,small_panel_m2,input,,8,8,8,docs/research/future-energy/5-solar-surfaces.md: recommended small fit
+assumption,people,input,,6,4,2,estimate
+assumption,water_l_person_day,input,,3,3,2.5,docs/research/future-energy/6-water-processing.md: Sphere survival figure
+assumption,water_wh_per_l,input,,8.4,8.4,4,docs/research/future-energy/6-water-processing.md: small units
+assumption,one_pump_share_of_day,input,,0.25,0.1,0.02,estimate: slow leak
+assumption,taxi_water_drag_n_at_2_5,input,,1700,1350,1000,analysis/AP-002_hull-and-takeoff/takeoff.csv near 2.5 m/s; spread is an estimate
+assumption,taxi_wind_m_s,input,,8,4,0,estimate
+assumption,parked_monitor_wh_day,input,,504,213,213,models/systems/electrical_results.json: moored; parked
+assumption,rat_efficiency,input,,0.2,0.28,0.35,estimate: wind power turned into electricity
+assumption,turbine_kg_per_kwh,input,,0.5,0.4,0.353,tools/sizing/sea_duck_sizing.py 0.353 at high power; more at low power is an estimate

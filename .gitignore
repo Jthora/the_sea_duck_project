@@ -1,0 +1,36 @@
+# Imported third-party / AI chat exports (local reference only)
+/docs/external/
+
+# Local copies of source documents. Log each one in data/source-log.csv
+/references/
+
+# Generated or machine-specific
+__pycache__/
+.DS_Store
+/output/
+/requirements/output/
+reports/
+*_out/
+
+# Solver output that can be recreated from its inputs
+*.frd
+*.dat.tmp
+*.cvg
+*.sta
+*.12d
+spooles.out
+
+# Python environment made by uv
+.venv/
+
+# Each person's own setup and private word list
+CLAUDE.local.md
+.private-terms
+
+# Draft invention disclosures. Publishing cannot be undone and affects patents,
+# so remove these lines only after a maintainer decides to publish.
+/docs/disclosures/
+/docs/research/open-future/
+/data/open-inventions/
+/tools/open_inventions.py
+/tools/patent_watch.py

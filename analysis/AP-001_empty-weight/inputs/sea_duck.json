@@ -1,0 +1,25 @@
+{
+ "about": "Concept aircraft for method version 2. Shape values from models/concept/concept.py at 22.9 m span. est = our estimate.",
+ "aircraft": {"mtow_kg": 8618, "span_m": 22.9, "wing_area_m2": 61.0, "taper": 0.655, "thickness": 0.15, "braced": false,
+  "cruise_kt_eas": 140, "max_kt": 170, "body_length_m": 12.82, "body_width_m": 3.39, "body_depth_m": 3.37, "body_wet_m2": 128.8, "cabin_psi": 0,
+  "htail_area_m2": 14.7, "vtail_area_m2": 12.6, "fuel_capacity_kg": 1700, "engine_dry_kg": 221, "engine_kw": 783, "blades": 6, "prop_m": 3.32,
+  "nacelle_m": 1.4, "crew": 2, "seats": 0, "cabin_length_m": 5.2, "hull": true, "retracting_floats": true, "freight_body": true,
+  "gear_in_nacelle": false, "boom_length_m": 9.83, "boom_diameter_m": 0.675,
+  "source": "Hull skin 128.8 m2 = CAD faces less the internal faces at the step. Tail areas = half the CAD skin, less an allowance. Engine: PT6A-60A class, 1,050 hp, 221 kg (future-energy report 3), not a selection. est: fuel capacity, speeds, nacelle"},
+ "extra_kg": {"salt_protection_paint_sealant": [40, "est: 0.1 kg/m2 over 400 m2, beyond the paint already inside the published groups"]},
+ "growth": {"value": 0.05, "low": 0.0, "high": 0.10, "source": "est: design growth between concept and delivery, share of empty weight"},
+ "proposed_limits_percent_mac": {"values": [12, 27], "source": "est. Rear: balance point 15 degrees ahead of main wheels at 8.93 m, balance height 2.4 m. Front: covers our loadings with 2 points spare. AP-003 finds stability and elevator would allow more on both sides"},
+ "wing": {"mac_m": 2.709, "lemac_m": 7.567},
+ "positions_m": {
+  "about": "x from nose, y = distance of each half from the centreline, z above keel. est from the concept shape",
+  "wing": [8.70, 5.2, 3.3], "tail": [18.7, 3.6, 3.9], "engines": [6.95, 3.55, 3.34], "propellers": [5.84, 3.55, 3.34], "propulsion_systems": [7.5, 3.55, 3.3],
+  "fuel_system": [8.4, 3.0, 3.3], "controls": [10.0, 1.5, 3.0], "instruments": [1.9, 0.4, 2.0], "electrical": [5.5, 1.0, 2.2], "avionics": [2.3, 0.4, 1.8],
+  "hydraulics": [8.2, 1.0, 1.8], "furnishings": [4.0, 0.7, 1.7], "air_and_ice": [6.8, 3.0, 2.8], "body": [6.65, 1.3, 1.6], "cargo_body": [10.2, 0.8, 1.2],
+  "gear": [8.3, 1.4, 0.9], "nacelles": [7.9, 3.55, 3.3], "floats": [8.65, 8.9, 1.6], "mooring": [1.5, 0.3, 1.2], "booms": [13.3, 3.55, 3.4],
+  "salt_protection_paint_sealant": [8.8, 3.0, 2.5]},
+ "loads": {"crew_kg": 200, "crew_x": 2.9, "cargo_kg": 1000, "hold_front_x": 6.25, "hold_back_x": 11.45, "load_length_m": 2.5, "fuel_x": 8.55, "low_fuel_kg": 170,
+  "source": "Ramp hinge 0.05 of span ahead of the stern and floor 5.2 m long: docs/research/sea-duck-dimensions.md. Crew and cargo: requirements. est: crew position, tank position"},
+ "mission": {"drag_area_m2": 2.1, "span_efficiency": 0.75, "prop_efficiency": 0.82, "air_density": 0.905, "headwind_kt": 10, "contingency": 0.10,
+  "alternate_nm": 100, "hold_hours": 0.75, "climb_taxi_share": 0.01, "full_power_kw": 626, "idle_share": 0.24, "sfc_at_400kw": 0.353,
+  "source": "docs/research/propulsion-think-tank/README.md section 7 inputs and reserves; tools/sizing"}
+}

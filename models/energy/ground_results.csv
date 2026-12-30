@@ -1,0 +1,628 @@
+section,case,item,low,mid,high,unit,basis
+loads,daily need,aircraft ready,0.2134,0.504,0.888,kWh/day,electrical_loads.csv; high adds one pump running 4 h
+loads,daily need,radio and satellite link,0.25,0.792,2.3,kWh/day,"19 W small terminal (maker figure, solar report), 14 W marine radio; high is a 75 W terminal, estimate"
+loads,daily need,vaccine cooling,0.25,0.52,1.08,kWh/day,"WHO listings E003-069e, E003-059e and one 1.08 listing seen in search text"
+loads,daily need,lighting,0.2,0.5,1.5,kWh/day,estimate
+loads,daily need,drinking water from the sea,0.4,3,8.4,kWh/day,"100, 500, 1,000 L; 4, 6, 8.4 Wh/L (water report)"
+loads,daily need,phone charging,1,2,4,kWh/day,"50, 100, 200 phones at 20 Wh, estimate"
+loads,daily need,rest of a small clinic,4.55,6.48,7.42,kWh/day,clinic total less the fridge and lights above
+loads,daily need,tools and small printer,0.5,1.3,2.92,kWh/day,"80 W PLA, 120 W ABS (Prusa figures in search text); tools estimate"
+loads,daily need,one oxygen machine,3.72,8.4,8.64,kWh/day,"310-360 W, 5 L/min units (search text)"
+loads,daily need,essentials (first four),0.9134,2.316,5.768,kWh/day,sum
+supply,"Tropical atoll, average",sunlight,,5.517,,kWh/m2/day,NASA POWER 2016-2025
+supply,"Tropical atoll, average","built-in, full area",6.525,17.03,55.55,kWh/day,inputs.json area and efficiency
+supply,"Tropical atoll, average","built-in, 8 m2",3.39,4.99,8.276,kWh/day,"first-aircraft area, solar report"
+supply,"Tropical atoll, average","roll-out sheets, 2 kW",5.72,7.838,8.801,kWh/day,flat raft or tilted panel; average uses the equinox sun angle; calm
+supply,"Tropical atoll, average","folding suitcases, 2 kW",5.72,7.838,8.801,kWh/day,flat raft or tilted panel; average uses the equinox sun angle; calm
+supply,"Tropical atoll, average","floating rafts, 1.8 kW",5.164,7.783,10.33,kWh/day,flat raft or tilted panel; average uses the equinox sun angle; calm
+supply,"Middle latitude, central US, average",sunlight,,4.216,,kWh/m2/day,NASA POWER 2016-2025
+supply,"Middle latitude, central US, average","built-in, full area",4.986,13.01,42.45,kWh/day,inputs.json area and efficiency
+supply,"Middle latitude, central US, average","built-in, 8 m2",2.59,3.813,6.324,kWh/day,"first-aircraft area, solar report"
+supply,"Middle latitude, central US, average","roll-out sheets, 2 kW",4.997,6.846,7.687,kWh/day,flat raft or tilted panel; average uses the equinox sun angle; calm
+supply,"Middle latitude, central US, average","folding suitcases, 2 kW",4.997,6.846,7.687,kWh/day,flat raft or tilted panel; average uses the equinox sun angle; calm
+supply,"Middle latitude, central US, average","floating rafts, 1.8 kW",3.946,5.948,7.892,kWh/day,flat raft or tilted panel; average uses the equinox sun angle; calm
+supply,"Northern lake, average",sunlight,,3.496,,kWh/m2/day,NASA POWER 2016-2025
+supply,"Northern lake, average","built-in, full area",4.135,10.79,35.2,kWh/day,inputs.json area and efficiency
+supply,"Northern lake, average","built-in, 8 m2",2.148,3.162,5.244,kWh/day,"first-aircraft area, solar report"
+supply,"Northern lake, average","roll-out sheets, 2 kW",4.511,6.181,6.94,kWh/day,flat raft or tilted panel; average uses the equinox sun angle; calm
+supply,"Northern lake, average","folding suitcases, 2 kW",4.511,6.181,6.94,kWh/day,flat raft or tilted panel; average uses the equinox sun angle; calm
+supply,"Northern lake, average","floating rafts, 1.8 kW",3.272,4.932,6.545,kWh/day,flat raft or tilted panel; average uses the equinox sun angle; calm
+supply,"Rainy northern coast, average",sunlight,,2.448,,kWh/m2/day,NASA POWER 2016-2025
+supply,"Rainy northern coast, average","built-in, full area",2.895,7.555,24.65,kWh/day,inputs.json area and efficiency
+supply,"Rainy northern coast, average","built-in, 8 m2",1.504,2.214,3.672,kWh/day,"first-aircraft area, solar report"
+supply,"Rainy northern coast, average","roll-out sheets, 2 kW",3.287,4.504,5.057,kWh/day,flat raft or tilted panel; average uses the equinox sun angle; calm
+supply,"Rainy northern coast, average","folding suitcases, 2 kW",3.287,4.504,5.057,kWh/day,flat raft or tilted panel; average uses the equinox sun angle; calm
+supply,"Rainy northern coast, average","floating rafts, 1.8 kW",2.291,3.454,4.583,kWh/day,flat raft or tilted panel; average uses the equinox sun angle; calm
+supply,"Tropical atoll, darkest week in ten years",sunlight,,2.529,,kWh/m2/day,NASA POWER 2016-2025
+supply,"Tropical atoll, darkest week in ten years","built-in, full area",2.991,7.804,25.46,kWh/day,inputs.json area and efficiency
+supply,"Tropical atoll, darkest week in ten years","built-in, 8 m2",1.554,2.287,3.793,kWh/day,"first-aircraft area, solar report"
+supply,"Tropical atoll, darkest week in ten years","roll-out sheets, 2 kW",2.584,3.541,3.976,kWh/day,flat raft or tilted panel; average uses the equinox sun angle; calm
+supply,"Tropical atoll, darkest week in ten years","folding suitcases, 2 kW",2.584,3.541,3.976,kWh/day,flat raft or tilted panel; average uses the equinox sun angle; calm
+supply,"Tropical atoll, darkest week in ten years","floating rafts, 1.8 kW",2.367,3.567,4.733,kWh/day,flat raft or tilted panel; average uses the equinox sun angle; calm
+supply,"Middle latitude, central US, darkest week in ten years",sunlight,,0.8714,,kWh/m2/day,NASA POWER 2016-2025
+supply,"Middle latitude, central US, darkest week in ten years","built-in, full area",1.031,2.689,8.774,kWh/day,inputs.json area and efficiency
+supply,"Middle latitude, central US, darkest week in ten years","built-in, 8 m2",0.5354,0.7881,1.307,kWh/day,"first-aircraft area, solar report"
+supply,"Middle latitude, central US, darkest week in ten years","roll-out sheets, 2 kW",1.238,1.696,1.905,kWh/day,flat raft or tilted panel; average uses the equinox sun angle; calm
+supply,"Middle latitude, central US, darkest week in ten years","folding suitcases, 2 kW",1.238,1.696,1.905,kWh/day,flat raft or tilted panel; average uses the equinox sun angle; calm
+supply,"Middle latitude, central US, darkest week in ten years","floating rafts, 1.8 kW",0.8157,1.229,1.631,kWh/day,flat raft or tilted panel; average uses the equinox sun angle; calm
+supply,"Northern lake, darkest week in ten years",sunlight,,0.4857,,kWh/m2/day,NASA POWER 2016-2025
+supply,"Northern lake, darkest week in ten years","built-in, full area",0.5745,1.499,4.891,kWh/day,inputs.json area and efficiency
+supply,"Northern lake, darkest week in ten years","built-in, 8 m2",0.2984,0.4393,0.7286,kWh/day,"first-aircraft area, solar report"
+supply,"Northern lake, darkest week in ten years","roll-out sheets, 2 kW",0.9374,1.284,1.442,kWh/day,flat raft or tilted panel; average uses the equinox sun angle; calm
+supply,"Northern lake, darkest week in ten years","folding suitcases, 2 kW",0.9374,1.284,1.442,kWh/day,flat raft or tilted panel; average uses the equinox sun angle; calm
+supply,"Northern lake, darkest week in ten years","floating rafts, 1.8 kW",0.4546,0.6852,0.9093,kWh/day,flat raft or tilted panel; average uses the equinox sun angle; calm
+supply,"Rainy northern coast, darkest week in ten years",sunlight,,0.1714,,kWh/m2/day,NASA POWER 2016-2025
+supply,"Rainy northern coast, darkest week in ten years","built-in, full area",0.2028,0.5291,1.726,kWh/day,inputs.json area and efficiency
+supply,"Rainy northern coast, darkest week in ten years","built-in, 8 m2",0.1053,0.155,0.2571,kWh/day,"first-aircraft area, solar report"
+supply,"Rainy northern coast, darkest week in ten years","roll-out sheets, 2 kW",0.4904,0.672,0.7545,kWh/day,flat raft or tilted panel; average uses the equinox sun angle; calm
+supply,"Rainy northern coast, darkest week in ten years","folding suitcases, 2 kW",0.4904,0.672,0.7545,kWh/day,flat raft or tilted panel; average uses the equinox sun angle; calm
+supply,"Rainy northern coast, darkest week in ten years","floating rafts, 1.8 kW",0.1605,0.2418,0.3209,kWh/day,flat raft or tilted panel; average uses the equinox sun angle; calm
+equipment,"built-in, 8 m2",mass,,23.2,,kg,panel price $10/W excludes approval work
+equipment,"built-in, 8 m2",area,,8,,m2,panel price $10/W excludes approval work
+equipment,"built-in, 8 m2","set-up, two people",,0,,min,panel price $10/W excludes approval work
+equipment,"built-in, 8 m2",price,,1.36e+04,,USD,panel price $10/W excludes approval work
+equipment,"built-in, 8 m2",tropical output,,4.99,,kWh/day,panel price $10/W excludes approval work
+equipment,"built-in, 8 m2",output per kg,,0.2151,,kWh/day/kg,panel price $10/W excludes approval work
+equipment,"built-in, 8 m2",days to beat a small generator and its fuel on mass,,0.8135,,days,panel price $10/W excludes approval work
+equipment,"built-in, 8 m2",price per tropical kWh/day,,2726,,USD per kWh/day,panel price $10/W excludes approval work
+equipment,"built-in, full area",mass,,79.17,,kg,panel price $10/W excludes approval work
+equipment,"built-in, full area",area,,27.3,,m2,panel price $10/W excludes approval work
+equipment,"built-in, full area","set-up, two people",,0,,min,panel price $10/W excludes approval work
+equipment,"built-in, full area",price,,4.641e+04,,USD,panel price $10/W excludes approval work
+equipment,"built-in, full area",tropical output,,17.03,,kWh/day,panel price $10/W excludes approval work
+equipment,"built-in, full area",output per kg,,0.2151,,kWh/day/kg,panel price $10/W excludes approval work
+equipment,"built-in, full area",days to beat a small generator and its fuel on mass,,6.592,,days,panel price $10/W excludes approval work
+equipment,"built-in, full area",price per tropical kWh/day,,2726,,USD per kWh/day,panel price $10/W excludes approval work
+equipment,"roll-out sheets, 2 kW",mass,,41.8,,kg,"10 x P3 200 W, 3.18 kg, CAD 2,189 each (modernoutpost.com, opened); 10 kg cable and stakes is an estimate"
+equipment,"roll-out sheets, 2 kW",area,,17.4,,m2,"10 x P3 200 W, 3.18 kg, CAD 2,189 each (modernoutpost.com, opened); 10 kg cable and stakes is an estimate"
+equipment,"roll-out sheets, 2 kW","set-up, two people",,45,,min,"10 x P3 200 W, 3.18 kg, CAD 2,189 each (modernoutpost.com, opened); 10 kg cable and stakes is an estimate"
+equipment,"roll-out sheets, 2 kW",price,,1.6e+04,,USD,"10 x P3 200 W, 3.18 kg, CAD 2,189 each (modernoutpost.com, opened); 10 kg cable and stakes is an estimate"
+equipment,"roll-out sheets, 2 kW",tropical output,,7.838,,kWh/day,"10 x P3 200 W, 3.18 kg, CAD 2,189 each (modernoutpost.com, opened); 10 kg cable and stakes is an estimate"
+equipment,"roll-out sheets, 2 kW",output per kg,,0.1875,,kWh/day/kg,"10 x P3 200 W, 3.18 kg, CAD 2,189 each (modernoutpost.com, opened); 10 kg cable and stakes is an estimate"
+equipment,"roll-out sheets, 2 kW",days to beat a small generator and its fuel on mass,,5.105,,days,"10 x P3 200 W, 3.18 kg, CAD 2,189 each (modernoutpost.com, opened); 10 kg cable and stakes is an estimate"
+equipment,"roll-out sheets, 2 kW",price per tropical kWh/day,,2041,,USD per kWh/day,"10 x P3 200 W, 3.18 kg, CAD 2,189 each (modernoutpost.com, opened); 10 kg cable and stakes is an estimate"
+equipment,"folding suitcases, 2 kW",mass,,78.5,,kg,"5 x Renogy 400 W, 13.7 kg, about $400-500 each (search text only, page refused); folded volume is an estimate"
+equipment,"folding suitcases, 2 kW",area,,12.1,,m2,"5 x Renogy 400 W, 13.7 kg, about $400-500 each (search text only, page refused); folded volume is an estimate"
+equipment,"folding suitcases, 2 kW","set-up, two people",,30,,min,"5 x Renogy 400 W, 13.7 kg, about $400-500 each (search text only, page refused); folded volume is an estimate"
+equipment,"folding suitcases, 2 kW",price,,2300,,USD,"5 x Renogy 400 W, 13.7 kg, about $400-500 each (search text only, page refused); folded volume is an estimate"
+equipment,"folding suitcases, 2 kW",tropical output,,7.838,,kWh/day,"5 x Renogy 400 W, 13.7 kg, about $400-500 each (search text only, page refused); folded volume is an estimate"
+equipment,"folding suitcases, 2 kW",output per kg,,0.09985,,kWh/day/kg,"5 x Renogy 400 W, 13.7 kg, about $400-500 each (search text only, page refused); folded volume is an estimate"
+equipment,"folding suitcases, 2 kW",days to beat a small generator and its fuel on mass,,14.15,,days,"5 x Renogy 400 W, 13.7 kg, about $400-500 each (search text only, page refused); folded volume is an estimate"
+equipment,"folding suitcases, 2 kW",price per tropical kWh/day,,293.4,,USD per kWh/day,"5 x Renogy 400 W, 13.7 kg, about $400-500 each (search text only, page refused); folded volume is an estimate"
+equipment,"floating rafts, 1.8 kW",mass,,78.5,,kg,"3 x FLINraft+ 600 W, 23.5 kg, EUR 3,750 each, 40 knot claim (yacht.de, opened); 8 kg of tether is an estimate"
+equipment,"floating rafts, 1.8 kW",area,,11.7,,m2,"3 x FLINraft+ 600 W, 23.5 kg, EUR 3,750 each, 40 knot claim (yacht.de, opened); 8 kg of tether is an estimate"
+equipment,"floating rafts, 1.8 kW","set-up, two people",,60,,min,"3 x FLINraft+ 600 W, 23.5 kg, EUR 3,750 each, 40 knot claim (yacht.de, opened); 8 kg of tether is an estimate"
+equipment,"floating rafts, 1.8 kW",price,,1.3e+04,,USD,"3 x FLINraft+ 600 W, 23.5 kg, EUR 3,750 each, 40 knot claim (yacht.de, opened); 8 kg of tether is an estimate"
+equipment,"floating rafts, 1.8 kW",tropical output,,7.783,,kWh/day,"3 x FLINraft+ 600 W, 23.5 kg, EUR 3,750 each, 40 knot claim (yacht.de, opened); 8 kg of tether is an estimate"
+equipment,"floating rafts, 1.8 kW",output per kg,,0.09915,,kWh/day/kg,"3 x FLINraft+ 600 W, 23.5 kg, EUR 3,750 each, 40 knot claim (yacht.de, opened); 8 kg of tether is an estimate"
+equipment,"floating rafts, 1.8 kW",days to beat a small generator and its fuel on mass,,14.25,,days,"3 x FLINraft+ 600 W, 23.5 kg, EUR 3,750 each, 40 knot claim (yacht.de, opened); 8 kg of tether is an estimate"
+equipment,"floating rafts, 1.8 kW",price per tropical kWh/day,,1670,,USD per kWh/day,"3 x FLINraft+ 600 W, 23.5 kg, EUR 3,750 each, 40 knot claim (yacht.de, opened); 8 kg of tether is an estimate"
+carrying,"115 knots, 3,000 m",fuel to carry 100 kg,1.83,2.065,2.35,kg per flight hour,extra lift-related drag only; the average lift-to-drag method agrees within 1% at this speed
+carrying,"115 knots, 3,000 m",fuel for extra drag of full built-in area,0,0.8718,2.616,kg per flight hour,"0, 1 and 3% more drag, solar report"
+four energies,tropics,"one day parked, full built-in area",6.525,17.03,55.55,kWh,supply
+four energies,tropics,"same, as electric cruise at 115 knots if all could be stored",2.46,6.419,20.94,km,cruise needs 537 kW; 95% charging
+four energies,tropics,what three 44 Ah aircraft batteries can use,,2.614,,kWh,"electrical_sizing.py: 3 batteries, 75% usable"
+four energies,tropics,share of the day's harvest those batteries can hold,0.04705,0.1535,0.4005,fraction,if they were empty at dawn
+four energies,tropics,cruise distance held in those batteries,,1.037,,km,
+four energies,emergency,essential load carried by those batteries alone,2.108,3.325,4.43,hours,inputs.json essential load
+batteries,moored,days until flat with no panels,,5.186,,days,21 W average load
+batteries,parked,days until flat with no panels,,12.25,,days,9 W average load
+batteries,Tropical atoll,"moored days in 2024 with a flat period, 1 m2",324,0,0,days,"hourly run, full battery on 1 January"
+batteries,Tropical atoll,"moored days in 2024 with a flat period, 2 m2",0,0,0,days,"hourly run, full battery on 1 January"
+batteries,Tropical atoll,"moored days in 2024 with a flat period, 4 m2",0,0,0,days,"hourly run, full battery on 1 January"
+batteries,Tropical atoll,"moored days in 2024 with a flat period, 8 m2",0,0,0,days,"hourly run, full battery on 1 January"
+batteries,Tropical atoll,smallest area that keeps batteries up in the darkest fortnight,1.5,1,0.75,m2,low case is the pessimistic one
+batteries,"Middle latitude, central US","moored days in 2024 with a flat period, 1 m2",298,130,57,days,"hourly run, full battery on 1 January"
+batteries,"Middle latitude, central US","moored days in 2024 with a flat period, 2 m2",84,26,0,days,"hourly run, full battery on 1 January"
+batteries,"Middle latitude, central US","moored days in 2024 with a flat period, 4 m2",0,0,0,days,"hourly run, full battery on 1 January"
+batteries,"Middle latitude, central US","moored days in 2024 with a flat period, 8 m2",0,0,0,days,"hourly run, full battery on 1 January"
+batteries,"Middle latitude, central US",smallest area that keeps batteries up in the darkest fortnight,4,2.75,1.75,m2,low case is the pessimistic one
+batteries,Northern lake,"moored days in 2024 with a flat period, 1 m2",334,173,104,days,"hourly run, full battery on 1 January"
+batteries,Northern lake,"moored days in 2024 with a flat period, 2 m2",122,92,41,days,"hourly run, full battery on 1 January"
+batteries,Northern lake,"moored days in 2024 with a flat period, 4 m2",65,17,0,days,"hourly run, full battery on 1 January"
+batteries,Northern lake,"moored days in 2024 with a flat period, 8 m2",0,0,0,days,"hourly run, full battery on 1 January"
+batteries,Northern lake,smallest area that keeps batteries up in the darkest fortnight,7,4.75,3,m2,low case is the pessimistic one
+batteries,Rainy northern coast,"moored days in 2024 with a flat period, 1 m2",355,267,174,days,"hourly run, full battery on 1 January"
+batteries,Rainy northern coast,"moored days in 2024 with a flat period, 2 m2",199,156,98,days,"hourly run, full battery on 1 January"
+batteries,Rainy northern coast,"moored days in 2024 with a flat period, 4 m2",111,82,45,days,"hourly run, full battery on 1 January"
+batteries,Rainy northern coast,"moored days in 2024 with a flat period, 8 m2",59,24,0,days,"hourly run, full battery on 1 January"
+batteries,Rainy northern coast,smallest area that keeps batteries up in the darkest fortnight,19.5,13.25,8,m2,low case is the pessimistic one
+mission 1,clinic,daily need,,13.8,,kWh/day,"aircraft ready, radio and satellite link, vaccine cooling, lighting, rest of a small clinic, drinking water from the sea, phone charging"
+mission 1,clinic: built-in 8 m2,solar energy made,2.041,4.438,7.596,kWh/day,average
+mission 1,clinic: built-in 8 m2,share of need met without a generator,0.202,0.3756,0.603,fraction,includes the battery's first charge
+mission 1,clinic: built-in 8 m2,hours needing a generator,256,305,318,hours,low is best case
+mission 1,clinic: built-in 8 m2,energy left over,0,0,0,kWh/day,
+mission 1,clinic: built-in 8 m2,"fuel saved: small petrol, charging a battery",27.09,50.38,80.88,L,of 134 L with no solar; 0.745 kg/L
+mission 1,clinic: built-in 8 m2,"generator hours saved: small petrol, charging a battery",24.08,44.79,71.9,hours,
+mission 1,clinic: built-in 8 m2,"fuel saved: small petrol, running all day",23.58,43.32,76.12,L,of 170 L with no solar; 0.745 kg/L
+mission 1,clinic: built-in 8 m2,"generator hours saved: small petrol, running all day",18,31,80,hours,
+mission 1,clinic: built-in 8 m2,"fuel saved: 20 kW diesel, running all day",28.01,49.6,110.1,L,of 388 L with no solar; 0.835 kg/L
+mission 1,clinic: built-in 8 m2,"generator hours saved: 20 kW diesel, running all day",18,31,80,hours,
+mission 1,clinic: built-in full,solar energy made,3.928,15.14,50.99,kWh/day,average
+mission 1,clinic: built-in full,share of need met without a generator,0.3386,0.9892,1,fraction,includes the battery's first charge
+mission 1,clinic: built-in full,hours needing a generator,0,9,308,hours,low is best case
+mission 1,clinic: built-in full,energy left over,0,1.256,36.99,kWh/day,
+mission 1,clinic: built-in full,"fuel saved: small petrol, charging a battery",45.41,132.7,134.1,L,of 134 L with no solar; 0.745 kg/L
+mission 1,clinic: built-in full,"generator hours saved: small petrol, charging a battery",40.36,117.9,119.2,hours,
+mission 1,clinic: built-in full,"fuel saved: small petrol, running all day",39.06,167.5,170.5,L,of 170 L with no solar; 0.745 kg/L
+mission 1,clinic: built-in full,"generator hours saved: small petrol, running all day",28,327,336,hours,
+mission 1,clinic: built-in full,"fuel saved: 20 kW diesel, running all day",44.76,378.3,387.9,L,of 388 L with no solar; 0.835 kg/L
+mission 1,clinic: built-in full,"generator hours saved: 20 kW diesel, running all day",28,327,336,hours,
+mission 1,"clinic: built-in full, aircraft away every other day",solar energy made,2.146,7.297,27.76,kWh/day,average
+mission 1,"clinic: built-in full, aircraft away every other day",share of need met without a generator,0.2094,0.5645,0.7736,fraction,includes the battery's first charge
+mission 1,"clinic: built-in full, aircraft away every other day",hours needing a generator,107,160,309,hours,low is best case
+mission 1,"clinic: built-in full, aircraft away every other day",energy left over,0,0,17.33,kWh/day,
+mission 1,"clinic: built-in full, aircraft away every other day","fuel saved: small petrol, charging a battery",28.09,75.71,103.8,L,of 134 L with no solar; 0.745 kg/L
+mission 1,"clinic: built-in full, aircraft away every other day","generator hours saved: small petrol, charging a battery",24.97,67.3,92.23,hours,
+mission 1,"clinic: built-in full, aircraft away every other day","fuel saved: small petrol, running all day",26.27,93.26,125.2,L,of 170 L with no solar; 0.745 kg/L
+mission 1,"clinic: built-in full, aircraft away every other day","generator hours saved: small petrol, running all day",27,176,229,hours,
+mission 1,"clinic: built-in full, aircraft away every other day","fuel saved: 20 kW diesel, running all day",37.46,205.2,268.8,L,of 388 L with no solar; 0.835 kg/L
+mission 1,"clinic: built-in full, aircraft away every other day","generator hours saved: 20 kW diesel, running all day",27,176,229,hours,
+mission 1,clinic: roll-out kit,solar energy made,3.367,7.322,8.369,kWh/day,average
+mission 1,clinic: roll-out kit,share of need met without a generator,0.2979,0.5837,0.6574,fraction,includes the battery's first charge
+mission 1,clinic: roll-out kit,hours needing a generator,233,286,310,hours,low is best case
+mission 1,clinic: roll-out kit,energy left over,0,0,0,kWh/day,
+mission 1,clinic: roll-out kit,"fuel saved: small petrol, charging a battery",39.96,78.28,88.17,L,of 134 L with no solar; 0.745 kg/L
+mission 1,clinic: roll-out kit,"generator hours saved: small petrol, charging a battery",35.52,69.59,78.37,hours,
+mission 1,clinic: roll-out kit,"fuel saved: small petrol, running all day",34.67,67.71,86.42,L,of 170 L with no solar; 0.745 kg/L
+mission 1,clinic: roll-out kit,"generator hours saved: small petrol, running all day",26,50,103,hours,
+mission 1,clinic: roll-out kit,"fuel saved: 20 kW diesel, running all day",40.76,78.91,136,L,of 388 L with no solar; 0.835 kg/L
+mission 1,clinic: roll-out kit,"generator hours saved: 20 kW diesel, running all day",26,50,103,hours,
+mission 1,clinic: roll-out kit x 2,solar energy made,6.733,14.64,16.74,kWh/day,average
+mission 1,clinic: roll-out kit x 2,share of need met without a generator,0.5382,0.9877,0.9795,fraction,includes the battery's first charge
+mission 1,clinic: roll-out kit x 2,hours needing a generator,19,10,246,hours,low is best case
+mission 1,clinic: roll-out kit x 2,energy left over,0,0.7702,3.02,kWh/day,
+mission 1,clinic: roll-out kit x 2,"fuel saved: small petrol, charging a battery",72.19,132.5,131.4,L,of 134 L with no solar; 0.745 kg/L
+mission 1,clinic: roll-out kit x 2,"generator hours saved: small petrol, charging a battery",64.17,117.8,116.8,hours,
+mission 1,clinic: roll-out kit x 2,"fuel saved: small petrol, running all day",71.99,167.1,164.3,L,of 170 L with no solar; 0.745 kg/L
+mission 1,clinic: roll-out kit x 2,"generator hours saved: small petrol, running all day",90,326,317,hours,
+mission 1,clinic: roll-out kit x 2,"fuel saved: 20 kW diesel, running all day",117.1,377.2,367.7,L,of 388 L with no solar; 0.835 kg/L
+mission 1,clinic: roll-out kit x 2,"generator hours saved: 20 kW diesel, running all day",90,326,317,hours,
+mission 1,clinic: rafts,solar energy made,3.109,6.923,9.48,kWh/day,average
+mission 1,clinic: rafts,share of need met without a generator,0.2793,0.5549,0.7345,fraction,includes the battery's first charge
+mission 1,clinic: rafts,hours needing a generator,186,293,311,hours,low is best case
+mission 1,clinic: rafts,energy left over,0,0,0,kWh/day,
+mission 1,clinic: rafts,"fuel saved: small petrol, charging a battery",37.46,74.43,98.51,L,of 134 L with no solar; 0.745 kg/L
+mission 1,clinic: rafts,"generator hours saved: small petrol, charging a battery",33.3,66.16,87.57,hours,
+mission 1,clinic: rafts,"fuel saved: small petrol, running all day",32.63,63.39,104.2,L,of 170 L with no solar; 0.745 kg/L
+mission 1,clinic: rafts,"generator hours saved: small petrol, running all day",25,43,150,hours,
+mission 1,clinic: rafts,"fuel saved: 20 kW diesel, running all day",38.85,70.45,187.2,L,of 388 L with no solar; 0.835 kg/L
+mission 1,clinic: rafts,"generator hours saved: 20 kW diesel, running all day",25,43,150,hours,
+mission 1,clinic: built-in 8 m2 + roll-out kit,solar energy made,5.407,11.76,15.97,kWh/day,average
+mission 1,clinic: built-in 8 m2 + roll-out kit,share of need met without a generator,0.4449,0.8897,0.9735,fraction,includes the battery's first charge
+mission 1,clinic: built-in 8 m2 + roll-out kit,hours needing a generator,23,82,285,hours,low is best case
+mission 1,clinic: built-in 8 m2 + roll-out kit,energy left over,0,0,2.334,kWh/day,
+mission 1,clinic: built-in 8 m2 + roll-out kit,"fuel saved: small petrol, charging a battery",59.67,119.3,130.6,L,of 134 L with no solar; 0.745 kg/L
+mission 1,clinic: built-in 8 m2 + roll-out kit,"generator hours saved: small petrol, charging a battery",53.04,106.1,116.1,hours,
+mission 1,clinic: built-in 8 m2 + roll-out kit,"fuel saved: small petrol, running all day",54.41,141.9,162.9,L,of 170 L with no solar; 0.745 kg/L
+mission 1,clinic: built-in 8 m2 + roll-out kit,"generator hours saved: small petrol, running all day",51,254,313,hours,
+mission 1,clinic: built-in 8 m2 + roll-out kit,"fuel saved: 20 kW diesel, running all day",73.16,299.7,363.4,L,of 388 L with no solar; 0.835 kg/L
+mission 1,clinic: built-in 8 m2 + roll-out kit,"generator hours saved: 20 kW diesel, running all day",51,254,313,hours,
+mission 1,clinic with oxygen,daily need,,22.2,,kWh/day,"aircraft ready, radio and satellite link, vaccine cooling, lighting, rest of a small clinic, drinking water from the sea, phone charging, one oxygen machine"
+mission 1,clinic with oxygen: built-in 8 m2,solar energy made,2.041,4.438,7.596,kWh/day,average
+mission 1,clinic with oxygen: built-in 8 m2,share of need met without a generator,0.1256,0.2336,0.3759,fraction,includes the battery's first charge
+mission 1,clinic with oxygen: built-in 8 m2,hours needing a generator,317,323,324,hours,low is best case
+mission 1,clinic with oxygen: built-in 8 m2,energy left over,0,0,0,kWh/day,
+mission 1,clinic with oxygen: built-in 8 m2,"fuel saved: small petrol, charging a battery",27.09,50.4,81.11,L,of 216 L with no solar; 0.745 kg/L
+mission 1,clinic with oxygen: built-in 8 m2,"generator hours saved: small petrol, charging a battery",24.08,44.8,72.1,hours,
+mission 1,clinic with oxygen: built-in 8 m2,"fuel saved: small petrol, running all day",22.28,39.42,63.01,L,of 230 L with no solar; 0.745 kg/L
+mission 1,clinic with oxygen: built-in 8 m2,"generator hours saved: small petrol, running all day",12,13,19,hours,
+mission 1,clinic with oxygen: built-in 8 m2,"fuel saved: 20 kW diesel, running all day",21.96,31.43,48.65,L,of 418 L with no solar; 0.835 kg/L
+mission 1,clinic with oxygen: built-in 8 m2,"generator hours saved: 20 kW diesel, running all day",12,13,19,hours,
+mission 1,clinic with oxygen: built-in full,solar energy made,3.928,15.14,50.99,kWh/day,average
+mission 1,clinic with oxygen: built-in full,share of need met without a generator,0.2106,0.7046,1,fraction,includes the battery's first charge
+mission 1,clinic with oxygen: built-in full,hours needing a generator,0,166,323,hours,low is best case
+mission 1,clinic with oxygen: built-in full,energy left over,0,0,28.3,kWh/day,
+mission 1,clinic with oxygen: built-in full,"fuel saved: small petrol, charging a battery",45.45,152.1,215.8,L,of 216 L with no solar; 0.745 kg/L
+mission 1,clinic with oxygen: built-in full,"generator hours saved: small petrol, charging a battery",40.4,135.2,191.8,hours,
+mission 1,clinic with oxygen: built-in full,"fuel saved: small petrol, running all day",35.82,147.4,229.8,L,of 230 L with no solar; 0.745 kg/L
+mission 1,clinic with oxygen: built-in full,"generator hours saved: small petrol, running all day",13,170,336,hours,
+mission 1,clinic with oxygen: built-in full,"fuel saved: 20 kW diesel, running all day",29.63,226.8,417.5,L,of 418 L with no solar; 0.835 kg/L
+mission 1,clinic with oxygen: built-in full,"generator hours saved: 20 kW diesel, running all day",13,170,336,hours,
+mission 1,"clinic with oxygen: built-in full, aircraft away every other day",solar energy made,2.146,7.297,27.76,kWh/day,average
+mission 1,"clinic with oxygen: built-in full, aircraft away every other day",share of need met without a generator,0.1303,0.3564,0.5805,fraction,includes the battery's first charge
+mission 1,"clinic with oxygen: built-in full, aircraft away every other day",hours needing a generator,142,245,323,hours,low is best case
+mission 1,"clinic with oxygen: built-in full, aircraft away every other day",energy left over,0,0,15.1,kWh/day,
+mission 1,"clinic with oxygen: built-in full, aircraft away every other day","fuel saved: small petrol, charging a battery",28.12,76.91,125.3,L,of 216 L with no solar; 0.745 kg/L
+mission 1,"clinic with oxygen: built-in full, aircraft away every other day","generator hours saved: small petrol, charging a battery",24.99,68.37,111.3,hours,
+mission 1,"clinic with oxygen: built-in full, aircraft away every other day","fuel saved: small petrol, running all day",23.24,75.63,133.1,L,of 230 L with no solar; 0.745 kg/L
+mission 1,"clinic with oxygen: built-in full, aircraft away every other day","generator hours saved: small petrol, running all day",13,91,194,hours,
+mission 1,"clinic with oxygen: built-in full, aircraft away every other day","fuel saved: 20 kW diesel, running all day",23.34,119.8,241.3,L,of 418 L with no solar; 0.835 kg/L
+mission 1,"clinic with oxygen: built-in full, aircraft away every other day","generator hours saved: 20 kW diesel, running all day",13,91,194,hours,
+mission 1,clinic with oxygen: roll-out kit,solar energy made,3.367,7.322,8.369,kWh/day,average
+mission 1,clinic with oxygen: roll-out kit,share of need met without a generator,0.1853,0.3635,0.4106,fraction,includes the battery's first charge
+mission 1,clinic with oxygen: roll-out kit,hours needing a generator,316,322,323,hours,low is best case
+mission 1,clinic with oxygen: roll-out kit,energy left over,0,0,0,kWh/day,
+mission 1,clinic with oxygen: roll-out kit,"fuel saved: small petrol, charging a battery",39.98,78.44,88.61,L,of 216 L with no solar; 0.745 kg/L
+mission 1,clinic with oxygen: roll-out kit,"generator hours saved: small petrol, charging a battery",35.54,69.72,78.77,hours,
+mission 1,clinic with oxygen: roll-out kit,"fuel saved: small petrol, running all day",31.85,59.98,68.68,L,of 230 L with no solar; 0.745 kg/L
+mission 1,clinic with oxygen: roll-out kit,"generator hours saved: small petrol, running all day",13,14,20,hours,
+mission 1,clinic with oxygen: roll-out kit,"fuel saved: 20 kW diesel, running all day",27.65,42.63,52.39,L,of 418 L with no solar; 0.835 kg/L
+mission 1,clinic with oxygen: roll-out kit,"generator hours saved: 20 kW diesel, running all day",13,14,20,hours,
+mission 1,clinic with oxygen: roll-out kit x 2,solar energy made,6.733,14.64,16.74,kWh/day,average
+mission 1,clinic with oxygen: roll-out kit x 2,share of need met without a generator,0.3367,0.6835,0.7665,fraction,includes the battery's first charge
+mission 1,clinic with oxygen: roll-out kit x 2,hours needing a generator,146,176,309,hours,low is best case
+mission 1,clinic with oxygen: roll-out kit x 2,energy left over,0,0,0.1058,kWh/day,
+mission 1,clinic with oxygen: roll-out kit x 2,"fuel saved: small petrol, charging a battery",72.65,147.5,165.4,L,of 216 L with no solar; 0.745 kg/L
+mission 1,clinic with oxygen: roll-out kit x 2,"generator hours saved: small petrol, charging a battery",64.58,131.1,147,hours,
+mission 1,clinic with oxygen: roll-out kit x 2,"fuel saved: small petrol, running all day",58.61,141.9,161.4,L,of 230 L with no solar; 0.745 kg/L
+mission 1,clinic with oxygen: roll-out kit x 2,"generator hours saved: small petrol, running all day",27,160,190,hours,
+mission 1,clinic with oxygen: roll-out kit x 2,"fuel saved: 20 kW diesel, running all day",53.65,215.1,251.9,L,of 418 L with no solar; 0.835 kg/L
+mission 1,clinic with oxygen: roll-out kit x 2,"generator hours saved: 20 kW diesel, running all day",27,160,190,hours,
+mission 1,clinic with oxygen: rafts,solar energy made,3.109,6.923,9.48,kWh/day,average
+mission 1,clinic with oxygen: rafts,share of need met without a generator,0.1737,0.3455,0.4605,fraction,includes the battery's first charge
+mission 1,clinic with oxygen: rafts,hours needing a generator,300,322,323,hours,low is best case
+mission 1,clinic with oxygen: rafts,energy left over,0,0,0,kWh/day,
+mission 1,clinic with oxygen: rafts,"fuel saved: small petrol, charging a battery",37.48,74.56,99.38,L,of 216 L with no solar; 0.745 kg/L
+mission 1,clinic with oxygen: rafts,"generator hours saved: small petrol, charging a battery",33.31,66.27,88.34,hours,
+mission 1,clinic with oxygen: rafts,"fuel saved: small petrol, running all day",30.04,57.17,79.98,L,of 230 L with no solar; 0.745 kg/L
+mission 1,clinic with oxygen: rafts,"generator hours saved: small petrol, running all day",13,14,36,hours,
+mission 1,clinic with oxygen: rafts,"fuel saved: 20 kW diesel, running all day",26.74,41.22,72.45,L,of 418 L with no solar; 0.835 kg/L
+mission 1,clinic with oxygen: rafts,"generator hours saved: 20 kW diesel, running all day",13,14,36,hours,
+mission 1,clinic with oxygen: built-in 8 m2 + roll-out kit,solar energy made,5.407,11.76,15.97,kWh/day,average
+mission 1,clinic with oxygen: built-in 8 m2 + roll-out kit,share of need met without a generator,0.2772,0.5611,0.7367,fraction,includes the battery's first charge
+mission 1,clinic with oxygen: built-in 8 m2 + roll-out kit,hours needing a generator,158,259,322,hours,low is best case
+mission 1,clinic with oxygen: built-in 8 m2 + roll-out kit,energy left over,0,0,0.04778,kWh/day,
+mission 1,clinic with oxygen: built-in 8 m2 + roll-out kit,"fuel saved: small petrol, charging a battery",59.82,121.1,159,L,of 216 L with no solar; 0.745 kg/L
+mission 1,clinic with oxygen: built-in 8 m2 + roll-out kit,"generator hours saved: small petrol, charging a battery",53.18,107.6,141.3,hours,
+mission 1,clinic with oxygen: built-in 8 m2 + roll-out kit,"fuel saved: small petrol, running all day",46.47,104.7,154.1,L,of 230 L with no solar; 0.745 kg/L
+mission 1,clinic with oxygen: built-in 8 m2 + roll-out kit,"generator hours saved: small petrol, running all day",14,77,178,hours,
+mission 1,clinic with oxygen: built-in 8 m2 + roll-out kit,"fuel saved: 20 kW diesel, running all day",35.87,121.7,237.4,L,of 418 L with no solar; 0.835 kg/L
+mission 1,clinic with oxygen: built-in 8 m2 + roll-out kit,"generator hours saved: 20 kW diesel, running all day",14,77,178,hours,
+mission 1,"two roll-out kits, 0 battery packs",share of need met,,0.7172,,fraction,0 kg of batteries
+mission 1,"two roll-out kits, 1 battery packs",share of need met,,0.9417,,fraction,52 kg of batteries
+mission 1,"two roll-out kits, 2 battery packs",share of need met,,0.9697,,fraction,103 kg of batteries
+mission 1,"two roll-out kits, 3 battery packs",share of need met,,0.9877,,fraction,154 kg of batteries
+mission 1,"two roll-out kits, 5 battery packs",share of need met,,1,,fraction,258 kg of batteries
+mission 1,"roll-out sheets, 2 kW",with three battery packs: mass,,196.3,,kg,
+mission 1,"folding suitcases, 2 kW",with three battery packs: mass,,233,,kg,
+mission 1,"floating rafts, 1.8 kW",with three battery packs: mass,,233,,kg,
+mission 1,small generator instead,"generator, one battery pack and 14 days of fuel: mass",,172.5,,kg,134 L of petrol
+mission 1,clinic's own 20 kW diesel,14 days of fuel: mass,,323.9,,kg,388 L of diesel
+mission 2,all sites,"daily need, no heating",,4.816,,kWh/day,"essentials, 1.3 kWh tools, 15 phones, 150 L of sea water made fresh"
+mission 2,Tropical atoll,days a raft must come in,0,46,121,days,"grid wind above 12, 8, 6 m/s. Misses gusts"
+mission 2,Tropical atoll: built-in 8 m2,solar energy made,1.888,2.78,4.61,kWh/day,average
+mission 2,Tropical atoll: built-in 8 m2,share of need met without a generator,0.3927,0.5636,0.7901,fraction,includes the battery's first charge
+mission 2,Tropical atoll: built-in 8 m2,hours needing a generator,2162,4387,6851,hours,low is best case
+mission 2,Tropical atoll: built-in 8 m2,energy left over,0,7.156e-05,0.6146,kWh/day,
+mission 2,Tropical atoll: built-in 8 m2,"fuel saved: small petrol, charging a battery",480.7,689.9,967.1,L,of 1224 L with no solar; 0.745 kg/L
+mission 2,Tropical atoll: built-in 8 m2,"generator hours saved: small petrol, charging a battery",427.3,613.2,859.7,hours,
+mission 2,Tropical atoll: built-in 8 m2,"fuel saved: small petrol, running all day",769.6,1458,2143,L,of 2800 L with no solar; 0.745 kg/L
+mission 2,Tropical atoll: built-in 8 m2,"generator hours saved: small petrol, running all day",1933,4397,6622,hours,
+mission 2,Tropical atoll: built-in 8 m2,"fuel saved: 20 kW diesel, running all day",2126,4689,7035,L,of 9311 L with no solar; 0.835 kg/L
+mission 2,Tropical atoll: built-in 8 m2,"generator hours saved: 20 kW diesel, running all day",1933,4397,6622,hours,
+mission 2,Tropical atoll: built-in 8 m2,hydrogen from leftovers,0,0.0003742,3.878,kg/year,"85, 70, 58 kWh/kg. Ignores electrolyzer start-up limits"
+mission 2,Tropical atoll: built-in 8 m2,"average fuel saved in a week, small petrol charging a battery",,13.19,,L/week,year divided by weeks
+mission 2,Tropical atoll: built-in full,solar energy made,3.635,9.486,30.95,kWh/day,average
+mission 2,Tropical atoll: built-in full,share of need met without a generator,0.7134,0.8387,0.8404,fraction,includes the battery's first charge
+mission 2,Tropical atoll: built-in full,hours needing a generator,1664,1693,2860,hours,low is best case
+mission 2,Tropical atoll: built-in full,energy left over,0.05564,5.217,26.67,kWh/day,
+mission 2,Tropical atoll: built-in full,"fuel saved: small petrol, charging a battery",873.2,1027,1029,L,of 1224 L with no solar; 0.745 kg/L
+mission 2,Tropical atoll: built-in full,"generator hours saved: small petrol, charging a battery",776.2,912.5,914.4,hours,
+mission 2,Tropical atoll: built-in full,"fuel saved: small petrol, running all day",1923,2288,2296,L,of 2800 L with no solar; 0.745 kg/L
+mission 2,Tropical atoll: built-in full,"generator hours saved: small petrol, running all day",5924,7091,7120,hours,
+mission 2,Tropical atoll: built-in full,"fuel saved: 20 kW diesel, running all day",6297,7530,7560,L,of 9311 L with no solar; 0.835 kg/L
+mission 2,Tropical atoll: built-in full,"generator hours saved: 20 kW diesel, running all day",5924,7091,7120,hours,
+mission 2,Tropical atoll: built-in full,hydrogen from leftovers,0.2396,27.28,168.3,kg/year,"85, 70, 58 kWh/kg. Ignores electrolyzer start-up limits"
+mission 2,Tropical atoll: built-in full,"average fuel saved in a week, small petrol charging a battery",,19.63,,L/week,year divided by weeks
+mission 2,Tropical atoll: shore kit 2 kW,solar energy made,5.621,7.701,8.647,kWh/day,average
+mission 2,Tropical atoll: shore kit 2 kW,share of need met without a generator,0.9798,1,1,fraction,includes the battery's first charge
+mission 2,Tropical atoll: shore kit 2 kW,hours needing a generator,0,0,346,hours,low is best case
+mission 2,Tropical atoll: shore kit 2 kW,energy left over,0.7477,2.725,3.672,kWh/day,
+mission 2,Tropical atoll: shore kit 2 kW,"fuel saved: small petrol, charging a battery",1199,1224,1224,L,of 1224 L with no solar; 0.745 kg/L
+mission 2,Tropical atoll: shore kit 2 kW,"generator hours saved: small petrol, charging a battery",1066,1088,1088,hours,
+mission 2,Tropical atoll: shore kit 2 kW,"fuel saved: small petrol, running all day",2707,2800,2800,L,of 2800 L with no solar; 0.745 kg/L
+mission 2,Tropical atoll: shore kit 2 kW,"generator hours saved: small petrol, running all day",8438,8784,8784,hours,
+mission 2,Tropical atoll: shore kit 2 kW,"fuel saved: 20 kW diesel, running all day",8953,9311,9311,L,of 9311 L with no solar; 0.835 kg/L
+mission 2,Tropical atoll: shore kit 2 kW,"generator hours saved: 20 kW diesel, running all day",8438,8784,8784,hours,
+mission 2,Tropical atoll: shore kit 2 kW,hydrogen from leftovers,3.22,14.25,23.17,kg/year,"85, 70, 58 kWh/kg. Ignores electrolyzer start-up limits"
+mission 2,Tropical atoll: shore kit 2 kW,"average fuel saved in a week, small petrol charging a battery",,23.41,,L/week,year divided by weeks
+mission 2,Tropical atoll: rafts 1.8 kW,solar energy made,3.615,6.917,10.1,kWh/day,average
+mission 2,Tropical atoll: rafts 1.8 kW,share of need met without a generator,0.7025,0.9252,1,fraction,includes the battery's first charge
+mission 2,Tropical atoll: rafts 1.8 kW,hours needing a generator,0,707,2838,hours,low is best case
+mission 2,Tropical atoll: rafts 1.8 kW,energy left over,0.121,2.298,5.125,kWh/day,
+mission 2,Tropical atoll: rafts 1.8 kW,"fuel saved: small petrol, charging a battery",859.9,1132,1224,L,of 1224 L with no solar; 0.745 kg/L
+mission 2,Tropical atoll: rafts 1.8 kW,"generator hours saved: small petrol, charging a battery",764.4,1007,1088,hours,
+mission 2,Tropical atoll: rafts 1.8 kW,"fuel saved: small petrol, running all day",1918,2580,2800,L,of 2800 L with no solar; 0.745 kg/L
+mission 2,Tropical atoll: rafts 1.8 kW,"generator hours saved: small petrol, running all day",5946,8077,8784,hours,
+mission 2,Tropical atoll: rafts 1.8 kW,"fuel saved: 20 kW diesel, running all day",6314,8564,9311,L,of 9311 L with no solar; 0.835 kg/L
+mission 2,Tropical atoll: rafts 1.8 kW,"generator hours saved: 20 kW diesel, running all day",5946,8077,8784,hours,
+mission 2,Tropical atoll: rafts 1.8 kW,hydrogen from leftovers,0.5212,12.01,32.34,kg/year,"85, 70, 58 kWh/kg. Ignores electrolyzer start-up limits"
+mission 2,Tropical atoll: rafts 1.8 kW,"average fuel saved in a week, small petrol charging a battery",,21.66,,L/week,year divided by weeks
+mission 2,Tropical atoll: built-in 8 m2 + shore kit 2 kW,solar energy made,7.509,10.48,13.26,kWh/day,average
+mission 2,Tropical atoll: built-in 8 m2 + shore kit 2 kW,share of need met without a generator,1,1,1,fraction,includes the battery's first charge
+mission 2,Tropical atoll: built-in 8 m2 + shore kit 2 kW,hours needing a generator,0,0,0,hours,low is best case
+mission 2,Tropical atoll: built-in 8 m2 + shore kit 2 kW,energy left over,2.529,5.507,8.285,kWh/day,
+mission 2,Tropical atoll: built-in 8 m2 + shore kit 2 kW,"fuel saved: small petrol, charging a battery",1224,1224,1224,L,of 1224 L with no solar; 0.745 kg/L
+mission 2,Tropical atoll: built-in 8 m2 + shore kit 2 kW,"generator hours saved: small petrol, charging a battery",1088,1088,1088,hours,
+mission 2,Tropical atoll: built-in 8 m2 + shore kit 2 kW,"fuel saved: small petrol, running all day",2800,2800,2800,L,of 2800 L with no solar; 0.745 kg/L
+mission 2,Tropical atoll: built-in 8 m2 + shore kit 2 kW,"generator hours saved: small petrol, running all day",8784,8784,8784,hours,
+mission 2,Tropical atoll: built-in 8 m2 + shore kit 2 kW,"fuel saved: 20 kW diesel, running all day",9311,9311,9311,L,of 9311 L with no solar; 0.835 kg/L
+mission 2,Tropical atoll: built-in 8 m2 + shore kit 2 kW,"generator hours saved: 20 kW diesel, running all day",8784,8784,8784,hours,
+mission 2,Tropical atoll: built-in 8 m2 + shore kit 2 kW,hydrogen from leftovers,10.89,28.79,52.28,kg/year,"85, 70, 58 kWh/kg. Ignores electrolyzer start-up limits"
+mission 2,Tropical atoll: built-in 8 m2 + shore kit 2 kW,"average fuel saved in a week, small petrol charging a battery",,23.41,,L/week,year divided by weeks
+mission 2,Tropical atoll: fixed shore array 6 kW,solar energy made,16.86,23.1,25.94,kWh/day,average
+mission 2,Tropical atoll: fixed shore array 6 kW,share of need met without a generator,1,1,1,fraction,includes the battery's first charge
+mission 2,Tropical atoll: fixed shore array 6 kW,hours needing a generator,0,0,0,hours,low is best case
+mission 2,Tropical atoll: fixed shore array 6 kW,energy left over,11.89,18.13,20.97,kWh/day,
+mission 2,Tropical atoll: fixed shore array 6 kW,"fuel saved: small petrol, charging a battery",1224,1224,1224,L,of 1224 L with no solar; 0.745 kg/L
+mission 2,Tropical atoll: fixed shore array 6 kW,"generator hours saved: small petrol, charging a battery",1088,1088,1088,hours,
+mission 2,Tropical atoll: fixed shore array 6 kW,"fuel saved: small petrol, running all day",2800,2800,2800,L,of 2800 L with no solar; 0.745 kg/L
+mission 2,Tropical atoll: fixed shore array 6 kW,"generator hours saved: small petrol, running all day",8784,8784,8784,hours,
+mission 2,Tropical atoll: fixed shore array 6 kW,"fuel saved: 20 kW diesel, running all day",9311,9311,9311,L,of 9311 L with no solar; 0.835 kg/L
+mission 2,Tropical atoll: fixed shore array 6 kW,"generator hours saved: 20 kW diesel, running all day",8784,8784,8784,hours,
+mission 2,Tropical atoll: fixed shore array 6 kW,hydrogen from leftovers,51.2,94.82,132.3,kg/year,"85, 70, 58 kWh/kg. Ignores electrolyzer start-up limits"
+mission 2,Tropical atoll: fixed shore array 6 kW,"average fuel saved in a week, small petrol charging a battery",,23.41,,L/week,year divided by weeks
+mission 2,"Middle latitude, central US",days a raft must come in,1,45,105,days,"grid wind above 12, 8, 6 m/s. Misses gusts"
+mission 2,"Middle latitude, central US: built-in 8 m2",solar energy made,1.497,2.204,3.655,kWh/day,average
+mission 2,"Middle latitude, central US: built-in 8 m2",share of need met without a generator,0.3132,0.4506,0.6582,fraction,includes the battery's first charge
+mission 2,"Middle latitude, central US: built-in 8 m2",hours needing a generator,3609,5747,7402,hours,low is best case
+mission 2,"Middle latitude, central US: built-in 8 m2",energy left over,0,0,0.3628,kWh/day,
+mission 2,"Middle latitude, central US: built-in 8 m2","fuel saved: small petrol, charging a battery",383.4,551.6,805.6,L,of 1224 L with no solar; 0.745 kg/L
+mission 2,"Middle latitude, central US: built-in 8 m2","generator hours saved: small petrol, charging a battery",340.8,490.3,716.1,hours,
+mission 2,"Middle latitude, central US: built-in 8 m2","fuel saved: small petrol, running all day",579,1061,1711,L,of 2800 L with no solar; 0.745 kg/L
+mission 2,"Middle latitude, central US: built-in 8 m2","generator hours saved: small petrol, running all day",1382,3037,5175,hours,
+mission 2,"Middle latitude, central US: built-in 8 m2","fuel saved: 20 kW diesel, running all day",1534,3266,5516,L,of 9311 L with no solar; 0.835 kg/L
+mission 2,"Middle latitude, central US: built-in 8 m2","generator hours saved: 20 kW diesel, running all day",1382,3037,5175,hours,
+mission 2,"Middle latitude, central US: built-in 8 m2",hydrogen from leftovers,0,0,2.289,kg/year,"85, 70, 58 kWh/kg. Ignores electrolyzer start-up limits"
+mission 2,"Middle latitude, central US: built-in 8 m2","average fuel saved in a week, small petrol charging a battery",,10.55,,L/week,year divided by weeks
+mission 2,"Middle latitude, central US: built-in full",solar energy made,2.882,7.521,24.54,kWh/day,average
+mission 2,"Middle latitude, central US: built-in full",share of need met without a generator,0.5711,0.7975,0.8414,fraction,includes the battery's first charge
+mission 2,"Middle latitude, central US: built-in full",hours needing a generator,1629,2147,4481,hours,low is best case
+mission 2,"Middle latitude, central US: built-in full",energy left over,0.04666,3.499,20.26,kWh/day,
+mission 2,"Middle latitude, central US: built-in full","fuel saved: small petrol, charging a battery",699.1,976.2,1030,L,of 1224 L with no solar; 0.745 kg/L
+mission 2,"Middle latitude, central US: built-in full","generator hours saved: small petrol, charging a battery",621.4,867.7,915.5,hours,
+mission 2,"Middle latitude, central US: built-in full","fuel saved: small petrol, running all day",1444,2153,2304,L,of 2800 L with no solar; 0.745 kg/L
+mission 2,"Middle latitude, central US: built-in full","generator hours saved: small petrol, running all day",4303,6637,7155,hours,
+mission 2,"Middle latitude, central US: built-in full","fuel saved: 20 kW diesel, running all day",4597,7054,7596,L,of 9311 L with no solar; 0.835 kg/L
+mission 2,"Middle latitude, central US: built-in full","generator hours saved: 20 kW diesel, running all day",4303,6637,7155,hours,
+mission 2,"Middle latitude, central US: built-in full",hydrogen from leftovers,0.2009,18.29,127.8,kg/year,"85, 70, 58 kWh/kg. Ignores electrolyzer start-up limits"
+mission 2,"Middle latitude, central US: built-in full","average fuel saved in a week, small petrol charging a battery",,18.67,,L/week,year divided by weeks
+mission 2,"Middle latitude, central US: shore kit 2 kW",solar energy made,5.07,6.947,7.8,kWh/day,average
+mission 2,"Middle latitude, central US: shore kit 2 kW",share of need met without a generator,0.9176,0.9744,0.983,fraction,includes the battery's first charge
+mission 2,"Middle latitude, central US: shore kit 2 kW",hours needing a generator,263,385,1171,hours,low is best case
+mission 2,"Middle latitude, central US: shore kit 2 kW",energy left over,0.5282,2.119,2.931,kWh/day,
+mission 2,"Middle latitude, central US: shore kit 2 kW","fuel saved: small petrol, charging a battery",1123,1193,1203,L,of 1224 L with no solar; 0.745 kg/L
+mission 2,"Middle latitude, central US: shore kit 2 kW","generator hours saved: small petrol, charging a battery",998.4,1060,1070,hours,
+mission 2,"Middle latitude, central US: shore kit 2 kW","fuel saved: small petrol, running all day",2472,2693,2728,L,of 2800 L with no solar; 0.745 kg/L
+mission 2,"Middle latitude, central US: shore kit 2 kW","generator hours saved: small petrol, running all day",7613,8399,8521,hours,
+mission 2,"Middle latitude, central US: shore kit 2 kW","fuel saved: 20 kW diesel, running all day",8092,8911,9038,L,of 9311 L with no solar; 0.835 kg/L
+mission 2,"Middle latitude, central US: shore kit 2 kW","generator hours saved: 20 kW diesel, running all day",7613,8399,8521,hours,
+mission 2,"Middle latitude, central US: shore kit 2 kW",hydrogen from leftovers,2.274,11.08,18.49,kg/year,"85, 70, 58 kWh/kg. Ignores electrolyzer start-up limits"
+mission 2,"Middle latitude, central US: shore kit 2 kW","average fuel saved in a week, small petrol charging a battery",,22.81,,L/week,year divided by weeks
+mission 2,"Middle latitude, central US: rafts 1.8 kW",solar energy made,3.124,5.599,8.095,kWh/day,average
+mission 2,"Middle latitude, central US: rafts 1.8 kW",share of need met without a generator,0.6123,0.8295,0.9343,fraction,includes the battery's first charge
+mission 2,"Middle latitude, central US: rafts 1.8 kW",hours needing a generator,990,2116,4219,hours,low is best case
+mission 2,"Middle latitude, central US: rafts 1.8 kW",energy left over,0.1105,1.497,3.482,kWh/day,
+mission 2,"Middle latitude, central US: rafts 1.8 kW","fuel saved: small petrol, charging a battery",749.5,1015,1144,L,of 1224 L with no solar; 0.745 kg/L
+mission 2,"Middle latitude, central US: rafts 1.8 kW","generator hours saved: small petrol, charging a battery",666.2,902.5,1017,hours,
+mission 2,"Middle latitude, central US: rafts 1.8 kW","fuel saved: small petrol, running all day",1537,2188,2526,L,of 2800 L with no solar; 0.745 kg/L
+mission 2,"Middle latitude, central US: rafts 1.8 kW","generator hours saved: small petrol, running all day",4565,6668,7794,hours,
+mission 2,"Middle latitude, central US: rafts 1.8 kW","fuel saved: 20 kW diesel, running all day",4880,7099,8282,L,of 9311 L with no solar; 0.835 kg/L
+mission 2,"Middle latitude, central US: rafts 1.8 kW","generator hours saved: 20 kW diesel, running all day",4565,6668,7794,hours,
+mission 2,"Middle latitude, central US: rafts 1.8 kW",hydrogen from leftovers,0.4758,7.827,21.97,kg/year,"85, 70, 58 kWh/kg. Ignores electrolyzer start-up limits"
+mission 2,"Middle latitude, central US: rafts 1.8 kW","average fuel saved in a week, small petrol charging a battery",,19.42,,L/week,year divided by weeks
+mission 2,"Middle latitude, central US: built-in 8 m2 + shore kit 2 kW",solar energy made,6.568,9.151,11.46,kWh/day,average
+mission 2,"Middle latitude, central US: built-in 8 m2 + shore kit 2 kW",share of need met without a generator,0.9557,0.9874,0.994,fraction,includes the battery's first charge
+mission 2,"Middle latitude, central US: built-in 8 m2 + shore kit 2 kW",hours needing a generator,103,188,655,hours,low is best case
+mission 2,"Middle latitude, central US: built-in 8 m2 + shore kit 2 kW",energy left over,1.834,4.262,6.537,kWh/day,
+mission 2,"Middle latitude, central US: built-in 8 m2 + shore kit 2 kW","fuel saved: small petrol, charging a battery",1170,1209,1217,L,of 1224 L with no solar; 0.745 kg/L
+mission 2,"Middle latitude, central US: built-in 8 m2 + shore kit 2 kW","generator hours saved: small petrol, charging a battery",1040,1074,1082,hours,
+mission 2,"Middle latitude, central US: built-in 8 m2 + shore kit 2 kW","fuel saved: small petrol, running all day",2618,2748,2772,L,of 2800 L with no solar; 0.745 kg/L
+mission 2,"Middle latitude, central US: built-in 8 m2 + shore kit 2 kW","generator hours saved: small petrol, running all day",8129,8596,8681,hours,
+mission 2,"Middle latitude, central US: built-in 8 m2 + shore kit 2 kW","fuel saved: 20 kW diesel, running all day",8630,9115,9204,L,of 9311 L with no solar; 0.835 kg/L
+mission 2,"Middle latitude, central US: built-in 8 m2 + shore kit 2 kW","generator hours saved: 20 kW diesel, running all day",8129,8596,8681,hours,
+mission 2,"Middle latitude, central US: built-in 8 m2 + shore kit 2 kW",hydrogen from leftovers,7.898,22.28,41.25,kg/year,"85, 70, 58 kWh/kg. Ignores electrolyzer start-up limits"
+mission 2,"Middle latitude, central US: built-in 8 m2 + shore kit 2 kW","average fuel saved in a week, small petrol charging a battery",,23.12,,L/week,year divided by weeks
+mission 2,"Middle latitude, central US: fixed shore array 6 kW",solar energy made,15.21,20.84,23.4,kWh/day,average
+mission 2,"Middle latitude, central US: fixed shore array 6 kW",share of need met without a generator,1,1,1,fraction,includes the battery's first charge
+mission 2,"Middle latitude, central US: fixed shore array 6 kW",hours needing a generator,0,0,0,hours,low is best case
+mission 2,"Middle latitude, central US: fixed shore array 6 kW",energy left over,10.25,15.87,18.43,kWh/day,
+mission 2,"Middle latitude, central US: fixed shore array 6 kW","fuel saved: small petrol, charging a battery",1224,1224,1224,L,of 1224 L with no solar; 0.745 kg/L
+mission 2,"Middle latitude, central US: fixed shore array 6 kW","generator hours saved: small petrol, charging a battery",1088,1088,1088,hours,
+mission 2,"Middle latitude, central US: fixed shore array 6 kW","fuel saved: small petrol, running all day",2800,2800,2800,L,of 2800 L with no solar; 0.745 kg/L
+mission 2,"Middle latitude, central US: fixed shore array 6 kW","generator hours saved: small petrol, running all day",8784,8784,8784,hours,
+mission 2,"Middle latitude, central US: fixed shore array 6 kW","fuel saved: 20 kW diesel, running all day",9311,9311,9311,L,of 9311 L with no solar; 0.835 kg/L
+mission 2,"Middle latitude, central US: fixed shore array 6 kW","generator hours saved: 20 kW diesel, running all day",8784,8784,8784,hours,
+mission 2,"Middle latitude, central US: fixed shore array 6 kW",hydrogen from leftovers,44.14,83,116.3,kg/year,"85, 70, 58 kWh/kg. Ignores electrolyzer start-up limits"
+mission 2,"Middle latitude, central US: fixed shore array 6 kW","average fuel saved in a week, small petrol charging a battery",,23.41,,L/week,year divided by weeks
+mission 2,Northern lake,days a raft must come in,0,0,13,days,"grid wind above 12, 8, 6 m/s. Misses gusts"
+mission 2,Northern lake: built-in 8 m2,solar energy made,1.212,1.785,2.96,kWh/day,average
+mission 2,Northern lake: built-in 8 m2,share of need met without a generator,0.2552,0.368,0.5596,fraction,includes the battery's first charge
+mission 2,Northern lake: built-in 8 m2,hours needing a generator,4533,6580,7821,hours,low is best case
+mission 2,Northern lake: built-in 8 m2,energy left over,0,0,0.1777,kWh/day,
+mission 2,Northern lake: built-in 8 m2,"fuel saved: small petrol, charging a battery",312.4,450.4,684.9,L,of 1224 L with no solar; 0.745 kg/L
+mission 2,Northern lake: built-in 8 m2,"generator hours saved: small petrol, charging a battery",277.7,400.4,608.8,hours,
+mission 2,Northern lake: built-in 8 m2,"fuel saved: small petrol, running all day",436.3,806.5,1422,L,of 2800 L with no solar; 0.745 kg/L
+mission 2,Northern lake: built-in 8 m2,"generator hours saved: small petrol, running all day",963,2204,4251,hours,
+mission 2,Northern lake: built-in 8 m2,"fuel saved: 20 kW diesel, running all day",1085,2388,4540,L,of 9311 L with no solar; 0.835 kg/L
+mission 2,Northern lake: built-in 8 m2,"generator hours saved: 20 kW diesel, running all day",963,2204,4251,hours,
+mission 2,Northern lake: built-in 8 m2,hydrogen from leftovers,0,0,1.121,kg/year,"85, 70, 58 kWh/kg. Ignores electrolyzer start-up limits"
+mission 2,Northern lake: built-in 8 m2,"average fuel saved in a week, small petrol charging a battery",,8.614,,L/week,year divided by weeks
+mission 2,Northern lake: built-in full,solar energy made,2.334,6.09,19.87,kWh/day,average
+mission 2,Northern lake: built-in full,share of need met without a generator,0.4699,0.7095,0.8372,fraction,includes the battery's first charge
+mission 2,Northern lake: built-in full,hours needing a generator,1664,3102,5465,hours,low is best case
+mission 2,Northern lake: built-in full,energy left over,0.02025,2.53,15.61,kWh/day,
+mission 2,Northern lake: built-in full,"fuel saved: small petrol, charging a battery",575.1,868.5,1025,L,of 1224 L with no solar; 0.745 kg/L
+mission 2,Northern lake: built-in full,"generator hours saved: small petrol, charging a battery",511.2,772,911,hours,
+mission 2,Northern lake: built-in full,"fuel saved: small petrol, running all day",1140,1867,2293,L,of 2800 L with no solar; 0.745 kg/L
+mission 2,Northern lake: built-in full,"generator hours saved: small petrol, running all day",3319,5682,7120,hours,
+mission 2,Northern lake: built-in full,"fuel saved: 20 kW diesel, running all day",3559,6051,7559,L,of 9311 L with no solar; 0.835 kg/L
+mission 2,Northern lake: built-in full,"generator hours saved: 20 kW diesel, running all day",3319,5682,7120,hours,
+mission 2,Northern lake: built-in full,hydrogen from leftovers,0.08721,13.23,98.51,kg/year,"85, 70, 58 kWh/kg. Ignores electrolyzer start-up limits"
+mission 2,Northern lake: built-in full,"average fuel saved in a week, small petrol charging a battery",,16.61,,L/week,year divided by weeks
+mission 2,Northern lake: shore kit 2 kW,solar energy made,4.335,5.94,6.669,kWh/day,average
+mission 2,Northern lake: shore kit 2 kW,share of need met without a generator,0.845,0.9111,0.9303,fraction,includes the battery's first charge
+mission 2,Northern lake: shore kit 2 kW,hours needing a generator,1039,1290,2154,hours,low is best case
+mission 2,Northern lake: shore kit 2 kW,energy left over,0.1616,1.436,2.07,kWh/day,
+mission 2,Northern lake: shore kit 2 kW,"fuel saved: small petrol, charging a battery",1034,1115,1139,L,of 1224 L with no solar; 0.745 kg/L
+mission 2,Northern lake: shore kit 2 kW,"generator hours saved: small petrol, charging a battery",919.4,991.3,1012,hours,
+mission 2,Northern lake: shore kit 2 kW,"fuel saved: small petrol, running all day",2193,2440,2512,L,of 2800 L with no solar; 0.745 kg/L
+mission 2,Northern lake: shore kit 2 kW,"generator hours saved: small petrol, running all day",6630,7494,7745,hours,
+mission 2,Northern lake: shore kit 2 kW,"fuel saved: 20 kW diesel, running all day",7068,7969,8231,L,of 9311 L with no solar; 0.835 kg/L
+mission 2,Northern lake: shore kit 2 kW,"generator hours saved: 20 kW diesel, running all day",6630,7494,7745,hours,
+mission 2,Northern lake: shore kit 2 kW,hydrogen from leftovers,0.696,7.51,13.06,kg/year,"85, 70, 58 kWh/kg. Ignores electrolyzer start-up limits"
+mission 2,Northern lake: shore kit 2 kW,"average fuel saved in a week, small petrol charging a battery",,21.33,,L/week,year divided by weeks
+mission 2,Northern lake: rafts 1.8 kW,solar energy made,3.205,4.943,6.559,kWh/day,average
+mission 2,Northern lake: rafts 1.8 kW,share of need met without a generator,0.6434,0.7876,0.8394,fraction,includes the battery's first charge
+mission 2,Northern lake: rafts 1.8 kW,hours needing a generator,2209,2773,4545,hours,low is best case
+mission 2,Northern lake: rafts 1.8 kW,energy left over,0.05961,1.073,2.431,kWh/day,
+mission 2,Northern lake: rafts 1.8 kW,"fuel saved: small petrol, charging a battery",787.6,964,1028,L,of 1224 L with no solar; 0.745 kg/L
+mission 2,Northern lake: rafts 1.8 kW,"generator hours saved: small petrol, charging a battery",700.1,856.9,913.4,hours,
+mission 2,Northern lake: rafts 1.8 kW,"fuel saved: small petrol, running all day",1494,2008,2177,L,of 2800 L with no solar; 0.745 kg/L
+mission 2,Northern lake: rafts 1.8 kW,"generator hours saved: small petrol, running all day",4239,6011,6575,hours,
+mission 2,Northern lake: rafts 1.8 kW,"fuel saved: 20 kW diesel, running all day",4565,6417,7010,L,of 9311 L with no solar; 0.835 kg/L
+mission 2,Northern lake: rafts 1.8 kW,"generator hours saved: 20 kW diesel, running all day",4239,6011,6575,hours,
+mission 2,Northern lake: rafts 1.8 kW,hydrogen from leftovers,0.2567,5.61,15.34,kg/year,"85, 70, 58 kWh/kg. Ignores electrolyzer start-up limits"
+mission 2,Northern lake: rafts 1.8 kW,"average fuel saved in a week, small petrol charging a battery",,18.44,,L/week,year divided by weeks
+mission 2,Northern lake: built-in 8 m2 + shore kit 2 kW,solar energy made,5.547,7.724,9.629,kWh/day,average
+mission 2,Northern lake: built-in 8 m2 + shore kit 2 kW,share of need met without a generator,0.8832,0.937,0.9628,fraction,includes the battery's first charge
+mission 2,Northern lake: built-in 8 m2 + shore kit 2 kW,hours needing a generator,578,959,1663,hours,low is best case
+mission 2,Northern lake: built-in 8 m2 + shore kit 2 kW,energy left over,1.185,3.094,4.867,kWh/day,
+mission 2,Northern lake: built-in 8 m2 + shore kit 2 kW,"fuel saved: small petrol, charging a battery",1081,1147,1179,L,of 1224 L with no solar; 0.745 kg/L
+mission 2,Northern lake: built-in 8 m2 + shore kit 2 kW,"generator hours saved: small petrol, charging a battery",960.9,1020,1048,hours,
+mission 2,Northern lake: built-in 8 m2 + shore kit 2 kW,"fuel saved: small petrol, running all day",2334,2535,2641,L,of 2800 L with no solar; 0.745 kg/L
+mission 2,Northern lake: built-in 8 m2 + shore kit 2 kW,"generator hours saved: small petrol, running all day",7121,7825,8206,hours,
+mission 2,Northern lake: built-in 8 m2 + shore kit 2 kW,"fuel saved: 20 kW diesel, running all day",7580,8315,8711,L,of 9311 L with no solar; 0.835 kg/L
+mission 2,Northern lake: built-in 8 m2 + shore kit 2 kW,"generator hours saved: 20 kW diesel, running all day",7121,7825,8206,hours,
+mission 2,Northern lake: built-in 8 m2 + shore kit 2 kW,hydrogen from leftovers,5.104,16.18,30.71,kg/year,"85, 70, 58 kWh/kg. Ignores electrolyzer start-up limits"
+mission 2,Northern lake: built-in 8 m2 + shore kit 2 kW,"average fuel saved in a week, small petrol charging a battery",,21.94,,L/week,year divided by weeks
+mission 2,Northern lake: fixed shore array 6 kW,solar energy made,13,17.82,20.01,kWh/day,average
+mission 2,Northern lake: fixed shore array 6 kW,share of need met without a generator,0.9999,1,1,fraction,includes the battery's first charge
+mission 2,Northern lake: fixed shore array 6 kW,hours needing a generator,0,0,4,hours,low is best case
+mission 2,Northern lake: fixed shore array 6 kW,energy left over,8.038,12.85,15.04,kWh/day,
+mission 2,Northern lake: fixed shore array 6 kW,"fuel saved: small petrol, charging a battery",1224,1224,1224,L,of 1224 L with no solar; 0.745 kg/L
+mission 2,Northern lake: fixed shore array 6 kW,"generator hours saved: small petrol, charging a battery",1088,1088,1088,hours,
+mission 2,Northern lake: fixed shore array 6 kW,"fuel saved: small petrol, running all day",2799,2800,2800,L,of 2800 L with no solar; 0.745 kg/L
+mission 2,Northern lake: fixed shore array 6 kW,"generator hours saved: small petrol, running all day",8780,8784,8784,hours,
+mission 2,Northern lake: fixed shore array 6 kW,"fuel saved: 20 kW diesel, running all day",9307,9311,9311,L,of 9311 L with no solar; 0.835 kg/L
+mission 2,Northern lake: fixed shore array 6 kW,"generator hours saved: 20 kW diesel, running all day",8780,8784,8784,hours,
+mission 2,Northern lake: fixed shore array 6 kW,hydrogen from leftovers,34.61,67.19,94.91,kg/year,"85, 70, 58 kWh/kg. Ignores electrolyzer start-up limits"
+mission 2,Northern lake: fixed shore array 6 kW,"average fuel saved in a week, small petrol charging a battery",,23.41,,L/week,year divided by weeks
+mission 2,Rainy northern coast,days a raft must come in,0,2,25,days,"grid wind above 12, 8, 6 m/s. Misses gusts"
+mission 2,Rainy northern coast: built-in 8 m2,solar energy made,0.8622,1.269,2.105,kWh/day,average
+mission 2,Rainy northern coast: built-in 8 m2,share of need met without a generator,0.1837,0.2654,0.4167,fraction,includes the battery's first charge
+mission 2,Rainy northern coast: built-in 8 m2,hours needing a generator,5948,7501,8202,hours,low is best case
+mission 2,Rainy northern coast: built-in 8 m2,energy left over,0,0,0.05935,kWh/day,
+mission 2,Rainy northern coast: built-in 8 m2,"fuel saved: small petrol, charging a battery",224.8,324.9,510.1,L,of 1224 L with no solar; 0.745 kg/L
+mission 2,Rainy northern coast: built-in 8 m2,"generator hours saved: small petrol, charging a battery",199.8,288.8,453.4,hours,
+mission 2,Rainy northern coast: built-in 8 m2,"fuel saved: small petrol, running all day",289.8,515,987.4,L,of 2800 L with no solar; 0.745 kg/L
+mission 2,Rainy northern coast: built-in 8 m2,"generator hours saved: small petrol, running all day",582,1283,2836,hours,
+mission 2,Rainy northern coast: built-in 8 m2,"fuel saved: 20 kW diesel, running all day",669.1,1413,3048,L,of 9311 L with no solar; 0.835 kg/L
+mission 2,Rainy northern coast: built-in 8 m2,"generator hours saved: 20 kW diesel, running all day",582,1283,2836,hours,
+mission 2,Rainy northern coast: built-in 8 m2,hydrogen from leftovers,0,0,0.3745,kg/year,"85, 70, 58 kWh/kg. Ignores electrolyzer start-up limits"
+mission 2,Rainy northern coast: built-in 8 m2,"average fuel saved in a week, small petrol charging a battery",,6.214,,L/week,year divided by weeks
+mission 2,Rainy northern coast: built-in full,solar energy made,1.66,4.331,14.13,kWh/day,average
+mission 2,Rainy northern coast: built-in full,share of need met without a generator,0.3417,0.6018,0.7762,fraction,includes the battery's first charge
+mission 2,Rainy northern coast: built-in full,hours needing a generator,2247,4113,6676,hours,low is best case
+mission 2,Rainy northern coast: built-in full,energy left over,0.001749,1.328,10.22,kWh/day,
+mission 2,Rainy northern coast: built-in full,"fuel saved: small petrol, charging a battery",418.2,736.7,950.1,L,of 1224 L with no solar; 0.745 kg/L
+mission 2,Rainy northern coast: built-in full,"generator hours saved: small petrol, charging a battery",371.8,654.8,844.5,hours,
+mission 2,Rainy northern coast: built-in full,"fuel saved: small petrol, running all day",762.3,1551,2112,L,of 2800 L with no solar; 0.745 kg/L
+mission 2,Rainy northern coast: built-in full,"generator hours saved: small petrol, running all day",2108,4671,6537,hours,
+mission 2,Rainy northern coast: built-in full,"fuel saved: 20 kW diesel, running all day",2280,4982,6943,L,of 9311 L with no solar; 0.835 kg/L
+mission 2,Rainy northern coast: built-in full,"generator hours saved: 20 kW diesel, running all day",2108,4671,6537,hours,
+mission 2,Rainy northern coast: built-in full,hydrogen from leftovers,0.007533,6.943,64.48,kg/year,"85, 70, 58 kWh/kg. Ignores electrolyzer start-up limits"
+mission 2,Rainy northern coast: built-in full,"average fuel saved in a week, small petrol charging a battery",,14.09,,L/week,year divided by weeks
+mission 2,Rainy northern coast: shore kit 2 kW,solar energy made,3.145,4.309,4.838,kWh/day,average
+mission 2,Rainy northern coast: shore kit 2 kW,share of need met without a generator,0.6411,0.7892,0.8313,fraction,includes the battery's first charge
+mission 2,Rainy northern coast: shore kit 2 kW,hours needing a generator,2252,2800,4748,hours,low is best case
+mission 2,Rainy northern coast: shore kit 2 kW,energy left over,0.01102,0.4186,0.7339,kWh/day,
+mission 2,Rainy northern coast: shore kit 2 kW,"fuel saved: small petrol, charging a battery",784.8,966.1,1018,L,of 1224 L with no solar; 0.745 kg/L
+mission 2,Rainy northern coast: shore kit 2 kW,"generator hours saved: small petrol, charging a battery",697.6,858.7,904.5,hours,
+mission 2,Rainy northern coast: shore kit 2 kW,"fuel saved: small petrol, running all day",1448,2003,2160,L,of 2800 L with no solar; 0.745 kg/L
+mission 2,Rainy northern coast: shore kit 2 kW,"generator hours saved: small petrol, running all day",4036,5984,6532,hours,
+mission 2,Rainy northern coast: shore kit 2 kW,"fuel saved: 20 kW diesel, running all day",4359,6391,6963,L,of 9311 L with no solar; 0.835 kg/L
+mission 2,Rainy northern coast: shore kit 2 kW,"generator hours saved: 20 kW diesel, running all day",4036,5984,6532,hours,
+mission 2,Rainy northern coast: shore kit 2 kW,hydrogen from leftovers,0.04746,2.189,4.631,kg/year,"85, 70, 58 kWh/kg. Ignores electrolyzer start-up limits"
+mission 2,Rainy northern coast: shore kit 2 kW,"average fuel saved in a week, small petrol charging a battery",,18.48,,L/week,year divided by weeks
+mission 2,Rainy northern coast: rafts 1.8 kW,solar energy made,2.283,3.493,4.64,kWh/day,average
+mission 2,Rainy northern coast: rafts 1.8 kW,share of need met without a generator,0.4717,0.6282,0.7012,fraction,includes the battery's first charge
+mission 2,Rainy northern coast: rafts 1.8 kW,hours needing a generator,3662,4448,6268,hours,low is best case
+mission 2,Rainy northern coast: rafts 1.8 kW,energy left over,0.000247,0.4255,1.209,kWh/day,
+mission 2,Rainy northern coast: rafts 1.8 kW,"fuel saved: small petrol, charging a battery",577.5,769,858.4,L,of 1224 L with no solar; 0.745 kg/L
+mission 2,Rainy northern coast: rafts 1.8 kW,"generator hours saved: small petrol, charging a battery",513.3,683.6,763,hours,
+mission 2,Rainy northern coast: rafts 1.8 kW,"fuel saved: small petrol, running all day",966.7,1502,1738,L,of 2800 L with no solar; 0.745 kg/L
+mission 2,Rainy northern coast: rafts 1.8 kW,"generator hours saved: small petrol, running all day",2516,4336,5122,hours,
+mission 2,Rainy northern coast: rafts 1.8 kW,"fuel saved: 20 kW diesel, running all day",2749,4656,5482,L,of 9311 L with no solar; 0.835 kg/L
+mission 2,Rainy northern coast: rafts 1.8 kW,"generator hours saved: 20 kW diesel, running all day",2516,4336,5122,hours,
+mission 2,Rainy northern coast: rafts 1.8 kW,hydrogen from leftovers,0.001064,2.225,7.626,kg/year,"85, 70, 58 kWh/kg. Ignores electrolyzer start-up limits"
+mission 2,Rainy northern coast: rafts 1.8 kW,"average fuel saved in a week, small petrol charging a battery",,14.71,,L/week,year divided by weeks
+mission 2,Rainy northern coast: built-in 8 m2 + shore kit 2 kW,solar energy made,4.007,5.578,6.943,kWh/day,average
+mission 2,Rainy northern coast: built-in 8 m2 + shore kit 2 kW,share of need met without a generator,0.7491,0.8422,0.8856,fraction,includes the battery's first charge
+mission 2,Rainy northern coast: built-in 8 m2 + shore kit 2 kW,hours needing a generator,1534,2074,3265,hours,low is best case
+mission 2,Rainy northern coast: built-in 8 m2 + shore kit 2 kW,energy left over,0.319,1.423,2.569,kWh/day,
+mission 2,Rainy northern coast: built-in 8 m2 + shore kit 2 kW,"fuel saved: small petrol, charging a battery",916.9,1031,1084,L,of 1224 L with no solar; 0.745 kg/L
+mission 2,Rainy northern coast: built-in 8 m2 + shore kit 2 kW,"generator hours saved: small petrol, charging a battery",815,916.4,963.6,hours,
+mission 2,Rainy northern coast: built-in 8 m2 + shore kit 2 kW,"fuel saved: small petrol, running all day",1867,2208,2364,L,of 2800 L with no solar; 0.745 kg/L
+mission 2,Rainy northern coast: built-in 8 m2 + shore kit 2 kW,"generator hours saved: small petrol, running all day",5519,6710,7250,hours,
+mission 2,Rainy northern coast: built-in 8 m2 + shore kit 2 kW,"fuel saved: 20 kW diesel, running all day",5904,7147,7712,L,of 9311 L with no solar; 0.835 kg/L
+mission 2,Rainy northern coast: built-in 8 m2 + shore kit 2 kW,"generator hours saved: 20 kW diesel, running all day",5519,6710,7250,hours,
+mission 2,Rainy northern coast: built-in 8 m2 + shore kit 2 kW,hydrogen from leftovers,1.374,7.44,16.21,kg/year,"85, 70, 58 kWh/kg. Ignores electrolyzer start-up limits"
+mission 2,Rainy northern coast: built-in 8 m2 + shore kit 2 kW,"average fuel saved in a week, small petrol charging a battery",,19.72,,L/week,year divided by weeks
+mission 2,Rainy northern coast: fixed shore array 6 kW,solar energy made,9.434,12.93,14.51,kWh/day,average
+mission 2,Rainy northern coast: fixed shore array 6 kW,share of need met without a generator,0.9576,0.9855,0.9924,fraction,includes the battery's first charge
+mission 2,Rainy northern coast: fixed shore array 6 kW,hours needing a generator,109,224,606,hours,low is best case
+mission 2,Rainy northern coast: fixed shore array 6 kW,energy left over,4.695,8.032,9.578,kWh/day,
+mission 2,Rainy northern coast: fixed shore array 6 kW,"fuel saved: small petrol, charging a battery",1172,1206,1215,L,of 1224 L with no solar; 0.745 kg/L
+mission 2,Rainy northern coast: fixed shore array 6 kW,"generator hours saved: small petrol, charging a battery",1042,1072,1080,hours,
+mission 2,Rainy northern coast: fixed shore array 6 kW,"fuel saved: small petrol, running all day",2630,2738,2769,L,of 2800 L with no solar; 0.745 kg/L
+mission 2,Rainy northern coast: fixed shore array 6 kW,"generator hours saved: small petrol, running all day",8178,8560,8675,hours,
+mission 2,Rainy northern coast: fixed shore array 6 kW,"fuel saved: 20 kW diesel, running all day",8680,9078,9197,L,of 9311 L with no solar; 0.835 kg/L
+mission 2,Rainy northern coast: fixed shore array 6 kW,"generator hours saved: 20 kW diesel, running all day",8178,8560,8675,hours,
+mission 2,Rainy northern coast: fixed shore array 6 kW,hydrogen from leftovers,20.21,42,60.44,kg/year,"85, 70, 58 kWh/kg. Ignores electrolyzer start-up limits"
+mission 2,Rainy northern coast: fixed shore array 6 kW,"average fuel saved in a week, small petrol charging a battery",,23.07,,L/week,year divided by weeks
+worth it,mission 1,two roll-out kits and three battery packs: mass,,238.1,,kg,
+worth it,mission 1,"days before that beats a small generator, one pack and fuel",,23.19,,days,if solar meets the whole need
+worth it,mission 1,days before that beats bringing diesel for the clinic's 20 kW set,,10.29,,days,if solar meets the whole need
+worth it,mission 1,kerosene to fly it 300 nautical miles one way,11.36,12.83,14.6,kg,extra-weight method
+worth it,"mission 2, Tropical atoll","years to repay folding kit and three packs, against small petrol, charging a battery",2.308,3.693,6.154,years,"USD 11300; fuel at 4, 2.5, 1.5 USD/L; no interest, repairs or battery replacement"
+worth it,"mission 2, Tropical atoll","years to repay folding kit and three packs, against small petrol, running all day",1.009,1.614,2.691,years,"USD 11300; fuel at 4, 2.5, 1.5 USD/L; no interest, repairs or battery replacement"
+worth it,"mission 2, Tropical atoll","years to repay folding kit and three packs, against 20 kW diesel, running all day",0.3034,0.4855,0.8091,years,"USD 11300; fuel at 4, 2.5, 1.5 USD/L; no interest, repairs or battery replacement"
+worth it,"mission 2, Tropical atoll","built-in 8 m2: net kerosene used in flight, 200, 500, 800 h a year",102.8,257,411.2,kg/year,"0.73 kg/h to carry less 0.22 kg/h of generator work saved, daytime flying"
+worth it,"mission 2, Tropical atoll","built-in 8 m2: ground fuel saved less flight fuel, small petrol, charging a battery",102.8,257,411.2,kg/year,"800, 500, 200 flight hours"
+worth it,"mission 2, Tropical atoll","built-in 8 m2: ground fuel saved less flight fuel, small petrol, running all day",674.7,828.9,983.1,kg/year,"800, 500, 200 flight hours"
+worth it,"mission 2, Tropical atoll","built-in 8 m2: ground fuel saved less flight fuel, 20 kW diesel, running all day",3504,3658,3812,kg/year,"800, 500, 200 flight hours"
+worth it,"mission 2, Tropical atoll","built-in full: net kerosene used in flight, 200, 500, 800 h a year",350.8,876.9,1403,kg/year,"2.51 kg/h to carry less 0.75 kg/h of generator work saved, daytime flying"
+worth it,"mission 2, Tropical atoll","built-in full: ground fuel saved less flight fuel, small petrol, charging a battery",-638.3,-112.1,414.1,kg/year,"800, 500, 200 flight hours"
+worth it,"mission 2, Tropical atoll","built-in full: ground fuel saved less flight fuel, small petrol, running all day",301.6,827.8,1354,kg/year,"800, 500, 200 flight hours"
+worth it,"mission 2, Tropical atoll","built-in full: ground fuel saved less flight fuel, 20 kW diesel, running all day",4885,5411,5937,kg/year,"800, 500, 200 flight hours"
+worth it,"mission 2, Middle latitude, central US","years to repay folding kit and three packs, against small petrol, charging a battery",2.369,3.79,6.316,years,"USD 11300; fuel at 4, 2.5, 1.5 USD/L; no interest, repairs or battery replacement"
+worth it,"mission 2, Middle latitude, central US","years to repay folding kit and three packs, against small petrol, running all day",1.049,1.678,2.797,years,"USD 11300; fuel at 4, 2.5, 1.5 USD/L; no interest, repairs or battery replacement"
+worth it,"mission 2, Middle latitude, central US","years to repay folding kit and three packs, against 20 kW diesel, running all day",0.317,0.5073,0.8454,years,"USD 11300; fuel at 4, 2.5, 1.5 USD/L; no interest, repairs or battery replacement"
+worth it,"mission 2, Middle latitude, central US","built-in 8 m2: net kerosene used in flight, 200, 500, 800 h a year",113.2,283,452.8,kg/year,"0.73 kg/h to carry less 0.17 kg/h of generator work saved, daytime flying"
+worth it,"mission 2, Middle latitude, central US","built-in 8 m2: ground fuel saved less flight fuel, small petrol, charging a battery",-41.89,127.9,297.7,kg/year,"800, 500, 200 flight hours"
+worth it,"mission 2, Middle latitude, central US","built-in 8 m2: ground fuel saved less flight fuel, small petrol, running all day",337.8,507.6,677.4,kg/year,"800, 500, 200 flight hours"
+worth it,"mission 2, Middle latitude, central US","built-in 8 m2: ground fuel saved less flight fuel, 20 kW diesel, running all day",2274,2444,2614,kg/year,"800, 500, 200 flight hours"
+worth it,"mission 2, Middle latitude, central US","built-in full: net kerosene used in flight, 200, 500, 800 h a year",386.3,965.7,1545,kg/year,"2.51 kg/h to carry less 0.58 kg/h of generator work saved, daytime flying"
+worth it,"mission 2, Middle latitude, central US","built-in full: ground fuel saved less flight fuel, small petrol, charging a battery",-817.9,-238.5,341,kg/year,"800, 500, 200 flight hours"
+worth it,"mission 2, Middle latitude, central US","built-in full: ground fuel saved less flight fuel, small petrol, running all day",58.66,638.1,1218,kg/year,"800, 500, 200 flight hours"
+worth it,"mission 2, Middle latitude, central US","built-in full: ground fuel saved less flight fuel, 20 kW diesel, running all day",4345,4924,5504,kg/year,"800, 500, 200 flight hours"
+worth it,"mission 2, Northern lake","years to repay folding kit and three packs, against small petrol, charging a battery",2.533,4.053,6.755,years,"USD 11300; fuel at 4, 2.5, 1.5 USD/L; no interest, repairs or battery replacement"
+worth it,"mission 2, Northern lake","years to repay folding kit and three packs, against small petrol, running all day",1.158,1.852,3.087,years,"USD 11300; fuel at 4, 2.5, 1.5 USD/L; no interest, repairs or battery replacement"
+worth it,"mission 2, Northern lake","years to repay folding kit and three packs, against 20 kW diesel, running all day",0.3545,0.5672,0.9453,years,"USD 11300; fuel at 4, 2.5, 1.5 USD/L; no interest, repairs or battery replacement"
+worth it,"mission 2, Northern lake","built-in 8 m2: net kerosene used in flight, 200, 500, 800 h a year",119,297.4,475.8,kg/year,"0.73 kg/h to carry less 0.14 kg/h of generator work saved, daytime flying"
+worth it,"mission 2, Northern lake","built-in 8 m2: ground fuel saved less flight fuel, small petrol, charging a battery",-140.3,38.15,216.6,kg/year,"800, 500, 200 flight hours"
+worth it,"mission 2, Northern lake","built-in 8 m2: ground fuel saved less flight fuel, small petrol, running all day",125,303.5,481.9,kg/year,"800, 500, 200 flight hours"
+worth it,"mission 2, Northern lake","built-in 8 m2: ground fuel saved less flight fuel, 20 kW diesel, running all day",1518,1697,1875,kg/year,"800, 500, 200 flight hours"
+worth it,"mission 2, Northern lake","built-in full: net kerosene used in flight, 200, 500, 800 h a year",406,1015,1624,kg/year,"2.51 kg/h to carry less 0.48 kg/h of generator work saved, daytime flying"
+worth it,"mission 2, Northern lake","built-in full: ground fuel saved less flight fuel, small petrol, charging a battery",-976.8,-367.9,241,kg/year,"800, 500, 200 flight hours"
+worth it,"mission 2, Northern lake","built-in full: ground fuel saved less flight fuel, small petrol, running all day",-233.1,375.9,984.8,kg/year,"800, 500, 200 flight hours"
+worth it,"mission 2, Northern lake","built-in full: ground fuel saved less flight fuel, 20 kW diesel, running all day",3428,4037,4646,kg/year,"800, 500, 200 flight hours"
+worth it,"mission 2, Rainy northern coast","years to repay folding kit and three packs, against small petrol, charging a battery",2.924,4.679,7.798,years,"USD 11300; fuel at 4, 2.5, 1.5 USD/L; no interest, repairs or battery replacement"
+worth it,"mission 2, Rainy northern coast","years to repay folding kit and three packs, against small petrol, running all day",1.41,2.256,3.76,years,"USD 11300; fuel at 4, 2.5, 1.5 USD/L; no interest, repairs or battery replacement"
+worth it,"mission 2, Rainy northern coast","years to repay folding kit and three packs, against 20 kW diesel, running all day",0.442,0.7073,1.179,years,"USD 11300; fuel at 4, 2.5, 1.5 USD/L; no interest, repairs or battery replacement"
+worth it,"mission 2, Rainy northern coast","built-in 8 m2: net kerosene used in flight, 200, 500, 800 h a year",127.3,318.4,509.4,kg/year,"0.73 kg/h to carry less 0.10 kg/h of generator work saved, daytime flying"
+worth it,"mission 2, Rainy northern coast","built-in 8 m2: ground fuel saved less flight fuel, small petrol, charging a battery",-267.3,-76.32,114.7,kg/year,"800, 500, 200 flight hours"
+worth it,"mission 2, Rainy northern coast","built-in 8 m2: ground fuel saved less flight fuel, small petrol, running all day",-125.7,65.33,256.3,kg/year,"800, 500, 200 flight hours"
+worth it,"mission 2, Rainy northern coast","built-in 8 m2: ground fuel saved less flight fuel, 20 kW diesel, running all day",670.5,861.5,1053,kg/year,"800, 500, 200 flight hours"
+worth it,"mission 2, Rainy northern coast","built-in full: net kerosene used in flight, 200, 500, 800 h a year",434.6,1086,1738,kg/year,"2.51 kg/h to carry less 0.33 kg/h of generator work saved, daytime flying"
+worth it,"mission 2, Rainy northern coast","built-in full: ground fuel saved less flight fuel, small petrol, charging a battery",-1189,-537.6,114.2,kg/year,"800, 500, 200 flight hours"
+worth it,"mission 2, Rainy northern coast","built-in full: ground fuel saved less flight fuel, small petrol, running all day",-582.7,69.17,721,kg/year,"800, 500, 200 flight hours"
+worth it,"mission 2, Rainy northern coast","built-in full: ground fuel saved less flight fuel, 20 kW diesel, running all day",2422,3074,3726,kg/year,"800, 500, 200 flight hours"
+sensitivity,"mission 1, full built-in area","panel area, 22 and 55 m2",0.6704,0.9892,1,fraction of need,usable_panel_area_m2
+sensitivity,"mission 1, full built-in area","panel efficiency, low and high",0.9877,0.9892,1,fraction of need,inputs.json
+sensitivity,"mission 1, full built-in area","daily need, half as much again and half",0.7595,0.9892,1,fraction of need,13.8 kWh/day in the middle
+sensitivity,"mission 1, full built-in area","open sky, half shaded and clear",0.63,0.9892,0.9905,fraction of need,0.95 in the middle
+sensitivity,"mission 1, full built-in area","battery packs, one and six",0.9469,0.9892,1,fraction of need,three in the middle
+sensitivity,"mission 1, full built-in area","days the aircraft is away, 7 and 0 of 14",0.5087,0.9892,0.9892,fraction of need,first week away

@@ -1,0 +1,147 @@
+[DOCUMENT]
+TITLE: Project goals
+PREFIX: GOAL-
+
+[GRAMMAR]
+ELEMENTS:
+- TAG: REQUIREMENT
+  FIELDS:
+  - TITLE: UID
+    TYPE: String
+    REQUIRED: True
+  - TITLE: STATUS
+    TYPE: SingleChoice(Proposed, Agreed, Verified)
+    REQUIRED: True
+  - TITLE: BASIS
+    TYPE: String
+    REQUIRED: True
+  - TITLE: VERIFICATION
+    TYPE: String
+    REQUIRED: True
+  - TITLE: OWNER
+    TYPE: String
+    REQUIRED: True
+  - TITLE: TITLE
+    TYPE: String
+    REQUIRED: True
+  - TITLE: STATEMENT
+    TYPE: String
+    REQUIRED: True
+  - TITLE: RATIONALE
+    TYPE: String
+    REQUIRED: False
+  RELATIONS:
+  - TYPE: Parent
+
+[TEXT]
+STATEMENT: >>>
+What the project owner has asked for. Everything else traces to these.
+<<<
+
+[REQUIREMENT]
+UID: GOAL-1
+STATUS: Proposed
+BASIS: >>>
+Owner decision, 2026-12-29 (docs/decisions.md)
+<<<
+VERIFICATION: >>>
+Type certificate issued.
+<<<
+OWNER: Not assigned
+TITLE: Real, certifiable aircraft
+STATEMENT: >>>
+The Sea Duck shall be a full-scale crewed aircraft able to pass inspection and receive a type certificate.
+<<<
+RATIONALE: >>>
+This is the purpose of the project.
+<<<
+
+[REQUIREMENT]
+UID: GOAL-2
+STATUS: Proposed
+BASIS: >>>
+Owner decision, 2026-12-29 (docs/decisions.md)
+<<<
+VERIFICATION: >>>
+Owner reviews the layout model.
+<<<
+OWNER: Not assigned
+TITLE: Recognisably the Sea Duck
+STATEMENT: >>>
+The first aircraft shall broadly match the TaleSpin aircraft: twin engines, twin booms, a boat hull and a cargo hold.
+<<<
+RATIONALE: >>>
+It must also work practically; the real aircraft wins where the two conflict.
+<<<
+
+[REQUIREMENT]
+UID: GOAL-3
+STATUS: Proposed
+BASIS: >>>
+Owner decision, 2026-12-29 (docs/decisions.md)
+<<<
+VERIFICATION: >>>
+Flight test.
+<<<
+OWNER: Not assigned
+TITLE: Land and water
+STATEMENT: >>>
+The aircraft shall take off from and land on both land and water.
+<<<
+RATIONALE: >>>
+Amphibious use is central to the design and to humanitarian missions.
+<<<
+
+[REQUIREMENT]
+UID: GOAL-4
+STATUS: Proposed
+BASIS: >>>
+Goal: owner. Numbers: working assumption from tools/sizing.
+<<<
+VERIFICATION: >>>
+Sizing package AP-001, then flight test.
+<<<
+OWNER: Not assigned
+TITLE: Useful cargo
+STATEMENT: >>>
+The first aircraft shall carry cargo. The working target is 1,000 kg over about 600 nm with reserves.
+<<<
+RATIONALE: >>>
+The target is ours to change. It is what the sizing tool supports inside the weight limit.
+<<<
+
+[REQUIREMENT]
+UID: GOAL-5
+STATUS: Proposed
+BASIS: >>>
+Owner decision, 2026-12-29 (docs/decisions.md)
+<<<
+VERIFICATION: >>>
+Review at each design freeze.
+<<<
+OWNER: Not assigned
+TITLE: Family of aircraft
+STATEMENT: >>>
+Shared parts, tools and test data shall be reusable for later aircraft.
+<<<
+RATIONALE: >>>
+The Sea Duck is the first of a line.
+<<<
+
+[REQUIREMENT]
+UID: GOAL-6
+STATUS: Proposed
+BASIS: >>>
+Owner decision, 2026-12-29 (docs/decisions.md)
+<<<
+VERIFICATION: >>>
+Joint and section tests.
+<<<
+OWNER: Not assigned
+TITLE: Built from printed sections
+STATEMENT: >>>
+The airframe shall be designed for assembly from sections made on many smaller printers.
+<<<
+RATIONALE: >>>
+Joints also stop cracks and allow inspection and replacement.
+<<<

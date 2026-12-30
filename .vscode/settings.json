@@ -1,0 +1,8 @@
+{
+  "python.defaultInterpreterPath": "${env:HOME}/sea-duck-tools/py/bin/python",
+  "python.testing.unittestEnabled": true,
+  "python.testing.pytestEnabled": false,
+  "python.testing.unittestArgs": ["-s", "tools/sizing", "-p", "test_*.py"],
+  "files.associations": { "*.csm": "plaintext", "*.udc": "plaintext", "*.sdoc": "plaintext", "*.inp": "plaintext" },
+  "files.exclude": { "**/__pycache__": true }
+}

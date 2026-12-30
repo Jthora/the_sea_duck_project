@@ -1,0 +1,1419 @@
+[
+ {
+  "id": "ELE-001",
+  "name": "Air-cooled 1 MW motor with a printed cooler",
+  "group": "Motors and generators",
+  "what": "A megawatt-class electric motor for aircraft, built at MIT. Air is sucked through the gap between the moving and fixed parts, then through a 3D-printed metal cooler. It needs no liquid coolant.",
+  "benefit": "MIT measured windings below 58.5 °C at full speed without load, at least 46.5 °C cooler than with no cooling. For full power its model predicts 146 °C.",
+  "use": "Pattern for a simple motor-generator on a later hybrid, with fewer pumps and hoses to leak or corrode.",
+  "catch": "Full-power heating had been predicted, not measured. Salt air and spray passing through the motor were not covered in what we read.",
+  "first_test": "Print one small cooler passage in aluminium, blow warm air through it and compare its pressure loss and heat flow with a hand calculation.",
+  "evidence": "C",
+  "evidence_note": "Measured by the team that built it, and only without load. The full-power figure comes from their model.",
+  "rights": "unknown",
+  "rights_note": "The 2026 paper is CC BY-NC-SA 4.0, so no commercial reuse of its text or figures. Patents were not checked.",
+  "ready": "later",
+  "when": "later aircraft",
+  "problems": [
+   "P10",
+   "P6"
+  ],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "Thermal Performance Assessment of an All-Air-Cooled 1 MW Electric Machine (MIT, 2026)",
+    "url": "https://dspace.mit.edu/handle/1721.1/178869",
+    "opened": true
+   },
+   {
+    "title": "MIT news: megawatt motor could help electrify aviation",
+    "url": "https://news.mit.edu/2023/megawatt-motor-could-help-electrify-aviation-0608",
+    "opened": true
+   }
+  ],
+  "checker_note": "Checked the MIT record; temperatures and licence confirmed. The 146 °C is a model result, as stated.",
+  "open_route": "Design our own finned air-cooled motor with Pyleecan, a free motor design program (Apache-2.0), and prove it on a small test rig. Search patents before building."
+ },
+ {
+  "id": "ELE-002",
+  "name": "Halbach ring motor without rotor iron",
+  "group": "Motors and generators",
+  "what": "A motor whose magnets are arranged so each one's direction turns a little from the last. The field gathers on one side, so the rotor can work without heavy iron. This arrangement is called a Halbach array.",
+  "benefit": "NASA compared a Halbach rotor with a commercial rotor in the same stator and reported significant gains in performance and reliability. The summary we read gives no figure.",
+  "use": "A lighter generator or fan motor, and a good learning project for uncrewed test aircraft.",
+  "catch": "The magnets push against each other during assembly and must be held at high speed. Magnets also lose strength when hot.",
+  "first_test": "Print two small rotors, one ordinary and one Halbach, using the same magnets and stator. Measure torque per amp on a kitchen scale.",
+  "evidence": "C",
+  "evidence_note": "NASA built and compared rotors in 2006. We read the summary, not the measured values.",
+  "rights": "expired",
+  "rights_note": "US 5,705,902 was filed 3 Feb 1995 and is listed as expired. Newer motor patents were not searched.",
+  "ready": "now",
+  "when": "test aircraft",
+  "problems": [
+   "P10"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "US 5,705,902: Halbach array DC motor/generator",
+    "url": "https://patents.google.com/patent/US5705902A/en",
+    "opened": true
+   },
+   {
+    "title": "NASA/TM-2006-214478: Torque Production in a Halbach Machine",
+    "url": "https://ntrs.nasa.gov/citations/20070006850",
+    "opened": true
+   }
+  ],
+  "checker_note": "Checked the NASA record; no gain is given there. Patent dates confirmed by search only, because the patent site was refusing visits."
+ },
+ {
+  "id": "ELE-003",
+  "name": "Certified 125 kW aircraft motor (ENGINeUS 100)",
+  "group": "Motors and generators",
+  "what": "An electric aircraft motor from Safran with its control electronics built in. In January 2025 it became the first electric motor that Europe's regulator certified separately from any particular aircraft.",
+  "benefit": "EASA's data sheet lists 125 kW for 5 minutes, 114 kW continuous and a dry weight of 51.6 kg. That is about 2.4 kW per kg, roughly half the 5 kW/kg that Safran advertises.",
+  "use": "Shows what a certifiable motor looks like. Several could power a smaller family member or add a boost on a hybrid.",
+  "catch": "The gap between Safran's 5 kW/kg and the certified weight is unexplained. One motor gives only a small part of our takeoff power, and batteries and wiring need their own approval.",
+  "first_test": "Put 51.6 kg and 114 kW per motor into our hybrid boost calculation. Do not use the advertised 5 kW/kg.",
+  "evidence": "B",
+  "evidence_note": "EASA certified it after its own review. We worked out 2.4 kW/kg from the power and weight in EASA's data sheet.",
+  "rights": "unknown",
+  "rights_note": "A commercial product. Its patents and licence terms were not searched.",
+  "ready": "now",
+  "when": "later aircraft",
+  "problems": [
+   "P9",
+   "P10"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "AIN: EASA certifies Safran's 125-kilowatt ENGINeUS 100",
+    "url": "https://ainonline.com/aviation-news/air-transport/2025-02-04/easa-certifies-safrans-125-kilowatt-engineus-100-electric",
+    "opened": true
+   },
+   {
+    "title": "EASA type certificate data sheet E.251",
+    "url": "https://www.easa.europa.eu/sites/default/files/dfu/tcds_e.251_-_engineus100_series_0.pdf",
+    "opened": true
+   }
+  ],
+  "checker_note": "Checked the EASA data sheet. Its 51.6 kg gives 2.4 kW/kg, about half the advertised figure. Benefit rewritten.",
+  "open_route": "No open certified motor was found. Design one with Pyleecan (Apache-2.0) and publish the test results. EASA approval would still be a separate, costly job."
+ },
+ {
+  "id": "ELE-004",
+  "name": "Superconducting motor with its own refrigerator",
+  "group": "Motors and generators",
+  "what": "A motor with rotor coils so cold that they carry current with almost no loss. New designs put a small refrigerator inside the shaft, so nobody has to pour in liquid coolant.",
+  "benefit": "Illinois researchers report a fully cold motor, cable and electronics running at 30 to 50 kW and 25 kW/kg at 1,500 rpm in 2026. The 10 MW, 99.4% motor is still a design goal.",
+  "use": "A possible match for a liquid-hydrogen version, because the fuel is already very cold.",
+  "catch": "The page does not say whether 25 kW/kg includes the cooling equipment. One prototype needed a few hours to cool down, and losing the vacuum or cooling would stop the motor.",
+  "first_test": "Calculate the added weight of motor, cooler and cable against an ordinary motor for one hydrogen flight. No hardware is needed.",
+  "evidence": "C",
+  "evidence_note": "Reported by the teams developing it, at much less than aircraft power. No independent test found.",
+  "rights": "patented",
+  "rights_note": "NASA's related design is US 11,303,194 and open for licensing. Hinetics patents were not checked.",
+  "ready": "later",
+  "when": "later aircraft",
+  "problems": [
+   "P10"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Illinois ECE: CHEETA tests fully cryogenic powertrain motor",
+    "url": "https://ece.illinois.edu/news/cheeta-tests-fully-cryogenic-powertrain-motor",
+    "opened": true
+   },
+   {
+    "title": "IEEE Spectrum on the Hinetics motor",
+    "url": "https://spectrum.ieee.org/electric-aircraft-motor",
+    "opened": true
+   },
+   {
+    "title": "NASA High Efficiency Megawatt Motor patent page",
+    "url": "https://technology.nasa.gov/patent/LEW-TOPS-140",
+    "opened": true
+   }
+  ],
+  "checker_note": "Checked all three pages. Found no statement of what the 25 kW/kg leaves out, so added that warning. No outside test found.",
+  "open_route": "Cool the rotor with cold gas from the fuel tank, leaving out NASA's cooler inside the rotor. A lawyer must check this against the full claims, which we have not read."
+ },
+ {
+  "id": "ELE-005",
+  "name": "Computer-evolved, 3D-printed motor windings",
+  "group": "Motors and generators",
+  "what": "A genetic algorithm tries many wire shapes, keeps the best and mixes them again. The odd-looking result is then printed in aluminium alloy, because a machine could not wind it from ordinary wire.",
+  "benefit": "University of Strathclyde printed a winding and measured losses within 9.4% of its simulation. It did not show a complete motor beating a normal one.",
+  "use": "Lighter, cooler motor windings, and a way to put printers and optimization software to work on a real part.",
+  "catch": "Only a section of a motor was tested. Printed aluminium conducts less well than copper, and insulating odd shapes is difficult.",
+  "first_test": "Print a few straight aluminium bars, measure their resistance and compare them with copper before trying any complicated shape.",
+  "evidence": "C",
+  "evidence_note": "A single university study with real measurements on part of a motor.",
+  "rights": "unknown",
+  "rights_note": "The paper is CC BY 4.0 and may be reused with credit. Patents on printed windings were not checked.",
+  "ready": "later",
+  "when": "later aircraft",
+  "problems": [
+   "P10",
+   "P8"
+  ],
+  "ai_or_printing": "both",
+  "sources": [
+   {
+    "title": "McKay and others, IEEE Access 2025: algorithmically designed stator windings",
+    "url": "https://strathprints.strath.ac.uk/92103/1/McKay-etal-IEEE-Access-2025-Power-loss-observations-in-algorithmically-designed-PMSM-stator-winding.pdf",
+    "opened": true
+   },
+   {
+    "title": "Review of additive manufacturing for electric machines (news release)",
+    "url": "https://www.eurekalert.org/news-releases/1153531",
+    "opened": true
+   }
+  ],
+  "checker_note": "Checked the Strathclyde paper; 9.4% and the CC BY licence confirmed. The review was read through a summary.",
+  "open_route": "Use the shapes and method in the CC BY paper, then run our own optimizer. The paper licence does not cover patents, so search those first."
+ },
+ {
+  "id": "ELE-006",
+  "name": "VESC open motor controller",
+  "group": "Power electronics",
+  "what": "A free design for the electronics that turn battery power into controlled motor motion. It began as a longboard project and now has software, forums and hardware from several makers.",
+  "benefit": "The author's 2015 board is rated for 8 to 60 V and about 50 A continuous, with regenerative braking. The project now lists a 150 V model. These are maker ratings.",
+  "use": "Motors on uncrewed scale models, test stands, pumps and fans, with full access to the control software.",
+  "catch": "It has no aviation approval and is too small for the full-size aircraft. Changes to the firmware must be shared if distributed.",
+  "first_test": "Run one on a small motor with a propeller and a load cell. Log voltage, current, speed and thrust.",
+  "evidence": "C",
+  "evidence_note": "Ratings come from the project. We did not find independent reliability tests.",
+  "rights": "open",
+  "rights_note": "Firmware is GPL-3.0. The original 2015 hardware is CC BY-SA 4.0. Check each newer board separately.",
+  "ready": "now",
+  "when": "test aircraft",
+  "problems": [],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "VESC firmware on GitHub",
+    "url": "https://raw.githubusercontent.com/vedderb/bldc/master/README.md",
+    "opened": true
+   },
+   {
+    "title": "Benjamin Vedder: VESC open source ESC",
+    "url": "https://vedder.se/2015/01/vesc-open-source-esc/",
+    "opened": true
+   },
+   {
+    "title": "VESC Project",
+    "url": "https://vesc-project.com/",
+    "opened": true
+   }
+  ],
+  "checker_note": "Checked all three pages; ratings and licences confirmed. The 150 V unit is a commercial VESC Labs product."
+ },
+ {
+  "id": "ELE-007",
+  "name": "Stacked gallium-nitride inverter",
+  "group": "Power electronics",
+  "what": "An inverter changes battery power into the alternating current a motor needs. This one adds the voltage in many small steps using fast gallium-nitride switches, so it needs smaller filters.",
+  "benefit": "A Berkeley PhD project measured 18.9 kW peak power and 98.95% peak efficiency from one module, and gives 38.4 kW per kilogram.",
+  "use": "Light motor drives built from identical modules, so one failed module need not stop the propeller.",
+  "catch": "The 38.4 kW/kg is for one module, so a complete drive will weigh more. It has many parts that can fail, and we found no altitude or salt-air results.",
+  "first_test": "Simulate one low-voltage module in free circuit software, then build it at under 50 V and compare the losses.",
+  "evidence": "C",
+  "evidence_note": "Measured by its developers and reported in a peer-reviewed university thesis.",
+  "rights": "unknown",
+  "rights_note": "The thesis is free to read but carries a copyright notice. Circuit patents were not checked.",
+  "ready": "soon",
+  "when": "later aircraft",
+  "problems": [
+   "P10"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Pallo, UC Berkeley thesis, 2021",
+    "url": "https://escholarship.org/content/qt3ns8f84t/qt3ns8f84t.pdf",
+    "opened": true
+   },
+   {
+    "title": "Illinois project page on multilevel aircraft inverters",
+    "url": "https://ceme.ece.illinois.edu/projects/high-density-high-frequency-multilevel-inverter-for-more-electric-aircraft/",
+    "opened": true
+   }
+  ],
+  "checker_note": "Checked the thesis text; 18.9 kW, 98.95% and 38.4 kW/kg confirmed. The last figure is for one module, not a full drive.",
+  "open_route": "Start from an open inverter such as OpenInverter (firmware GPL-3.0), which is simpler and heavier. Search patents before using the many-step circuit."
+ },
+ {
+  "id": "ELE-008",
+  "name": "Fast electronic breaker for 1,200 V aircraft",
+  "group": "Power electronics",
+  "what": "A circuit breaker with no moving contacts. Silicon-carbide switches on a 3D-printed cooling plate cut the current almost at once. High-voltage arcs are otherwise hard to put out.",
+  "benefit": "An RTX team working for NASA measured cut-off within 100 microseconds at 1.2 kV and over 99.5% efficiency for one breaker path. It reports over 100 kW per kilogram.",
+  "use": "Isolating a damaged battery, motor or cable before it burns, on a hybrid or electric version.",
+  "catch": "Both paths together give off about 7 kW of heat at full load, so it needs liquid cooling. If a switch fails closed, a second device must open the circuit.",
+  "first_test": "Build a 48 V, 20 A version with a current sensor. Short the output through a resistor and time the cut-off.",
+  "evidence": "C",
+  "evidence_note": "Detailed test report by the developer for NASA. No separate laboratory result found.",
+  "rights": "unknown",
+  "rights_note": "The report is public on NASA's server. Patents and reuse terms were not checked.",
+  "ready": "soon",
+  "when": "later aircraft",
+  "problems": [
+   "P10"
+  ],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "NASA contractor report 80GRC020F0166: 1.2 MVA DC circuit breaker",
+    "url": "https://ntrs.nasa.gov/api/citations/20250005208/downloads/80GRC020F0166%201_5-2%20TASK%201%20FINAL%20REPORT%20RevA%20-%20STI.pdf",
+    "opened": true
+   }
+  ],
+  "checker_note": "Checked the report; speed, efficiency, 11.5 kg weight and 7 kW of heat confirmed. All were measured by the developer.",
+  "open_route": "Use a certified mechanical contactor with a fuse, which is slower and heavier. Then test our own simple electronic switch after a patent search."
+ },
+ {
+  "id": "ELE-009",
+  "name": "NASA layered high-voltage insulation (MMEI)",
+  "group": "Power electronics",
+  "what": "Electrical insulation made from many very thin plastic films bonded together. At height, thin air lets small sparks form more easily, so aircraft cables need better insulation than ground cables.",
+  "benefit": "NASA measured up to 91% higher breakdown voltage than Kapton HN film alone. The best sample repeated a pair of two plastics ten times.",
+  "use": "Thinner, lighter cables and flat power bars for a later high-voltage aircraft.",
+  "catch": "Adding water-blocking or spark-resisting layers lowered its strength. Long-term wear in wet, salty air is not shown.",
+  "first_test": "Ask a test laboratory for the price of comparing one layered sample with ordinary film, dry and after salt-water soaking.",
+  "evidence": "C",
+  "evidence_note": "Measured by NASA, which developed it. We found no outside test.",
+  "rights": "patented",
+  "rights_note": "US 10,546,666, granted 28 January 2020. A licence would probably be needed.",
+  "ready": "soon",
+  "when": "later aircraft",
+  "problems": [
+   "P10"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Shin, NASA Glenn: Progress in developing MMEI (2021)",
+    "url": "https://ntrs.nasa.gov/api/citations/20210020580/downloads/2021%20ACM-AAAFM%20Manuscript_Shin%20Final%20modified.pdf",
+    "opened": true
+   },
+   {
+    "title": "NASA record for the paper",
+    "url": "https://ntrs.nasa.gov/citations/20210020580",
+    "opened": true
+   }
+  ],
+  "checker_note": "Checked the NASA paper; 91% and the patent number confirmed. The claim wording was seen only in a patent listing.",
+  "open_route": "Use one thick plastic film or mica tape. That leaves out the 3 to 33 thin middle layers listed in the main claim. It will be heavier, and a lawyer should read the claims."
+ },
+ {
+  "id": "ELE-010",
+  "name": "MagNet open data for power magnetics",
+  "group": "Power electronics",
+  "what": "Princeton's public collection of measurements of how magnetic cores turn electricity into heat, plus an international contest to predict it with machine learning. Every inverter and charger uses such cores.",
+  "benefit": "The organizers say the 2023 contest greatly improved accuracy and shrank the prediction models. The summary we opened gives no error figure.",
+  "use": "Choosing smaller, cooler parts for chargers and converters before buying any.",
+  "catch": "It covers the tested materials and shapes only. A model can be wrong when asked about conditions outside its data.",
+  "first_test": "Predict the loss of one cheap ferrite ring, then measure its heating at the same frequency.",
+  "evidence": "C",
+  "evidence_note": "Reported by the contest organizers and the many teams who took part.",
+  "rights": "open",
+  "rights_note": "The 2023 contest repository shows an MIT licence on GitHub. Check any separately downloaded data before reusing it.",
+  "ready": "now",
+  "when": "design tool",
+  "problems": [],
+  "ai_or_printing": "ai",
+  "sources": [
+   {
+    "title": "MagNet Challenge for Data-Driven Power Magnetics Modeling (2024)",
+    "url": "https://par.nsf.gov/biblio/10565017",
+    "opened": true
+   },
+   {
+    "title": "MagNet Challenge 2023 repository and licence",
+    "url": "https://github.com/minjiechen/magnetchallenge-1",
+    "opened": true
+   }
+  ],
+  "checker_note": "The contest link was dead and is replaced. The new page shows an MIT licence, so rights changed from unknown to open."
+ },
+ {
+  "id": "ELE-011",
+  "name": "Silicon-anode lithium cells",
+  "group": "Battery cells",
+  "what": "Lithium-ion cells that store lithium in silicon instead of graphite. Silicon holds far more, but it swells as it charges. Amprius sells cells of this kind to drone makers.",
+  "benefit": "Mobile Power Solutions, an outside laboratory, measured 504 Wh per kilogram from an Amprius cell at 25 °C. Many ordinary cells hold about half of that.",
+  "use": "Longer flights for uncrewed test aircraft, and the most believable near-term gain for a battery version.",
+  "catch": "That test took ten hours per discharge. Amprius gives a wide life range of 200 to 1,200 cycles, and a finished pack weighs more than its cells.",
+  "first_test": "Buy a few cells, or ask for data, and discharge them at our takeoff and cruise rates while logging heat and swelling.",
+  "evidence": "B",
+  "evidence_note": "Energy was checked by an outside laboratory. Life and full-pack weight were not.",
+  "rights": "unknown",
+  "rights_note": "A commercial product. Patents were not searched.",
+  "ready": "now",
+  "when": "test aircraft",
+  "problems": [
+   "P10"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "pv magazine: silicon anode cell with 500 Wh/kg",
+    "url": "https://www.pv-magazine.com/2023/03/27/silicon-anode-lithium-ion-battery-cell-with-500-wh-kg-density/",
+    "opened": true
+   },
+   {
+    "title": "InsideEVs on the verified Amprius cell",
+    "url": "https://insideevs.com/news/659256/verified-amprius-500whkg-battery-cell/",
+    "opened": true
+   }
+  ],
+  "checker_note": "504 Wh/kg confirmed as an outside test at a ten-hour rate. A search found no outside test of life or of a full pack.",
+  "open_route": "We buy cells, so the maker handles its own patents. Design the battery box to accept several brands so that no single supplier controls it."
+ },
+ {
+  "id": "ELE-012",
+  "name": "Lithium-sulfur cells, from drone to NASA SABERS",
+  "group": "Battery cells",
+  "what": "Batteries that use sulfur, which is cheap and light, in place of nickel and cobalt. NASA's SABERS project makes a solid version and stacks the cells in one case to save weight.",
+  "benefit": "NASA reports over 500 Wh/kg in small laboratory cells. An LG Chem lithium-sulfur battery flew for 13 hours in a Korean solar drone in 2020.",
+  "use": "Lighter packs for later electric or hybrid versions, and for high-flying uncrewed test aircraft.",
+  "catch": "NASA rates most parts at laboratory level. Sulfur cells have often worn out quickly, and we found no public life figures for these.",
+  "first_test": "Put NASA's cell figure and a realistic pack weight into our range calculator before spending anything.",
+  "evidence": "C",
+  "evidence_note": "Reported by NASA and LG Chem about their own cells. No independent full-pack test found.",
+  "rights": "patented",
+  "rights_note": "NASA lists SABERS as patent pending and open for licensing. LG patents were not checked.",
+  "ready": "later",
+  "when": "later aircraft",
+  "problems": [
+   "P10"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "NASA SABERS portfolio",
+    "url": "https://technology.nasa.gov/patent/LEW-TOPS-167",
+    "opened": true
+   },
+   {
+    "title": "NASA: solid-state battery research exceeds initial goals",
+    "url": "https://www.nasa.gov/aeronautics/nasas-solid-state-battery-research-exceeds-initial-goals-draws-interest/",
+    "opened": true
+   },
+   {
+    "title": "electrive: LG Chem lithium-sulfur battery flight",
+    "url": "https://www.electrive.com/2020/09/11/lg-chem-proves-li-sulfur-battery-stable-in-high-flight/",
+    "opened": true
+   }
+  ],
+  "checker_note": "NASA figures and the 13-hour flight confirmed. Seven of those hours were in the stratosphere. No outside test found.",
+  "open_route": "No open cell of this kind was found. Keep the battery box free of any one chemistry, so we can buy whichever light cell is proven first."
+ },
+ {
+  "id": "ELE-013",
+  "name": "Carbon-fibre structural battery",
+  "group": "Battery cells",
+  "what": "A laminate that carries load and stores electricity. Carbon fibres work as the battery's electrodes, and a stiff, porous resin lets the lithium move between them.",
+  "benefit": "Chalmers University measured 30 Wh/kg and stiffness above 76 GPa along the fibres, with up to 1,000 charge cycles.",
+  "use": "Cabin panels, doors or drone skins that also power sensors and lights.",
+  "catch": "It stores far less than a normal cell. Damage repair, water entry and fire inside a loaded skin are unsolved for certification.",
+  "first_test": "Compare one cabin panel on paper: normal panel plus small battery against a structural battery of equal stiffness and energy.",
+  "evidence": "C",
+  "evidence_note": "Measured by the university team that invented this version.",
+  "rights": "unknown",
+  "rights_note": "The licence and any patents were not stated on the page we opened.",
+  "ready": "later",
+  "when": "later aircraft",
+  "problems": [
+   "P1",
+   "P10"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Chalmers: Unveiling the Multifunctional Carbon Fiber Structural Battery",
+    "url": "https://research.chalmers.se/en/publication/542818",
+    "opened": true
+   },
+   {
+    "title": "NASA M-SHELLS structural battery study",
+    "url": "https://ntrs.nasa.gov/citations/20200002435",
+    "opened": true
+   }
+  ],
+  "checker_note": "Checked the Chalmers record; 30 Wh/kg, 76 GPa and 1,000 cycles confirmed. Nobody outside the team has repeated it, as far as we found.",
+  "open_route": "Mount ordinary cells in a removable, load-bearing box. It does part of the job without a battery inside the skin, and is easier to repair."
+ },
+ {
+  "id": "ELE-014",
+  "name": "Donut Lab battery (disputed)",
+  "group": "Battery cells",
+  "what": "A Finnish company says it has a solid-state battery with very high energy, five-minute charging and up to 100,000 charge cycles. Experts dispute what is inside it.",
+  "benefit": "Finland's VTT laboratory measured 409 Wh/kg on one cell in a slow discharge, and an earlier cell charged to 80% in about 4.6 minutes.",
+  "use": "Worth watching for later battery versions. Do not base a design on it yet.",
+  "catch": "The high-energy test ran two cycles. VTT did not confirm that the cell is solid-state. The two results came from different cells.",
+  "first_test": "Wait for an outside test of one cell type that covers weight, life, heat and chemistry together.",
+  "evidence": "C",
+  "evidence_note": "Energy and fast charging were measured by VTT for the company. Long life and solid-state chemistry remain unproven.",
+  "rights": "unknown",
+  "rights_note": "Patents and licence terms were not checked.",
+  "ready": "watch",
+  "when": "later aircraft",
+  "problems": [
+   "P10"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Electrek on the 409 Wh/kg test, September 2026",
+    "url": "https://electrek.co/2026/09/02/donut-lab-409-whkg-battery-test-no-production-ev/",
+    "opened": true
+   },
+   {
+    "title": "IEEE Spectrum on the Donut Lab battery",
+    "url": "https://spectrum.ieee.org/solid-state-battery-2675554640",
+    "opened": true
+   }
+  ],
+  "checker_note": "Checked both articles; 409 Wh/kg and 4.6 minutes confirmed. A new search found no test of the 100,000-cycle claim.",
+  "open_route": "Not needed yet. A silicon-anode cell from another maker has measured more energy per kg in an outside test. See ELE-011."
+ },
+ {
+  "id": "ELE-015",
+  "name": "Goodenough and Braga glass battery (disputed)",
+  "group": "Battery cells",
+  "what": "A battery with a glass-like solid electrolyte, announced in 2017 by a team that included lithium-ion pioneer John Goodenough. The team said it was safe, long-lived and even charged itself.",
+  "benefit": "Its inventors reported unusually high energy and very long life. We found no independent test that repeated those results.",
+  "use": "A useful example of how to check a big battery claim, even one with a famous name attached.",
+  "catch": "A group in Graz repeated the recipe and found signs of a different, water-containing salt. Critics also doubt the self-charging data.",
+  "first_test": "Use it as a checklist: weigh the cell, count energy in and out, run a control cell and have another laboratory repeat it.",
+  "evidence": "D",
+  "evidence_note": "The claims come from the inventors. The critique we read cites a repeat synthesis that did not match the stated material.",
+  "rights": "unknown",
+  "rights_note": "Patents were not checked.",
+  "ready": "watch",
+  "when": "later aircraft",
+  "problems": [
+   "P10"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Matthew Lacey: the glass battery, part III",
+    "url": "https://lacey.se/2020/03/13/braga-goodenough-glass-battery-part-iii",
+    "opened": true
+   },
+   {
+    "title": "Wikipedia: Glass battery",
+    "url": "https://en.wikipedia.org/wiki/Glass_battery",
+    "opened": false
+   }
+  ],
+  "checker_note": "Checked the critique. The Graz repeat questions what the material is. It does not test the battery claims, so the grade stays D.",
+  "open_route": "None is needed, because the claim is unproven. A useful open project would be a published repeat of the recipe with a control cell."
+ },
+ {
+  "id": "ELE-016",
+  "name": "Lithium-titanate high-power cells",
+  "group": "Battery cells",
+  "what": "Lithium-ion cells with titanate in place of graphite. They hold less energy for their weight, but they accept fast charging and hard use for many years.",
+  "benefit": "Aalborg University ran a commercial cell for more than 8,000 full cycles before it lost 10% of its capacity. This was at 42.5 °C and half-depth cycles. It wore faster at 50 °C.",
+  "use": "A small buffer that helps with takeoff bursts, engine starts or captured descent energy, beside a lighter main battery.",
+  "catch": "For long flights the extra weight is a poor bargain. A separate buffer also needs its own electronics.",
+  "first_test": "Discharge one cell at the rate needed for a two-minute takeoff boost, then record its temperature and voltage drop.",
+  "evidence": "B",
+  "evidence_note": "University tests of another company's cell, published in 2018.",
+  "rights": "unknown",
+  "rights_note": "The paper is free to read but not to redistribute. Cell patents were not checked.",
+  "ready": "now",
+  "when": "later aircraft",
+  "problems": [
+   "P9",
+   "P10"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Aalborg University: accelerated lifetime testing of LTO cells",
+    "url": "https://vbn.aau.dk/ws/files/291725895/Accelerated_Lifetime_Testing_of_High_Power_Lithium_Titanate_Oxide_Batter....pdf",
+    "opened": true
+   }
+  ],
+  "checker_note": "Checked the paper. The 8,000 cycles hold for one test condition, up to a 10% loss of capacity. Wording corrected.",
+  "open_route": "Buy cells of this general type from any maker. Our open work would be the battery box and test data, not the cell chemistry."
+ },
+ {
+  "id": "ELE-017",
+  "name": "Aluminium-air reserve battery",
+  "group": "Emergency power",
+  "what": "A battery that slowly consumes an aluminium plate, using oxygen from the air. It cannot be recharged in place, but it can wait unused and then deliver a lot of energy once.",
+  "benefit": "NASA quotes a theoretical limit above 8,000 Wh/kg. Its own published tests are small cells at low current, so a real pack's figure is still unknown.",
+  "use": "A one-time energy reserve for a later electric or hydrogen aircraft, so the main battery need not carry it.",
+  "catch": "It gives energy slowly, so thrust would need a large battery area or a second high-power battery. The liquid inside is caustic.",
+  "first_test": "Build a palm-sized cell from foil, carbon and salt water. Measure energy per gram of aluminium used, with eye protection.",
+  "evidence": "D",
+  "evidence_note": "The large figure is theoretical. We found no measured result for an aircraft-size pack.",
+  "rights": "unknown",
+  "rights_note": "NASA offers a related electrolyte for licensing. We searched for expired patents and confirmed none.",
+  "ready": "later",
+  "when": "later aircraft",
+  "problems": [
+   "P10"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "NASA Glenn: aluminum/air battery progress for SUSAN (2025)",
+    "url": "https://ntrs.nasa.gov/api/citations/20240015103/downloads/Al-air%20Battery%20for%20SUSAN_SciTech%20Paper_AIAA_2025A.pdf",
+    "opened": true
+   },
+   {
+    "title": "NASA: electrolyte for aluminum-air batteries",
+    "url": "https://technology.nasa.gov/patent/LEW-TOPS-184",
+    "opened": true
+   }
+  ],
+  "checker_note": "Checked the NASA paper. It gives over 8,000 Wh/kg only as a theoretical limit, so the grade stays D.",
+  "open_route": "Test plain salt water or potassium hydroxide in place of NASA's special electrolyte. These are long-known liquids, but they will corrode the plate faster."
+ },
+ {
+  "id": "ELE-018",
+  "name": "Battery that wakes up in seawater",
+  "group": "Emergency power",
+  "what": "A dry battery with a magnesium plate that starts working only when water gets in. It can sit for years, then power a light or radio. Airliner life jackets commonly use small ones.",
+  "benefit": "Hackaday's review gives about 100 to 150 Wh/kg for the silver-chloride type and 50 to 80 for cheaper types, with little loss in storage.",
+  "use": "Beacons, exit lights, a bilge alarm and a survival radio that start by themselves after a hull floods.",
+  "catch": "It works once and then must be replaced. Spray must not trigger it early, and used cells leave metal salts to handle.",
+  "first_test": "Buy two life-jacket lights. Start one in fresh water and one in salt water, then log brightness and voltage for 12 hours.",
+  "evidence": "A",
+  "evidence_note": "Used in life jackets, lifeboat radios and sonar buoys. The energy figures come from a secondary review.",
+  "rights": "expired",
+  "rights_note": "US 5,424,147, filed 1994, lapsed in 2003. Newer survivor-light patents exist, so check the exact design.",
+  "ready": "now",
+  "when": "first aircraft",
+  "problems": [
+   "P3"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Hackaday: thank magnesium for water-activated batteries",
+    "url": "https://hackaday.com/2022/10/04/thank-magnesium-for-water-activated-batteries",
+    "opened": true
+   },
+   {
+    "title": "US 5,424,147: Water-activated battery",
+    "url": "https://patents.google.com/patent/US5424147A/en",
+    "opened": true
+   }
+  ],
+  "checker_note": "Checked the review; energy ranges confirmed. Patent filing confirmed by search. Any US patent filed in 1994 has now run out."
+ },
+ {
+  "id": "ELE-019",
+  "name": "Approved lithium aircraft battery (TB44)",
+  "group": "Emergency power",
+  "what": "A ready-made 28-volt lithium-ion battery from True Blue Power, approved in the United States and Europe for aircraft use. It starts engines and keeps essential systems alive.",
+  "benefit": "The listing gives 46 Ah, 51.7 lb (23.5 kg) and 52 Wh/kg. That works out at roughly 1.2 kWh per battery.",
+  "use": "A separate, solar-topped battery for radios, instruments and pumps on the first aircraft, without inventing a new one.",
+  "catch": "At 52 Wh/kg it is heavy. A 10 kWh emergency-thrust battery built this way would weigh about 190 kg by our estimate.",
+  "first_test": "List the essential loads in watts and work out how many minutes one battery lasts after both generators fail.",
+  "evidence": "A",
+  "evidence_note": "Sold for aircraft with FAA and EASA equipment approval. Weight and capacity come from a seller's listing.",
+  "rights": "unknown",
+  "rights_note": "A commercial product. Patents were not searched.",
+  "ready": "now",
+  "when": "first aircraft",
+  "problems": [],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Aircraft Spruce: True Blue Power TB44",
+    "url": "https://www.aircraftspruce.com/catalog/elpages/mcitbtb44_10-07527.php",
+    "opened": true
+   },
+   {
+    "title": "AIN: TB44 approved by FAA and EASA",
+    "url": "https://www.ainonline.com/aviation-news/2014-10-23/true-blue-power-tb44-li-ion-battery-approved-faa-easa",
+    "opened": true
+   }
+  ],
+  "checker_note": "Checked the seller page and the approval news. The news link was dead and is replaced. No safety recall turned up in one search.",
+  "open_route": "Buy the approved battery for the first aircraft. For test aircraft, build an open pack with foxBMS 2, which is on card ELE-025."
+ },
+ {
+  "id": "ELE-020",
+  "name": "Drop-out ram-air turbine",
+  "group": "Emergency power",
+  "what": "A small propeller that drops into the airstream when normal power is lost. The wind turns it, and it drives a generator or hydraulic pump. Many airliners carry one.",
+  "benefit": "Large airliner units give 5 to 70 kW and small low-speed ones as little as 400 W, according to Wikipedia. One helped the engineless Gimli Glider in 1983.",
+  "use": "Power for instruments, radios and controls during a glide, for as long as the aircraft keeps moving.",
+  "catch": "It adds drag, gives less power as the aircraft slows, and stops after landing on water. A small battery must cover that part.",
+  "first_test": "Put a model propeller and small generator on a car roof stand. Measure watts at 60, 80 and 100 km/h on a private road.",
+  "evidence": "A",
+  "evidence_note": "In regular airliner service for decades. The power range here is from an encyclopedia.",
+  "rights": "expired",
+  "rights_note": "US 5,820,074 on a deployment arm, filed 1996, is listed as expired. Current products may have newer patents.",
+  "ready": "now",
+  "when": "first aircraft",
+  "problems": [],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Wikipedia: Ram air turbine",
+    "url": "https://en.wikipedia.org/wiki/Ram_air_turbine",
+    "opened": true
+   },
+   {
+    "title": "US 5,820,074: Deployment mechanism for ram air turbine",
+    "url": "https://patents.google.com/patent/US5820074A/en",
+    "opened": true
+   }
+  ],
+  "checker_note": "Checked the encyclopedia page; power range confirmed. The patent page refused visits, but a search confirms the 1996 filing."
+ },
+ {
+  "id": "ELE-021",
+  "name": "X-57 battery that stops a cell fire spreading",
+  "group": "Battery safety",
+  "what": "NASA's X-57 electric aircraft used thousands of small cells. An early module failed a fire test, so the team put each cell in a metal honeycomb with heat barriers and planned vents.",
+  "benefit": "In the redesigned module, NASA set off single cells on purpose and the fire did not spread. Gas at one top cell peaked at 197 °C and fell below 100 °C in 6.1 seconds.",
+  "use": "A free, tested starting pattern for battery boxes on test aircraft and later hybrids, including what went wrong first.",
+  "catch": "The redesign added about 45 kg to the aircraft. It must be tested again for any other cell, spacing or box.",
+  "first_test": "Print a dummy honeycomb with heaters in place of cells. Measure how hot the neighbours get before using any live cells.",
+  "evidence": "C",
+  "evidence_note": "Tested by NASA on its own design and openly reported, including the first failure.",
+  "rights": "open",
+  "rights_note": "The slides are a US government work with public use permitted. Supplier parts may have separate rights.",
+  "ready": "now",
+  "when": "test aircraft",
+  "problems": [
+   "P10"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "NASA: X-57 Traction Power System overview (2024)",
+    "url": "https://ntrs.nasa.gov/citations/20240003364",
+    "opened": true
+   },
+   {
+    "title": "X-57 lessons shared freely",
+    "url": "https://sustainableskies.org/x57-lessons-shared-freely/",
+    "opened": true
+   }
+  ],
+  "checker_note": "Checked the NASA slides; the 197 °C and 6.1 seconds are confirmed. The 45 kg comes from the second article."
+ },
+ {
+  "id": "ELE-022",
+  "name": "Battery Failure Databank",
+  "group": "Battery safety",
+  "what": "A free spreadsheet of hundreds of tests in which commercial lithium cells were deliberately made to fail. Many tests have high-speed X-ray films showing what happens inside.",
+  "benefit": "NASA and a US national laboratory measured heat, lost mass and which end of the cell the hot material came from, for several cell types.",
+  "use": "Picking safer cells and sizing vents and barriers with measured heat instead of guesses.",
+  "catch": "It covers small round cells only. Large flat cells and full packs can behave very differently.",
+  "first_test": "Download the sheet, choose three cells we might use and rank them by heat released and material thrown out.",
+  "evidence": "B",
+  "evidence_note": "Measured by government laboratories on other companies' cells.",
+  "rights": "unknown",
+  "rights_note": "Free to download. The page does not state a reuse licence, so ask before copying the data into our files.",
+  "ready": "now",
+  "when": "design tool",
+  "problems": [
+   "P10"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Battery Failure Databank",
+    "url": "https://www.nlr.gov/transportation/battery-failure.html",
+    "opened": true
+   },
+   {
+    "title": "The Battery Failure Databank, NREL paper copy",
+    "url": "https://docs.nlr.gov/docs/fy24osti/87431.pdf",
+    "opened": false
+   }
+  ],
+  "checker_note": "Checked the databank page. It covers 18650, 21700 and D-size round cells. No reuse licence is shown.",
+  "open_route": "Use the free sheet for reference and cite it. Measure our chosen cells ourselves and publish those results under CC BY 4.0."
+ },
+ {
+  "id": "ELE-023",
+  "name": "Aerogel sheets between battery cells",
+  "group": "Battery safety",
+  "what": "Aerogel is a very light solid that is mostly trapped air. A thin felt of it between cells slows the heat when one cell catches fire, giving people more time.",
+  "benefit": "In a published test, thicker felt delayed fire in the farthest fully charged cell. A 1 mm sheet gave about 546 seconds and a 6 mm sheet about 1,210 seconds.",
+  "use": "More minutes to land and get out if a battery cell fails in flight.",
+  "catch": "In this test it delayed the spread and did not stop it. It also holds in normal heat, so cooling must be designed with it.",
+  "first_test": "Put 1, 3 and 6 mm sheets between two metal blocks, heat one block and time the other. Use no live cells at first.",
+  "evidence": "B",
+  "evidence_note": "An openly published laboratory study using small 18650 cells. Any links to a felt supplier were not checked.",
+  "rights": "unknown",
+  "rights_note": "The paper is CC BY 4.0. Commercial aerogel products and their patents were not checked.",
+  "ready": "now",
+  "when": "test aircraft",
+  "problems": [
+   "P10"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Aerogel felt and thermal runaway, Electrochemistry (2022)",
+    "url": "https://www.jstage.jst.go.jp/article/electrochemistry/90/8/90_22-00048/_html/-char/en",
+    "opened": true
+   },
+   {
+    "title": "Fire Technology (2020): aerogel with a cooling plate",
+    "url": "https://link.springer.com/article/10.1007/s10694-020-00995-x",
+    "opened": false
+   }
+  ],
+  "checker_note": "Checked the paper; the 546 and 1,210 second delays are confirmed. Removed a claim about peak heat that I could not confirm.",
+  "open_route": "Compare other barriers, such as mica sheet or ceramic paper, in the same heated-block test. Publish the results so nobody depends on one product."
+ },
+ {
+  "id": "ELE-024",
+  "name": "Lessons from electric cars flooded with seawater",
+  "group": "Battery safety",
+  "what": "US road-safety researchers took apart ten electric vehicles that Hurricane Ian had flooded with salt water. They looked for how the water got into the batteries and what it did.",
+  "benefit": "Nine of ten batteries still held a high charge after salt water and ten months of storage. Water entry was found in every one, but not enough to start a fire in those ten.",
+  "use": "Direct guidance for seals, vents, drains and rescue instructions on any flying boat that carries a large battery.",
+  "catch": "Other flooded cars were reported to catch fire after that storm. Aircraft packs were not studied.",
+  "first_test": "Soak a sealed, empty battery box in salt water for a week, with paper inside that shows any leak. Repeat after shaking it.",
+  "evidence": "B",
+  "evidence_note": "Published by the US road-safety agency NHTSA, independent of the car makers.",
+  "rights": "unknown",
+  "rights_note": "A US government report that is free to read. Its reuse terms were not checked.",
+  "ready": "now",
+  "when": "ground",
+  "problems": [
+   "P3",
+   "P10"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "NHTSA: A Teardown Study of Flood-Damaged Electric Vehicles (2024)",
+    "url": "https://rosap.ntl.bts.gov/view/dot/78512",
+    "opened": true
+   },
+   {
+    "title": "NHTSA slides on the same teardown",
+    "url": "https://nhtsa.gov/sites/nhtsa.gov/files/2024-02/16180-NSR-231214-003_SAE_Teardown%20Analysis%20of%20Flood-damaged%20Evs-tag.pdf",
+    "opened": false
+   }
+  ],
+  "checker_note": "Checked the report summary; nine of ten, water entry in all ten and no fire are confirmed. Fires in other cars were not checked.",
+  "open_route": "The findings can be used freely as lessons. Design our own sealed and drained battery box from them and publish the soak test."
+ },
+ {
+  "id": "ELE-025",
+  "name": "foxBMS 2 open battery manager",
+  "group": "Open battery tools and data",
+  "what": "A battery manager watches every cell and disconnects the pack if something is wrong. Fraunhofer, a German research institute, publishes the full software and circuit designs of this one.",
+  "benefit": "The whole design can be read, changed and used commercially. We found no published failure rate or comparison with a commercial unit.",
+  "use": "Learning, bench packs and uncrewed aircraft. It could also be the starting text for a properly certified version.",
+  "catch": "Open code does not mean approved code. Certification would need far more evidence, independent checks and testing.",
+  "first_test": "Run the software on its development board with simulated cells. Feed it a false temperature and see how fast it reacts.",
+  "evidence": "C",
+  "evidence_note": "Described by its developer. No independent performance test was found.",
+  "rights": "open",
+  "rights_note": "Software BSD-3-Clause, hardware and documents CC BY 4.0. Listed as certified open hardware, DE000128.",
+  "ready": "now",
+  "when": "test aircraft",
+  "problems": [
+   "P10"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "foxBMS 2 licence page",
+    "url": "https://iisb-foxbms.iisb.fraunhofer.de/foxbms/docs/latest/general/license.html",
+    "opened": true
+   },
+   {
+    "title": "foxBMS 2 on GitHub",
+    "url": "https://github.com/foxBMS/foxbms-2",
+    "opened": true
+   }
+  ],
+  "checker_note": "Checked the licence page; all three licence statements are confirmed."
+ },
+ {
+  "id": "ELE-026",
+  "name": "Libre Solar battery board",
+  "group": "Open battery tools and data",
+  "what": "A small open-hardware circuit board that protects a 12 to 48 V battery. It comes from a project that also publishes solar chargers for homes and villages.",
+  "benefit": "The project rates it for 3 to 16 cells in series and 70 to 100 A continuous, depending on cooling. That is the maker's figure.",
+  "use": "A solar-charged 24 or 48 V test bench for the separate emergency battery idea.",
+  "catch": "The developers still describe it as work in progress. It is made for ground use and has no vibration or altitude approval.",
+  "first_test": "Build a bench with one solar panel, one battery and a few lamps. Log a week of charging and practise a lost-generator case.",
+  "evidence": "C",
+  "evidence_note": "Ratings come from the project itself.",
+  "rights": "open",
+  "rights_note": "Hardware CERN-OHL-W-2.0, software Apache, documents CC BY-SA 4.0, listed as open hardware DE000153.",
+  "ready": "now",
+  "when": "ground",
+  "problems": [],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Open hardware certificate for the Libre Solar BMS C1",
+    "url": "https://certification.oshwa.org/de000153.html",
+    "opened": true
+   },
+   {
+    "title": "Libre Solar BMS C1 page",
+    "url": "https://libre.solar/hardware/bms-c1.html",
+    "opened": true
+   }
+  ],
+  "checker_note": "Checked both pages; current range, licences and unfinished status are confirmed."
+ },
+ {
+  "id": "ELE-027",
+  "name": "PyBaMM battery simulator",
+  "group": "Open battery tools and data",
+  "what": "Free Python software that models what happens inside a lithium battery as it charges, works and ages. Users can describe a whole flight as a list of power steps.",
+  "benefit": "It lets a small team try many flight profiles on a laptop before buying cells. We did not find one accuracy figure that covers all uses.",
+  "use": "Checking voltage and heat at takeoff, reserve and go-around for any battery or hybrid version.",
+  "catch": "The answer is only as good as the cell data put in. Makers rarely publish enough detail about their newest cells.",
+  "first_test": "Simulate one flight from the open Carnegie Mellon air-taxi data and compare the predicted voltage with the measured one.",
+  "evidence": "C",
+  "evidence_note": "Documented by its developers. Accuracy must be checked for each cell.",
+  "rights": "open",
+  "rights_note": "BSD-3-Clause.",
+  "ready": "now",
+  "when": "design tool",
+  "problems": [
+   "P10"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "PyBaMM on GitHub",
+    "url": "https://github.com/pybamm-team/PyBaMM",
+    "opened": true
+   },
+   {
+    "title": "PyBOP, a companion tool for fitting cell data",
+    "url": "https://github.com/pybop-team/PyBOP",
+    "opened": true
+   }
+  ],
+  "checker_note": "Checked the repository page; licence confirmed. The software was not run."
+ },
+ {
+  "id": "ELE-028",
+  "name": "Open air-taxi battery test data",
+  "group": "Open battery tools and data",
+  "what": "Carnegie Mellon University and Airbus repeatedly ran small battery cells through takeoff, cruise and landing power, then published every reading for anyone to use.",
+  "benefit": "22 cells went through 21,392 charge and discharge cycles. Cell life ranged from 275 to 2,348 cycles, and deeper discharge went with shorter life.",
+  "use": "Realistic ageing numbers for hybrid boost and reserve planning, and test data for our own battery models.",
+  "catch": "Air taxis hover, so their power pattern is harsher than ours. The data covers one type of small cell only.",
+  "first_test": "Plot life against depth of discharge, then decide how much of a battery we could use on every flight.",
+  "evidence": "B",
+  "evidence_note": "Measured by a university and an aircraft maker on another company's cells, then peer reviewed.",
+  "rights": "open",
+  "rights_note": "Paper and data are CC BY 4.0. Credit the authors.",
+  "ready": "now",
+  "when": "design tool",
+  "problems": [
+   "P10",
+   "P9"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "A battery dataset for electric vertical takeoff and landing aircraft",
+    "url": "https://www.nature.com/articles/s41597-023-02180-5",
+    "opened": true
+   },
+   {
+    "title": "Data download at Carnegie Mellon",
+    "url": "https://kilthub.cmu.edu/articles/dataset/eVTOL_Battery_Dataset/14226830",
+    "opened": false
+   }
+  ],
+  "checker_note": "Checked the journal page; cell count, cycles and life range confirmed. Removed an energy figure I could not find there. Link replaced."
+ },
+ {
+  "id": "ELE-029",
+  "name": "Predicting battery life from early cycles",
+  "group": "Open battery tools and data",
+  "what": "Machine learning that looks at a cell's first charge cycles and predicts how long it will last, well before any wear shows. The team shared data from 124 test cells.",
+  "benefit": "The authors reported 9.1% average error on unseen cells after 100 cycles. The cells lasted from 150 to 2,300 cycles.",
+  "use": "Rejecting weak cells before they go into a pack, and planning replacement before power drops.",
+  "catch": "It was trained on one small iron-phosphate cell under laboratory conditions. Other cells need new data and new checks.",
+  "first_test": "Repeat the published result with the open data, then try the same method on the Carnegie Mellon air-taxi cells.",
+  "evidence": "C",
+  "evidence_note": "One team's result, confirmed in the journal summary. It covers one cell type and fast charging.",
+  "rights": "mixed",
+  "rights_note": "Data files are public. The code page says the modelling code needs an academic licence from the authors. The data licence was not found.",
+  "ready": "now",
+  "when": "design tool",
+  "problems": [
+   "P10"
+  ],
+  "ai_or_printing": "ai",
+  "sources": [
+   {
+    "title": "Attia and others: statistical learning for battery lifetime prediction",
+    "url": "https://arxiv.org/pdf/2101.01885",
+    "opened": true
+   },
+   {
+    "title": "Severson and others, Nature Energy (2019)",
+    "url": "https://www.doi.org/10.1038/S41560-019-0356-8",
+    "opened": true
+   }
+  ],
+  "checker_note": "Checked the journal summary; 9.1% and the life range confirmed. The model code needs an academic licence, so rights are now mixed.",
+  "open_route": "Write our own simple prediction from the published paper and train it on the open air-taxi data in ELE-028. That avoids the restricted code."
+ },
+ {
+  "id": "ELE-030",
+  "name": "AI search for battery materials",
+  "group": "Open battery tools and data",
+  "what": "Microsoft and a US national laboratory used AI to sort 32 million possible materials for a solid battery. The laboratory then made the top choice and built a small test battery.",
+  "benefit": "The computer search kept 18 candidates in under 80 hours. The chosen salt is said to use about 70% less lithium. No battery life or energy figure was given.",
+  "use": "Shows how AI can shorten a search. A similar approach could rank coatings or alloys for salt water.",
+  "catch": "Finding a material is an early step. Making it well, keeping it stable and building a safe cell can take many years.",
+  "first_test": "Try the idea small: rank ten corrosion coatings by computer from open data, then test the top three in salt spray.",
+  "evidence": "C",
+  "evidence_note": "Reported by the developers, with one material made and tested in a laboratory.",
+  "rights": "unknown",
+  "rights_note": "The paper is free to read. Patents and model licences were not checked.",
+  "ready": "watch",
+  "when": "later aircraft",
+  "problems": [
+   "P10"
+  ],
+  "ai_or_printing": "ai",
+  "sources": [
+   {
+    "title": "Chen and others, arXiv 2401.04070",
+    "url": "https://arxiv.org/abs/2401.04070",
+    "opened": true
+   },
+   {
+    "title": "Microsoft: AI screened over 32 million candidates",
+    "url": "https://azure.microsoft.com/en-us/blog/quantum/unlocking-a-new-era-for-scientific-discovery-with-ai-how-microsofts-ai-screened-over-32-million-candidates-to-find-a-better-battery/",
+    "opened": true
+   }
+  ],
+  "checker_note": "Checked both pages; 32 million, 18 candidates and 70% are confirmed. The 70% is about lithium used, not battery performance.",
+  "open_route": "Repeat the method with open data and free models on coatings we could use. Publish the ranking and the failures."
+ },
+ {
+  "id": "ELE-031",
+  "name": "Open 3D-printed flow battery kit",
+  "group": "Open battery tools and data",
+  "what": "A flow battery keeps its energy in two tanks of liquid, pumped past a central cell. This kit has printed plastic parts and full instructions, so anyone can build and study one.",
+  "benefit": "A project member puts it at about 250 mWh stored and roughly 25 Wh per litre. The team reports one independent copy of the full kit.",
+  "use": "Later, cheap storage at a remote water base, where weight matters little and sunlight could charge it all week.",
+  "catch": "The kit is for learning and stores very little. The liquids stain and corrode. It is far too heavy to fly.",
+  "first_test": "Print one cell frame in polypropylene and check it for leaks with plain water for 48 hours before buying chemicals.",
+  "evidence": "C",
+  "evidence_note": "Figures come from the project. One outside build is reported.",
+  "rights": "open",
+  "rights_note": "CERN Open Hardware Licence, commercial use allowed. Published changes must stay open.",
+  "ready": "soon",
+  "when": "ground",
+  "problems": [],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "Flow Battery Research Collective slides (2025)",
+    "url": "https://fbrc.codeberg.page/gdr2025-slides/",
+    "opened": true
+   },
+   {
+    "title": "Hackaday: an open source flow battery",
+    "url": "https://hackaday.com/2025/07/23/an-open-source-flow-battery",
+    "opened": true
+   }
+  ],
+  "checker_note": "Checked both pages. The 250 mWh and 25 Wh per litre come from a project member in the comments. Licence confirmed."
+ },
+ {
+  "id": "ELE-032",
+  "name": "Paper-thin solar cells on fabric or film",
+  "group": "Solar surfaces",
+  "what": "Solar cells thinner than a hair. MIT puts printable organic cells on strong fabric. A team in Linz makes even thinner perovskite cells, a newer crystal material, and fitted them to a small drone.",
+  "benefit": "MIT measured 370 W/kg on fabric and over 90% of power left after 500 rolls. Linz measured 44 W per gram for bare cells at 20.1% efficiency.",
+  "use": "A roll-out cover that charges the aircraft at anchor, or almost weightless skins on test drones.",
+  "catch": "Both need protection from water and air. Extra film adds weight, and years of salt and sun have not been shown.",
+  "first_test": "Tape any flexible solar sheet to a curved panel, spray it with salt water each day and log its output for a month.",
+  "evidence": "C",
+  "evidence_note": "Measured by the two university teams on their own cells.",
+  "rights": "unknown",
+  "rights_note": "Patents and licences were not checked.",
+  "ready": "later",
+  "when": "later aircraft",
+  "problems": [
+   "P1"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "MIT: paper-thin solar cell",
+    "url": "https://news.mit.edu/2022/ultrathin-solar-cells-1209",
+    "opened": true
+   },
+   {
+    "title": "Johannes Kepler University: solar-powered drones",
+    "url": "https://www.jku.at/en/linz-institute-of-technology/news-events/events/detail/news/jku-forschung-solarbetriebene-drohnen-ermoeglichen-nachhaltige-luftfahrt/",
+    "opened": true
+   }
+  ],
+  "checker_note": "Checked both pages; the figures are confirmed. The Linz drone was a palm-sized quadcopter with 24 cells.",
+  "open_route": "Buy ordinary flexible cells and publish our own way of mounting and sealing them. No open recipe for these ultra-thin cells was found."
+ },
+ {
+  "id": "ELE-033",
+  "name": "Two-layer perovskite and silicon solar cells",
+  "group": "Solar surfaces",
+  "what": "Two solar cells stacked together. The top layer takes blue light and the lower silicon layer takes red, so less sunlight is wasted as heat.",
+  "benefit": "A LONGi laboratory cell reached 35.5%, certified by a European Commission laboratory in 2026. A much larger cell reached 33% in 2025.",
+  "use": "More power from the limited upper surface. By our estimate, 35% cells give over half as much again as 22% cells.",
+  "catch": "The record cell's size was not disclosed, and lasting stability is not shown. Even doubled, solar stays a small part of cruise power.",
+  "first_test": "Rerun our solar calculation with 22%, 27% and 33% cells to see when the extra cost would matter.",
+  "evidence": "B",
+  "evidence_note": "The record efficiency was certified by an outside laboratory. Durability was not.",
+  "rights": "unknown",
+  "rights_note": "LONGi's patents and licence terms were not checked.",
+  "ready": "soon",
+  "when": "later aircraft",
+  "problems": [
+   "P10"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "pv magazine: LONGi 35.5% tandem cell (2026)",
+    "url": "https://www.pv-magazine.com/2026/07/15/longi-sets-new-world-record-with-35-5-efficient-perovskite-silicon-tandem-cell/",
+    "opened": true
+   }
+  ],
+  "checker_note": "Checked the article; 35.5%, the certifying laboratory and the 33% large cell are confirmed. Cell size was not disclosed.",
+  "open_route": "Buy panels from any maker. Keep our mounting and wiring open and able to take normal silicon cells until these prove durable."
+ },
+ {
+  "id": "ELE-034",
+  "name": "Peel-off gallium-arsenide solar film",
+  "group": "Solar surfaces",
+  "what": "Gallium arsenide makes very good solar cells but is heavy and costly as a solid wafer. This method grows a thin film, dissolves a hidden layer below it and peels the film away.",
+  "benefit": "The inventors showed that the film can be bonded to glass or other bases and the costly wafer used again. The patent text we read gives no solar output figure.",
+  "use": "Light, flexible, efficient cells for test drones or a small emergency charging panel.",
+  "catch": "The crystal growing needs special machines, and the usual etching acid is very dangerous. A small team should buy cells, not make them.",
+  "first_test": "Ask two makers of space or drone cells for price, weight per square metre and salt-spray results.",
+  "evidence": "C",
+  "evidence_note": "Described by its inventors in the patent. We did not verify later product figures.",
+  "rights": "expired",
+  "rights_note": "US 4,846,931, filed 29 March 1988, is listed as expired. Later improvements may still be patented.",
+  "ready": "now",
+  "when": "test aircraft",
+  "problems": [
+   "P1"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "US 4,846,931: Method for lifting-off epitaxial films",
+    "url": "https://patents.google.com/patent/US4846931A/en",
+    "opened": true
+   }
+  ],
+  "checker_note": "The patent page refused visits. A search result lists it as expired. No solar figure was found in it by the scout."
+ },
+ {
+  "id": "ELE-035",
+  "name": "Measured solar output on moving vehicles",
+  "group": "Solar surfaces",
+  "what": "Two European institutes fitted light sensors to 18 cars, vans, trucks and buses. They recorded how much sun really falls on a moving roof and on its sides.",
+  "benefit": "Over a million kilometres, roofs received an average 2.8 kWh per square metre a day and sides 1.3. Sides got about half as much light as roofs.",
+  "use": "Tells us to put cells on the wing and upper body first, and gives real reductions to use in place of perfect-sun figures.",
+  "catch": "Roads have buildings and trees that a harbour or open sky does not. Water glare and wing bending were not measured.",
+  "first_test": "Fix cheap light sensors to the top and sides of a model hull at a harbour and log two weeks of data.",
+  "evidence": "B",
+  "evidence_note": "Measured by research institutes TNO and Fraunhofer ISE across many vehicles.",
+  "rights": "unknown",
+  "rights_note": "The news page is free to read. The data licence was not found.",
+  "ready": "now",
+  "when": "design tool",
+  "problems": [],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Fraunhofer ISE: real-world data on vehicle solar panels (2025)",
+    "url": "https://www.ise.fraunhofer.de/en/press-media/news/2025/real-world-data-confirms-potential-of-vehicle-integrated-solar-panels.html",
+    "opened": true
+   },
+   {
+    "title": "SolarMoves final report (2026)",
+    "url": "https://www.ise.fraunhofer.de/content/dam/ise/de/documents/presseinformationen/2026/SolarMoves_final%20report_public.pdf",
+    "opened": false
+   }
+  ],
+  "checker_note": "Checked the page; 2.8 and 1.3 kWh, 18 vehicles and one million kilometres are confirmed.",
+  "open_route": "Repeat it with cheap light sensors on a boat or model hull, and publish our own harbour data under CC BY 4.0."
+ },
+ {
+  "id": "ELE-036",
+  "name": "Solar cells on a working seaplane (Beaver study)",
+  "group": "Solar surfaces",
+  "what": "Researchers at Concordia University modelled solar cells added to the DHC-2 Beaver seaplanes that Harbour Air flies between Canadian cities.",
+  "benefit": "Their model covered all on-board electrical needs on 86% of flights in one season and saved 2 to 4% of fuel when extra power helped the engine.",
+  "use": "Closest match to our idea of letting sunlight run the electrical system while fuel does the flying.",
+  "catch": "It is a calculation, not a flight test. The protective layer could weigh from 0.58 to 3.23 kg per square metre, which changes the answer.",
+  "first_test": "Copy their method for our wing area and routes, using the heaviest protective layer first.",
+  "evidence": "C",
+  "evidence_note": "A single published simulation study using real routes.",
+  "rights": "open",
+  "rights_note": "The paper is CC BY 4.0, confirmed on its page. That covers the text and method description, not any patents.",
+  "ready": "soon",
+  "when": "first aircraft",
+  "problems": [
+   "P1",
+   "P6"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Exploration of Solar Power System Integration, Aerospace 2025",
+    "url": "https://mdpi.com/2226-4310/12/3/164",
+    "opened": true
+   }
+  ],
+  "checker_note": "Checked the paper through a reading tool; 86%, 2 to 4% and the weights confirmed. Its licence is CC BY, so rights are now open."
+ },
+ {
+  "id": "ELE-037",
+  "name": "Flying Fish robot seaplane",
+  "group": "Electric aircraft systems",
+  "what": "A small electric seaplane from the University of Michigan that took off, flew and landed on open sea by itself. A later version was designed to recharge from the sun while drifting.",
+  "benefit": "The team reported 22 water takeoffs and landings by itself in sea trials off California. Its wing was about 2.1 m (7 ft) across.",
+  "use": "A model for our own uncrewed scale aircraft: repeat many water takeoffs cheaply and collect data each time.",
+  "catch": "Small craft meet waves and spray differently from big ones, so results must be scaled with care.",
+  "first_test": "Fly a radio-controlled foam seaplane with a logging autopilot and record ten water takeoffs in calm water and light chop.",
+  "evidence": "C",
+  "evidence_note": "Reported by the university team. The solar version's sea results were not confirmed.",
+  "rights": "unknown",
+  "rights_note": "Research papers are public. Patents and design files were not found.",
+  "ready": "now",
+  "when": "test aircraft",
+  "problems": [
+   "P2",
+   "P5",
+   "P6"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "EurekAlert: Flying Fish unmanned aircraft (2007)",
+    "url": "https://www.eurekalert.org/news-releases/668662",
+    "opened": true
+   },
+   {
+    "title": "AIAA 2011-1614: solar Flying Fish paper",
+    "url": "https://deepblue.lib.umich.edu/bitstream/2027.42/90651/1/AIAA-2011-1614-249.pdf",
+    "opened": false
+   }
+  ],
+  "checker_note": "Checked the 2007 release; 22 takeoffs and landings and a 7 ft wing confirmed. Solar was only a plan at that time.",
+  "open_route": "Build our own small test seaplane with the open ArduPilot autopilot. The published papers show the idea, and we need none of their design files."
+ },
+ {
+  "id": "ELE-038",
+  "name": "Harbour Air electric Beaver seaplane",
+  "group": "Electric aircraft systems",
+  "what": "A 1956 Beaver floatplane converted to a magniX electric motor. It first flew in December 2019 and is still being used to work towards passenger approval.",
+  "benefit": "A University of Waterloo article says power for level flight fell from 62% to 41% of maximum after the motor, nose and propeller were changed.",
+  "use": "The best real example of batteries, salt water and seaplane operations together.",
+  "catch": "Approval has slipped from 2022 to an expected 2027. Regulators asked for better protection against a single fault stopping the motor.",
+  "first_test": "Write a one-page timeline of its delays and causes, then check our hybrid plan against each one.",
+  "evidence": "C",
+  "evidence_note": "Flown for years, but the power figures come from a blog and no full test report was found.",
+  "rights": "unknown",
+  "rights_note": "A commercial project. Patents were not checked.",
+  "ready": "soon",
+  "when": "later aircraft",
+  "problems": [
+   "P6",
+   "P10"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "University of Waterloo: three generations of e-planes",
+    "url": "https://uwaterloo.ca/sustainable-aeronautics/blog/three-generations-e-planes-fly-together-canada-trailblazers",
+    "opened": true
+   },
+   {
+    "title": "FlightGlobal: Harbour Air delays electric DHC-2",
+    "url": "https://www.flightglobal.com/engines/harbour-delays-electric-dhc-2-effort-amid-ever-changing-certification-standards/152975.article",
+    "opened": true
+   }
+  ],
+  "checker_note": "Checked both articles; 62% to 41% and the 2027 date confirmed. No later approval news was found.",
+  "open_route": "Learn from the public record and design our own installation. The 1956 airframe itself is long out of patent, but the new motor and battery are not ours to copy."
+ },
+ {
+  "id": "ELE-039",
+  "name": "Beta CX300 electric cargo aircraft",
+  "group": "Electric aircraft systems",
+  "what": "A battery-powered aircraft that takes off from a runway and carries five passengers or 1,250 lb (567 kg) of cargo. It has flown demonstrations in the United States and Europe.",
+  "benefit": "Beta reports a 336 nm (622 km) flight. Its five packs hold about 45 kWh and weigh 255 kg each, which works out near 176 Wh per kilogram.",
+  "use": "A real benchmark for pack weight, charging and cost before we draw a battery-powered version.",
+  "catch": "Its smooth, light airframe is much easier to push through the air than a cargo flying boat. Approval is expected in 2027.",
+  "first_test": "Put its 176 Wh/kg pack figure into our range calculator in place of hoped-for future numbers.",
+  "evidence": "C",
+  "evidence_note": "Range and battery figures come from the company through news reports. Conditions of the long flight were not given.",
+  "rights": "unknown",
+  "rights_note": "A commercial aircraft. Patents were not checked.",
+  "ready": "soon",
+  "when": "later aircraft",
+  "problems": [
+   "P10"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "IEEE Spectrum: Beta Technologies electric aircraft",
+    "url": "https://spectrum.ieee.org/beta-technologies-electric-aircraft",
+    "opened": true
+   },
+   {
+    "title": "AIN: Beta focusing on cargo and medical sales (2026)",
+    "url": "https://www.ainonline.com/aviation-news/futureflight/2026-11-03/beta-focusing-electric-airplane-sales-cargo-medical",
+    "opened": true
+   }
+  ],
+  "checker_note": "Checked both articles; range, 45 kWh and 255 kg packs and the 2027 date confirmed. The 176 Wh/kg is our division.",
+  "open_route": "Use it only as a benchmark. For an open battery box, start with the X-57 lessons in ELE-021 and the open manager in ELE-025."
+ },
+ {
+  "id": "ELE-040",
+  "name": "Propellers that recharge the battery in descent",
+  "group": "Electric aircraft systems",
+  "what": "In a descent the air can turn the propeller, and the motor becomes a generator. The energy goes back into the battery, much as an electric car does when braking.",
+  "benefit": "Pipistrel's special propeller used 19% less net energy on training circuits than its older one. A Delft design study found at most 2.9% for a whole mission.",
+  "use": "Small gain on short hops, plus drag for steep approaches to small bays. It could also top up an emergency battery.",
+  "catch": "Another Delft study found only about 0.7% on a 200 km flight. It takes energy from the glide, so never count it as extra range after fuel is lost.",
+  "first_test": "Tow a motor and propeller past still air on a car stand. Measure watts gained and drag added at three speeds.",
+  "evidence": "C",
+  "evidence_note": "The 19% is the maker's flight-test result, cited in a paper we opened. The other figures are design studies.",
+  "rights": "unknown",
+  "rights_note": "Patents were not checked.",
+  "ready": "soon",
+  "when": "later aircraft",
+  "problems": [
+   "P10"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "TU Delft: propeller design model with regenerative mode",
+    "url": "https://repository.tudelft.nl/record/uuid:692d9915-7aca-4094-8065-b336db3e1f91",
+    "opened": true
+   },
+   {
+    "title": "DGLR paper 530100: electrical drive and regeneration (2022)",
+    "url": "https://publikationen.dglr.de/publikationen/2022/530100.pdf",
+    "opened": true
+   },
+   {
+    "title": "TU Delft: variable-pitch energy-harvesting propeller (2020)",
+    "url": "https://repository.tudelft.nl/record/uuid:4f04f27c-3503-4360-8a09-afd55aef0dc0",
+    "opened": true
+   },
+   {
+    "title": "TU Delft: why normal blades recover energy poorly",
+    "url": "https://repository.tudelft.nl/record/uuid:86a8077f-3ffd-41de-8c9a-cdc19934f6cc",
+    "opened": true
+   }
+  ],
+  "checker_note": "Merged with a duplicate hydrogen card. The 19% compares two propellers, so it is not the gain from recharging alone.",
+  "open_route": "Use a normal variable-pitch propeller that can turn to low pitch, and measure what it recovers. Search patents on the control method first."
+ },
+ {
+  "id": "ELE-041",
+  "name": "Electric water thruster for docking",
+  "group": "Electric aircraft systems",
+  "what": "A small battery-driven propeller under the stern or on a water rudder. It turns and moves a seaplane slowly on the water while the main propellers stay still.",
+  "benefit": "Dornier says its Seastar uses an electric stern thruster in place of a water rudder. We found no published thrust, power or test figures.",
+  "use": "Safer docking beside people and boats, less spray and engine time in harbour, and slow movement after an engine failure.",
+  "catch": "It must fold away, resist weed and salt, and never come loose at takeoff speed. It would be too weak for strong wind.",
+  "first_test": "Clamp a small electric trolling motor to a weighted scale hull and measure how tightly it can turn in a light wind.",
+  "evidence": "D",
+  "evidence_note": "A maker describes the function. We found no measurements.",
+  "rights": "mixed",
+  "rights_note": "US 12,441,469, filed 16 Feb 2023, covers a rudder-mounted thruster. Application US 2010/0032522 was abandoned. Dornier patents were not found or checked.",
+  "ready": "now",
+  "when": "first aircraft",
+  "problems": [
+   "P6"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Dornier Seawings: the stern thruster of the Seastar",
+    "url": "https://dornierseawings.com/the-stern-thruster-of-the-seastar/",
+    "opened": true
+   },
+   {
+    "title": "US 12,441,469: seaplane electric thruster drive",
+    "url": "https://patents.google.com/patent/US12441469B2/en",
+    "opened": true
+   },
+   {
+    "title": "US 2010/0032522: motor driven seaplane thrusters",
+    "url": "https://patents.google.com/patent/US20100032522A1/en",
+    "opened": true
+   }
+  ],
+  "checker_note": "Checked the maker page; it gives no thrust or power. Patent filing date and claim outline come from search, not the full text.",
+  "open_route": "Put the thruster in the hull stern. That leaves out the bracket on the rudder that claim 1 requires. The abandoned 2010 application is useful older public work."
+ },
+ {
+  "id": "ELE-042",
+  "name": "Skin cooling from the Schneider racing seaplanes",
+  "group": "Electric aircraft systems",
+  "what": "The Supermarine S.6 of 1929 had no ordinary radiator. Water ran between two thin metal skins on its wings and floats, so the aircraft's own surface shed the engine's heat.",
+  "benefit": "It removed the drag of a separate radiator. Wikipedia repeats an estimate of about 750 kW (1,000 hp) of heat shed in flight.",
+  "use": "Getting rid of motor, battery or fuel-cell heat through the wing or hull skin on a later version.",
+  "catch": "The S.6 still overheated and needed extra radiators. Double skins can leak, corrode and be holed by debris.",
+  "first_test": "Print or braze a 20 cm double-skin panel, run warm water through it in front of a fan and measure the heat lost.",
+  "evidence": "C",
+  "evidence_note": "It flew and raced, but the heat figure is a secondary-source estimate.",
+  "rights": "expired",
+  "rights_note": "A 1929 design, so original patents would have ended. Modern skin-cooler patents were not searched.",
+  "ready": "later",
+  "when": "later aircraft",
+  "problems": [
+   "P10",
+   "P1"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Wikipedia: Supermarine S.6",
+    "url": "https://en.wikipedia.org/wiki/Supermarine_S.6",
+    "opened": true
+   },
+   {
+    "title": "Wikipedia: Rolls-Royce R",
+    "url": "https://en.wikipedia.org/wiki/Rolls-Royce_R",
+    "opened": true
+   }
+  ],
+  "checker_note": "Checked both pages; the heat estimate and overheating are confirmed. It is an old estimate, not a measurement."
+ }
+]

@@ -1,0 +1,122 @@
+{
+  "groups": {
+    "all points": {
+      "points": 319,
+      "inside_method_limits": 215,
+      "drag_error_mean_pct": -41.3,
+      "drag_error_rms_pct": 56.6,
+      "drag_error_range_pct": [
+        -88.3,
+        73.8
+      ],
+      "within_15pct": 70,
+      "moment_error_mean_lbft": 13.3,
+      "extra_wet_area_ft2_mean": 0.19
+    },
+    "below the hump, Cv under 2": {
+      "points": 85,
+      "inside_method_limits": 11,
+      "drag_error_mean_pct": 24.5,
+      "drag_error_rms_pct": 30.7,
+      "drag_error_range_pct": [
+        10.5,
+        73.8
+      ],
+      "within_15pct": 5,
+      "moment_error_mean_lbft": 107.1,
+      "extra_wet_area_ft2_mean": -4.99
+    },
+    "hump, Cv 2 to 3": {
+      "points": 67,
+      "inside_method_limits": 45,
+      "drag_error_mean_pct": -2.5,
+      "drag_error_rms_pct": 15.6,
+      "drag_error_range_pct": [
+        -76.4,
+        18.2
+      ],
+      "within_15pct": 38,
+      "moment_error_mean_lbft": 38.0,
+      "extra_wet_area_ft2_mean": -0.04
+    },
+    "planing, Cv 3 to 5": {
+      "points": 88,
+      "inside_method_limits": 80,
+      "drag_error_mean_pct": -38.9,
+      "drag_error_rms_pct": 50.3,
+      "drag_error_range_pct": [
+        -86.0,
+        8.8
+      ],
+      "within_15pct": 26,
+      "moment_error_mean_lbft": 5.1,
+      "extra_wet_area_ft2_mean": 0.49
+    },
+    "fast planing, Cv 5 and over": {
+      "points": 79,
+      "inside_method_limits": 79,
+      "drag_error_mean_pct": -75.0,
+      "drag_error_rms_pct": 76.8,
+      "drag_error_range_pct": [
+        -88.3,
+        4.2
+      ],
+      "within_15pct": 1,
+      "moment_error_mean_lbft": -4.9,
+      "extra_wet_area_ft2_mean": 0.74
+    },
+    "planing, load 40 lb and over, trim 5 to 7 deg": {
+      "points": 40,
+      "inside_method_limits": 39,
+      "drag_error_mean_pct": -26.7,
+      "drag_error_rms_pct": 39.0,
+      "drag_error_range_pct": [
+        -71.8,
+        8.8
+      ],
+      "within_15pct": 17,
+      "moment_error_mean_lbft": 5.3,
+      "extra_wet_area_ft2_mean": 0.44
+    },
+    "fast and light, Cv 5+, load 20 lb and under": {
+      "points": 59,
+      "inside_method_limits": 59,
+      "drag_error_mean_pct": -82.3,
+      "drag_error_rms_pct": 82.4,
+      "drag_error_range_pct": [
+        -88.3,
+        -69.3
+      ],
+      "within_15pct": 0,
+      "moment_error_mean_lbft": -4.0,
+      "extra_wet_area_ft2_mean": 0.65
+    }
+  },
+  "best_trim_deg": {
+    "40 lb near 30.5 ft/s": {
+      "tank_best_trim": 5.0,
+      "method_best_trim": 5.0
+    },
+    "40 lb near 35 ft/s": {
+      "tank_best_trim": 5.0,
+      "method_best_trim": 5.0
+    },
+    "40 lb near 45 ft/s": {
+      "tank_best_trim": 5.0,
+      "method_best_trim": 5.0
+    },
+    "60 lb near 30.3 ft/s": {
+      "tank_best_trim": 5.0,
+      "method_best_trim": 7.0
+    },
+    "60 lb near 35 ft/s": {
+      "tank_best_trim": 5.0,
+      "method_best_trim": 5.0
+    },
+    "20 lb near 36 ft/s": {
+      "tank_best_trim": 5.0,
+      "method_best_trim": 3.0
+    }
+  },
+  "afterbody_bottom_area_ft2": 3.76
+}

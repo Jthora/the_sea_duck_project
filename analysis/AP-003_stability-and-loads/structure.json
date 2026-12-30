@@ -1,0 +1,88 @@
+{
+  "wing": {
+    "limit_load_factor": 2.93,
+    "root_moment_kNm": 330,
+    "hand_peak_stress_MPa": 119,
+    "hand_stress_0p9m_out_MPa": 105,
+    "ccx_mean_stress_0p9m_out_MPa": 101,
+    "hand_tip_deflection_bending_only_m": 0.255,
+    "hand_tip_deflection_with_shear_m": 0.264,
+    "ccx_tip_deflection_m": 0.283,
+    "box_metal_both_sides_kg": 489,
+    "shells": 640,
+    "ccx_seconds": 1.2
+  },
+  "boom_loads": {
+    "manoeuvre_speed_kt": 129,
+    "tail_load_each_boom_kN": 15.9,
+    "fin_side_load_kN": 13.6,
+    "length_m": 8.47
+  },
+  "boom": {
+    "1.2 mm skin": {
+      "hand_peak_stress_MPa": 159,
+      "hand_stress_1p5m_aft_MPa": 144,
+      "ccx_stress_1p5m_aft_MPa": 146,
+      "hand_tail_deflection_mm": 175.8,
+      "ccx_tail_deflection_mm": 178.6,
+      "hand_twist_deg": 0.93,
+      "ccx_twist_deg": 0.93,
+      "bending_stiffness_at_tail_kN_per_m": 91,
+      "torsion_stiffness_kNm_per_deg": 15.1,
+      "wrinkling_load_factor_perfect_tube": 0.74,
+      "wrinkling_load_factor_real_tube": 0.35,
+      "metal_one_boom_kg": 65,
+      "shells": 720,
+      "ccx_seconds": 0.7
+    },
+    "1.6 mm skin": {
+      "hand_peak_stress_MPa": 120,
+      "hand_stress_1p5m_aft_MPa": 108,
+      "ccx_stress_1p5m_aft_MPa": 109,
+      "hand_tail_deflection_mm": 131.8,
+      "ccx_tail_deflection_mm": 133.9,
+      "hand_twist_deg": 0.7,
+      "ccx_twist_deg": 0.7,
+      "bending_stiffness_at_tail_kN_per_m": 121,
+      "torsion_stiffness_kNm_per_deg": 20.1,
+      "wrinkling_load_factor_perfect_tube": 1.32,
+      "wrinkling_load_factor_real_tube": 0.67,
+      "metal_one_boom_kg": 86,
+      "shells": 720,
+      "ccx_seconds": 0.7
+    },
+    "2.4 mm skin": {
+      "hand_peak_stress_MPa": 80,
+      "hand_stress_1p5m_aft_MPa": 72,
+      "ccx_stress_1p5m_aft_MPa": 73,
+      "hand_tail_deflection_mm": 87.9,
+      "ccx_tail_deflection_mm": 89.3,
+      "hand_twist_deg": 0.47,
+      "ccx_twist_deg": 0.47,
+      "bending_stiffness_at_tail_kN_per_m": 181,
+      "torsion_stiffness_kNm_per_deg": 30.1,
+      "wrinkling_load_factor_perfect_tube": 2.97,
+      "wrinkling_load_factor_real_tube": 1.67,
+      "metal_one_boom_kg": 129,
+      "shells": 720,
+      "ccx_seconds": 0.6
+    },
+    "3.2 mm skin": {
+      "hand_peak_stress_MPa": 60,
+      "hand_stress_1p5m_aft_MPa": 54,
+      "ccx_stress_1p5m_aft_MPa": 55,
+      "hand_tail_deflection_mm": 65.9,
+      "ccx_tail_deflection_mm": 67.0,
+      "hand_twist_deg": 0.35,
+      "ccx_twist_deg": 0.35,
+      "bending_stiffness_at_tail_kN_per_m": 241,
+      "torsion_stiffness_kNm_per_deg": 40.2,
+      "wrinkling_load_factor_perfect_tube": 5.28,
+      "wrinkling_load_factor_real_tube": 3.17,
+      "metal_one_boom_kg": 172,
+      "shells": 720,
+      "ccx_seconds": 0.6
+    }
+  },
+  "seconds": 4.2
+}

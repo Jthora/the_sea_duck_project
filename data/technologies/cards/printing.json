@@ -1,0 +1,1486 @@
+[
+ {
+  "id": "PRT-001",
+  "name": "GE Catalyst turboprop with printed frames",
+  "group": "Printed parts that fly",
+  "what": "A certified turboprop engine in which many fixed parts, such as frames and bearing housings, are printed as single pieces. The spinning parts are made in the usual way.",
+  "benefit": "GE says 12 printed parts replaced about 855. It credits printing with 5% less engine weight and 1% less fuel use. The often quoted 18% fuel saving is for the whole engine against rivals.",
+  "use": "A certified engine to compare when choosing ours, and a lesson in merging brackets, ducts and housings into fewer parts.",
+  "catch": "The savings are the maker's own figures. The engine may be too large or costly for us, which we have not checked.",
+  "first_test": "Pick one engine mount bracket group from our layout, merge it on paper and compare the part count and weight.",
+  "evidence": "C",
+  "evidence_note": "The engine is FAA certified, but the weight and fuel figures are GE's and we found no independent test.",
+  "rights": "unknown",
+  "rights_note": "GE holds the engine design. We did not search its patents.",
+  "open_route": "Merging several parts into one printed part is a general idea. Draw our own brackets and housings from scratch, then have a lawyer check them.",
+  "ready": "now",
+  "when": "first aircraft",
+  "problems": [
+   "P1",
+   "P8",
+   "P9"
+  ],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "GE: Mad Props, the Catalyst turboprop",
+    "url": "https://www.ge.com/news/reports/mad-props-ges-new-catalyst-turboprop-engine-turning-heads/",
+    "opened": true
+   },
+   {
+    "title": "Catalyst receives FAA certification",
+    "url": "https://3dprintingindustry.com/news/ge-aerospaces-3d-printed-catalyst-engine-receives-new-faa-certification-237011/",
+    "opened": true
+   }
+  ],
+  "checker_note": "Both sources opened. Grade A cut to C: the savings are all GE's own. Same engine as ENG-026."
+ },
+ {
+  "id": "PRT-002",
+  "name": "Titanium fittings built up from plasma-melted wire",
+  "group": "Printed parts that fly",
+  "what": "A hot gas arc melts titanium wire and builds a rough shape, which is then machined smooth. Norsk Titanium makes Boeing 787 fittings this way, and Airbus now fits larger parts to the A350.",
+  "benefit": "FAA-approved parts made this way fly on the 787. Norsk estimates that a 2 kg fitting needs 6 kg of wire instead of a 30 kg block. Airbus says ordinary methods send 80 to 95% of the titanium bought to recycling.",
+  "use": "Highly loaded joints, such as wing to boom fittings, engine mounts and the hinges of the rear ramp.",
+  "catch": "Approval needed about 2,000 test pieces costing $700,000, and that was only for testing. Every part still needs machining and inspection.",
+  "first_test": "Ask an engineer to choose one boom fitting, then compare the metal bought for a machined block and a printed blank.",
+  "evidence": "A",
+  "evidence_note": "FAA-approved parts fly on the 787. The waste and cost figures come from the makers.",
+  "rights": "unknown",
+  "rights_note": "Norsk and others may hold process patents. We did not check them.",
+  "open_route": "Plain arc welding with a robot is an older public route to the same rough shape. See the open robot welding cell card in this set.",
+  "ready": "now",
+  "when": "first aircraft",
+  "problems": [
+   "P1",
+   "P8"
+  ],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "Aerospace America: 3D-printed parts for 787s",
+    "url": "https://aerospaceamerica.aiaa.org/departments/making-3d-printed-parts-for-boeing-787s/",
+    "opened": true
+   },
+   {
+    "title": "Airbus: titanium 3D printing",
+    "url": "https://www.airbus.com/en/newsroom/stories/2026-01-how-airbus-is-pioneering-aircraft-manufacturing-with-titanium-3d-printing",
+    "opened": true
+   }
+  ],
+  "checker_note": "Both sources opened; figures match. The A covers use on airliners. Norsk's 6 kg against 30 kg is only an estimate."
+ },
+ {
+  "id": "PRT-003",
+  "name": "Printed titanium hydraulic valve block",
+  "group": "Printed parts that fly",
+  "what": "A flight-control valve block printed in titanium with curved oil passages inside, instead of straight holes drilled through a solid block and plugged.",
+  "benefit": "Printer maker EOS reports 35% less weight with the same performance, and ten functions merged into one block. It flew on an Airbus A380 test flight in 2017.",
+  "use": "Compact hydraulic blocks for the rear ramp, landing gear, flaps and retractable floats.",
+  "catch": "We found no sign of regular airline use since 2017. Loose powder trapped in the passages is a serious risk for hydraulics.",
+  "first_test": "Print a clear plastic version of a ramp valve block and check that every passage can be cleaned and inspected.",
+  "evidence": "C",
+  "evidence_note": "One flight test, reported by the maker and its printer supplier. No independent measurements were found.",
+  "rights": "unknown",
+  "rights_note": "We did not search Liebherr's patents.",
+  "open_route": "Curved printed passages are widely published. Design our own block around our own circuit.",
+  "ready": "soon",
+  "when": "later aircraft",
+  "problems": [
+   "P1",
+   "P3",
+   "P8"
+  ],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "EOS: Liebherr printed flight-control part",
+    "url": "https://www.eos.info/industries/customer-success-stories/liebherr-3d-printed-primary-flight-control-hydraulic-component",
+    "opened": true
+   }
+  ],
+  "checker_note": "EOS page opened; 35% and ten functions match. The Liebherr news link is dead and was removed."
+ },
+ {
+  "id": "PRT-004",
+  "name": "Desktop-printed parts on a crewed light aircraft",
+  "group": "Printed parts that fly",
+  "what": "SHARK.AERO, a small European maker of light aircraft, uses ordinary desktop printers for engine-bay parts, molds and patterns.",
+  "benefit": "The company told printer maker Prusa that more than 100 parts on each aircraft are printed, mostly in ABS plastic, and that this saves about 100 hours of work.",
+  "use": "Proof that a small team can use cheap printers for ducts, brackets, covers, molds and patterns on a crewed aircraft.",
+  "catch": "These are ultralight aircraft under simpler rules. The article gives no loads, temperatures or test records.",
+  "first_test": "List 20 parts of our aircraft whose failure would be harmless, then print and heat-test three of them.",
+  "evidence": "C",
+  "evidence_note": "A printer maker's interview with a customer. The use is real, but the savings are not independently measured.",
+  "rights": "open",
+  "rights_note": "The practice is common knowledge. The company's own part designs are not published.",
+  "ready": "now",
+  "when": "test aircraft",
+  "problems": [
+   "P8"
+  ],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "Prusa blog: SHARK.AERO",
+    "url": "https://blog.prusa3d.com/shark-aero_80629/",
+    "opened": true
+   }
+  ],
+  "checker_note": "Source opened. \"More than 100 parts\" and \"about 100 hours\" match. The article calls it an ultralight, so wording changed."
+ },
+ {
+  "id": "PRT-005",
+  "name": "A3TB, a printed aircraft built to flutter",
+  "group": "Printed parts that fly",
+  "what": "Technion students in Israel built a flexible flying wing designed for 3D printing. It is meant to show flutter, the self-feeding shaking that can break an aircraft.",
+  "benefit": "The lab reports real flutter in flight, a wind-tunnel test of the same wing, and computer models checked by ground and flight tests.",
+  "use": "A pattern for our own flexible boom and tail model. Printed segments can be tuned to bend like the real structure at small scale.",
+  "catch": "It is a flying wing, not a twin-boom aircraft. We could not confirm that the models and data are free to download.",
+  "first_test": "Print one flexible boom segment, tap it and compare its shaking frequency with our calculation.",
+  "evidence": "C",
+  "evidence_note": "Reported by the university that built it. The wing was also tested in a University of Michigan wind tunnel.",
+  "rights": "unknown",
+  "rights_note": "The lab pages name no licence for the models or data.",
+  "open_route": "Build our own twin-boom flutter model and publish its files and measurements. We found no open data set for that shape.",
+  "ready": "now",
+  "when": "test aircraft",
+  "problems": [
+   "P4"
+  ],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "Technion aeroelasticity lab: A3TB",
+    "url": "https://aerospace.technion.ac.il/lab/aeroelasticity/?p=307",
+    "opened": true
+   },
+   {
+    "title": "Technion: 3D Printed Aircraft",
+    "url": "https://www.technion.ac.il/en/2020/06/3d-printed-aircraft/",
+    "opened": false
+   }
+  ],
+  "checker_note": "Lab page opened: flutter in flight and the Michigan tunnel test are confirmed. \"Nylon\" was not on it, so it was removed."
+ },
+ {
+  "id": "PRT-006",
+  "name": "Printed jet engines for uncrewed aircraft",
+  "group": "Printed parts that fly",
+  "what": "Beehive Industries prints most of a small jet engine, merging many parts into a few. The engines are meant for uncrewed aircraft.",
+  "benefit": "Beehive says its 200 lb thrust engine met its goals in altitude tests at a US government site, and that a 100 lb version first ran after about four months of work.",
+  "use": "A sign of how quickly printed engine parts can be developed. A small turbine could one day power a generator on a test aircraft.",
+  "catch": "These are short-life engines for military customers, so export rules may apply. No fuel-use figures were published.",
+  "first_test": "Do no hardware work. Note any published life, fuel-use and price figures, and compare them with certified engines.",
+  "evidence": "C",
+  "evidence_note": "Company statements about tests at a government site. The test data are not public.",
+  "rights": "unknown",
+  "rights_note": "We did not check patents or export limits.",
+  "open_route": "Use certified engines first. For ground learning, look for open small-turbine projects, which we have not yet searched for.",
+  "ready": "watch",
+  "when": "later aircraft",
+  "problems": [
+   "P9"
+  ],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "Beehive's 100 lb engine test",
+    "url": "https://3dprintingindustry.com/news/beehives-100-lbf-frenzy-6-turbojet-completes-first-engine-test-256184/",
+    "opened": true
+   },
+   {
+    "title": "Aerospace Global News: Frenzy",
+    "url": "https://aerospaceglobalnews.com/news/beehive-3d-printed-frenzy-engine-swarm-uav-propulsion/",
+    "opened": true
+   }
+  ],
+  "checker_note": "Both sources opened. Altitude tests in Ohio and the four-month timeline match. All performance claims are the company's."
+ },
+ {
+  "id": "PRT-007",
+  "name": "Drone factory in shipping containers",
+  "group": "Factories and robots",
+  "what": "Firestorm Labs fits industrial nylon printers and climate control into two 20-foot containers, so parts and small aircraft can be made far from a factory.",
+  "benefit": "In 2026 the company reported more than 1,000 parts and 12 small drones made on a US Navy ship in two weeks, in seas up to state 5.",
+  "use": "A model for making spare interior parts or scale test aircraft at remote water bases.",
+  "catch": "The figures come from the company. No strength results were published for parts printed while the ship was rolling.",
+  "first_test": "Print test bars in an ordinary garage and in a dry, warm room, then compare their strength.",
+  "evidence": "C",
+  "evidence_note": "Company figures repeated by trade press. No independent evaluation was found.",
+  "rights": "unknown",
+  "rights_note": "The company has an exclusive mobile-use deal with HP. Patents were not checked.",
+  "open_route": "Put open-source filament printers and an air dryer in a normal container, managed with open print-farm software.",
+  "ready": "soon",
+  "when": "ground",
+  "problems": [
+   "P8"
+  ],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "Firestorm prints 1,000 parts at sea",
+    "url": "https://3dprintingindustry.com/news/firestorm-labs-3d-prints-1000-parts-and-12-flight-ready-drones-at-sea-253795/",
+    "opened": true
+   }
+  ],
+  "checker_note": "Source opened; figures match. The 12 drones were small quadcopters."
+ },
+ {
+  "id": "PRT-008",
+  "name": "3Dirigo X, a 30-foot printed boat",
+  "group": "Big plastic parts and hulls",
+  "what": "The University of Maine prints whole boat hulls from plastic reinforced with fibers. The newest is about 9 m long and was launched in 2026.",
+  "benefit": "The university designed it for speeds near 40 knots. Its printers now lay down about 500 lb (227 kg) of plastic an hour, up from about 20 lb when the work began.",
+  "use": "The closest public example to a full-size printed planing hull. Its sea trials could guide our hull tests and molds.",
+  "catch": "A boat can be far heavier than an aircraft hull. Results for long-term strength and waves are not out yet.",
+  "first_test": "Follow the sea-trial results, then drop-test a printed hull panel beside an aluminum panel of the same weight.",
+  "evidence": "C",
+  "evidence_note": "Reported by the university through trade press. Speed is a design goal and durability trials are still under way.",
+  "rights": "unknown",
+  "rights_note": "We did not check the university's patents or data terms.",
+  "open_route": "Print a hull mold or a test hull on an open large printer, such as Hangprinter, using a public NACA hull shape.",
+  "ready": "soon",
+  "when": "test aircraft",
+  "problems": [
+   "P2",
+   "P5",
+   "P8"
+  ],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "UMaine launches 3Dirigo X",
+    "url": "https://3dprintingindustry.com/news/umaine-launches-3dirigo-x-a-3d-printed-30-foot-boat-254357/",
+    "opened": true
+   }
+  ],
+  "checker_note": "Source opened; 40 knots is a design speed and 500 lb an hour is confirmed. Same boat as WAT-047."
+ },
+ {
+  "id": "PRT-009",
+  "name": "Heating the last layer before printing the next",
+  "group": "Big plastic parts and hulls",
+  "what": "Large plastic prints split between layers because each layer cools before the next arrives. Infrared lamps on the print head warm the surface first.",
+  "benefit": "Oak Ridge National Laboratory measured significantly stronger layer bonds in ABS with 20% carbon fiber when the surface was warmed close to or above its softening point.",
+  "use": "Printed hull molds, scale hulls and large fairings, where splitting between layers is the usual failure.",
+  "catch": "Too much heat can damage the plastic. The gain depends on part size and cooling time, and thin quick prints may gain little.",
+  "first_test": "Print two tall thin walls, warm one with a small lamp and pull both apart across the layers.",
+  "evidence": "C",
+  "evidence_note": "Measured by the laboratory that developed the method. We read the abstract, not the full numbers.",
+  "rights": "unknown",
+  "rights_note": "The paper is public. We did not check for a patent on lamp-heated print heads.",
+  "open_route": "Keep layers warm by enclosing the printer or printing smaller sections faster, which needs no lamp on the head.",
+  "ready": "now",
+  "when": "ground",
+  "problems": [
+   "P5",
+   "P8"
+  ],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "Infrared preheating for large prints, 2016",
+    "url": "https://doi.org/10.1016/j.addma.2016.11.008",
+    "opened": false
+   },
+   {
+    "title": "Conference version, OSTI",
+    "url": "https://www.osti.gov/scitech/biblio/1364279",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened the abstract, which says \"significant improvements\" but gives no number. The journal version was not read."
+ },
+ {
+  "id": "PRT-010",
+  "name": "Hangprinter, a printer that hangs on lines",
+  "group": "Big plastic parts and hulls",
+  "what": "An open-source printer whose head hangs from motor-driven lines, so a room or crane can become the frame. A US laboratory patented a similar idea in 2022.",
+  "benefit": "One has printed a tower about 4 m tall, and a basic unit has been built for about $250. After a challenge, the US patent office rejected the laboratory's original broad claims.",
+  "use": "Cheap full-size mock-ups, cabin sections and hull molds. It also shows how published open work can stop a broad patent.",
+  "catch": "The head can swing and accuracy is lower than on a stiff frame, so parts would be for shape and fit, not for flight.",
+  "first_test": "Build a small one, print a 1 m hull section and measure how far it differs from the drawing.",
+  "evidence": "C",
+  "evidence_note": "The builder's results and an encyclopedia entry. We found no independent accuracy test.",
+  "rights": "open",
+  "rights_note": "GPL 2.0 or later. US 11,230,032 survives in a narrower form, which the inventor says misses all existing Hangprinters.",
+  "ready": "now",
+  "when": "ground",
+  "problems": [
+   "P2"
+  ],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "Hangprinter inventor challenges patent",
+    "url": "https://3dprintingindustry.com/news/hangprinter-inventor-successfully-challenges-ornl-skybaam-patent-attempt-223803/",
+    "opened": true
+   },
+   {
+    "title": "Hangprinter on Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Hangprinter",
+    "opened": true
+   },
+   {
+    "title": "Hangprinter source files",
+    "url": "https://gitlab.com/tobben/hangprinter",
+    "opened": true
+   }
+  ],
+  "checker_note": "All three sources opened: GPL-2.0 or later, 4 m tower, original patent claims rejected and a narrower version kept."
+ },
+ {
+  "id": "PRT-011",
+  "name": "Gigabot X, printing straight from recycled flakes",
+  "group": "Big plastic parts and hulls",
+  "what": "A large open-source printer that melts plastic pellets or shredded waste directly, so nobody has to make filament first.",
+  "benefit": "Tests at Michigan Tech found it printed 6.5 to 13 times faster than ordinary filament printers, with similar tensile strength for the plastics tried.",
+  "use": "Low-cost molds, jigs, mock-ups and towing-tank hull models made from recycled plastic.",
+  "catch": "Only pulling strength was tested. Layer bonding, fatigue and aging were left for later, and some authors work for the printer's maker.",
+  "first_test": "Order one pellet-printed hull model section and check its size, weight and surface against a filament print.",
+  "evidence": "C",
+  "evidence_note": "One published study, partly written by the printer's maker.",
+  "rights": "unknown",
+  "rights_note": "The paper is CC BY 4.0 and calls the machine open source. We did not find the machine's exact licence.",
+  "ready": "now",
+  "when": "ground",
+  "problems": [
+   "P2"
+  ],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "Fused Particle Fabrication 3-D Printing, 2018",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6120030/",
+    "opened": true
+   }
+  ],
+  "open_route": "Fit a pellet extruder to a Hangprinter, whose files are GPL-2.0 or later. A published Hangprinter version already does this.",
+  "checker_note": "Speed figures confirmed in the paper. Rights changed from open to unknown because no licence for the machine was found."
+ },
+ {
+  "id": "PRT-012",
+  "name": "Teams of small printers making one large part",
+  "group": "Factories and robots",
+  "what": "University of Arkansas researchers divide a large part into chunks with sloping edges. Several mobile printers each print a chunk and bond it to its neighbor.",
+  "benefit": "Their pull tests found that a joint between chunks need not weaken a part if the slope and overlap are chosen well.",
+  "use": "It fits our plan for many smaller printers, and its sloping joints could improve printed molds and large plastic parts.",
+  "catch": "The tests used small plastic samples. Fatigue, impact and water tightness were not covered in what we read.",
+  "first_test": "Print test bars with sloping joints at three angles and pull them beside bars with no joint.",
+  "evidence": "C",
+  "evidence_note": "University developers tested their own method. We read the abstract.",
+  "rights": "unknown",
+  "rights_note": "The papers can be read free. We did not check for patents by the university or its spin-off company.",
+  "open_route": "Print separate sections with sloping scarf edges, a very old woodworking joint, and glue or bolt them.",
+  "ready": "now",
+  "when": "ground",
+  "problems": [
+   "P3",
+   "P8"
+  ],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "Mechanical strength of chunk-based prints, 2018",
+    "url": "https://par.nsf.gov/servlets/purl/10209028",
+    "opened": true
+   },
+   {
+    "title": "Architecting the cooperative 3D printing system",
+    "url": "https://par.nsf.gov/servlets/purl/10209033",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened: the abstract supports \"will not weaken\" when slope and overlap are chosen well. Small plastic samples only."
+ },
+ {
+  "id": "PRT-013",
+  "name": "Open robot cell for printing with a welder",
+  "group": "Metal printing you can build",
+  "what": "Printing metal by stacking weld beads. A New York university published its control software for two robots, one that welds and one that measures the part.",
+  "benefit": "The team printed aluminum and steel shapes with worst errors below 3 mm and bead width varying by less than 15%. An earlier open design from Michigan Tech cost under $1,200.",
+  "use": "Metal tools, molds and rough blanks for fittings, made with ordinary welding wire.",
+  "catch": "Weld-bead parts need machining, warp from heat and are not ready for flight without a full test programme.",
+  "first_test": "Pay a local robot welder to print one aluminum block, then machine and pull test bars from it.",
+  "evidence": "C",
+  "evidence_note": "Measured by the developers on their own cell.",
+  "rights": "unknown",
+  "rights_note": "The code is public, but we found no licence file in the repository, so reuse terms are unclear.",
+  "open_route": "Ask the authors for a clear licence, with the owner's approval, or write our own control code on open robot software.",
+  "ready": "now",
+  "when": "ground",
+  "problems": [
+   "P8"
+  ],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "Open software for multi-robot welding, 2024",
+    "url": "https://ar5iv.labs.arxiv.org/html/2408.04677",
+    "opened": true
+   },
+   {
+    "title": "Scientific American: open metal printer",
+    "url": "https://www.scientificamerican.com/article/new-3d-metal-printer-open-source-affordable/",
+    "opened": true
+   }
+  ],
+  "checker_note": "Paper opened: under 3 mm and 15% are confirmed. The 2013 article was opened too and confirms \"under $1,200\"."
+ },
+ {
+  "id": "PRT-014",
+  "name": "OpenAM-PBF, a published laser metal printer",
+  "group": "Metal printing you can build",
+  "what": "The Technical University of Denmark published full drawings for a machine that melts thin layers of metal powder with a 300 W laser.",
+  "benefit": "Its makers say it performs like commercial machines and has run for more than 1,500 hours. The build area is 250 by 150 mm, and the drawings, parts list and notes are all public.",
+  "use": "Learning how process settings change metal quality, with no locked software. Useful for small test samples.",
+  "catch": "Metal powder can burn and harm lungs, and the laser can blind. The authors say it has no safety approval. It is unfinished.",
+  "first_test": "Read the parts list and get a cost and safety estimate from a university lab before anyone builds it.",
+  "evidence": "C",
+  "evidence_note": "The performance claim is the project's own, with no numbers on the page we read.",
+  "rights": "open",
+  "rights_note": "CERN-OHL-P v2, a permissive open hardware licence.",
+  "ready": "soon",
+  "when": "ground",
+  "problems": [
+   "P8"
+  ],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "OpenAM-PBF on GitHub",
+    "url": "https://github.com/DTU-OpenAM/OpenAM-PBF",
+    "opened": true
+   },
+   {
+    "title": "Rapid Prototyping Journal paper, 2024",
+    "url": "https://www.emerald.com/insight/content/doi/10.1108/RPJ-12-2023-0422/full/html",
+    "opened": false
+   }
+  ],
+  "checker_note": "GitHub page opened: licence, 300 W and size confirmed. The journal abstract adds 1,500 print hours."
+ },
+ {
+  "id": "PRT-015",
+  "name": "Stirring solid metal on to a damaged part",
+  "group": "Joining and repair without melting",
+  "what": "Additive friction stir deposition presses and spins a metal bar until it softens and bonds. Nothing melts, so strong aircraft aluminum does not crack.",
+  "benefit": "US researchers filled worn fastener holes in 7050 aluminum. Repaired samples lasted 17,372 load cycles on average, against 12,666 for unrepaired ones, a gain of 37%.",
+  "use": "Stiffeners added to hull skins, and repairs to corroded or worn holes.",
+  "catch": "Repairs were still weaker than undamaged metal. A 2026 Louisiana study of printed 7075 (search summary) found life fell from 221,000 to 164,000 to 174,000 cycles.",
+  "first_test": "Buy one sample plate in a marine aluminum, then test its strength and its corrosion in salt water.",
+  "evidence": "C",
+  "evidence_note": "A single published study by the researchers developing the repair.",
+  "rights": "patented",
+  "rights_note": "Aeroprobe holds US 8,893,954 (shown active) and US 9,266,191 on stiffening ribs. NASA offers US 12,157,179 and 12,343,930. Dates not confirmed.",
+  "open_route": "For stiffeners, use ordinary friction stir welding to join separate strips. For worn holes, compare cold spray or an oversize bush.",
+  "ready": "soon",
+  "when": "later aircraft",
+  "problems": [
+   "P5",
+   "P8"
+  ],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "PNNL: repair of aircraft fastener holes",
+    "url": "https://www.pnnl.gov/publications/non-melting-additive-approach-structural-repair-aluminum-aircraft-fastener-holes",
+    "opened": true
+   },
+   {
+    "title": "NASA friction stir deposition tools",
+    "url": "https://technology.nasa.gov/patent/MFS-TOPS-127",
+    "opened": true
+   },
+   {
+    "title": "US 8,893,954",
+    "url": "https://patents.google.com/patent/US8893954",
+    "opened": false
+   },
+   {
+    "title": "US 9,266,191, ribs on metal sheets",
+    "url": "https://patents.google.com/patent/US9266191",
+    "opened": false
+   }
+  ],
+  "checker_note": "Fatigue figures confirmed. Added a 7075 study showing shorter life, and a rib patent that covers our stiffener idea."
+ },
+ {
+  "id": "PRT-017",
+  "name": "Cold spray repair of corroded aluminum",
+  "group": "Joining and repair without melting",
+  "what": "A gas jet fires fine metal powder so fast that it sticks without melting. It can rebuild areas where corrosion has been ground away.",
+  "benefit": "US Navy-funded tests on 7050 aluminum brought repaired samples close to the fatigue life of undamaged ones. Strength in one repair was about 95% of the original metal.",
+  "use": "Repairing salt-water corrosion on hull parts, which any flying boat will suffer.",
+  "catch": "In 1,000 hours of salt fog with a steel bolt fitted, the sprayed metal pitted and the original was little harmed. Few have published the life calculation that approval needs.",
+  "first_test": "Send a corroded marine aluminum sample to a cold spray shop, then repeat salt exposure and strength tests.",
+  "evidence": "B",
+  "evidence_note": "Published by an engineering firm and the US Air Force Academy. A separate 2021 study covers life prediction.",
+  "rights": "unknown",
+  "rights_note": "We did not check nozzle, powder or process patents.",
+  "open_route": "Bolted or bonded patches are the older public repair. Compare them with cold spray before choosing.",
+  "ready": "now",
+  "when": "first aircraft",
+  "problems": [
+   "P5",
+   "P8"
+  ],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "Evaluation of cold spray for aircraft repair, 2023",
+    "url": "https://icaf.aero/icaf2023/proceedings/documents/136.pdf",
+    "opened": true
+   },
+   {
+    "title": "Cold spray repair and durability, 2021",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8399349",
+    "opened": true
+   }
+  ],
+  "checker_note": "Paper opened: 95% strength is confirmed. The corrosion test included a steel bolt, which speeds attack, so wording changed."
+ },
+ {
+  "id": "PRT-019",
+  "name": "Assembly without jigs, as Divergent does it",
+  "group": "Factories and robots",
+  "what": "Divergent prints metal connecting parts and lets robots hold and glue them together. No special holding frames are made for each design.",
+  "benefit": "In December 2025 Divergent and Saab showed a 15-foot uncrewed aircraft fuselage made from 26 printed parts and assembled by robots.",
+  "use": "Fewer costly jigs while our design is still changing, and quick changes between sizes in the family.",
+  "catch": "Glued main joints are hard to inspect and to certify. The process is private and has active patents.",
+  "first_test": "Print two connecting parts with built-in locating pins, join them by hand with bolts and measure the alignment.",
+  "evidence": "C",
+  "evidence_note": "Company claims in trade press. No published strength or accuracy results were found.",
+  "rights": "patented",
+  "rights_note": "US 12,280,554, filed 17 Nov 2020, claims two robot arms joining parts without a fixture. Read as a search extract, not in full.",
+  "open_route": "Set parts by hand or in a simple cradle, with matched holes and locating pins, then bolt them. This leaves out two robot arms holding the parts without a fixture.",
+  "ready": "watch",
+  "when": "later aircraft",
+  "problems": [
+   "P1",
+   "P8"
+  ],
+  "ai_or_printing": "both",
+  "sources": [
+   {
+    "title": "Divergent is building a factory",
+    "url": "https://3dprint.com/335497/divergent-is-building-a-factory-around-3d-printing/",
+    "opened": true
+   },
+   {
+    "title": "US 12,280,554 Fixtureless robotic assembly",
+    "url": "https://patents.google.com/patent/US12280554",
+    "opened": false
+   }
+  ],
+  "checker_note": "Opened: 26 parts and 15 feet match. The old route was wrong: the quoted claim is about two robot arms, not glue. See AIE-008."
+ },
+ {
+  "id": "PRT-020",
+  "name": "6061-RAM2, a common aluminum made printable",
+  "group": "Metals for flight and salt water",
+  "what": "Ordinary 6061 aluminum cracks when printed. NASA and Elementum 3D mix in fine ceramic particles that let it freeze without cracking.",
+  "benefit": "NASA printed one-piece rocket nozzles from it. They survived 22 starts and 579 seconds of firing. An ordinary nozzle may need up to a thousand joined parts.",
+  "use": "Lightweight printed or welded aluminum fittings in a familiar alloy that aircraft engineers already know.",
+  "catch": "Rocket tests last minutes, not thousands of hours. We found no long-term fatigue or salt-water results.",
+  "first_test": "Buy test bars, then compare strength and salt-spray corrosion with ordinary 6061 plate.",
+  "evidence": "C",
+  "evidence_note": "Tested by NASA, which helped to develop the process.",
+  "rights": "unknown",
+  "rights_note": "The powder is a commercial product of Elementum 3D. Its patents were not checked.",
+  "open_route": "Print an established castable alloy such as AlSi10Mg, or machine ordinary 6061 where printing gains little.",
+  "ready": "soon",
+  "when": "later aircraft",
+  "problems": [
+   "P1",
+   "P8"
+  ],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "NASA: RAMFIRE nozzle",
+    "url": "https://www.nasa.gov/technology/nasas-innovative-rocket-nozzle-paves-way-for-deep-space-missions/",
+    "opened": true
+   },
+   {
+    "title": "NASA paper on the nozzles",
+    "url": "https://ntrs.nasa.gov/citations/20230018090",
+    "opened": true
+   }
+  ],
+  "checker_note": "Both sources opened; 22 starts and 579 seconds match."
+ },
+ {
+  "id": "PRT-021",
+  "name": "Aluminum recipe found by machine learning",
+  "group": "Metals for flight and salt water",
+  "what": "MIT and partners used machine learning to choose a printable aluminum mix. It tried 40 recipes instead of more than a million possible ones.",
+  "benefit": "Printed samples were five times as strong as the same mix when cast, and about equal to ordinary 7075. After 8 hours at 400 °C they still held 395 MPa at room temperature, 50% above the best printable alloy compared.",
+  "use": "Possible later use in warm areas near engines. The search method could also help us choose a salt-resistant alloy.",
+  "catch": "Strength was measured after cooling, not while hot. Five times applies to a poor cast version of the same recipe. Fatigue and corrosion are unknown.",
+  "first_test": "Repeat the search method on public alloy data and see whether it finds alloys that are already known to be good.",
+  "evidence": "C",
+  "evidence_note": "One study by the inventors on small samples. The 395 MPa comes from the paper's abstract.",
+  "rights": "unknown",
+  "rights_note": "The paper is CC BY-NC-ND, so it may be shared but not changed or sold. Alloy patents were not checked.",
+  "open_route": "Run our own search with open software and public data, aiming for salt resistance instead of heat resistance.",
+  "ready": "later",
+  "when": "later aircraft",
+  "problems": [
+   "P1",
+   "P8"
+  ],
+  "ai_or_printing": "both",
+  "sources": [
+   {
+    "title": "MIT News, October 2025",
+    "url": "https://news.mit.edu/2025/printable-aluminum-alloy-sets-strength-records-may-enable-lighter-aircraft-parts-1007",
+    "opened": true
+   },
+   {
+    "title": "Advanced Materials paper, 2025, abstract record",
+    "url": "https://api.crossref.org/works/10.1002/adma.202509507",
+    "opened": true
+   }
+  ],
+  "checker_note": "Abstract read through Crossref. The card had mixed two results, so they are now separate. Same work as AIE-032."
+ },
+ {
+  "id": "PRT-022",
+  "name": "Scalmalloy, a printable aluminum for salt water",
+  "group": "Metals for flight and salt water",
+  "what": "An aluminum, magnesium and scandium alloy made for laser printing. Magnesium alloys of this family are already used in boats.",
+  "benefit": "British university tests in salt water found that it corroded less than ordinary 5182 aluminum. Denser prints with fewer pores did best.",
+  "use": "Printed fittings close to the water, where a high-strength alloy that also resists salt would be valuable.",
+  "catch": "Another study found that long heating at 150 °C made it prone to cracking. Scandium makes the powder expensive.",
+  "first_test": "Hang printed and rolled samples in sea water for six months, then measure pits and strength.",
+  "evidence": "B",
+  "evidence_note": "University measurements independent of the alloy's maker. The cracking study was seen only in search results.",
+  "rights": "unknown",
+  "rights_note": "The paper is CC BY 4.0. Scalmalloy is a brand name, and we did not check whether its patents are active.",
+  "open_route": "Compare public marine aluminum recipes, such as 5083 or 5183 welding wire, printed with an arc welder.",
+  "ready": "soon",
+  "when": "later aircraft",
+  "problems": [
+   "P5",
+   "P8"
+  ],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "Corrosion of Scalmalloy, 2023",
+    "url": "https://cronfa.swansea.ac.uk/Record/cronfa64683",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened. A 2023 Corrosion Science study, seen only in search results, supports the 150 °C cracking warning."
+ },
+ {
+  "id": "PRT-023",
+  "name": "Many lasers working on one metal part",
+  "group": "Metals for flight and salt water",
+  "what": "New powder printers use up to 12 lasers at once to work faster. Where two laser areas meet, the metal can contain more flaws.",
+  "benefit": "University of Sheffield tests on AlSi10Mg aluminum matched single-laser fatigue life when settings and gas flow were good. Weak gas flow left more flaws and shorter life.",
+  "use": "Questions to put to any supplier of large printed fittings: where are the laser borders, and how was gas flow checked?",
+  "catch": "Pull strength and stretch were still better with one laser. The study covers short-life fatigue, not long service.",
+  "first_test": "Ask one supplier to mark the laser borders on a part, then cut test bars across them.",
+  "evidence": "B",
+  "evidence_note": "University of Sheffield tests. We read the summary, not every result.",
+  "rights": "open",
+  "rights_note": "The study is free to read. Printer makers' own laser controls may be patented.",
+  "ready": "now",
+  "when": "first aircraft",
+  "problems": [
+   "P8"
+  ],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "Multiple lasers and fatigue of AlSi10Mg, 2025",
+    "url": "https://eprints.whiterose.ac.uk/id/eprint/230301",
+    "opened": true
+   }
+  ],
+  "checker_note": "Summary opened and it matches: fatigue comparable when optimized, pull strength better with one laser."
+ },
+ {
+  "id": "PRT-024",
+  "name": "Squeezing out hidden pores with hot gas",
+  "group": "Metals for flight and salt water",
+  "what": "Hot isostatic pressing puts printed metal in a hot, high-pressure gas chamber. The pressure closes tiny holes where cracks often begin.",
+  "benefit": "In US standards laboratory tests on printed titanium, treated samples kept roughly 300 to 400 MPa more fatigue strength than untreated ones beyond a million cycles.",
+  "use": "A likely required step for printed titanium joints in the wing, booms and engine mounts.",
+  "catch": "It does not close cracks open to the surface. The same laboratory found that treating titanium too hot lowered its fatigue strength.",
+  "first_test": "Price the treatment for one batch of fittings, then test treated and untreated bars together.",
+  "evidence": "B",
+  "evidence_note": "Measured by NIST, which sells neither printers nor treatment. Samples were small and polished.",
+  "rights": "open",
+  "rights_note": "The process is decades old and the NIST findings are public. Newer cycles may be patented.",
+  "ready": "now",
+  "when": "first aircraft",
+  "problems": [
+   "P8"
+  ],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "NIST: 2025 fatigue benchmark",
+    "url": "https://www.nist.gov/node/1926816",
+    "opened": true
+   },
+   {
+    "title": "NIST: fatigue after hot pressing",
+    "url": "https://www.nist.gov/publications/microstructural-effects-rotating-bending-fatigue-behavior-ti-6al-4v-produced-laser",
+    "opened": true
+   }
+  ],
+  "checker_note": "Both NIST pages opened. The 300 to 400 MPa gap and the drop after overheating are confirmed."
+ },
+ {
+  "id": "PRT-025",
+  "name": "Shot peening and tumbling printed aluminum",
+  "group": "Metals for flight and salt water",
+  "what": "Heat treat a printed part, blast it with small beads, then tumble it with polishing media. This smooths the surface and leaves it squeezed, which slows cracks.",
+  "benefit": "On small notched AlSi10Mg samples at one load (110 MPa), an Italian-led team measured fatigue life more than 500 times that of untreated prints.",
+  "use": "A cheap finish for printed brackets, using equipment that many metal shops already have.",
+  "catch": "A longer life at one load is not 500 times the strength. Beads and media cannot reach inside passages.",
+  "first_test": "Finish half of a batch of printed bars this way, then bend all of them until they break.",
+  "evidence": "C",
+  "evidence_note": "A single study with three samples per group. One author is from a peening company.",
+  "rights": "open",
+  "rights_note": "The paper is CC BY 4.0. Peening and tumbling are old shop methods.",
+  "ready": "now",
+  "when": "first aircraft",
+  "problems": [
+   "P8"
+  ],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "Hybrid post-treatment of printed AlSi10Mg, 2023",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10030593",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened. The gain is about 560 times at 110 MPa, from three samples per group. Added that small sample size."
+ },
+ {
+  "id": "PRT-026",
+  "name": "PicoGK, open code for designing solid shapes",
+  "group": "AI, open data and design code",
+  "what": "Free software for writing programs that generate complex parts. LEAP 71 uses it in its rocket design system, which is not open.",
+  "benefit": "LEAP 71 says engines designed by its system fired at 5 and 20 kN. One 20 kN design fired only once because of starting trouble.",
+  "use": "Code-generated heat exchangers, light cores and brackets that redraw themselves when a requirement changes.",
+  "catch": "PicoGK builds shapes but does not check their strength. It is rule-based engineering code more than AI.",
+  "first_test": "Generate one gyroid core panel, print it and compare its measured weight with the program's estimate.",
+  "evidence": "C",
+  "evidence_note": "The software is public. Engine results come from the company, though a test site confirmed one 5 kN firing.",
+  "rights": "open",
+  "rights_note": "Apache-2.0 for PicoGK. The Noyron design system is private.",
+  "ready": "now",
+  "when": "design tool",
+  "problems": [
+   "P1"
+  ],
+  "ai_or_printing": "both",
+  "sources": [
+   {
+    "title": "PicoGK on GitHub",
+    "url": "https://github.com/leap71/PicoGK",
+    "opened": true
+   },
+   {
+    "title": "LEAP 71 tests two methane engines",
+    "url": "https://3dprint.com/322814/leap-71-tests-two-3d-printed-methane-rocket-engines-in-weeks/",
+    "opened": true
+   },
+   {
+    "title": "Test site report on the 5 kN engine",
+    "url": "https://www.ael.co.uk/news/loxkerosene-engine-test-for-leap71.html",
+    "opened": true
+   }
+  ],
+  "checker_note": "All three sources opened and the statements match. Duplicates AIE-003 and AIE-004; merge if one list is wanted."
+ },
+ {
+  "id": "PRT-027",
+  "name": "Peregrine, open pictures of metal prints going wrong",
+  "group": "AI, open data and design code",
+  "what": "Oak Ridge National Laboratory released camera images from every layer of steel prints, with flaws found by AI and the strength of samples cut from them.",
+  "benefit": "One set links build images with 6,299 separately tracked tensile samples from five builds. The laboratory measured everything itself.",
+  "use": "Training and testing an AI that predicts which printed parts to reject, before we own a metal printer.",
+  "catch": "It covers one steel and one printer model. Results may not carry over to our aluminum or titanium.",
+  "first_test": "Use one build to predict weak samples, then test the prediction on a build the AI has not seen.",
+  "evidence": "C",
+  "evidence_note": "A national laboratory's own published measurements. We did not download or check the files.",
+  "rights": "unknown",
+  "rights_note": "Free to download, but the pages we read name no licence.",
+  "open_route": "Read the data portal's terms. NIST AM-Bench is an alternative with a clear free-use notice.",
+  "ready": "now",
+  "when": "design tool",
+  "problems": [
+   "P8"
+  ],
+  "ai_or_printing": "both",
+  "sources": [
+   {
+    "title": "Peregrine v2023-11 tensile data",
+    "url": "https://www.osti.gov/biblio/2001425",
+    "opened": true
+   },
+   {
+    "title": "Peregrine v2023-10 data",
+    "url": "https://doi.ccs.ornl.gov/dataset/be65285a-316d-534d-989e-eacb30cb6e46",
+    "opened": true
+   }
+  ],
+  "checker_note": "Both pages opened; 6,299 samples confirmed. Grade cut from B to C, as the laboratory reports on itself. See AIE-033."
+ },
+ {
+  "id": "PRT-028",
+  "name": "CAXTON, AI that notices a bad plastic print",
+  "group": "AI, open data and design code",
+  "what": "A Cambridge University system that watches the nozzle with a cheap camera and judges whether speed, height, heat and plastic flow are right.",
+  "benefit": "Its network identified the four settings with 84.3% average accuracy. It was trained on about 1.2 million labeled images from 192 different parts.",
+  "use": "Watching a room of small printers that make molds, models and noncritical parts.",
+  "catch": "About one judgment in six is wrong. It sees the surface near the nozzle and cannot prove strength.",
+  "first_test": "Add a nozzle camera to one printer, cause ten known faults and count how many it catches.",
+  "evidence": "C",
+  "evidence_note": "Published by the developers. We found no independent repeat.",
+  "rights": "open",
+  "rights_note": "The code is under the MIT licence and the images are CC BY 4.0.",
+  "ready": "now",
+  "when": "ground",
+  "problems": [
+   "P8"
+  ],
+  "ai_or_printing": "both",
+  "sources": [
+   {
+    "title": "CAXTON on GitHub",
+    "url": "https://github.com/cam-cambridge/caxton",
+    "opened": true
+   },
+   {
+    "title": "Nature Communications paper, 2022",
+    "url": "https://www.nature.com/articles/s41467-022-31985-y",
+    "opened": true
+   },
+   {
+    "title": "Image data at Cambridge",
+    "url": "https://www.repository.cam.ac.uk/handle/1810/339869",
+    "opened": false
+   }
+  ],
+  "checker_note": "Opened code page and paper: 84.3%, 1.2 million images and 192 parts confirmed. The image data page would not open."
+ },
+ {
+  "id": "PRT-029",
+  "name": "Open print farm with a camera watching for failures",
+  "group": "AI, open data and design code",
+  "what": "FDM Monster controls many printers from one screen. Obico watches their cameras and can pause a print that turns into loose strings. Both can run on our own computer.",
+  "benefit": "No measured gain was found. Obico says almost any PC from the last ten years can run it, and FDM Monster can send one job to several printers.",
+  "use": "Running dozens of small printers for sections, molds and test pieces without handing files to a cloud service.",
+  "catch": "We found no independent count of missed failures or false alarms. Neither program keeps aircraft-grade quality records by itself.",
+  "first_test": "Run both on three printers for a month and record every failure, missed failure and false alarm.",
+  "evidence": "D",
+  "evidence_note": "The programs work and are public, but no adequate measurement of failure detection was found.",
+  "rights": "open",
+  "rights_note": "Both are AGPL-3.0, so changed versions offered over a network must share their source.",
+  "ready": "now",
+  "when": "ground",
+  "problems": [
+   "P8"
+  ],
+  "ai_or_printing": "both",
+  "sources": [
+   {
+    "title": "FDM Monster on GitHub",
+    "url": "https://github.com/fdm-monster/fdm-monster",
+    "opened": true
+   },
+   {
+    "title": "Obico server on GitHub",
+    "url": "https://github.com/TheSpaghettiDetective/obico-server",
+    "opened": true
+   }
+  ],
+  "checker_note": "Both project pages opened; AGPL-3.0 confirmed for both. No accuracy figure on either page. See AIE-034."
+ },
+ {
+  "id": "PRT-030",
+  "name": "AM-Bench and AdditiveFOAM, test your print model",
+  "group": "AI, open data and design code",
+  "what": "AM-Bench is a US government set of careful measurements of printed parts. AdditiveFOAM is free software that simulates the melted metal. Together they allow an honest check.",
+  "benefit": "The 2022 microstructure data alone had 6,044 downloads by July 2026. The 2025 round added fatigue and wire printing.",
+  "use": "Checking our printing simulations against known answers before using them for a real part.",
+  "catch": "The parts are small laboratory shapes. Matching them does not prove that a large hull joint will be right.",
+  "first_test": "Run one tutorial case, then predict an AM-Bench melt pool width before looking at the answer.",
+  "evidence": "B",
+  "evidence_note": "NIST measurements made for others to test against. We did not run the software.",
+  "rights": "open",
+  "rights_note": "NIST data carry a free-use notice. AdditiveFOAM is GPL-3.0.",
+  "ready": "now",
+  "when": "design tool",
+  "problems": [
+   "P8"
+  ],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "NIST AM-Bench",
+    "url": "https://www.nist.gov/ambench",
+    "opened": true
+   },
+   {
+    "title": "AdditiveFOAM on GitHub",
+    "url": "https://github.com/ORNL/AdditiveFOAM",
+    "opened": true
+   }
+  ],
+  "checker_note": "Both pages opened; the 6,044 downloads and GPL-3.0 are confirmed. Downloads show interest, not accuracy. See AIE-035."
+ },
+ {
+  "id": "PRT-031",
+  "name": "Open fatigue database for printed metals",
+  "group": "AI, open data and design code",
+  "what": "Researchers used AI to collect fatigue results for printed titanium, nickel, aluminum and steel from published papers. Fatigue is cracking under repeated loads.",
+  "benefit": "The search began with 3,415 articles up to 2022. The authors found that printed alloys can match ordinary ones, but with wide scatter.",
+  "use": "Early estimates of safe stress for printed joints, and a warning about how much results vary.",
+  "catch": "Published results may favor good samples. AI reading can also make mistakes, so these are not approved design values.",
+  "first_test": "Plot all the AlSi10Mg data by surface finish and mark the lowest results, not only the average.",
+  "evidence": "B",
+  "evidence_note": "Compiled from many laboratories by authors independent of printer makers.",
+  "rights": "open",
+  "rights_note": "The paper is CC BY 4.0 and its scripts are MIT. The data file is free to download, but its page returned no licence name.",
+  "ready": "now",
+  "when": "design tool",
+  "problems": [
+   "P1",
+   "P8"
+  ],
+  "ai_or_printing": "both",
+  "sources": [
+   {
+    "title": "Fatigue database of printed alloys, 2023",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10151339/",
+    "opened": true
+   },
+   {
+    "title": "Database files on Figshare",
+    "url": "https://doi.org/10.6084/m9.figshare.22337629",
+    "opened": true
+   }
+  ],
+  "checker_note": "Paper opened: 3,415 records found, 1,848 downloaded, scripts under MIT licence. The data page gave the checker nothing."
+ },
+ {
+  "id": "PRT-032",
+  "name": "Brick-pattern layers for stronger plastic",
+  "group": "Stronger plastic prints",
+  "what": "Printed walls are shifted up by half a layer so that they overlap like bricks. This removes the straight seams where prints often split.",
+  "benefit": "A 2025 conference study found stronger layers in PLA, but its summary gives no figure. A reader quoting CNC Kitchen's tests gave about 10% more pull strength for PETG and 14% for PLA.",
+  "use": "Tougher molds, jigs and noncritical plastic parts from printers we could already own.",
+  "catch": "The measured gain is modest. Two newer patents on related methods are listed as active, so check before selling parts.",
+  "first_test": "Print ten normal and ten brick-pattern bars and pull them across the layers.",
+  "evidence": "C",
+  "evidence_note": "One small conference study (summary read) and hobby tests reported second-hand.",
+  "rights": "mixed",
+  "rights_note": "US 5,653,925 on offset beads has ended. US 11,331,848 and US 12,017,407 are listed as active. The script is GPL-3.0.",
+  "open_route": "Use offset beads of one width, as in the ended 1995 patent. Leave out the upright end bead of US 11,331,848 and the alternating wall widths of US 12,017,407.",
+  "ready": "now",
+  "when": "ground",
+  "problems": [
+   "P8"
+  ],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "Hackaday: brick layers",
+    "url": "https://hackaday.com/2024/11/09/brick-layers-the-promise-of-stronger-3d-prints-and-why-we-cannot-have-nice-things",
+    "opened": true
+   },
+   {
+    "title": "Brick-layer adhesion study, 2025",
+    "url": "https://doi.ub.kg.ac.rs/?p=98241",
+    "opened": true
+   },
+   {
+    "title": "US 11,331,848",
+    "url": "https://patents.google.com/patent/US11331848B2/en",
+    "opened": true
+   },
+   {
+    "title": "US 12,017,407 Interlocking infill",
+    "url": "https://patents.google.com/patent/US12017407",
+    "opened": false
+   }
+  ],
+  "checker_note": "The gain comes from a reader comment. Added a second active patent. Claims seen in search extracts, not in full."
+ },
+ {
+  "id": "PRT-033",
+  "name": "Remelting plastic prints in a box of salt",
+  "group": "Stronger plastic prints",
+  "what": "Bury a solid plastic print in fine table salt and heat it until the plastic melts together. The salt holds the shape and then washes off.",
+  "benefit": "A Polish study measured more than 300% higher strength across the layers for PETG, with little difference left between directions.",
+  "use": "Small solid plastic brackets, clips and pulleys for test aircraft and ground equipment.",
+  "catch": "Size can change and the surface is left pitted. Hollow prints collapse. Repeatability is unproven for aircraft parts.",
+  "first_test": "Treat five solid PETG bars in an old oven, measure shrinkage and pull them beside five untreated bars.",
+  "evidence": "B",
+  "evidence_note": "A university study (abstract read) and a separate video maker agree. A 2026 preprint on PLA found little tensile gain.",
+  "rights": "open",
+  "rights_note": "The study is CC BY. We found no patent, but did not make a full patent search.",
+  "ready": "now",
+  "when": "ground",
+  "problems": [
+   "P8"
+  ],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "Annealing and salt remelting, 2022",
+    "url": "https://doi.org/10.1016/j.engfailanal.2021.105932",
+    "opened": false
+   },
+   {
+    "title": "Hackaday on CNC Kitchen's salt tests",
+    "url": "https://hackaday.com/2020/10/27/take-this-3d-print-post-processing-method-with-a-grain-of-salt",
+    "opened": true
+   }
+  ],
+  "checker_note": "Hackaday page opened. The 300% figure was seen only in a search extract of the abstract. Dimensional claims conflict."
+ },
+ {
+  "id": "PRT-034",
+  "name": "Cerberus, a hot printer for under $1,000",
+  "group": "Stronger plastic prints",
+  "what": "An open-source printer for tough plastics such as PEKK and ULTEM, which normally need costly machines. It has a very hot nozzle and a heated chamber.",
+  "benefit": "Its university designers measured average strengths of 77.5 MPa for PEKK and 80.5 MPa for ULTEM, from a machine with parts costing under $1,000.",
+  "use": "Heat-resistant ducts, brackets and test samples made in-house at low cost.",
+  "catch": "Its designers say hot plastics \"warp with great force\", so large parts may lift or split. The paper gives no chamber temperature.",
+  "first_test": "Build one, print bars standing up and lying down, and compare both strengths with the maker's data.",
+  "evidence": "C",
+  "evidence_note": "Measured by its designers. We found no independent strength test.",
+  "rights": "open",
+  "rights_note": "GPL v3 and CERN OHL v1.2. The Stratasys heated-chamber patent US 6,722,872 ended in 2021.",
+  "ready": "now",
+  "when": "test aircraft",
+  "problems": [
+   "P8"
+  ],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "Open source high-temperature RepRap, 2020",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7391241",
+    "opened": true
+   },
+   {
+    "title": "Heated-chamber patent expires",
+    "url": "https://3dprintingindustry.com/news/stratasys-patent-expires-3d-printing-industry-insiders-comment-on-impact-185454/",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened. Wrong catch fixed: motors sit outside the chamber because they need under 70 °C. The chamber is not limited to that."
+ },
+ {
+  "id": "PRT-035",
+  "name": "Free design values for a printed cabin plastic",
+  "group": "Proof, checks and rules",
+  "what": "NCAMP, a US programme at Wichita State University, tested ULTEM 9085 plastic and published its recipe, process rules and strength statistics.",
+  "benefit": "Anyone can download the material rules and test reports. Stratasys says Airbus printed more than 1,000 flight parts from this plastic for the A350.",
+  "use": "Ducts, brackets, covers and cabin parts, using shared data instead of paying for a full test programme.",
+  "catch": "The values apply only to the same plastic, printer type and settings. We would still have to show that our results match.",
+  "first_test": "Read the free process rules and list what a printer and its room would have to meet.",
+  "evidence": "A",
+  "evidence_note": "The plastic is in airline use, and the data come from an independent institute. The Airbus count is from the supplier.",
+  "rights": "mixed",
+  "rights_note": "The reports are free to download, with no licence stated. The plastic and printers are commercial products.",
+  "open_route": "Use the public NCAMP method as a pattern and publish our own data for a plastic that any maker can supply.",
+  "ready": "now",
+  "when": "first aircraft",
+  "problems": [
+   "P8"
+  ],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "NCAMP ULTEM 9085 documents",
+    "url": "https://wichita.edu/industry_and_defense/NIAR/Research/ultem9085.php",
+    "opened": true
+   },
+   {
+    "title": "Stratasys: Airbus A350 parts",
+    "url": "https://www.stratasys.com/en/resources/blog/airbus-3d-printing/",
+    "opened": true
+   }
+  ],
+  "checker_note": "Stratasys page opened and matches. The NCAMP page blocked the checker, so its terms were not confirmed."
+ },
+ {
+  "id": "PRT-036",
+  "name": "Soaking printed plastic in sea water before trusting it",
+  "group": "Proof, checks and rules",
+  "what": "Researchers aged printed ULTEM 9085, a common aircraft plastic, in hot sea water to speed up years of exposure, then pulled it apart.",
+  "benefit": "Stiffness rose after soaking. Strength rose clearly only after 28 days at 90 °C, and some layups lost strength. At 90 °C the plastic also stretched less before breaking.",
+  "use": "A test to copy for every plastic part in the bilge, floats and ramp area. Aircraft approval inland does not cover salt water.",
+  "catch": "Hot, fast aging may not match real years at sea. Fatigue and impact after soaking were not tested.",
+  "first_test": "Soak printed bars in warm salt water for 30, 60 and 90 days, then pull them and look for brittle breaks.",
+  "evidence": "B",
+  "evidence_note": "A published university study with no printer maker's claim to defend.",
+  "rights": "open",
+  "rights_note": "The paper is CC BY 4.0. The method can be repeated by anyone.",
+  "ready": "now",
+  "when": "first aircraft",
+  "problems": [
+   "P3",
+   "P5",
+   "P8"
+  ],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "Ultem 9085 in marine environments, 2024",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10856876",
+    "opened": true
+   }
+  ],
+  "checker_note": "Paper opened. The strength claim was too simple: the rise was significant only after 28 days at 90 °C. Corrected."
+ },
+ {
+  "id": "PRT-037",
+  "name": "Measuring when a printed plastic goes soft",
+  "group": "Proof, checks and rules",
+  "what": "A small laboratory heat test finds the temperature at which a plastic softens. It would have caught a part that later brought down a light aircraft.",
+  "benefit": "UK investigators found that a printed air-intake elbow softened at 52.8 and 54.0 °C. Its owner believed 105 °C; the resin in the plans is good to 84 °C. It collapsed and the engine lost power in 2025.",
+  "use": "A required check on every batch of plastic used near engines, exhausts or sun-heated skins.",
+  "catch": "Softening temperature alone does not prove strength. Heat soak, load and fuel contact also need testing.",
+  "first_test": "Send samples of three filaments to a laboratory and compare the results with their labels.",
+  "evidence": "B",
+  "evidence_note": "Measured during an official accident investigation by the UK Air Accidents Investigation Branch.",
+  "rights": "open",
+  "rights_note": "The report is public and the test method is common in laboratories.",
+  "ready": "now",
+  "when": "first aircraft",
+  "problems": [
+   "P8"
+  ],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "AAIB investigation, Cozy Mk IV G-BYLZ",
+    "url": "https://www.gov.uk/aaib-reports/aaib-investigation-to-cozy-mk-iv-g-bylz",
+    "opened": true
+   },
+   {
+    "title": "AAIB report on G-BYLZ (PDF, 0.7 MB)",
+    "url": "https://assets.publishing.service.gov.uk/media/69297a4e345e31ab14ecf6e9/Cozy_Mk_IV_G-BYLZ_01-26.pdf",
+    "opened": true
+   }
+  ],
+  "checker_note": "Accident report opened: 52.8 and 54.0 °C measured, against 105 °C believed and 84 °C for the resin in the plans."
+ },
+ {
+  "id": "PRT-038",
+  "name": "Tap a printed part and listen for hidden flaws",
+  "group": "Proof, checks and rules",
+  "what": "Every part rings with its own set of notes. A tap, a microphone and a computer can compare each part with known good ones.",
+  "benefit": "A French-led team tested 24 titanium parts. One simple model found every bad part in its checks, with average accuracy of 89%. The parts did not need smooth surfaces.",
+  "use": "A fast first check on batches of identical printed brackets, before slower X-ray inspection.",
+  "catch": "The batch was very small. The method says that a part is odd, not where the flaw is or how serious it is.",
+  "first_test": "Print 20 identical brackets, hide a flaw in five and see whether a phone recording can find them.",
+  "evidence": "C",
+  "evidence_note": "One small study, though it was published openly with its limits.",
+  "rights": "open",
+  "rights_note": "The paper is CC BY 4.0. Commercial resonance systems may be patented.",
+  "ready": "soon",
+  "when": "ground",
+  "problems": [
+   "P8"
+  ],
+  "ai_or_printing": "both",
+  "sources": [
+   {
+    "title": "Resonance testing with machine learning, 2024",
+    "url": "https://d-nb.info/132942087X/34",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened. Corrected: 27 parts were made but only 24 were tested. The 89% average varied widely between trials."
+ },
+ {
+  "id": "PRT-039",
+  "name": "Free rulebooks for printed flight parts",
+  "group": "Proof, checks and rules",
+  "what": "NASA-STD-6030 sets out how NASA controls printed parts. Europe's CM-S-008 explains what aircraft certifiers expect. Both can be read free.",
+  "benefit": "NASA's standard was checked and kept active in April 2026. Europe's memo was updated in September 2025 and says effort should match how critical a part is.",
+  "use": "A ready outline for our material, printer, operator and inspection records, long before we ask for approval.",
+  "catch": "NASA's rules are for spacecraft, and Europe's memo is guidance, not permission. A certifier must agree to our own plan.",
+  "first_test": "Fill in the NASA outline for one harmless bracket and list every record that we cannot yet provide.",
+  "evidence": "A",
+  "evidence_note": "NASA applies its standard to spaceflight hardware. We read Europe's memo and the summary page for NASA's.",
+  "rights": "open",
+  "rights_note": "NASA's standard is cleared for public release. Paid standards named inside these documents remain restricted.",
+  "ready": "now",
+  "when": "first aircraft",
+  "problems": [
+   "P8"
+  ],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "NASA-STD-6030",
+    "url": "https://standards.nasa.gov/standard/nasa/nasa-std-6030",
+    "opened": true
+   },
+   {
+    "title": "EASA CM-S-008 Issue 04",
+    "url": "https://www.easa.europa.eu/sites/default/files/dfu/cm-s-008_issue-04_final_0.pdf",
+    "opened": true
+   }
+  ],
+  "checker_note": "NASA page opened; April 2026 date confirmed. The EASA date is from search results. Its PDF was avoided: it holds an ASTM table."
+ },
+ {
+  "id": "PRT-040",
+  "name": "NASA's lesson from a printed chamber that failed",
+  "group": "Proof, checks and rules",
+  "what": "A printed copper rocket chamber failed during a NASA test. The team compared it with sister parts and with samples that had visible build-pause lines.",
+  "benefit": "NASA traced the failure to poor material quality and shared its findings openly. We found no figure for the strength that was lost.",
+  "use": "A rule for our printed joints: record every pause in a build and keep test samples made at the same time.",
+  "catch": "A rocket chamber is far hotter than our parts, so the lesson concerns process control, not a strength value.",
+  "first_test": "Pause a print on purpose, restart it and break samples across the pause line.",
+  "evidence": "C",
+  "evidence_note": "NASA's review of its own failed part. We read the summary, not the full slides.",
+  "rights": "open",
+  "rights_note": "A NASA presentation on its public server. Reuse terms for the pictures were not checked.",
+  "ready": "now",
+  "when": "first aircraft",
+  "problems": [
+   "P8"
+  ],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "Rocket engine successes and failures, 2023",
+    "url": "https://ntrs.nasa.gov/citations/20230003675",
+    "opened": true
+   }
+  ],
+  "checker_note": "Summary page opened and it matches. It gives no strength figures."
+ },
+ {
+  "id": "PRT-041",
+  "name": "A $600 machine for pulling test bars apart",
+  "group": "Proof, checks and rules",
+  "what": "Students at Rutgers built a small tensile tester, which pulls a sample until it breaks and records the force. A similar open design costs about $300.",
+  "benefit": "The team reports up to 1.2 kN of pull with an error of about 5 N, checked with reference weights. It says commercial machines cost $30,000 or more.",
+  "use": "Hundreds of cheap plastic tests at home, so that paid laboratory tests go to the best candidates.",
+  "catch": "It is too weak for normal metal bars, and its results cannot be used for approval without formal calibration.",
+  "first_test": "Build one, test ten bars of one plastic and send ten matching bars to a laboratory for comparison.",
+  "evidence": "C",
+  "evidence_note": "The students checked their own machine. No outside test was found.",
+  "rights": "mixed",
+  "rights_note": "Rutgers calls its design open source but names no licence. The $300 design is CC BY-NC-SA 4.0, which bars commercial use.",
+  "open_route": "Design our own frame around a standard load cell and publish it under an open hardware licence.",
+  "ready": "now",
+  "when": "ground",
+  "problems": [
+   "P8"
+  ],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "Rutgers low-cost tensile tester",
+    "url": "https://engexpo.rutgers.edu/node/411",
+    "opened": true
+   },
+   {
+    "title": "$300 universal testing machine",
+    "url": "https://hackaday.io/project/192166-low-cost-universal-tensile-testing-machine",
+    "opened": true
+   }
+  ],
+  "checker_note": "Both pages opened. 1.2 kN, 5 N, $600 and the CC BY-NC-SA licence are confirmed."
+ },
+ {
+  "id": "PRT-042",
+  "name": "Printed molds for carbon fiber parts",
+  "group": "Tools, cores and bold claims",
+  "what": "Large plastic molds are printed roughly, machined smooth and used to shape carbon fiber parts in an oven under pressure.",
+  "benefit": "In 2016 Oak Ridge made molds in hours, against an average 14 weeks for ordinary ones, and they survived a Boeing industrial pressure oven.",
+  "use": "Quick molds for fairings, radomes, floats and wing tips while the shape is still changing.",
+  "catch": "Printed plastic grows unevenly when hot, which can spoil accuracy. The number of uses before wear was not given.",
+  "first_test": "Print a small mold, run it through five oven cycles and measure its shape after each one.",
+  "evidence": "C",
+  "evidence_note": "Reported by the laboratory that made the molds. The time comparison leaves out design and finishing.",
+  "rights": "unknown",
+  "rights_note": "The laboratory's results are public. We did not check patents on coatings or print methods.",
+  "open_route": "Print an ordinary pattern and lay a glass fiber mold over it, a method used by boat builders for decades.",
+  "ready": "now",
+  "when": "ground",
+  "problems": [
+   "P1",
+   "P8"
+  ],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "ORNL: 3D-printed autoclave tools",
+    "url": "https://www.ornl.gov/news/manufacturing-3d-printed-tools",
+    "opened": true
+   },
+   {
+    "title": "Study of printed autoclave tooling",
+    "url": "https://www.osti.gov/biblio/1366373",
+    "opened": true
+   }
+  ],
+  "checker_note": "Both pages opened. \"Hours\" covers printing and machining; the 14 weeks is an average lead time, so they are not like for like."
+ },
+ {
+  "id": "PRT-043",
+  "name": "Printed sand molds for aluminum castings",
+  "group": "Tools, cores and bold claims",
+  "what": "A printer glues sand into a mold, and a foundry pours aluminum into it. No wooden pattern is needed, so a few parts can be made cheaply.",
+  "benefit": "Texas students and printer maker ExOne cast a helicopter handle. Metal from the pouring channel reached 149 MPa. They compared it with 165 MPa listed for heat-treated sand castings.",
+  "use": "Housings, pulley brackets and ground equipment, where a casting is cheaper than machining or metal printing.",
+  "catch": "We found no sign that the test metal was heat treated, so the comparison may be unfair. Castings hide pores, so aircraft rules usually demand extra strength and inspection.",
+  "first_test": "Order one small A356 bracket, have it X-rayed and cut test bars from it.",
+  "evidence": "C",
+  "evidence_note": "A student project with the printer's maker. It openly reports a result below the target.",
+  "rights": "unknown",
+  "rights_note": "We did not check patents. Sand casting itself is ancient.",
+  "open_route": "Print a plastic pattern and pack ordinary foundry sand around it, which needs no special printer.",
+  "ready": "now",
+  "when": "ground",
+  "problems": [
+   "P8"
+  ],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "Mold design using binder-jetted sand, 2024",
+    "url": "https://utw10945.utweb.utexas.edu/sites/default/files/2024/56%20Mold%20Design%20Using%20Binder-Jetted%20Sand%20for%20Alumin.pdf",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened. Fixed: test bars came from waste metal beside the part, and 165 MPa is for heat-treated A356, so it is not a fair match."
+ },
+ {
+  "id": "PRT-044",
+  "name": "Gyroid heat exchangers: lighter, but harder to blow through",
+  "group": "Tools, cores and bold claims",
+  "what": "A gyroid is a wavy, repeating surface that only a printer can make easily. It packs much cooling area into a small space.",
+  "benefit": "German tests gave 4.86 kW per kg against 1.59 for a normal finned cooler. The normal one moved 16% more heat and needed about half the fan power.",
+  "use": "Cooling for fuel cells, motors or oil on later aircraft, if saving weight matters more than airflow drag.",
+  "catch": "High air resistance can cancel the weight saving. Two EU printed oil-cooler projects switched to other designs because of time or printer size.",
+  "first_test": "Print a small gyroid and a finned block of equal weight, then compare fan power and cooling.",
+  "evidence": "C",
+  "evidence_note": "Tested by the German Aerospace Center, which also designed it. It missed its own 10 kW per kg goal.",
+  "rights": "open",
+  "rights_note": "The study is CC BY 4.0. Particular heat exchanger designs may be patented and were not checked.",
+  "ready": "later",
+  "when": "later aircraft",
+  "problems": [
+   "P1",
+   "P10"
+  ],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "Gyroid-pipe heat exchanger test",
+    "url": "https://www.mdpi.com/2673-4591/133/1/78",
+    "opened": true
+   },
+   {
+    "title": "EU printed oil cooler, helicopter engine",
+    "url": "https://cordis.europa.eu/project/id/738160/reporting",
+    "opened": true
+   },
+   {
+    "title": "EU printed oil cooler, tiltrotor",
+    "url": "https://cordis.europa.eu/project/id/717170/reporting",
+    "opened": true
+   }
+  ],
+  "checker_note": "All three opened; every figure matches. Grade cut from B to C: the German centre designed the cooler it tested."
+ },
+ {
+  "id": "PRT-045",
+  "name": "Printing nearly a whole rocket, then changing course",
+  "group": "Tools, cores and bold claims",
+  "what": "Relativity Space printed about 85% of its Terran 1 rocket by weight. After one launch it chose ordinary metal forming for the big tank sections of its next rocket.",
+  "benefit": "The 2023 flight reached space but not orbit, and early findings blamed an engine start, not the printing. The company later said that printed tank domes took too long.",
+  "use": "A strong hint for our airframe: print complex joints, and use sheet or plate for large plain panels.",
+  "catch": "Its goal was a fast launch rate. A small aircraft builder may value low tooling cost more than speed.",
+  "first_test": "Compare hours and weight for one hull bay made fully by printing and one with printed joints and sheet panels.",
+  "evidence": "C",
+  "evidence_note": "The company's own account, reported by news outlets. No outside cost study was found.",
+  "rights": "unknown",
+  "rights_note": "We did not check Relativity's patents.",
+  "open_route": "Use formed sheet with printed or machined joints. Both are long-established public methods.",
+  "ready": "watch",
+  "when": "first aircraft",
+  "problems": [
+   "P1",
+   "P8"
+  ],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "CNBC: Relativity shifts its approach",
+    "url": "https://www.cnbc.com/2023/04/12/relativity-all-in-on-terran-r-rocket-shifting-3d-printing-approach.html",
+    "opened": true
+   },
+   {
+    "title": "Hackaday: Relativity changes course",
+    "url": "https://hackaday.com/2025/03/17/relativity-space-changes-course-on-path-to-orbit",
+    "opened": true
+   }
+  ],
+  "checker_note": "Both opened and they match. The company still prints its engines and says it is still improving tank printing."
+ },
+ {
+  "id": "PRT-046",
+  "name": "Arc-printed marine aluminum (5183 wire)",
+  "group": "Metals for flight and salt water",
+  "what": "A welding arc melts ordinary 5183 wire, used to weld boats, and builds up thick plates layer by layer. It needs no powder or laser.",
+  "benefit": "University tests in 2021 found printed plates about as strong overall as soft-condition rolled 5083 sheet, a common boat metal. They were weakest and least stretchy when pulled across the layers.",
+  "use": "Large, thick hull fittings, frames and ramp parts made from a wire that boatyards already buy.",
+  "catch": "Gas bubbles start fatigue cracks. Soft 5083 is weaker than normal aircraft aluminum. We found no fatigue comparison with rolled plate and no sea-water test for 5183.",
+  "first_test": "Order one printed block. Pull and fatigue-test bars along and across the layers, then repeat after a month in salt water.",
+  "evidence": "C",
+  "evidence_note": "One university study, abstract read. The bubble finding comes from a 2023 master's thesis seen only in search results.",
+  "rights": "unknown",
+  "rights_note": "The paper is CC BY 4.0 and the wire is a standard product. We did not check patents on arc printing.",
+  "open_route": "Use plain arc welding with standard wire and an ordinary robot, then publish our own strength, fatigue and salt-water results, which nobody seems to have done.",
+  "ready": "soon",
+  "when": "later aircraft",
+  "problems": [
+   "P5",
+   "P8"
+  ],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "Printed 5183 plates, 2021, abstract record",
+    "url": "https://api.crossref.org/works/10.1007/s40964-021-00189-z",
+    "opened": true
+   },
+   {
+    "title": "Printed 5183 plates, 2021, full paper",
+    "url": "https://link.springer.com/article/10.1007/s40964-021-00189-z",
+    "opened": false
+   },
+   {
+    "title": "Flinders University thesis on 5183 fatigue, 2023",
+    "url": "https://theses.flinders.edu.au/view/1d82aa07-833e-4941-bd84-1d8414396b43/1",
+    "opened": false
+   }
+  ],
+  "checker_note": "Added by the checker to fill a gap that the scout reported. The abstract was read; the full paper and thesis would not open."
+ }
+]

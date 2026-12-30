@@ -1,0 +1,25 @@
+# Saved from an AI research session, 2026-12-29 15:01 CST. Not reviewed.
+p="./docs/research/future-energy/7-solar-hydrogen-and-boost.md"
+t=open(p).read()
+def r(a,b):
+    global t
+    assert t.count(a)==1,(t.count(a),a[:70]); t=t.replace(a,b)
+r("needs only about 11 kWh. One sunny day of modest solar can recharge that.","needs only about 11 kWh. A fold-out solar array can recharge that in half a day.")
+r("\nThe first, second and fourth rows are US Department of Energy status values for large equipment. Small units do worse.\n","")
+r("Real systems need more.\n","Real systems need more. In this table the PEM, alkaline and solid oxide figures are US Department of Energy status values for large equipment; small units do worse.\n")
+r("or a buffer battery.\n\n**Stopping every night causes wear.**\n- PEM","or a buffer battery.<br>\n**Stopping every night causes wear.** PEM")
+r("avoided it [measured].\n- A solar","avoided it [measured]. A solar")
+r("[measured, accelerated].\n\n**Motion is a surprise blocker.**\n- Nel's","[measured, accelerated].<br>\n**Motion is a surprise blocker.** Nel's")
+r("**level within 1 degree**.\n- Enapter's manual","**level within 1 degree**. Enapter's EL 4.0 manual")
+r("offers neither.\n- It can be engineered:","offers neither. It can be engineered:")
+r("not a catalog item.\n\n**Chlorine","not a catalog item.<br>\n**Chlorine")
+r("roughly 1.6 tonnes.\n\n**In perspective.** That day's","roughly 1.6 tonnes. That day's")
+r("test it.**\n\n**What physics allows:** storing","test it.**\n- **What physics allows:** storing")
+r("outside its approval.\n\n**The key comparison:**","outside its approval.\n- **The key comparison:**")
+r("through hydrogen [est].\n\n**Certification.**","through hydrogen [est].\n- **Certification.**")
+r("ship-sized platform.\n\n**Supply","ship-sized platform.<br>\n**Supply")
+r("at 200 Wh/kg.\n- Add at least","at 200 Wh/kg.\n- Add at least")
+r("little value to us.\n- **Fuel-cell boost:**","little value to us. **Fuel-cell boost:**")
+r("and through hydrogen.\n\n- **Place","and through hydrogen.\n- **Place")
+r("| Small liquefiers waste energy | Share one among several bases or aircraft |\n| Remote staff lack training | Certified packaged units, remote monitoring, service contract |","| Small liquefiers waste energy; remote staff lack training | Share one liquefier among several bases; use certified packaged units with a service contract |")
+open(p,"w").write(t); print(t.count("\n"))

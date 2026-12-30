@@ -1,0 +1,117 @@
+
+Concept as drawn, 29 December 2026
+Empty 7,220 kg (83.8% of takeoff weight), drag area 2.1 m2, hull 3.39 m wide and 3.38 m deep
+
+WEIGHT
+  MISS    Takeoff weight for 1,000 kg over 600 nm                       10,213 kg                                     target 8,618 kg or less
+          margin: -1,595 kg | confidence: 4% of mixes pass; low
+RANGE
+  MISS    Longest trip with 1,000 kg and full reserves                  none                                          target 600 nm
+          margin: cannot carry it | confidence: low
+CARGO
+  MISS    Most cargo over 600 nm                                        -445 kg                                       target 1,000 kg
+          margin: -1,445 kg | confidence: 80% range -1,495 to 592 kg
+  MISS    Same trip at the heavy end of the weight range                -1,461 kg                                     target 1,000 kg
+          margin: the threshold member 5 proposes | confidence: low
+  MISS    Fuel for the trip fits the tanks                              1,793 kg                                      target 1,700 kg
+          margin: -93 kg | confidence: medium
+LAYOUT
+  PASS    People, load, wheels, engines and doors fit                   25 of 25 checks                               target all
+          margin: all fit | confidence: medium
+  MISS    Built-in ramp slope on the ground                             27 deg, 2.9 m long                            target 15 deg
+          margin: a 15 deg ramp must be 5.0 m long | confidence: medium
+  MISS    Tallest load, 463L pallet through the rear opening            0.90                                          target 1.20
+          margin: -0.30 | confidence: medium
+  PASS    main tyre rating over static load                             1.02                                          target 1.00
+          margin: +0.02 | confidence: medium
+  PASS    nose tyre rating over static load                             1.42                                          target 1.00
+          margin: +0.42 | confidence: medium
+  PASS    Spare degrees before tipping sideways, 63 deg guide           2.35                                          target 0.00
+          margin: +2.35 | confidence: medium
+  PASS    engine and firewall ahead of the front spar                   0.00                                          target 0.00
+          margin: +0.00 | confidence: medium
+BALANCE
+  PASS    Every loading inside the limits, AP-001 positions             14.5 to 20.8% chord                           target 12 to 29%
+          margin: front +2.5 (cargo 1 m further forward, low fuel), rear +8.1 (empty) | confidence: low: positions good to about 4 points
+  PASS    Every loading inside the limits, layout positions             12.7 to 19.2% chord                           target 12 to 29%
+          margin: front +0.7 (cargo 1 m further forward, low fuel), rear +9.6 (cargo in place, trip fuel) | confidence: low: positions good to about 4 points
+STABILITY
+  PASS    Rear balance point ahead of the neutral point                 42% chord                                     target 10% or more
+          margin: +32 points | confidence: medium: AVL plus a recalled hull formula
+  PASS    Points straight into the wind (yaw)                           0.130 per rad                                 target above 0.05 (est)
+          margin: +0.080 | confidence: low
+ENGINE OUT
+  PASS    Rudder needed at 74 kt, propeller feathered / not             14 / 16 deg                                   target 20 deg of 25
+          margin: +4 deg | confidence: medium
+  PASS    Climb on one engine, 15 C at sea level (AC-4)                 2.2% (3.5% with a better propeller)           target 2.0%
+          margin: +0.2 points | confidence: 83% of mixes pass; hot day not run
+FLOATING
+  PASS    Reserve buoyancy (AC-5)                                       960%                                          target 80%
+          margin: +880 points | confidence: high for this shape
+  UNKNOWN Deepest point in fresh water, and rest angle                  0.87 m at the balance point, +9.1 deg         target none set
+          margin: - | confidence: medium
+  MISS    Lowest edge of the rear opening above still water             -0.66 m (if it floated level: -0.10)          target 0.30 m
+          margin: -0.96 m | confidence: medium
+  MISS    Hold floor at the inner door above still water                -0.16 m                                       target 0.15 m
+          margin: -0.31 m | confidence: medium
+  PASS    Side float strength against tipping                           hull alone is stable                          target 1.5 (recalled)
+          margin: - | confidence: low
+FLOODING
+  MISS    Two neighbouring spaces flooded: finds a floating position    10 of 12 pairs                                target all
+          margin: fails: space 6 + ramp space, hold + ramp space | confidence: medium: calm water, sealed doors
+  MISS    Roof hatch stays dry (AC-14)                                  2.61 m in pairs that float                    target 0.30 m
+          margin: +2.31 m (space 3 + space 4) | confidence: medium
+  PASS    Side float still holds it upright                             24.3 times                                    target 1.0
+          margin: hold + space 4 | confidence: low
+TAKEOFF
+  PASS    Spare thrust at the hump (P9)                                 91%                                           target 25%
+          margin: +66 points | confidence: medium: one tank-tested hull
+  MISS    Spare thrust all the way to liftoff                           3% near 74 kt                                 target 25%
+          margin: -22 points | confidence: 12% of mixes pass
+  PASS    Leaves calm water                                             1778 m, 59 s                                  target yes
+          margin: liftoff 74 kt | confidence: 79% of mixes pass
+  MISS    Propeller tip speed at liftoff                                Mach 0.88                                     target 0.80 (est)
+          margin: -0.08 | confidence: high for this diameter and rpm
+  PASS    Propeller tip above still water                               1.18 m                                        target 0.46 m
+          margin: +0.72 m | confidence: medium; spray unknown
+ELECTRICAL
+  PASS    One generator carries night flight in ice                     122 A                                         target 240 A
+          margin: +118 A | confidence: low: 6% of watts have data
+  MISS    Batteries run essentials for 2 h, loads 25% higher            94 min                                        target 120 min
+          margin: -26 min | confidence: low: 25% of watts have data
+NOT RUN
+  UNKNOWN Spray, waves and bouncing on the water                                                                      target 
+          margin: no whole-aircraft calculation yet | confidence: none
+  UNKNOWN Flutter of the whole aircraft                                                                               target 
+          margin: no whole-aircraft calculation yet | confidence: none
+  UNKNOWN Structure of hull, wing and joints at this weight                                                           target 
+          margin: no whole-aircraft calculation yet | confidence: none
+  UNKNOWN Icing, noise, stall and spin                                                                                target 
+          margin: no whole-aircraft calculation yet | confidence: none
+
+18 pass, 14 miss, 5 unknown
+Note: AP-001 positions: over the weight limit in cargo in place, trip fuel
+Note: layout positions: over the weight limit in cargo in place, trip fuel
+
+CARGO IN KG BY DISTANCE
+                    empty kg     50 nm    100 nm    200 nm    300 nm    400 nm    600 nm
+  light end            6,226     1,643     1,541     1,339     1,138       940       549
+  best estimate        7,220       650       547       345       144       -54      -445
+  heavy end            8,237      -367      -469      -672      -872    -1,070    -1,461
+  1,000 kg over 600 nm needs an empty weight of 5,775 kg, or this shape at a takeoff weight of about 12000 kg with 1,268 kW engines
+
+WHERE MEMBERS DISAGREE
+  Propeller size                3.32 m (concept, used by AP-001 to AP-003)                    least spare thrust 3%, climb on one engine 2.2%, tip 296 m/s
+  Propeller size                3.0 m (member 2's lighter option)                             least spare thrust 0%, climb on one engine 2.0%, tip 267 m/s
+  Propeller size                2.69 m (member 1, sold for this engine)                       least spare thrust 0%, climb on one engine 1.6%, tip 239 m/s
+  Hold position                 member 2                                                      6.25 to 11.45 m from the nose
+  Hold position                 member 1                                                      3.65 to 10.12 m
+  Rear balance limit            member 2, tipping on the wheels                               27% chord
+  Rear balance limit            member 1, wheels placed for                                   30%
+  Rear balance limit            member 3, stability only                                      52%
+  Electrical weight             member 2, formula                                             291 kg
+  Electrical weight             member 4, parts found so far                                  136 kg (generators 28, batteries 70.5, main copper 37)
+  Engine-out climb              earlier red team, 80% propeller assumed [their figure: 660 kW needed]passes at 783 kW
+  Engine-out climb              this script, member 3's propeller estimate                    2.2% against 2%
+  Propeller quality near 74 kt  takeoff.py                                                    0.70, giving 22.4 kN from both
+  Propeller quality near 74 kt  stability.py                                                  0.74, giving 23.5 kN from both

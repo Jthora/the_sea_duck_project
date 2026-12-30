@@ -1,0 +1,80 @@
+stage,item,kind,status,who_can_make_it,where_or_next_step
+1 digital aircraft,Outer shape,3D model,exists,digital only,models/concept/concept.py
+1 digital aircraft,Three-view drawing with main sizes,drawing,exists,digital only,docs/images/three-view.png
+1 digital aircraft,Interior layout with real-size items,3D model,exists,digital only,"models/layout/layout.py; spaces only, no parts"
+1 digital aircraft,Cutaway side view,drawing,exists,digital only,docs/images/layout.png
+1 digital aircraft,Item position list for weight and balance,table,exists,digital only,models/layout/layout_items.csv
+1 digital aircraft,"Hull lines: stations, waterlines and buttocks with a table of offsets",drawing,missing,digital only,export from the concept stations; an independent person checks the table
+1 digital aircraft,"Wing, tail and fin sections with twist and hinge lines",drawing,missing,digital only,concept has fixed sections; no control surfaces yet
+1 digital aircraft,Control surfaces and flaps,3D model,missing,digital only,sizes come from the stability and takeoff work
+1 digital aircraft,"Frame, bulkhead and spar arrangement",drawing,started,digital only,positions in output/layout/layout.json; no sizes or materials
+1 digital aircraft,"Structural layout with skin, frame and beam thickness",3D model,started,digital only,first strength sums in analysis/AP-003_stability-and-loads
+1 digital aircraft,Watertight compartment and flooding plan,drawing,started,digital only,"level flooding only in layout.py; trim, heel and wind missing"
+1 digital aircraft,"Hold, door and ramp arrangement",drawing,started,digital only,"opening sizes and hinge line only; no latches, seals or thickness"
+1 digital aircraft,Landing gear folding path,3D model,started,digital only,start and end positions only; the mechanism is missing
+1 digital aircraft,Engine and propeller installation,3D model,started,needs suppliers,space only; the engine maker's installation drawing is needed to finish
+1 digital aircraft,"Fuel tanks, pipes and vents",drawing,started,digital only,tank space only; no pipes
+1 digital aircraft,Cockpit arrangement and pilot view,3D model,started,digital only,"two seats and people; no controls, panel or view check"
+1 digital aircraft,Electrical and avionics block diagram,diagram,started,digital only,being drafted in models/systems
+1 digital aircraft,Flight control system diagram,diagram,missing,digital only,"cable, rod or electric not chosen"
+1 digital aircraft,Loading diagram: weight against balance point,drawing,missing,digital only,needs the weight sheet and layout_items.csv
+1 digital aircraft,"Simulation shape for airflow and water, watertight and simplified",3D model,missing,digital only,derive from the concept; do not mesh the detailed model
+1 digital aircraft,"Structural computer model of wing, booms and tail",analysis model,missing,digital only,needed for the flutter study
+1 digital aircraft,Flight simulator model,analysis model,missing,digital only,"needs weights, stability and engine data"
+1 digital aircraft,Drawing number and revision rules,document,missing,digital only,"one page, before the first released drawing"
+2 scale model,Test request with the question to answer,document,missing,needs tests,the tank operator must accept it
+2 scale model,"Scale choice and similarity table: size, weight, speed",table,missing,digital only,state which results will not scale
+2 scale model,"Hull model at tank scale, baseline and rival stern",3D model,missing,digital only,export from the concept; the stern shapes in layout.py --try all are candidates
+2 scale model,Model build drawings and mould or print files,drawing,missing,needs tests,match the printer and the tank rig
+2 scale model,"Tow post, balance and pivot mounting",drawing,missing,needs suppliers,interface drawing comes from the tank operator
+2 scale model,Ballast and inertia plan,drawing,missing,needs tests,measured on the finished model
+2 scale model,Ramp-open flooding model with compartments,3D model,missing,digital only,needs the compartment plan
+2 scale model,Powered spray model with propellers,drawing,missing,needs tests and suppliers,motors and propellers from suppliers
+2 scale model,Wind-tunnel model with removable tail,drawing,missing,needs tests and suppliers,strength report needed by the tunnel
+2 scale model,Flexible boom and tail model for flutter,drawing,missing,needs tests and suppliers,after the computer flutter study
+2 scale model,Measured shape of the finished models,3D scan,missing,needs tests,compare with the design file before testing
+3 uncrewed aircraft,General arrangement at the chosen size,drawing,missing,digital only,"a new design at its own weight, not a shrunk copy"
+3 uncrewed aircraft,Airframe parts and assembly drawings,drawing,missing,needs tests,parts proven by samples first
+3 uncrewed aircraft,Joint drawings for printed or composite sections,drawing,missing,needs tests,needs measured joint strength
+3 uncrewed aircraft,"Motor, battery and propeller installation",drawing,missing,needs suppliers,supplier data sheets
+3 uncrewed aircraft,Wiring diagram and connector list,drawing,missing,needs suppliers,after components are chosen
+3 uncrewed aircraft,Flight controller settings and software record,document,missing,needs tests,bench and simulator tests first
+3 uncrewed aircraft,Landing gear or beaching gear,drawing,missing,needs tests,drop test
+3 uncrewed aircraft,Ground station and data-link diagram,diagram,missing,needs suppliers,radio rules differ by country
+3 uncrewed aircraft,"Weight, balance and inertia record",table,missing,needs tests,"weighed, not calculated"
+3 uncrewed aircraft,Hazard list and flight-test cards,document,missing,needs tests,remote pilot must agree
+4 full-size test parts,Material and process specification for each metal and printer,document,missing,needs tests and suppliers,cannot be finished without test samples
+4 full-size test parts,Test sample drawings,drawing,missing,digital only,"plastic trial first, then metal"
+4 full-size test parts,Bolted section joint,drawing,missing,needs tests,static and fatigue tests
+4 full-size test parts,Hull bottom panel and frame for drop tests,drawing,missing,needs tests,pressure data to be compared with the calculation
+4 full-size test parts,Wing-to-boom joint,drawing,missing,needs tests,loads must be reviewed by a qualified engineer first
+4 full-size test parts,"Ramp, seal, hinges and latches",drawing,missing,needs tests and suppliers,"water box, twisting and 1,000 cycles"
+4 full-size test parts,Watertight inner door,drawing,missing,needs tests and suppliers,pressure and leak test
+4 full-size test parts,Main landing gear leg and folding mechanism,drawing,missing,needs tests and suppliers,"wheel, tyre and brake data from suppliers"
+4 full-size test parts,Cargo floor and tie-down points,drawing,missing,needs tests,load test
+4 full-size test parts,Fuel tank section,drawing,missing,needs tests,leak and pressure test
+4 full-size test parts,Lightning and corrosion samples,drawing,missing,needs tests and suppliers,specialist laboratories
+4 full-size test parts,Test rig drawings,drawing,missing,needs tests and suppliers,the test house must accept them
+4 full-size test parts,Inspection drawings and crack-detection limits,document,missing,needs tests and suppliers,needs trained inspectors
+5 crewed prototype,Released part drawings for every structural part,drawing,missing,needs tests and suppliers,"for scale: a 1930s Goose set has 1,535 drawings"
+5 crewed prototype,Assembly drawings and jigs,drawing,missing,needs tests and suppliers,built with the manufacturer
+5 crewed prototype,Loads report and strength report,document,missing,needs tests and suppliers,signed by a qualified engineer
+5 crewed prototype,"Engine mount, exhaust, cooling and fire zone",drawing,missing,needs suppliers,needs the engine maker's installation manual
+5 crewed prototype,Propeller installation,drawing,missing,needs suppliers,needs the propeller maker's approval of the match
+5 crewed prototype,Full wiring diagrams and equipment list,drawing,missing,needs suppliers,depends on purchased avionics
+5 crewed prototype,"Fuel, hydraulic, bilge and ice-protection diagrams",drawing,missing,needs suppliers,pumps and valves from suppliers
+5 crewed prototype,Flight control rigging drawings,drawing,missing,needs tests,stiffness and freedom checks
+5 crewed prototype,Cockpit panel and controls,drawing,missing,needs suppliers,trial in a full-size mock-up
+5 crewed prototype,"Full-size mock-up of hold, cockpit and doors",3D model,missing,needs tests,escape and loading trials
+5 crewed prototype,Build and inspection record,document,missing,needs tests,made while building
+5 crewed prototype,Weighing report,document,missing,needs tests,finished aircraft
+5 crewed prototype,Ground vibration and flutter test plan,document,missing,needs tests,before first flight
+5 crewed prototype,Prototype flight manual and test limits,document,missing,needs tests,draft possible now; limits need tests
+6 certified aircraft,"Complete type design: all drawings, materials and processes, controlled by revision",drawing,missing,needs tests and suppliers,accepted by the authority
+6 certified aircraft,Certification plan and compliance checklist,document,started,digital only,14 proposed aircraft requirements exist; the authority must agree the basis
+6 certified aircraft,Conformity records for test articles,document,missing,needs tests and suppliers,made by the builder and inspected
+6 certified aircraft,Approved flight manual,document,missing,needs tests,after certification flight tests
+6 certified aircraft,"Maintenance manual, inspection intervals and life limits",document,missing,needs tests and suppliers,after fatigue tests
+6 certified aircraft,Illustrated parts list and repair instructions,document,missing,needs tests and suppliers,after the design is fixed
+6 certified aircraft,Production tooling and quality system,document,missing,needs tests and suppliers,company or partner with production approval
+6 certified aircraft,Placards and markings,drawing,missing,digital only,after limits are known

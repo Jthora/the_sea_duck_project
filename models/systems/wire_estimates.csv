@@ -1,0 +1,11 @@
+circuit,amps,one_way_length_m,allowed_drop_v,needed_mm2,wires_each_way,size_each_mm2,copper_kg,breaker_a
+"Left generator to left bus (one engine out, with gear pump)",231,5.5,0.5,87.4,2,54,10.64,300
+Right generator to right bus (same),231,5.5,0.5,87.4,2,54,10.64,300
+"Main battery to bus, engine start",400,3.0,0.5,82.6,2,42,4.52,500
+"Gear power pack, short use",133.6,5.0,2.0,11.5,1,15,1.34,200
+"Ramp power pack, short use",89.3,12.0,2.0,18.4,2,15,6.45,150
+"Windshield heat, each side",35.7,2.5,1.0,3.1,1,5,0.22,50
+"Propeller heat, each side",22.5,6.5,1.0,5.0,1,9,1.05,35
+"Bilge pump, farthest bay",6.0,10.0,1.0,2.1,1,3,0.54,7.5
+"Tail light and trim, along one boom",0.9,17.0,1.0,0.6,1,0.6,0.18,2
+Pilot display,1.6,2.0,1.0,0.1,1,0.6,0.02,3

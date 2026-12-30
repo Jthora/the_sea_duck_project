@@ -1,0 +1,24 @@
+# Tool sets for the project. Install only what your task needs, for example:
+#   uv sync                     nothing extra: enough for the sizing calculator
+#   uv sync --group shape       3D shapes
+#   uv sync --group air         aerodynamics, water drag and flight simulation
+# See docs/getting-started.md.
+[project]
+name = "aircraft-workspace"
+version = "0.1.0"
+description = "Tools for the open flying-boat design workspace"
+requires-python = ">=3.12,<3.14"
+dependencies = []
+
+[dependency-groups]
+shape = ["build123d==0.15.0", "scipy", "pillow"]
+air = ["aerosandbox==4.6.2", "neuralfoil==0.4.10", "openplaning==0.4.9", "jsbsim==1.3.3", "setuptools<81"]
+strength = ["gmsh==5.0.0"]
+rules = ["strictdoc==0.33.1"]
+link = ["openmdao==3.46.0"]
+cards = ["reportlab>=4.2", "pypdf>=5"]
+
+[tool.uv]
+package = false
+default-groups = []
+# The environment lives in .venv, which git ignores.

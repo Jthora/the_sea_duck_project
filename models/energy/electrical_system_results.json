@@ -1,0 +1,1958 @@
+{
+ "aircraft": {
+  "shaft_kw_120kt": 522.292,
+  "shaft_kw_160kt": 846.595,
+  "carry_w_per_kg_120kt": 56.058,
+  "carry_w_per_kg_160kt": 42.044
+ },
+ "loads_w": {
+  "preflight": [
+   853.3,
+   853.3
+  ],
+  "start": [
+   991.3,
+   1155.3
+  ],
+  "taxi_water": [
+   2543.56,
+   1623.56
+  ],
+  "takeoff_climb": [
+   2368.18,
+   1984.18
+  ],
+  "cruise_day": [
+   1288.38,
+   1788.38
+  ],
+  "cruise_night_ice": [
+   4212.78,
+   4652.78
+  ],
+  "approach_landing": [
+   3251.646,
+   3391.646
+  ],
+  "emergency_flight": [
+   786.284,
+   1244.284
+  ],
+  "loading": [
+   819.06,
+   819.06
+  ],
+  "parked": [
+   8.892,
+   8.892
+  ],
+  "moored": [
+   21.0,
+   21.0
+  ],
+  "after_ditching": [
+   657.45,
+   657.45
+  ]
+ },
+ "separate_bank": {
+  "night_and_ice": {
+   "usable_kwh": 15.553,
+   "approved_kg": 419.525,
+   "approved_added_kg": 372.525,
+   "light_kg": 117.824,
+   "light_added_kg": 70.824
+  },
+  "day_loads_only": {
+   "usable_kwh": 8.392,
+   "approved_kg": 226.363,
+   "approved_added_kg": 179.363,
+   "light_kg": 63.574,
+   "light_added_kg": 16.574
+  }
+ },
+ "four_kinds_of_energy": {
+  "small low": {
+   "m2": 4,
+   "kg": 16.0,
+   "drag": 0.008,
+   "peak_kw": 0.64,
+   "eff": 0.16,
+   "cruise_kw_8_to_16h": 0.21,
+   "cruise_share_percent": 0.037,
+   "parked_kwh_day": {
+    "Galapagos, average": 2.061,
+    "Galapagos, 1 day in 20": 1.538,
+    "St. Louis, June": 2.318,
+    "St. Louis, December": 0.652,
+    "St. Louis, poor day": 0.454
+   },
+   "stored_kwh_three_approved_batteries": 2.614,
+   "sun_in_30_min_kwh": 0.105
+  },
+  "small mid": {
+   "m2": 8,
+   "kg": 23.2,
+   "drag": 0.003,
+   "peak_kw": 1.36,
+   "eff": 0.17,
+   "cruise_kw_8_to_16h": 0.885,
+   "cruise_share_percent": 0.158,
+   "parked_kwh_day": {
+    "Galapagos, average": 5.219,
+    "Galapagos, 1 day in 20": 3.894,
+    "St. Louis, June": 5.87,
+    "St. Louis, December": 1.652,
+    "St. Louis, poor day": 1.15
+   },
+   "stored_kwh_three_approved_batteries": 2.614,
+   "sun_in_30_min_kwh": 0.443
+  },
+  "small high": {
+   "m2": 12,
+   "kg": 9.6,
+   "drag": 0.0,
+   "peak_kw": 3.0,
+   "eff": 0.25,
+   "cruise_kw_8_to_16h": 2.58,
+   "cruise_share_percent": 0.459,
+   "parked_kwh_day": {
+    "Galapagos, average": 12.593,
+    "Galapagos, 1 day in 20": 9.395,
+    "St. Louis, June": 14.163,
+    "St. Louis, December": 3.985,
+    "St. Louis, poor day": 2.774
+   },
+   "stored_kwh_three_approved_batteries": 2.614,
+   "sun_in_30_min_kwh": 1.29
+  },
+  "full low": {
+   "m2": 15.4,
+   "kg": 61.6,
+   "drag": 0.03,
+   "peak_kw": 2.464,
+   "eff": 0.16,
+   "cruise_kw_8_to_16h": 0.808,
+   "cruise_share_percent": 0.144,
+   "parked_kwh_day": {
+    "Galapagos, average": 7.936,
+    "Galapagos, 1 day in 20": 5.921,
+    "St. Louis, June": 8.926,
+    "St. Louis, December": 2.511,
+    "St. Louis, poor day": 1.748
+   },
+   "stored_kwh_three_approved_batteries": 2.614,
+   "sun_in_30_min_kwh": 0.404
+  },
+  "full mid": {
+   "m2": 27.3,
+   "kg": 79.17,
+   "drag": 0.01,
+   "peak_kw": 4.641,
+   "eff": 0.17,
+   "cruise_kw_8_to_16h": 3.022,
+   "cruise_share_percent": 0.538,
+   "parked_kwh_day": {
+    "Galapagos, average": 17.811,
+    "Galapagos, 1 day in 20": 13.288,
+    "St. Louis, June": 20.031,
+    "St. Louis, December": 5.636,
+    "St. Louis, poor day": 3.924
+   },
+   "stored_kwh_three_approved_batteries": 2.614,
+   "sun_in_30_min_kwh": 1.511
+  },
+  "full high": {
+   "m2": 53.7,
+   "kg": 42.96,
+   "drag": 0.0,
+   "peak_kw": 13.425,
+   "eff": 0.25,
+   "cruise_kw_8_to_16h": 11.547,
+   "cruise_share_percent": 2.056,
+   "parked_kwh_day": {
+    "Galapagos, average": 56.352,
+    "Galapagos, 1 day in 20": 42.042,
+    "St. Louis, June": 63.377,
+    "St. Louis, December": 17.832,
+    "St. Louis, poor day": 12.414
+   },
+   "stored_kwh_three_approved_batteries": 2.614,
+   "sun_in_30_min_kwh": 5.773
+  }
+ },
+ "per_flight": {
+  "T small low": {
+   "gross": 0.332,
+   "weight": 0.74,
+   "drag": 1.805,
+   "net": -2.213,
+   "panel_kg": 16.0,
+   "net_km": -2.668
+  },
+  "H small low": {
+   "gross": 0.046,
+   "weight": 0.132,
+   "drag": 0.321,
+   "net": -0.407,
+   "panel_kg": 16.0,
+   "net_km": -2.682
+  },
+  "S approved small low": {
+   "gross": 0.364,
+   "weight": 3.197,
+   "drag": 0.321,
+   "net": -3.153,
+   "panel_kg": 16.0,
+   "net_km": -20.777
+  },
+  "S light small low": {
+   "gross": 0.364,
+   "weight": 0.714,
+   "drag": 0.321,
+   "net": -0.671,
+   "panel_kg": 16.0,
+   "net_km": -4.421
+  },
+  "S light, day size small low": {
+   "gross": 0.364,
+   "weight": 0.268,
+   "drag": 0.321,
+   "net": -0.225,
+   "panel_kg": 16.0,
+   "net_km": -1.48
+  },
+  "T small mid": {
+   "gross": 1.709,
+   "weight": 1.148,
+   "drag": 0.726,
+   "net": -0.165,
+   "panel_kg": 23.2,
+   "net_km": -0.199
+  },
+  "H small mid": {
+   "gross": 0.217,
+   "weight": 0.21,
+   "drag": 0.133,
+   "net": -0.126,
+   "panel_kg": 23.2,
+   "net_km": -0.832
+  },
+  "S approved small mid": {
+   "gross": 0.409,
+   "weight": 3.582,
+   "drag": 0.133,
+   "net": -3.305,
+   "panel_kg": 23.2,
+   "net_km": -21.776
+  },
+  "S light small mid": {
+   "gross": 0.409,
+   "weight": 0.851,
+   "drag": 0.133,
+   "net": -0.574,
+   "panel_kg": 23.2,
+   "net_km": -3.784
+  },
+  "S light, day size small mid": {
+   "gross": 0.409,
+   "weight": 0.36,
+   "drag": 0.133,
+   "net": -0.083,
+   "panel_kg": 23.2,
+   "net_km": -0.549
+  },
+  "T small high": {
+   "gross": 3.298,
+   "weight": 0.511,
+   "drag": 0.0,
+   "net": 2.787,
+   "panel_kg": 9.6,
+   "net_km": 3.359
+  },
+  "H small high": {
+   "gross": 0.675,
+   "weight": 0.097,
+   "drag": 0.0,
+   "net": 0.578,
+   "panel_kg": 9.6,
+   "net_km": 3.811
+  },
+  "S approved small high": {
+   "gross": 0.465,
+   "weight": 3.843,
+   "drag": 0.0,
+   "net": -3.378,
+   "panel_kg": 9.6,
+   "net_km": -22.256
+  },
+  "S light small high": {
+   "gross": 0.465,
+   "weight": 0.809,
+   "drag": 0.0,
+   "net": -0.344,
+   "panel_kg": 9.6,
+   "net_km": -2.266
+  },
+  "S light, day size small high": {
+   "gross": 0.465,
+   "weight": 0.263,
+   "drag": 0.0,
+   "net": 0.202,
+   "panel_kg": 9.6,
+   "net_km": 1.328
+  },
+  "T full low": {
+   "gross": 1.276,
+   "weight": 2.849,
+   "drag": 6.948,
+   "net": -8.52,
+   "panel_kg": 61.6,
+   "net_km": -10.271
+  },
+  "H full low": {
+   "gross": 0.176,
+   "weight": 0.507,
+   "drag": 1.236,
+   "net": -1.567,
+   "panel_kg": 61.6,
+   "net_km": -10.324
+  },
+  "S approved full low": {
+   "gross": 0.364,
+   "weight": 3.572,
+   "drag": 1.236,
+   "net": -4.444,
+   "panel_kg": 61.6,
+   "net_km": -29.278
+  },
+  "S light full low": {
+   "gross": 0.364,
+   "weight": 1.09,
+   "drag": 1.236,
+   "net": -1.961,
+   "panel_kg": 61.6,
+   "net_km": -12.922
+  },
+  "S light, day size full low": {
+   "gross": 0.364,
+   "weight": 0.643,
+   "drag": 1.236,
+   "net": -1.515,
+   "panel_kg": 61.6,
+   "net_km": -9.981
+  },
+  "T full mid": {
+   "gross": 2.697,
+   "weight": 3.917,
+   "drag": 2.477,
+   "net": -3.697,
+   "panel_kg": 79.17,
+   "net_km": -4.457
+  },
+  "H full mid": {
+   "gross": 0.7,
+   "weight": 0.717,
+   "drag": 0.453,
+   "net": -0.47,
+   "panel_kg": 79.17,
+   "net_km": -3.097
+  },
+  "S approved full mid": {
+   "gross": 0.409,
+   "weight": 4.088,
+   "drag": 0.453,
+   "net": -4.132,
+   "panel_kg": 79.17,
+   "net_km": -27.224
+  },
+  "S light full mid": {
+   "gross": 0.409,
+   "weight": 1.358,
+   "drag": 0.453,
+   "net": -1.401,
+   "panel_kg": 79.17,
+   "net_km": -9.233
+  },
+  "S light, day size full mid": {
+   "gross": 0.409,
+   "weight": 0.867,
+   "drag": 0.453,
+   "net": -0.91,
+   "panel_kg": 79.17,
+   "net_km": -5.998
+  },
+  "T full high": {
+   "gross": 3.43,
+   "weight": 2.288,
+   "drag": 0.0,
+   "net": 1.142,
+   "panel_kg": 42.96,
+   "net_km": 1.377
+  },
+  "H full high": {
+   "gross": 2.785,
+   "weight": 0.432,
+   "drag": 0.0,
+   "net": 2.353,
+   "panel_kg": 42.96,
+   "net_km": 15.5
+  },
+  "S approved full high": {
+   "gross": 0.465,
+   "weight": 4.178,
+   "drag": 0.0,
+   "net": -3.713,
+   "panel_kg": 42.96,
+   "net_km": -24.467
+  },
+  "S light full high": {
+   "gross": 0.465,
+   "weight": 1.144,
+   "drag": 0.0,
+   "net": -0.679,
+   "panel_kg": 42.96,
+   "net_km": -4.476
+  },
+  "S light, day size full high": {
+   "gross": 0.465,
+   "weight": 0.599,
+   "drag": 0.0,
+   "net": -0.134,
+   "panel_kg": 42.96,
+   "net_km": -0.882
+  }
+ },
+ "per_year": {
+  "T small low": {
+   "net": -234.57,
+   "flush": -54.105,
+   "gross": 19.892
+  },
+  "H small low": {
+   "net": -42.528,
+   "flush": -10.422,
+   "gross": 2.743
+  },
+  "S approved small low": {
+   "net": -315.332,
+   "flush": -283.226,
+   "gross": 36.448
+  },
+  "S light small low": {
+   "net": -67.096,
+   "flush": -34.99,
+   "gross": 36.448
+  },
+  "S light, day size small low": {
+   "net": -22.46,
+   "flush": 9.646,
+   "gross": 36.448
+  },
+  "T small mid": {
+   "net": -101.316,
+   "flush": 43.879,
+   "gross": 273.425
+  },
+  "H small mid": {
+   "net": -33.915,
+   "flush": -7.352,
+   "gross": 34.643
+  },
+  "S approved small mid": {
+   "net": -660.988,
+   "flush": -634.424,
+   "gross": 81.891
+  },
+  "S light small mid": {
+   "net": -114.868,
+   "flush": -88.305,
+   "gross": 81.891
+  },
+  "S light, day size small mid": {
+   "net": -16.668,
+   "flush": 9.895,
+   "gross": 81.891
+  },
+  "T small high": {
+   "net": 1114.63,
+   "flush": 1114.63,
+   "gross": 1319.13
+  },
+  "H small high": {
+   "net": 231.38,
+   "flush": 231.38,
+   "gross": 269.997
+  },
+  "S approved small high": {
+   "net": -1351.17,
+   "flush": -1351.17,
+   "gross": 185.937
+  },
+  "S light small high": {
+   "net": -137.571,
+   "flush": -137.571,
+   "gross": 185.937
+  },
+  "S light, day size small high": {
+   "net": 80.651,
+   "flush": 80.651,
+   "gross": 185.937
+  },
+  "T full low": {
+   "net": -903.094,
+   "flush": -208.303,
+   "gross": 76.583
+  },
+  "H full low": {
+   "net": -163.734,
+   "flush": -40.124,
+   "gross": 10.559
+  },
+  "S approved full low": {
+   "net": -444.354,
+   "flush": -320.745,
+   "gross": 36.448
+  },
+  "S light full low": {
+   "net": -196.118,
+   "flush": -72.509,
+   "gross": 36.448
+  },
+  "S light, day size full low": {
+   "net": -151.482,
+   "flush": -27.873,
+   "gross": 36.448
+  },
+  "T full mid": {
+   "net": -847.334,
+   "flush": -351.857,
+   "gross": 431.47
+  },
+  "H full mid": {
+   "net": -122.001,
+   "flush": -31.354,
+   "gross": 111.954
+  },
+  "S approved full mid": {
+   "net": -826.384,
+   "flush": -735.738,
+   "gross": 81.891
+  },
+  "S light full mid": {
+   "net": -280.265,
+   "flush": -189.618,
+   "gross": 81.891
+  },
+  "S light, day size full mid": {
+   "net": -182.065,
+   "flush": -91.418,
+   "gross": 81.891
+  },
+  "T full high": {
+   "net": 456.819,
+   "flush": 456.819,
+   "gross": 1371.954
+  },
+  "H full high": {
+   "net": 941.02,
+   "flush": 941.02,
+   "gross": 1113.827
+  },
+  "S approved full high": {
+   "net": -1485.361,
+   "flush": -1485.361,
+   "gross": 185.937
+  },
+  "S light full high": {
+   "net": -271.762,
+   "flush": -271.762,
+   "gross": 185.937
+  },
+  "S light, day size full high": {
+   "net": -53.54,
+   "flush": -53.54,
+   "gross": 185.937
+  }
+ },
+ "fuel_per_flight_kg": {
+  "T": 460.922,
+  "H": 84.325
+ },
+ "break_even": {
+  "cruise_W_per_m2": 110.681,
+  "turboprop_kg_per_m2_if_all_used": 2.821,
+  "hydrogen_kg_per_m2": 1.726,
+  "middle_drag_penalty_W_per_m2": 102.829
+ },
+ "separate_battery_no_panels": {
+  "light, night size, night flight": {
+   "gross": 0.867,
+   "weight": 0.641,
+   "drag": 0.0,
+   "net": 0.226,
+   "panel_kg": 0.0
+  },
+  "light, night size, day flight": {
+   "gross": 0.409,
+   "weight": 0.641,
+   "drag": 0.0,
+   "net": -0.232,
+   "panel_kg": 0.0
+  },
+  "light, day size, day flight": {
+   "gross": 0.409,
+   "weight": 0.15,
+   "drag": 0.0,
+   "net": 0.259,
+   "panel_kg": 0.0
+  },
+  "approved, day size, day flight": {
+   "gross": 0.409,
+   "weight": 1.623,
+   "drag": 0.0,
+   "net": -1.214,
+   "panel_kg": 0.0
+  }
+ },
+ "house_h2_per_flight_kg": {
+  "day": 0.409,
+  "night_ice": 0.867
+ },
+ "days_away": {
+  "small, Galapagos, average, day": {
+   "use": 60.723,
+   "sun": 81.839,
+   "backup": 0.0,
+   "solar_share": 0.998,
+   "lowest_kwh": 12.365,
+   "wasted": 19.886
+  },
+  "small, Galapagos, average, night and ice": {
+   "use": 110.85,
+   "sun": 73.059,
+   "backup": 34.916,
+   "solar_share": 0.586,
+   "lowest_kwh": 0.0,
+   "wasted": 4.839
+  },
+  "small, St. Louis, December, day": {
+   "use": 60.723,
+   "sun": 26.257,
+   "backup": 20.809,
+   "solar_share": 0.422,
+   "lowest_kwh": 0.0,
+   "wasted": 0.044
+  },
+  "small, St. Louis, December, night and ice": {
+   "use": 110.85,
+   "sun": 23.159,
+   "backup": 75.647,
+   "solar_share": 0.188,
+   "lowest_kwh": 0.0,
+   "wasted": 1.304
+  },
+  "full, Galapagos, average, day": {
+   "use": 60.723,
+   "sun": 279.275,
+   "backup": 0.0,
+   "solar_share": 0.998,
+   "lowest_kwh": 15.295,
+   "wasted": 218.457
+  },
+  "full, Galapagos, average, night and ice": {
+   "use": 110.85,
+   "sun": 249.313,
+   "backup": 0.0,
+   "solar_share": 0.999,
+   "lowest_kwh": 0.467,
+   "wasted": 132.946
+  },
+  "full, St. Louis, December, day": {
+   "use": 60.723,
+   "sun": 89.601,
+   "backup": 0.0,
+   "solar_share": 0.997,
+   "lowest_kwh": 13.649,
+   "wasted": 28.12
+  },
+  "full, St. Louis, December, night and ice": {
+   "use": 110.85,
+   "sun": 79.029,
+   "backup": 30.141,
+   "solar_share": 0.633,
+   "lowest_kwh": 0.0,
+   "wasted": 5.291
+  }
+ },
+ "failures": {
+  "T | solar none | 1 failed": {
+   "cases": 12,
+   "unlimited": 12,
+   "over_60": 0,
+   "30_to_60": 0,
+   "under_30": 0,
+   "dark": 0,
+   "dark_list": [],
+   "shortest_min": "no limit"
+  },
+  "T | solar none | 2 failed": {
+   "cases": 66,
+   "unlimited": 60,
+   "over_60": 5,
+   "30_to_60": 0,
+   "under_30": 0,
+   "dark": 1,
+   "dark_list": [
+    "BUS_E+BUS_R"
+   ],
+   "shortest_min": 0
+  },
+  "T | solar none | fuel gone + 0 failed": {
+   "cases": 1,
+   "unlimited": 0,
+   "over_60": 1,
+   "30_to_60": 0,
+   "under_30": 0,
+   "dark": 0,
+   "dark_list": [],
+   "shortest_min": 132.96
+  },
+  "T | solar none | fuel gone + 1 failed": {
+   "cases": 10,
+   "unlimited": 0,
+   "over_60": 10,
+   "30_to_60": 0,
+   "under_30": 0,
+   "dark": 0,
+   "dark_list": [],
+   "shortest_min": 66.48
+  },
+  "T | solar none | fuel gone + 2 failed": {
+   "cases": 45,
+   "unlimited": 0,
+   "over_60": 41,
+   "30_to_60": 0,
+   "under_30": 0,
+   "dark": 4,
+   "dark_list": [
+    "BAT_A+BAT_B",
+    "BAT_A+BUS_R",
+    "BAT_B+BUS_E",
+    "BUS_E+BUS_R"
+   ],
+   "shortest_min": 0
+  },
+  "T | solar small | 1 failed": {
+   "cases": 15,
+   "unlimited": 15,
+   "over_60": 0,
+   "30_to_60": 0,
+   "under_30": 0,
+   "dark": 0,
+   "dark_list": [],
+   "shortest_min": "no limit"
+  },
+  "T | solar small | 2 failed": {
+   "cases": 105,
+   "unlimited": 99,
+   "over_60": 5,
+   "30_to_60": 0,
+   "under_30": 0,
+   "dark": 1,
+   "dark_list": [
+    "BUS_E+BUS_R"
+   ],
+   "shortest_min": 0
+  },
+  "T | solar small | fuel gone + 0 failed": {
+   "cases": 1,
+   "unlimited": 0,
+   "over_60": 1,
+   "30_to_60": 0,
+   "under_30": 0,
+   "dark": 0,
+   "dark_list": [],
+   "shortest_min": 1341.555
+  },
+  "T | solar small | fuel gone + 1 failed": {
+   "cases": 13,
+   "unlimited": 1,
+   "over_60": 12,
+   "30_to_60": 0,
+   "under_30": 0,
+   "dark": 0,
+   "dark_list": [],
+   "shortest_min": 120.97
+  },
+  "T | solar small | fuel gone + 2 failed": {
+   "cases": 78,
+   "unlimited": 9,
+   "over_60": 65,
+   "30_to_60": 0,
+   "under_30": 0,
+   "dark": 4,
+   "dark_list": [
+    "BAT_A+BAT_B",
+    "BAT_A+BUS_R",
+    "BAT_B+BUS_E",
+    "BUS_E+BUS_R"
+   ],
+   "shortest_min": 0
+  },
+  "T | solar full | 1 failed": {
+   "cases": 15,
+   "unlimited": 15,
+   "over_60": 0,
+   "30_to_60": 0,
+   "under_30": 0,
+   "dark": 0,
+   "dark_list": [],
+   "shortest_min": "no limit"
+  },
+  "T | solar full | 2 failed": {
+   "cases": 105,
+   "unlimited": 104,
+   "over_60": 0,
+   "30_to_60": 0,
+   "under_30": 0,
+   "dark": 1,
+   "dark_list": [
+    "BUS_E+BUS_R"
+   ],
+   "shortest_min": 0
+  },
+  "T | solar full | fuel gone + 0 failed": {
+   "cases": 1,
+   "unlimited": 1,
+   "over_60": 0,
+   "30_to_60": 0,
+   "under_30": 0,
+   "dark": 0,
+   "dark_list": [],
+   "shortest_min": "no limit"
+  },
+  "T | solar full | fuel gone + 1 failed": {
+   "cases": 13,
+   "unlimited": 13,
+   "over_60": 0,
+   "30_to_60": 0,
+   "under_30": 0,
+   "dark": 0,
+   "dark_list": [],
+   "shortest_min": "no limit"
+  },
+  "T | solar full | fuel gone + 2 failed": {
+   "cases": 78,
+   "unlimited": 71,
+   "over_60": 3,
+   "30_to_60": 0,
+   "under_30": 0,
+   "dark": 4,
+   "dark_list": [
+    "BAT_A+BAT_B",
+    "BAT_A+BUS_R",
+    "BAT_B+BUS_E",
+    "BUS_E+BUS_R"
+   ],
+   "shortest_min": 0
+  },
+  "H | solar none | 1 failed": {
+   "cases": 16,
+   "unlimited": 16,
+   "over_60": 0,
+   "30_to_60": 0,
+   "under_30": 0,
+   "dark": 0,
+   "dark_list": [],
+   "shortest_min": "no limit"
+  },
+  "H | solar none | 2 failed": {
+   "cases": 120,
+   "unlimited": 109,
+   "over_60": 9,
+   "30_to_60": 1,
+   "under_30": 0,
+   "dark": 1,
+   "dark_list": [
+    "BUS_E+BUS_R"
+   ],
+   "shortest_min": 0
+  },
+  "H | solar none | fuel gone + 0 failed": {
+   "cases": 1,
+   "unlimited": 0,
+   "over_60": 1,
+   "30_to_60": 0,
+   "under_30": 0,
+   "dark": 0,
+   "dark_list": [],
+   "shortest_min": 566.224
+  },
+  "H | solar none | fuel gone + 1 failed": {
+   "cases": 14,
+   "unlimited": 0,
+   "over_60": 14,
+   "30_to_60": 0,
+   "under_30": 0,
+   "dark": 0,
+   "dark_list": [],
+   "shortest_min": 325.122
+  },
+  "H | solar none | fuel gone + 2 failed": {
+   "cases": 91,
+   "unlimited": 0,
+   "over_60": 89,
+   "30_to_60": 1,
+   "under_30": 0,
+   "dark": 1,
+   "dark_list": [
+    "BUS_E+BUS_R"
+   ],
+   "shortest_min": 0
+  },
+  "H | solar small | 1 failed": {
+   "cases": 19,
+   "unlimited": 19,
+   "over_60": 0,
+   "30_to_60": 0,
+   "under_30": 0,
+   "dark": 0,
+   "dark_list": [],
+   "shortest_min": "no limit"
+  },
+  "H | solar small | 2 failed": {
+   "cases": 171,
+   "unlimited": 160,
+   "over_60": 9,
+   "30_to_60": 1,
+   "under_30": 0,
+   "dark": 1,
+   "dark_list": [
+    "BUS_E+BUS_R"
+   ],
+   "shortest_min": 0
+  },
+  "H | solar small | fuel gone + 0 failed": {
+   "cases": 1,
+   "unlimited": 0,
+   "over_60": 1,
+   "30_to_60": 0,
+   "under_30": 0,
+   "dark": 0,
+   "dark_list": [],
+   "shortest_min": 1314.626
+  },
+  "H | solar small | fuel gone + 1 failed": {
+   "cases": 17,
+   "unlimited": 1,
+   "over_60": 16,
+   "30_to_60": 0,
+   "under_30": 0,
+   "dark": 0,
+   "dark_list": [],
+   "shortest_min": 732.803
+  },
+  "H | solar small | fuel gone + 2 failed": {
+   "cases": 136,
+   "unlimited": 14,
+   "over_60": 120,
+   "30_to_60": 1,
+   "under_30": 0,
+   "dark": 1,
+   "dark_list": [
+    "BUS_E+BUS_R"
+   ],
+   "shortest_min": 0
+  },
+  "H | solar full | 1 failed": {
+   "cases": 19,
+   "unlimited": 19,
+   "over_60": 0,
+   "30_to_60": 0,
+   "under_30": 0,
+   "dark": 0,
+   "dark_list": [],
+   "shortest_min": "no limit"
+  },
+  "H | solar full | 2 failed": {
+   "cases": 171,
+   "unlimited": 169,
+   "over_60": 1,
+   "30_to_60": 0,
+   "under_30": 0,
+   "dark": 1,
+   "dark_list": [
+    "BUS_E+BUS_R"
+   ],
+   "shortest_min": 0
+  },
+  "H | solar full | fuel gone + 0 failed": {
+   "cases": 1,
+   "unlimited": 1,
+   "over_60": 0,
+   "30_to_60": 0,
+   "under_30": 0,
+   "dark": 0,
+   "dark_list": [],
+   "shortest_min": "no limit"
+  },
+  "H | solar full | fuel gone + 1 failed": {
+   "cases": 17,
+   "unlimited": 14,
+   "over_60": 3,
+   "30_to_60": 0,
+   "under_30": 0,
+   "dark": 0,
+   "dark_list": [],
+   "shortest_min": 18296.209
+  },
+  "H | solar full | fuel gone + 2 failed": {
+   "cases": 136,
+   "unlimited": 92,
+   "over_60": 43,
+   "30_to_60": 0,
+   "under_30": 0,
+   "dark": 1,
+   "dark_list": [
+    "BUS_E+BUS_R"
+   ],
+   "shortest_min": 0
+  },
+  "S | solar none | 1 failed": {
+   "cases": 14,
+   "unlimited": 10,
+   "over_60": 4,
+   "30_to_60": 0,
+   "under_30": 0,
+   "dark": 0,
+   "dark_list": [],
+   "shortest_min": 749.963
+  },
+  "S | solar none | 2 failed": {
+   "cases": 91,
+   "unlimited": 45,
+   "over_60": 44,
+   "30_to_60": 0,
+   "under_30": 0,
+   "dark": 2,
+   "dark_list": [
+    "BAT_B+BUS_E",
+    "BUS_E+BUS_R"
+   ],
+   "shortest_min": 0
+  },
+  "S | solar none | fuel gone + 0 failed": {
+   "cases": 1,
+   "unlimited": 0,
+   "over_60": 1,
+   "30_to_60": 0,
+   "under_30": 0,
+   "dark": 0,
+   "dark_list": [],
+   "shortest_min": 991.066
+  },
+  "S | solar none | fuel gone + 1 failed": {
+   "cases": 12,
+   "unlimited": 0,
+   "over_60": 12,
+   "30_to_60": 0,
+   "under_30": 0,
+   "dark": 0,
+   "dark_list": [],
+   "shortest_min": 616.084
+  },
+  "S | solar none | fuel gone + 2 failed": {
+   "cases": 66,
+   "unlimited": 0,
+   "over_60": 64,
+   "30_to_60": 0,
+   "under_30": 0,
+   "dark": 2,
+   "dark_list": [
+    "BAT_B+BUS_E",
+    "BUS_E+BUS_R"
+   ],
+   "shortest_min": 0
+  },
+  "S | solar small | 1 failed": {
+   "cases": 17,
+   "unlimited": 14,
+   "over_60": 3,
+   "30_to_60": 0,
+   "under_30": 0,
+   "dark": 0,
+   "dark_list": [],
+   "shortest_min": 1741.22
+  },
+  "S | solar small | 2 failed": {
+   "cases": 136,
+   "unlimited": 91,
+   "over_60": 43,
+   "30_to_60": 0,
+   "under_30": 0,
+   "dark": 2,
+   "dark_list": [
+    "BAT_B+BUS_E",
+    "BUS_E+BUS_R"
+   ],
+   "shortest_min": 0
+  },
+  "S | solar small | fuel gone + 0 failed": {
+   "cases": 1,
+   "unlimited": 0,
+   "over_60": 1,
+   "30_to_60": 0,
+   "under_30": 0,
+   "dark": 0,
+   "dark_list": [],
+   "shortest_min": 2300.997
+  },
+  "S | solar small | fuel gone + 1 failed": {
+   "cases": 15,
+   "unlimited": 1,
+   "over_60": 14,
+   "30_to_60": 0,
+   "under_30": 0,
+   "dark": 0,
+   "dark_list": [],
+   "shortest_min": 861.228
+  },
+  "S | solar small | fuel gone + 2 failed": {
+   "cases": 105,
+   "unlimited": 11,
+   "over_60": 92,
+   "30_to_60": 0,
+   "under_30": 0,
+   "dark": 2,
+   "dark_list": [
+    "BAT_B+BUS_E",
+    "BUS_E+BUS_R"
+   ],
+   "shortest_min": 0
+  },
+  "S | solar full | 1 failed": {
+   "cases": 17,
+   "unlimited": 17,
+   "over_60": 0,
+   "30_to_60": 0,
+   "under_30": 0,
+   "dark": 0,
+   "dark_list": [],
+   "shortest_min": "no limit"
+  },
+  "S | solar full | 2 failed": {
+   "cases": 136,
+   "unlimited": 124,
+   "over_60": 10,
+   "30_to_60": 0,
+   "under_30": 0,
+   "dark": 2,
+   "dark_list": [
+    "BAT_B+BUS_E",
+    "BUS_E+BUS_R"
+   ],
+   "shortest_min": 0
+  },
+  "S | solar full | fuel gone + 0 failed": {
+   "cases": 1,
+   "unlimited": 1,
+   "over_60": 0,
+   "30_to_60": 0,
+   "under_30": 0,
+   "dark": 0,
+   "dark_list": [],
+   "shortest_min": "no limit"
+  },
+  "S | solar full | fuel gone + 1 failed": {
+   "cases": 15,
+   "unlimited": 12,
+   "over_60": 3,
+   "30_to_60": 0,
+   "under_30": 0,
+   "dark": 0,
+   "dark_list": [],
+   "shortest_min": 21502.651
+  },
+  "S | solar full | fuel gone + 2 failed": {
+   "cases": 105,
+   "unlimited": 66,
+   "over_60": 37,
+   "30_to_60": 0,
+   "under_30": 0,
+   "dark": 2,
+   "dark_list": [
+    "BAT_B+BUS_E",
+    "BUS_E+BUS_R"
+   ],
+   "shortest_min": 0
+  },
+  "S no backup link | solar none | 1 failed": {
+   "cases": 13,
+   "unlimited": 0,
+   "over_60": 13,
+   "30_to_60": 0,
+   "under_30": 0,
+   "dark": 0,
+   "dark_list": [],
+   "shortest_min": 374.982
+  },
+  "S no backup link | solar none | 2 failed": {
+   "cases": 78,
+   "unlimited": 0,
+   "over_60": 74,
+   "30_to_60": 0,
+   "under_30": 0,
+   "dark": 4,
+   "dark_list": [
+    "BAT_A+BAT_B",
+    "BAT_A+BUS_R",
+    "BAT_B+BUS_E",
+    "BUS_E+BUS_R"
+   ],
+   "shortest_min": 0
+  },
+  "S no backup link | solar none | fuel gone + 0 failed": {
+   "cases": 1,
+   "unlimited": 0,
+   "over_60": 1,
+   "30_to_60": 0,
+   "under_30": 0,
+   "dark": 0,
+   "dark_list": [],
+   "shortest_min": 749.963
+  },
+  "S no backup link | solar none | fuel gone + 1 failed": {
+   "cases": 11,
+   "unlimited": 0,
+   "over_60": 11,
+   "30_to_60": 0,
+   "under_30": 0,
+   "dark": 0,
+   "dark_list": [],
+   "shortest_min": 374.982
+  },
+  "S no backup link | solar none | fuel gone + 2 failed": {
+   "cases": 55,
+   "unlimited": 0,
+   "over_60": 51,
+   "30_to_60": 0,
+   "under_30": 0,
+   "dark": 4,
+   "dark_list": [
+    "BAT_A+BAT_B",
+    "BAT_A+BUS_R",
+    "BAT_B+BUS_E",
+    "BUS_E+BUS_R"
+   ],
+   "shortest_min": 0
+  },
+  "S no backup link | solar small | 1 failed": {
+   "cases": 16,
+   "unlimited": 1,
+   "over_60": 15,
+   "30_to_60": 0,
+   "under_30": 0,
+   "dark": 0,
+   "dark_list": [],
+   "shortest_min": 524.189
+  },
+  "S no backup link | solar small | 2 failed": {
+   "cases": 120,
+   "unlimited": 12,
+   "over_60": 104,
+   "30_to_60": 0,
+   "under_30": 0,
+   "dark": 4,
+   "dark_list": [
+    "BAT_A+BAT_B",
+    "BAT_A+BUS_R",
+    "BAT_B+BUS_E",
+    "BUS_E+BUS_R"
+   ],
+   "shortest_min": 0
+  },
+  "S no backup link | solar small | fuel gone + 0 failed": {
+   "cases": 1,
+   "unlimited": 0,
+   "over_60": 1,
+   "30_to_60": 0,
+   "under_30": 0,
+   "dark": 0,
+   "dark_list": [],
+   "shortest_min": 1741.22
+  },
+  "S no backup link | solar small | fuel gone + 1 failed": {
+   "cases": 14,
+   "unlimited": 1,
+   "over_60": 13,
+   "30_to_60": 0,
+   "under_30": 0,
+   "dark": 0,
+   "dark_list": [],
+   "shortest_min": 524.189
+  },
+  "S no backup link | solar small | fuel gone + 2 failed": {
+   "cases": 91,
+   "unlimited": 10,
+   "over_60": 77,
+   "30_to_60": 0,
+   "under_30": 0,
+   "dark": 4,
+   "dark_list": [
+    "BAT_A+BAT_B",
+    "BAT_A+BUS_R",
+    "BAT_B+BUS_E",
+    "BUS_E+BUS_R"
+   ],
+   "shortest_min": 0
+  },
+  "S no backup link | solar full | 1 failed": {
+   "cases": 16,
+   "unlimited": 13,
+   "over_60": 3,
+   "30_to_60": 0,
+   "under_30": 0,
+   "dark": 0,
+   "dark_list": [],
+   "shortest_min": 13087.66
+  },
+  "S no backup link | solar full | 2 failed": {
+   "cases": 120,
+   "unlimited": 77,
+   "over_60": 39,
+   "30_to_60": 0,
+   "under_30": 0,
+   "dark": 4,
+   "dark_list": [
+    "BAT_A+BAT_B",
+    "BAT_A+BUS_R",
+    "BAT_B+BUS_E",
+    "BUS_E+BUS_R"
+   ],
+   "shortest_min": 0
+  },
+  "S no backup link | solar full | fuel gone + 0 failed": {
+   "cases": 1,
+   "unlimited": 1,
+   "over_60": 0,
+   "30_to_60": 0,
+   "under_30": 0,
+   "dark": 0,
+   "dark_list": [],
+   "shortest_min": "no limit"
+  },
+  "S no backup link | solar full | fuel gone + 1 failed": {
+   "cases": 14,
+   "unlimited": 11,
+   "over_60": 3,
+   "30_to_60": 0,
+   "under_30": 0,
+   "dark": 0,
+   "dark_list": [],
+   "shortest_min": 13087.66
+  },
+  "S no backup link | solar full | fuel gone + 2 failed": {
+   "cases": 91,
+   "unlimited": 54,
+   "over_60": 33,
+   "30_to_60": 0,
+   "under_30": 0,
+   "dark": 4,
+   "dark_list": [
+    "BAT_A+BAT_B",
+    "BAT_A+BUS_R",
+    "BAT_B+BUS_E",
+    "BUS_E+BUS_R"
+   ],
+   "shortest_min": 0
+  },
+  "T + manual links | solar none | 1 failed": {
+   "cases": 12,
+   "unlimited": 12,
+   "over_60": 0,
+   "30_to_60": 0,
+   "under_30": 0,
+   "dark": 0,
+   "dark_list": [],
+   "shortest_min": "no limit"
+  },
+  "T + manual links | solar none | 2 failed": {
+   "cases": 66,
+   "unlimited": 60,
+   "over_60": 5,
+   "30_to_60": 0,
+   "under_30": 0,
+   "dark": 1,
+   "dark_list": [
+    "BUS_E+BUS_R"
+   ],
+   "shortest_min": 0
+  },
+  "T + manual links | solar none | fuel gone + 0 failed": {
+   "cases": 1,
+   "unlimited": 0,
+   "over_60": 1,
+   "30_to_60": 0,
+   "under_30": 0,
+   "dark": 0,
+   "dark_list": [],
+   "shortest_min": 199.439
+  },
+  "T + manual links | solar none | fuel gone + 1 failed": {
+   "cases": 10,
+   "unlimited": 0,
+   "over_60": 10,
+   "30_to_60": 0,
+   "under_30": 0,
+   "dark": 0,
+   "dark_list": [],
+   "shortest_min": 132.96
+  },
+  "T + manual links | solar none | fuel gone + 2 failed": {
+   "cases": 45,
+   "unlimited": 0,
+   "over_60": 44,
+   "30_to_60": 0,
+   "under_30": 0,
+   "dark": 1,
+   "dark_list": [
+    "BUS_E+BUS_R"
+   ],
+   "shortest_min": 0
+  },
+  "T + manual links | solar small | 1 failed": {
+   "cases": 15,
+   "unlimited": 15,
+   "over_60": 0,
+   "30_to_60": 0,
+   "under_30": 0,
+   "dark": 0,
+   "dark_list": [],
+   "shortest_min": "no limit"
+  },
+  "T + manual links | solar small | 2 failed": {
+   "cases": 105,
+   "unlimited": 99,
+   "over_60": 5,
+   "30_to_60": 0,
+   "under_30": 0,
+   "dark": 1,
+   "dark_list": [
+    "BUS_E+BUS_R"
+   ],
+   "shortest_min": 0
+  },
+  "T + manual links | solar small | fuel gone + 0 failed": {
+   "cases": 1,
+   "unlimited": 0,
+   "over_60": 1,
+   "30_to_60": 0,
+   "under_30": 0,
+   "dark": 0,
+   "dark_list": [],
+   "shortest_min": 2012.333
+  },
+  "T + manual links | solar small | fuel gone + 1 failed": {
+   "cases": 13,
+   "unlimited": 1,
+   "over_60": 12,
+   "30_to_60": 0,
+   "under_30": 0,
+   "dark": 0,
+   "dark_list": [],
+   "shortest_min": 241.941
+  },
+  "T + manual links | solar small | fuel gone + 2 failed": {
+   "cases": 78,
+   "unlimited": 10,
+   "over_60": 67,
+   "30_to_60": 0,
+   "under_30": 0,
+   "dark": 1,
+   "dark_list": [
+    "BUS_E+BUS_R"
+   ],
+   "shortest_min": 0
+  },
+  "T + manual links | solar full | 1 failed": {
+   "cases": 15,
+   "unlimited": 15,
+   "over_60": 0,
+   "30_to_60": 0,
+   "under_30": 0,
+   "dark": 0,
+   "dark_list": [],
+   "shortest_min": "no limit"
+  },
+  "T + manual links | solar full | 2 failed": {
+   "cases": 105,
+   "unlimited": 104,
+   "over_60": 0,
+   "30_to_60": 0,
+   "under_30": 0,
+   "dark": 1,
+   "dark_list": [
+    "BUS_E+BUS_R"
+   ],
+   "shortest_min": 0
+  },
+  "T + manual links | solar full | fuel gone + 0 failed": {
+   "cases": 1,
+   "unlimited": 1,
+   "over_60": 0,
+   "30_to_60": 0,
+   "under_30": 0,
+   "dark": 0,
+   "dark_list": [],
+   "shortest_min": "no limit"
+  },
+  "T + manual links | solar full | fuel gone + 1 failed": {
+   "cases": 13,
+   "unlimited": 13,
+   "over_60": 0,
+   "30_to_60": 0,
+   "under_30": 0,
+   "dark": 0,
+   "dark_list": [],
+   "shortest_min": "no limit"
+  },
+  "T + manual links | solar full | fuel gone + 2 failed": {
+   "cases": 78,
+   "unlimited": 74,
+   "over_60": 3,
+   "30_to_60": 0,
+   "under_30": 0,
+   "dark": 1,
+   "dark_list": [
+    "BUS_E+BUS_R"
+   ],
+   "shortest_min": 0
+  },
+  "H + manual links | solar none | 1 failed": {
+   "cases": 16,
+   "unlimited": 16,
+   "over_60": 0,
+   "30_to_60": 0,
+   "under_30": 0,
+   "dark": 0,
+   "dark_list": [],
+   "shortest_min": "no limit"
+  },
+  "H + manual links | solar none | 2 failed": {
+   "cases": 120,
+   "unlimited": 109,
+   "over_60": 10,
+   "30_to_60": 0,
+   "under_30": 0,
+   "dark": 1,
+   "dark_list": [
+    "BUS_E+BUS_R"
+   ],
+   "shortest_min": 0
+  },
+  "H + manual links | solar none | fuel gone + 0 failed": {
+   "cases": 1,
+   "unlimited": 0,
+   "over_60": 1,
+   "30_to_60": 0,
+   "under_30": 0,
+   "dark": 0,
+   "dark_list": [],
+   "shortest_min": 608.234
+  },
+  "H + manual links | solar none | fuel gone + 1 failed": {
+   "cases": 14,
+   "unlimited": 0,
+   "over_60": 14,
+   "30_to_60": 0,
+   "under_30": 0,
+   "dark": 0,
+   "dark_list": [],
+   "shortest_min": 367.132
+  },
+  "H + manual links | solar none | fuel gone + 2 failed": {
+   "cases": 91,
+   "unlimited": 0,
+   "over_60": 90,
+   "30_to_60": 0,
+   "under_30": 0,
+   "dark": 1,
+   "dark_list": [
+    "BUS_E+BUS_R"
+   ],
+   "shortest_min": 0
+  },
+  "H + manual links | solar small | 1 failed": {
+   "cases": 19,
+   "unlimited": 19,
+   "over_60": 0,
+   "30_to_60": 0,
+   "under_30": 0,
+   "dark": 0,
+   "dark_list": [],
+   "shortest_min": "no limit"
+  },
+  "H + manual links | solar small | 2 failed": {
+   "cases": 171,
+   "unlimited": 160,
+   "over_60": 10,
+   "30_to_60": 0,
+   "under_30": 0,
+   "dark": 1,
+   "dark_list": [
+    "BUS_E+BUS_R"
+   ],
+   "shortest_min": 0
+  },
+  "H + manual links | solar small | fuel gone + 0 failed": {
+   "cases": 1,
+   "unlimited": 0,
+   "over_60": 1,
+   "30_to_60": 0,
+   "under_30": 0,
+   "dark": 0,
+   "dark_list": [],
+   "shortest_min": 1412.161
+  },
+  "H + manual links | solar small | fuel gone + 1 failed": {
+   "cases": 17,
+   "unlimited": 1,
+   "over_60": 16,
+   "30_to_60": 0,
+   "under_30": 0,
+   "dark": 0,
+   "dark_list": [],
+   "shortest_min": 791.528
+  },
+  "H + manual links | solar small | fuel gone + 2 failed": {
+   "cases": 136,
+   "unlimited": 14,
+   "over_60": 121,
+   "30_to_60": 0,
+   "under_30": 0,
+   "dark": 1,
+   "dark_list": [
+    "BUS_E+BUS_R"
+   ],
+   "shortest_min": 0
+  },
+  "H + manual links | solar full | 1 failed": {
+   "cases": 19,
+   "unlimited": 19,
+   "over_60": 0,
+   "30_to_60": 0,
+   "under_30": 0,
+   "dark": 0,
+   "dark_list": [],
+   "shortest_min": "no limit"
+  },
+  "H + manual links | solar full | 2 failed": {
+   "cases": 171,
+   "unlimited": 169,
+   "over_60": 1,
+   "30_to_60": 0,
+   "under_30": 0,
+   "dark": 1,
+   "dark_list": [
+    "BUS_E+BUS_R"
+   ],
+   "shortest_min": 0
+  },
+  "H + manual links | solar full | fuel gone + 0 failed": {
+   "cases": 1,
+   "unlimited": 1,
+   "over_60": 0,
+   "30_to_60": 0,
+   "under_30": 0,
+   "dark": 0,
+   "dark_list": [],
+   "shortest_min": "no limit"
+  },
+  "H + manual links | solar full | fuel gone + 1 failed": {
+   "cases": 17,
+   "unlimited": 14,
+   "over_60": 3,
+   "30_to_60": 0,
+   "under_30": 0,
+   "dark": 0,
+   "dark_list": [],
+   "shortest_min": 19762.437
+  },
+  "H + manual links | solar full | fuel gone + 2 failed": {
+   "cases": 136,
+   "unlimited": 92,
+   "over_60": 43,
+   "30_to_60": 0,
+   "under_30": 0,
+   "dark": 1,
+   "dark_list": [
+    "BUS_E+BUS_R"
+   ],
+   "shortest_min": 0
+  },
+  "S + manual links | solar none | 1 failed": {
+   "cases": 14,
+   "unlimited": 10,
+   "over_60": 4,
+   "30_to_60": 0,
+   "under_30": 0,
+   "dark": 0,
+   "dark_list": [],
+   "shortest_min": 791.973
+  },
+  "S + manual links | solar none | 2 failed": {
+   "cases": 91,
+   "unlimited": 45,
+   "over_60": 45,
+   "30_to_60": 0,
+   "under_30": 0,
+   "dark": 1,
+   "dark_list": [
+    "BUS_E+BUS_R"
+   ],
+   "shortest_min": 0
+  },
+  "S + manual links | solar none | fuel gone + 0 failed": {
+   "cases": 1,
+   "unlimited": 0,
+   "over_60": 1,
+   "30_to_60": 0,
+   "under_30": 0,
+   "dark": 0,
+   "dark_list": [],
+   "shortest_min": 1033.076
+  },
+  "S + manual links | solar none | fuel gone + 1 failed": {
+   "cases": 12,
+   "unlimited": 0,
+   "over_60": 12,
+   "30_to_60": 0,
+   "under_30": 0,
+   "dark": 0,
+   "dark_list": [],
+   "shortest_min": 658.094
+  },
+  "S + manual links | solar none | fuel gone + 2 failed": {
+   "cases": 66,
+   "unlimited": 0,
+   "over_60": 65,
+   "30_to_60": 0,
+   "under_30": 0,
+   "dark": 1,
+   "dark_list": [
+    "BUS_E+BUS_R"
+   ],
+   "shortest_min": 0
+  },
+  "S + manual links | solar small | 1 failed": {
+   "cases": 17,
+   "unlimited": 14,
+   "over_60": 3,
+   "30_to_60": 0,
+   "under_30": 0,
+   "dark": 0,
+   "dark_list": [],
+   "shortest_min": 1838.755
+  },
+  "S + manual links | solar small | 2 failed": {
+   "cases": 136,
+   "unlimited": 92,
+   "over_60": 43,
+   "30_to_60": 0,
+   "under_30": 0,
+   "dark": 1,
+   "dark_list": [
+    "BUS_E+BUS_R"
+   ],
+   "shortest_min": 0
+  },
+  "S + manual links | solar small | fuel gone + 0 failed": {
+   "cases": 1,
+   "unlimited": 0,
+   "over_60": 1,
+   "30_to_60": 0,
+   "under_30": 0,
+   "dark": 0,
+   "dark_list": [],
+   "shortest_min": 2398.533
+  },
+  "S + manual links | solar small | fuel gone + 1 failed": {
+   "cases": 15,
+   "unlimited": 1,
+   "over_60": 14,
+   "30_to_60": 0,
+   "under_30": 0,
+   "dark": 0,
+   "dark_list": [],
+   "shortest_min": 919.953
+  },
+  "S + manual links | solar small | fuel gone + 2 failed": {
+   "cases": 105,
+   "unlimited": 12,
+   "over_60": 92,
+   "30_to_60": 0,
+   "under_30": 0,
+   "dark": 1,
+   "dark_list": [
+    "BUS_E+BUS_R"
+   ],
+   "shortest_min": 0
+  },
+  "S + manual links | solar full | 1 failed": {
+   "cases": 17,
+   "unlimited": 17,
+   "over_60": 0,
+   "30_to_60": 0,
+   "under_30": 0,
+   "dark": 0,
+   "dark_list": [],
+   "shortest_min": "no limit"
+  },
+  "S + manual links | solar full | 2 failed": {
+   "cases": 136,
+   "unlimited": 125,
+   "over_60": 10,
+   "30_to_60": 0,
+   "under_30": 0,
+   "dark": 1,
+   "dark_list": [
+    "BUS_E+BUS_R"
+   ],
+   "shortest_min": 0
+  },
+  "S + manual links | solar full | fuel gone + 0 failed": {
+   "cases": 1,
+   "unlimited": 1,
+   "over_60": 0,
+   "30_to_60": 0,
+   "under_30": 0,
+   "dark": 0,
+   "dark_list": [],
+   "shortest_min": "no limit"
+  },
+  "S + manual links | solar full | fuel gone + 1 failed": {
+   "cases": 15,
+   "unlimited": 12,
+   "over_60": 3,
+   "30_to_60": 0,
+   "under_30": 0,
+   "dark": 0,
+   "dark_list": [],
+   "shortest_min": 22968.879
+  },
+  "S + manual links | solar full | fuel gone + 2 failed": {
+   "cases": 105,
+   "unlimited": 67,
+   "over_60": 37,
+   "30_to_60": 0,
+   "under_30": 0,
+   "dark": 1,
+   "dark_list": [
+    "BUS_E+BUS_R"
+   ],
+   "shortest_min": 0
+  }
+ },
+ "ground": {
+  "parked_wh_day": 213.408,
+  "moored_wh_day": 504.0,
+  "days_to_flat_parked": 12.247,
+  "days_to_flat_moored": 5.186,
+  "days_to_flat_moored_survival_battery_only": 1.729,
+  "both_engine_starts_wh": 160.0,
+  "starts_per_day_small_fit": {
+   "Galapagos, average": 32.621,
+   "Galapagos, 1 day in 20": 24.337,
+   "St. Louis, June": 36.688,
+   "St. Louis, December": 10.323,
+   "St. Louis, poor day": 7.186
+  },
+  "bilge_pumps_nonstop_small_fit": {
+   "Galapagos, average": 2.047,
+   "Galapagos, 1 day in 20": 1.471,
+   "St. Louis, June": 2.329,
+   "St. Louis, December": 0.498,
+   "St. Louis, poor day": 0.28
+  },
+  "battery_heating_kwh_day_25C_colder": 0.9,
+  "idle_fuel_avoided_kg_per_half_hour": [
+   22.5,
+   33.0,
+   47.5
+  ],
+  "loading_kwh_per_hour": 0.819,
+  "camp_year_100_days": {
+   "low": {
+    "kwh": 100,
+    "hydrogen_kg": 5.688
+   },
+   "mid": {
+    "kwh": 400,
+    "hydrogen_kg": 25.557
+   },
+   "high": {
+    "kwh": 800,
+    "hydrogen_kg": 58.029
+   }
+  }
+ },
+ "generator_vs_solar": {
+  "installed_kw": 11.2,
+  "day_load_kw": 1.288,
+  "night_ice_load_kw": 4.213,
+  "fuel_for_day_loads_kg_h": 0.65
+ },
+ "emergency": {
+  "best_glide_ratio": 12.526,
+  "glide_km_from_3000m": 37.578,
+  "glide_minutes": 11.364,
+  "house_wh_needed_in_glide": 148.919,
+  "extra_m_from_full_solar_as_thrust": 227.102,
+  "extra_km_per_stored_kwh_as_thrust": 0.397,
+  "house_minutes_two_batteries_night": 132.96,
+  "house_minutes_three_batteries_night": 199.439
+ },
+ "string": {
+  "cells": 66,
+  "coldest_open_V": 56.949,
+  "hottest_working_V": 33.145,
+  "charge_V": 28.5
+ },
+ "wires": {
+  "small mid": {
+   "amps_per_group": 16.19,
+   "mm2": 10.408,
+   "kg_all": 5.819,
+   "breaker_A": 20.238
+  },
+  "full mid": {
+   "amps_per_group": 55.25,
+   "mm2": 35.518,
+   "kg_all": 19.858,
+   "breaker_A": 69.062
+  },
+  "full high": {
+   "amps_per_group": 159.821,
+   "mm2": 102.742,
+   "kg_all": 57.444,
+   "breaker_A": 199.777
+  },
+  "full high at 270 V": {
+   "amps_per_group": 16.574,
+   "mm2": 1.105,
+   "kg_all": 0.618,
+   "breaker_A": 20.718
+  }
+ },
+ "checks": {
+  "solar energy balances": true,
+  "load energy balances": true,
+  "carrying cost matches its formula within 0.1%": true,
+  "parked energy matches area x sun x efficiency within 1%": true,
+  "clear-sky day is brighter than every average day": true,
+  "night flight gets no solar": true,
+  "string stays under 60 V cold and above charging voltage hot": true,
+  "loads match the systems group's own totals": true
+ }
+}

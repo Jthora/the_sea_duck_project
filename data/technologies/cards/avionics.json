@@ -1,0 +1,1702 @@
+[
+ {
+  "id": "AVI-001",
+  "name": "ArduPilot open autopilot",
+  "group": "Open flight computers",
+  "what": "Free autopilot software for small aircraft, helicopters, boats and submarines. It runs on low-cost flight computers and can be tested against a simulator first.",
+  "benefit": "Its makers say it is installed in over a million vehicles. We found no independent figure for its reliability.",
+  "use": "Fly the uncrewed scale model, and keep the same logs from simulator to water trials.",
+  "catch": "It has no ready-made mode for takeoff from water, and it is not certified for crewed aircraft. Changes to the code must be shared if we distribute it.",
+  "first_test": "Run the simulated plane on a laptop, then write and log one calm-water takeoff in simulation.",
+  "evidence": "A",
+  "evidence_note": "Used on drones and boats in many countries. The grade is for that use, not for crewed flight.",
+  "rights": "open",
+  "rights_note": "GPL-3.0 or later, stated in the repository on 2026-12-29.",
+  "ready": "now",
+  "when": "test aircraft",
+  "problems": [
+   "P4",
+   "P6"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "ArduPilot source code",
+    "url": "https://github.com/ArduPilot/ardupilot",
+    "opened": true
+   },
+   {
+    "title": "ArduPilot home page",
+    "url": "https://ardupilot.org/",
+    "opened": true
+   },
+   {
+    "title": "ArduPilot forum: takeoff and landing on floats",
+    "url": "https://discuss.ardupilot.org/t/water-floats-takeoff-land-with-leveling-fbwa/77269",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened all three. One million is the project's own count. The forum thread asks about water takeoff and reports no success."
+ },
+ {
+  "id": "AVI-002",
+  "name": "F Prime flight software from NASA JPL",
+  "group": "Open flight computers",
+  "what": "A kit of tested software parts for flight computers: commands, data links, logging and timing. A builder joins the parts and writes only what is new.",
+  "benefit": "NASA JPL used it for the Ingenuity Mars helicopter and earlier for an instrument on the Space Station. No measured saving in work was found.",
+  "use": "Base for our own data recorder, health monitor or test-aircraft computer.",
+  "catch": "It was made for spacecraft and small satellites. It has no aircraft certification evidence, which we would have to create.",
+  "first_test": "Build the example project on a small board, add one temperature sensor and record it for 24 hours.",
+  "evidence": "A",
+  "evidence_note": "Flown on several space missions, according to its developer. No aircraft use was checked.",
+  "rights": "open",
+  "rights_note": "Apache-2.0, confirmed in the repository on 2026-12-29.",
+  "ready": "now",
+  "when": "test aircraft",
+  "problems": [],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "JPL: the open-source software in the Mars helicopter",
+    "url": "https://www.jpl.nasa.gov/news/meet-the-open-source-software-powering-nasas-ingenuity-mars-helicopter/",
+    "opened": true
+   },
+   {
+    "title": "F Prime source code",
+    "url": "https://github.com/nasa/fprime",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened both. The missions and the Apache-2.0 licence are confirmed."
+ },
+ {
+  "id": "AVI-003",
+  "name": "seL4 mathematically proven operating core",
+  "group": "Open flight computers",
+  "what": "The small core of an operating system, with a mathematical proof that programs cannot reach into each other's memory. One faulty or hacked program stays in its own box.",
+  "benefit": "Hired attackers took over the original Little Bird helicopter software within an hour. They found no exploitable flaw in the rebuilt parts after six weeks.",
+  "use": "Keep cameras, tablets and radio links apart from flight control on one computer.",
+  "catch": "The proof covers the core, not our own programs or the hardware. Other makers sell certified systems that do a similar job.",
+  "first_test": "Run two programs on a cheap supported board and show that crashing one does not disturb the other.",
+  "evidence": "B",
+  "evidence_note": "A separate red team attacked it, including in flight. The report is written by the development team and DARPA.",
+  "rights": "open",
+  "rights_note": "GPL-2.0 for the kernel and its proofs. Programs on top may use any licence.",
+  "ready": "soon",
+  "when": "later aircraft",
+  "problems": [],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "DARPA: High-Assurance Cyber Military Systems",
+    "url": "https://www.darpa.mil/news/resources/case-studies/hacms",
+    "opened": true
+   },
+   {
+    "title": "Cofer and others: secure air vehicles, project report",
+    "url": "https://trustworthy.systems/publications/full_text/Cofer_GBWPFPKKAHS_18.pdf",
+    "opened": true
+   },
+   {
+    "title": "seL4 licence page",
+    "url": "https://sel4.systems/Legal/license.html",
+    "opened": true
+   }
+  ],
+  "checker_note": "Read the project report. 'Within an hour' and no exploitable flaw in the rebuilt parts are confirmed; DARPA gives the six weeks."
+ },
+ {
+  "id": "AVI-004",
+  "name": "Ferrocene checked Rust compiler",
+  "group": "Open flight computers",
+  "what": "A compiler turns written code into machine code. Ferrocene is a tested, documented version for Rust, a language that rules out many memory mistakes.",
+  "benefit": "It is qualified for the highest car safety level (ISO 26262 ASIL D) and for industrial and medical use. We found no measured drop in faults for aircraft software.",
+  "use": "Write our monitors and test-aircraft software in a language that blocks common errors early.",
+  "catch": "Its page lists aerospace as planned, not finished. Aircraft rules such as DO-178C would still need their own evidence.",
+  "first_test": "Write one speed-limit monitor in Rust and in C, then feed both the same 1,000 bad inputs.",
+  "evidence": "A",
+  "evidence_note": "Qualified for cars and industry, but the repository still lists aerospace as future work.",
+  "rights": "open",
+  "rights_note": "MIT or Apache-2.0, with some third-party files under other licences.",
+  "ready": "now",
+  "when": "test aircraft",
+  "problems": [],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Ferrocene source and qualification status",
+    "url": "https://github.com/ferrocene/ferrocene",
+    "opened": true
+   },
+   {
+    "title": "Ferrocene 25.11.0 release",
+    "url": "https://ferrous-systems.com/blog/ferrocene-25-11-0/",
+    "opened": false
+   }
+  ],
+  "checker_note": "Opened the code page. ASIL D confirmed; aerospace is still listed as planned."
+ },
+ {
+  "id": "AVI-005",
+  "name": "DroneCAN plug-in sensor network",
+  "group": "Open flight computers",
+  "what": "Two twisted wires link many small sensor and motor boards, each with its own chip. The same message format works across makers, so parts can be swapped.",
+  "benefit": "The PX4 autopilot supports it for sensors, motors and servos, and allows a second wire pair as backup. No measured failure rate was found.",
+  "use": "Connect leak, load, temperature and tank sensors through the hull with little wiring.",
+  "catch": "Motor traffic can fill the wires, so the PX4 guide advises a separate line for it. It is not approved for crewed aircraft.",
+  "first_test": "Join three sensor boards on two buses, cut one bus while logging and count lost readings.",
+  "evidence": "A",
+  "evidence_note": "Standard feature of a widely used drone autopilot. Backup behaviour is described, not independently tested.",
+  "rights": "open",
+  "rights_note": "PX4 is BSD-3-Clause and the libcanard code is MIT, both checked on 2026-12-29.",
+  "ready": "now",
+  "when": "test aircraft",
+  "problems": [
+   "P3",
+   "P7"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "PX4 guide to DroneCAN",
+    "url": "https://docs.px4.io/main/en/dronecan/",
+    "opened": true
+   },
+   {
+    "title": "DroneCAN specification",
+    "url": "https://dronecan.github.io",
+    "opened": false
+   }
+  ],
+  "checker_note": "Opened the PX4 guide. Second bus and separate motor line confirmed. The licences were not rechecked."
+ },
+ {
+  "id": "AVI-006",
+  "name": "Three computers that vote and restart",
+  "group": "Open flight computers",
+  "what": "Three flight computers work out the same command and compare answers. The odd one out is ignored, restarted and let back in while the others keep flying.",
+  "benefit": "In a laboratory rig, all recoverable faults were handled within 200 milliseconds. Two healthy computers kept working when the third failed.",
+  "use": "Pattern for the large test aircraft's flight computers, and later for fly-by-wire.",
+  "catch": "All three computers were alike, so one shared software mistake could fool them all. The tests used a simulated aircraft.",
+  "first_test": "Program three small boards to vote on one servo command, then unplug and corrupt each in turn.",
+  "evidence": "C",
+  "evidence_note": "One research team's laboratory tests with simulated faults.",
+  "rights": "unknown",
+  "rights_note": "Open-access paper. Its data are held by the authors, and no code or patent search was found.",
+  "open_route": "Write our own voter from published majority-vote methods. NASA's open Copilot library already contains one.",
+  "ready": "soon",
+  "when": "test aircraft",
+  "problems": [],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Triplex flight control system on an M1394B bus (Aerospace, 2024)",
+    "url": "https://www.mdpi.com/2226-4310/11/11/909",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened. 40 cycles of 5 ms gives the 200 ms limit; measured recoveries were 25 to 120 ms. Laboratory rig only."
+ },
+ {
+  "id": "AVI-007",
+  "name": "Copilot and Ogma safety monitors",
+  "group": "Safety monitors and proof",
+  "what": "NASA-backed tools that turn a plain rule, such as 'warn if autopilot starts without GPS', into small C programs that watch the aircraft while it flies.",
+  "benefit": "Monitors flown on drones at NASA Langley warned of unsafe mode changes before they happened. The paper gives no count of catches or false alarms.",
+  "use": "A simple watchdog over any smarter software, for example on pitch, sink rate and wheel position before landing.",
+  "catch": "A monitor catches only what someone thought to write down. The language takes time to learn.",
+  "first_test": "Write five landing rules, connect them to a simulated flight and break each rule on purpose.",
+  "evidence": "C",
+  "evidence_note": "Reported by the developers, with proof tools and research flights.",
+  "rights": "open",
+  "rights_note": "Copilot is BSD-3-Clause and Ogma is Apache-2.0, both checked on 2026-12-29.",
+  "ready": "now",
+  "when": "test aircraft",
+  "problems": [],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Copilot source code",
+    "url": "https://github.com/Copilot-Language/copilot",
+    "opened": true
+   },
+   {
+    "title": "NASA Ogma source code",
+    "url": "https://github.com/nasa/ogma",
+    "opened": true
+   },
+   {
+    "title": "Trustworthy runtime verification (2026 experience report)",
+    "url": "https://arxiv.org/abs/2607.01363",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened the paper. It says the monitors warned before dangerous mode changes but gives no numbers. The code page did not show its licence to us."
+ },
+ {
+  "id": "AVI-008",
+  "name": "Automatic pull-up before hitting ground",
+  "group": "Safety monitors and proof",
+  "what": "Software compares the flight path with a terrain map. If the pilot does not react, it flies the pull-up itself and then hands control back.",
+  "benefit": "The US Air Force Research Laboratory credits it with saving 12 pilots and 11 aircraft since 2014, mainly F-16s.",
+  "use": "Last-resort protection for uncrewed tests and, later, for crews working near islands and hills.",
+  "catch": "NASA's version for small aircraft, called EVAA, was tested mostly in simulators because the pandemic stopped flights. Water landings must not trigger it.",
+  "first_test": "Simulate 500 flights near hills with a simple pull-up rule. Count saves and unwanted pull-ups.",
+  "evidence": "A",
+  "evidence_note": "In service on fighters. The light-aircraft version has simulator evidence only.",
+  "rights": "unknown",
+  "rights_note": "EVAA is handled by NASA's technology transfer office. We found no open code or licence terms.",
+  "open_route": "Build our own rule from published papers, free terrain data and an open autopilot. Check patents on automatic recovery first.",
+  "ready": "later",
+  "when": "later aircraft",
+  "problems": [],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "AFRL: Automatic Ground Collision Avoidance",
+    "url": "https://afresearchlab.com/success-story-1/",
+    "opened": true
+   },
+   {
+    "title": "NASA: Resilient Autonomy and EVAA",
+    "url": "https://www.nasa.gov/aeronautics/resilient-autonomy-ends-autonomy-research-ongoing-suwyc/",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened both. 12 pilots and 11 aircraft since 2014 confirmed as the Air Force laboratory's own count."
+ },
+ {
+  "id": "AVI-009",
+  "name": "Marabou proof checker for neural networks",
+  "group": "Safety monitors and proof",
+  "what": "A free tool that tries to prove statements about a small neural network, such as 'it never says turn left when the intruder is on the left'.",
+  "benefit": "In another team's comparison it settled two published safety rules on nearly all of 45 small collision-avoidance networks. One rule took about 5.4 hours of computing in all.",
+  "use": "Check any small network we might use, for example one that estimates speed from pressure sensors.",
+  "catch": "It suits small networks, not large camera networks. It proves only the rules we write.",
+  "first_test": "Repeat one published collision-avoidance example, then test a tiny network of our own.",
+  "evidence": "C",
+  "evidence_note": "Tested by other research teams, but we saw the times only in a search excerpt.",
+  "rights": "open",
+  "rights_note": "Modified BSD licence, read in the repository. It links to other libraries with their own terms.",
+  "ready": "now",
+  "when": "design tool",
+  "problems": [],
+  "ai_or_printing": "ai",
+  "sources": [
+   {
+    "title": "Marabou source code",
+    "url": "https://github.com/NeuralNetworkVerification/Marabou",
+    "opened": true
+   },
+   {
+    "title": "NNV tool paper with a comparison on ACAS Xu",
+    "url": "https://arxiv.org/pdf/2004.05519",
+    "opened": false
+   },
+   {
+    "title": "International neural network verification competition 2025",
+    "url": "https://arxiv.org/pdf/2512.19007",
+    "opened": false
+   }
+  ],
+  "checker_note": "Second source replaced: its page does not mention this tool. The hours figure comes from a search excerpt of another team's test."
+ },
+ {
+  "id": "AVI-010",
+  "name": "Rulebook for machine learning in aircraft",
+  "group": "Safety monitors and proof",
+  "what": "A coming standard, ED-324 or ARP6983, that says what evidence is needed before learned software can be approved on an aircraft.",
+  "benefit": "It gives a path for learned software that is fixed before flight, up to the middle safety level, C. We found no approval granted under it yet.",
+  "use": "Plan camera or sensor networks as helpers now, so that their training data can be used as evidence later.",
+  "catch": "Publication was planned for late 2026 and we did not confirm it. Software that keeps learning in flight is outside the first issue.",
+  "first_test": "Write a one-page plan for a runway or boat detector: where it may be used, its data and its failures.",
+  "evidence": "C",
+  "evidence_note": "Described in slides from the committee writing it. A maker's traffic camera had passed two of four audits by October 2025.",
+  "rights": "unknown",
+  "rights_note": "The standard is sold and its text is protected. EASA's own concept papers are free to read.",
+  "open_route": "Use EASA's free concept papers for planning, and have a person check the paid standard's terms before AI reads it.",
+  "ready": "soon",
+  "when": "later aircraft",
+  "problems": [],
+  "ai_or_printing": "ai",
+  "sources": [
+   {
+    "title": "EASA AI Days 2026: ED-324 slides",
+    "url": "https://www.easa.europa.eu/en/downloads/144162/en",
+    "opened": true
+   },
+   {
+    "title": "AOPA: PilotEye camera and its certification",
+    "url": "https://www.aopa.org/news-and-media/all-news/2025/october/pilot/future-flight-daedalean-piloteye",
+    "opened": true
+   }
+  ],
+  "checker_note": "Read the September 2026 slides: planned for the last quarter of 2026, up to level C. We found no sign yet that it is out."
+ },
+ {
+  "id": "AVI-011",
+  "name": "Steering with engine power alone",
+  "group": "Flying after damage",
+  "what": "If the controls fail, a computer steers by changing the thrust of the left and right engines. More thrust on one side turns the aircraft, and more on both makes it climb.",
+  "benefit": "NASA landed an MD-11 airliner three times with no normal flight controls, during 25 hours of tests. It also flew with all hydraulics off.",
+  "use": "Emergency backup for a twin whose control cables or tail are damaged.",
+  "catch": "Response is slow, and our engines sit close together and high up. NASA tested jets, not propellers.",
+  "first_test": "In a simulator, freeze the control surfaces and see if two throttles can hold heading and glide path.",
+  "evidence": "C",
+  "evidence_note": "Flight-tested by NASA, which also developed it. No independent repeat was found.",
+  "rights": "expired",
+  "rights_note": "US 5,330,131, granted 1994-07-19 to NASA. Past any normal US term. A later NASA patent, US 6,102,330, was not checked.",
+  "ready": "soon",
+  "when": "later aircraft",
+  "problems": [
+   "P4"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "NASA TP-1997-206217: MD-11 emergency control by thrust",
+    "url": "https://ntrs.nasa.gov/citations/19980210483",
+    "opened": true
+   },
+   {
+    "title": "NASA record of US 5,330,131",
+    "url": "https://ntrs.nasa.gov/citations/19950016969",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened the NASA report page and its record of the 1994 patent. Three landings and 25 hours match. Past any normal term."
+ },
+ {
+  "id": "AVI-012",
+  "name": "Control that reacts to measured motion (INDI)",
+  "group": "Flying after damage",
+  "what": "A control method that measures how the aircraft just moved and corrects from there. It needs a less exact model of the aircraft than older methods.",
+  "benefit": "On a Cessna Citation jet, TU Delft reports that it clearly beat an older model-based method. The summary gives no single percentage.",
+  "use": "Useful while our weight, drag and water forces are still uncertain.",
+  "catch": "It needs fast, clean sensors and actuators. The summary does not cover water contact.",
+  "first_test": "Give a simulated aircraft a 30% wrong model and compare this method with an ordinary autopilot.",
+  "evidence": "C",
+  "evidence_note": "Flight test by the team that designed it, on one aircraft.",
+  "rights": "unknown",
+  "rights_note": "Conference paper from 2018. No patent search was done, and copying the text needs permission.",
+  "open_route": "The method is published. Write our own code from the equations after a patent search.",
+  "ready": "soon",
+  "when": "test aircraft",
+  "problems": [
+   "P1",
+   "P7"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Design and flight testing of INDI on a passenger aircraft",
+    "url": "https://repository.tudelft.nl/record/uuid:964e1942-5c83-45e7-8ace-507a33ea3146",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened. The page says it 'clearly outperforms' the older method and gives no number."
+ },
+ {
+  "id": "AVI-013",
+  "name": "Learn-to-Fly: aircraft that model themselves",
+  "group": "Flying after damage",
+  "what": "The aircraft wiggles its controls, works out its own flight behaviour within minutes, and tunes its autopilot from that result.",
+  "benefit": "NASA reports successful flights of one stable and one unstable small aircraft using models found on board.",
+  "use": "Speed up early flights of scale models with different tails, floats or hull steps.",
+  "catch": "Risky first flights still need a safe height, a safety pilot and limits. It was shown on small research aircraft.",
+  "first_test": "Log deliberate control wiggles on a cheap model and compare the fitted behaviour with our prediction.",
+  "evidence": "C",
+  "evidence_note": "NASA's own flight tests, described in its conference paper.",
+  "rights": "open",
+  "rights_note": "NASA report with public access. We did not find released code or check patents.",
+  "ready": "soon",
+  "when": "test aircraft",
+  "problems": [
+   "P1",
+   "P4"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "NASA: online control design for Learn-to-Fly",
+    "url": "https://ntrs.nasa.gov/citations/20190027207",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened. One stable and one unstable aircraft confirmed."
+ },
+ {
+  "id": "AVI-014",
+  "name": "Neural network control on NASA's F-15",
+  "group": "Flying after damage",
+  "what": "NASA let a neural network adjust an F-15's controls in flight, to help it cope with damage. The work began in the late 1990s.",
+  "benefit": "A first test in 1999 met good handling standards. In a 2008 report, it restored stability margins after a simulated failure, compared with flights without it.",
+  "use": "A lesson: it helps with one failure, but it kept raising its own gain, so any adaptive helper needs firm limits.",
+  "catch": "The report warns that more adaptation could shake the structure. Pilot handling tests were not finished, and the aircraft was a modified fighter.",
+  "first_test": "Add a small adaptive term to a simulated autopilot. Check failures where it helps and where it hurts.",
+  "evidence": "C",
+  "evidence_note": "NASA's own flight tests with a simulated failure. We found no independent review.",
+  "rights": "open",
+  "rights_note": "NASA reports with public access. Patents and code were not checked.",
+  "ready": "watch",
+  "when": "later aircraft",
+  "problems": [],
+  "ai_or_printing": "ai",
+  "sources": [
+   {
+    "title": "NASA: Flight test of an intelligent flight control system",
+    "url": "https://ntrs.nasa.gov/citations/20110023963",
+    "opened": true
+   },
+   {
+    "title": "NASA: Online learning neural network flight results",
+    "url": "https://ntrs.nasa.gov/citations/20040105654",
+    "opened": true
+   },
+   {
+    "title": "NASA: 2008 flight results of the adaptive system",
+    "url": "https://ntrs.nasa.gov/citations/20080034509",
+    "opened": true
+   }
+  ],
+  "checker_note": "Read the 2008 report. It shows better stability margins and a limit; the pilot wobble in the old text was not in it, so it was removed."
+ },
+ {
+  "id": "AVI-015",
+  "name": "Fly-by-wire for a small twin (Diamond DA42)",
+  "group": "Flying after damage",
+  "what": "A four-seat twin was flown with electronic controls. Computers kept pitch, bank and speed inside limits and moved commands to spare paths after a fault.",
+  "benefit": "Test flights in 2012 showed limits on pitch, bank and airspeed and a response to gusts. The report gives no accident or workload figures.",
+  "use": "Shows that the idea can be scaled down to a small twin, for a later version of ours.",
+  "catch": "We found no sign that it became a product. Certifying electronic controls costs a lot.",
+  "first_test": "Add simple bank and speed limits to our flight simulator, then ask three pilots to try to exceed them.",
+  "evidence": "C",
+  "evidence_note": "A news report on the developer's test flights. No published data were found.",
+  "rights": "unknown",
+  "rights_note": "No licence or patent information was found, and patents were not searched.",
+  "open_route": "Use mechanical controls first. Develop limits on the uncrewed aircraft with open autopilot code.",
+  "ready": "watch",
+  "when": "later aircraft",
+  "problems": [],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "AVweb: DA42 fly-by-wire progress",
+    "url": "https://avweb.com/news/da42-fly-by-wire-progress/",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened. A 2012 news report of the developer's flights. It gives no numbers."
+ },
+ {
+  "id": "AVI-016",
+  "name": "Garmin emergency Autoland",
+  "group": "Automatic takeoff and landing",
+  "what": "A certified system that takes over when the crew cannot fly. It picks an airport, talks on the radio, lands and stops the aircraft.",
+  "benefit": "On 20 December 2025 it landed a King Air B200 twin turboprop in Colorado after cabin pressure was lost. The crew let it fly, and nobody was hurt.",
+  "use": "A proven pattern for emergency help on a twin turboprop, and a possible purchased option.",
+  "catch": "It needs a suitable runway. We found no version that lands on water, and each aircraft type needs its own approval.",
+  "first_test": "List every action it performs, then mark which ones change for a lake or harbour.",
+  "evidence": "A",
+  "evidence_note": "Certified and used in a real emergency. The event is widely reported, but it is only one case.",
+  "rights": "unknown",
+  "rights_note": "Commercial product. We did not search its patents, and some probably exist.",
+  "open_route": "Develop our own water-landing sequence on the uncrewed aircraft with ArduPilot, after a patent search.",
+  "ready": "now",
+  "when": "later aircraft",
+  "problems": [],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "FLYING: Autoland passes first real-world test",
+    "url": "https://www.flyingmag.com/garmin-autoland-passes-first-real-world-test/",
+    "opened": true
+   },
+   {
+    "title": "AOPA: King Air autolands in Colorado",
+    "url": "https://aopa.org/news-and-media/all-news/2025/december/22/king-air-autolands-in-colorado",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened both. King Air B200, 20 December 2025 and no injuries confirmed. Garmin now says over 2,500 aircraft carry it."
+ },
+ {
+  "id": "AVI-017",
+  "name": "Self-flying Cessna Caravan cargo aircraft",
+  "group": "Automatic takeoff and landing",
+  "what": "Reliable Robotics fits a working cargo aircraft with an autopilot meant to run from taxi to landing. A remote pilot supervises.",
+  "benefit": "The company has shown automated taxi, takeoff and landing with nobody aboard. The FAA approved its certification plan in 2023.",
+  "use": "A public example of how the FAA treats automation on an aircraft close to our weight.",
+  "catch": "Approval has slipped. In 2023 the company expected it within about two years; by April 2026 the target was 2028.",
+  "first_test": "Read the public parts of its certification plan and make a list of tests we would also need.",
+  "evidence": "C",
+  "evidence_note": "Company demonstrations reported by the trade press. We found no published safety figures.",
+  "rights": "unknown",
+  "rights_note": "Commercial system. Patents and licence terms were not checked.",
+  "open_route": "Learn from the public certification route. Build the uncrewed prototype on open autopilot software.",
+  "ready": "soon",
+  "when": "later aircraft",
+  "problems": [],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "AOPA: Flying the pattern with robot 208B",
+    "url": "https://www.aopa.org/news-and-media/all-news/2025/december/11/flying-the-pattern-with-robot-208b",
+    "opened": true
+   },
+   {
+    "title": "Aviation Week: certification plan approved",
+    "url": "https://aviationweek.com/aerospace/advanced-air-mobility/reliable-robotics-certification-plan-formally-approved-faa",
+    "opened": true
+   },
+   {
+    "title": "DroneXL: certification status, April 2026",
+    "url": "https://dronexl.co/2026/04/21/reliable-robotics-160m-nimble-partners-faa-certification/",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened the 2023 article and a 2026 report. Added the new target date; approval had not been granted by April 2026."
+ },
+ {
+  "id": "AVI-018",
+  "name": "Airbus camera-guided takeoff and landing",
+  "group": "Automatic takeoff and landing",
+  "what": "In a project called ATTOL, an airliner used cameras and image recognition to taxi, take off and land without radio beams from the ground.",
+  "benefit": "Airbus reports over 500 test flights. About 450 gathered video, and six flights tested automatic operation with five takeoffs and landings each.",
+  "use": "Shows how much video is needed before a camera can guide a landing. Our lake and harbour data would be new.",
+  "catch": "The project ended in 2020 without a product. Glare, spray and featureless water are harder than painted runways.",
+  "first_test": "Mount one camera on a boat or light aircraft and collect 50 labelled approaches in varied light.",
+  "evidence": "C",
+  "evidence_note": "Figures come from Airbus only. No accuracy numbers were published on the page we read.",
+  "rights": "unknown",
+  "rights_note": "No licence is offered. Airbus patents were not searched.",
+  "open_route": "Train our own detector on the open LARD runway images plus our own water footage.",
+  "ready": "later",
+  "when": "later aircraft",
+  "problems": [],
+  "ai_or_printing": "ai",
+  "sources": [
+   {
+    "title": "Airbus: ATTOL concludes",
+    "url": "https://airbus.com/en/newsroom/press-releases/2020-06-airbus-concludes-attol-with-fully-autonomous-flight-tests",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened. Flight counts match and are Airbus's own."
+ },
+ {
+  "id": "AVI-019",
+  "name": "LARD open runway image collection",
+  "group": "Automatic takeoff and landing",
+  "what": "Free pictures of runways seen from the approach path, with the runway marked in each one. A tool makes more pictures from maps and flight simulators.",
+  "benefit": "It offers over 100,000 made-up images from about 250 busy airports, plus labelled real landing footage for testing.",
+  "use": "Train a runway finder for the test aircraft. The same tool could make labelled lake and harbour approaches.",
+  "catch": "Most images are synthetic, and none that we saw show water landings. Map providers may limit reuse of their pictures.",
+  "first_test": "Train a small detector on it and score it on 200 real approach images it has never seen.",
+  "evidence": "C",
+  "evidence_note": "Released by a research team with its own test scores. We have not run it.",
+  "rights": "mixed",
+  "rights_note": "Code is MIT. The page names no separate licence for the images, and the newer models are AGPL.",
+  "open_route": "Use the MIT code to make our own images from sources whose terms allow it, such as our own flight video.",
+  "ready": "now",
+  "when": "test aircraft",
+  "problems": [],
+  "ai_or_printing": "ai",
+  "sources": [
+   {
+    "title": "LARD code and data",
+    "url": "https://github.com/deel-ai/LARD",
+    "opened": true
+   },
+   {
+    "title": "LARD 2.0 paper (2026)",
+    "url": "https://arxiv.org/abs/2603.26748",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened both. Over 100,000 images, about 250 airports and MIT code confirmed. No image licence is shown."
+ },
+ {
+  "id": "AVI-020",
+  "name": "Drone that finds the calm patch in waves",
+  "group": "Landing on water",
+  "what": "A Canadian thesis shows a drone measuring waves below it with range sensors, then waiting for a stretch of low waves before it lands on the water.",
+  "benefit": "It estimates wave height, period and direction on the spot with no earlier forecast. We could not open the full text to read its error figures.",
+  "use": "Choose where and when the uncrewed flying boat touches down, and warn a pilot of a bad spot.",
+  "catch": "The drone could hover over the spot, while our aircraft flies past at speed. Sound sensors also work poorly at an angle.",
+  "first_test": "Hang a cheap laser rangefinder from a pier, log waves and check whether calm gaps can be predicted.",
+  "evidence": "C",
+  "evidence_note": "One student thesis from 2025, known to us only through search excerpts.",
+  "rights": "unknown",
+  "rights_note": "University thesis. Reuse terms and patents were not checked.",
+  "open_route": "Write our own estimator from standard wave formulas and test it against a buoy.",
+  "ready": "soon",
+  "when": "test aircraft",
+  "problems": [
+   "P5"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Taylor: Autonomous landing of an unmanned aircraft on water in an unknown sea state",
+    "url": "https://dal.scholaris.ca/items/2d5bbeeb-8b6c-40e3-80f5-ba67f6143649",
+    "opened": false
+   }
+  ],
+  "checker_note": "The old link has moved and the new page refused us, so this card still rests on search excerpts."
+ },
+ {
+  "id": "AVI-021",
+  "name": "Sea Scout: robot flying boat with laser wave sensor",
+  "group": "Landing on water",
+  "what": "A 135 kg uncrewed flying boat with a 3 m wing, built for the US Navy by Oregon Iron Works. A laser measured the waves and set its landing path.",
+  "benefit": "It made two automatic water landings in May 2006. It was designed for waves up to sea state 3, about 0.5 to 1.25 m.",
+  "use": "A close example for our own uncrewed test aircraft, because it measured the waves before landing.",
+  "catch": "We found no test report or later results. Two landings say little about reliability.",
+  "first_test": "Look for its Navy test reports, then log a small laser rangefinder over ripples, chop and glassy water.",
+  "evidence": "C",
+  "evidence_note": "Programme manager's statement in the trade press. The wave limit was a design goal, not a result.",
+  "rights": "unknown",
+  "rights_note": "No licence or patent information was found. Navy rights may apply.",
+  "open_route": "Combine an off-the-shelf laser or radar rangefinder with our own landing code on ArduPilot.",
+  "ready": "soon",
+  "when": "test aircraft",
+  "problems": [
+   "P5"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "FlightGlobal: flying boat UAV makes water landings",
+    "url": "https://flightglobal.com/flying-boat-uav-makes-a-splash-with-successful-water-landings/67778.article",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened. All figures match. We found no later results. Another robot seaplane made 22 takeoffs and landings; see WAT-048."
+ },
+ {
+  "id": "AVI-022",
+  "name": "Radar height caller for glassy water",
+  "group": "Landing on water",
+  "what": "Smooth water hides the surface from the eye. A small radar on a strut measures height and a phone speaks it to the pilot.",
+  "benefit": "The maker states an accuracy of 20 cm (8 in) up to 91 m (300 ft). The older laser model struggles over water.",
+  "use": "Cheap help for flat-water landings, for both pilots and the test aircraft.",
+  "catch": "It depends on a battery, a phone and Bluetooth, and it is not a certified altimeter. A nearby float can disturb the beam.",
+  "first_test": "Fix one above a calm pool or pier, then compare it with a tape measure at ten heights and in light rain.",
+  "evidence": "C",
+  "evidence_note": "Maker's accuracy figure and one magazine review. We found no independent water test.",
+  "rights": "unknown",
+  "rights_note": "Commercial product costing about $1,220. Patents were not checked.",
+  "open_route": "Build one from a standard short-range radar module and our own open code.",
+  "ready": "now",
+  "when": "first aircraft",
+  "problems": [
+   "P5"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "AOPA: Stadia Neptune radar altimeter",
+    "url": "https://www.aopa.org/news-and-media/all-news/2025/december/pilot/products-stadia-neptune-radar-altimeter",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened. 8 inches, 300 ft and the price match. All are the maker's figures."
+ },
+ {
+  "id": "AVI-023",
+  "name": "Wheel warning that senses water or land",
+  "group": "Landing on water",
+  "what": "A laser looks at the surface below, tells water from land and compares it with the wheels. It warns if wheels are down over water or up over a runway.",
+  "benefit": "AOPA found that most abnormal-contact accidents, the leading cause for seaplanes, were wheels-down water landings. Wipaire's laser unit checks from about 400 ft and warns near 50 ft. No miss rate is given.",
+  "use": "Direct protection for an amphibian like ours, and simple enough for the first aircraft.",
+  "catch": "The maker says very shallow, choppy or littered water can also set it off. Older units ask the pilot to press 'land' or 'water', so a wrong press defeats them.",
+  "first_test": "Record laser, radar and camera readings over a lake, wet tarmac and grass. See if a simple rule separates them.",
+  "evidence": "C",
+  "evidence_note": "Standard on new Wipline floats since 2017, by the maker's account. We found no measured detection rate.",
+  "rights": "mixed",
+  "rights_note": "Google is reported to list US 6,927,702 as expired. US 9,586,694, filed 2015, uses radio or light plus ultrasound and may be in force. Neither was opened.",
+  "ready": "now",
+  "when": "first aircraft",
+  "problems": [
+   "P5"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "AOPA seaplane accident report: conclusions",
+    "url": "https://aopa.org/training-and-safety/air-safety-institute/accident-analysis/seaplane-accident-report/conclusions-and-recommendations",
+    "opened": true
+   },
+   {
+    "title": "Wipaire: Laser Gear Advisory",
+    "url": "http://www.wipaire.com/wipline-floats/laser-gear-advisory/",
+    "opened": true
+   },
+   {
+    "title": "Aircraft Spruce: amphibian gear warning system",
+    "url": "https://www.aircraftspruce.com/catalog/avpages/amphibiangear1.php",
+    "opened": true
+   },
+   {
+    "title": "US 6,927,702 Landing gear warning system",
+    "url": "https://patents.google.com/patent/US6927702",
+    "opened": false
+   }
+  ],
+  "open_route": "Follow the older expired patent: one laser and a gear check. Leave out the ultrasound sensor used in the 2015 patent. Its claims must be read first.",
+  "checker_note": "Corrected: such a unit has been sold since 2017. Grade raised from D to C and rights changed to mixed after finding a 2015 patent."
+ },
+ {
+  "id": "AVI-024",
+  "name": "LaRS pictures of boats, buoys and swimmers",
+  "group": "Landing on water",
+  "what": "A research collection of water scenes in which people marked every boat, buoy, swimmer, animal and floating object. It trains cameras to spot what is in the way.",
+  "benefit": "It has over 4,000 fully marked pictures from lakes, rivers and seas. The authors compared 27 methods on it.",
+  "use": "Learn how a landing-area camera should be trained and scored before we collect our own pictures.",
+  "catch": "The view is from boats, not from the air, and small floating logs are not a separate group. Commercial use is forbidden.",
+  "first_test": "Study its labels, then mark 300 of our own drone pictures of a harbour in the same way.",
+  "evidence": "C",
+  "evidence_note": "Made and scored by one university team. We have not tested it.",
+  "rights": "mixed",
+  "rights_note": "CC BY-NC 4.0 plus terms that ban commercial use and sharing. Fine to read, not to build into a product.",
+  "open_route": "Collect and label our own aerial harbour pictures, and publish them under CC BY 4.0.",
+  "ready": "now",
+  "when": "test aircraft",
+  "problems": [
+   "P5"
+  ],
+  "ai_or_printing": "ai",
+  "sources": [
+   {
+    "title": "LaRS dataset",
+    "url": "https://lojzezust.github.io/lars-dataset/",
+    "opened": true
+   },
+   {
+    "title": "LaRS terms and conditions",
+    "url": "https://lojzezust.github.io/lars-dataset/terms.html",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened the terms. Non-commercial use only and no sharing are confirmed."
+ },
+ {
+  "id": "AVI-025",
+  "name": "AIS-catcher ship position receiver",
+  "group": "Landing on water",
+  "what": "Large ships broadcast their position and course by radio. This free program picks up those messages with a small USB radio.",
+  "benefit": "It decodes ship messages on many low-cost radios. We found no study of how much it helps seaplanes avoid boats.",
+  "use": "Show ships near a landing area on the crew's map, and log harbour traffic before trials.",
+  "catch": "Small boats often have no transmitter. The author says it is a hobby project that must not be used for navigation or safety.",
+  "first_test": "Log a harbour for a day, film it as well and count how many moving boats never appear.",
+  "evidence": "C",
+  "evidence_note": "The developer's description. AIS itself is in daily use on ships.",
+  "rights": "open",
+  "rights_note": "GPL-3.0, confirmed on 2026-12-29. Some countries limit reception of these messages.",
+  "ready": "now",
+  "when": "ground",
+  "problems": [],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "AIS-catcher source code",
+    "url": "https://github.com/jvde-github/AIS-catcher",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened. Licence and the author's safety warning confirmed."
+ },
+ {
+  "id": "AVI-026",
+  "name": "Water depth maps from satellites",
+  "group": "Landing on water",
+  "what": "A space laser measures depth along thin lines in clear water. A computer then uses colour photos from another satellite to fill in the rest.",
+  "benefit": "For a South African lagoon, the depth error was 0.45 m against laser points that had been held back.",
+  "use": "First check of remote lagoons and lakes for shallow spots before anyone visits.",
+  "catch": "Half a metre matters to a hull. It works poorly in murky or deep water and misses logs and single rocks.",
+  "first_test": "Map one local lake with public survey data and compare the satellite depth at 100 points.",
+  "evidence": "C",
+  "evidence_note": "One reviewed study of one lagoon. The check used the same kind of laser data as the training.",
+  "rights": "open",
+  "rights_note": "NASA lists the paper for public use. The satellite data are free; we did not find its code.",
+  "ready": "now",
+  "when": "ground",
+  "problems": [],
+  "ai_or_printing": "ai",
+  "sources": [
+   {
+    "title": "NASA: satellite-only model of Langebaan Lagoon (2026)",
+    "url": "https://ntrs.nasa.gov/citations/20260001902",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened. 0.45 m confirmed, checked against the same kind of satellite data."
+ },
+ {
+  "id": "AVI-027",
+  "name": "Stratux home-built traffic receiver",
+  "group": "Seeing other aircraft and wires",
+  "what": "A small computer and radio dongles that receive traffic and US weather broadcasts and show them on a tablet. Volunteers maintain the free software.",
+  "benefit": "A 2019 study found 53% fewer accidents in aircraft with such receivers than in those without. Its authors do not claim that the receivers caused all of this.",
+  "use": "Low-cost traffic and weather picture for crews and for the ground team during trials.",
+  "catch": "It hears only aircraft that transmit, or that ground stations relay. Owners who buy receivers may also be safer pilots.",
+  "first_test": "Build one, compare its list with a public tracking site for a day and record what it misses.",
+  "evidence": "C",
+  "evidence_note": "One correlational study by an FAA contractor, about receivers in general and not Stratux.",
+  "rights": "open",
+  "rights_note": "BSD-3-Clause, confirmed on 2026-12-29.",
+  "ready": "now",
+  "when": "test aircraft",
+  "problems": [],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Stratux source code",
+    "url": "https://github.com/stratux/stratux",
+    "opened": true
+   },
+   {
+    "title": "AOPA: accidents less likely with ADS-B In",
+    "url": "https://www.aopa.org/news-and-media/all-news/2019/april/18/study-shows-accidents-less-likely-with-ads-b-in",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened both. 53% is confirmed as a comparison by a contractor, not proof of cause."
+ },
+ {
+  "id": "AVI-028",
+  "name": "ADS-L: Europe's open low-power position signal",
+  "group": "Seeing other aircraft and wires",
+  "what": "A public radio format from Europe's aviation regulator. A cheap, low-power box sends the aircraft's position to others nearby.",
+  "benefit": "A hobby guide gives 5 to 15 km range for home-built units costing about 30 to 50 euros. That is not a controlled test.",
+  "use": "Make small test aircraft visible to gliders and light aircraft in Europe.",
+  "catch": "It does not count as equipment for instrument flight. Radio bands differ by country, and few US aircraft would hear it.",
+  "first_test": "With legal radio settings, place one unit on a hill and drive another away while logging lost messages.",
+  "evidence": "C",
+  "evidence_note": "The format is official, but the range figure is one website's estimate.",
+  "rights": "open",
+  "rights_note": "EASA publishes the specification. SoftRF, one program that uses it, is GPL-3.0.",
+  "ready": "now",
+  "when": "test aircraft",
+  "problems": [],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "EASA: introduction to ADS-L",
+    "url": "https://www.easa.europa.eu/en/the-agency/faqs/introduction-ads-l",
+    "opened": true
+   },
+   {
+    "title": "EASA: ADS-L 4 SRD-860 specification",
+    "url": "https://www.easa.europa.eu/en/downloads/137503/en",
+    "opened": true
+   },
+   {
+    "title": "SoftRF guide: range and cost",
+    "url": "https://static.dross.net/aviation/faq/softrf/",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened the range guide; 5 to 15 km and the cost match. The EASA page gave us only menus."
+ },
+ {
+  "id": "AVI-029",
+  "name": "DAIDALUS conflict-avoidance advice",
+  "group": "Seeing other aircraft and wires",
+  "what": "NASA's free code works out which headings, speeds and heights would bring two aircraft too close, and suggests a safe way out.",
+  "benefit": "It serves as a reference version of the US standard for uncrewed aircraft. We found no figure for collisions prevented.",
+  "use": "Give the ground pilot of the test aircraft clear 'do not turn this way' bands.",
+  "catch": "It needs good position data for the other aircraft. Its last release is from November 2023.",
+  "first_test": "Replay 100 made-up encounters and compare its advice with what a pilot would do.",
+  "evidence": "C",
+  "evidence_note": "NASA's own work, with mathematical proofs of the main formulas. Not graded on real encounters.",
+  "rights": "open",
+  "rights_note": "NASA Open Source Agreement. Its terms should be read before mixing it with other code.",
+  "ready": "now",
+  "when": "test aircraft",
+  "problems": [],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "DAIDALUS source code",
+    "url": "https://github.com/nasa/daidalus",
+    "opened": true
+   },
+   {
+    "title": "DANTi cockpit display prototype",
+    "url": "https://github.com/nasa/DANTi",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened. Reference role, 2023 release and NASA licence confirmed."
+ },
+ {
+  "id": "AVI-030",
+  "name": "Camera that spots aircraft without radios",
+  "group": "Seeing other aircraft and wires",
+  "what": "Amazon released millions of sky pictures with aircraft marked in them. Researchers used them to train AirTrack, a camera system that finds small, distant aircraft.",
+  "benefit": "AirTrack's authors report tracking more than 95% of aircraft out to 700 m. Two aircraft closing at 120 m/s would cover that in about 6 seconds.",
+  "use": "A second pair of eyes for the test aircraft against gliders and older aircraft with no transmitter.",
+  "catch": "700 m is short for a fast aircraft. Sun, haze, spray and sea clutter would need new testing.",
+  "first_test": "Test a trained model on our own sky video, including sun glare and waterline scenes.",
+  "evidence": "C",
+  "evidence_note": "Developer's results, including flights with a Cessna. The closing time is our own sum.",
+  "rights": "open",
+  "rights_note": "The pictures use the CDLA Permissive 1.0 licence. We found no licence for the AirTrack software.",
+  "ready": "soon",
+  "when": "test aircraft",
+  "problems": [],
+  "ai_or_printing": "ai",
+  "sources": [
+   {
+    "title": "Airborne Object Tracking dataset",
+    "url": "https://registry.opendata.aws/airborne-object-tracking/",
+    "opened": true
+   },
+   {
+    "title": "AirTrack paper",
+    "url": "https://arxiv.org/abs/2209.12849",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened both. Over 95% to 700 m and the picture licence are confirmed."
+ },
+ {
+  "id": "AVI-031",
+  "name": "Finding power lines in forward camera views",
+  "group": "Seeing other aircraft and wires",
+  "what": "A neural network trained to pick out thin cables and their towers in pictures from an aircraft's forward camera.",
+  "benefit": "The authors report spotting cables from several hundred metres and doing better than an earlier method. The system also ran in flight.",
+  "use": "Warn of wires across rivers, bays and valleys, where flying boats fly low.",
+  "catch": "No missed-wire rate for real flights was found. Thin wires can vanish against trees or in poor light.",
+  "first_test": "Photograph known river crossings at 200, 400 and 800 m and score how many wires are found.",
+  "evidence": "C",
+  "evidence_note": "One team's own tests on two picture collections.",
+  "rights": "unknown",
+  "rights_note": "The paper is CC BY 4.0. We found no released code or data licence for this version.",
+  "open_route": "Combine free obstacle maps with a detector trained on our own pictures.",
+  "ready": "soon",
+  "when": "test aircraft",
+  "problems": [],
+  "ai_or_printing": "ai",
+  "sources": [
+   {
+    "title": "Power line and pylon detection for low-flying aircraft",
+    "url": "https://arxiv.org/abs/2407.14352",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened the abstract. It gives 'several hundred metres' and no error rate."
+ },
+ {
+  "id": "AVI-032",
+  "name": "Terrain warning from free height maps",
+  "group": "Finding the way",
+  "what": "A program looks ahead on a digital map and warns if the flight path meets rising ground. The key 1995 patent has passed its 20 years.",
+  "benefit": "Terrain warnings are standard on airliners. A 2005 to 2014 airline study found that they worked as designed, but not always in time, and some crews reacted late.",
+  "use": "A free terrain display for the test aircraft and a second opinion for crews.",
+  "catch": "The free map shows the surface to within about 4 m and is not certified. Later Honeywell patents may cover some alert logic.",
+  "first_test": "Fly 50 simulated approaches to a fjord or island and count missed and false warnings.",
+  "evidence": "A",
+  "evidence_note": "The method is in airline use. A home-built version on free maps would need its own proof.",
+  "rights": "expired",
+  "rights_note": "US 5,839,080, filed 1995-07-31 according to a search result. The free map must carry a source notice.",
+  "ready": "now",
+  "when": "test aircraft",
+  "problems": [],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "IATA study of flight into terrain accidents",
+    "url": "https://www.iata.org/contentassets/06377898f60c46028a4dd38f13f979ad/cfit-1st-edition.pdf",
+    "opened": true
+   },
+   {
+    "title": "Copernicus 30 m height map",
+    "url": "https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM",
+    "opened": true
+   },
+   {
+    "title": "US 5,839,080 Terrain awareness system",
+    "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/5839080",
+    "opened": false
+   }
+  ],
+  "checker_note": "Read the IATA study; it says warnings worked as designed but not always in time. The patent date is confirmed only through related patents."
+ },
+ {
+  "id": "AVI-033",
+  "name": "XCSoar map of where you can glide to",
+  "group": "Finding the way",
+  "what": "Free software that glider pilots use. It draws a line round every place the aircraft can reach without power, allowing for terrain, and shows the height on arrival.",
+  "benefit": "Its manual describes the reach line and arrival height at each landing place. We found no measured accuracy for a heavy twin.",
+  "use": "After both engines stop, show which lakes, bays and runways are still in reach.",
+  "catch": "It needs our true glide performance, including stopped propellers. It does not know waves or boats.",
+  "first_test": "Enter an estimated glide curve, then compare its reach line with 20 simulated engine-out descents.",
+  "evidence": "A",
+  "evidence_note": "Long-established program for gliders. Not tested for our type of aircraft.",
+  "rights": "open",
+  "rights_note": "GPL-2.0 or later, confirmed on 2026-12-29.",
+  "ready": "now",
+  "when": "first aircraft",
+  "problems": [],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "XCSoar source code",
+    "url": "https://github.com/XCSoar/XCSoar",
+    "opened": true
+   },
+   {
+    "title": "XCSoar manual 7.45, section 4.12",
+    "url": "https://download.xcsoar.org/releases/7.45/XCSoar-manual.pdf",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened the licence page and the manual. The reach line and arrival heights are described there."
+ },
+ {
+  "id": "AVI-034",
+  "name": "Navigation by the Earth's magnetic map",
+  "group": "Finding the way",
+  "what": "Rocks make small, fixed patterns in the Earth's magnetic field. A sensor and a map can show position when satellite signals are blocked.",
+  "benefit": "One developer reports a best error of 22 m and at least 11 times less drift than an inertial system. SandboxAQ and Airbus report staying within 1.85 km for 95% of the time, and 74 m at best, in over 150 hours.",
+  "use": "Backup navigation over sea, where there are no landmarks for a camera.",
+  "catch": "The aircraft's own steel, motors and wiring disturb the sensor. Good magnetic maps do not exist everywhere.",
+  "first_test": "Run the free example flights, then try to clean up the signal from the sensors inside the cabin.",
+  "evidence": "C",
+  "evidence_note": "All figures come from the developers. Best results are single flights and not typical.",
+  "rights": "mixed",
+  "rights_note": "US Air Force and MIT flight data are public domain. The 22 m system is a company's own product.",
+  "open_route": "Start with the public-domain flight data, an ordinary magnetometer and published filtering methods.",
+  "ready": "later",
+  "when": "later aircraft",
+  "problems": [],
+  "ai_or_printing": "ai",
+  "sources": [
+   {
+    "title": "Open flight data for magnetic navigation",
+    "url": "https://zenodo.org/records/12723700",
+    "opened": true
+   },
+   {
+    "title": "Quantum-assured magnetic navigation (2025)",
+    "url": "https://arxiv.org/abs/2504.08167",
+    "opened": true
+   },
+   {
+    "title": "GPS World: SandboxAQ and Acubed flight results",
+    "url": "https://www.gpsworld.com/sandboxaq-and-acubed-advance-magnetic-navigation/",
+    "opened": true
+   }
+  ],
+  "checker_note": "The Airbus link was dead and was replaced. 74 m was the best of over 150 hours, so the typical result was added."
+ },
+ {
+  "id": "AVI-035",
+  "name": "Signed satellite signals against fake GPS",
+  "group": "Finding the way",
+  "what": "Europe's Galileo satellites now sign their navigation messages. A receiver can check the signature and reject forged messages.",
+  "benefit": "The service has been operational since July 2025 and is required in new European truck recorders. We found no figure for attacks stopped.",
+  "use": "Extra warning on test aircraft when someone sends false position messages.",
+  "catch": "It does not stop jamming, and a delayed copy of a real signal may still fool a receiver. Aircraft standards are still being written.",
+  "first_test": "Run the open checker on a low-cost receiver for a week and log how often signatures arrive.",
+  "evidence": "A",
+  "evidence_note": "In regular use on the road, not yet standard in aircraft.",
+  "rights": "open",
+  "rights_note": "The service is free. The galileo-osnma code is Apache-2.0 or MIT.",
+  "ready": "now",
+  "when": "test aircraft",
+  "problems": [],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "EUSPA: signed Galileo service available",
+    "url": "https://www.euspa.europa.eu/newsroom-events/news/testing-operations-galileo-osnma-service-now-available-users",
+    "opened": true
+   },
+   {
+    "title": "galileo-osnma open checker",
+    "url": "https://github.com/daniestevez/galileo-osnma",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened both. The July 2025 start, the truck rule and the licences are confirmed."
+ },
+ {
+  "id": "AVI-036",
+  "name": "Wing angle estimated without a probe",
+  "group": "Sensing air, ice and loads",
+  "what": "A low-cost flight controller inside the fuselage works out the angle of the air on the wing from motion alone. No vane or tube sticks out.",
+  "benefit": "NASA reports good agreement with a calibrated vane on a crewed light aircraft in 2026. The summary gives no error in degrees.",
+  "use": "Backup stall warning if spray, salt or ice blocks the outside sensors.",
+  "catch": "Sensor noise and drift had to be corrected. It should back up a real probe, not replace it.",
+  "first_test": "Copy the method in our simulator, then test it on a model that also carries a cheap vane.",
+  "evidence": "C",
+  "evidence_note": "Flight test by the NASA researcher who made the method.",
+  "rights": "open",
+  "rights_note": "NASA report cleared for public use. We did not find released code or check patents.",
+  "ready": "soon",
+  "when": "test aircraft",
+  "problems": [
+   "P6"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "NASA TM-20260003488: flow angles from a small flight controller",
+    "url": "https://ntrs.nasa.gov/citations/20260003488",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened. Good agreement with a vane is confirmed, with no figure in degrees."
+ },
+ {
+  "id": "AVI-037",
+  "name": "Glass-fibre threads that feel wing bending",
+  "group": "Sensing air, ice and loads",
+  "what": "Hair-thin glass fibres are glued along a wing. Light sent through them shows how much each short length is stretched.",
+  "benefit": "On NASA's Ikhana drone, six fibres gave over 2,000 readings and weighed under 0.9 kg (2 lb) together. They were checked against 16 ordinary gauges; the page gives no error figure.",
+  "use": "Measure booms, wing and printed joints during load tests, and later in flight.",
+  "catch": "The reading box is costly, and repairs to glued fibres are awkward. Salt water needs good sealing.",
+  "first_test": "Glue one fibre and three ordinary strain gauges to a printed beam, then compare them while loading it.",
+  "evidence": "C",
+  "evidence_note": "NASA's own tests. The pages we read describe the check but give no result in percent.",
+  "rights": "mixed",
+  "rights_note": "US 7,520,176, granted 2009-04-21 to NASA. One search showed it lapsed for unpaid fees; we could not confirm that. NASA holds related patents.",
+  "ready": "now",
+  "when": "test aircraft",
+  "problems": [
+   "P4",
+   "P5",
+   "P8"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "NASA: fibre-optic wing sensing on Ikhana",
+    "url": "https://www.nasa.gov/?p=42092",
+    "opened": true
+   },
+   {
+    "title": "NASA: Ikhana fibre-optic wing shape paper",
+    "url": "https://ntrs.nasa.gov/citations/20080012474",
+    "opened": true
+   },
+   {
+    "title": "US 7,520,176 shape-sensing method",
+    "url": "https://patents.google.com/patent/US7520176",
+    "opened": false
+   }
+  ],
+  "open_route": "Glue on ordinary strain gauges or commercial fibre sensors and compute bending with textbook beam formulas, which leaves out NASA's shape method.",
+  "checker_note": "Opened the NASA pages. We could not confirm the lapse or the 6% figure, so rights became mixed and 6% was removed. See STR-028."
+ },
+ {
+  "id": "AVI-038",
+  "name": "SailTrack printed wireless load sensor",
+  "group": "Sensing air, ice and loads",
+  "what": "Students at the University of Padua made a small battery box that measures rope and rigging loads on a racing boat and sends them by radio. The case can be 3D printed.",
+  "benefit": "The plans, parts list and code are all free. No accuracy or salt-water life figures are given.",
+  "use": "Cheap load logging on tow-tank models, mooring lines, ramp hinges and printed test joints.",
+  "catch": "It is a student project, not a certified instrument. Radio links can drop out near water.",
+  "first_test": "Build one, hang known weights from it, then leave it in salt spray for a week and repeat.",
+  "evidence": "D",
+  "evidence_note": "The design is published, but we found no measured performance.",
+  "rights": "open",
+  "rights_note": "GPL-3.0, confirmed on 2026-12-29.",
+  "ready": "now",
+  "when": "test aircraft",
+  "problems": [
+   "P2",
+   "P5",
+   "P8"
+  ],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "SailTrack Strain hardware and code",
+    "url": "https://github.com/metisvela/sailtrack-strain",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened. Licence confirmed and no accuracy figure given."
+ },
+ {
+  "id": "AVI-039",
+  "name": "Aircraft that weighs itself on its wheels",
+  "group": "Sensing air, ice and loads",
+  "what": "Sensors read the pressure in the landing gear legs. A computer then works out total weight and balance point before takeoff.",
+  "benefit": "The patents describe correcting for friction in the legs, which can make readings falsely low. We found no published accuracy figure.",
+  "use": "Catch a loading mistake before takeoff, when cargo and fuel shift the balance point.",
+  "catch": "It cannot weigh the aircraft afloat. There, we would have to read how deep the hull sits at several points.",
+  "first_test": "Put four cheap load cells under a loaded model, then float it and compare weight from its waterline.",
+  "evidence": "D",
+  "evidence_note": "We found patents and descriptions, not independent measurements.",
+  "rights": "mixed",
+  "rights_note": "US 6,032,090 is past its term if filed in 1997. Boeing's US 7,967,244, filed 2006-11-16, could run to about March 2028 if fees were paid.",
+  "ready": "soon",
+  "when": "first aircraft",
+  "problems": [
+   "P7",
+   "P1"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "US 6,032,090 On-board aircraft weight",
+    "url": "https://patents.google.com/patent/US6032090",
+    "opened": false
+   },
+   {
+    "title": "US 7,967,244 Onboard aircraft weight and balance system",
+    "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/7967244",
+    "opened": true
+   }
+  ],
+  "open_route": "Weigh with load sensors on the legs only. This leaves out the leg-pressure sensors and stored friction data that every claim of the Boeing patent needs.",
+  "checker_note": "Read the Boeing patent. It may still be in force, so rights changed from expired to mixed. Card still has no measured accuracy."
+ },
+ {
+  "id": "AVI-040",
+  "name": "Laser that sees rough air ahead",
+  "group": "Sensing air, ice and loads",
+  "what": "A laser beam from the nose bounces off dust in clear air. The returning light shows wind changes ahead that ordinary weather radar cannot see.",
+  "benefit": "Japan's space agency measured airflow 17.5 km ahead on average in 2017 tests on a small jet.",
+  "use": "Early gust warning, and perhaps softer rides or lighter structure on a later aircraft.",
+  "catch": "The unit weighed 83.7 kg and used 936 W, which is heavy for us. Very clean air returns little light.",
+  "first_test": "Use published wind records to work out how much a 10-second warning would cut wing loads.",
+  "evidence": "C",
+  "evidence_note": "Measured by its developer. A Boeing 777 trial in 2018 checked that it could be fitted.",
+  "rights": "unknown",
+  "rights_note": "Agency and industry project. Patents were not checked.",
+  "open_route": "Use pressure or motion sensors on the wing to sense gusts, which needs no laser.",
+  "ready": "watch",
+  "when": "later aircraft",
+  "problems": [
+   "P4"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "JAXA SafeAvio project",
+    "url": "https://www.aero.jaxa.jp/eng/research/star/safeavio/",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened. Range, weight and power match JAXA's own figures."
+ },
+ {
+  "id": "AVI-041",
+  "name": "Ice detected by lost performance",
+  "group": "Sensing air, ice and loads",
+  "what": "A computer knows how fast the clean aircraft should fly at each power setting. If it flies worse than that, ice may be growing on it.",
+  "benefit": "In 2023 flights on two aircraft, the project reports that it noticed the loss in every icing encounter.",
+  "use": "Adds an ice warning through software and existing sensors, useful if a probe is blocked by spray.",
+  "catch": "It reacts only after performance has dropped. Freezing rain was not tested enough, and hull growth could look like ice.",
+  "first_test": "Add extra drag to our simulator at random and see how soon a simple comparison notices.",
+  "evidence": "C",
+  "evidence_note": "EU project with several partners, reporting on its own system.",
+  "rights": "unknown",
+  "rights_note": "The paper is open to read. Patents and code were not checked.",
+  "open_route": "Write our own comparison of expected and measured speed. A patent search should come first.",
+  "ready": "soon",
+  "when": "later aircraft",
+  "problems": [
+   "P6"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "DLR: hybrid ice detection, ICAS 2024",
+    "url": "https://elib.dlr.de/211352/",
+    "opened": true
+   },
+   {
+    "title": "FlightGlobal: hybrid ice detection",
+    "url": "https://www.flightglobal.com/ops-safety/2024/08/hybrid-ice-detection-combines-sensor-data-with-signs-of-degrading-aircraft-performance/",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened both. The 'every icing encounter' claim is in the news report of the project's final report, not in the paper's summary."
+ },
+ {
+  "id": "AVI-042",
+  "name": "Wireless sensors in place of wires",
+  "group": "Wiring and radio links",
+  "what": "Short-range radio links inside the aircraft replace some sensor wires. A worldwide radio band was set aside for this in 2015.",
+  "benefit": "An industry group says an Airbus A350 has 5,700 kg of wire, and about 30% of its wires could be replaced. That is an estimate, not a saving shown in flight.",
+  "use": "Reach doors, floats and removable panels, where wires break or leak.",
+  "catch": "The band is shared with height radars and must not disturb them. Batteries need care, and metal hull walls block radio.",
+  "first_test": "Put a sensor in each hull compartment of a mock-up and log lost messages with the doors shut.",
+  "evidence": "D",
+  "evidence_note": "A count of candidate wires on a large airliner. We found no weight saving measured in service.",
+  "rights": "mixed",
+  "rights_note": "The radio rules are public, but we found several patents on particular systems.",
+  "open_route": "Use two-wire sensor networks first, which cut most of the cable with proven parts.",
+  "ready": "later",
+  "when": "later aircraft",
+  "problems": [
+   "P1",
+   "P3"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "AVSI: about wireless aircraft links",
+    "url": "https://waic.avsi.aero/about/",
+    "opened": true
+   },
+   {
+    "title": "Survey of wireless avionics",
+    "url": "https://arxiv.org/abs/2006.12060",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened both. 5,700 kg and 30% are the industry group's own numbers."
+ },
+ {
+  "id": "AVI-043",
+  "name": "Control signals sent as light",
+  "group": "Wiring and radio links",
+  "what": "Fly-by-light sends control commands through glass fibres instead of copper wires. Lightning and radio noise do not disturb light in a fibre.",
+  "benefit": "NASA flew it on an F-18 actuator and reports far fewer wires. It gives no weight saving in the summary.",
+  "use": "Long runs through the twin booms and across a plastic or composite hull, which shields wires less than metal.",
+  "catch": "Dirt, bends and temperature change the light level, so NASA called for better calibration. Actuators still need power wires.",
+  "first_test": "Run a cheap fibre link beside a copper one near a spark source and count errors in each.",
+  "evidence": "C",
+  "evidence_note": "NASA and helicopter test flights, reported by the developers.",
+  "rights": "open",
+  "rights_note": "The NASA paper is public domain. Newer connector and control patents were not checked.",
+  "ready": "later",
+  "when": "later aircraft",
+  "problems": [
+   "P4"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "NASA TM-97-206223: fibre optics on the F-18",
+    "url": "https://ntrs.nasa.gov/citations/19970035035",
+    "opened": true
+   },
+   {
+    "title": "FlightGlobal: fly-by-light EC135 first flight",
+    "url": "https://www.flightglobal.com/fixed-wing/2002/02/fly-by-light-ec135-helicopter-makes-first-flight/",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened both. Eurocopter also named lower weight as a benefit but gave no figure."
+ },
+ {
+  "id": "AVI-044",
+  "name": "Meshtastic long-range text radios",
+  "group": "Wiring and radio links",
+  "what": "Cheap pocket radios that pass short messages from one to the next. No phone network or satellite is needed.",
+  "benefit": "The project's record page lists 206 km between two units with one in the air, using stock antennas.",
+  "use": "Send position and simple health data from the test aircraft to boats and shore, as a spare link.",
+  "catch": "It is slow, messages can be lost, and it must never carry flight commands. Radio rules differ by country and in flight.",
+  "first_test": "Within local rules, send one position a minute from a hill to a boat and map where messages fail.",
+  "evidence": "C",
+  "evidence_note": "Reported by users on the project's site. Ordinary range is usually much shorter.",
+  "rights": "open",
+  "rights_note": "The firmware is GPL-3.0, confirmed on 2026-12-29.",
+  "ready": "now",
+  "when": "test aircraft",
+  "problems": [],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Meshtastic range records",
+    "url": "https://meshtastic.org/docs/overview/range-tests/",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened. 206 km is the air record. The record between ground units is 354 km."
+ },
+ {
+  "id": "AVI-045",
+  "name": "Distress beacon that answers back",
+  "group": "Wiring and radio links",
+  "what": "An emergency beacon sends its position to satellites. With Galileo's return link, the beacon then shows survivors that the message was received.",
+  "benefit": "The operator reports an average of 37 seconds for the reply to reach the beacon, against a promise of 15 minutes.",
+  "use": "Fit to the aircraft and life rafts for remote ocean work.",
+  "catch": "The reply says the signal was received, not that help is close. Only beacons made for this service can show it.",
+  "first_test": "Compare approved beacons by weight, water activation and whether they have the return link.",
+  "evidence": "A",
+  "evidence_note": "In worldwide service. The 37 seconds was measured by the operator with its own test beacons.",
+  "rights": "open",
+  "rights_note": "The service is free to use. The beacons are commercial products and may be patented.",
+  "ready": "now",
+  "when": "first aircraft",
+  "problems": [],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "EUSPA: five years of the Galileo return link",
+    "url": "https://www.euspa.europa.eu/newsroom-events/news/galileo-sar-return-link-service-celebrates-five-years-saving-lives",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened. 37 seconds and the 15-minute target are confirmed as the operator's own measurement."
+ },
+ {
+  "id": "AVI-046",
+  "name": "pyEfis open flight display",
+  "group": "Helping the crew",
+  "what": "Free Python software that draws flight instruments on an ordinary screen. It gets its data from a companion program called FIX Gateway.",
+  "benefit": "Anyone can read and change the display. We found no measured accuracy, delay or failure rate.",
+  "use": "Try out screen layouts for water landing, tank status and cargo doors in our simulator.",
+  "catch": "It is made for home-built aircraft and has no approval. It must not be the only instrument in flight.",
+  "first_test": "Connect it to a flight simulator and add one page for wheels, hull leaks and water rudder.",
+  "evidence": "D",
+  "evidence_note": "A working open project, but we found no test results.",
+  "rights": "open",
+  "rights_note": "GPL-2.0 for both programs, checked on 2026-12-29.",
+  "ready": "now",
+  "when": "design tool",
+  "problems": [],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "pyEfis source code",
+    "url": "https://github.com/makerplane/pyEfis",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened. Licence confirmed for the display. The companion program was not checked."
+ },
+ {
+  "id": "AVI-047",
+  "name": "Home-built head-up display",
+  "group": "Helping the crew",
+  "what": "A small projector throws flight data onto a piece of glass in front of the pilot. A volunteer wrote the software to work with the Stratux receiver.",
+  "benefit": "The builder puts the parts at about $300, plus $150 for the receiver. He reports flying with it, but gives no test of landing accuracy.",
+  "use": "Explore whether height and sink rate in the pilot's view help on glassy water.",
+  "catch": "The image is not focused far away, so eyes must refocus. The projector it used is no longer sold.",
+  "first_test": "Show height and sink rate on a glass plate in a simulator. Compare 20 landings with and without it.",
+  "evidence": "D",
+  "evidence_note": "One builder's account. Studies of smart glasses that we saw in search results used simulators.",
+  "rights": "open",
+  "rights_note": "The README says GPL v3 while GitHub shows LGPL-3.0. Read the licence file before use.",
+  "ready": "now",
+  "when": "design tool",
+  "problems": [
+   "P5"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "EAA: Homebuilt HUD",
+    "url": "https://inspire.eaa.org/2019/03/27/homebuilt-hud-a-300-really-head-up-display-for-every-airplane/",
+    "opened": true
+   },
+   {
+    "title": "StratuxHud source code",
+    "url": "https://github.com/JohnMarzulli/StratuxHud",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened both. Costs match, the original projector is no longer sold, and the two licence statements do conflict."
+ },
+ {
+  "id": "AVI-048",
+  "name": "OpenMATB pilot workload test",
+  "group": "Helping the crew",
+  "what": "A free computer game for science. The player tracks a target, watches gauges, answers radio calls and manages fuel at the same time, much like flying.",
+  "benefit": "It remakes a well-known NASA test and lets anyone change it. It measures workload and gives no aircraft benefit by itself.",
+  "use": "Compare cockpit layouts and warnings before we build a cockpit.",
+  "catch": "It is not a flying simulator. Results from students may not match working seaplane pilots.",
+  "first_test": "Give ten people two versions of a warning and compare reaction time and missed tasks.",
+  "evidence": "B",
+  "evidence_note": "Another group used it to vary workload for 72 people. The grade is for its value as a test tool.",
+  "rights": "open",
+  "rights_note": "The repository holds the CeCILL 2.1 free licence. The 2020 paper describes GPL v3.",
+  "ready": "now",
+  "when": "design tool",
+  "problems": [],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "OpenMATB source code",
+    "url": "https://github.com/juliencegarra/OpenMATB",
+    "opened": true
+   },
+   {
+    "title": "Workload study of 72 people using OpenMATB (2026)",
+    "url": "https://arxiv.org/abs/2603.17767",
+    "opened": true
+   },
+   {
+    "title": "OpenMATB paper (2020)",
+    "url": "https://link.springer.com/article/10.3758/s13428-020-01364-w",
+    "opened": false
+   }
+  ],
+  "checker_note": "Opened the study; 72 people confirmed. The licence name did not show on the code page."
+ },
+ {
+  "id": "AVI-049",
+  "name": "Angle-of-attack display for pilots",
+  "group": "Helping the crew",
+  "what": "A small gauge that shows how close the wing is to stalling. US authorities and pilot groups promote it for light aircraft.",
+  "benefit": "In an FAA-funded study at three universities, it made no significant difference to normal approaches. At one of them, trained pilots flew steadier when the runway had no guidance lights.",
+  "use": "Useful on water, where no lights show the right glide path. Train crews to use it.",
+  "catch": "On those same runways, pilots with only the gauge or only the training did worse than those with neither. Untrained users also flew less steady engine-out approaches.",
+  "first_test": "In a simulator, fly 20 water approaches with and without it, both before and after training.",
+  "evidence": "B",
+  "evidence_note": "Independent university flights. They measured steady approaches, not accidents.",
+  "rights": "unknown",
+  "rights_note": "Many makers sell them. Patents were not checked.",
+  "open_route": "Show wing angle from our own sensors on an open display such as pyEfis.",
+  "ready": "now",
+  "when": "first aircraft",
+  "problems": [],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "DOT/FAA/TC-18/28: Angle of attack equipment in general aviation",
+    "url": "https://rosap.ntl.bts.gov/view/dot/57766/dot_57766_DS1.pdf",
+    "opened": true
+   }
+  ],
+  "checker_note": "Read the study summary. Wording corrected: without guidance lights, only pilots with both training and gauge did better."
+ },
+ {
+  "id": "AVI-050",
+  "name": "Pulsing landing lights to scare birds",
+  "group": "Helping the crew",
+  "what": "Landing lights flash in turn so that birds notice the aircraft sooner and move away. Several operators use them.",
+  "benefit": "Results disagree. US government tests in 2004 found no dependable effect in five species. In 2012, Canada geese noticed a model aircraft sooner with pulsing lights on than with lights off.",
+  "use": "Fit pulsing lights so that people can see us. Treat any help against birds as a possible extra.",
+  "catch": "Noticing sooner is not the same as avoiding a strike. An airline's five jets and a helicopter fleet had fewer strikes, but those counts had no proper controls.",
+  "first_test": "At a harbour, film birds as a boat with steady or pulsing lights approaches, in random order.",
+  "evidence": "C",
+  "evidence_note": "Government tests on captive birds point both ways, and fleet counts were uncontrolled. Fewer strikes have not been proved.",
+  "rights": "unknown",
+  "rights_note": "Commercial systems exist. Patents were not checked.",
+  "open_route": "Use an ordinary lamp flasher if we want to be seen, and rely on bird surveys and timing to avoid strikes.",
+  "ready": "now",
+  "when": "first aircraft",
+  "problems": [
+   "P6"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "USDA: landing lights and bird avoidance (2004)",
+    "url": "https://digitalcommons.unl.edu/icwdm_usdanwrc/79",
+    "opened": true
+   },
+   {
+    "title": "Vertical: helicopter operator's study",
+    "url": "https://verticalmag.com/news/metro-study-proves-pulselites-worth-preventing-bird-strikes/",
+    "opened": true
+   },
+   {
+    "title": "USDA and Purdue: aircraft lighting and Canada geese (2012)",
+    "url": "https://estebanfj.bio.purdue.edu/papers/JournalAppliedEcol49.pdf",
+    "opened": true
+   },
+   {
+    "title": "Airline field trial of pulsed lights (2006)",
+    "url": "https://digitalcommons.unl.edu/birdstrike2006/22",
+    "opened": true
+   }
+  ],
+  "checker_note": "Grade changed from X to C. Later US government tests found birds did notice lights sooner, and an airline saw fewer strikes without proper controls."
+ },
+ {
+  "id": "AVI-051",
+  "name": "Speech recognition for radio calls",
+  "group": "Helping the crew",
+  "what": "TU Delft retrained the free Whisper speech program on air traffic radio, so that it can turn calls into text.",
+  "benefit": "It got 13.5% of words wrong on real radio recordings, and 1.2 to 3.9% on clean simulated ones.",
+  "use": "Write down calls for the crew of a noisy cockpit, or for reviewing test flights.",
+  "catch": "One wrong number can be dangerous, so it must not act on clearances alone. Marine radio was not part of the training.",
+  "first_test": "Record 100 of our own practice calls with engine noise and count wrong numbers and call signs.",
+  "evidence": "C",
+  "evidence_note": "Measured by the team that made it, on public test sets.",
+  "rights": "open",
+  "rights_note": "The code is LGPL-3.0, confirmed on 2026-12-29. Terms for the recordings were not checked.",
+  "ready": "now",
+  "when": "test aircraft",
+  "problems": [],
+  "ai_or_printing": "ai",
+  "sources": [
+   {
+    "title": "TU Delft: Whisper for air traffic control",
+    "url": "https://repository.tudelft.nl/record/uuid:8e02d222-5775-441d-94d2-96c26156cf43",
+    "opened": true
+   },
+   {
+    "title": "WhisperATC source code",
+    "url": "https://github.com/jlvdoorn/WhisperATC",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened both. 13.5%, and 1.2 to 3.9%, are confirmed. The code licence is LGPL-3.0."
+ },
+ {
+  "id": "AVI-052",
+  "name": "Free flight records linked to repairs",
+  "group": "Aircraft health",
+  "what": "Real sensor logs from light aircraft, joined to the notes of what mechanics later fixed. It lets anyone practise spotting faults early.",
+  "benefit": "It holds 31,177 flight hours and 2,111 unplanned repairs of 36 kinds. We did not find a proven cut in breakdowns.",
+  "use": "Decide which engine and system readings our first aircraft should record from day one.",
+  "catch": "The aircraft are piston trainers, not salt-water turboprops, so a trained model will not carry over.",
+  "first_test": "Use the example notebook to predict one fault type, then list which sensors mattered most.",
+  "evidence": "C",
+  "evidence_note": "Real records released by researchers, with their own model scores.",
+  "rights": "open",
+  "rights_note": "The arXiv page shows CC BY-SA 4.0. The code repository is GPL-3.0.",
+  "ready": "now",
+  "when": "design tool",
+  "problems": [
+   "P6"
+  ],
+  "ai_or_printing": "ai",
+  "sources": [
+   {
+    "title": "NGAFID aviation maintenance dataset paper",
+    "url": "https://arxiv.org/abs/2210.07317",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened. Hours, repairs, kinds and the paper's licence are confirmed. The code licence was not rechecked."
+ },
+ {
+  "id": "AVI-053",
+  "name": "Open autopilot for drones that fly and float",
+  "group": "Landing on water",
+  "what": "A free add-on to the PX4 autopilot, from a robotics laboratory called PRISMA. One flight plan can mix waypoints in the air with waypoints on the water surface.",
+  "benefit": "In simulation the vehicle travelled steadily on calm water and in waves. The authors have not yet tested it on a real vehicle.",
+  "use": "A starting point for the uncrewed test aircraft, which must taxi, wait and drift on water as well as fly.",
+  "catch": "The simulated craft weighs 20 kg, and the paper describes no takeoff run across the water. That part would be ours to write.",
+  "first_test": "Run its two simulated trips, then replace the vehicle with a simple model of a small flying boat.",
+  "evidence": "C",
+  "evidence_note": "One team's simulations from 2026. No water or flight trials yet.",
+  "rights": "open",
+  "rights_note": "BSD-3-Clause, as shown on the project page.",
+  "ready": "now",
+  "when": "test aircraft",
+  "problems": [
+   "P5"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Custom PX4 firmware for aerial and marine missions",
+    "url": "https://arxiv.org/html/2609.20691",
+    "opened": true
+   },
+   {
+    "title": "PX4-HybridAerialMarineCustom code",
+    "url": "https://github.com/prisma-lab/PX4-HybridAerialMarineCustom",
+    "opened": true
+   }
+  ],
+  "checker_note": "Added by the checker, because no open autopilot for water and air was in the collection."
+ }
+]

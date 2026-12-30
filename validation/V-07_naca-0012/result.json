@@ -1,0 +1,62 @@
+{
+  "tripped XFOIL": {
+    "lift_slope_per_deg": 0.1155,
+    "test_slope": 0.1085,
+    "slope_error_pct": 6.4,
+    "drag_error_mean_pct": -2.3,
+    "drag_error_at_zero_lift_pct": -2.1,
+    "drag_error_worst_pct": -7.7,
+    "points_within_10pct": "23 of 23",
+    "max_lift": 1.747,
+    "test_max_lift": 1.635,
+    "max_lift_error_pct": 6.8,
+    "lift_pass": false,
+    "drag_pass": true,
+    "seconds": 0.47
+  },
+  "tripped NeuralFoil": {
+    "lift_slope_per_deg": 0.115,
+    "test_slope": 0.1085,
+    "slope_error_pct": 6.0,
+    "drag_error_mean_pct": -2.9,
+    "drag_error_at_zero_lift_pct": -1.8,
+    "drag_error_worst_pct": -9.2,
+    "points_within_10pct": "23 of 23",
+    "max_lift": 1.616,
+    "test_max_lift": 1.635,
+    "max_lift_error_pct": -1.2,
+    "lift_pass": false,
+    "drag_pass": true,
+    "seconds": 0.27
+  },
+  "smooth XFOIL": {
+    "lift_slope_per_deg": 0.1133,
+    "test_slope": 0.108,
+    "slope_error_pct": 4.9,
+    "drag_error_mean_pct": -12.5,
+    "drag_error_at_zero_lift_pct": -13.6,
+    "drag_error_worst_pct": -15.8,
+    "points_within_10pct": "2 of 8",
+    "max_lift": 1.747,
+    "test_max_lift": 1.596,
+    "max_lift_error_pct": 9.4,
+    "lift_pass": true,
+    "drag_pass": false,
+    "seconds": 0.77
+  },
+  "smooth NeuralFoil": {
+    "lift_slope_per_deg": 0.1128,
+    "test_slope": 0.108,
+    "slope_error_pct": 4.5,
+    "drag_error_mean_pct": -13.2,
+    "drag_error_at_zero_lift_pct": -13.3,
+    "drag_error_worst_pct": -17.5,
+    "points_within_10pct": "2 of 8",
+    "max_lift": 1.619,
+    "test_max_lift": 1.596,
+    "max_lift_error_pct": 1.5,
+    "lift_pass": true,
+    "drag_pass": false,
+    "seconds": 0.0
+  }
+}

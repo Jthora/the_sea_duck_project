@@ -1,0 +1,72 @@
+# Decisions
+
+What has been settled, what is still open, and what earlier reports got wrong. New entries go at the top of each table. Old ones stay, so that people can see how the project got here.
+
+## Settled
+
+| Date | Decision |
+|---|---|
+| 2026-12-29 | All files stay in plain Git, not Git LFS, because LFS has a storage budget that can block a push. Files over 5 MB are rebuilt from scripts instead |
+| 2026-12-29 | **Find the least detail that answers the question.** We must show that an ordinary computer cannot reach it before asking for a larger one. Flow simulations run from [compute](../compute/README.md), in short sessions |
+| 2026-12-29 | This is a shared project. Its files state what work needs, not what any one person owns. Private setups stay in files that Git ignores |
+| 2026-12-29 | **Required work costs a contributor $0.** Digital work never waits for a physical test. Published NACA and NASA experiments take that place, and the physical build is optional. See the [plan](research/engineering-capability-plan.md) |
+| 2026-12-29 | If a physical build becomes affordable, the first is a small radio-controlled seaplane, floated and towed on a lake before it flies. It is sized for a home printer. Full-size parts need an outside shop |
+| 2026-12-29 | Wave 1 of the [engineering capability plan](research/engineering-capability-plan.md) starts after the airframe group: a check of all our claims, and a virtual test laboratory (first planned as a physical test rig) |
+| 2026-12-29 | A think tank works on making the airframe lighter and slicker |
+| 2026-12-29 | We look for unpatented ground and prepare open disclosures there. Nothing is published until the owner approves it and a patent lawyer has checked it |
+| 2026-12-29 | When a patent stands in our way, we develop and publish a competitive open alternative. It must be a different design, because an open copy would still infringe |
+| 2026-12-29 | Newcomers get a small, easy start. The README is visual and fun, and documents follow the project's writing guide |
+| 2026-12-29 | Every research effort is documented, with timestamps |
+| 2026-12-29 | Install the first batch of engineering tools and set up this workspace |
+| 2026-12-29 | The first Sea Duck broadly matches the show and works practically. It does not need to fly the longest missions |
+| 2026-12-29 | Designs are digitized, resized and refitted into one new aircraft. Parts of real aircraft are not joined together |
+| 2026-12-29 | Sections are made by many smaller printers and then assembled |
+| 2026-12-29 | Purpose: a real, certifiable Sea Duck, then a family of aircraft. The Galapagos route is an example mission |
+
+## Open: needs the project owner
+
+| Question | Suggested answer | Why it matters |
+|---|---|---|
+| What is the first aircraft's mission? | 500 kg over 200 nm, met even if it comes out heavy | The next redesign needs a fixed target. See the [credibility summary](research/credibility-think-tank/README.md) |
+| Do we adopt three products: the aircraft, the engineering tools, and the workshop and laboratory? | Yes, with the aircraft leading | It changes what we build first. See the [engineering capability plan](research/engineering-capability-plan.md) |
+| Who is the named project lead? | One person, in writing | Funders, reviewers and later the FAA need one |
+| Which country and US state? Any students involved? | Record here | Decides which grants are possible |
+| What neutral name is used when raising money? | Shortlist three, then check trademarks | Disney owns "Sea Duck" and its look |
+| Do we want to patent anything? | Decide before the first public upload | Publishing usually ends the chance of a European patent. It also stops others from patenting the same idea later. See the [ME-1A patent report](research/me-1a/3-patents-certification-market.md) |
+| Which licences? | Software Apache-2.0; 3D designs CERN-OHL-W v2; documents and test data CC BY 4.0 | Without a licence nobody may legally reuse the work. **Publishing openly cannot be undone.** See [legal research](research/funding/7-legal-and-open-source.md) |
+
+## Working assumptions
+
+| Topic | Value | Source |
+|---|---|---|
+| Size | Span 22.9 m (75 ft), length 19.9 m (65 ft), wing area 61 m² | [Dimensions](research/sea-duck-dimensions.md) |
+| Weight | 8,618 kg (19,000 lb) limit; 7,938 kg (17,500 lb) target | [Certification](research/certification-path.md) |
+| Cargo | Goal of 1,000 kg over about 600 nm. **No design meets it yet;** the best trial carries about 500 kg over 200 nm | [Closure check](../analysis/AP-005_closure/README.md) |
+| Drag area | Disputed: 2.1 m² in most studies, with drafts from the airframe group up to 3.2 m² | [Propulsion think tank](research/propulsion-think-tank/README.md) |
+| Landing gear | Wheels fold into closed wells in the hull sides. Avoid wheels in side floats or shoes, and wheels that poke through a shell moving with them | [Open alternatives](research/open-alternatives.md). Needs a patent lawyer's check |
+| Baseline hull | Conventional stepped hull with a rear body. The planing-tail hull is a rival to test | Correction below |
+
+## Corrections
+
+Older reports keep their original text. Where they disagree with this table, use this table.
+
+| Date | What was said | Correction |
+|---|---|---|
+| 2026-12-29 | A hull simulation needs 300 to 1,080 processor-core hours and a rented computer | That is one study at about 20 million cells. A coarse run of ours took 11 minutes on four laptop cores and came within 7% of a tank test, though it had not fully settled. See the [computing check](research/computing-check.md) |
+| 2026-12-29 | Sizing calculator: 8,249 kg takeoff weight carries 1,000 kg over a 695 nm leg | Too hopeful. The part-by-part check needs 10,213 kg for 600 nm. Use the calculator for comparing routes only |
+| 2026-12-29 | Layout report: the ramp opening is 0.10 m under water | That assumed level floating. The concept floats about 9° tail-down, so it is about 0.66 m under |
+| 2026-12-29 | Weight report: a four-change design at 6,240 kg carries 470 kg over 600 nm | It does not fit, does not leave the water and climbs too slowly on one engine |
+| 2026-12-29 | Credibility reports on Quest and OpenFlexure | Quest still needed another $20 million. OpenFlexure's page names no approved manufacturer |
+| 2026-12-29 | Four patents from other owners need a lawyer's check | Add Divergent's US 12,111,638 (filed 2021) and US 12,280,554 (filed 2020). The first is reported to claim software that chooses where to split a product into printed parts; the second, two robot arms joining parts without a fixture. Until a lawyer has read them, people choose where our sections split, and we join them in a simple cradle with locating pins. We could not open either patent page to confirm this. See cards AIE-008 and PRT-019 |
+| 2026-12-29 | Solar integration report: panels cost about 4 km per flight | That assumes the aircraft can carry them as extra weight. At 7,220 kg empty it cannot. If they replace fuel, full panels cut hydrogen range from 294 to 177 km, and turboprop range from 239 to 143 km. See the [solar summary](research/solar-think-tank/README.md) |
+| 2026-12-29 | Solar emergency report: sunlight adds 186 m of glide | Panel drag may take away 33 to 269 m. Claim no glide benefit |
+| 2026-12-29 | Plan for the solar group: a solar-charged 10 kWh battery could give two minutes of useful thrust at 300 kW, for a powered landing | A battery that size supplies about 45 kW, and turboprops would need added motors. It is worth having for instruments, radios and pumps |
+| 2026-12-29 | Older reports: solar covers 34 m² and makes 23 kWh on a tropical day | About 27 m² (15 to 54) and 17 kWh, measured on the 3D shape with shadows |
+| 2026-12-29 | ME-1A patent report: retractable gear should avoid Robinson's patent | That is not enough. Two related patents, US 10,214,283 and US 10,730,612, also reach some retractable wheels. See [open alternatives](research/open-alternatives.md) |
+| 2026-12-29 | ME-1A patent report: Leader's flat-bottom float patent, US 8,807,478, runs to 2030 | Google Patents shows that it lapsed in 2018 because the fees were not paid. A lawyer should confirm this with the patent office |
+| 2026-12-29 | No free station-by-station hull drawings exist | They do. The Albatross and five other hulls are listed in the [blueprint report](research/reference-library/3-blueprints-and-specs.md) |
+| 2026-12-29 | Energy reports 1 to 7 and think-tank reports 1 to 8 | Section 7 of the [propulsion summary](research/propulsion-think-tank/README.md) lists corrections line by line. The largest: concept ranges fall 13 to 43%, and an idling engine burns about 24% of full-power fuel, on the one engine we have data for |
+| 2026-12-29 | Certification report: older FAA guidance and engine failure on water | AC 23.1419-2D on icing was cancelled in 2020. AC 23-8C page 104 covers engine failure on water for small aircraft. See the [systems library](research/reference-library/5-avionics-propulsion-systems-library.md) |
+| 2026-12-29 | Base our hull on NACA's 1949 twin-boom hull, with about a third of the usual air drag | That hull is narrow and ends in a point, so it cannot hold a rear ramp. Scaled to our weight it would be about 4.3 ft wide; ours is 12.6 ft. **Do not use its drag figure for our cargo hull.** The 31% and 42% fuel savings in [future-energy report 3](research/future-energy/3-hybrids-fuels-efficiency.md) depend partly on it and must be recalculated. See [ME-1A design check](research/me-1a/2-design-and-claims.md), section 5 |
+| 2026-12-29 | Typical takeoff weight is 7,580 kg | 8,249 kg, after correcting a reference aircraft. Some future-energy and toolchain reports still use the old value |
+| 2026-12-29 | 40-60 m² of usable solar area | About 34 m² on the largest version. Later corrected to 27 m², above |

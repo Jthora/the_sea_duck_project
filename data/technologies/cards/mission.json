@@ -1,0 +1,1497 @@
+[
+ {
+  "id": "MIS-001",
+  "name": "Airdrops with second-hand parachutes",
+  "group": "Airdrop and air delivery",
+  "what": "The Super Versatile Airdrop System (SVAS) drops boxes from small aircraft at low height under second-hand parachutes collected from paraglider pilots. Swiss volunteers developed it.",
+  "benefit": "In Kenya, 26 test drops over three days from 37 to 46 m, in wind up to about 19 km/h, were judged accurate and safe by the Red Cross and MSF team. No landing distances were given.",
+  "use": "Delivering medicine and tools where the water is too rough to land. A rear ramp would suit it well.",
+  "catch": "Old canopies vary in strength and need inspection. We found no published payload table, loss rate or cost per drop.",
+  "first_test": "Drop a weighted box from a drone at 40 m under an old reserve parachute and measure drift and landing shock.",
+  "evidence": "C",
+  "evidence_note": "Test counts come from a Red Cross blog seen only in search results. The page itself now redirects to the home page.",
+  "rights": "unknown",
+  "rights_note": "The blog calls the approach open source. We found no drawings or licence.",
+  "ready": "soon",
+  "when": "test aircraft",
+  "problems": [],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "ICRC Inspired blog, airdrops with second-hand parachutes",
+    "url": "https://blogs.icrc.org/inspired/?p=2441",
+    "opened": false
+   }
+  ],
+  "open_route": "Design our own box and static-line bag from public parachute handbooks, or ask the group for its files once the owner approves contact.",
+  "checker_note": "Not opened by the checker: the page now leads to the Red Cross home page. A search extract confirms 26 drops at 37 to 46 m."
+ },
+ {
+  "id": "MIS-002",
+  "name": "Snowflake small guided parachute",
+  "group": "Airdrop and air delivery",
+  "what": "A small steerable parachute with a satellite navigation unit that flies its own approach and lands into the wind. It was built by a US Navy school and the University of Alabama.",
+  "benefit": "Its makers report that half the drops land within 10 m when a ground weather station helps, or 20 m without one, after almost 200 drops. In very strong wind at a 2009 demonstration, half landed within about 40 m.",
+  "use": "Sending a few kilograms to a beach, boat or clinic without landing. It is also a safe way to learn guidance on test flights.",
+  "catch": "The box carried only about 0.5 to 1.4 kg of useful load. Wind near the ground is the main source of error.",
+  "first_test": "Fit a hobby autopilot and two servos to a 1 m ram-air canopy, drop it 20 times from a drone and plot the misses.",
+  "evidence": "C",
+  "evidence_note": "Reported by its developers, who also published their own worse demonstration result. That result rests on four drops.",
+  "rights": "unknown",
+  "rights_note": "The paper is a US Government work without US copyright. Patents on the guidance were not checked.",
+  "ready": "soon",
+  "when": "test aircraft",
+  "problems": [],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Yakimenko et al., Snowflake and Blizzard delivery system",
+    "url": "https://www.nps.edu/documents/106608270/107784480/Snowflake+-+Yakimenko+-+Autonomous+Aerial+Payload+Delivery+System+-Blizzard.pdf/2d86db7c-8a94-4051-87c9-8db51fa8b0b2",
+    "opened": true
+   }
+  ],
+  "open_route": "Write guidance from the published equations on an open autopilot such as ArduPilot, after a patent search.",
+  "checker_note": "Opened the paper. The 10 m figure needs a ground weather station; without one it is 20 m. Wording corrected. No independent test found."
+ },
+ {
+  "id": "MIS-003",
+  "name": "One-use plastic cargo parachutes",
+  "group": "Airdrop and air delivery",
+  "what": "Cargo parachutes sewn from woven polypropylene, the plastic used for sacks, so that they can be left behind after one drop. The US Army system is called LCADS.",
+  "benefit": "A reference page forecast about $1,260 for the slow-descent version, against $3,815 for the reusable nylon canopy alone. The supplier claims a saving of about half.",
+  "use": "Relief drops where nobody can collect and return the parachutes.",
+  "catch": "They carry 227 to 998 kg (500 to 2,200 lb) and still land hard, at about 9 m/s. They also leave plastic waste behind.",
+  "first_test": "Sew a small cross-shaped canopy from sack fabric, drop it with a load recorder and compare it with nylon.",
+  "evidence": "C",
+  "evidence_note": "Load range and speeds come from the supplier. The prices are undated forecasts from a military reference site, not purchase records.",
+  "rights": "unknown",
+  "rights_note": "Patents on the canopy were not checked. Cross-shaped parachutes themselves are an old idea.",
+  "ready": "now",
+  "when": "later aircraft",
+  "problems": [],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "MMIST, Low Cost Aerial Delivery Systems",
+    "url": "https://mmist.ca/lcads",
+    "opened": true
+   },
+   {
+    "title": "GlobalSecurity, LCADS",
+    "url": "https://www.globalsecurity.org/military/systems/aircraft/systems/lcads.htm",
+    "opened": true
+   }
+  ],
+  "open_route": "Older public cross-parachute reports could be the basis for our own sack-cloth canopy. A search is needed.",
+  "checker_note": "Opened both pages. The $1,260 was a forecast, and $3,815 is for the nylon canopy alone. Wording corrected."
+ },
+ {
+  "id": "MIS-004",
+  "name": "Throwaway cardboard delivery glider",
+  "group": "Airdrop and air delivery",
+  "what": "APSARA is a flat-packed cardboard glider that steers itself to a target and is left there. The company Otherlab made it under a US research programme.",
+  "benefit": "Its makers say it carries 1 kg, lands within 10 m of its target and could glide up to 150 km if released at about 10,700 m. No measured flight results were published.",
+  "use": "Sending medicine to several islands from one pass, without landing or recovering anything.",
+  "catch": "We would cruise much lower, so the reach would be far shorter. Batteries and electronics are still left behind, and the funding ended in 2017.",
+  "first_test": "Cut a 1 m cardboard glider, add a hobby autopilot and release it from a drone at 100 m to measure glide and accuracy.",
+  "evidence": "C",
+  "evidence_note": "Numbers were given by the developer to a magazine. We found no independent test.",
+  "rights": "unknown",
+  "rights_note": "No open files or patents were looked up. Folding cardboard gliders in general are old.",
+  "ready": "soon",
+  "when": "test aircraft",
+  "problems": [],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "IEEE Spectrum, Otherlab's paper delivery drones",
+    "url": "https://spectrum.ieee.org/otherlab-apsara-aerial-delivery-system",
+    "opened": true
+   }
+  ],
+  "open_route": "Make our own fold pattern and use an open autopilot. The glider layout is simple enough to design from scratch.",
+  "checker_note": "Opened the source. The 150 km glide from 10,700 m matches and is the developer's figure. The article dates from 2017."
+ },
+ {
+  "id": "MIS-005",
+  "name": "Circling long-line delivery",
+  "group": "Airdrop and air delivery",
+  "what": "An aeroplane flies in a circle and lets out a very long rope. The lower end settles almost still above the middle of the circle, so goods can be lowered gently.",
+  "benefit": "Missionary pilot Nate Saint used it for small loads in the 1950s. Mississippi State University later tried it with two aircraft, and lines over about 1,500 m were suggested to keep turns gentle.",
+  "use": "Lowering a radio or medicine to people on a cliff, a boat or a forest clearing without landing.",
+  "catch": "Wind makes the end swing. The turns bring the aircraft closer to a stall, and the rope is a hazard to propellers and people.",
+  "first_test": "Simulate the rope, then fly a small uncrewed aircraft in a circle with a 200 m line and film how still the end stays.",
+  "evidence": "C",
+  "evidence_note": "Based on one article that reviews old work. The US Air Force reports from 1972 and 1975 exist, but would not open.",
+  "rights": "unknown",
+  "rights_note": "The basic method has been public since the 1950s. Newer pickup patents exist and were not studied.",
+  "ready": "later",
+  "when": "test aircraft",
+  "problems": [],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Sustainable Skies, fixed-wing long-line lifting",
+    "url": "https://sustainableskies.org/a-matter-of-great-faith/",
+    "opened": true
+   },
+   {
+    "title": "US Air Force circling-line report, 1972",
+    "url": "https://apps.dtic.mil/sti/pdfs/AD0749518.pdf",
+    "opened": false
+   }
+  ],
+  "open_route": "Use the 1950s single-aircraft method and the 1970s government reports, which are older than the current patents.",
+  "checker_note": "Opened the article and updated its link. The US Air Force report site was down, so the 1972 report is unread."
+ },
+ {
+  "id": "MIS-006",
+  "name": "Cardboard water boxes for wildfires",
+  "group": "Airdrop and air delivery",
+  "what": "Guardian is a pallet-sized cardboard box holding 1,000 litres of water. It is rolled off a cargo ramp and opens in the air over a fire.",
+  "benefit": "The Royal Air Force made live drops from an A400M in December 2026 without changing the aircraft, which was back on transport flights the next day. How well it puts out fires was not reported.",
+  "use": "A second job for a ramp aircraft. One box, at about a tonne, would be close to our planned cargo load.",
+  "catch": "A tonne leaving the ramp shifts the balance point suddenly. Each box is used once, and it must not hit people.",
+  "first_test": "Calculate the balance shift and pitch as 1,000 kg slides aft and drops off our ramp, before considering any hardware.",
+  "evidence": "C",
+  "evidence_note": "A news report confirms the drops. Performance claims come from the maker.",
+  "rights": "unknown",
+  "rights_note": "A commercial product. We did not look up its patents.",
+  "ready": "now",
+  "when": "later aircraft",
+  "problems": [
+   "P7"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "The Aviationist, RAF firefighting trials",
+    "url": "https://theaviationist.com/2026/12/21/raf-trials-firefighting-capability/",
+    "opened": true
+   }
+  ],
+  "open_route": "Our own hull tank with bottom doors would do the same job, and scooping aircraft have used that approach for decades.",
+  "checker_note": "Opened the source. The December 2026 drops, 1,000 litre box and next-day return to transport all match."
+ },
+ {
+  "id": "MIS-007",
+  "name": "Scooping water while skimming a lake",
+  "group": "Airdrop and air delivery",
+  "what": "Firefighting flying boats and floatplanes refill by skimming the water with a small scoop open. They return to the fire without visiting an airport.",
+  "benefit": "A RAND study put a 1,600-gallon scooper at about $2.8 million a year against $7.1 million for a 3,000-gallon airtanker. Its models chose fleets made up mostly of scoopers.",
+  "use": "Paid seasonal work for the same airframe, using a removable tank and a retractable scoop in the hull.",
+  "catch": "It works only when water is close to the fire. Scooping adds drag, hull loads and a fast change in weight and balance.",
+  "first_test": "Add a filling tank to our takeoff calculation and find how much water could be lifted from a 2 km run.",
+  "evidence": "C",
+  "evidence_note": "An independent study based on models. The head of the US Forest Service publicly disagreed with relying mainly on scoopers.",
+  "rights": "unknown",
+  "rights_note": "Scoops date back many decades. Newer scoop and tank patents were not checked.",
+  "ready": "now",
+  "when": "later aircraft",
+  "problems": [
+   "P7",
+   "P9"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "RAND, cost-effective firefighting fleet",
+    "url": "https://www.rand.org/pubs/research_briefs/RB9676.html",
+    "opened": true
+   },
+   {
+    "title": "Fire Boss amphibious scooper, maker's page",
+    "url": "https://firebossllc.com/",
+    "opened": false
+   },
+   {
+    "title": "Claims Journal, Forest Service response to RAND",
+    "url": "https://www.claimsjournal.com/news/national/2012/08/01/211101.htm",
+    "opened": true
+   }
+  ],
+  "open_route": "Start from the oldest scooping flying boats, whose patents should have expired. A date check is still needed.",
+  "checker_note": "Opened the study summary and a news report. It compares unequal tank sizes, now stated. The Forest Service disagreed, now added."
+ },
+ {
+  "id": "MIS-008",
+  "name": "SkyCourier roller floor and container bay",
+  "group": "Cargo handling",
+  "what": "The Cessna SkyCourier is a twin-turboprop freighter with a square cabin, a wide door, optional floor rollers and room for three standard LD3 air cargo containers.",
+  "benefit": "Its maker lists a payload of up to 3,039 kg, or 2,722 kg with three LD3 containers, at a maximum takeoff weight of 8,618 kg. That is exactly our planned weight limit.",
+  "use": "A direct yardstick for our hold, door and floor. It shows what a simple land aircraft of the same weight can carry.",
+  "catch": "It has no boat hull, so its payload is not a fair target for us. LD3 containers also add empty weight.",
+  "first_test": "Draw an LD3 and a standard pallet inside our hull cross-section and check ramp angle, side clearance and headroom.",
+  "evidence": "A",
+  "evidence_note": "The aircraft and its roller floor are in airline service. The figures are the maker's.",
+  "rights": "unknown",
+  "rights_note": "Commercial aircraft. Floor rollers are old technology, but we did not check particular patents.",
+  "ready": "now",
+  "when": "first aircraft",
+  "problems": [
+   "P1",
+   "P7"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Cessna SkyCourier freighter specifications",
+    "url": "https://cessna.txtav.com/en/turboprop/skycourier-freighter",
+    "opened": true
+   }
+  ],
+  "open_route": "Use plain removable roller tracks bought from an approved supplier, or an older floor layout with expired patents.",
+  "checker_note": "Opened the maker's page. Payload with three containers is 2,722 kg, not 3,039 kg. Corrected."
+ },
+ {
+  "id": "MIS-009",
+  "name": "Light fibre cargo nets and composite pallets",
+  "group": "Cargo handling",
+  "what": "Air cargo is tied to flat pallets with nets. Very strong modern fibres replace polyester in the net, and composite panels replace solid aluminium in the pallet.",
+  "benefit": "One maker's net weighs about 9 kg instead of 18 kg. A composite pallet was announced in 2011 at 65 to 69 kg instead of 104 kg. Both figures come from the suppliers.",
+  "use": "Every kilogram saved in loading gear can become cargo. Our hold would need smaller versions.",
+  "catch": "The items are sized for large freighters. Light fibres can lose strength with heat, sunlight and rubbing.",
+  "first_test": "Weigh a polyester net and a high-strength fibre net for one small pallet, then pull both to the same load.",
+  "evidence": "C",
+  "evidence_note": "Weights come from the makers, one of them in an article by its own sales manager.",
+  "rights": "unknown",
+  "rights_note": "Patents on nets and pallets were not checked.",
+  "ready": "now",
+  "when": "first aircraft",
+  "problems": [
+   "P1"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Air Cargo Week, the 9 kg pallet net",
+    "url": "https://aircargoweek.com/?p=107979",
+    "opened": true
+   },
+   {
+    "title": "Logistics Manager, composite air pallet",
+    "url": "https://www.logisticsmanager.com/17084-air-pallet-promises-35pc-weight-saving/",
+    "opened": true
+   }
+  ],
+  "open_route": "Tie a net from bought fibre rope using a traditional knotted pattern, then have it load tested.",
+  "checker_note": "Opened both sources. Weights match, but both come from suppliers, so grade C is right."
+ },
+ {
+  "id": "MIS-010",
+  "name": "Cargo pallets that float on air",
+  "group": "Cargo handling",
+  "what": "Small fans or compressed air lift a pallet a few millimetres on a cushion of air, so that a heavy load slides with little effort.",
+  "benefit": "Patents say it lowers point loads on the floor and makes heavy items easy to move. We found no published push-force or weight measurements in an aircraft.",
+  "use": "One person could move a heavy crate through the hold where there is no forklift.",
+  "catch": "It needs a smooth, sealed floor. Sand, water, drain holes and a sloping ramp would let the air escape or the load slide away.",
+  "first_test": "Build a plywood pallet with a leaf blower and skirt, then measure the pull needed on a flat floor and a 5 degree ramp.",
+  "evidence": "D",
+  "evidence_note": "We found only patents and no measurements for aircraft cargo.",
+  "rights": "mixed",
+  "rights_note": "US 4,815,926 was filed in 1987, so it should have ended by age. Boeing's US 9,567,166 is newer. Neither patent was read in full.",
+  "ready": "later",
+  "when": "ground",
+  "problems": [
+   "P7"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "US 4,815,926, air pallet and moving system",
+    "url": "https://patents.google.com/patent/US4815926",
+    "opened": false
+   },
+   {
+    "title": "US 9,567,166, air-cushion cargo platform",
+    "url": "https://patents.google.com/patent/US9567166",
+    "opened": false
+   }
+  ],
+  "open_route": "Start from the 1987 air pallet in US 4,815,926 and leave out the newer features claimed by Boeing. A lawyer should confirm the dates.",
+  "checker_note": "Patent facts come from search extracts; the patent pages would not open. Rights changed from unknown to mixed."
+ },
+ {
+  "id": "MIS-011",
+  "name": "Rubber airbags for moving ships ashore",
+  "group": "Shore, mooring and beaching",
+  "what": "Long rubber tubes are laid under a hull and inflated. The vessel then rolls over them up or down a beach, with no slipway or rails.",
+  "benefit": "In use since 1981, mainly in Asia. A ship of about 73,500 deadweight tonnes was launched this way in 2012, and an international standard covers the bags.",
+  "use": "Hauling the aircraft out on a remote beach with a damaged wheel, and spreading the load over soft sand and a thin hull.",
+  "catch": "Ship plating is far thicker than our skin. Sharp stones, overpressure or a runaway roll could do serious damage.",
+  "first_test": "Roll a weighted plywood hull section over two small boat rollers on sand and measure pressure and pulling force.",
+  "evidence": "A",
+  "evidence_note": "Regular shipyard use. We have no test on an aircraft hull.",
+  "rights": "open",
+  "rights_note": "The practice has been public since the early 1980s. Individual bag designs may still have patents.",
+  "ready": "now",
+  "when": "ground",
+  "problems": [
+   "P5"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Wikipedia, airbag launching",
+    "url": "https://en.wikipedia.org/wiki/Airbag_launching",
+    "opened": true
+   },
+   {
+    "title": "ISO 14409, ship launching air bags",
+    "url": "https://www.iso.org/standard/54715.html",
+    "opened": false
+   }
+  ],
+  "checker_note": "Opened the source. First use in 1981 and the 73,541-tonne ship match. Burst airbags are the known danger."
+ },
+ {
+  "id": "MIS-012",
+  "name": "Seabed-friendly screw moorings",
+  "group": "Shore, mooring and beaching",
+  "what": "A screw anchor holds a stretchy line to a buoy. No heavy chain drags in circles across the seabed as the wind turns.",
+  "benefit": "In Studland Bay, England, bare patches in the seagrass shrank by an average of 93.6% from 2021 to 2025 in the first trial area, and by 65.4% in a second. A University of Southampton researcher analysed the data.",
+  "use": "A permanent mooring at bases near reefs or seagrass, where dropping anchors may be banned.",
+  "catch": "Holding strength depends on the seabed, and divers must install and inspect it. Other trials had mixed results.",
+  "first_test": "Screw a small anchor into sand, pull it with a load cell and compare it with a weight and chain of equal mass.",
+  "evidence": "B",
+  "evidence_note": "Five years of sonar and satellite monitoring by a university, reported by the UK government.",
+  "rights": "unknown",
+  "rights_note": "Several commercial designs exist. Patents were not checked. Screw anchors themselves are very old.",
+  "ready": "now",
+  "when": "ground",
+  "problems": [],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "UK government, Studland Bay seagrass recovery",
+    "url": "https://www.gov.uk/government/news/studland-bay-seagrass-shows-dramatic-recovery-as-mmo-backed-eco-moorings-prove-effective",
+    "opened": true
+   }
+  ],
+  "open_route": "Combine an ordinary screw anchor with a mid-water float that lifts plain rope off the bottom.",
+  "checker_note": "Opened the source. 93.6% matches, but a second area was at 65.4%. Added, because the first figure alone looks too good."
+ },
+ {
+  "id": "MIS-013",
+  "name": "Robot barges that join into a dock",
+  "group": "Shore, mooring and beaching",
+  "what": "Box-shaped boats, each a scale model of a shipping container, drive themselves together and hook up to form islands and bridges.",
+  "benefit": "The University of Pennsylvania showed self-assembly with 1:12 scale boats. Its page describes full-size modules of about 6 by 2.4 m as a goal and gives no load results.",
+  "use": "A dock that arrives in containers and forms a sheltered loading place after a storm has destroyed the harbour.",
+  "catch": "The models were guided by overhead cameras. Nobody has shown full-size boxes joining in real waves.",
+  "first_test": "Print four floating boxes with magnetic latches and test how large a wave they can join in.",
+  "evidence": "C",
+  "evidence_note": "Developer's demonstration at small scale.",
+  "rights": "unknown",
+  "rights_note": "Publicly funded university work. Licence and patents were not checked.",
+  "ready": "watch",
+  "when": "ground",
+  "problems": [],
+  "ai_or_printing": "both",
+  "sources": [
+   {
+    "title": "Penn ModLab, expandable maritime platform",
+    "url": "https://www.modlabupenn.org/tactically-expandable-marine-platform-t-e-m-p/",
+    "opened": true
+   }
+  ],
+  "open_route": "Use simple floating cubes joined by hand, a common and long-established product, and add thrusters later.",
+  "checker_note": "Opened the source and updated its link. The 1:12 scale and the full-size goal match."
+ },
+ {
+  "id": "MIS-014",
+  "name": "Hot-water wash against invasive species",
+  "group": "Shore, mooring and beaching",
+  "what": "Water at 45 °C for 15 minutes kills mussels, shrimps and plants that travel between lakes on boats and floats.",
+  "benefit": "In University of Leeds tests on seven species, hot water had killed 99% within one hour. Drying took many days, and six of the seven species survived 16 days untreated.",
+  "use": "Part of the turnaround routine when moving between lakes. It could be joined to the fresh-water salt rinse.",
+  "catch": "The test soaked equipment in a bath. Holding a large hull at 45 °C for 15 minutes needs a lot of water and heat, and plastics must tolerate it.",
+  "first_test": "Spray warm water on a hull panel, record its temperature for 15 minutes and calculate the energy for the whole hull.",
+  "evidence": "B",
+  "evidence_note": "Peer-reviewed university experiment with a control group. It used watersports gear and not aircraft.",
+  "rights": "open",
+  "rights_note": "A published public method. Minnesota gives similar free advice for seaplanes.",
+  "ready": "now",
+  "when": "ground",
+  "problems": [],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Anderson et al. 2015, hot water and invasive species",
+    "url": "https://eprints.whiterose.ac.uk/85906/1/anderson%20et%20al%202015%20biological%20invasions%20hot%20water%201.pdf",
+    "opened": true
+   },
+   {
+    "title": "Minnesota DNR, invasive species and seaplanes",
+    "url": "https://files.dnr.state.mn.us/natural_resources/invasives/ais-seaplane.pdf",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened the source. The figures match."
+ },
+ {
+  "id": "MIS-015",
+  "name": "Solar panels that unroll like a carpet",
+  "group": "Field power and water",
+  "what": "Flexible solar panels are wound on a drum in a trailer or container and pulled out across the ground.",
+  "benefit": "The developer reported up to 20 kW of panels in a small trailer and 100 kW in a 6 m container. A UK government case study says a field-test unit made 6 kW at its peak.",
+  "use": "Ground power for a remote base. It charges batteries, pumps and radios without shipping diesel.",
+  "catch": "The trailer probably will not fit in our hold, so a smaller roll would be needed. Wind can lift the sheet.",
+  "first_test": "Fix 200 W of flexible panels to a tarpaulin and time how long two people need to roll, unroll and pin it down.",
+  "evidence": "C",
+  "evidence_note": "Capacity comes from the developer's report to the EU. The 6 kW field figure is from a government page that promotes the firm.",
+  "rights": "unknown",
+  "rights_note": "Commercial product. Its patents were not checked.",
+  "ready": "now",
+  "when": "ground",
+  "problems": [],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "EU CORDIS, RollArray project report",
+    "url": "https://cordis.europa.eu/project/id/728378/reporting",
+    "opened": true
+   },
+   {
+    "title": "UK government, Renovagen case study",
+    "url": "https://gov.uk/government/case-studies/renovagen-rolls-out-lightweight-portable-solar-power",
+    "opened": true
+   }
+  ],
+  "open_route": "Sew ordinary flexible panels onto fabric that folds like a map, so no drum or special trailer is needed.",
+  "checker_note": "Opened the EU report. The island article is gone, so its figures were removed and a UK government page was added."
+ },
+ {
+  "id": "MIS-016",
+  "name": "Borrowed solar microgrids after disasters",
+  "group": "Field power and water",
+  "what": "The charity Footprint Project keeps solar trailers and batteries that relief groups can borrow in place of fuel generators.",
+  "benefit": "After Hurricane Helene it built nearly 50 solar sites in North Carolina. News reports say solar largely replaced generators at some of them. Fuel saved was not measured.",
+  "use": "A model for how to lend, label and support field power equipment, and a possible kind of cargo.",
+  "catch": "Faulty donated panels turned up at two sites. The systems also sometimes stop when users run them all night for heat.",
+  "first_test": "Pack a 1 kW solar and battery kit within 150 kg, then ask someone new to set it up using only the printed sheet.",
+  "evidence": "C",
+  "evidence_note": "Reported by journalists. There was no formal evaluation.",
+  "rights": "unknown",
+  "rights_note": "A way of working, which others may copy in general. We found no published design files.",
+  "ready": "now",
+  "when": "ground",
+  "problems": [],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Grist, solar microgrids after Hurricane Helene",
+    "url": "https://grist.org/energy/this-disaster-relief-nonprofit-is-pioneering-a-clean-energy-alternative-to-noisy-polluting-generators",
+    "opened": true
+   }
+  ],
+  "open_route": "Build the kit from off-the-shelf parts and publish our own wiring diagram.",
+  "checker_note": "Opened the news article. Nearly 50 sites and the panel and battery problems fit. Donated panels failed at two sites, now stated."
+ },
+ {
+  "id": "MIS-017",
+  "name": "Solar water maker without batteries",
+  "group": "Field power and water",
+  "what": "An MIT machine removes salt from slightly salty groundwater with electricity. It speeds up and slows down as clouds pass, so it needs almost no battery.",
+  "benefit": "In a six-month trial in New Mexico it used over 94% of the electricity from its panels and made up to 5,000 litres a day.",
+  "use": "Water supply for an island clinic or base. The control idea could also run our pumps directly from solar panels.",
+  "catch": "It treats mildly salty groundwater and not seawater, which needs far more energy.",
+  "first_test": "Run a small pump directly from a solar panel and adjust its speed several times a second to use all the power.",
+  "evidence": "C",
+  "evidence_note": "Reported by the team that built it, after a trial at a national test site.",
+  "rights": "unknown",
+  "rights_note": "The team planned a company. Patents were not checked.",
+  "ready": "soon",
+  "when": "ground",
+  "problems": [],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "MIT News, desalination without extra batteries",
+    "url": "https://news.mit.edu/2024/solar-powered-desalination-system-requires-no-extra-batteries-1008",
+    "opened": true
+   }
+  ],
+  "open_route": "Use a standard reverse-osmosis unit with an open solar pump controller. The control method needs a patent check.",
+  "checker_note": "Opened the source. The figures match and come from the developers."
+ },
+ {
+  "id": "MIS-018",
+  "name": "Suitcase seawater purifier without filters",
+  "group": "Field power and water",
+  "what": "A box under 10 kg uses electric fields to push salt, germs and particles out of seawater. It has no filter and no high-pressure pump.",
+  "benefit": "MIT reports 20 watt-hours per litre and 0.3 litres an hour. On its first beach test it filled a cup in about half an hour, and the water met world health guidelines.",
+  "use": "Emergency drinking water in a life raft or after a forced landing, powered by one small solar panel.",
+  "catch": "The output is very low, about 7 litres in a full day. An outside expert warned about dirty water and costly materials.",
+  "first_test": "Work out water needs for ten people for three days and compare this with a hand-pumped survival water maker.",
+  "evidence": "C",
+  "evidence_note": "Lab and beach tests by the inventors.",
+  "rights": "unknown",
+  "rights_note": "The inventors planned to start a company. Patents were not checked.",
+  "ready": "watch",
+  "when": "later aircraft",
+  "problems": [],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "MIT News, portable desalination unit",
+    "url": "https://news.mit.edu/2022/portable-desalination-drinking-water-0428",
+    "opened": true
+   }
+  ],
+  "open_route": "Carry a certified hand-pumped reverse-osmosis survival kit, which already exists and needs no electricity.",
+  "checker_note": "Opened the source. The figures match and come from the developers' own tests."
+ },
+ {
+  "id": "MIS-019",
+  "name": "Chlorine made from table salt",
+  "group": "Field power and water",
+  "what": "WATA is a small device that passes electricity through salty water to make a chlorine solution for disinfecting drinking water.",
+  "benefit": "One litre of its solution treats about 3,300 litres of clear water, at about US$0.05 per litre of solution.",
+  "use": "Replaces shipping heavy bottles of bleach. A single device and some salt could supply a village.",
+  "catch": "Water must be clear first, users need training, and the solution should be used within a day. Never store it near aluminium parts.",
+  "first_test": "Make a small batch in a ventilated place and check its strength with test strips over 48 hours.",
+  "evidence": "C",
+  "evidence_note": "Figures come from a water knowledge site using the developer's material. We found no independent trial.",
+  "rights": "unknown",
+  "rights_note": "A trademarked product. Salt-water electrolysis itself has been known for over a century.",
+  "ready": "now",
+  "when": "ground",
+  "problems": [],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "SSWM, WATA chlorine device",
+    "url": "https://sswm.info/water-nutrient-cycle/water-purification/hardwares/point-use-water-treatment/wata%E2%84%A2",
+    "opened": true
+   }
+  ],
+  "open_route": "Use the plain electrolysis cell found in old chemistry texts, with coated titanium electrodes bought from stock.",
+  "checker_note": "Opened the source. The dose and price match. The claim of over 100 countries was not found there and was removed."
+ },
+ {
+  "id": "MIS-020",
+  "name": "WaterSeer buried water-from-air collector",
+  "group": "Field power and water",
+  "what": "A wind-driven turbine pushes air into a chamber buried 2 m down. Water is meant to condense on its cool walls with no electricity.",
+  "benefit": "The makers claim 42 to 53 litres a day. Their own smaller prototypes collected about 0.3 litres in three hours in Berkeley, California.",
+  "use": "A useful warning when judging devices for dry islands. Humidity and cooling set a hard limit.",
+  "catch": "An outside expert calculated that it could work for only about half of each day, and hardly at all in dry places.",
+  "first_test": "Bury a sealed metal pipe, blow a measured flow of air through it for a day and weigh the water collected.",
+  "evidence": "D",
+  "evidence_note": "No full-size test was found. The large figure is a projection from small models, and experts doubted it.",
+  "rights": "unknown",
+  "rights_note": "Patents and licence were not checked.",
+  "ready": "watch",
+  "when": "ground",
+  "problems": [],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Popular Science, a look at WaterSeer",
+    "url": "https://www.popsci.com/this-device-may-pull-water-out-thin-air-but-not-as-well-as-we-hoped/",
+    "opened": true
+   }
+  ],
+  "open_route": "Collect rain from the wings and hull with a clean tarpaulin gutter, which needs no invention.",
+  "checker_note": "Opened the source. The small model results and the expert criticism match. Grade D is fair."
+ },
+ {
+  "id": "MIS-021",
+  "name": "Vaccine box that stays cold for a month",
+  "group": "Medical and cold chain",
+  "what": "A very well insulated chest packed with ice keeps vaccines at the right temperature with no power. Arktek and Sure Chill made versions.",
+  "benefit": "In Senegal, the charity PATH measured six Sure Chill boxes. After the last ice was added, they stayed below 8 °C for 28 to 39 days.",
+  "use": "Moving and storing vaccines on multi-day trips with no load on the aircraft's electrical system.",
+  "catch": "The Sure Chill box needs about 32 kg of ice each month for a small amount of vaccine. An Arktek box weighs about 40 kg full.",
+  "first_test": "Fill a good picnic box and a vacuum-panel box with equal ice and record both temperatures for ten days.",
+  "evidence": "B",
+  "evidence_note": "Field measurement by PATH at six health posts, with the maker's cooperation. It was a simulation without real vaccine use.",
+  "rights": "patented",
+  "rights_note": "Arktek is listed as patented. Sure Chill patents were not checked.",
+  "ready": "now",
+  "when": "ground",
+  "problems": [],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "PATH, Sure Chill evaluation in Senegal",
+    "url": "https://media.path.org/documents/DT_sure_chill_senegal_rpt.pdf",
+    "opened": true
+   },
+   {
+    "title": "Engineering for Change, Arktek",
+    "url": "https://www.engineeringforchange.org/solutions/product/arktek-passive-vaccine-storage-device/",
+    "opened": true
+   }
+  ],
+  "open_route": "Build a chest from standard vacuum insulation panels and a water-ice liner. Check it against the Arktek claims first.",
+  "checker_note": "Opened the field report; 28 to 39 days matches. The second page lists Arktek as patented but gives no number."
+ },
+ {
+  "id": "MIS-022",
+  "name": "Drone delivery of blood in Rwanda",
+  "group": "Medical and cold chain",
+  "what": "Small fixed-wing drones fly blood from a central store to hospitals and drop it by parachute.",
+  "benefit": "A Lancet Global Health study of more than 12,000 deliveries found blood arrived 79 minutes sooner on average than by road. Expired units fell by about two thirds.",
+  "use": "Shows the medical value of small, fast deliveries. We could bring bulk supplies to a hub while small drones cover the last stretch.",
+  "catch": "It relies on a staffed hub and an agreed airspace system. The study did not settle whether it is worth the cost.",
+  "first_test": "Map one island group and compare total delivery time for one large flight, small drones and a mix of both.",
+  "evidence": "B",
+  "evidence_note": "Study by the University of British Columbia with researchers in Rwanda.",
+  "rights": "unknown",
+  "rights_note": "The drone system belongs to a company. Its patents were not checked.",
+  "ready": "now",
+  "when": "ground",
+  "problems": [],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "UBC News, drones and blood delivery",
+    "url": "https://news.ubc.ca/2022/03/drones-get-blood-to-patients-faster-and-reduce-waste/",
+    "opened": true
+   }
+  ],
+  "open_route": "Build the same service with an open autopilot and an ordinary small drone. The idea of drone delivery is not tied to one design.",
+  "checker_note": "Opened the source. 79 minutes, two thirds less waste and over 12,000 deliveries match."
+ },
+ {
+  "id": "MIS-023",
+  "name": "OpenFlexure printed laboratory microscope",
+  "group": "Medical and cold chain",
+  "what": "A microscope with a plastic stage that can be 3D-printed and repaired locally. It can photograph blood samples automatically for people or AI to check.",
+  "benefit": "The team reports that it can image blood smears for malaria work and is made locally in Tanzania. It gives no figures for how often a diagnosis is right.",
+  "use": "A repairable instrument for a flying clinic, and an example of precise motion made from printed plastic.",
+  "catch": "It is not certified as a medical device, so it cannot be used to decide treatment by itself.",
+  "first_test": "Print one, look at a prepared test slide and see whether it stays in focus after a day of vibration in a van.",
+  "evidence": "C",
+  "evidence_note": "The team's 2019 paper, not yet peer reviewed in the version we read, found its blood images in line with those of ordinary microscopes.",
+  "rights": "open",
+  "rights_note": "CERN Open Hardware Licence version 2, strongly reciprocal. Changes must be shared under the same terms.",
+  "ready": "now",
+  "when": "ground",
+  "problems": [],
+  "ai_or_printing": "both",
+  "sources": [
+   {
+    "title": "OpenFlexure, malaria work",
+    "url": "https://openflexure.org/about/malaria",
+    "opened": true
+   },
+   {
+    "title": "OpenFlexure design files",
+    "url": "https://gitlab.com/openflexure/openflexure-microscope",
+    "opened": true
+   },
+   {
+    "title": "OpenFlexure paper, bioRxiv preprint, 2019",
+    "url": "https://www.biorxiv.org/content/10.1101/861856v1.full.pdf",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened both sources and an early version of the paper. Picture quality is supported; diagnosis accuracy is still not given."
+ },
+ {
+  "id": "MIS-024",
+  "name": "Three-dollar printed stethoscope",
+  "group": "Medical and cold chain",
+  "what": "The Glia project publishes files for a stethoscope made from printed plastic parts, tubing and a thin sheet.",
+  "benefit": "A 2018 study found that it carried sound much like the premium Littmann Cardiology III from 86 to 5,000 Hz. The parts cost under $3.",
+  "use": "A ready item for the field workshop, and a good example of how to test and publish an open device.",
+  "catch": "Two authors were tied to the project, and the test used a dummy instead of patients. Print settings change the sound.",
+  "first_test": "Print two, play a tone sweep through a water-filled balloon and compare the recordings.",
+  "evidence": "C",
+  "evidence_note": "Peer reviewed, but carried out by people linked to the maker. No independent repeat was found.",
+  "rights": "open",
+  "rights_note": "Published under the TAPR Open Hardware License. The authors say they hold no patents.",
+  "ready": "now",
+  "when": "ground",
+  "problems": [
+   "P8"
+  ],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "PLOS ONE, validation of the Glia stethoscope",
+    "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0193087",
+    "opened": true
+   },
+   {
+    "title": "Glia stethoscope files",
+    "url": "https://github.com/GliaX/Stethoscope",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened the source. Sound range, price and the statement of no patents match. The authors made the device."
+ },
+ {
+  "id": "MIS-025",
+  "name": "Printed emergency tourniquets",
+  "group": "Medical and cold chain",
+  "what": "A tourniquet is a tight strap that stops severe bleeding. Volunteers print the plastic parts of one in places that cannot get approved ones.",
+  "benefit": "In a laboratory test, a version used in Ukraine held pressure as well as commercial models. Tests ran for two hours, 15 times each, and the authors put the cost under $3.",
+  "use": "Mainly a lesson for our spare parts work, since quality control decides whether a printed part can be trusted.",
+  "catch": "A failure can cost a life. The authors recommend approved products for normal use, and Glia says its own design is unfinished.",
+  "first_test": "Print ten buckles from the same file, pull each until it breaks and see how much the results spread.",
+  "evidence": "C",
+  "evidence_note": "One small pilot study on a water-filled bottle. The Ukrainian and Glia designs are different.",
+  "rights": "open",
+  "rights_note": "Glia's files use GPL-3.0 or CC BY-SA 4.0. The licence of the Ukrainian version was not checked.",
+  "ready": "watch",
+  "when": "ground",
+  "problems": [
+   "P8"
+  ],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "JSOM Winter 2023, printed tourniquet methods",
+    "url": "https://www.jsomonline.com/Flipbook/Journals/2304-Winter/files/basic-html/page90.html",
+    "opened": true
+   },
+   {
+    "title": "Author's summary of results",
+    "url": "https://www.melau.no/2024/04/10/3d-printed-tourniquets/",
+    "opened": true
+   },
+   {
+    "title": "Glia tourniquet files",
+    "url": "https://github.com/GliaX/tourniquet",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened the source. Fifteen tests of each type match."
+ },
+ {
+  "id": "MIS-026",
+  "name": "Sealed pod for infectious patients",
+  "group": "Medical and cold chain",
+  "what": "A clear, hard-shelled stretcher pod with filtered air. The crew treat the patient through built-in gloves without wearing full protective suits.",
+  "benefit": "In 2020 one air ambulance flew 12 COVID-19 patients in such pods, for 8 hours at the median. All survived the flights, and no crew member showed symptoms within 14 days.",
+  "use": "A roll-in medical module. Fix the hold width, tie-downs, power and oxygen points early so that one can fit.",
+  "catch": "Access to the patient is poor. One breathing tube moved in flight and caused a serious problem.",
+  "first_test": "Make a cardboard pod of the same size and time two people loading it up a mock ramp and securing it.",
+  "evidence": "C",
+  "evidence_note": "A small review of one operator's own flights, with no comparison group.",
+  "rights": "unknown",
+  "rights_note": "Commercial product called EpiShuttle. Its patents were not checked.",
+  "ready": "now",
+  "when": "first aircraft",
+  "problems": [],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Open Access Emergency Medicine, 2020",
+    "url": "https://www.dovepress.com/longminusdistance-aeromedical-transport-of-patients-with-covidminus19--peer-reviewed-article-OAEM",
+    "opened": true
+   }
+  ],
+  "open_route": "Provide a standard stretcher rail and power point so any approved pod fits, instead of designing a pod ourselves.",
+  "checker_note": "Opened the source. The figures match."
+ },
+ {
+  "id": "MIS-027",
+  "name": "Printing relief parts where they are needed",
+  "group": "Field repair",
+  "what": "The group Field Ready took small plastic printers to Haiti and Nepal and made clips, clamps and pipe fittings on site.",
+  "benefit": "In Haiti, 21 of 165 prints failed and 110 were put to use. A $0.40 pipe fitting in Nepal served about 75 people and still did not leak at a later visit.",
+  "use": "A small printer and a tested parts list could keep pumps, clinics and cabin fittings working at remote stops.",
+  "catch": "Dust, poor power and lack of design skill were problems. None of these parts were for aircraft structure.",
+  "first_test": "List 20 non-flight items that break on trips, print each one and record time, cost and how long it lasts.",
+  "evidence": "C",
+  "evidence_note": "Reported by the group that did the work, with failures included.",
+  "rights": "unknown",
+  "rights_note": "The group shares many designs. A single licence for all of them was not found.",
+  "ready": "now",
+  "when": "ground",
+  "problems": [
+   "P8"
+  ],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "Humanitarian Practice Network, printing in the field",
+    "url": "https://odihpn.org/magazine/3d-printing-humanitarian-supplies-in-the-field/",
+    "opened": true
+   }
+  ],
+  "open_route": "Draw our own replacement parts and publish them under the project's chosen open licence.",
+  "checker_note": "Opened the source. The description matches and is the organisation's own account."
+ },
+ {
+  "id": "MIS-028",
+  "name": "Metal repair by cold spray in a container",
+  "group": "Field repair",
+  "what": "Metal powder is blown at a surface so fast that it sticks without melting. A mobile unit can build or patch a metal part, which is then heated and machined.",
+  "benefit": "In a US National Guard exercise a steel door handle for an armoured vehicle was designed, printed, treated and machined in under ten hours. Ordering one usually takes six to ten weeks.",
+  "use": "Making tools, brackets and ground equipment parts at a base. Aircraft parts would come much later.",
+  "catch": "No strength results were published for that part, and the story leans on the maker. The unit is too large for our hold.",
+  "first_test": "Order one cold-sprayed aluminium test bar set, then compare its strength and salt corrosion with solid bar.",
+  "evidence": "C",
+  "evidence_note": "A single demonstration reported by the trade press, mostly in the maker's words.",
+  "rights": "unknown",
+  "rights_note": "Early cold spray patents are old, and newer machine patents exist. None were checked.",
+  "ready": "soon",
+  "when": "ground",
+  "problems": [
+   "P8"
+  ],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "3D Printing Industry, SPEE3D in the field",
+    "url": "https://3dprintingindustry.com/news/from-six-weeks-to-ten-hours-spee3d-is-closing-the-u-s-armys-forward-logistics-gap-249613/",
+    "opened": true
+   }
+  ],
+  "open_route": "Look for expired cold spray patents from the 1990s, or carry spare parts and a small milling machine.",
+  "checker_note": "Opened the source. The description matches. No independent strength figures were found."
+ },
+ {
+  "id": "MIS-029",
+  "name": "RADE: AI voice over long-distance radio",
+  "group": "Radio, position and beacons",
+  "what": "Short-wave radio reaches across oceans without satellites but sounds poor. RADE uses a neural network to send clear speech through a noisy channel.",
+  "benefit": "In the developers' simulations it needed 4 dB less signal than ordinary voice radio at the limit of use, and 13 dB less for good understanding. That is roughly 2.5 and 20 times less.",
+  "use": "A spare voice link for remote bases and ground crews beyond phone coverage.",
+  "catch": "It is experimental amateur radio and is not approved for aircraft. Both ends need it, and AI speech could blur a wrong word.",
+  "first_test": "Play recorded readings through the simulator at low signal levels and score how many numbers people hear correctly.",
+  "evidence": "C",
+  "evidence_note": "The main figures are simulations by the developers, scored by a speech program. The on-air trials were run by the project itself.",
+  "rights": "open",
+  "rights_note": "Two-clause BSD licence.",
+  "ready": "soon",
+  "when": "ground",
+  "problems": [],
+  "ai_or_printing": "ai",
+  "sources": [
+   {
+    "title": "RADE paper, arXiv",
+    "url": "https://arxiv.org/html/2505.06671v2",
+    "opened": true
+   },
+   {
+    "title": "RADE source code",
+    "url": "https://github.com/drowe67/radae",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened the paper and code. 4 dB and 13 dB match, but are simulated. No independent on-air test was found."
+ },
+ {
+  "id": "MIS-030",
+  "name": "Plus Codes for places without addresses",
+  "group": "Radio, position and beacons",
+  "what": "Google's Open Location Code turns latitude and longitude into a short code. A phone or small computer can work it out with no internet.",
+  "benefit": "The usual code marks an area of about 14 by 14 m, and one more character narrows it to about 3 m. The method is public and needs no lookup service.",
+  "use": "Naming landing sites, drop zones and boats by radio, beside the latitude and longitude that aviation requires.",
+  "catch": "The codes are hard to say aloud, and one wrong character can move the place far away. It is not an aviation standard.",
+  "first_test": "Have ten people read 20 codes and 20 coordinates over a noisy radio and count the mistakes in each.",
+  "evidence": "C",
+  "evidence_note": "Precision follows from the published method. We did not find a test of errors over radio.",
+  "rights": "open",
+  "rights_note": "Apache 2.0. The page says the method may be used without restriction.",
+  "ready": "now",
+  "when": "ground",
+  "problems": [],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Open Location Code repository",
+    "url": "https://github.com/google/open-location-code",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened the source. The open licence and offline use match."
+ },
+ {
+  "id": "MIS-031",
+  "name": "what3words three-word locations",
+  "group": "Radio, position and beacons",
+  "what": "A commercial service gives every 3 m square on Earth a name made of three words. Many rescue services accept it.",
+  "benefit": "The company quotes odds of 1 in 2.5 million for nearby mix-ups in the UK. A 2023 study found the rate is far higher and that about a quarter of addresses have more than three possible mix-ups.",
+  "use": "Callers may use it, so our crew should be able to receive one. It should not be our main method.",
+  "catch": "The method is closed. The study shows that mix-ups are possible, but not how often they happen in real calls.",
+  "first_test": "Read 50 addresses over a noisy radio, write them down and measure how far each mistake lands from the right place.",
+  "evidence": "X",
+  "evidence_note": "A peer-reviewed simulation contradicts the claim about mix-ups. The service itself works and is widely used.",
+  "rights": "unknown",
+  "rights_note": "Proprietary and closed. Its patents were not checked.",
+  "ready": "watch",
+  "when": "ground",
+  "problems": [],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "PLOS ONE, analysis of the what3words method",
+    "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0292491",
+    "opened": true
+   },
+   {
+    "title": "what3words support page on similar addresses",
+    "url": "https://support.what3words.com/en/articles/1520322",
+    "opened": true
+   }
+  ],
+  "open_route": "Use latitude and longitude, or Plus Codes, which are open and work offline.",
+  "checker_note": "Opened the study and the company's page. The company's odds are for the UK. Grade X stands."
+ },
+ {
+  "id": "MIS-032",
+  "name": "Crash beacon fitting that survives a crash",
+  "group": "Radio, position and beacons",
+  "what": "Many crash beacons fail because the aerial cable tears or the unit breaks loose. NASA crashed three small aircraft to find better ways to mount them.",
+  "benefit": "In three full-size tests in 2015 most beacons worked. Aerial cables failed in fittings that ignored good practice, and some beacons did not switch on for no clear reason.",
+  "use": "Mount the beacon on stiff structure, leave slack in the cable and protect it from fire. This costs almost nothing.",
+  "catch": "The tests used light land aircraft. A flying boat may also sink or turn over, which blocks the radio signal.",
+  "first_test": "Mount two dummy beacons on a printed panel, one good and one poor, then drop it and inspect the cables.",
+  "evidence": "B",
+  "evidence_note": "Full-scale tests by NASA, which does not make beacons.",
+  "rights": "open",
+  "rights_note": "A public US government report.",
+  "ready": "now",
+  "when": "first aircraft",
+  "problems": [],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "NASA TM-2016-219217, beacon crash tests",
+    "url": "https://ntrs.nasa.gov/citations/20160009372",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened the source. The figures match."
+ },
+ {
+  "id": "MIS-033",
+  "name": "Open Glider Network trackers",
+  "group": "Radio, position and beacons",
+  "what": "Volunteers run ground receivers that show gliders and light aircraft on a shared map. Anyone can build a small tracker for it.",
+  "benefit": "The aim is one tracking platform for gliders, drones and other aircraft. Coverage of air sports awards says rescuers have used its data to find missing aircraft.",
+  "use": "Cheap tracking of our uncrewed test aircraft, with a last known position if one is lost.",
+  "catch": "Coverage depends on nearby volunteers and is poor at sea. It does not replace an approved transponder.",
+  "first_test": "Set up one receiver, fly a tracker on a drone and map the reception range over water.",
+  "evidence": "C",
+  "evidence_note": "Described by the project and an encyclopedia. The rescue use was seen only in a search extract.",
+  "rights": "unknown",
+  "rights_note": "Built by a community, but we found no licence on the tracker page.",
+  "ready": "now",
+  "when": "test aircraft",
+  "problems": [],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "OGN tracker repository",
+    "url": "https://github.com/glidernet/ogn-tracker",
+    "opened": true
+   },
+   {
+    "title": "Wikipedia, Open Glider Network",
+    "url": "https://en.wikipedia.org/wiki/Open_Glider_Network",
+    "opened": true
+   }
+  ],
+  "open_route": "Build on python-ogn-client, a related program under AGPL-3.0, for receiving. For the tracker itself, ask the project to state a licence.",
+  "checker_note": "Opened both sources. No licence found on the tracker. A related OGN program, python-ogn-client, is open source."
+ },
+ {
+  "id": "MIS-034",
+  "name": "OpenDrift: where a raft will float",
+  "group": "Search and rescue",
+  "what": "Free software that predicts where wind and current will carry a raft, a person or an oil spill. It builds on the same method used by Norwegian rescuers.",
+  "benefit": "In two life raft trials off the Faroes, the raft ended near the middle of the predicted area. In one, the area was only 25 to 50% of that from older manual methods.",
+  "use": "Planning a search, or working out where our aircraft or its raft would drift after an engine failure at sea.",
+  "catch": "It is only as good as the wind and current forecast. The authors say there were too few trials to be sure of its skill.",
+  "first_test": "Drop three cheap tracked floats offshore, predict their paths for 24 hours and measure the error.",
+  "evidence": "C",
+  "evidence_note": "The trials were run by the method's developers. Other groups' checks were seen only in search extracts.",
+  "rights": "open",
+  "rights_note": "GPL-2.0.",
+  "ready": "now",
+  "when": "design tool",
+  "problems": [],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "OpenDrift repository",
+    "url": "https://github.com/OpenDrift/opendrift",
+    "opened": true
+   },
+   {
+    "title": "Norwegian rescue drift model and trials",
+    "url": "https://ar5iv.labs.arxiv.org/html/1111.1102",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened the source. The GPL-2.0 licence matches. No independent score for its forecasts was found."
+ },
+ {
+  "id": "MIS-035",
+  "name": "Pigeons trained to spot life rafts",
+  "group": "Search and rescue",
+  "what": "In the 1970s and 80s the US Navy and Coast Guard trained pigeons to peck a key when they saw orange, red or yellow objects at sea.",
+  "benefit": "The birds found targets on the first pass 90% of the time, against 38% for the helicopter crew. The crew reached 50% when they knew it was a contest.",
+  "use": "Shows how much a tired human eye misses. A camera with AI can now aim for the same 90% score.",
+  "catch": "The birds needed careful feeding and training, and some died in an accident. The programme ended after budget cuts.",
+  "first_test": "Fly a drone over orange floats and compare a person, a free AI detector and both together on the first pass.",
+  "evidence": "C",
+  "evidence_note": "Government trials, read in a popular history. A search extract of the 1981 Navy report gives about 85 to 90% for birds and 40 to 50% for crews.",
+  "rights": "expired",
+  "rights_note": "US 4,261,284, filed in 1979 and granted in 1981 to the US Navy. Its term has ended.",
+  "ready": "now",
+  "when": "design tool",
+  "problems": [],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "We Are The Mighty, pigeons for sea rescues",
+    "url": "https://www.wearethemighty.com/popular/pigeons-for-sea-rescues/",
+    "opened": true
+   },
+   {
+    "title": "US 4,261,284, Sea Hunt system",
+    "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/4261284",
+    "opened": true
+   },
+   {
+    "title": "US Navy, Project Sea Hunt report TR 746, 1981",
+    "url": "https://media.defense.gov/2023/Jun/23/2003246797/-1/-1/0/1981_PROJECT_SEA_HUNT_NOSC_REPORT-TR746.PDF",
+    "opened": false
+   }
+  ],
+  "checker_note": "Opened the article; its 90%, 38% and 50% match. The Navy report was seen only in a search extract. Patent dates not rechecked."
+ },
+ {
+  "id": "MIS-036",
+  "name": "SeaDronesSee: finding swimmers with AI",
+  "group": "Search and rescue",
+  "what": "A public collection of drone pictures of people and boats in open water. It is used to train and compare computer vision programs.",
+  "benefit": "It holds over 54,000 frames with about 400,000 marked objects, filmed from 5 to 260 m high. Researchers can score their programs on a shared leaderboard.",
+  "use": "Training a small camera system that helps the crew see people, logs or boats before landing.",
+  "catch": "Early programs were far less accurate here than on everyday photos. Most scenes come from calm water and may not match our seas.",
+  "first_test": "Train a small free detector on it, then test it on our own video of floats and swimmers.",
+  "evidence": "C",
+  "evidence_note": "Described by the university that made it.",
+  "rights": "open",
+  "rights_note": "The project page gives CC0 1.0 for the pictures, which allows any use, and MIT for the code.",
+  "ready": "now",
+  "when": "design tool",
+  "problems": [],
+  "ai_or_printing": "ai",
+  "sources": [
+   {
+    "title": "SeaDronesSee paper, arXiv",
+    "url": "https://arxiv.org/abs/2105.01922",
+    "opened": true
+   },
+   {
+    "title": "SeaDronesSee repository",
+    "url": "https://github.com/Ben93kie/SeaDronesSee",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened the paper and the project page. The licence is clear after all: CC0 for the pictures and MIT for the code. Corrected."
+ },
+ {
+  "id": "MIS-037",
+  "name": "EMILY robot lifebuoy",
+  "group": "Search and rescue",
+  "what": "A small remote-controlled motor boat that carries a flotation buoy to people in the water.",
+  "benefit": "Its float can support five people. Texas A&M University says crews in Greece used it to guide boats carrying more than 500 refugees to shore.",
+  "use": "Launched from the ramp, it could take a line and a buoy to survivors while the aircraft keeps its propellers well away.",
+  "catch": "Someone must still steer it and lift people out. We found no measured rescue times.",
+  "first_test": "Fit a buoy to a radio-controlled boat and time how fast it brings a volunteer in a pool to the edge.",
+  "evidence": "C",
+  "evidence_note": "Reported by the university team that took part. No formal evaluation was found.",
+  "rights": "unknown",
+  "rights_note": "Commercial product. Patents were not checked.",
+  "ready": "now",
+  "when": "later aircraft",
+  "problems": [],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Texas A&M, EMILY",
+    "url": "https://people.engr.tamu.edu/robin.r.murphy/EMILY.html",
+    "opened": true
+   }
+  ],
+  "open_route": "Build a small jet boat on the open ArduPilot software with a standard approved lifebuoy.",
+  "checker_note": "Opened the source. The figures match and come from the maker or its partners."
+ },
+ {
+  "id": "MIS-038",
+  "name": "Parachute for the whole aircraft",
+  "group": "Escape and fire safety",
+  "what": "A rocket pulls out a large parachute that lowers the entire aircraft. Cirrus light aircraft carry one as standard.",
+  "benefit": "A study of 268 Cirrus accidents found 14% were fatal when it was used and 39% when it was not. After adjustment, the odds of death were 13 times higher without it.",
+  "use": "A sensible last resort for our uncrewed test aircraft, and for protecting people below them.",
+  "catch": "We weigh several times more than a Cirrus. A parachute for 8,618 kg would be heavy, and we found none for this size.",
+  "first_test": "Fit a commercial drone parachute to the first small test model and deploy it at the lowest planned height.",
+  "evidence": "B",
+  "evidence_note": "Independent university study of US records, with only 57 parachute uses. Pilots chose when to use it, so other differences may matter.",
+  "rights": "expired",
+  "rights_note": "US 4,607,814, Ballistic Recovery System, filed in 1983. Its term has ended. Later improvements may be protected.",
+  "ready": "now",
+  "when": "test aircraft",
+  "problems": [],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Wright State University, Cirrus parachute study",
+    "url": "https://corescholar.libraries.wright.edu/med_education/115",
+    "opened": true
+   },
+   {
+    "title": "US 4,607,814, ballistic recovery system",
+    "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/4607814",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened the study. 14%, 39% and 13 times match, but only 57 cases used the parachute. Patent dates not rechecked."
+ },
+ {
+  "id": "MIS-039",
+  "name": "Seaplane windows that push out",
+  "group": "Escape and fire safety",
+  "what": "Windows and doors that come away with a firm push, so that people can get out of an upturned seaplane under water.",
+  "benefit": "Canada's safety board studied 103 fatal seaplane accidents in water. About 67% of the dead drowned, half were trapped in the cabin, and under 10% of occupants escaped without difficulty.",
+  "use": "Plan exits above and below the waterline, on both sides and for either way up, before the hull is fixed.",
+  "catch": "The need is well measured, but we found no figure for how many lives such windows save. They must also resist waves.",
+  "first_test": "Build a plywood cabin with three window types and time volunteers getting out in a pool, with safety divers.",
+  "evidence": "C",
+  "evidence_note": "The accident figures are strong and official, but old. The gain from the windows themselves was not measured.",
+  "rights": "unknown",
+  "rights_note": "Public safety study. Patents on particular window kits were not checked.",
+  "ready": "now",
+  "when": "first aircraft",
+  "problems": [
+   "P3"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Transportation Safety Board of Canada, seaplane survivability",
+    "url": "https://wspa.wildapricot.org/resources/Documents/CANTSB-%20Survivability%20Of%20Seaplane%20Accidents.pdf",
+    "opened": true
+   },
+   {
+    "title": "TSB recommendation A11-05",
+    "url": "https://www.bst-tsb.gc.ca/eng/recommandations-recommendations/aviation/2011/rec-a1105.html",
+    "opened": true
+   }
+  ],
+  "open_route": "Use a pull-out rubber seal window, a long-used approach on buses and helicopters. Check older designs for dates.",
+  "checker_note": "Opened both reports. The percentages cover only fatal accidents that ended in water. Wording corrected."
+ },
+ {
+  "id": "MIS-040",
+  "name": "Fire blankets for lithium battery cargo",
+  "group": "Escape and fire safety",
+  "what": "Heavy fireproof covers go over a cargo pallet to hold in smoke, heat and flames until the aircraft can land.",
+  "benefit": "US FAA highlights say one cover held a lithium battery fire for the full four-hour test. In another test with about 1,000 cells, burning cells escaped and the cover failed.",
+  "use": "Carrying power packs and drones on relief flights, hours from land.",
+  "catch": "Results depend on the number and size of cells. A cover also adds weight and loading time.",
+  "first_test": "Ask a test laboratory for prices, then have it burn one small battery under two cover materials and film it.",
+  "evidence": "C",
+  "evidence_note": "FAA pages would not open, so these results come from search extracts. Six-hour results are the maker's.",
+  "rights": "unknown",
+  "rights_note": "Several commercial products. Patents were not checked.",
+  "ready": "now",
+  "when": "first aircraft",
+  "problems": [],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "FAA cargo safety, fire containment covers",
+    "url": "https://www.fire.tc.faa.gov/CargoSafety/Hazards/3-Lithium_Ion_Batteries_Shipped_In_Bulk_UN_3480/Operational_Risks/1-Cargo_on_Freighter_Aircraft/Mitigations/5-Fire_Containment_Covers",
+    "opened": false
+   },
+   {
+    "title": "FAA fire safety highlights 2014",
+    "url": "https://www.fire.tc.faa.gov/pdf/2014Highlights.pdf",
+    "opened": false
+   }
+  ],
+  "open_route": "Limit battery size and charge, and carry packs in a vented steel box. This follows existing transport rules.",
+  "checker_note": "Not opened by the checker: the FAA fire safety site was down. The figures still rest on search extracts."
+ },
+ {
+  "id": "MIS-041",
+  "name": "Cabin water spray after a crash",
+  "group": "Escape and fire safety",
+  "what": "A small water tank and ceiling nozzles cool the cabin and slow a fire while people leave.",
+  "benefit": "In US FAA fire tests in a wide DC-10 cabin, spraying only the hot zones gave 41 to 103 more seconds of survivable time. Twelve more tests used a small Metroliner cabin, but we could not read their result.",
+  "use": "Our cabin is close to commuter size. A flying boat could perhaps share this water with the engine rinse.",
+  "catch": "It adds weight and plumbing, and it was never required on airliners. Leaks could damage electrical parts.",
+  "first_test": "Work out weight for 20 litres, pump and pipes, and compare it with extra exits of the same weight.",
+  "evidence": "B",
+  "evidence_note": "Full-scale government fire tests. We read the official abstracts. The full reports would not open.",
+  "rights": "unknown",
+  "rights_note": "The original British system may be patented. Dates were not checked. FAA reports are public.",
+  "ready": "soon",
+  "when": "later aircraft",
+  "problems": [],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "NIST listing for the joint water spray study",
+    "url": "https://firedoc.nist.gov/article/uHcyXYQBWEcjUZEYiJjT",
+    "opened": true
+   },
+   {
+    "title": "NIST abstract, FAA wide-body cabin water spray tests",
+    "url": "https://firedoc.nist.gov/article/WncyXYQBWEcjUZEYjpwY",
+    "opened": true
+   },
+   {
+    "title": "NIST abstract, FAA commuter cabin water spray tests",
+    "url": "https://firedoc.nist.gov/article/ZHcyXYQBWEcjUZEYl6Pb",
+    "opened": true
+   }
+  ],
+  "open_route": "The 1990s FAA test layouts are public. Use their plain nozzles and heat-triggered zones after confirming patent dates.",
+  "checker_note": "The cited report was the wrong one. 41 to 103 s is confirmed. The 19 litres and three minutes were not, so removed."
+ },
+ {
+  "id": "MIS-042",
+  "name": "Fire extinguisher that uses sound",
+  "group": "Escape and fire safety",
+  "what": "A loudspeaker sends deep bass notes through a tube and disturbs a small flame until it goes out. Two US students built one in 2015.",
+  "benefit": "A 9 kg prototype costing about $600 to develop put out small alcohol fires at 30 to 60 Hz. No fire size, distance or success rate was published.",
+  "use": "If it ever worked on larger fires, it could fight a galley or avionics fire without water or chemicals.",
+  "catch": "Sound does not cool anything, so the fire can start again. It has been shown only on tiny fires, and earlier attempts disappointed.",
+  "first_test": "With a fire service present, try a subwoofer and tube on a small dish of alcohol at three distances.",
+  "evidence": "D",
+  "evidence_note": "A student demonstration with no published measurements and no independent test.",
+  "rights": "unknown",
+  "rights_note": "A preliminary patent application was reported in 2015. What happened to it was not checked.",
+  "ready": "watch",
+  "when": "ground",
+  "problems": [],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Physics World, dousing flames with sound",
+    "url": "https://physicsworld.com/a/dousing-flames-with-low-frequency-sound-waves",
+    "opened": true
+   }
+  ],
+  "open_route": "US defence researchers worked on acoustic flame suppression before 2015. Those reports could be a starting point.",
+  "checker_note": "Opened the source. Size, cost and tones match. It also says earlier military attempts had not been successful."
+ },
+ {
+  "id": "MIS-043",
+  "name": "OpenTOP wind-optimal route planner",
+  "group": "Routes and weather",
+  "what": "Free software from a TU Delft researcher that finds the route and height using the least fuel in the forecast wind.",
+  "benefit": "A Reading University study of 35,000 Atlantic flights found that better use of wind could save 1.7% westbound and 2.5% eastbound on average. The often quoted 16% was the single best case.",
+  "use": "A few percent of range at no weight. On a 600 nm trip, 2% is about 12 nm.",
+  "catch": "The study covered jets in a strong jet stream. Our lower, shorter trips may gain less, and the tool has no model of our aircraft.",
+  "first_test": "Give it our drag and fuel figures and compare straight and wind-optimal routes for 100 days of past weather.",
+  "evidence": "C",
+  "evidence_note": "The saving is calculated from real flights by a university and was not flown. It was not calculated with this tool.",
+  "rights": "open",
+  "rights_note": "MIT licence.",
+  "ready": "now",
+  "when": "design tool",
+  "problems": [
+   "P1"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "OpenTOP repository",
+    "url": "https://github.com/junzis/opentop",
+    "opened": true
+   },
+   {
+    "title": "University of Reading, fuel-optimised routes",
+    "url": "https://www.reading.ac.uk/news/2021/Research-News/PR853376",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened both sources. 1.7%, 2.5%, 16% and the MIT licence match. Link updated."
+ },
+ {
+  "id": "MIS-044",
+  "name": "NASA ProgPy remaining-life software",
+  "group": "Maintenance prediction",
+  "what": "Python software that estimates how much useful life a part has left and how sure the estimate is.",
+  "benefit": "It won NASA's 2024 Software of the Year award. The page describes tools and example models, but gives no accuracy figure for aircraft parts.",
+  "use": "Predicting battery, pump and valve wear on test aircraft, so parts are changed before they fail.",
+  "catch": "It needs good sensor data and a model of each part. It cannot replace the approved maintenance schedule.",
+  "first_test": "Discharge one hobby battery 20 times, predict the end of each discharge and score the error.",
+  "evidence": "C",
+  "evidence_note": "Described by its developer. Accuracy depends on the user's own model.",
+  "rights": "open",
+  "rights_note": "NASA Open Source Agreement. Read its terms before mixing it with other licences.",
+  "ready": "now",
+  "when": "design tool",
+  "problems": [
+   "P10"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "NASA ProgPy repository",
+    "url": "https://github.com/nasa/progpy",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened the source. The NASA open source licence is confirmed."
+ },
+ {
+  "id": "MIS-045",
+  "name": "Flight data from before and after repairs",
+  "group": "Maintenance prediction",
+  "what": "A public set of recordings from light aircraft, matched to the maintenance records. It lets anyone try to teach AI to see faults coming.",
+  "benefit": "It covers 28,935 flights and 2,111 unplanned repairs of 36 kinds. The makers call it the largest public set of real, fleet-wide data of this type.",
+  "use": "Practice material for our own maintenance AI, and a guide to which sensors to record from the first flight.",
+  "catch": "The aircraft are small piston trainers, not turboprops or seaplanes. Telling flights before a repair from flights after it proved hard.",
+  "first_test": "Run the supplied notebook and see whether it beats a simple temperature limit on one fault type.",
+  "evidence": "C",
+  "evidence_note": "Described by the university authors in a preprint.",
+  "rights": "unknown",
+  "rights_note": "The paper is CC BY-SA 4.0. The licence of the data itself was not stated on the page.",
+  "ready": "now",
+  "when": "design tool",
+  "problems": [],
+  "ai_or_printing": "ai",
+  "sources": [
+   {
+    "title": "Aviation maintenance dataset, arXiv",
+    "url": "https://arxiv.org/abs/2210.07317",
+    "opened": true
+   }
+  ],
+  "open_route": "Record our own flights from day one and release them under CC BY 4.0. NASA's public engine data is another start.",
+  "checker_note": "Opened the source. The description matches."
+ },
+ {
+  "id": "MIS-046",
+  "name": "OpenDroneMap photo mapping",
+  "group": "Disaster mapping",
+  "what": "Free software that turns overlapping photos from a drone, balloon or kite into a flat map and a 3D model.",
+  "benefit": "It makes scaled maps, height models and 3D points. In a 2025 Warsaw University of Technology test, check points were off by 6.7 and 8.5 cm, against 3.8 and 3.3 cm for the paid program Metashape.",
+  "use": "Mapping a flooded area or a beach from our own aircraft before choosing where to land. It also suits scanning hull models.",
+  "catch": "It cannot see below the water surface, and large jobs need a lot of memory. Moving water confuses it.",
+  "first_test": "Photograph a beach at low tide from a drone, build the map and check ten distances with a tape.",
+  "evidence": "B",
+  "evidence_note": "One independent university comparison, peer reviewed. It found about twice the error of the paid program, and weaker colour calibration.",
+  "rights": "open",
+  "rights_note": "AGPL-3.0. Changes offered as a web service must also be shared.",
+  "ready": "now",
+  "when": "design tool",
+  "problems": [],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "OpenDroneMap repository",
+    "url": "https://github.com/OpenDroneMap/ODM",
+    "opened": true
+   },
+   {
+    "title": "OpenDroneMap and Agisoft Metashape, ISPRS Archives, 2025",
+    "url": "https://isprs-archives.copernicus.org/articles/XLVIII-1-W4-2025/65/2025/isprs-archives-XLVIII-1-W4-2025-65-2025.pdf",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened an independent 2025 comparison with paid software. Added its error figures and raised the grade from C to B."
+ },
+ {
+  "id": "MIS-047",
+  "name": "xView2 building damage finder",
+  "group": "Disaster mapping",
+  "what": "AI that compares satellite pictures from before and after a disaster and marks damaged buildings. The winning programs and training pictures are public.",
+  "benefit": "A California National Guard analyst said it covered a large burned area in 10 to 20 minutes, where a person might need a day or two. We found no field accuracy figure.",
+  "use": "Deciding which villages to serve first, before the aircraft leaves.",
+  "catch": "A roof can look fine while the house below is flooded. Clouds and new regions also reduce accuracy.",
+  "first_test": "Run the free winning model on one past storm and compare 100 buildings with a published ground survey.",
+  "evidence": "C",
+  "evidence_note": "Speed comes from one user's statement on the developer's page.",
+  "rights": "mixed",
+  "rights_note": "The winning code is MIT. A copy of the picture set states CC BY-NC-SA 4.0, which bars commercial use.",
+  "ready": "now",
+  "when": "design tool",
+  "problems": [],
+  "ai_or_printing": "ai",
+  "sources": [
+   {
+    "title": "Carnegie Mellon SEI, xView2 challenge",
+    "url": "https://www.sei.cmu.edu/projects/xview-2-challenge",
+    "opened": true
+   },
+   {
+    "title": "xView2 first-place code",
+    "url": "https://github.com/DIUx-xView/xView2_first_place",
+    "opened": true
+   },
+   {
+    "title": "xView2 picture set, copy with licence",
+    "url": "https://huggingface.co/datasets/hannan022/xview2-xbd",
+    "opened": true
+   }
+  ],
+  "open_route": "Keep the MIT code and train it on other pictures whose terms allow commercial use.",
+  "checker_note": "Opened the sources. The picture licence bars commercial use, now stated. The time saving is one user's remark."
+ },
+ {
+  "id": "MIS-048",
+  "name": "fAIr mapping assistant",
+  "group": "Disaster mapping",
+  "what": "A tool from the Humanitarian OpenStreetMap Team. AI suggests building outlines on aerial images, and people correct them.",
+  "benefit": "In a 2024 test with 26 people it was slower than drawing by hand, at 2.0 against 4.2 buildings a minute. It was also less accurate, at 78% against 86%.",
+  "use": "Mapping unmapped islands before a mission. For now, trained people with the ordinary tool do better.",
+  "catch": "Beginners reached about the same accuracy either way, but experts lost speed and accuracy. The tool has kept changing since.",
+  "first_test": "Give the same ten map squares to two people, one with each tool, and compare time and errors.",
+  "evidence": "C",
+  "evidence_note": "One user test, credited to the tool's own organisation and Masaryk University. It is not fully independent, so we did not use grade X.",
+  "rights": "open",
+  "rights_note": "AGPL-3.0. Images, labels and base models have separate licences.",
+  "ready": "soon",
+  "when": "design tool",
+  "problems": [],
+  "ai_or_printing": "ai",
+  "sources": [
+   {
+    "title": "State of the Map 2025, user test of fAIr",
+    "url": "https://pretalx.com/sotm2025-osm-science/talk/WJDTBX",
+    "opened": true
+   },
+   {
+    "title": "fAIr repository",
+    "url": "https://github.com/hotosm/fAIr",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened both sources. The figures match. The testers include the tool's own organisation, now stated."
+ },
+ {
+  "id": "MIS-049",
+  "name": "Remote-driven amphibious aid truck",
+  "group": "Cargo handling",
+  "what": "The UN food programme and the German Aerospace Center are teaching a big-wheeled amphibious truck to be driven from a distance, and later by itself.",
+  "benefit": "In June 2024 it crossed land and water near Munich with its driver about 500 m away. Trials in Africa are planned for 2028.",
+  "use": "Meeting the aircraft off a beach with no dock and carrying cargo over mud to the village.",
+  "catch": "It is still a prototype, and a full-size truck will not fit in our hold. An earlier plan for African trials has slipped.",
+  "first_test": "Tow a small raft from a beached boat with a radio-controlled rover and record the load it can pull over wet sand.",
+  "evidence": "C",
+  "evidence_note": "Reported by the partners who are developing it.",
+  "rights": "unknown",
+  "rights_note": "The vehicle is a commercial product. Licence of the software was not found.",
+  "ready": "watch",
+  "when": "ground",
+  "problems": [],
+  "ai_or_printing": "ai",
+  "sources": [
+   {
+    "title": "World Food Programme, AHEAD project",
+    "url": "https://innovation.wfp.org/project/ahead",
+    "opened": true
+   }
+  ],
+  "open_route": "Use an open rover autopilot such as ArduPilot on a small amphibious trailer.",
+  "checker_note": "Opened the source. The June 2024 test and the driver 500 m away match."
+ }
+]

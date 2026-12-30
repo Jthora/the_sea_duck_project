@@ -1,0 +1,286 @@
+{
+ "unit": "kg, m, kg m2; x from nose, z above keel",
+ "status": "estimate, not approved for any use",
+ "groups": {
+  "wing": {
+   "kg": 1264.1,
+   "xyz": [
+    8.7,
+    5.2,
+    3.3
+   ]
+  },
+  "tail": {
+   "kg": 295.7,
+   "xyz": [
+    18.7,
+    3.6,
+    3.9
+   ]
+  },
+  "engines": {
+   "kg": 442.0,
+   "xyz": [
+    6.95,
+    3.55,
+    3.34
+   ]
+  },
+  "propellers": {
+   "kg": 300.1,
+   "xyz": [
+    5.84,
+    3.55,
+    3.34
+   ]
+  },
+  "propulsion_systems": {
+   "kg": 158.1,
+   "xyz": [
+    7.5,
+    3.55,
+    3.3
+   ]
+  },
+  "fuel_system": {
+   "kg": 38.6,
+   "xyz": [
+    8.4,
+    3.0,
+    3.3
+   ]
+  },
+  "controls": {
+   "kg": 122.6,
+   "xyz": [
+    10.0,
+    1.5,
+    3.0
+   ]
+  },
+  "instruments": {
+   "kg": 36.0,
+   "xyz": [
+    1.9,
+    0.4,
+    2.0
+   ]
+  },
+  "electrical": {
+   "kg": 291.0,
+   "xyz": [
+    5.5,
+    1.0,
+    2.2
+   ]
+  },
+  "avionics": {
+   "kg": 145.3,
+   "xyz": [
+    2.3,
+    0.4,
+    1.8
+   ]
+  },
+  "hydraulics": {
+   "kg": 72.0,
+   "xyz": [
+    8.2,
+    1.0,
+    1.8
+   ]
+  },
+  "furnishings": {
+   "kg": 315.3,
+   "xyz": [
+    4.0,
+    0.7,
+    1.7
+   ]
+  },
+  "air_and_ice": {
+   "kg": 210.6,
+   "xyz": [
+    6.8,
+    3.0,
+    2.8
+   ]
+  },
+  "body": {
+   "kg": 1423.8,
+   "xyz": [
+    6.65,
+    1.3,
+    1.6
+   ]
+  },
+  "cargo_body": {
+   "kg": 362.6,
+   "xyz": [
+    10.2,
+    0.8,
+    1.2
+   ]
+  },
+  "gear": {
+   "kg": 639.4,
+   "xyz": [
+    8.3,
+    1.4,
+    0.9
+   ]
+  },
+  "nacelles": {
+   "kg": 149.4,
+   "xyz": [
+    7.9,
+    3.55,
+    3.3
+   ]
+  },
+  "floats": {
+   "kg": 135.6,
+   "xyz": [
+    8.65,
+    8.9,
+    1.6
+   ]
+  },
+  "mooring": {
+   "kg": 35.5,
+   "xyz": [
+    1.5,
+    0.3,
+    1.2
+   ]
+  },
+  "booms": {
+   "kg": 398.4,
+   "xyz": [
+    13.3,
+    3.55,
+    3.4
+   ]
+  },
+  "salt_protection_paint_sealant": {
+   "kg": 40,
+   "xyz": [
+    8.8,
+    3.0,
+    2.5
+   ]
+  }
+ },
+ "added_up": 6876,
+ "growth": 344,
+ "empty_central": 7220,
+ "empty_p10": 6226,
+ "empty_p90": 8226,
+ "empty_x": 8.13,
+ "empty_z": 2.406,
+ "empty_inertia_point_masses": {
+  "Ixx": 84720,
+  "Iyy": 77235,
+  "Izz": 148595
+ },
+ "proposed_limits_percent_mac": [
+  12,
+  27
+ ],
+ "mac": 2.709,
+ "lemac": 7.567,
+ "balance": {
+  "empty": {
+   "kg": 7220,
+   "percent_mac": 20.8,
+   "x": 8.13
+  },
+  "crew only": {
+   "kg": 7420,
+   "percent_mac": 15.6,
+   "x": 7.989
+  },
+  "crew, full tanks, no cargo": {
+   "kg": 8618,
+   "percent_mac": 18.5,
+   "x": 8.067
+  },
+  "crew, low fuel, no cargo": {
+   "kg": 7590,
+   "percent_mac": 16.1,
+   "x": 8.002
+  },
+  "1,000 kg forward, fuel to weight limit": {
+   "kg": 8618,
+   "percent_mac": 14.0,
+   "x": 7.945
+  },
+  "1,000 kg forward, low fuel": {
+   "kg": 8590,
+   "percent_mac": 13.9,
+   "x": 7.944
+  },
+  "1,000 kg aft, fuel to weight limit": {
+   "kg": 8618,
+   "percent_mac": 25.5,
+   "x": 8.259
+  },
+  "1,000 kg aft, low fuel": {
+   "kg": 8590,
+   "percent_mac": 25.5,
+   "x": 8.258
+  }
+ },
+ "payload_kg": {
+  "ranges_nm": [
+   100,
+   200,
+   300,
+   400,
+   600
+  ],
+  "light, 10% chance lower": [
+   1541,
+   1339,
+   1138,
+   940,
+   549
+  ],
+  "added up, no allowances": [
+   891,
+   689,
+   488,
+   290,
+   -101
+  ],
+  "central": [
+   548,
+   345,
+   144,
+   -54,
+   -445
+  ],
+  "heavy, 10% chance higher": [
+   -459,
+   -661,
+   -862,
+   -1060,
+   -1451
+  ]
+ },
+ "empty_needed_for_1000kg_600nm": 5775,
+ "variants_empty_kg": {
+  "concept as drawn": 7220,
+  "narrower hull, 2.6 x 2.8 m": 6702,
+  "braced wing": 6981,
+  "smaller wing, 50 m2 at 20.7 m": 7026,
+  "four-blade propellers, 3.0 m": 7153,
+  "no freight floor or ramp": 6839,
+  "fixed floats": 7186,
+  "narrow hull + braced + small wing + 4 blades": 6236
+ },
+ "takeoff_weight_that_closes": {
+  "concept as drawn": 11450,
+  "all four changes": 9600
+ }
+}

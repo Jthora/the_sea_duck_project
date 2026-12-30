@@ -1,0 +1,173 @@
+{
+  "typical_section_flutter_speed": 2.184,
+  "textbook_value_recalled": 2.17,
+  "cases": {
+    "1.2 mm skin, tail balance point 15 cm behind the boom end": {
+      "up_down_Hz": [
+        3.2,
+        32.5
+      ],
+      "up_down_flutter_kt": null,
+      "sideways_twist_Hz": [
+        3.1,
+        5.2,
+        32.5
+      ],
+      "sideways_twist_flutter_kt": 404
+    },
+    "1.2 mm skin, tail balance point 30 cm behind the boom end": {
+      "up_down_Hz": [
+        3.1,
+        31.5
+      ],
+      "up_down_flutter_kt": null,
+      "sideways_twist_Hz": [
+        3.0,
+        5.2,
+        31.5
+      ],
+      "sideways_twist_flutter_kt": 409
+    },
+    "1.2 mm skin, tail balance point 45 cm behind the boom end": {
+      "up_down_Hz": [
+        3.0,
+        30.6
+      ],
+      "up_down_flutter_kt": null,
+      "sideways_twist_Hz": [
+        2.9,
+        5.2,
+        30.6
+      ],
+      "sideways_twist_flutter_kt": null
+    },
+    "1.6 mm skin, tail balance point 15 cm behind the boom end": {
+      "up_down_Hz": [
+        3.6,
+        34.5
+      ],
+      "up_down_flutter_kt": null,
+      "sideways_twist_Hz": [
+        3.6,
+        6.0,
+        34.5
+      ],
+      "sideways_twist_flutter_kt": null
+    },
+    "1.6 mm skin, tail balance point 30 cm behind the boom end": {
+      "up_down_Hz": [
+        3.5,
+        33.4
+      ],
+      "up_down_flutter_kt": null,
+      "sideways_twist_Hz": [
+        3.5,
+        6.0,
+        33.4
+      ],
+      "sideways_twist_flutter_kt": null
+    },
+    "1.6 mm skin, tail balance point 45 cm behind the boom end": {
+      "up_down_Hz": [
+        3.4,
+        32.4
+      ],
+      "up_down_flutter_kt": null,
+      "sideways_twist_Hz": [
+        3.4,
+        6.0,
+        32.4
+      ],
+      "sideways_twist_flutter_kt": null
+    },
+    "2.4 mm skin, tail balance point 15 cm behind the boom end": {
+      "up_down_Hz": [
+        4.4,
+        37.0
+      ],
+      "up_down_flutter_kt": null,
+      "sideways_twist_Hz": [
+        4.3,
+        7.3,
+        37.0
+      ],
+      "sideways_twist_flutter_kt": null
+    },
+    "2.4 mm skin, tail balance point 30 cm behind the boom end": {
+      "up_down_Hz": [
+        4.2,
+        35.7
+      ],
+      "up_down_flutter_kt": null,
+      "sideways_twist_Hz": [
+        4.2,
+        7.3,
+        35.7
+      ],
+      "sideways_twist_flutter_kt": null
+    },
+    "2.4 mm skin, tail balance point 45 cm behind the boom end": {
+      "up_down_Hz": [
+        4.1,
+        34.5
+      ],
+      "up_down_flutter_kt": null,
+      "sideways_twist_Hz": [
+        4.1,
+        7.3,
+        34.6
+      ],
+      "sideways_twist_flutter_kt": null
+    },
+    "3.2 mm skin, tail balance point 15 cm behind the boom end": {
+      "up_down_Hz": [
+        4.9,
+        38.5
+      ],
+      "up_down_flutter_kt": null,
+      "sideways_twist_Hz": [
+        4.9,
+        8.4,
+        38.6
+      ],
+      "sideways_twist_flutter_kt": null
+    },
+    "3.2 mm skin, tail balance point 30 cm behind the boom end": {
+      "up_down_Hz": [
+        4.8,
+        37.2
+      ],
+      "up_down_flutter_kt": null,
+      "sideways_twist_Hz": [
+        4.8,
+        8.4,
+        37.2
+      ],
+      "sideways_twist_flutter_kt": null
+    },
+    "3.2 mm skin, tail balance point 45 cm behind the boom end": {
+      "up_down_Hz": [
+        4.7,
+        35.9
+      ],
+      "up_down_flutter_kt": null,
+      "sideways_twist_Hz": [
+        4.6,
+        8.4,
+        36.0
+      ],
+      "sideways_twist_flutter_kt": null
+    }
+  },
+  "tail_effect_left_pct": {
+    "1.2 mm, 130 kt": 80,
+    "1.2 mm, 230 kt": 56,
+    "1.6 mm, 130 kt": 84,
+    "1.6 mm, 230 kt": 63,
+    "2.4 mm, 130 kt": 89,
+    "2.4 mm, 230 kt": 72,
+    "3.2 mm, 130 kt": 91,
+    "3.2 mm, 230 kt": 77
+  },
+  "seconds": 4.1
+}

@@ -1,0 +1,21 @@
+{
+ "about": "Calibration aircraft. est = our estimate. Empty weights are in data/group-weights.csv.",
+ "aircraft": {
+  "pby": {"mtow_kg": 13262.6, "span_m": 31.70, "wing_area_m2": 130.06, "taper": 0.667, "thickness": 0.18, "braced": true,
+   "cruise_kt_eas": 105, "max_kt": 160, "body_length_m": 20.08, "body_width_m": 3.11, "body_depth_m": 2.54, "cabin_psi": 0,
+   "htail_area_m2": 19.03, "vtail_area_m2": 10.29, "fuel_capacity_kg": 4763, "engine_dry_kg": 663.4, "engine_kw": 895,
+   "blades": 3, "prop_m": 3.66, "nacelle_m": 1.4, "crew": 7, "seats": 0, "cabin_length_m": 12, "hull": true,
+   "retracting_floats": true, "freight_body": false, "gear_in_nacelle": false,
+   "source": "Consolidated ZD-28-010 specification (general dimensions, areas); weight 29,239 lb and engines from ZW-28-052. est: thickness, cabin length, nacelle, speeds (specification estimates, rounded)"},
+  "metro": {"mtow_kg": 5669.9, "span_m": 14.10, "wing_area_m2": 25.78, "taper": 0.40, "thickness": 0.15, "braced": false,
+   "cruise_kt_eas": 210, "max_kt": 250, "body_length_m": 18.09, "body_width_m": 1.70, "body_depth_m": 1.70, "cabin_psi": 7,
+   "fuel_capacity_kg": 1969.5, "engine_dry_kg": 162.4, "engine_kw": 701, "blades": 3, "prop_m": 2.59, "nacelle_m": 0.8,
+   "crew": 2, "seats": 19, "cabin_length_m": 7.7, "hull": false, "freight_body": false, "gear_in_nacelle": true,
+   "source": "NASA CR-152364 (weights, fuel); span, area, length, 5 ft 7 in body from search excerpts, not opened. est: taper, thickness, speeds, psi, propeller, power 940 hp, cabin, tail areas by rule"},
+  "cv600": {"mtow_kg": 20955.9, "span_m": 27.97, "wing_area_m2": 75.9, "taper": 0.35, "thickness": 0.15, "braced": false,
+   "cruise_kt_eas": 215, "max_kt": 260, "body_length_m": 22.76, "body_width_m": 2.87, "body_depth_m": 2.87, "cabin_psi": 3.5,
+   "fuel_capacity_kg": 4710.6, "engine_dry_kg": 724.4, "engine_kw": 2256, "blades": 4, "prop_m": 3.96, "nacelle_m": 1.1,
+   "crew": 2, "seats": 40, "cabin_length_m": 14, "hull": false, "freight_body": false, "gear_in_nacelle": true,
+   "source": "NASA CR-152364 (weights, fuel, 40 seats); CV-240 span, area, length from Wikipedia. est: taper, thickness, speeds, body 9.4 ft, psi, propeller, power 3,025 hp, cabin, tail areas by rule"}
+ }
+}

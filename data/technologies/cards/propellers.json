@@ -1,0 +1,1302 @@
+[
+ {
+  "id": "PRP-001",
+  "name": "Toroidal propeller",
+  "group": "Looped and curved tips",
+  "what": "A propeller whose blades join in closed loops, so there are no free tips. It was developed at MIT Lincoln Laboratory for small drones.",
+  "benefit": "MIT says drones can fly about half as far away without being heard. In Empa's hover test a commercial 5-inch looped propeller was louder at every thrust. A low-pitch ordinary one was up to 5 dB quieter and also more efficient.",
+  "use": "A quiet option for small test drones. It is not a candidate for the main propellers on present evidence.",
+  "catch": "Empa tested one bought looped propeller in hover, not every shape. Loops also cannot change pitch easily. A computer-tuned hobby print reached 62% efficiency, against 73% simulated for another type.",
+  "first_test": "Print one looped and one ordinary propeller of equal diameter. Compare sound and power at the same thrust.",
+  "evidence": "X",
+  "evidence_note": "An independent laboratory contradicts the quiet claim in hover. A small US study did find looped blades less annoying.",
+  "rights": "patented",
+  "rights_note": "US 10,836,466 (MIT), filed 2017-11-06, listed as active with expected expiry in 2037. Claims not read by the checker.",
+  "ready": "watch",
+  "when": "test aircraft",
+  "problems": [],
+  "ai_or_printing": "both",
+  "sources": [
+   {
+    "title": "MIT Lincoln Laboratory: Toroidal Propeller",
+    "url": "https://www.ll.mit.edu/partner-us/available-technologies/toroidal-propeller-0",
+    "opened": true
+   },
+   {
+    "title": "Hackaday: CFD-optimized toroidal propeller against a conventional one",
+    "url": "https://hackaday.com/2026-09-28/pitting-a-cfd-optimized-toroidal-propeller-against-a-conventional-one/",
+    "opened": true
+   },
+   {
+    "title": "Acta Acustica 2026: Empa comparison of toroidal and conventional propellers",
+    "url": "https://acta-acustica.edpsciences.org/articles/aacus/abs/2026/01/aacus260084/aacus260084.html",
+    "opened": false
+   },
+   {
+    "title": "US10836466B2 Toroidal propeller",
+    "url": "https://patents.google.com/patent/US10836466B2/en",
+    "opened": true
+   }
+  ],
+  "open_route": "Leave out the closed loop: an ordinary open-tip propeller with low pitch, more blades and slower tips. In Empa's test the low-pitch one was already quieter. Needs a lawyer's check.",
+  "checker_note": "Empa's page blocked us, so its result is from a detailed search extract. MIT and Hackaday opened and agree. Efficiency figures moved to the catch because they compare unlike things."
+ },
+ {
+  "id": "PRP-002",
+  "name": "Sharrow looped boat propeller",
+  "group": "Looped and curved tips",
+  "what": "A boat propeller with blades that loop back to the hub. It is sold for outboard motors and is the best-known looped design in use.",
+  "benefit": "BoatTEST measured 17 to 19% more speed at 4,000 rpm than two steel propellers on a 20 ft boat, but top speed rose only 1 mph over the better one. Later tests report 21% less fuel on a 57 ft catamaran at 18 knots.",
+  "use": "Tenders, the workboat for water trials, and ideas for a small electric water thruster.",
+  "catch": "Sharrow's chief was at the first test and Sharrow paid for a later one. The propellers differed in material and size, and higher real pitch could explain part of the gain.",
+  "first_test": "Ask boat owners for fuel logs before and after, at the same speed and load. Do not rely on rpm comparisons.",
+  "evidence": "C",
+  "evidence_note": "A boating magazine ran the trials with the maker present or paying. We found no published independent towing-tank results.",
+  "rights": "patented",
+  "rights_note": "US 9,926,058 and EP 3426552, both filed 2017-05-25, and US 12,448,098, filed 2024. We confirmed they exist but did not read the claims.",
+  "ready": "now",
+  "when": "ground",
+  "problems": [],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "BoatTEST review of the Sharrow propeller",
+    "url": "https://boattest.com/article/boattest-review-sharrow-propeller",
+    "opened": true
+   },
+   {
+    "title": "BoatTEST: Sharrow propellers and fuel economy",
+    "url": "https://boattest.com/article/tests-sharrow-propellers-improve-fuel-economy",
+    "opened": true
+   },
+   {
+    "title": "EP 3426552: Sharrow propeller",
+    "url": "https://data.epo.org/publication-server/rest/v1.2/patents/EP3426552NWA1/document.html",
+    "opened": true
+   }
+  ],
+  "open_route": "Leave out the looped blade: use a well-matched open-tip propeller with more blades or a curved tip, and test both at equal boat speed and fuel flow. Needs a lawyer's check.",
+  "checker_note": "Opened both BoatTEST articles and the European patent. Added the fuel test and who paid for it. Rights changed from unknown to patented."
+ },
+ {
+  "id": "PRP-003",
+  "name": "Proplets and curved blade tips",
+  "group": "Looped and curved tips",
+  "what": "Small winglets on propeller tips, or tips that curve smoothly to one side. They weaken the swirling air or water that spills round the end of each blade.",
+  "benefit": "Efficiency: vortex calculations gave aircraft propellers 1 to 5% more at fixed diameter. A ship trial of the curved Kappel tip met its 4% target. Noise: predicted to be about the same.",
+  "use": "More thrust from the smaller propeller needed to keep clear of spray.",
+  "catch": "Tip fins add bending load where the blade spins fastest. The ship result is in water and may not carry over to air.",
+  "first_test": "Add a tip fin to an open blade model, then compare thrust and power on a small test stand.",
+  "evidence": "C",
+  "evidence_note": "The aircraft gain is calculated. The ship gain was measured, but reported by people linked to the industry.",
+  "rights": "unknown",
+  "rights_note": "NASA reports on proplets are public. We searched for the Kappel patent but did not find its number or dates.",
+  "ready": "later",
+  "when": "later aircraft",
+  "problems": [
+   "P6",
+   "P9"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "NASA: Low and high speed propellers for general aviation",
+    "url": "https://ntrs.nasa.gov/citations/19810012499",
+    "opened": true
+   },
+   {
+    "title": "SAE 810600: Effect of proplets and bi-blades on propellers",
+    "url": "https://saemobilus.sae.org/papers/effect-proplets-bi-blades-performance-noise-propellers-810600",
+    "opened": true
+   },
+   {
+    "title": "Wartsila encyclopedia: Kappel propeller",
+    "url": "https://wartsila.com/encyclopedia/term/kappel-propeller",
+    "opened": true
+   }
+  ],
+  "open_route": "Start from the public 1981 proplet reports by NASA and SAE authors, and draw our own tip from them. Avoid copying the Kappel curve until its patent status is known. Needs a lawyer's check.",
+  "checker_note": "SAE summary now opened and gives the 1 to 5%. The NASA page suggests proplets but gives no figure. Kappel's 4% confirmed. No measured gain in air was found."
+ },
+ {
+  "id": "PRP-004",
+  "name": "Propeller boss cap fins",
+  "group": "Swirl and hub energy recovery",
+  "what": "Small fins on the cap behind a ship's propeller hub. They break up the twisting stream that forms behind the hub and wastes energy.",
+  "benefit": "Makers reported 4% in a 1987 trial against a sister ship, and 4.2% on average over 23 later ships. A 2023 review lists other studies at only 1.3 to 2%. No noise figure was checked.",
+  "use": "A prompt to test a finned spinner or shaped rear hub cap on a pusher propeller, where the hub wake is exposed.",
+  "catch": "Water propellers have large hubs and heavy hub swirl. A front-mounted aircraft propeller with a nacelle behind it may gain nothing.",
+  "first_test": "Simulate a small pusher propeller with and without printed hub fins, then repeat on a thrust stand.",
+  "evidence": "A",
+  "evidence_note": "In regular use on ships since 1987. The larger percentages come from the makers, and other studies found about half as much.",
+  "rights": "expired",
+  "rights_note": "European application 0255136 was filed in 1987 and withdrawn. Later improvements were not checked.",
+  "ready": "soon",
+  "when": "test aircraft",
+  "problems": [],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "Maritime Reporter 1988: New propeller boss cap fins",
+    "url": "https://magazines.marinelink.com/Magazines/MaritimeReporter/198809/content/significant-improvement-efficiency-201185",
+    "opened": true
+   },
+   {
+    "title": "EP0255136A1: Screw propeller boss cap with fins",
+    "url": "https://patents.google.com/patent/EP0255136A1/en",
+    "opened": true
+   },
+   {
+    "title": "Energies 2023: review of energy-saving devices for ships",
+    "url": "https://vbn.aau.dk/ws/files/536318549/energies_16_01247_v2.pdf",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened the 1988 article and a 2023 review. Added the lower 1.3 to 2% range from other studies. The withdrawn patent record was not reopened."
+ },
+ {
+  "id": "PRP-005",
+  "name": "Pre-swirl fins ahead of a propeller",
+  "group": "Swirl and hub energy recovery",
+  "what": "Fixed fins placed in front of a ship's propeller. They turn the flow against the rotation, so less energy is left spinning behind.",
+  "benefit": "An EU project measured 6.8% less fuel on a refitted bulk carrier in dedicated speed trials. No noise result was found.",
+  "use": "A pusher propeller behind a wing or strut could use that strut as the fin, at little extra weight.",
+  "catch": "The gain relies on the slow, uneven water behind a full ship. In air, fins ahead of a propeller usually add noise.",
+  "first_test": "In an open propeller code, twist the strut ahead of a pusher by a few degrees and see whether power falls.",
+  "evidence": "B",
+  "evidence_note": "An EU project trial, described as independent. The page lists several devices and does not say clearly which one was fitted.",
+  "rights": "unknown",
+  "rights_note": "The project report is public. Patents on specific fin designs were not checked.",
+  "ready": "later",
+  "when": "later aircraft",
+  "problems": [],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "EU CORDIS: GRIP final report",
+    "url": "https://cordis.europa.eu/project/id/284905/reporting",
+    "opened": true
+   },
+   {
+    "title": "International Shipbuilding Progress: pre-swirl stator on a bulk carrier",
+    "url": "https://journals.sagepub.com/doi/full/10.3233/ISP-170127",
+    "opened": false
+   }
+  ],
+  "open_route": "Twist a strut or pylon the aircraft already needs, instead of adding a ring of fins. The public EU report explains the principle. Needs a lawyer's check.",
+  "checker_note": "EU page opened: 6.8% in dedicated trials confirmed. The journal paper blocked us, so the link between this figure and fins rests on search text."
+ },
+ {
+  "id": "PRP-006",
+  "name": "Swirl recovery vanes behind a propeller",
+  "group": "Swirl and hub energy recovery",
+  "what": "A ring of fixed blades behind the propeller. It straightens the spinning air and turns some of that waste into thrust, without a second rotating propeller.",
+  "benefit": "Efficiency: at most 0.7% better in TU Delft's simulation of its first design. A 2016 paper quotes older NASA tests at around 2%. Noise: tones rose 3 to 7 dB in Delft's wind tunnel.",
+  "use": "Possibly a shaped nacelle or wing root that does the same job without extra parts.",
+  "catch": "The measured noise cost is far larger than the predicted fuel gain. Vanes also add weight and catch spray and ice.",
+  "first_test": "Calculate how much swirl the wing already recovers behind our propeller. Stop if under 1% remains.",
+  "evidence": "C",
+  "evidence_note": "The noise was measured by the developers. The 0.7% is their simulation, and the older NASA figure is quoted by others.",
+  "rights": "unknown",
+  "rights_note": "NASA tested the idea in the 1980s, so the basic layout is old. Current patents were not checked.",
+  "ready": "later",
+  "when": "later aircraft",
+  "problems": [],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "TU Delft: Performance of a propeller with swirl-recovery vanes",
+    "url": "https://repository.tudelft.nl/record/uuid:91606ae3-7c67-4af2-b611-bb53f78b88c5",
+    "opened": true
+   },
+   {
+    "title": "TU Delft: Design and validation of swirl recovery vanes",
+    "url": "https://repository.tudelft.nl/record/uuid:5c5c5853-4abd-4465-8364-2f85515773e1",
+    "opened": true
+   },
+   {
+    "title": "ICAS 2016: swirl recovery vanes paper",
+    "url": "https://www.icas.org/icas_archive/ICAS2016/data/papers/2016_0060_paper.pdf",
+    "opened": true
+   }
+  ],
+  "open_route": "Use the 1980s NASA vane work as the older public design, or shape the wing root and nacelle to straighten the flow with no added vanes. Needs a lawyer's check.",
+  "checker_note": "Opened both Delft pages and a 2016 conference paper. Added the older NASA gain of around 2%. A second Delft design gave extra thrust in every condition tested."
+ },
+ {
+  "id": "PRP-007",
+  "name": "Contra-rotating propellers",
+  "group": "Swirl and hub energy recovery",
+  "what": "Two propellers on one axis that turn opposite ways. The second removes the spin left by the first.",
+  "benefit": "Efficiency: a 1981 NASA study of a Mach 0.80 airliner estimated about 8% less fuel than a single propeller, after allowing for extra soundproofing. Noise: the sound covers a wider range of pitches.",
+  "use": "More takeoff thrust from a smaller diameter, helping clear spray. A later electric version could avoid a complex gearbox.",
+  "catch": "More noise, blades, gearing and maintenance. We know of no certified small turboprop unit to buy.",
+  "first_test": "Run a two-row propeller case at takeoff and cruise. Compare it with adding blades to one propeller.",
+  "evidence": "C",
+  "evidence_note": "NASA design study for faster aircraft than ours. Real aircraft use the layout, but the 8% is an estimate.",
+  "rights": "open",
+  "rights_note": "The basic idea is many decades old and the NASA study is public. Modern gearboxes may be patented.",
+  "ready": "later",
+  "when": "later aircraft",
+  "problems": [
+   "P6",
+   "P9"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "NASA: Counter-rotation propeller study, 1981",
+    "url": "https://ntrs.nasa.gov/citations/19830002859",
+    "opened": true
+   },
+   {
+    "title": "Aeronautical Journal: History of the coaxial contra-rotating propeller",
+    "url": "https://www.cambridge.org/core/product/45DA106778D5FF8F7FDD3EB09ACC3479",
+    "opened": true
+   }
+  ],
+  "checker_note": "Both sources opened. The 8% is confirmed, but it is for an airliner about twice as fast as our aircraft, so the wording now says so."
+ },
+ {
+  "id": "PRP-008",
+  "name": "Serrated trailing edges",
+  "group": "Quiet blade edges",
+  "what": "Saw-tooth cuts along the back edge of the blade, inspired by owl feathers. They weaken the hiss made as air leaves the blade.",
+  "benefit": "Noise: TU Delft measured about 3 dB less tone and 4 dB less hiss on a drone propeller. Efficiency: thrust coefficient fell nearly 20% in forward flight, with about 20% less energy used.",
+  "use": "Test drones flown near people, and possibly cabin cooling fans.",
+  "catch": "Lost thrust must be regained by spinning faster, which can bring the noise back. Teeth would erode in spray.",
+  "first_test": "Print plain and serrated blades. Compare them at equal thrust, not equal speed.",
+  "evidence": "C",
+  "evidence_note": "One group's wind-tunnel tests on a small drone propeller, run at the same speed and not the same thrust.",
+  "rights": "unknown",
+  "rights_note": "The basic idea is widely published. We did not check patents on particular tooth shapes.",
+  "ready": "now",
+  "when": "test aircraft",
+  "problems": [],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "TU Delft: Serrated trailing edge propellers for drone noise",
+    "url": "https://repository.tudelft.nl/record/uuid:a6546218-4869-4366-a465-f07aa2e39a99",
+    "opened": true
+   }
+  ],
+  "open_route": "Owl-style teeth have been published for decades. Draw our own teeth from open papers, or leave them out and thin the back edge instead. Needs a lawyer's check.",
+  "checker_note": "Source opened. The 3 dB, 4 dB and 20% figures match. They were measured at equal speed, not equal thrust."
+ },
+ {
+  "id": "PRP-009",
+  "name": "Owl and cicada surface ridges",
+  "group": "Quiet blade edges",
+  "what": "A wavy three-dimensional pattern spread over the blade surface instead of only along its edge. It borrows from owl feathers and cicada wings.",
+  "benefit": "The authors measured overall sound levels up to 9.93% lower, as a share of the decibel reading, and over 48% better propulsive efficiency than their benchmark designs.",
+  "use": "Small propellers on uncrewed test aircraft, where air behaves more thickly and ridges may help most.",
+  "catch": "A gain of 48% suggests a weak benchmark. Our full-size blades work in very different flow, so the gain may vanish.",
+  "first_test": "Copy the pattern onto a good commercial drone blade and compare both at equal thrust.",
+  "evidence": "C",
+  "evidence_note": "Tests by the inventors on small models. We found no independent repeat.",
+  "rights": "unknown",
+  "rights_note": "The preprint is CC BY 4.0. That covers the text and figures, and a patent may still exist.",
+  "ready": "soon",
+  "when": "test aircraft",
+  "problems": [],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "arXiv 2308.08788: Three-dimensional surface serrations for silent flight",
+    "url": "https://arxiv.org/abs/2308.08788",
+    "opened": true
+   }
+  ],
+  "open_route": "Build from the published preprint only after a patent search. If a patent exists, leave out the spread-out ridges and use plain edge teeth from older papers. Needs a lawyer's check.",
+  "checker_note": "Preprint opened. The 9.93% and 48.14% figures match. No independent repeat was found, so treat 48% with care."
+ },
+ {
+  "id": "PRP-010",
+  "name": "Uneven blade spacing",
+  "group": "Blade layout",
+  "what": "Blades are set at unequal angles around the hub. The steady hum is split into several weaker tones that can sound less harsh.",
+  "benefit": "Noise: the German aerospace agency calculated about 4.3 dB(A) less for six blades. Efficiency: not reported. A printed 6-inch version gave 3 to 10% less thrust at equal speed.",
+  "use": "A quieter propeller without a new blade shape, if a maker can redesign the hub.",
+  "catch": "The angles suit one tip speed. A special hub needs its own strength tests and certification.",
+  "first_test": "Print equal and unequal six-blade hubs for the same drone blades. Record tones and power at equal thrust.",
+  "evidence": "C",
+  "evidence_note": "The decibel figure is calculated. The small printed test gave no decibel result for the spacing alone.",
+  "rights": "mixed",
+  "rights_note": "DLR's US 5,096,383, filed 1990, has expired. Joby's US 10,843,807, filed 2019, is listed as active.",
+  "ready": "soon",
+  "when": "test aircraft",
+  "problems": [],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "US5096383A: Propeller blades (DLR)",
+    "url": "https://patentimages.storage.googleapis.com/5e/48/35/5e6f55b3bfd78b/US5096383.pdf",
+    "opened": true
+   },
+   {
+    "title": "arXiv: Uneven spacing and toroidal geometry for less annoyance",
+    "url": "https://arxiv.org/html/2504.12554v1",
+    "opened": true
+   },
+   {
+    "title": "US10843807B2: Aircraft noise mitigation (Joby)",
+    "url": "https://patents.google.com/patent/US10843807B2/en",
+    "opened": true
+   }
+  ],
+  "open_route": "Follow the expired German design: six blades at the angles in US 5,096,383. It is older public work. Check that our controls do not match Joby's later claims. Needs a lawyer's check.",
+  "checker_note": "Opened the German patent itself: 4.3 dB(A) is calculated for six blades. The printed test's 3 to 10% thrust loss matches. Joby's filing date came from a search."
+ },
+ {
+  "id": "PRP-011",
+  "name": "Stacked propellers turning together",
+  "group": "Blade layout",
+  "what": "Two propellers sit close together on one shaft and turn the same way. The gap and angle between them are tuned.",
+  "benefit": "In hover, NASA's best small set gave over 7% more thrust per unit of power and over 3 dBA less noise. In forward flight, two sets used 9.6 and 15.4% less power but were 3.4 and 3.9 dBA louder.",
+  "use": "Lift or takeoff propellers on uncrewed test aircraft. Two simple hubs could replace one complex hub.",
+  "catch": "NASA found better performance in forward flight too, but more noise there, so it may not suit quiet cruising. It cannot easily be combined with feathering blades.",
+  "first_test": "Clamp two drone propellers on one shaft and turn one in 15 degree steps while logging thrust, power and sound.",
+  "evidence": "B",
+  "evidence_note": "NASA wind-tunnel and hover tests of an old public idea, at drone scale only.",
+  "rights": "unknown",
+  "rights_note": "NASA papers are free for public use. Patents were not checked.",
+  "ready": "soon",
+  "when": "test aircraft",
+  "problems": [
+   "P9"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "NASA: UAV-scale stacked rotor performance and noise",
+    "url": "https://ntrs.nasa.gov/citations/20200002436",
+    "opened": true
+   },
+   {
+    "title": "NASA: Stacked rotors in hover and forward flight",
+    "url": "https://ntrs.nasa.gov/citations/20200003127",
+    "opened": true
+   }
+  ],
+  "open_route": "The basic layout is old and NASA's test shapes are published. Build from those reports, with fixed blades and our own hub. Needs a lawyer's check.",
+  "checker_note": "Both NASA papers opened. The old wording said it may not suit forward flight. NASA's doubt was about noise only, so this is corrected and the power savings are added."
+ },
+ {
+  "id": "PRP-012",
+  "name": "Synchrophasing two propellers",
+  "group": "Rotation and phase control",
+  "what": "A controller keeps a fixed angle between the blades of the left and right propellers, so their sound waves partly cancel in the cabin.",
+  "benefit": "Noise: NASA found cabin tones on a twin turboprop varied by about 10 dB on average when the phase was not controlled. Efficiency: no change is claimed.",
+  "use": "A quieter hold and cockpit on the first aircraft for little weight, using propeller controls that may offer it already.",
+  "catch": "The best angle changes with speed and seat. It helps people inside far more than people on the ground.",
+  "first_test": "Play two matching tones into a fuselage mock-up, change their timing and map the quiet places.",
+  "evidence": "B",
+  "evidence_note": "NASA flight tests of a light twin turboprop. They show the effect of phase, not a guaranteed saving.",
+  "rights": "expired",
+  "rights_note": "US 5,453,943, a version that uses cabin microphones, was filed in 1994 and has expired.",
+  "ready": "now",
+  "when": "first aircraft",
+  "problems": [],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "NASA: In-flight acoustic measurements on a twin turboprop",
+    "url": "https://ntrs.nasa.gov/citations/19860010618",
+    "opened": true
+   },
+   {
+    "title": "US5453943A: Adaptive synchrophaser",
+    "url": "https://patents.google.com/patent/US5453943A/en",
+    "opened": true
+   }
+  ],
+  "checker_note": "NASA report opened: about 10 dB variation confirmed. Patent number and age confirmed by search. A 2012 thesis on larger aircraft reports 4 to 12 dB, but its site was down."
+ },
+ {
+  "id": "PRP-013",
+  "name": "Raisbeck and Hartzell quiet propellers",
+  "group": "More blades and slower tips",
+  "what": "Replacement propellers for twin turboprops, designed to make less noise with the same engines. They were fitted to the King Air 200 and Twin Otter.",
+  "benefit": "Noise: about 5 dBA less in certified flyover tests, and 7 to 13 dBA less in cabin and cockpit. Efficiency: the paper says overall performance improved, without a figure in the abstract.",
+  "use": "A close match for our engines and speed. A propeller already certified would save years.",
+  "catch": "The numbers come from the company. The King Air and Twin Otter sizes may not fit our power and diameter.",
+  "first_test": "List certified propellers for our likely engines, with their noise certificates, diameter and takeoff thrust.",
+  "evidence": "C",
+  "evidence_note": "The flyover values are certified and the aircraft are real, but the makers published them.",
+  "rights": "unknown",
+  "rights_note": "A commercial product. Patents were not checked.",
+  "ready": "now",
+  "when": "first aircraft",
+  "problems": [
+   "P6",
+   "P9"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "SAE 871034: Measured sound levels of Raisbeck propellers",
+    "url": "https://saemobilus.sae.org/papers/measured-sound-levels-raisbeck-quiet-turbofan-propellers-medium-twin-aircraft-871034",
+    "opened": true
+   }
+  ],
+  "open_route": "Buy a certified propeller, which needs no licence from us. For our own design, use public reports: more blades, thin swept tips and slower rotation. Needs a lawyer's check.",
+  "checker_note": "SAE summary opened and every figure matches. The numbers are the maker's. A newer five-blade version is also sold, with a claimed 30% noise cut."
+ },
+ {
+  "id": "PRP-014",
+  "name": "NP2000 eight-blade propeller",
+  "group": "More blades and slower tips",
+  "what": "An eight-blade composite propeller fitted to older C-130 transports. One blade can be changed without removing the whole propeller.",
+  "benefit": "The maker claims 20% more takeoff thrust, 20 dB less cockpit noise and 50% fewer maintenance hours than the old four-blade unit.",
+  "use": "Shows how more blades can raise takeoff thrust, and why single-blade replacement matters at remote bases.",
+  "catch": "Far too large for us. Part of the gain comes from replacing a very old design.",
+  "first_test": "Compare four, five, six and eight blades of equal diameter in an open code at takeoff and cruise.",
+  "evidence": "C",
+  "evidence_note": "Bought for US Air Force aircraft, but every number comes from the maker.",
+  "rights": "unknown",
+  "rights_note": "A commercial product. Patents were not checked.",
+  "ready": "watch",
+  "when": "later aircraft",
+  "problems": [
+   "P6",
+   "P9"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Air & Space Forces Magazine: NP2000 orders for C-130Hs",
+    "url": "https://www.airandspaceforces.com/usaf-orders-np2000-propeller-systems-for-guard-reserve-c-130hs/",
+    "opened": true
+   }
+  ],
+  "open_route": "Many-blade propellers are an old idea. Design our own blade shape and hub with open codes, or buy a certified five or six-blade unit. Needs a lawyer's check.",
+  "checker_note": "Source opened. The 20%, 20 dB and 50% figures match and come from a company press statement."
+ },
+ {
+  "id": "PRP-015",
+  "name": "ANIBAL quiet light-aircraft propeller",
+  "group": "More blades and slower tips",
+  "what": "A five-blade, 1.68 m propeller that the French laboratory ONERA designed by computer and flew on a Robin light aircraft.",
+  "benefit": "Noise: close to 8 dB(A) less from the propeller in initial climb. Efficiency: better in climb than the two-blade original, but level flight was slower at low altitude.",
+  "use": "An open account of the full path from calculation to flight test, which we can copy for test aircraft.",
+  "catch": "Engine exhaust hid much of the gain. Quieting the propeller alone may disappoint.",
+  "first_test": "Repeat the paper's design case in our tools and compare our predicted noise with its flight results.",
+  "evidence": "C",
+  "evidence_note": "Flown and published by the developers, who also report what fell short.",
+  "rights": "unknown",
+  "rights_note": "The paper is free to read, but the authors keep copyright. Patents were not checked.",
+  "ready": "now",
+  "when": "design tool",
+  "problems": [
+   "P9"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "ICAS 2010: ANIBAL aero-acoustic optimized propeller",
+    "url": "https://icas.org/ICAS_ARCHIVE/ICAS2010/PAPERS/734.PDF",
+    "opened": true
+   }
+  ],
+  "open_route": "Use the paper as a method only. Run our own shape search with open codes, so the blade shape is ours and not a copy. Needs a lawyer's check.",
+  "checker_note": "Paper opened. The 8 dB(A) is for the propeller alone in climb. Exhaust noise stopped it being fully measured in flight."
+ },
+ {
+  "id": "PRP-016",
+  "name": "YO-3A slow belt-driven propeller",
+  "group": "More blades and slower tips",
+  "what": "A 1969 observation aircraft made very quiet with a slow, wide-bladed wooden propeller, a belt drive and a large silencer.",
+  "benefit": "NASA chose it as a flying microphone platform for measuring helicopter noise. NASA describes it as designed to fly silently, but we found no decibel figure.",
+  "use": "Shows that propeller, gearing, exhaust and airframe noise must be treated together.",
+  "catch": "It was a light glider-based aircraft with little power. A slow propeller needs more diameter, which brings it nearer the water.",
+  "first_test": "Plot noise and diameter against tip speed for our engine power, and mark the spray limit.",
+  "evidence": "A",
+  "evidence_note": "Flown for years by the US military and NASA. The noise benefit is described, not given as a number.",
+  "rights": "unknown",
+  "rights_note": "The aircraft is over 50 years old, but patents were not checked.",
+  "ready": "now",
+  "when": "design tool",
+  "problems": [
+   "P6"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "NASA: Quiet research aircraft retires to California museum",
+    "url": "https://www.nasa.gov/aeronautics/quiet-research-aircraft-retires-to-california-museum/",
+    "opened": true
+   },
+   {
+    "title": "NASA: Acoustic testing with the YO-3A",
+    "url": "https://ntrs.nasa.gov/citations/19840011266",
+    "opened": true
+   }
+  ],
+  "open_route": "The aircraft itself is public older work from 1969. A slow, wide blade with a belt or gear drive can follow it directly. Needs a lawyer's check.",
+  "checker_note": "Both NASA pages opened. The description matches and no decibel figure is given there."
+ },
+ {
+  "id": "PRP-017",
+  "name": "Handed propellers",
+  "group": "Rotation and phase control",
+  "what": "The left and right propellers turn in opposite directions, so the aircraft behaves the same on both sides. The Airbus A400M does this within each pair of engines.",
+  "benefit": "Airbus said it allows a smaller tail and fin, simpler flaps and less cargo-bay noise and vibration. No percentage was given.",
+  "use": "A smaller tail and even slipstream over the twin booms and wing.",
+  "catch": "Two gearbox and propeller types mean more spares and separate certification. Few small turboprops are sold in both directions.",
+  "first_test": "Calculate the tail size needed after an engine failure with same-way and opposite-way propellers.",
+  "evidence": "A",
+  "evidence_note": "In service on the A400M. The benefits are the maker's description before first flight.",
+  "rights": "open",
+  "rights_note": "Opposite rotation is an old, widely used idea. Particular gearboxes may be protected.",
+  "ready": "soon",
+  "when": "first aircraft",
+  "problems": [
+   "P4"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "FlightGlobal: A400M to have handed propellers",
+    "url": "https://www.flightglobal.com/a400m-to-have-handed-propellers/54467.article",
+    "opened": true
+   }
+  ],
+  "checker_note": "Article opened. The benefits match and are Airbus statements from before first flight. No percentage is given."
+ },
+ {
+  "id": "PRP-018",
+  "name": "Wingtip-mounted propellers",
+  "group": "Propeller placement",
+  "what": "Propellers at the wingtips turn against the natural swirl of air there, which lowers the drag caused by making lift.",
+  "benefit": "TU Delft measured around 15% less wing-model drag than an inboard propeller, at one lift and thrust setting. A noise result was not found.",
+  "use": "A small electric motor at each tip might help cruise on a later hybrid.",
+  "catch": "An engine failure at the tip pulls the nose round hard. Tips also carry flutter risk and sit close to waves when the hull rolls.",
+  "first_test": "Repeat the published TU Delft case in an open code before trying our wing.",
+  "evidence": "C",
+  "evidence_note": "One university's wind-tunnel models. A separate modelling study favoured inboard propellers.",
+  "rights": "unknown",
+  "rights_note": "The study is public. Patents were not checked.",
+  "ready": "later",
+  "when": "later aircraft",
+  "problems": [
+   "P4",
+   "P10"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "TU Delft: Wingtip-mounted propellers",
+    "url": "https://repository.tudelft.nl/record/uuid:869c23a3-8b06-4990-a66c-12661272f9bb",
+    "opened": true
+   }
+  ],
+  "open_route": "Propellers at the wingtips were tested publicly many decades ago. Use those reports and the TU Delft data. Search for patents on electric versions first. Needs a lawyer's check.",
+  "checker_note": "TU Delft page opened. The 15% is confirmed at one lift and thrust setting only."
+ },
+ {
+  "id": "PRP-019",
+  "name": "Propeller above and behind the wing",
+  "group": "Propeller placement",
+  "what": "The propeller sits above the wing and pulls air across its upper surface. NASA's patent puts it near the front of the wing, while TU Delft found its best place near the back edge.",
+  "benefit": "NASA's patent claims 25% less wing drag and a 20% better climb rate. TU Delft measured 8% more wing lift in its cruise setup. A Dutch noise study notes propeller efficiency losses of up to 16%.",
+  "use": "It could put the wing between the propellers and the spray, which is unusual and valuable for a flying boat.",
+  "catch": "The propeller can lose efficiency in uneven air. The wing hides noise from people below, but it is louder above. High mounts can push the nose down.",
+  "first_test": "Test a small powered wing with the propeller in front and then above. Compare total drag, lift and power.",
+  "evidence": "C",
+  "evidence_note": "NASA and TU Delft model tests, reported by the people who developed the ideas.",
+  "rights": "expired",
+  "rights_note": "NASA's US 4,629,147 traces to a 1984 filing and has expired. Newer patents were not checked.",
+  "ready": "soon",
+  "when": "test aircraft",
+  "problems": [
+   "P6",
+   "P9"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "US4629147A: Over-the-wing propeller (NASA)",
+    "url": "https://ntrs.nasa.gov/api/citations/19870007395/downloads/19870007395.pdf",
+    "opened": true
+   },
+   {
+    "title": "TU Delft: Over-the-wing propeller for distributed propulsion",
+    "url": "https://repository.tudelft.nl/record/uuid:9b6d9619-eb6b-4426-87e9-648d4696aea8",
+    "opened": true
+   },
+   {
+    "title": "NASA: Over-the-wing propeller reduces wing drag",
+    "url": "https://ntrs.nasa.gov/citations/19840000328",
+    "opened": true
+   },
+   {
+    "title": "NLR: Tonal noise of over-the-wing propellers",
+    "url": "https://reports.nlr.nl/server/api/core/bitstreams/993f19d0-dfce-4d5f-8a2b-f9865fd43500/content",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened the full patent. It places the propeller 20% back from the front edge and claims 25%, not over the rear with 20 to 25%. Corrected. Dutch noise paper also opened."
+ },
+ {
+  "id": "PRP-020",
+  "name": "Boundary-layer ingestion",
+  "group": "Propeller placement",
+  "what": "A propeller or fan at the tail takes in slow air that has rubbed along the body. Speeding up slow air takes less power.",
+  "benefit": "MIT measured 8.2% less flow power, plus or minus 0.8%, on a 1:11 airliner model at simulated cruise. A noise result was not found.",
+  "use": "A small electric tail fan on a later hybrid, if the cargo ramp leaves room.",
+  "catch": "Uneven air shakes the blades and can raise noise. Our rear ramp is in the ideal fan position.",
+  "first_test": "Estimate how much slow air leaves our hull in cruise. Stop if the possible saving is under 3%.",
+  "evidence": "C",
+  "evidence_note": "A careful wind-tunnel comparison by the design team, for a different kind of aircraft.",
+  "rights": "unknown",
+  "rights_note": "The thesis can be read, but MIT keeps the copyright. Patents were not checked.",
+  "ready": "later",
+  "when": "later aircraft",
+  "problems": [
+   "P2"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "MIT thesis: Boundary layer ingestion benefit of the D8",
+    "url": "https://dspace.mit.edu/handle/1721.1/97264",
+    "opened": true
+   }
+  ],
+  "open_route": "Ships and torpedoes have used wake-fed propellers for generations. Use that older public principle with our own tail fan shape. Needs a lawyer's check.",
+  "checker_note": "Thesis page opened. The 8.2% plus or minus 0.8% is confirmed. Rights wording changed, because the thesis is for viewing and not for free reuse."
+ },
+ {
+  "id": "PRP-021",
+  "name": "Blown flaps on a flying boat",
+  "group": "Blown lift",
+  "what": "The Japanese US-2 amphibian uses a separate engine to blow air over its wing surfaces. The flow stays attached at very low speed.",
+  "benefit": "Published figures give a stall speed of 90 km/h and a water takeoff run of 280 m at loaded weight. A Japanese report says it can land in 3 m waves. These are for the whole aircraft, not the blowing alone.",
+  "use": "The closest real proof that added lift can shorten water runs and soften wave impact.",
+  "catch": "An extra engine and ducts add weight, cost and failure cases. Losing the blowing near the water would be serious.",
+  "first_test": "Calculate our takeoff run with the lift raised in steps, and find what blowing power would be worth its weight.",
+  "evidence": "A",
+  "evidence_note": "In service with Japan's navy. The figures come from an encyclopedia and a foundation's report, not from the maker's data.",
+  "rights": "unknown",
+  "rights_note": "Patents on the current system were not checked.",
+  "ready": "later",
+  "when": "later aircraft",
+  "problems": [
+   "P5",
+   "P9"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Wikipedia: ShinMaywa US-2",
+    "url": "https://en.wikipedia.org/wiki/ShinMaywa_US-2",
+    "opened": true
+   },
+   {
+    "title": "Sasakawa Peace Foundation: the US-2 flying boat",
+    "url": "https://www.spf.org/oceans/analysis_en/c1404.html",
+    "opened": true
+   }
+  ],
+  "open_route": "Blown flaps were flown and published in the 1950s and 1960s. Use those older reports with small electric fans in place of the extra engine. Needs a lawyer's check.",
+  "checker_note": "Encyclopedia opened and matches. Added a Japanese foundation report on slow flight and landing in waves. The maker's own data was not seen."
+ },
+ {
+  "id": "PRP-022",
+  "name": "X-57 folding high-lift propellers",
+  "group": "Blown lift",
+  "what": "Twelve small electric propellers blow the wing for takeoff and landing, then fold flat against their pods in cruise. NASA tested full-size units in a wind tunnel.",
+  "benefit": "The propellers opened, folded and ran very steadily throughout the test, and thrust trends could still be followed. NASA found two low-speed conditions that should be avoided in normal use.",
+  "use": "Extra lift for leaving the water, with less drag afterwards. The public report is a ready-made test plan.",
+  "catch": "The aircraft never flew. Hinges near salt water would need sealing, washing and frequent checks.",
+  "first_test": "Print one folding propeller and pod. Cycle it 1,000 times, including after salt spray.",
+  "evidence": "C",
+  "evidence_note": "NASA tested its own full-size parts in a wind tunnel. The lift gain in flight was not shown.",
+  "rights": "unknown",
+  "rights_note": "The report is free for public use. NASA patents were not checked.",
+  "ready": "later",
+  "when": "test aircraft",
+  "problems": [
+   "P9",
+   "P10"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "NASA: X-57 high-lift propeller testing",
+    "url": "https://ntrs.nasa.gov/citations/20210016834",
+    "opened": true
+   }
+  ],
+  "open_route": "NASA's report is public. Folding blades are common on model gliders, so use a simple spring and stop hinge of our own. Needs a lawyer's check.",
+  "checker_note": "NASA summary opened. Stable opening, folding and two conditions to avoid are confirmed. A raised idle speed is not mentioned there, so it was removed."
+ },
+ {
+  "id": "PRP-023",
+  "name": "Electra distributed blown lift",
+  "group": "Blown lift",
+  "what": "A two-seat hybrid-electric aircraft with eight electric motors that blow the wing and large flaps, giving high lift at low speed.",
+  "benefit": "Electra reported takeoff in under 170 ft (52 m) and a landing roll under 114 ft (35 m). No energy, efficiency or noise figure came with it.",
+  "use": "A guide for a later hybrid that needs high thrust and lift for a short time on the water.",
+  "catch": "The test aircraft is light. Our takeoff is limited by water drag as well as lift, so runway figures do not carry over.",
+  "first_test": "Build a small powered wing section with four motors and measure lift against total electrical power.",
+  "evidence": "C",
+  "evidence_note": "Flights are real, but the company measured and announced the distances.",
+  "rights": "patented",
+  "rights_note": "Electra lists US 12,384,550 (flight-path control), 12,298,151 (pilot display) and 12,489,181 (battery disconnect). Claims were not read.",
+  "ready": "later",
+  "when": "later aircraft",
+  "problems": [
+   "P9",
+   "P10"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "FLYING: Electra takes off and lands in under 170 feet",
+    "url": "https://www.flyingmag.com/electra-achieves-takeoff-landing-with-under-170-feet-of-runway/",
+    "opened": true
+   },
+   {
+    "title": "Electra: additional patents",
+    "url": "https://electra.aero/news/electra-secures-additional-patents",
+    "opened": true
+   }
+  ],
+  "open_route": "Leave out Electra's control, display and battery methods. Blow the flaps as in the public NASA X-57 and 1950s reports, with ordinary throttles. Needs a lawyer's check.",
+  "checker_note": "Article and Electra's patent page opened. Distances match and are the maker's. Rights changed from unknown to patented, with three numbers added."
+ },
+ {
+  "id": "PRP-024",
+  "name": "Propellers that recharge in descent",
+  "group": "Pitch, folding and feathering",
+  "what": "On an electric aircraft, the airflow can turn the propeller in a descent. The motor then works as a generator.",
+  "benefit": "A TU Delft thesis calculated that variable pitch with recovery saves about 4.1% of energy on a 5 km cruise mission, but about 0.7% on a 200 km one.",
+  "use": "Short training or island hops with a later hybrid. It might also feed emergency electrics during a glide.",
+  "catch": "It adds drag and shortens a glide, so it must not be used when distance matters. Long trips gain little.",
+  "first_test": "Add a windmilling case to our glide calculation: watts gained against kilometres lost.",
+  "evidence": "C",
+  "evidence_note": "Calculated in a student thesis. A maker's 19% saving for a small trainer is quoted elsewhere, for training flights.",
+  "rights": "unknown",
+  "rights_note": "The thesis is public. Patents were not checked.",
+  "ready": "later",
+  "when": "later aircraft",
+  "problems": [
+   "P10"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "TU Delft: Variable pitch, energy-harvesting propeller",
+    "url": "https://repository.tudelft.nl/record/uuid:4f04f27c-3503-4360-8a09-afd55aef0dc0",
+    "opened": true
+   },
+   {
+    "title": "DGLR: Electrical drive and regeneration with propellers",
+    "url": "https://publikationen.dglr.de/publikationen/2022/530100.pdf",
+    "opened": true
+   }
+  ],
+  "open_route": "Windmilling propellers that drive a generator are an old idea. Use a standard motor controller that allows reverse power, with our own pitch schedule. Needs a lawyer's check.",
+  "checker_note": "Both sources opened. The 4.1%, 0.7% and 19% figures match. Similar cards exist in the electric and hydrogen files."
+ },
+ {
+  "id": "PRP-025",
+  "name": "Folding and feathering sail propellers",
+  "group": "Pitch, folding and feathering",
+  "what": "Sailing yachts use propellers that fold shut or turn edge-on when the engine stops. A magazine compared many of them.",
+  "benefit": "Feathering types had about 5 to 10% of a fixed propeller's drag, and folding types almost none. Most feathering types pulled better in reverse than folding ones.",
+  "use": "Choosing between folding and feathering for motors that rest in cruise, or for a retractable water thruster.",
+  "catch": "Results are for water at a few knots. Aircraft hubs face far higher loads and need a fail-safe pitch lock.",
+  "first_test": "Tow one fixed, one folding and one feathering model propeller. Compare drag with the shaft locked.",
+  "evidence": "B",
+  "evidence_note": "A magazine test using drag curves from a marine consultancy and checked on the water.",
+  "rights": "mixed",
+  "rights_note": "Many products and patents of different ages. None was checked individually.",
+  "ready": "now",
+  "when": "test aircraft",
+  "problems": [
+   "P9",
+   "P10"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Yachting Monthly: Folding and feathering propeller test",
+    "url": "https://www.yachtingmonthly.com/gear/folding-and-feathering-propeller-test-29807",
+    "opened": true
+   }
+  ],
+  "open_route": "Folding and feathering boat propellers have been sold for generations. Copy the principle from an expired design, not a current product. Needs a lawyer's check.",
+  "checker_note": "Article opened. The 5 to 10% drag figure matches, and the drag curves were checked on the water."
+ },
+ {
+  "id": "PRP-026",
+  "name": "Reversing propellers for docking",
+  "group": "Pitch, folding and feathering",
+  "what": "The blades turn far enough to push air forward. A seaplane can then stop, back away from a dock or hold against wind.",
+  "benefit": "MT-Propeller's system for the Husky floatplane lets the pilot back up on water. Its cost was about $30,000 installed. No efficiency gain is claimed.",
+  "use": "Controlling the aircraft near docks and boats, and shortening the landing run on water.",
+  "catch": "Reverse blows spray forward into the blades. Reverse selected in flight can cause a crash, so it needs strong protection.",
+  "first_test": "Add reverse thrust to a water-handling simulation and see what wind the pilot can hold against.",
+  "evidence": "A",
+  "evidence_note": "Certified and in use on seaplanes. The handling benefit is described by users, not measured.",
+  "rights": "open",
+  "rights_note": "Reversing pitch is a long-used idea. Individual hubs and controls may be protected.",
+  "ready": "now",
+  "when": "first aircraft",
+  "problems": [
+   "P6"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Plane & Pilot: Backin' From The Dock In The Bay",
+    "url": "https://planeandpilotmag.com/backin-from-the-dock-in-the-bay/",
+    "opened": true
+   }
+  ],
+  "checker_note": "Article opened. The $30,000 cost, backing up on water and the need for safeguards all match."
+ },
+ {
+  "id": "PRP-027",
+  "name": "EVPR electric variable-pitch hub",
+  "group": "Pitch, folding and feathering",
+  "what": "An open-source hub with small motors inside that change blade angle by wireless command. It needs no slip rings or heavy linkages.",
+  "benefit": "The builder ran four on a large petrol drone. In a link test, 3 of 9,000 messages were lost. No efficiency or noise result was given.",
+  "use": "A cheap learning rig for feathering, reversing and fault tests on uncrewed aircraft.",
+  "catch": "The hub battery lasted about 30 minutes. A wireless pitch control has serious failure cases and is not for crewed use.",
+  "first_test": "Build one hub behind a safety screen. Cut the signal and power while it turns and record what the blades do.",
+  "evidence": "C",
+  "evidence_note": "One builder's working prototype and project log.",
+  "rights": "open",
+  "rights_note": "The project page says its design files are GPLv3.",
+  "ready": "now",
+  "when": "test aircraft",
+  "problems": [],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Hackaday.io: EVPR Electric Variable Pitch Rotor",
+    "url": "https://hackaday.io/project/20473",
+    "opened": true
+   }
+  ],
+  "checker_note": "Project page opened. The licence, the 30-minute battery and 3 lost messages in 9,000 all match."
+ },
+ {
+  "id": "PRP-028",
+  "name": "Wire-arc printed ship propellers",
+  "group": "Printing and care",
+  "what": "A robot welds metal wire in layers to form large propeller blades. Dutch and French teams have used it on real vessels.",
+  "benefit": "Naval Group fitted a 2.5 m printed propeller with five 200 kg blades to a navy minehunter and completed sea trials. No efficiency or noise gain was given.",
+  "use": "A pattern for certification: check material, process and finished part with an inspector from the start.",
+  "catch": "Ship propellers turn slowly and can be heavy. Welded metal needs machining and has different fatigue behaviour.",
+  "first_test": "Study how the ship inspectors approved the process, then draft the same steps for one small non-flight part.",
+  "evidence": "A",
+  "evidence_note": "Used at sea with blades certified by Bureau Veritas. Long-term service results were not found.",
+  "rights": "unknown",
+  "rights_note": "The general process is widely used. Company recipes and patents were not checked.",
+  "ready": "now",
+  "when": "ground",
+  "problems": [
+   "P8"
+  ],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "Naval Group: French navy ship with a 3D-printed propeller",
+    "url": "https://naval-group.com/en/presse/naval-group-equips-french-navy-ship-3d-printed-propeller",
+    "opened": true
+   },
+   {
+    "title": "Maritime Executive: First class-approved 3D printed propeller",
+    "url": "https://maritime-executive.com/article/first-class-approved-3d-printed-ships-propeller-unveiled",
+    "opened": true
+   }
+  ],
+  "open_route": "Welding metal in layers is a long-known process. Develop our own settings with a university, and publish the recipe and test results. Needs a lawyer's check.",
+  "checker_note": "Both articles opened. The 2.5 m size, five 200 kg blades and Bureau Veritas approval match."
+ },
+ {
+  "id": "PRP-029",
+  "name": "Ultrasonic metal repair of propeller hubs",
+  "group": "Printing and care",
+  "what": "Oak Ridge laboratory joined thin aluminium layers with ultrasonic vibration to rebuild worn turboprop hub faces without melting them.",
+  "benefit": "A demonstration bonded layers of 7075 aluminium. The report puts US hub repair and replacement at about $160 million a year. No fatigue life was shown.",
+  "use": "Repairing costly aluminium parts, and learning how a printed repair gains approval.",
+  "catch": "The bond was mechanical and early-stage. A hub is safety-critical, so any repair needs regulator approval.",
+  "first_test": "Bond layers onto scrap aluminium, then compare pull and salt-corrosion tests with untouched metal.",
+  "evidence": "C",
+  "evidence_note": "A small demonstration by the laboratory and a repair company on samples from a scrapped hub.",
+  "rights": "unknown",
+  "rights_note": "The report is public, but withholds some repair details. Patents were not checked.",
+  "ready": "later",
+  "when": "ground",
+  "problems": [
+   "P8"
+  ],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "ORNL/TM-2015/56: Aircraft propeller hub repair",
+    "url": "https://info.ornl.gov/sites/publications/files/Pub54379.pdf",
+    "opened": true
+   }
+  ],
+  "open_route": "Use cold spray, which leaves out ultrasonic bonding. The same report says the FAA has already accepted it for metal build-up. Needs a lawyer's check.",
+  "checker_note": "Report opened. The $160 million figure and the mechanical bond are confirmed. No fatigue result is given."
+ },
+ {
+  "id": "PRP-030",
+  "name": "Nickel leading edges for spray",
+  "group": "Printing and care",
+  "what": "A thin metal cover on the front edge of a composite blade. It takes the wear from water, sand and small stones.",
+  "benefit": "Aviation Week says water can split blades and fray their tips. MT-Propeller offers steel or nickel edges for floatplanes. We found no measured service life.",
+  "use": "Protecting the main propellers from the spray we already expect.",
+  "catch": "Covers wear out, can come loose and may let salt water underneath. They add weight at the fastest part of the blade.",
+  "first_test": "Spray salt water at coated and bare blade samples, then weigh them and photograph the edges.",
+  "evidence": "A",
+  "evidence_note": "Metal edges are in normal use on seaplane propellers. How much longer they last was not found.",
+  "rights": "expired",
+  "rights_note": "US 5,881,972, a nickel-cobalt cover filed in 1997, has expired. Newer products were not checked.",
+  "ready": "now",
+  "when": "first aircraft",
+  "problems": [
+   "P6"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "US5881972A: Electroformed sheath",
+    "url": "https://patents.google.com/patent/US5881972A/en",
+    "opened": true
+   },
+   {
+    "title": "Aviation Week: 6 unique maintenance problems for seaplanes",
+    "url": "https://aviationweek.com/mro/6-unique-maintenance-problems-seaplanes-0",
+    "opened": true
+   },
+   {
+    "title": "Plane & Pilot: Backin' From The Dock In The Bay",
+    "url": "https://planeandpilotmag.com/backin-from-the-dock-in-the-bay/",
+    "opened": true
+   }
+  ],
+  "checker_note": "Aviation Week and Plane & Pilot opened and match. Patent number, owner and 1997 filing confirmed by search only."
+ },
+ {
+  "id": "PRP-031",
+  "name": "Balancing a propeller on the aircraft",
+  "group": "Printing and care",
+  "what": "A vibration sensor and a light sensor find the heavy side of a turning propeller. A technician adds small weights until the shaking falls.",
+  "benefit": "One reported job cut vibration from 0.56 to 0.06 inches per second. No fuel or outside-noise gain was given.",
+  "use": "Less wear on instruments, mounts and printed parts. Regular readings may also reveal spray damage early.",
+  "catch": "It corrects only shaking at propeller speed. A sudden change may mean damage that balancing would hide.",
+  "first_test": "Balance a motor and propeller on a bench with a low-cost sensor, then compare with a professional tool.",
+  "evidence": "A",
+  "evidence_note": "A normal maintenance job. The figures come from one case described by a pilots' association.",
+  "rights": "open",
+  "rights_note": "The basic method is long established. Commercial instruments and software are proprietary.",
+  "ready": "now",
+  "when": "first aircraft",
+  "problems": [
+   "P8"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "AOPA: Propeller maintenance and balancing",
+    "url": "https://www.aopa.org/news-and-media/all-news/2018/january/22/propeller-maintenance-balancing",
+    "opened": true
+   }
+  ],
+  "checker_note": "Article opened. The fall from 0.56 to about 0.06 inches per second matches. It is one job, not an average."
+ },
+ {
+  "id": "PRP-032",
+  "name": "RMIT machine-learned printed propellers",
+  "group": "AI and computer design",
+  "what": "An Australian university and a drone company used machine learning to search many shapes, then printed and tested the best ones.",
+  "benefit": "Noise: about 15 dB less than commercial propellers in an echo-free room. Efficiency: more thrust at the same throttle, which does not show how much power was used.",
+  "use": "A template for our own loop of search, print and test at drone size.",
+  "catch": "The comparison propellers and power are not given in the news report. Drone results may not scale to our blades.",
+  "first_test": "Run a small search in an open code, print the best three and publish thrust, power and sound together.",
+  "evidence": "C",
+  "evidence_note": "The team's own tests in a CSIRO chamber, reported in a university news release.",
+  "rights": "unknown",
+  "rights_note": "No open licence was found for the shapes. Patents were not checked.",
+  "ready": "soon",
+  "when": "test aircraft",
+  "problems": [],
+  "ai_or_printing": "both",
+  "sources": [
+   {
+    "title": "RMIT: Successful trials for quieter drone propellers",
+    "url": "https://rmit.edu.au/news/all-news/2021/mar/quiet-propellers",
+    "opened": true
+   }
+  ],
+  "open_route": "Leave their shapes alone. Run our own search with CCBlade and AcousticAnalogies, print the results and publish the files with dates. Needs a lawyer's check.",
+  "checker_note": "News release opened. The 15 dB matches, but power is not given, so it is not shown that efficiency improved."
+ },
+ {
+  "id": "PRP-033",
+  "name": "Trading a little efficiency for quiet",
+  "group": "AI and computer design",
+  "what": "NASA linked an airflow code to a noise code and let a computer reshape the X-57 cruise propeller within noise limits.",
+  "benefit": "One version cut calculated noise by about 5 dB for 1% of efficiency. A later summary gives about 8 dB for 3%.",
+  "use": "Lets us choose the noise and range balance on purpose. Here 1% of propeller efficiency costs about 1% of range.",
+  "catch": "These are calculations. A related TU Delft test found that such simple tools overestimated the real propeller's efficiency.",
+  "first_test": "Plot noise against efficiency for our propeller at takeoff and cruise, then test one shape at small scale.",
+  "evidence": "C",
+  "evidence_note": "NASA calculations with no measured propeller. TU Delft's tests of a similar method found efficiency was over-predicted by about 10%.",
+  "rights": "open",
+  "rights_note": "The papers are public. ANOPP2, the noise code NASA used, is not open-source as far as we know.",
+  "ready": "now",
+  "when": "design tool",
+  "problems": [
+   "P9"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "NASA: Propeller optimization with acoustic constraints",
+    "url": "https://ntrs.nasa.gov/citations/20190004936",
+    "opened": true
+   },
+   {
+    "title": "NASA: Later version of the same study",
+    "url": "https://ntrs.nasa.gov/citations/20190027611",
+    "opened": true
+   },
+   {
+    "title": "TU Delft: Efficient and quiet propeller design, with tests",
+    "url": "https://repository.tudelft.nl/file/File_19757a76-203c-4c23-b8b3-24749fa09df8?preview=1",
+    "opened": true
+   }
+  ],
+  "checker_note": "All three papers opened. The 5 dB for 1% and 8 dB for 3% match. Added the size of the TU Delft miss."
+ },
+ {
+  "id": "PRP-034",
+  "name": "AcousticAnalogies.jl and CCBlade.jl",
+  "group": "Open codes and data",
+  "what": "Two free codes that work together. CCBlade estimates blade forces, and NASA's AcousticAnalogies turns them into predicted propeller tones.",
+  "benefit": "The NASA code is checked against NASA's ANOPP2 noise program. It is a prediction tool, so it saves nothing by itself.",
+  "use": "Quick screening of blade count, tip speed and spacing for noise and power.",
+  "catch": "Simple blade theory misses wing, nacelle and spray effects. Hiss is harder to predict than steady tones.",
+  "first_test": "Predict one published propeller's thrust, power and tones without tuning, and record every miss.",
+  "evidence": "C",
+  "evidence_note": "The developers describe the checks. We have not run our own.",
+  "rights": "open",
+  "rights_note": "AcousticAnalogies is Apache 2.0 and CCBlade is MIT. We read both licence files.",
+  "ready": "now",
+  "when": "design tool",
+  "problems": [],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "GitHub: AcousticAnalogies.jl",
+    "url": "https://github.com/OpenMDAO/AcousticAnalogies.jl",
+    "opened": true
+   },
+   {
+    "title": "GitHub: CCBlade.jl licence",
+    "url": "https://raw.githubusercontent.com/byuflowlab/CCBlade.jl/master/LICENSE.md",
+    "opened": true
+   }
+  ],
+  "checker_note": "Both pages and licence files opened. Apache 2.0 and MIT confirmed. We did not run the codes."
+ },
+ {
+  "id": "PRP-035",
+  "name": "FLOWUnsteady",
+  "group": "Open codes and data",
+  "what": "A free program that follows the swirling wake as many small particles. It can show how a propeller stream meets a wing, boom or tail.",
+  "benefit": "Its makers say the particle method is about 100 times faster than detailed grid simulation at similar accuracy. That claim is theirs.",
+  "use": "Checking propeller wash over the booms and tail, and comparing propeller positions.",
+  "catch": "It cannot model water spray and handles separated flow poorly. Large cases may need a rented computer.",
+  "first_test": "Repeat its published blown-wing example, then compare with the measured data.",
+  "evidence": "C",
+  "evidence_note": "The developers published comparisons with experiments. We have not repeated them.",
+  "rights": "open",
+  "rights_note": "MIT licence, shown on the project page.",
+  "ready": "now",
+  "when": "design tool",
+  "problems": [
+   "P4"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "GitHub: FLOWUnsteady",
+    "url": "https://github.com/byuflowlab/FLOWUnsteady",
+    "opened": true
+   }
+  ],
+  "checker_note": "Project page opened. The 100 times claim, MIT licence and stated limits match. We did not run it."
+ },
+ {
+  "id": "PRP-036",
+  "name": "XROTOR and DFDC",
+  "group": "Open codes and data",
+  "what": "Two small, older MIT programs. XROTOR designs open and ducted propellers, and DFDC studies fans inside ducts.",
+  "benefit": "XROTOR covers efficiency, simple blade strength and noise footprints. DFDC adds duct walls and fixed vanes. They give estimates, not measured gains.",
+  "use": "A second opinion on newer codes, and a fast way to test whether a duct could help takeoff.",
+  "catch": "The programs are old and driven by text menus. Results are weak when blades stall, as at the start of takeoff.",
+  "first_test": "Model one propeller with known test data in XROTOR and compare thrust and power at five speeds.",
+  "evidence": "C",
+  "evidence_note": "Well-known tools from their authors. We did not review independent checks.",
+  "rights": "open",
+  "rights_note": "Both download pages state the GNU General Public License.",
+  "ready": "now",
+  "when": "design tool",
+  "problems": [
+   "P9"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "MIT: XROTOR",
+    "url": "https://web.mit.edu/drela/Public/web/xrotor/",
+    "opened": true
+   },
+   {
+    "title": "MIT: DFDC",
+    "url": "https://web.mit.edu/drela/Public/web/dfdc",
+    "opened": true
+   }
+  ],
+  "checker_note": "Both MIT pages opened. The GNU licence is confirmed on each. We did not run the programs."
+ },
+ {
+  "id": "PRP-037",
+  "name": "UIUC propeller test database",
+  "group": "Open codes and data",
+  "what": "Wind-tunnel results for small propellers, collected by the University of Illinois since 2005. The full set can be downloaded.",
+  "benefit": "It gives measured thrust, power and efficiency for small propellers in four volumes. Noise is not its purpose.",
+  "use": "Choosing propellers for uncrewed test aircraft and checking our propeller codes.",
+  "catch": "Small blades behave differently from full-size ones. Good agreement here does not prove a full-size prediction.",
+  "first_test": "Pick ten propellers, predict them without looking at the results, then report the errors.",
+  "evidence": "B",
+  "evidence_note": "University measurements of commercial propellers, independent of their makers.",
+  "rights": "unknown",
+  "rights_note": "Free to download with a requested citation, but the page states no licence. Ask before redistributing.",
+  "ready": "now",
+  "when": "design tool",
+  "problems": [
+   "P9"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "UIUC Propeller Database",
+    "url": "https://m-selig.ae.illinois.edu/props/propDB.html",
+    "opened": true
+   }
+  ],
+  "open_route": "Link to the data instead of copying it, and cite it as asked. For data we may share again, use the ENOLA database (PRP-040). Needs a lawyer's check.",
+  "checker_note": "Page opened. Four volumes and the citation request match. The count of nearly 140 propellers was not on the page, so it was removed."
+ },
+ {
+  "id": "PRP-038",
+  "name": "TU Delft propeller, wing and flap data",
+  "group": "Open codes and data",
+  "what": "Measurements of air pressure and flow around a wing with a propeller and flap, taken in a low-turbulence wind tunnel from 2021 to 2024.",
+  "benefit": "It provides wing pressures, lift data with power on and off, and wake maps for checking simulations. It does not claim a performance gain.",
+  "use": "A test case for blown flaps and slipstream, before trusting our own takeoff simulation.",
+  "catch": "The download is about 5.8 GB, too large for casual use. The propeller shape must be requested separately.",
+  "first_test": "Read the guide file first, then choose one power-on case for a rented computer.",
+  "evidence": "B",
+  "evidence_note": "University measurements made for checking computer models.",
+  "rights": "mixed",
+  "rights_note": "CC BY-NC-ND 4.0. Commercial use and sharing changed versions are not allowed without permission.",
+  "ready": "now",
+  "when": "design tool",
+  "problems": [
+   "P9"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "4TU.ResearchData: Propeller, wing and flap model",
+    "url": "https://data.4tu.nl/datasets/3161b813-ad38-4f9c-bb9d-333b895f46bc",
+    "opened": true
+   },
+   {
+    "title": "Zenodo: TUD-XPROP-S propeller geometry",
+    "url": "https://zenodo.org/records/6355670",
+    "opened": true
+   }
+  ],
+  "open_route": "Use it only for private checking. For work we want to share or sell, use the ENOLA database (PRP-040) or NASA reports, which allow reuse. Needs a lawyer's check.",
+  "checker_note": "Both pages opened. The licence is confirmed. The propeller shape is given only on request, for non-commercial use."
+ },
+ {
+  "id": "PRP-039",
+  "name": "Prandtl bell-loaded propeller",
+  "group": "AI and computer design",
+  "what": "A NASA idea that moves the pull of the blade inward and unloads the tips. It challenges the usual rule for the most efficient propeller.",
+  "benefit": "NASA's paper calculated 2.0 to 3.3% better efficiency than the standard least-loss design. NASA's licensing page claims over 15%, which that paper does not support. Lower noise is expected but was not measured.",
+  "use": "Every percent of cruise power counts for range, and the shape needs no moving parts.",
+  "catch": "The inner blade works close to stall, so it may do badly at takeoff. The comparison fixed the blade width.",
+  "first_test": "Print this blade and a standard one for the same thrust. Measure power at several speeds, including standstill.",
+  "evidence": "C",
+  "evidence_note": "NASA calculations with a simple code. We found no measured efficiency or noise.",
+  "rights": "patented",
+  "rights_note": "NASA offers US 10,414,485 for licence. Its claims were not read. The paper itself is public.",
+  "ready": "soon",
+  "when": "test aircraft",
+  "problems": [
+   "P9"
+  ],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "NASA: Prandtl propeller, SciTech 2024 paper",
+    "url": "https://ntrs.nasa.gov/api/citations/20230016548/downloads/Prandtl_Prop_SciTech_2024_Paper_FINAL.pdf",
+    "opened": true
+   },
+   {
+    "title": "NASA: Prandtl propeller licensing page",
+    "url": "https://technology.nasa.gov/patent/DRC-TOPS-41",
+    "opened": true
+   }
+  ],
+  "open_route": "Leave out the bell-shaped loading: use the classic least-loss blade, published by Betz in 1919, and unload the tip slightly with an open code. Needs a lawyer's check.",
+  "checker_note": "Opened the paper and NASA's licensing page. Added the gap between 2.0 to 3.3% and the 15% claim. Rights changed from unknown to patented."
+ },
+ {
+  "id": "PRP-040",
+  "name": "ENOLA open propeller database",
+  "group": "Open codes and data",
+  "what": "Wind-tunnel results for small propellers from the technical university in Valencia, Spain. Each entry can include thrust, torque, sound, blade shape and a computer drawing.",
+  "benefit": "It joins measured performance, sound where available and the exact blade shape in one download. It includes 3D-printed propellers. It is a set of data, so it saves nothing by itself.",
+  "use": "Checking our noise and power predictions on known shapes, and starting printed propeller tests from a measured design.",
+  "catch": "Small propellers behave differently from full-size ones. Not every entry has sound data. The download is 224 MB.",
+  "first_test": "Pick three printed propellers, predict thrust, power and tones without looking at the results, then report the errors.",
+  "evidence": "C",
+  "evidence_note": "Measured and published by one university team in 2026. We read the record page but did not download the data.",
+  "rights": "open",
+  "rights_note": "CC BY-SA 4.0 on the Zenodo record. Changed versions must be shared under the same licence.",
+  "ready": "now",
+  "when": "design tool",
+  "problems": [],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "Zenodo: ENOLA propeller database",
+    "url": "https://zenodo.org/records/20111572",
+    "opened": true
+   },
+   {
+    "title": "ENOLA project: propeller database news",
+    "url": "https://enola.webs.upv.es/blog/2026/prop-database/",
+    "opened": true
+   }
+  ],
+  "checker_note": "Added by the checker. It fills a gap: the Illinois data (PRP-037) has no sound and no stated licence. Both pages were opened."
+ }
+]

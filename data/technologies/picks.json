@@ -1,0 +1,234 @@
+{
+ "picks": [
+  {
+   "id": "WAT-046",
+   "rank": 1,
+   "why": "Cheap towed models let us compare several hull bottoms for drag and spray."
+  },
+  {
+   "id": "STR-040",
+   "rank": 2,
+   "why": "Sizes skins part by part, which replaces guesses in empty weight, our biggest risk."
+  },
+  {
+   "id": "PRT-039",
+   "rank": 3,
+   "why": "Free guidance on which printing records to keep from the first part."
+  },
+  {
+   "id": "WAT-007",
+   "rank": 4,
+   "why": "May keep spray off propellers. Old tank tests were mixed, so try several shapes."
+  },
+  {
+   "id": "AVI-023",
+   "rank": 5,
+   "why": "Wheels-down water landings are a leading seaplane accident. Units are on sale."
+  },
+  {
+   "id": "STR-023",
+   "rank": 6,
+   "why": "Bolts can stop a glued joint peeling, which suits an airframe assembled from sections."
+  },
+  {
+   "id": "AVI-001",
+   "rank": 7,
+   "why": "Free, widely used autopilot for the uncrewed test aircraft. Water takeoff is ours to write."
+  },
+  {
+   "id": "PRT-005",
+   "rank": 8,
+   "why": "Shows how a printed model can test flutter calculations."
+  },
+  {
+   "id": "STR-042",
+   "rank": 9,
+   "why": "Shared data could save testing a material from scratch."
+  },
+  {
+   "id": "ENG-030",
+   "rank": 10,
+   "why": "Engine-maker advice in salty air. Draw in fittings and access early."
+  },
+  {
+   "id": "WAT-030",
+   "rank": 11,
+   "why": "An expired design for a watertight hull door, close to what our rear ramp needs."
+  },
+  {
+   "id": "ENG-026",
+   "rank": 12,
+   "why": "Certified, with printed parts. Check its fuel claim against a PT6A."
+  },
+  {
+   "id": "PRP-013",
+   "rank": 13,
+   "why": "Certified quiet propellers for similar twins could save years."
+  },
+  {
+   "id": "WAT-017",
+   "rank": 14,
+   "why": "Cut boat drag in tank tests. May help takeoff, but could upset trim."
+  },
+  {
+   "id": "MIS-039",
+   "rank": 15,
+   "why": "About 67% of deaths in 103 fatal water accidents were drownings. Plan exits early."
+  },
+  {
+   "id": "ENG-031",
+   "rank": 16,
+   "why": "May cut cruise fuel with little added weight. Restart and one-sided thrust need proof."
+  },
+  {
+   "id": "AIR-003",
+   "rank": 17,
+   "why": "Expired fins for an upswept tail. They helped bare fuselages, so test with a wing."
+  },
+  {
+   "id": "MIS-008",
+   "rank": 18,
+   "why": "A land aircraft at our weight limit: a yardstick for hold, floor and balance."
+  },
+  {
+   "id": "STR-007",
+   "rank": 19,
+   "why": "Fewer rivet holes, so fewer places for a metal hull to leak."
+  },
+  {
+   "id": "ELE-019",
+   "rank": 20,
+   "why": "Approved backup for radios, instruments and pumps. Not for thrust."
+  },
+  {
+   "id": "PRP-034",
+   "rank": 21,
+   "why": "Compares propeller noise and power before we print a blade."
+  },
+  {
+   "id": "PRT-036",
+   "rank": 22,
+   "why": "A cheap test for every printed plastic part near salt water."
+  },
+  {
+   "id": "AIE-015",
+   "rank": 23,
+   "why": "Chooses the next most useful test of samples, propellers or hulls."
+  },
+  {
+   "id": "HYD-034",
+   "rank": 24,
+   "why": "Ignited in 60 of 75 releases. Read before drawing a hydrogen tank."
+  }
+ ],
+ "combinations": [
+  {
+   "name": "One hull model, many add-ons",
+   "ids": [
+    "WAT-046",
+    "WAT-007",
+    "WAT-017",
+    "AIE-015"
+   ],
+   "why": "Finds a hull with less spray and water drag. Strips and blades do different jobs but share the same water flow, so effects may not add.",
+   "first_test": "Tow one printed hull bare, with strips, with a blade, then with both."
+  },
+  {
+   "name": "A cleaner rear hull",
+   "ids": [
+    "AIR-003",
+    "AIR-020",
+    "AIR-039"
+   ],
+   "why": "Fins and a step cover both smooth air behind the hull. Their gains overlap. Wool tufts show which one is working.",
+   "first_test": "Tunnel-test one model four ways: bare, fins, cover, both."
+  },
+  {
+   "name": "Modern engine, one resting",
+   "ids": [
+    "ENG-026",
+    "ENG-031"
+   ],
+   "why": "Less fuel in a slow cruise. The gains overlap: resting saves less if the running engine is already efficient at part power.",
+   "first_test": "Get part-power fuel data, then simulate the trip with one and two engines."
+  },
+  {
+   "name": "Quiet propeller workshop",
+   "ids": [
+    "PRP-034",
+    "PRP-040",
+    "PRP-033",
+    "AIE-015"
+   ],
+   "why": "Predict, print, measure and choose again. Quiet and efficiency trade against each other, so do not claim the best of both.",
+   "first_test": "Predict three measured propellers without looking at the answers."
+  },
+  {
+   "name": "Salt and spray care",
+   "ids": [
+    "WAT-007",
+    "ENG-030",
+    "ENG-029",
+    "PRP-030"
+   ],
+   "why": "Less water reaches the engine, coatings slow wear and rinsing removes salt. Benefits should add in engine life, not trip fuel.",
+   "first_test": "Coat and rinse metal samples in salt spray, then weigh the damage."
+  },
+  {
+   "name": "Section joints with a backup",
+   "ids": [
+    "STR-022",
+    "STR-023",
+    "STR-027"
+   ],
+   "why": "Glue seals, bolts limit peeling and sensors watch for cracks in nearby metal. Safety layers add only if one fault cannot defeat them all.",
+   "first_test": "Soak glued and bolted strips in salt water, then peel and cycle them."
+  },
+  {
+   "name": "Printed-part proof chain",
+   "ids": [
+    "PRT-039",
+    "STR-042",
+    "PRT-036",
+    "PRT-037"
+   ],
+   "why": "Records, shared data, salt soaking and softening checks cover different ways a printed part can fail. Together they save repeat work.",
+   "first_test": "Take one harmless plastic bracket through all four steps."
+  },
+  {
+   "name": "Boom flutter ladder",
+   "ids": [
+    "STR-034",
+    "STR-035",
+    "PRT-005"
+   ],
+   "why": "Check the tools on a known wing, measure real vibration, then test our own booms. This adds confidence, not performance.",
+   "first_test": "Match the Pazy wing, then tap-test one printed boom."
+  },
+  {
+   "name": "Safer water touchdown",
+   "ids": [
+    "AVI-022",
+    "AVI-023",
+    "WLD-051"
+   ],
+   "why": "Height calls and wheel warnings address different accidents. The bee study shows why a camera must not be the only height sensor.",
+   "first_test": "Log height and surface readings over a lake, runway and grass."
+  },
+  {
+   "name": "Power after both engines stop",
+   "ids": [
+    "ELE-020",
+    "ELE-019",
+    "AVI-033"
+   ],
+   "why": "A small air turbine powers equipment in the glide and the battery takes over on the water. The glide map helps choose where to land.",
+   "first_test": "List essential loads and test the handover on a bench."
+  }
+ ],
+ "savings": {
+  "cautious_percent": 7,
+  "optimistic_percent": 28,
+  "note": "Estimates for a 600 nm trip at 120 kt against a 0.58 lb/hp/h turboprop. Most of the cautious figure rests on one third of an engine maker's claim. Nothing is tested on our shape."
+ }
+}

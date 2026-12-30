@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 805" font-family="Helvetica, Arial, sans-serif" role="img"><title>House electrical system: solar groups, batteries, sources, buses and loads</title><defs><marker id="b45309" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker><marker id="1d4ed8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1d4ed8"/></marker><marker id="b91c1c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#b91c1c"/></marker><marker id="15803d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#15803d"/></marker></defs><rect width="1200" height="805" fill="#ffffff"/><text x="600" y="34" font-size="21" fill="#1f2933" text-anchor="middle" font-weight="700">One 28 V house system for all three aircraft</text>
+<text x="600" y="56" font-size="13" fill="#1f2933" text-anchor="middle">Arrows show the only direction current may flow. A small square is a breaker. Two sizes are given as: small 8 m² fit / full 34 m² fit.</text>
+<path d="M110,395 L110,440 L1090,440 L1090,395" fill="none" stroke="#1d4ed8" stroke-width="2.5" stroke-dasharray="7 5"/>
+<rect x="20" y="90" width="200" height="120" rx="5" fill="#ffffff" stroke="#b91c1c" stroke-width="2"/>
+<text x="120.0" y="122.0" font-size="13" fill="#b91c1c" text-anchor="middle" font-weight="700">SOURCE 1</text>
+<text x="120.0" y="138.0" font-size="12" fill="#1f2933" text-anchor="middle">T: engine 1, 28 V generator, 200 A</text>
+<text x="120.0" y="154.0" font-size="12" fill="#1f2933" text-anchor="middle">H: fuel cell 1, ±270 V bus,</text>
+<text x="120.0" y="170.0" font-size="12" fill="#1f2933" text-anchor="middle">isolated converter to 28 V</text>
+<text x="120.0" y="186.0" font-size="12" fill="#1f2933" text-anchor="middle">S: backup converter, normally open</text>
+<rect x="980" y="90" width="200" height="120" rx="5" fill="#ffffff" stroke="#b91c1c" stroke-width="2"/>
+<text x="1080.0" y="122.0" font-size="13" fill="#b91c1c" text-anchor="middle" font-weight="700">SOURCE 2</text>
+<text x="1080.0" y="138.0" font-size="12" fill="#1f2933" text-anchor="middle">T: engine 2, 28 V generator, 200 A</text>
+<text x="1080.0" y="154.0" font-size="12" fill="#1f2933" text-anchor="middle">H: fuel cell 2, ±270 V bus,</text>
+<text x="1080.0" y="170.0" font-size="12" fill="#1f2933" text-anchor="middle">isolated converter to 28 V</text>
+<text x="1080.0" y="186.0" font-size="12" fill="#1f2933" text-anchor="middle">S: not connected</text>
+<path d="M120,210 L120,362" fill="none" stroke="#1d4ed8" stroke-width="2.5" marker-end="url(#1d4ed8)"/>
+<rect x="114" y="284" width="12" height="12" fill="#ffffff" stroke="#1f2933" stroke-width="2"/>
+<text x="132" y="294" font-size="12" fill="#1f2933" text-anchor="start">250 A, one-way</text>
+<path d="M1080,210 L1080,362" fill="none" stroke="#1d4ed8" stroke-width="2.5" marker-end="url(#1d4ed8)"/>
+<rect x="1074" y="284" width="12" height="12" fill="#ffffff" stroke="#1f2933" stroke-width="2"/>
+<text x="1068" y="294" font-size="12" fill="#1f2933" text-anchor="end">250 A, one-way</text>
+<rect x="250" y="90" width="170" height="62" rx="5" fill="#ffffff" stroke="#b45309" stroke-width="2"/>
+<text x="335.0" y="109.0" font-size="13" fill="#b45309" text-anchor="middle" font-weight="700">SOLAR GROUP E</text>
+<text x="335.0" y="125.0" font-size="12" fill="#1f2933" text-anchor="middle">0.5 / 2.3 kW peak</text>
+<text x="335.0" y="141.0" font-size="12" fill="#1f2933" text-anchor="middle">each string under 60 V</text>
+<path d="M335,152 L335,192" fill="none" stroke="#b45309" stroke-width="2.5" marker-end="url(#b45309)"/>
+<rect x="329" y="162" width="12" height="12" fill="#ffffff" stroke="#1f2933" stroke-width="2"/>
+<text x="347" y="172" font-size="12" fill="#1f2933" text-anchor="start">cut-off at tiles</text>
+<rect x="250" y="194" width="170" height="46" rx="5" fill="#ffffff" stroke="#b45309" stroke-width="2"/>
+<text x="335.0" y="213.0" font-size="13" fill="#b45309" text-anchor="middle" font-weight="700">CHARGE CONTROLLER</text>
+<text x="335.0" y="229.0" font-size="12" fill="#1f2933" text-anchor="middle">arc and hot-cell trip</text>
+<path d="M335,240 L335,362" fill="none" stroke="#1d4ed8" stroke-width="2.5" marker-end="url(#1d4ed8)"/>
+<rect x="329" y="284" width="12" height="12" fill="#ffffff" stroke="#1f2933" stroke-width="2"/>
+<text x="347" y="294" font-size="12" fill="#1f2933" text-anchor="start">25 / 100 A</text>
+<rect x="440" y="90" width="160" height="82" rx="5" fill="#ffffff" stroke="#15803d" stroke-width="2"/>
+<text x="520.0" y="111.0" font-size="13" fill="#15803d" text-anchor="middle" font-weight="700">BATTERY A</text>
+<text x="520.0" y="127.0" font-size="12" fill="#1f2933" text-anchor="middle">pilot side</text>
+<text x="520.0" y="143.0" font-size="12" fill="#1f2933" text-anchor="middle">T, H: 0.9 kWh usable</text>
+<text x="520.0" y="159.0" font-size="12" fill="#1f2933" text-anchor="middle">S: 7.8 kWh, also on LEFT</text>
+<path d="M500,172 L500,362" fill="none" stroke="#15803d" stroke-width="2.5" marker-end="url(#15803d)"/>
+<rect x="494" y="284" width="12" height="12" fill="#ffffff" stroke="#1f2933" stroke-width="2"/>
+<text x="512" y="294" font-size="12" fill="#1f2933" text-anchor="start">main</text>
+<rect x="610" y="90" width="170" height="62" rx="5" fill="#ffffff" stroke="#b45309" stroke-width="2"/>
+<text x="695.0" y="109.0" font-size="13" fill="#b45309" text-anchor="middle" font-weight="700">SOLAR GROUP R</text>
+<text x="695.0" y="125.0" font-size="12" fill="#1f2933" text-anchor="middle">0.5 / 2.3 kW peak</text>
+<text x="695.0" y="141.0" font-size="12" fill="#1f2933" text-anchor="middle">each string under 60 V</text>
+<path d="M695,152 L695,192" fill="none" stroke="#b45309" stroke-width="2.5" marker-end="url(#b45309)"/>
+<rect x="689" y="162" width="12" height="12" fill="#ffffff" stroke="#1f2933" stroke-width="2"/>
+<text x="707" y="172" font-size="12" fill="#1f2933" text-anchor="start">cut-off at tiles</text>
+<rect x="610" y="194" width="170" height="46" rx="5" fill="#ffffff" stroke="#b45309" stroke-width="2"/>
+<text x="695.0" y="213.0" font-size="13" fill="#b45309" text-anchor="middle" font-weight="700">CHARGE CONTROLLER</text>
+<text x="695.0" y="229.0" font-size="12" fill="#1f2933" text-anchor="middle">arc and hot-cell trip</text>
+<path d="M695,240 L695,362" fill="none" stroke="#1d4ed8" stroke-width="2.5" marker-end="url(#1d4ed8)"/>
+<rect x="689" y="284" width="12" height="12" fill="#ffffff" stroke="#1f2933" stroke-width="2"/>
+<text x="707" y="294" font-size="12" fill="#1f2933" text-anchor="start">25 / 100 A</text>
+<rect x="800" y="90" width="160" height="82" rx="5" fill="#ffffff" stroke="#15803d" stroke-width="2"/>
+<text x="880.0" y="111.0" font-size="13" fill="#15803d" text-anchor="middle" font-weight="700">BATTERY B</text>
+<text x="880.0" y="127.0" font-size="12" fill="#1f2933" text-anchor="middle">copilot side</text>
+<text x="880.0" y="143.0" font-size="12" fill="#1f2933" text-anchor="middle">T, H: 0.9 kWh usable</text>
+<text x="880.0" y="159.0" font-size="12" fill="#1f2933" text-anchor="middle">S: 7.8 kWh usable</text>
+<path d="M860,172 L860,362" fill="none" stroke="#15803d" stroke-width="2.5" marker-end="url(#15803d)"/>
+<rect x="854" y="284" width="12" height="12" fill="#ffffff" stroke="#1f2933" stroke-width="2"/>
+<text x="872" y="294" font-size="12" fill="#1f2933" text-anchor="start">main</text>
+<rect x="30" y="365" width="190" height="30" rx="3" fill="#1d4ed8"/>
+<text x="125.0" y="385" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="700">LEFT BUS</text>
+<rect x="250" y="365" width="340" height="30" rx="3" fill="#1d4ed8"/>
+<text x="420.0" y="385" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="700">ESSENTIAL BUS</text>
+<rect x="620" y="365" width="550" height="30" rx="3" fill="#1d4ed8"/>
+<text x="895.0" y="385" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="700">RIGHT BUS</text>
+<path d="M220,380 L247,380" fill="none" stroke="#1d4ed8" stroke-width="2.5" marker-end="url(#1d4ed8)"/>
+<path d="M620,380 L593,380" fill="none" stroke="#1d4ed8" stroke-width="2.5" marker-end="url(#1d4ed8)"/>
+<text x="850" y="432" font-size="12" fill="#1f2933" text-anchor="middle">bus tie: closes by itself when one source fails</text>
+<path d="M560,172 L560,330 L650,330 L650,362" fill="none" stroke="#15803d" stroke-width="2.5" stroke-dasharray="7 5" marker-end="url(#15803d)"/>
+<text x="605" y="322" font-size="12" fill="#1f2933" text-anchor="middle">link 1</text>
+<rect x="20" y="480" width="210" height="74" rx="5" fill="#ffffff" stroke="#1f2933" stroke-width="2"/>
+<text x="125.0" y="505.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="700">LEFT LOADS</text>
+<text x="125.0" y="521.0" font-size="12" fill="#1f2933" text-anchor="middle">cabin, lights, windshield heat 1</text>
+<text x="125.0" y="537.0" font-size="12" fill="#1f2933" text-anchor="middle">dropped first in trouble</text>
+<path d="M60,395 L60,478" fill="none" stroke="#1d4ed8" stroke-width="2.5" marker-end="url(#1d4ed8)"/>
+<rect x="54" y="409" width="12" height="12" fill="#ffffff" stroke="#1f2933" stroke-width="2"/>
+<rect x="250" y="480" width="210" height="90" rx="5" fill="#ffffff" stroke="#1f2933" stroke-width="2"/>
+<text x="355.0" y="505.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="700">ESSENTIAL LOADS</text>
+<text x="355.0" y="521.0" font-size="12" fill="#1f2933" text-anchor="middle">pilot displays, radio 1, navigator 1,</text>
+<text x="355.0" y="537.0" font-size="12" fill="#1f2933" text-anchor="middle">autopilot, pitot heat, gear pump</text>
+<text x="355.0" y="553.0" font-size="12" fill="#1f2933" text-anchor="middle">786 W average in an emergency</text>
+<path d="M350,395 L350,478" fill="none" stroke="#ffffff" stroke-width="9"/>
+<path d="M350,395 L350,478" fill="none" stroke="#1d4ed8" stroke-width="2.5" marker-end="url(#1d4ed8)"/>
+<rect x="344" y="409" width="12" height="12" fill="#ffffff" stroke="#1f2933" stroke-width="2"/>
+<rect x="900" y="480" width="270" height="74" rx="5" fill="#ffffff" stroke="#1f2933" stroke-width="2"/>
+<text x="1035.0" y="505.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="700">RIGHT LOADS</text>
+<text x="1035.0" y="521.0" font-size="12" fill="#1f2933" text-anchor="middle">second set of displays, radio, navigator</text>
+<text x="1035.0" y="537.0" font-size="12" fill="#1f2933" text-anchor="middle">radar, propeller and windshield heat 2</text>
+<path d="M1035,395 L1035,478" fill="none" stroke="#ffffff" stroke-width="9"/>
+<path d="M1035,395 L1035,478" fill="none" stroke="#1d4ed8" stroke-width="2.5" marker-end="url(#1d4ed8)"/>
+<rect x="1029" y="409" width="12" height="12" fill="#ffffff" stroke="#1f2933" stroke-width="2"/>
+<path d="M500,395 L500,612" fill="none" stroke="#ffffff" stroke-width="9"/>
+<path d="M500,395 L500,612" fill="none" stroke="#1d4ed8" stroke-width="2.5" marker-end="url(#1d4ed8)"/>
+<rect x="494" y="494" width="12" height="12" fill="#ffffff" stroke="#1f2933" stroke-width="2"/>
+<text x="512" y="504" font-size="12" fill="#1f2933" text-anchor="start">one-way</text>
+<path d="M570,612 L570,398" fill="none" stroke="#ffffff" stroke-width="9"/>
+<path d="M570,612 L570,398" fill="none" stroke="#15803d" stroke-width="2.5" stroke-dasharray="7 5" marker-end="url(#15803d)"/>
+<text x="610" y="550" font-size="12" fill="#1f2933" text-anchor="middle">link 2</text>
+<rect x="440" y="615" width="420" height="30" rx="3" fill="#1d4ed8"/>
+<text x="650.0" y="635" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="700">SURVIVAL BUS: always on, high in the aircraft</text>
+<rect x="650" y="480" width="200" height="74" rx="5" fill="#ffffff" stroke="#b45309" stroke-width="2"/>
+<text x="750.0" y="505.0" font-size="13" fill="#b45309" text-anchor="middle" font-weight="700">SOLAR GROUP S</text>
+<text x="750.0" y="521.0" font-size="12" fill="#1f2933" text-anchor="middle">0.3 / 1.2 kW peak</text>
+<text x="750.0" y="537.0" font-size="12" fill="#1f2933" text-anchor="middle">own controller and cut-off</text>
+<path d="M750,554 L750,612" fill="none" stroke="#1d4ed8" stroke-width="2.5" marker-end="url(#1d4ed8)"/>
+<rect x="744" y="579" width="12" height="12" fill="#ffffff" stroke="#1f2933" stroke-width="2"/>
+<text x="762" y="589" font-size="12" fill="#1f2933" text-anchor="start">15 / 60 A</text>
+<rect x="920" y="592" width="250" height="76" rx="5" fill="#ffffff" stroke="#15803d" stroke-width="2"/>
+<text x="1045.0" y="618.0" font-size="13" fill="#15803d" text-anchor="middle" font-weight="700">SURVIVAL BATTERY</text>
+<text x="1045.0" y="634.0" font-size="12" fill="#1f2933" text-anchor="middle">0.9 kWh usable, sealed, above</text>
+<text x="1045.0" y="650.0" font-size="12" fill="#1f2933" text-anchor="middle">the flooding line</text>
+<path d="M920,630 L863,630" fill="none" stroke="#15803d" stroke-width="2.5" marker-end="url(#15803d)"/>
+<rect x="150" y="592" width="240" height="76" rx="5" fill="#ffffff" stroke="#1f2933" stroke-width="2"/>
+<text x="270.0" y="618.0" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="700">SURVIVAL LOADS</text>
+<text x="270.0" y="634.0" font-size="12" fill="#1f2933" text-anchor="middle">bilge pumps, water alarms, marine</text>
+<text x="270.0" y="650.0" font-size="12" fill="#1f2933" text-anchor="middle">radio, tracker, anchor light</text>
+<path d="M440,630 L393,630" fill="none" stroke="#1d4ed8" stroke-width="2.5" marker-end="url(#1d4ed8)"/>
+<rect x="412" y="624" width="12" height="12" fill="#ffffff" stroke="#1f2933" stroke-width="2"/>
+<line x1="20" y1="694" x2="1180" y2="694" stroke="#9aa5b1"/>
+<path d="M20,716 L56,716" fill="none" stroke="#b45309" stroke-width="2.5"/>
+<text x="64" y="720" font-size="13" fill="#1f2933" text-anchor="start">Panel wiring, under 60 V</text>
+<path d="M235,716 L271,716" fill="none" stroke="#1d4ed8" stroke-width="2.5"/>
+<text x="279" y="720" font-size="13" fill="#1f2933" text-anchor="start">28 V</text>
+<path d="M330,716 L366,716" fill="none" stroke="#15803d" stroke-width="2.5"/>
+<text x="374" y="720" font-size="13" fill="#1f2933" text-anchor="start">Battery cable</text>
+<path d="M480,716 L516,716" fill="none" stroke="#1d4ed8" stroke-width="2.5" stroke-dasharray="7 5"/>
+<text x="524" y="720" font-size="13" fill="#1f2933" text-anchor="start">Tie, normally open</text>
+<path d="M675,716 L711,716" fill="none" stroke="#15803d" stroke-width="2.5" stroke-dasharray="7 5"/>
+<text x="719" y="720" font-size="13" fill="#1f2933" text-anchor="start">Crew link, guarded switch, normally open</text>
+<text x="20" y="750" font-size="13" fill="#1f2933" text-anchor="start">Solar never counts as the source that must work. Each controller sits beside a battery, because it cannot hold the bus steady alone.</text>
+<text x="20" y="770" font-size="13" fill="#1f2933" text-anchor="start">Motor and fuel-cell controllers on H and S take power from both their own ±270 V bus and the 28 V system, so flat house batteries cannot stop the motors.</text>
+<text x="20" y="790" font-size="13" fill="#1f2933" text-anchor="start">First layout for discussion, made by electrical_system.py. Breaker sizes are estimates. Not approved for building.</text></svg>

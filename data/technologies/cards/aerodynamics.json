@@ -1,0 +1,1357 @@
+[
+ {
+  "id": "AIR-001",
+  "name": "3D-printed microvanes on the rear fuselage",
+  "group": "Cargo-tail drag",
+  "what": "A dozen small printed blades glued beside a cargo aircraft's upswept rear door. They turn the air so that it follows the tail instead of rolling into drag-making vortices.",
+  "benefit": "The US Air Force reports about 1% less drag and fuel use on the C-17 compared with unmodified aircraft.",
+  "use": "Our hull also sweeps up to a rear ramp, so small vanes could be a late, light and removable fix.",
+  "catch": "The gain is small and depends on the tail shape. A rival's patent says its simulations of vanes like these showed more drag. Spray may hit them.",
+  "first_test": "Simulate our tail with and without 12 vanes, then tape printed ones to a wind tunnel model.",
+  "evidence": "B",
+  "evidence_note": "Approved versions have been sold for C-130 and C-17 variants since 2016. The Air Force measured the 1%, but the article does not say how.",
+  "rights": "patented",
+  "rights_note": "Lockheed Martin US 8,226,038, filed 2009. Google Patents lists it as active to about February 2031.",
+  "open_route": "One large fin on each side (AIR-003, expired) leaves out the row of several vanes per side in the European claims I read. Compare both in a tunnel; a lawyer should check.",
+  "ready": "now",
+  "when": "first aircraft",
+  "problems": [
+   "P2",
+   "P8"
+  ],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "DSIAC: microvane technology ready for the C-17 fleet",
+    "url": "https://dsiac.dtic.mil/articles/cutting-edge-microvane-technology-ready-to-modernize-c-17-fleet/",
+    "opened": true
+   },
+   {
+    "title": "Defense Innovation Unit: drag reduction contracts",
+    "url": "https://www.diu.mil/latest/defense-innovation-unit-awards-multiple-contracts-to-provide-drag-reduction",
+    "opened": true
+   },
+   {
+    "title": "Stratasys: 3D printed microvanes",
+    "url": "https://www.stratasys.com/en/resources/case-studies/3d-printed-microvanes/",
+    "opened": true
+   },
+   {
+    "title": "US 8,226,038 microvane patent",
+    "url": "https://patents.google.com/patent/US8226038",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened three sources and the European patent claims. The 1% is the Air Force figure; its method is unpublished. Grade A lowered to B because the C-17 fleet is not fitted yet."
+ },
+ {
+  "id": "AIR-002",
+  "name": "Finlets for upswept cargo tails",
+  "group": "Cargo-tail drag",
+  "what": "A row of larger fixed fins along the lower rear fuselage. They straighten the air around a cargo ramp and weaken the vortices behind it.",
+  "benefit": "The US Air Force estimates 6 to 8% less drag on the C-130; no measured result was found. The airline Avelo reports up to 1.4% less fuel with the same maker's finlets on Boeing 737s.",
+  "use": "The C-130 is a propeller cargo aircraft with a rear ramp, so it is one of the closest comparisons for our tail.",
+  "catch": "The estimate is far above the roughly 1% reported for microvanes. Fins also have to stay clear of cargo drops, docks and waves.",
+  "first_test": "Add finlets to our own tail simulation and look for results from the C-130J flight tests.",
+  "evidence": "C",
+  "evidence_note": "C-130 flights began in July 2025 to check safety. The airline says its records confirm the 737 saving, but it published no data.",
+  "rights": "patented",
+  "rights_note": "Vortex Control Technologies US 11,046,413, filed 2018. Listed as active to about May 2039.",
+  "open_route": "Use one fin on each side near the break in the tail (AIR-003, expired) instead of a row of finlets. Test it with a wing fitted.",
+  "ready": "soon",
+  "when": "later aircraft",
+  "problems": [
+   "P2"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "DVIDS: MC-130J tests new aerodynamic enhancements",
+    "url": "https://www.dvidshub.net/news/543796/sleeker-skies-mc-130j-tests-new-aerodynamic-enhancements",
+    "opened": true
+   },
+   {
+    "title": "Air & Space Forces: MC-130J tests finlets",
+    "url": "https://www.airandspaceforces.com/mc-130j-tests-aerodynamic-finlets",
+    "opened": true
+   },
+   {
+    "title": "US 11,046,413 finlet patent",
+    "url": "https://patents.google.com/patent/US11046413",
+    "opened": true
+   },
+   {
+    "title": "Avelo: airline order for more finlets",
+    "url": "https://www.aveloair.com/company-news/avelo-airlines-orders-additional-vct-finlets-following-18-months-of-proven-success-in-fuel-savings-and-emissions-reduction",
+    "opened": true
+   }
+  ],
+  "checker_note": "6 to 8% confirmed as an estimate, not a measurement. Added airline use on the 737. Patent page refused my request."
+ },
+ {
+  "id": "AIR-003",
+  "name": "One large vortex fin on each side of the tail",
+  "group": "Cargo-tail drag",
+  "what": "A single upright fin on each side of the belly, just where the tail starts to rise. Its swirl cancels part of the swirl made by the tail.",
+  "benefit": "Tunnel tests of fuselage models at about 1:17 scale cut drag by up to 3% for a Boeing 747 and about 6% for a C-5. The inventor measured it.",
+  "use": "The patent has expired and the parts are simple. The gain grew with steeper tails, which suits a rear ramp.",
+  "catch": "The models were fuselages alone and some fin layouts raised drag. A later patent says similar fins helped less, or not at all, once a wing was present.",
+  "first_test": "Compare one pair of fins with a row of microvanes on the same simulated tail, with the wing included.",
+  "evidence": "C",
+  "evidence_note": "One tunnel study from 1987 by the inventor's own company, funded by the US Department of Energy.",
+  "rights": "expired",
+  "rights_note": "Wortman US 5,069,402, filed April 1990. Listed as expired; it lapsed for unpaid fees.",
+  "ready": "now",
+  "when": "first aircraft",
+  "problems": [
+   "P2"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "OSTI: Alleviation of fuselage form drag using vortex flows",
+    "url": "https://www.osti.gov/biblio/586591",
+    "opened": true
+   },
+   {
+    "title": "US 5,069,402",
+    "url": "https://patents.google.com/patent/US5069402",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened the study summary: up to 3% (747) and about 6% (C-5) confirmed. Some fin combinations raised drag. Patent page refused my request."
+ },
+ {
+  "id": "AIR-004",
+  "name": "Air jets along the edges of a cargo ramp",
+  "group": "Cargo-tail drag",
+  "what": "Thin slots at the ramp edges blow air so the flow stays attached to a steep rear fuselage. It is a way to keep a blunt, roomy tail with less drag.",
+  "benefit": "Italy's CIRA measured 5 to 22% less drag on a helicopter fuselage model in a wind tunnel, compared with no blowing.",
+  "use": "It could allow a shorter, steeper ramp on a later aircraft if passive vanes are not enough.",
+  "catch": "The blowing needs compressed air, ducts and power. The percentages are for a bare fuselage, not a whole aircraft.",
+  "first_test": "Work out the engine air needed at our size and compare that power with the drag saved.",
+  "evidence": "C",
+  "evidence_note": "A detailed tunnel study by one research centre. NASA has tested a similar idea on another helicopter shape.",
+  "rights": "unknown",
+  "rights_note": "Conference paper. We did not search for patents.",
+  "open_route": "Work from the public CIRA and NASA helicopter-body tests and design our own slots. Patents were not searched, so that search comes first.",
+  "ready": "later",
+  "when": "later aircraft",
+  "problems": [
+   "P2"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "CIRA: helicopter fuselage drag reduction by active flow control",
+    "url": "https://dspace-erf.nlr.nl/server/api/core/bitstreams/19fd3eb5-36ca-4831-9e50-9ca57a50f7de/content",
+    "opened": true
+   },
+   {
+    "title": "NASA: active load reduction on a rotorcraft fuselage",
+    "url": "https://ntrs.nasa.gov/citations/20160007715",
+    "opened": true
+   }
+  ],
+  "checker_note": "CIRA paper opened: 5 to 22% confirmed over a range of nose angles. The NASA PDF was over the size limit, so only its summary was read."
+ },
+ {
+  "id": "AIR-005",
+  "name": "AeroSHARK riblet film",
+  "group": "Surface texture and coatings",
+  "what": "A stick-on film with tiny grooves, like shark skin, running along the airflow. The grooves calm small eddies next to the surface and reduce friction.",
+  "benefit": "Lufthansa Technik reports about 1% lower fuel use on Boeing 777 aircraft than without the film.",
+  "use": "It could go on the dry upper fuselage and engine covers after the aircraft is flying.",
+  "catch": "Salt, sand, repairs and washing could fill or damage the grooves. The film also adds weight, cost and inspection work.",
+  "first_test": "Put film samples on a boat or test aircraft for six months, then measure groove shape and cleanliness.",
+  "evidence": "A",
+  "evidence_note": "Certified and flying with several airlines. The 1% comes from the maker; one airline repeats it. We found no independent test.",
+  "rights": "unknown",
+  "rights_note": "Commercial product. Its patents and licence were not checked.",
+  "open_route": "Make our own film from public NASA riblet reports of the 1980s. NASA patent US 4,706,910, filed in 1984 and expired by age, describes V-shaped grooves.",
+  "ready": "now",
+  "when": "later aircraft",
+  "problems": [
+   "P2"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Lufthansa Technik: AeroSHARK",
+    "url": "https://www.lufthansa-technik.com/en/aeroshark",
+    "opened": true
+   },
+   {
+    "title": "Aviation Week: riblet film's expanded role",
+    "url": "https://aviationweek.com/aerospace/emerging-technologies/lufthansa-technik-targets-expanded-role-aeroshark-riblet-film",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened both sources. The 1% is the maker's figure and one airline repeats it. No independent test was found. Grade A means regular use, not proof of 1%."
+ },
+ {
+  "id": "AIR-006",
+  "name": "Riblets grown with ultraviolet light",
+  "group": "Surface texture and coatings",
+  "what": "MicroTau makes a film whose shark-skin grooves are formed by ultraviolet light instead of being pressed. The method is close to resin 3D printing.",
+  "benefit": "The maker estimates up to 4% less fuel; no measured result was found. In 1986 NASA reported up to 8% less drag on riblet test surfaces than on smooth ones.",
+  "use": "A light-made pattern could follow our own airflow and might be made in small batches.",
+  "catch": "A friction cut on a test panel becomes a much smaller saving on a whole aircraft, because friction is only part of the drag.",
+  "first_test": "Print coarse grooves scaled for water and compare them with a smooth plate in a small channel.",
+  "evidence": "D",
+  "evidence_note": "The Air Force planned C-130J tests for 2024, but we found no published results. The 8% is NASA's, for other riblets.",
+  "rights": "unknown",
+  "rights_note": "NASA's riblet reports are public. MicroTau's patents were not checked.",
+  "open_route": "Print grooves to the sizes in public NASA riblet reports; NASA US 4,706,910 is expired by age. Use an ordinary resin printer and avoid the maker's process.",
+  "ready": "soon",
+  "when": "later aircraft",
+  "problems": [
+   "P2",
+   "P8"
+  ],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "Defense Innovation Unit: drag reduction contracts",
+    "url": "https://www.diu.mil/latest/defense-innovation-unit-awards-multiple-contracts-to-provide-drag-reduction",
+    "opened": true
+   },
+   {
+    "title": "NASA: Riblets for aircraft skin-friction reduction",
+    "url": "https://ntrs.nasa.gov/citations/19880005573",
+    "opened": true
+   },
+   {
+    "title": "Delta: learning from nature for fuel efficiency",
+    "url": "https://news.delta.com/ocean-sky-how-delta-learning-nature-drive-fuel-efficiency",
+    "opened": true
+   }
+  ],
+  "checker_note": "NASA 8% confirmed. Added the maker's 4% estimate as reported by Delta. Searched for measured C-130J results and found none."
+ },
+ {
+  "id": "AIR-007",
+  "name": "Golf-ball style dimples on smooth skins",
+  "group": "Surface texture and coatings",
+  "what": "Shallow round dents pressed into a flat surface, meant to reduce friction. This differs from a golf ball, where dents delay separation behind a blunt shape.",
+  "benefit": "A 2016 Delft study reported up to 4% less drag than a flat plate. Later work, including one by Delft, found 1 to 2% more drag instead.",
+  "use": "None in air for now. It is a useful lesson in checking small drag gains before paying for them.",
+  "catch": "A 2025 water test found 17% less drag for one pattern and more drag for others, so the subject is not closed.",
+  "first_test": "Test a flat and a dimpled panel in the same water channel, swapping them several times.",
+  "evidence": "X",
+  "evidence_note": "Air tests and detailed simulation at Delft agree with an earlier independent study: drag rose by 1 to 2%.",
+  "rights": "unknown",
+  "rights_note": "The papers are public. A Delft-linked company works on dimples; its patents were not checked.",
+  "open_route": "No route is needed while air tests show no gain. The Delft, NASA and Istanbul papers publish the dimple shapes for anyone who wants to repeat the test.",
+  "ready": "watch",
+  "when": "later aircraft",
+  "problems": [
+   "P2"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Delft 2016: drag reduction by dimpled surfaces",
+    "url": "https://repository.tudelft.nl/record/uuid:84b4adbd-a0c7-4e81-81d9-4b025f5e0c90",
+    "opened": true
+   },
+   {
+    "title": "Delft 2023: experiments and simulation of dimples",
+    "url": "https://repository.tudelft.nl/record/uuid:55fc7798-8be5-44b1-82cb-38fd07c9addd",
+    "opened": true
+   },
+   {
+    "title": "Istanbul 2025: dimpled plates in water",
+    "url": "https://hrcak.srce.hr/file/480766",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened all three. 4% (2016), 1 to 2% more drag (2023) and 17% in water (2025) confirmed. X applies to air; the water result needs an independent repeat."
+ },
+ {
+  "id": "AIR-008",
+  "name": "Slippery nano-coatings for aircraft paint",
+  "group": "Surface texture and coatings",
+  "what": "A very thin polymer layer over the paint. Sellers say it stops dirt building up, so the skin stays smoother and makes less drag.",
+  "benefit": "The makers predicted 1 to 2% less fuel for an easyJet trial in 2011, against uncoated aircraft. We found no published outcome.",
+  "use": "It may still be worth testing for easier washing and salt removal, even without a drag benefit.",
+  "catch": "A fresh wash and polish could explain a small gain. A change of 1% is hard to see in normal airline fuel records.",
+  "first_test": "Coat half of a panel, leave it by the sea for three months, then compare salt, dirt and roughness.",
+  "evidence": "D",
+  "evidence_note": "Eight aircraft were to be compared for 12 months. We searched for the result and found only the announcements.",
+  "rights": "unknown",
+  "rights_note": "Commercial coating. Ingredients and patents were not checked.",
+  "open_route": "Use ordinary washing, polishing and wax, which are old practice. Test them beside a plain painted panel before considering any special coating.",
+  "ready": "watch",
+  "when": "test aircraft",
+  "problems": [],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "IEEE Spectrum: when a two-percent solution equals $22 million",
+    "url": "https://spectrum.ieee.org/when-a-twopercent-solution-equals-22-million-nanotechnology-matters",
+    "opened": true
+   },
+   {
+    "title": "easyJet: trial of drag-reducing nanotechnology",
+    "url": "https://www.easyjet.com/en/news/story/easyjet-trial-drag-reducing-nanotechnology",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened both sources. 1 to 2% was a prediction before an eight-aircraft trial. Searched for the outcome and found none."
+ },
+ {
+  "id": "AIR-009",
+  "name": "Coatings that shed insects",
+  "group": "Surface texture and coatings",
+  "what": "NASA tested more than 200 coatings that insects stick to less. Squashed insects roughen the front of a wing and spoil smooth, low-drag airflow.",
+  "benefit": "On a Boeing 757, NASA's early data showed one coating with about 40% fewer insects and less residue than a bare panel beside it.",
+  "use": "It could protect a low-drag wing near coasts and wetlands, and may help with dried salt too.",
+  "catch": "In an earlier NASA flight test the coatings that worked best rubbed off easily. We found no salt-spray results.",
+  "first_test": "Fix coated and bare strips to a car or drone, then count insects and check wear after washing.",
+  "evidence": "C",
+  "evidence_note": "NASA flew its own coatings for 15 flights. The 40% was an early result from one coating.",
+  "rights": "patented",
+  "rights_note": "One of the coatings is covered by NASA US 9,550,911, which NASA offers for licence.",
+  "open_route": "The claim needs a fluorine-based ingredient that reacts with epoxy. Test a coating without it, or a washable film that is removed after flight.",
+  "ready": "soon",
+  "when": "first aircraft",
+  "problems": [],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "NASA: wing coatings that slough bug guts",
+    "url": "https://www.nasa.gov/news-release/nasa-tests-aircraft-wing-coatings-that-slough-bug-guts",
+    "opened": true
+   },
+   {
+    "title": "NASA: flight test of anti-insect coatings, HU-25C",
+    "url": "https://ntrs.nasa.gov/api/citations/20200011050/downloads/20200011050.pdf",
+    "opened": true
+   },
+   {
+    "title": "NASA technology page LAR-TOPS-182",
+    "url": "https://technology.nasa.gov/patent/LAR-TOPS-182",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened the NASA pages and flight report. 40% was an early result from one coating. Patent claim read in a NASA copy."
+ },
+ {
+  "id": "AIR-010",
+  "name": "NASA natural laminar flow wing sections",
+  "group": "Low-drag wing sections",
+  "what": "Wing shapes that keep the air in smooth layers over much of the wing, with no pumps or moving parts. NASA published several for light aircraft.",
+  "benefit": "NASA flight tests on a modified Cessna 210 confirmed the predicted gains. NASA has estimated 5 to 6% less fuel for smooth-flow wings in general.",
+  "use": "Could be a free starting point for our wing. NASA found lift and control barely changed when the front became rough.",
+  "catch": "Smooth flow needs an accurate surface. Printed layers, rain, salt, insects and air behind propellers can all end it.",
+  "first_test": "Print a short wing piece, sand it to different finishes and see where the flow turns rough in a tunnel.",
+  "evidence": "C",
+  "evidence_note": "NASA measured the section in two tunnels and in flight. The 5 to 6% is a general NASA estimate, not this test's result.",
+  "rights": "open",
+  "rights_note": "NASA report cleared for public release. We did not search for patents on this section.",
+  "ready": "now",
+  "when": "first aircraft",
+  "problems": [
+   "P1"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "NASA: wind tunnel results of the NLF(1)-0414F airfoil",
+    "url": "https://ntrs.nasa.gov/citations/19900003225",
+    "opened": true
+   },
+   {
+    "title": "NASA: insect coatings and laminar flow estimate",
+    "url": "https://www.nasa.gov/news-release/nasa-tests-aircraft-wing-coatings-that-slough-bug-guts",
+    "opened": true
+   }
+  ],
+  "checker_note": "Only the summary was read; the PDF is over the size limit. NASA developed and tested the shape itself, so grade B was lowered to C."
+ },
+ {
+  "id": "AIR-011",
+  "name": "Blended winglets with an expired patent",
+  "group": "Wing tips",
+  "what": "Upturned wing tips that join the wing in a smooth curve. They weaken the swirl at the tip and act a little like extra span.",
+  "benefit": "A pilot writing for AOPA saw cruise fuel flow about 24 lb per hour per engine below the handbook figure on a twin-engine King Air with winglets.",
+  "use": "They could replace some span where docks and hangars limit width. The basic curved shape is no longer under its first patent.",
+  "catch": "Winglets add bending load and weight at the tip. A longer plain wing may do the same job if there is room for it.",
+  "first_test": "Compare a plain tip, a longer tip and a winglet at equal wing-root load in OpenVSP or a similar free tool.",
+  "evidence": "A",
+  "evidence_note": "Winglets are in daily use on turboprops and airliners. The fuel figure is one flight, not a controlled test.",
+  "rights": "mixed",
+  "rights_note": "US 5,348,253, filed 1993, is listed as expired in 2013. Newer shapes and approved kits may still be protected.",
+  "open_route": "Use the basic curved winglet in expired US 5,348,253, or a plain longer wing tip. Draw our own shape and avoid copying newer kits.",
+  "ready": "now",
+  "when": "first aircraft",
+  "problems": [
+   "P1"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "AOPA: a way with winglets",
+    "url": "https://aopa.org/news-and-media/all-news/2010/october/01/a-way-with-winglets",
+    "opened": true
+   },
+   {
+    "title": "US 5,348,253 blended winglet",
+    "url": "https://patents.google.com/patent/US5348253",
+    "opened": true
+   }
+  ],
+  "checker_note": "Corrected: 24 lb per hour is the saving per engine, not for the aircraft. Still one flight against a handbook. Patent page refused my request; 20-year term has passed."
+ },
+ {
+  "id": "AIR-012",
+  "name": "Active winglets that unload in gusts",
+  "group": "Wing tips",
+  "what": "Winglets with small panels that move by themselves when the load gets high. They let an existing wing carry longer tips without much added structure.",
+  "benefit": "The maker reports 33% less fuel and 25% more range on Citation jets, averaged against unmodified ones. We found no independent test of that.",
+  "use": "The principle could keep a long wing light. Large test drones are a safe place to learn it.",
+  "catch": "Regulators grounded 91 aircraft in 2019 after roll events. In 2024 US investigators said the evidence did not prove the system caused a fatal crash.",
+  "first_test": "Simulate one panel stuck in the worst position and check that the pilot can still hold the wings level.",
+  "evidence": "C",
+  "evidence_note": "Fuel numbers are the maker's. In its 2021 fly-off the winglet jet used about 23% less per mile, but the other jet had to stop on the way.",
+  "rights": "patented",
+  "rights_note": "Tamarack US 7,900,877. Google Patents lists it as active to about June 2030.",
+  "open_route": "Use a fixed tip and let the normal ailerons ease gust loads. That leaves out the moving panel on the winglet. The control software needs its own tests.",
+  "ready": "soon",
+  "when": "later aircraft",
+  "problems": [
+   "P1"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "AOPA: NTSB reverses Tamarack findings",
+    "url": "https://www.aopa.org/news-and-media/all-news/2024/february/29/ntsb-reverses-findings-that-pinned-fatal-accident-on-tamarack-winglets",
+    "opened": true
+   },
+   {
+    "title": "US 7,900,877 active winglet",
+    "url": "https://patents.google.com/patent/US7900877",
+    "opened": true
+   },
+   {
+    "title": "AOPA: Tamarack goes military",
+    "url": "https://aopa.org/news-and-media/all-news/2022/january/pilot/tamarack-goes-military",
+    "opened": true
+   },
+   {
+    "title": "AVweb: Tamarack tests winglets with fly-off event",
+    "url": "https://avweb.com/aviation-news/tamarack-tests-winglets-with-fly-off-event/",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened the AOPA pages and a 2021 fly-off report. That event gives about 23% less fuel per mile by my sum, but the maker ran it. Patent page refused my request."
+ },
+ {
+  "id": "AIR-013",
+  "name": "Spiroid looped wing tips",
+  "group": "Wing tips",
+  "what": "A wing tip that curls round into a closed loop, so there is no open end where a single strong vortex can form.",
+  "benefit": "Aviation Partners said a Gulfstream II used 10% less fuel in cruise than with plain tips. Ordinary winglets by the same firm gave about 7%.",
+  "use": "An unusual shape that printing makes easy to try on a small model. The patent has expired.",
+  "catch": "In a US government study on a Falcon 50, plain tips used less fuel at low altitude. The loop adds skin, weight and places for ice, and we found none on sale.",
+  "first_test": "Print a plain tip, a winglet and a loop with equal bending load. Fly each on the same small glider.",
+  "evidence": "D",
+  "evidence_note": "The 10% is the maker's, without published data. The government study was at low altitude and does not settle cruise fuel use.",
+  "rights": "expired",
+  "rights_note": "US 5,102,068, filed February 1991. Listed as expired in 2011.",
+  "ready": "later",
+  "when": "test aircraft",
+  "problems": [],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "AIN: Aviation Partners and spiroids",
+    "url": "https://ainonline.com/aviation-news/business-aviation/2008-08-21/aviation-partners-intensely-interested-spiroids",
+    "opened": true
+   },
+   {
+    "title": "US 5,102,068 spiroid-tipped wing",
+    "url": "https://patents.google.com/patent/US5102068",
+    "opened": true
+   },
+   {
+    "title": "US Volpe Center 2011: spiroid winglet noise and fuel study",
+    "url": "https://rosap.ntl.bts.gov/view/dot/9531/dot_9531_DS1.pdf",
+    "opened": true
+   }
+  ],
+  "checker_note": "Replaced a dead link and opened the US government study. It found no low-altitude fuel gain. 10% is the maker's cruise claim. Patent page refused my request."
+ },
+ {
+  "id": "AIR-014",
+  "name": "Wing tip sails",
+  "group": "Wing tips",
+  "what": "Three or four small blades fanned around each wing tip, like the spread feathers of a vulture. Each one draws some thrust from the swirling air.",
+  "benefit": "Cranfield flew them on a Paris jet. The best lift-to-drag ratio rose from 12.5 to 15.8 compared with bare tip tanks.",
+  "use": "Small printed blades might recover drag from a blunt tip, such as a folded float or a tip pod.",
+  "catch": "The jet had tip tanks and a short wing, which leaves more to gain. Each blade also added drag at high speed.",
+  "first_test": "Print sails for a small aircraft with blunt tips and compare glide times over many flights.",
+  "evidence": "C",
+  "evidence_note": "Tunnel and flight tests by the inventor's university in the 1970s. No independent repeat was found.",
+  "rights": "expired",
+  "rights_note": "Spillman US 4,172,574, filed June 1977. Listed as expired.",
+  "ready": "now",
+  "when": "test aircraft",
+  "problems": [],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "Spillman and Allen 1977: use of wing tip sails to reduce vortex drag",
+    "url": "https://repository.tudelft.nl/record/uuid:280e4369-4a85-4d17-b503-fdfd97d34cbb",
+    "opened": true
+   },
+   {
+    "title": "US 4,172,574",
+    "url": "https://patents.google.com/patent/US4172574",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened the study summary: 12.5 to 15.8 confirmed. Report year corrected to 1977. Patent page refused my request; its 20-year term has passed."
+ },
+ {
+  "id": "AIR-015",
+  "name": "Wing tips that hinge freely in gusts",
+  "group": "Wing tips",
+  "what": "The outer wing folds on a slanted hinge. In a gust it is released and flaps up by itself, so less force reaches the wing root.",
+  "benefit": "Airbus's flying scale model had 20 to 40% lower gust loads with the tips free than locked. Small tunnel models in two studies showed 30 to 60%.",
+  "use": "A folding tip could also shorten the wing at docks and hangars.",
+  "catch": "In Delft's model the free hinge became unstable at about 20 m/s, far below the locked wing. Our booms already raise that kind of shaking concern.",
+  "first_test": "Build a small wing with a slanted hinge and film it in a gust, both locked and free.",
+  "evidence": "C",
+  "evidence_note": "Several small tunnel models and one Airbus flying model. The Airbus load figures were read as quoted in the Delft paper.",
+  "rights": "unknown",
+  "rights_note": "Airbus has worked on this hinge. Its patents were not checked.",
+  "open_route": "Folding wings are old, but we found no clear expired version of the slanted free hinge. A patent search and our own hinge test are needed.",
+  "ready": "later",
+  "when": "later aircraft",
+  "problems": [
+   "P1",
+   "P4"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Delft 2022: folding wingtip gust load alleviation",
+    "url": "https://pure.tudelft.nl/ws/portalfiles/portal/104432661/6.2022_1559.pdf",
+    "opened": true
+   },
+   {
+    "title": "Airbus: AlbatrossONE",
+    "url": "https://www.airbus.com/en/innovation/future-aircraft/wings/albatrossone",
+    "opened": true
+   }
+  ],
+  "checker_note": "Corrected the source of 20 to 40%: it is Airbus's flying model, not earlier tunnel tests. Delft paper and Airbus page opened."
+ },
+ {
+  "id": "AIR-016",
+  "name": "Bell-shaped lift along the wing",
+  "group": "Wing layout",
+  "what": "A twisted wing that carries less lift near the tips than usual. It bends the root less, so the wing can be longer for the same structure.",
+  "benefit": "Theory gives 11% less lift-related drag than the usual ideal wing, but only with 22% more span. NASA measured helpful turning behaviour in flight.",
+  "use": "It is a free way to trade span against wing weight. Less load near the tips may also help tip floats.",
+  "catch": "At equal span this wing has more drag, not less. NASA's flights showed that it turns without a tail, not that it saves fuel.",
+  "first_test": "Run our wing at equal root bending with several lift patterns and plot weight against drag.",
+  "evidence": "C",
+  "evidence_note": "The drag figure is theory. A separate 2021 study found 8 to 9% for one drone wing, but with a much heavier wing.",
+  "rights": "mixed",
+  "rights_note": "The 1933 theory is public. NASA US 9,382,000, filed June 2014, appears active and covers aircraft without a rudder.",
+  "open_route": "Both main claims of the NASA patent are for an aircraft without a rudder. Keep a normal rudder and use the lift pattern published in 1933.",
+  "ready": "now",
+  "when": "design tool",
+  "problems": [
+   "P1"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "NASA TP-2016-219072: On Wings of the Minimum Induced Drag",
+    "url": "https://ntrs.nasa.gov/citations/20160003578",
+    "opened": true
+   },
+   {
+    "title": "Taylor and Hunsaker 2021: aerostructural optimisation",
+    "url": "https://www.cambridge.org/core/product/3331668482D6DA1C1BBAAD7A9C2F98B6/core-reader",
+    "opened": true
+   }
+  ],
+  "checker_note": "NASA report summary, 2021 study and the NASA patent text opened. The 11% needs about 22% more span at equal structure weight."
+ },
+ {
+  "id": "AIR-017",
+  "name": "Truss-braced long, thin wings",
+  "group": "Wing layout",
+  "what": "A very long, slim wing held up by a strut and a small secondary brace. The brace lets the wing be thin without becoming heavy.",
+  "benefit": "Studies estimate 8 to 10% less fuel for a jet airliner with this wing than with a conventional one. It has not been shown in flight.",
+  "use": "A high wing with a hull below gives a natural place for struts, as on many older flying boats.",
+  "catch": "Struts add drag and could be hit by spray. NASA and Boeing paused their X-66 test aircraft in 2025.",
+  "first_test": "Compare our wing with and without one strut for weight and drag, using equal span and loads.",
+  "evidence": "C",
+  "evidence_note": "Studies and tunnel models only. The 8 to 10% is quoted from Wikipedia, not from a NASA report we read.",
+  "rights": "unknown",
+  "rights_note": "NASA reports are public. Boeing patents were not checked.",
+  "open_route": "Strut-braced high wings are old public practice. Start with one plain strut and our own joint shape; avoid copying Boeing's brace layout.",
+  "ready": "later",
+  "when": "later aircraft",
+  "problems": [
+   "P1",
+   "P4"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "NASA and Boeing: new focus on thin-wing technology",
+    "url": "https://www.nasa.gov/aeronautics/nasa-boeing-new-thin-wing-aircraft/",
+    "opened": true
+   },
+   {
+    "title": "Boeing X-66, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Boeing_X-66",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened both sources. Wikipedia gives 8 to 10% from studies; X-66 pause in 2025 confirmed. No flight result exists."
+ },
+ {
+  "id": "AIR-018",
+  "name": "Box wing (PrandtlPlane)",
+  "group": "Wing layout",
+  "what": "Two wings, one low and one high, joined at the tips to form a box from the front. It can make lift with less drag inside a limited span.",
+  "benefit": "The EU project PARSIFAL calculated up to 20% less fuel per passenger than a reference airliner. Its design also carried more passengers.",
+  "use": "The front view suits a twin-boom aircraft with a high tail, and span is limited at docks. It is an idea for a later family member.",
+  "catch": "Much of the gain came from carrying more people in the same span. A low front wing on a flying boat would sit in the spray.",
+  "first_test": "Model a box wing around our hull in OpenVSP and check wave clearance before studying drag.",
+  "evidence": "C",
+  "evidence_note": "Project calculations and one small radio-controlled model that tested handling, not fuel use.",
+  "rights": "unknown",
+  "rights_note": "Project results are on the EU's CORDIS site. Patents were not checked.",
+  "open_route": "Ludwig Prandtl published the box-wing theory in the 1920s. Use that theory with our own layout and check newer patents for joint details.",
+  "ready": "later",
+  "when": "later aircraft",
+  "problems": [],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "CORDIS: PARSIFAL results",
+    "url": "https://cordis.europa.eu/project/id/723149/reporting",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened the EU project page: up to 20% per passenger confirmed as a calculation that includes carrying more people."
+ },
+ {
+  "id": "AIR-019",
+  "name": "Floats that retract into the wing tips",
+  "group": "Amphibian drag",
+  "what": "Small stabilising floats that swing up after takeoff and become part of the wing tip, as on the wartime PBY Catalina.",
+  "benefit": "A 2026 flying-model test in Australia found about 17% lower total drag coefficient with floats up than with floats down, on a 2 m model.",
+  "use": "This is directly relevant to us. A raised float could also act as a tip extension.",
+  "catch": "The hinge, lock and water seal add weight, and the float must be proved to come down. Thrust was estimated and the error was 7 to 9%.",
+  "first_test": "Print our tip float in both positions, fit it to a small model and time repeated runs each way.",
+  "evidence": "C",
+  "evidence_note": "One small model with few flights, but the speed change was statistically clear. The team itself assumes half of it at full size.",
+  "rights": "expired",
+  "rights_note": "US 3,321,158 for folding floats, filed 1965, is listed as expired. Newer designs and the paper's licence were not checked.",
+  "ready": "now",
+  "when": "first aircraft",
+  "problems": [
+   "P2"
+  ],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "Sub-scale flight testing of drag reduction for amphibious aircraft",
+    "url": "https://www.mdpi.com/2226-4310/13/1/59",
+    "opened": true
+   },
+   {
+    "title": "US 3,321,158 Retractile and collapsible floats",
+    "url": "https://patents.google.com/patent/US3321158A/en",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened the 2026 paper; 17% and the 7 to 9% error confirmed. Merged with a duplicate water card. Patent page refused my request; its 20-year term has passed."
+ },
+ {
+  "id": "AIR-020",
+  "name": "Covers for the step under the hull",
+  "group": "Amphibian drag",
+  "what": "Flying boats need a step in the hull to break free of the water, but it drags in the air. A movable or fixed cover smooths it in flight.",
+  "benefit": "In 1947 NACA tunnel tests, a fixed cover cut the drag of a deep-step hull by 35%. That was 44% less than an ordinary hull. This is hull drag, not whole aircraft.",
+  "use": "Worth testing for the cruise drag of our wide cargo hull.",
+  "catch": "A 2026 flying model measured 6% more drag with a cover, too small a change to be sure of. The NACA hulls were also much slimmer than ours.",
+  "first_test": "Print our hull with a bare, a tapered and a covered step, then test all three in one wind tunnel.",
+  "evidence": "C",
+  "evidence_note": "NACA tunnel tests of the hull alone showed a gain. One recent flying model did not, using estimated thrust, so results conflict.",
+  "rights": "expired",
+  "rights_note": "One movable cover, US 6,042,052, filed 1998, is listed as lapsed in 2008. NACA reports are public. Later patents were not searched.",
+  "ready": "now",
+  "when": "first aircraft",
+  "problems": [
+   "P2"
+  ],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "NACA RM L7C18: deep-stepped planing-tail hulls",
+    "url": "https://ntrs.nasa.gov/citations/20090022391",
+    "opened": true
+   },
+   {
+    "title": "US 6,042,052 retractable step fairing",
+    "url": "https://patents.google.com/patent/US6042052A",
+    "opened": true
+   },
+   {
+    "title": "Sub-scale flight testing for amphibious aircraft",
+    "url": "https://www.mdpi.com/2226-4310/13/1/59",
+    "opened": true
+   },
+   {
+    "title": "NACA TN 1307: refinement of a flying-boat hull",
+    "url": "https://ntrs.nasa.gov/citations/19930081949",
+    "opened": false
+   }
+  ],
+  "checker_note": "Benefit corrected: 35% is for the same hull; 44% is against another hull. Merged with a duplicate water card. Tests conflict, so B was lowered to C. TN 1307 not opened."
+ },
+ {
+  "id": "AIR-021",
+  "name": "Fairings, sealed gaps and drag clean-up",
+  "group": "Small add-ons",
+  "what": "Covering wheels and joints, closing leaks and smoothing bumps. Each fix is small, but together they can matter more than an exotic device.",
+  "benefit": "An owner's six test flights raised a Van's RV-8 from 177 to 189 knots with fairings and tape. Most of that came from wheel and leg covers.",
+  "use": "Gives us a cheap list for doors, wheel bays, float hinges and the joints between printed sections.",
+  "catch": "Retracting wheels already gives much of this gain. Every cover adds weight and hides places where salt can cause corrosion.",
+  "first_test": "List every gap and bump on our 3D model and give each one a drag estimate and an owner.",
+  "evidence": "B",
+  "evidence_note": "An independent owner published before-and-after flights. NASA reviewed similar tunnel tests of 23 aircraft from 1935 to 1945.",
+  "rights": "open",
+  "rights_note": "General practice. The NASA review is public; the magazine article is copyrighted.",
+  "ready": "now",
+  "when": "first aircraft",
+  "problems": [
+   "P2"
+  ],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "Kitplanes: effect of fairings on speed",
+    "url": "https://www.kitplanes.com/effect-of-fairings-on-speed/",
+    "opened": true
+   },
+   {
+    "title": "NASA TN D-8206: review of drag cleanup tests",
+    "url": "https://ntrs.nasa.gov/citations/19760019077",
+    "opened": true
+   }
+  ],
+  "checker_note": "Magazine test opened: 177 to 189 knots confirmed. The NASA review PDF is over the size limit; only its summary was read."
+ },
+ {
+  "id": "AIR-022",
+  "name": "Vortex generators for twin-engine safety",
+  "group": "Small add-ons",
+  "what": "Rows of tiny tabs on the wing and fin. They stir faster air down to the surface so it stays attached at low speed.",
+  "benefit": "On a Cessna T310R kit, the lowest safe speed with one engine out fell from 80 to 70 knots. A writer's own test on a Piper Aztec gave 68 to 61 knots.",
+  "use": "Lower speeds would shorten water takeoffs and help control after an engine failure.",
+  "catch": "The same writer reports 1 to 3 knots of cruise loss as typical, though he measured none on two twins. They cannot replace a fin of the right size.",
+  "first_test": "Fly a small twin-engine model with and without taped tabs and record the speed where it can no longer hold straight.",
+  "evidence": "A",
+  "evidence_note": "Approved kits are in wide use on light twins. One figure is the kit maker's; the other was measured by an aviation writer.",
+  "rights": "mixed",
+  "rights_note": "The basic idea is old and widely published. Individual kits and approvals belong to their makers.",
+  "open_route": "The method is decades old and in public reports. Choose our own tab size and positions by flight test, and do not copy an approved kit.",
+  "ready": "now",
+  "when": "first aircraft",
+  "problems": [
+   "P9"
+  ],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "AVweb: Vortex generators, band-aids or magic?",
+    "url": "https://avweb.com/ownership/vortex-generators-band-aids-or-magic/",
+    "opened": true
+   },
+   {
+    "title": "AVweb: 50 years of vortex generator benefits",
+    "url": "https://avweb.com/features/vortex-generators-50-years-of-performance-benefits/",
+    "opened": true
+   }
+  ],
+  "checker_note": "80 to 70 knots confirmed as the kit figure. Added an author's own test on another twin, 68 to 61 knots, which supports the claim."
+ },
+ {
+  "id": "AIR-023",
+  "name": "Gurney flap",
+  "group": "Small add-ons",
+  "what": "A small strip standing upright along the rear edge of a wing or tail. It came from motor racing and makes the surface pull harder.",
+  "benefit": "Published tunnel studies report up to about 30% more maximum lift than a plain section. Drag stays small if the strip is under about 2% of the chord.",
+  "use": "A quick way to strengthen a tail or flap on a test aircraft if it proves too weak.",
+  "catch": "It usually adds some drag in cruise. If it is needed everywhere, the wing or tail should be redrawn instead.",
+  "first_test": "Tape printed strips of 0.5, 1 and 2% height to a small wing and measure lift and drag.",
+  "evidence": "C",
+  "evidence_note": "Several separate laboratories agree on the trend. The numbers came from paper summaries; the NASA test we opened shows flow only.",
+  "rights": "unknown",
+  "rights_note": "The basic strip has been public for decades. We did not find or check a patent.",
+  "open_route": "The plain strip has been public since the 1970s and NASA published tests in the 1980s. Cut our own strip; no special design is needed.",
+  "ready": "now",
+  "when": "test aircraft",
+  "problems": [
+   "P9"
+  ],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "NASA TM-4071: water tunnel study of Gurney flaps",
+    "url": "https://ntrs.nasa.gov/citations/19890004024",
+    "opened": true
+   },
+   {
+    "title": "Penn State: experimental investigation of Gurney flaps",
+    "url": "https://pure.psu.edu/en/publications/experimental-investigation-of-gurney-flaps/",
+    "opened": false
+   }
+  ],
+  "checker_note": "NASA report summary opened. The Penn State page refused my request; its search extract supports nearly 30% at small scale."
+ },
+ {
+  "id": "AIR-024",
+  "name": "Drooped outer leading edge against spins",
+  "group": "Small add-ons",
+  "what": "The front of the outer wing is extended and bent down, with a sharp break where it starts. The tips then keep flying after the inner wing stalls.",
+  "benefit": "In NASA flights, a light aircraft that spun readily before the change did not spin at idle power or with flaps down.",
+  "use": "Useful for low, slow flight over water, where there is no height to recover from a spin.",
+  "catch": "At full power the NASA aircraft could still spin with some controls and loadings. Effect on cruise speed depends on the design; one NASA test found none.",
+  "first_test": "Print droop pieces for a small model and compare stalls with and without them at a safe height.",
+  "evidence": "B",
+  "evidence_note": "NASA published flight and tunnel tests. Wikipedia lists the certified Cirrus SR20 and Columbia 350 as using the same type of edge.",
+  "rights": "open",
+  "rights_note": "NASA reports are public. We did not search for patents.",
+  "ready": "now",
+  "when": "first aircraft",
+  "problems": [],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "NASA TP-2691: outboard wing leading-edge modification",
+    "url": "https://ntrs.nasa.gov/citations/19870014181",
+    "opened": true
+   },
+   {
+    "title": "SAE 891039: spin resistance of a high-wing airplane",
+    "url": "https://www.sae.org/publications/technical-papers/content/891039/",
+    "opened": false
+   },
+   {
+    "title": "Leading-edge cuff, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Leading-edge_cuff",
+    "opened": true
+   }
+  ],
+  "checker_note": "NASA summary opened; its PDF is over the size limit. Added its use on certified aircraft. B kept because of that use, though the spin tests are NASA's own."
+ },
+ {
+  "id": "AIR-025",
+  "name": "Feather-like flaps that lift by themselves",
+  "group": "Ideas from animals",
+  "what": "Rows of light flaps on top of the wing, copied from bird feathers. They lie flat in normal flight and pop up when the air starts to separate.",
+  "benefit": "Princeton measured up to 45% more lift and 30% less drag near stall with five rows in a tunnel, compared with a plain wing.",
+  "use": "Needs no power or control system, so it is a good experiment for our uncrewed test aircraft.",
+  "catch": "The benefit is near stall, not in cruise. Salt, ice and wear could jam the flaps or lift them at the wrong time.",
+  "first_test": "Tape rows of thin plastic flaps to a foam wing and film it as it stalls.",
+  "evidence": "C",
+  "evidence_note": "Princeton's results are from a tunnel and a small model. An older German study reported about 20% more lift and flew the flaps on an aircraft.",
+  "rights": "unknown",
+  "rights_note": "The paper is in PNAS. Patents and reuse terms were not checked.",
+  "open_route": "Start from the self-moving flaps published by Bechert in 1997, before the Princeton work. Use one row of our own and check for patents first.",
+  "ready": "later",
+  "when": "test aircraft",
+  "problems": [],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "Princeton release on feather-inspired flaps",
+    "url": "https://www.eurekalert.org/news-releases/1062424",
+    "opened": true
+   },
+   {
+    "title": "Bechert 1997: biological surfaces and flight tests of movable flaps",
+    "url": "https://link.springer.com/article/10.1007/s001140050696",
+    "opened": true
+   }
+  ],
+  "checker_note": "45% and 30% confirmed from the university release. Added a 1997 German study with flight tests: about 20% more lift and no clear cruise penalty."
+ },
+ {
+  "id": "AIR-026",
+  "name": "Whale-fin bumps on the leading edge",
+  "group": "Ideas from animals",
+  "what": "Rounded bumps along the front of a wing or fin, like those on a humpback whale's flipper. They make a stall slower and less sudden.",
+  "benefit": "A tunnel model of a whale flipper stalled at an angle about 40% higher than one with a smooth edge, in tests linked to Duke University.",
+  "use": "Possible for a rudder or water rudder that must keep working at large angles.",
+  "catch": "The independent Adelaide test found a gentler stall but slightly lower maximum lift on ordinary wing shapes at small scale.",
+  "first_test": "Print a plain and a bumpy rudder and compare turning force on a small boat.",
+  "evidence": "B",
+  "evidence_note": "Two groups measured it, one of them linked to the inventor. The gentler stall is supported; claims of lower drag are not.",
+  "rights": "expired",
+  "rights_note": "Watts and Fish US 6,431,498, filed June 2000. Listed as expired in 2020.",
+  "ready": "now",
+  "when": "test aircraft",
+  "problems": [],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "Duke: leading-edge tubercles delay stall",
+    "url": "https://scholars.duke.edu/publication/730409",
+    "opened": true
+   },
+   {
+    "title": "Adelaide: three-dimensional effects on tubercles",
+    "url": "https://people.eng.unimelb.edu.au/imarusic/proceedings/17/329_Paper.pdf",
+    "opened": true
+   },
+   {
+    "title": "US 6,431,498 scalloped wing leading edge",
+    "url": "https://patents.google.com/patent/US6431498",
+    "opened": true
+   }
+  ],
+  "checker_note": "Duke summary and Adelaide paper opened. A Duke author holds the patent, so only Adelaide is independent. It found a gentler stall but slightly less top lift."
+ },
+ {
+  "id": "AIR-027",
+  "name": "Blown flaps on the ShinMaywa US-2",
+  "group": "Powered lift and air jets",
+  "what": "A separate small turbine blows air over the flaps of this Japanese flying boat. The air follows the flap instead of breaking away.",
+  "benefit": "The US-2 is listed with a 49-knot stall speed and a 280 m takeoff run on water at 43 tonnes. No unblown US-2 exists for comparison.",
+  "use": "It is proof that blown lift works on a real amphibian. Slower landings also mean lighter water impacts.",
+  "catch": "It needs an extra engine of about 1,000 kW and ducts. Losing the blowing near the water must be survivable.",
+  "first_test": "Calculate how much air we would need to cut our landing speed by 10 knots, and the weight of the system.",
+  "evidence": "A",
+  "evidence_note": "In service with Japan's navy. The numbers are from Wikipedia and should be checked against ShinMaywa's own data.",
+  "rights": "unknown",
+  "rights_note": "The principle is decades old. ShinMaywa's design rights were not checked.",
+  "open_route": "Blown flaps have been public technology for decades. Design our own ducts from old NASA and NACA reports, which still need to be selected.",
+  "ready": "later",
+  "when": "later aircraft",
+  "problems": [
+   "P5",
+   "P9"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "ShinMaywa US-2, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/ShinMaywa_US-2",
+    "opened": true
+   }
+  ],
+  "checker_note": "Wikipedia opened: 49 knots, 280 m at 43 tonnes and 1,017 kW confirmed. The maker's own data were not opened."
+ },
+ {
+  "id": "AIR-028",
+  "name": "Channel wing with blown edges",
+  "group": "Powered lift and air jets",
+  "what": "The propeller sits in a half-round trough in the wing and pulls air over it, so the wing lifts even when moving slowly. Willard Custer flew the idea.",
+  "benefit": "Southampton cut the runway run of a small uncrewed aircraft by two thirds with plain channels. Georgia Tech measured a lift coefficient of 8.5 on a blown model.",
+  "use": "The troughs could sit in front of our booms and shorten the water run, at least on a test aircraft.",
+  "catch": "The Southampton aircraft cruised 7 to 9% slower. Losing one engine also removes much of the lift on that side.",
+  "first_test": "Build a small twin model with printed channels and measure lift on a scale with one motor off.",
+  "evidence": "B",
+  "evidence_note": "Southampton measured the plain channel independently, at small size. The blown edge was tested only by its developers.",
+  "rights": "unknown",
+  "rights_note": "The report is public through NASA. Custer's patents are very old; the blown version was not checked.",
+  "open_route": "Use Willard Custer's original channel without edge blowing. His patents date from 1929 on and are long expired. Southampton's test is public.",
+  "ready": "later",
+  "when": "test aircraft",
+  "problems": [
+   "P9"
+  ],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "NASA/GTRI: pneumatic channel wing",
+    "url": "https://ntrs.nasa.gov/citations/20030003783",
+    "opened": true
+   },
+   {
+    "title": "Southampton: channel wings for small uncrewed aircraft",
+    "url": "https://eprints.soton.ac.uk/473281/",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened both. Southampton is an independent test, so C was raised to B for the plain channel. It also found slower cruise. The blown version stays unproven."
+ },
+ {
+  "id": "AIR-029",
+  "name": "Sweeping air jets on the fin",
+  "group": "Powered lift and air jets",
+  "what": "Small nozzles that swing a jet from side to side with no moving parts. They keep air attached to the rudder when it is turned hard.",
+  "benefit": "NASA and Boeing measured over 20% more side force on a full-size 757 fin at full rudder than without the jets.",
+  "use": "More rudder power after an engine failure could allow smaller twin fins on our booms.",
+  "catch": "The jets need engine air just when an engine has failed. A fin sized around them must stay safe if they stop.",
+  "first_test": "Print one sweeping nozzle, feed it from a small compressor and film it with smoke or water.",
+  "evidence": "C",
+  "evidence_note": "Full-size tunnel test and a 2015 flight test, both by the developers. The projected fuel saving was only about 0.5%.",
+  "rights": "unknown",
+  "rights_note": "NASA papers are public. Boeing and nozzle patents were not checked.",
+  "open_route": "US 4,151,955, filed 1978 and expired by age, covers a sweeping spray nozzle with no moving parts. Test that type of nozzle in air on a small fin.",
+  "ready": "later",
+  "when": "later aircraft",
+  "problems": [
+   "P4",
+   "P9"
+  ],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "NASA: 757 vertical tail with sweeping jets",
+    "url": "https://ntrs.nasa.gov/citations/20150006853",
+    "opened": true
+   },
+   {
+    "title": "NASA: ecoDemonstrator results",
+    "url": "https://www.nasa.gov/news-release/nasa-tests-aircraft-wing-coatings-that-slough-bug-guts",
+    "opened": true
+   }
+  ],
+  "checker_note": "NASA summaries opened. Over 20% confirmed at 30 degrees of rudder. The projected fuel saving is 0.5% at most."
+ },
+ {
+  "id": "AIR-030",
+  "name": "Flap that bends without gaps",
+  "group": "Shape-changing wings",
+  "what": "A flexible rear edge that curves smoothly instead of turning on a hinge. FlexSys built it and NASA flew it on a Gulfstream III.",
+  "benefit": "FlexSys claims 4 to 12% less fuel than with normal flaps. NASA's flights could not confirm it, because engine thrust was not measured.",
+  "use": "Fewer gaps and tracks would leave fewer places for salt water, even if the fuel gain proves small.",
+  "catch": "Skins that bend for years can crack, and the shape is hard to inspect. It needs its own approval route.",
+  "first_test": "Print a one-piece bending flap for a small wing and flex it 10,000 times while looking for cracks.",
+  "evidence": "D",
+  "evidence_note": "The flap flew safely on 23 flights, but its fuel claim has no published flight measurement that we could find.",
+  "rights": "unknown",
+  "rights_note": "FlexSys holds rights to this design. Patent numbers and dates were not checked.",
+  "open_route": "Use a plain hinge with a flexible seal, or design our own one-piece printed flap. Published printed versions exist; we have not read one yet.",
+  "ready": "later",
+  "when": "later aircraft",
+  "problems": [
+   "P8"
+  ],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "NASA: flight-test results for the compliant trailing edge",
+    "url": "https://ntrs.nasa.gov/api/citations/20160007775/downloads/20160007775.pdf",
+    "opened": true
+   },
+   {
+    "title": "Adaptive compliant trailing edge, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Adaptive_compliant_trailing_edge",
+    "opened": true
+   }
+  ],
+  "checker_note": "NASA report opened: thrust was not measured, so no fuel saving was shown. The 4 to 12% was read on Wikipedia, which quotes the maker."
+ },
+ {
+  "id": "AIR-031",
+  "name": "AI that cancels gusts from pressure sensors",
+  "group": "Shape-changing wings",
+  "what": "A computer program learned by trial and error to bend a small wing's rear edge. It feels gusts through a few pressure holes in the wing.",
+  "benefit": "The University of Michigan cut the effect of gusts by 84% in a wind tunnel. Three sensors did as well as six.",
+  "use": "Smoother flight and lower wing loads on uncrewed test aircraft. The few sensors make it cheap to copy.",
+  "catch": "A learned controller is hard to certify, because nobody can easily prove how it acts in every case.",
+  "first_test": "Rebuild the test with three pressure sensors and a servo, and compare it with a simple fixed rule.",
+  "evidence": "C",
+  "evidence_note": "One tunnel study in Communications Engineering by the developers. It has not been flown.",
+  "rights": "mixed",
+  "rights_note": "The paper is CC BY 4.0. Data and code are on GitHub, but we found no licence there.",
+  "open_route": "Write our own program from the paper, which is CC BY 4.0. Do not copy the unlicensed code. Compare it with a simple fixed rule.",
+  "ready": "soon",
+  "when": "test aircraft",
+  "problems": [
+   "P1"
+  ],
+  "ai_or_printing": "ai",
+  "sources": [
+   {
+    "title": "Few-sensor gust alleviation, Communications Engineering",
+    "url": "https://www.nature.com/articles/s44172-024-00201-8",
+    "opened": true
+   },
+   {
+    "title": "Code and data on GitHub",
+    "url": "https://github.com/kevpatha/few_sensor_gust_alleviation/",
+    "opened": true
+   }
+  ],
+  "checker_note": "Paper and code page opened: 84%, and three sensors against six, confirmed. No licence is shown for the code."
+ },
+ {
+  "id": "AIR-032",
+  "name": "Flying in another aircraft's wake",
+  "group": "Ways of flying",
+  "what": "The second aircraft flies in the rising air beside the first one's wake, as geese do. It needs accurate position keeping and a trained crew.",
+  "benefit": "The US Air Force says a trailing C-17 used 10,800 lb less fuel on one mission in 2013. Airbus expects up to 5% for airliners, which it has not yet shown.",
+  "use": "Two or more of our aircraft on a long relief flight could share the benefit. Drones can test it first.",
+  "catch": "The leader saves nothing, and a wrong position gives a rough ride. Airspace rules do not yet allow it as routine.",
+  "first_test": "Fly two small drones in formation and compare the battery use of the one behind.",
+  "evidence": "B",
+  "evidence_note": "The Air Force measured it on its own aircraft. Airbus's 2025 trials tested how aircraft meet safely, not the fuel saved.",
+  "rights": "unknown",
+  "rights_note": "General idea is public. Boeing and Airbus software and patents were not checked.",
+  "open_route": "The physics is public and geese use it. Write our own position-keeping software on an open autopilot and test it with two small drones.",
+  "ready": "later",
+  "when": "later aircraft",
+  "problems": [],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "US DOE award summary: Surfing Aircraft Vortices for Energy",
+    "url": "https://www.energy.gov/sites/default/files/2015/01/f19/fewma2014_usaf_save_scott-wp.pdf",
+    "opened": true
+   },
+   {
+    "title": "Airbus: wake energy retrieval trials, December 2025",
+    "url": "https://www.airbus.com/en/newsroom/press-releases/2025-12-airbus-and-partners-complete-successful-wake-energy-retrieval",
+    "opened": true
+   }
+  ],
+  "checker_note": "10,800 lb confirmed. The 8 to 10% could not be opened, so it was replaced with Airbus's stated potential of up to 5%."
+ },
+ {
+  "id": "AIR-033",
+  "name": "Low flight in ground effect",
+  "group": "Ways of flying",
+  "what": "Close to the water a wing's downwash is blocked, so it needs less power. Regent's Seaglider is built to cruise this way.",
+  "benefit": "A NASA tunnel wing improved its best lift-to-drag ratio from 36 to 39.5 at a height of 5% of its span. Our estimate for a wing 4 m up is 11% less lift-related drag.",
+  "use": "A possible way to stretch the last kilometres after losing power, over calm water.",
+  "catch": "Our high wing sits too far up to gain much. Birds, waves, boats and steering without banking make it risky.",
+  "first_test": "Add height above water to our range calculator and find where the saving outweighs the denser air.",
+  "evidence": "C",
+  "evidence_note": "NASA measured a wing alone. The 11% is our textbook estimate. Regent's first crewed flight, in 2026, lasted 30 seconds.",
+  "rights": "open",
+  "rights_note": "The physics and NASA reports are public. Regent's craft is a commercial design.",
+  "ready": "now",
+  "when": "first aircraft",
+  "problems": [],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Regent's prototype completes its first crewed flight",
+    "url": "https://maritime-executive.com/article/regent-s-prototype-seaglider-completes-first-human-crewed-flight",
+    "opened": true
+   },
+   {
+    "title": "NASA TN D-5662: ground proximity and an aspect-ratio-10 wing",
+    "url": "https://ntrs.nasa.gov/citations/19700009363",
+    "opened": true
+   }
+  ],
+  "checker_note": "NASA report opened: best lift-to-drag ratio rose from 36 to 39.5 very close to the ground. The 11% is our estimate, not a source's."
+ },
+ {
+  "id": "AIR-034",
+  "name": "Goldschmied body with a suction tail",
+  "group": "Contested body and wing shapes",
+  "what": "A fat, rounded body with a slot near the back. A fan sucks in the slow air and blows it out behind, which is meant to cancel most of the drag.",
+  "benefit": "Fabio Goldschmied claimed large savings. Cal Poly's 2012 tunnel test found no power saving over a separate fan and body.",
+  "use": "The idea tempts anyone with a wide cargo body, so this result is worth knowing before spending money.",
+  "catch": "The model did keep the air attached and even pushed itself forward. It was small and slow, so full size remains untested.",
+  "first_test": "Read the thesis and repeat its power sum for our hull before building anything.",
+  "evidence": "X",
+  "evidence_note": "The independent Cal Poly test contradicts the main claim at small scale. The author calls it a simple comparison.",
+  "rights": "unknown",
+  "rights_note": "The thesis is free to read. Goldschmied's patents were not checked.",
+  "open_route": "No route is needed because the tests show no gain. The original work dates from the 1950s, so its early patents should be expired by age.",
+  "ready": "watch",
+  "when": "later aircraft",
+  "problems": [
+   "P2"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Cal Poly thesis: Goldschmied propulsor wind tunnel study",
+    "url": "https://digitalcommons.calpoly.edu/theses/939",
+    "opened": true
+   },
+   {
+    "title": "Cal Poly simulation thesis",
+    "url": "https://digitalcommons.calpoly.edu/theses/844",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened both student studies. The tunnel test found no power gain and the simulation agrees that the fan does not cut pressure drag. X holds."
+ },
+ {
+  "id": "AIR-035",
+  "name": "Kline-Fogleman stepped wing section",
+  "group": "Contested body and wing shapes",
+  "what": "A wing with a step cut into it, invented from a paper aeroplane. The step was said to trap a vortex and prevent stalls with little drag.",
+  "benefit": "NASA paid for tunnel tests, published in 1974. The lift-to-drag ratio was lower than that of a simple flat plate.",
+  "use": "Not for our wing. It can still be handy for quick foam test models, because it is easy to build.",
+  "catch": "Model flyers like its gentle stall at very small size. That does not carry over to an efficient full-size wing.",
+  "first_test": "Cut one stepped and one normal foam wing and compare glide distance from the same height.",
+  "evidence": "X",
+  "evidence_note": "University of Tennessee tests for NASA contradict the efficiency claim.",
+  "rights": "expired",
+  "rights_note": "US 3,706,430, filed March 1970. Listed as expired.",
+  "ready": "now",
+  "when": "test aircraft",
+  "problems": [],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "NASA: investigation of the Kline-Fogleman airfoil",
+    "url": "https://ntrs.nasa.gov/citations/19750006642",
+    "opened": true
+   },
+   {
+    "title": "US 3,706,430 airfoil for aircraft",
+    "url": "https://patents.google.com/patent/US3706430",
+    "opened": true
+   }
+  ],
+  "checker_note": "NASA summary opened: lift-to-drag ratio below a flat plate confirmed. X holds. Patent page refused my request; its 20-year term has passed."
+ },
+ {
+  "id": "AIR-036",
+  "name": "Inverted V tail for twin booms",
+  "group": "Boom and fin shaping",
+  "what": "Two slanted tail surfaces that meet above the booms and replace separate fins and tailplane. There is less skin and there are fewer corners.",
+  "benefit": "A 2023 Chinese simulation of a twin-boom drone found 2.2% better lift-to-drag ratio than with a U-shaped tail.",
+  "use": "Could reduce tail drag and tie our two booms together, which may help stiffness.",
+  "catch": "The same study found clearly less sideways stability. Pitch and yaw controls also become mixed, which matters if one jams.",
+  "first_test": "Print both tails for a small twin-boom model and compare drag and handling after one motor stops.",
+  "evidence": "C",
+  "evidence_note": "One simulation, read only as a search summary. A 2026 study warns that small tunnels can mislead on V tails.",
+  "rights": "unknown",
+  "rights_note": "The Chinese paper is listed as open access. Its reuse terms were not checked.",
+  "open_route": "V-shaped tails have flown for many decades. Draw our own from public tail-sizing methods; we found no need to copy the paper's design.",
+  "ready": "soon",
+  "when": "test aircraft",
+  "problems": [
+   "P4"
+  ],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "Twin-boom UAV with inverted V-tail, DOAJ record",
+    "url": "https://doaj.org/article/d5593a7df521403da9fc431f74a8a649",
+    "opened": false
+   },
+   {
+    "title": "Hertfordshire 2026: V-tail tunnel and simulation study",
+    "url": "https://uhra.herts.ac.uk/id/eprint/27299/",
+    "opened": true
+   }
+  ],
+  "checker_note": "The Chinese paper's page refused my request; a search extract supports 2.2% and weaker side stability. Hertfordshire page opened."
+ },
+ {
+  "id": "AIR-037",
+  "name": "NeuralFoil airfoil predictor",
+  "group": "Open design tools",
+  "what": "A free Python tool that predicts the lift and drag of a wing section almost instantly. A neural network learned from millions of XFoil runs.",
+  "benefit": "The author reports 8 to 1,000 times the speed of XFoil, with average drag within about 2% of XFoil's answer on hard cases.",
+  "use": "We could screen thousands of wing, tail and float-strut sections on a laptop before using slower tools.",
+  "catch": "It copies XFoil, including its mistakes, and always gives an answer. The author warns that optimisers can exploit its errors.",
+  "first_test": "Compare its drag curve with NASA's measured data for one section and record the misses.",
+  "evidence": "C",
+  "evidence_note": "Accuracy was checked by its author against XFoil, not against wind tunnel data.",
+  "rights": "open",
+  "rights_note": "MIT licence, stated on GitHub.",
+  "ready": "now",
+  "when": "design tool",
+  "problems": [],
+  "ai_or_printing": "ai",
+  "sources": [
+   {
+    "title": "NeuralFoil on GitHub",
+    "url": "https://github.com/peterdsharpe/NeuralFoil",
+    "opened": true
+   },
+   {
+    "title": "NeuralFoil paper",
+    "url": "https://arxiv.org/abs/2503.16323v1",
+    "opened": true
+   }
+  ],
+  "checker_note": "Paper and code page opened. Accuracy is against XFoil only: about 0.4% on simple cases and 2% on hard ones. MIT licence confirmed."
+ },
+ {
+  "id": "AIR-038",
+  "name": "ADflow and MACH-Aero shape optimisation",
+  "group": "Open design tools",
+  "what": "Free University of Michigan software that simulates airflow and works out which way to move every part of the surface to reduce drag.",
+  "benefit": "It handles hundreds of shape changes in one run. We found no published tunnel test of a complete wing optimised with it.",
+  "use": "Could smooth the joint between our wing, hull and booms, where hand shaping is hardest.",
+  "catch": "It is hard to install and too heavy for a baseline laptop. A computer-made shape can be good at one speed and poor at others.",
+  "first_test": "Run the published wing tutorial on a rented computer before trying our own shape.",
+  "evidence": "C",
+  "evidence_note": "Widely used in research. One paper checked its stall-shake limit against tunnel data, which we did not open.",
+  "rights": "open",
+  "rights_note": "ADflow is LGPL 2.1. Other parts of MACH-Aero have their own licences, not checked.",
+  "ready": "now",
+  "when": "design tool",
+  "problems": [
+   "P2"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "ADflow on GitHub",
+    "url": "https://github.com/mdolab/adflow",
+    "opened": true
+   },
+   {
+    "title": "MACH-Aero documentation",
+    "url": "https://mdolab-mach-aero.readthedocs-hosted.com/en/latest/machFramework/MACH-Aero.html",
+    "opened": true
+   }
+  ],
+  "checker_note": "Both pages opened. Free LGPL 2.1 licence confirmed. No wing test of a finished design was found, as the card says."
+ },
+ {
+  "id": "AIR-039",
+  "name": "AI that reads wool tufts in flight video",
+  "group": "Open design tools",
+  "what": "Tufts are short threads taped to the skin that show where air flows or separates. DLR taught a computer to find and trace them in flight video.",
+  "benefit": "It works without people outlining each thread by hand. The project pages give no accuracy figure compared with human readers.",
+  "use": "Thread and a camera would show us bad airflow on the ramp, booms and wing joints for very little money.",
+  "catch": "Tufts slightly disturb the air and get wet or tangled. Spray and glare will confuse the camera.",
+  "first_test": "Tape tufts to a model's tail, film one flight and count separated threads by hand first.",
+  "evidence": "C",
+  "evidence_note": "Shown by its developers on a helicopter and an uncrewed aircraft. We found no independent test.",
+  "rights": "open",
+  "rights_note": "The image set on Zenodo is listed as CC BY 4.0 and also shows an MIT licence. It is 1.2 GB.",
+  "ready": "now",
+  "when": "test aircraft",
+  "problems": [
+   "P2",
+   "P4"
+  ],
+  "ai_or_printing": "ai",
+  "sources": [
+   {
+    "title": "DLR: learning flow visualisations from tufts",
+    "url": "https://www.dlr.de/en/rm/media/videos/learning-fluid-flow-visualizations-from-in-flight-images-with-tufts",
+    "opened": true
+   },
+   {
+    "title": "Tuft image set on Zenodo",
+    "url": "https://zenodo.org/records/10539950",
+    "opened": true
+   }
+  ],
+  "checker_note": "Both pages opened. The image set is 1.2 GB and was not downloaded. No accuracy figure was found."
+ }
+]

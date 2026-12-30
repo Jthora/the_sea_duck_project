@@ -1,0 +1,349 @@
+[DOCUMENT]
+TITLE: Aircraft requirements
+PREFIX: AC-
+
+[GRAMMAR]
+ELEMENTS:
+- TAG: REQUIREMENT
+  FIELDS:
+  - TITLE: UID
+    TYPE: String
+    REQUIRED: True
+  - TITLE: STATUS
+    TYPE: SingleChoice(Proposed, Agreed, Verified)
+    REQUIRED: True
+  - TITLE: BASIS
+    TYPE: String
+    REQUIRED: True
+  - TITLE: VERIFICATION
+    TYPE: String
+    REQUIRED: True
+  - TITLE: OWNER
+    TYPE: String
+    REQUIRED: True
+  - TITLE: TITLE
+    TYPE: String
+    REQUIRED: True
+  - TITLE: STATEMENT
+    TYPE: String
+    REQUIRED: True
+  - TITLE: RATIONALE
+    TYPE: String
+    REQUIRED: False
+  RELATIONS:
+  - TYPE: Parent
+
+[TEXT]
+STATEMENT: >>>
+First draft, taken from the ten day-one rules in the certification research. All are Proposed. A qualified engineer must review them, and each needs a named owner.
+<<<
+
+[REQUIREMENT]
+UID: AC-1
+STATUS: Proposed
+BASIS: >>>
+docs/research/certification-path.md, section 11; 14 CFR 23.2005
+<<<
+VERIFICATION: >>>
+Weight sheet at every revision; weighing.
+<<<
+OWNER: Not assigned
+TITLE: Maximum takeoff weight
+STATEMENT: >>>
+Maximum takeoff weight shall not exceed 8,618 kg (19,000 lb). The target at first design freeze is 7,938 kg (17,500 lb).
+<<<
+RATIONALE: >>>
+One pound more moves the aircraft to the airliner rules. Weight will grow.
+<<<
+RELATIONS:
+- TYPE: Parent
+  VALUE: GOAL-1
+
+[REQUIREMENT]
+UID: AC-2
+STATUS: Proposed
+BASIS: >>>
+docs/research/certification-path.md, section 11; 14 CFR 110.2, 119.23, 125.1
+<<<
+VERIFICATION: >>>
+Weight sheet, using the definition in 14 CFR 110.2.
+<<<
+OWNER: Not assigned
+TITLE: Payload capacity
+STATEMENT: >>>
+A certified maximum zero fuel weight shall keep payload capacity below 2,722 kg (6,000 lb).
+<<<
+RATIONALE: >>>
+Reaching 6,000 lb can bring in heavier operating rules, even for an aid group.
+<<<
+RELATIONS:
+- TYPE: Parent
+  VALUE: GOAL-1
+- TYPE: Parent
+  VALUE: GOAL-4
+
+[REQUIREMENT]
+UID: AC-3
+STATUS: Proposed
+BASIS: >>>
+docs/research/certification-path.md, section 11; 14 CFR 23.2005
+<<<
+VERIFICATION: >>>
+Agreed certification basis.
+<<<
+OWNER: Not assigned
+TITLE: Certification level
+STATEMENT: >>>
+The design shall meet Part 23 normal category, Level 4.
+<<<
+RATIONALE: >>>
+Lets later versions carry medical teams and evacuees.
+<<<
+RELATIONS:
+- TYPE: Parent
+  VALUE: GOAL-1
+
+[REQUIREMENT]
+UID: AC-4
+STATUS: Proposed
+BASIS: >>>
+docs/research/certification-path.md, section 11; 14 CFR 23.2120(b)
+<<<
+VERIFICATION: >>>
+Performance analysis, then flight test, including a hot day.
+<<<
+OWNER: Not assigned
+TITLE: Climb after engine failure
+STATEMENT: >>>
+With one engine failed at maximum weight, the climb gradient shall be at least 2 percent at 400 ft, gear up, approach flaps.
+<<<
+RATIONALE: >>>
+Usually sets engine size.
+<<<
+RELATIONS:
+- TYPE: Parent
+  VALUE: GOAL-1
+
+[REQUIREMENT]
+UID: AC-5
+STATUS: Proposed
+BASIS: >>>
+docs/research/certification-path.md, section 11; 14 CFR 23.2310
+<<<
+VERIFICATION: >>>
+Volume from the 3D model, then a flotation test.
+<<<
+OWNER: Not assigned
+TITLE: Reserve buoyancy
+STATEMENT: >>>
+The hull shall provide at least 80 percent more buoyancy than needed to float maximum weight in fresh water.
+<<<
+RATIONALE: >>>
+Fixes hull volume early.
+<<<
+RELATIONS:
+- TYPE: Parent
+  VALUE: GOAL-1
+- TYPE: Parent
+  VALUE: GOAL-3
+
+[REQUIREMENT]
+UID: AC-6
+STATUS: Proposed
+BASIS: >>>
+docs/research/certification-path.md, section 11; 14 CFR 23.2310; former 23.755
+<<<
+VERIFICATION: >>>
+Flooding analysis, then a model test.
+<<<
+OWNER: Not assigned
+TITLE: Flooded compartments
+STATEMENT: >>>
+The aircraft shall stay afloat and upright with any two adjacent hull compartments flooded. The rear cargo opening shall be treated as a possible flooding path.
+<<<
+RATIONALE: >>>
+Sets bulkhead positions and the ramp sill height.
+<<<
+RELATIONS:
+- TYPE: Parent
+  VALUE: GOAL-1
+- TYPE: Parent
+  VALUE: GOAL-3
+
+[REQUIREMENT]
+UID: AC-7
+STATUS: Proposed
+BASIS: >>>
+docs/research/certification-path.md, section 11; 14 CFR 23.2210, 23.2220; former 23.521 to 23.537
+<<<
+VERIFICATION: >>>
+Load calculations, panel drop tests, instrumented landings.
+<<<
+OWNER: Not assigned
+TITLE: Water loads
+STATEMENT: >>>
+The hull, wing joints and boom roots shall carry the landing and takeoff loads for a stated wave height, landing speed and hull angle. These values are to be decided.
+<<<
+RATIONALE: >>>
+Local pressure can exceed average values. Skin and frames are sized separately.
+<<<
+RELATIONS:
+- TYPE: Parent
+  VALUE: GOAL-1
+- TYPE: Parent
+  VALUE: GOAL-3
+
+[REQUIREMENT]
+UID: AC-8
+STATUS: Proposed
+BASIS: >>>
+docs/research/certification-path.md, section 11; 14 CFR 23.2155, 23.2400(c); former 23.239
+<<<
+VERIFICATION: >>>
+Scale-model tank test, then flight test.
+<<<
+OWNER: Not assigned
+TITLE: Spray
+STATEMENT: >>>
+Spray shall not damage the propellers or engines, or block the pilots' view, during water takeoff, landing and taxi.
+<<<
+RATIONALE: >>>
+Drives engine height and hull shape.
+<<<
+RELATIONS:
+- TYPE: Parent
+  VALUE: GOAL-3
+
+[REQUIREMENT]
+UID: AC-9
+STATUS: Proposed
+BASIS: >>>
+docs/research/certification-path.md, section 11; 14 CFR 23.2240
+<<<
+VERIFICATION: >>>
+Damage analysis, joint tests, inspection trials.
+<<<
+OWNER: Not assigned
+TITLE: Tolerance to hidden damage
+STATEMENT: >>>
+No single hidden crack or failed joint shall cause loss of the aircraft. Every critical part shall be inspectable.
+<<<
+RATIONALE: >>>
+Most important where parts are printed.
+<<<
+RELATIONS:
+- TYPE: Parent
+  VALUE: GOAL-1
+- TYPE: Parent
+  VALUE: GOAL-6
+
+[REQUIREMENT]
+UID: AC-10
+STATUS: Proposed
+BASIS: >>>
+docs/research/certification-path.md, section 11; 14 CFR 23.2245
+<<<
+VERIFICATION: >>>
+Analysis, scaled flexible model, ground vibration test, flight flutter test.
+<<<
+OWNER: Not assigned
+TITLE: Freedom from flutter
+STATEMENT: >>>
+The wing, booms and tail shall be free from flutter and divergence throughout and sufficiently beyond the flight envelope, including after critical failures and with cargo and fuel full or empty.
+<<<
+RATIONALE: >>>
+Twin booms need full analysis; the old simplified method excludes this layout.
+<<<
+RELATIONS:
+- TYPE: Parent
+  VALUE: GOAL-1
+- TYPE: Parent
+  VALUE: GOAL-2
+
+[REQUIREMENT]
+UID: AC-11
+STATUS: Proposed
+BASIS: >>>
+docs/research/certification-path.md, section 11; README approach 3
+<<<
+VERIFICATION: >>>
+Supplier certificates.
+<<<
+OWNER: Not assigned
+TITLE: Certified engines and propellers
+STATEMENT: >>>
+The first aircraft shall use engines and propellers that already hold type certificates.
+<<<
+RATIONALE: >>>
+One big unknown at a time. Space is reserved for later propulsion.
+<<<
+RELATIONS:
+- TYPE: Parent
+  VALUE: GOAL-1
+
+[REQUIREMENT]
+UID: AC-12
+STATUS: Proposed
+BASIS: >>>
+docs/research/certification-path.md, section 11; 14 CFR 23.2510
+<<<
+VERIFICATION: >>>
+System safety assessment, simulator and flight test.
+<<<
+OWNER: Not assigned
+TITLE: Pilot authority
+STATEMENT: >>>
+The pilot shall always be able to override automation. No safety case shall depend on machine learning.
+<<<
+RATIONALE: >>>
+Autonomy is developed on separate test vehicles.
+<<<
+RELATIONS:
+- TYPE: Parent
+  VALUE: GOAL-1
+
+[REQUIREMENT]
+UID: AC-13
+STATUS: Proposed
+BASIS: >>>
+docs/research/certification-path.md, section 11; 14 CFR 23.2270; former 23.561 and 23.787
+<<<
+VERIFICATION: >>>
+Calculation, then a restraint test.
+<<<
+OWNER: Not assigned
+TITLE: Cargo restraint
+STATEMENT: >>>
+Cargo, floor and tie-downs shall protect the occupants under emergency landing loads. The starting value is 9 g forward.
+<<<
+RATIONALE: >>>
+A 1,000 kg vehicle pulls forward with about 88 kN at 9 g.
+<<<
+RELATIONS:
+- TYPE: Parent
+  VALUE: GOAL-1
+- TYPE: Parent
+  VALUE: GOAL-4
+
+[REQUIREMENT]
+UID: AC-14
+STATUS: Proposed
+BASIS: >>>
+docs/research/certification-path.md, section 11; 14 CFR 23.2315
+<<<
+VERIFICATION: >>>
+Flooding analysis and evacuation trial.
+<<<
+OWNER: Not assigned
+TITLE: Exits
+STATEMENT: >>>
+Usable exits shall remain above the waterline after likely flooding.
+<<<
+RATIONALE: >>>
+The rear ramp may be under water.
+<<<
+RELATIONS:
+- TYPE: Parent
+  VALUE: GOAL-1
+- TYPE: Parent
+  VALUE: GOAL-3

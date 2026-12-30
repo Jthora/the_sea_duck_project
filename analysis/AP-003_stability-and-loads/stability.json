@@ -1,0 +1,74 @@
+{
+  "geometry": {
+    "wing_area_m2": 61.0,
+    "average_chord_m": 2.71,
+    "chord_nose_from_bow_m": 7.57,
+    "tailplane_area_m2": 14.7,
+    "fins_area_m2": 12.6,
+    "tail_arm_m": 10.08,
+    "fin_arm_m": 10.29,
+    "horizontal_tail_volume": 0.9,
+    "vertical_tail_volume": 0.093
+  },
+  "neutral_point": {
+    "avl_no_hull_m": 9.65,
+    "avl_no_hull_pct_chord": 76.7,
+    "hull_shift_pct_chord": -14.4,
+    "with_hull_m": 9.25,
+    "with_hull_pct_chord": 62.3,
+    "change_with_twice_the_panels_pct_chord": 0.05
+  },
+  "balance_range": {
+    "rear_limit_5pct_margin_pct": 57.3,
+    "rear_limit_with_power_allowance_pct": 52.3,
+    "rear_limit_with_power_m": 8.98,
+    "front_limit_elevator_20deg_pct": -18.2,
+    "front_limit_m": 7.07,
+    "step_m": 8.82,
+    "step_pct_chord": 46.1
+  },
+  "lift_slope_per_rad": 5.58,
+  "yaw_stability": {
+    "avl_per_rad": 0.2149,
+    "hull_per_rad": -0.0846,
+    "total_per_rad": 0.1303,
+    "total_per_deg": 0.00227
+  },
+  "roll_from_sideslip_per_rad": -0.0796,
+  "rudder_power_per_deg": 0.00305,
+  "one_engine_stopped": {
+    "1.1 x stall, takeoff flap": {
+      "speed_kt": 73.8,
+      "thrust_kN": 11.8,
+      "yaw_coefficient": 0.0352,
+      "rudder_deg_wings_level": 13.6,
+      "rudder_deg_with_windmilling_propeller": 16.0
+    },
+    "1.3 x stall": {
+      "speed_kt": 87.2,
+      "thrust_kN": 10.7,
+      "yaw_coefficient": 0.0234,
+      "rudder_deg_wings_level": 9.0,
+      "rudder_deg_with_windmilling_propeller": 11.5
+    }
+  },
+  "slowest_speed_25deg_rudder_kt": 57.3,
+  "lift_coefficient_in_water_run_flap20": {
+    "wing set 0 deg": {
+      "3 deg nose-up": 1.06,
+      "5 deg nose-up": 1.26,
+      "7 deg nose-up": 1.46
+    },
+    "wing set 2 deg": {
+      "3 deg nose-up": 1.22,
+      "5 deg nose-up": 1.42,
+      "7 deg nose-up": 1.61
+    },
+    "wing set 4 deg": {
+      "3 deg nose-up": 1.38,
+      "5 deg nose-up": 1.57,
+      "7 deg nose-up": 1.76
+    }
+  },
+  "seconds": 22.3
+}

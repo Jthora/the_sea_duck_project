@@ -1,0 +1,1740 @@
+[
+ {
+  "id": "ENG-001",
+  "name": "Thunderstorm Generator",
+  "group": "Fuel-saver add-ons",
+  "what": "A nested-tube unit joined to an engine's exhaust and intake, with a water bubbler. Its inventor says it makes tiny balls of plasma, a hot electrically charged gas, that clean the exhaust and add energy.",
+  "benefit": "The inventor claims about twice the engine's energy output. A reader of posted spectrometer files found a CO2 peak about 4.5 times lower with the unit fitted. We found no test that weighed fuel at a measured load.",
+  "use": "None on the aircraft until the claim is tested. A small petrol generator makes a cheap and safe test bed.",
+  "catch": "Exhaust flow was not reported. By our reading, extra air in the sample would also lower CO2 and raise oxygen, so cleaner readings do not prove less fuel or less CO2.",
+  "first_test": "Run one generator at a fixed electrical load. Weigh the fuel, measure exhaust flow and oxygen, and swap the unit in and out over at least six blind runs.",
+  "evidence": "D",
+  "evidence_note": "Only maker claims, videos and partial data were found. Critics point to missing load, flow and fuel figures. We found no controlled test for or against it.",
+  "rights": "unknown",
+  "rights_note": "Patent application notes from 2022 were seen in search results, but no published patent number was found.",
+  "ready": "watch",
+  "when": "ground",
+  "problems": [],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Skeptoid 1019, critical review",
+    "url": "https://skeptoid.com/episodes/1019",
+    "opened": true
+   },
+   {
+    "title": "Comments on the posted control and active data",
+    "url": "https://remoteview.substack.com/p/thor-control-compared-with-active/comments",
+    "opened": true
+   },
+   {
+    "title": "Metabunk discussion of the test measurements",
+    "url": "https://www.metabunk.org/posts/334652/",
+    "opened": true
+   },
+   {
+    "title": "Inventor's own document",
+    "url": "https://static1.squarespace.com/static/63735cd7ea1d630935b81b96/t/6373cab4fde18779162e106d/1668532935591",
+    "opened": false
+   }
+  ],
+  "open_route": "Nothing worth copying until a gain is shown. First run a weighed-fuel, fixed-load test on a small generator. Water injection and heat recovery are older public routes. Needs a lawyer's check.",
+  "checker_note": "Three pages opened. The 4.5 times figure is from a reader who said flow still needed checking. A new search found no weighed-fuel test. The inventor's file was not opened."
+ },
+ {
+  "id": "ENG-002",
+  "name": "Pantone GEET fuel reactor",
+  "group": "Fuel-saver add-ons",
+  "what": "A steel rod inside a tube heated by the exhaust. Fuel vapour and water pass through it before the engine. Paul Pantone patented it in the 1990s and people still build it from free plans.",
+  "benefit": "Claimed to save fuel and clean exhaust. A 2017 student thesis from Ecuador measured about 80% less torque and power than the standard engine, though CO fell 96%. A search extract gave about 65% more fuel by mass, which we could not confirm.",
+  "use": "A useful lesson in testing: cleaner exhaust can come with far less power. It is not a candidate for the aircraft.",
+  "catch": "The thesis also reported 99% less CO2 while using more fuel. That does not add up unless the exhaust was diluted or fuel was lost, so its emission figures need care.",
+  "first_test": "Repeat the thesis on a small engine with weighed fuel, a brake to measure power and a carbon balance, which checks that all the carbon is accounted for.",
+  "evidence": "X",
+  "evidence_note": "The thesis contradicts the fuel claim. We saw its abstract in search results, not the full text. A 2001 engineer's study said very few claims had been verified.",
+  "rights": "expired",
+  "rights_note": "US 5,794,601, filed 16 May 1997. Google Patents dates checked; the normal 20 years ended in 2017.",
+  "ready": "watch",
+  "when": "ground",
+  "problems": [],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "GEET thesis record, 2017",
+    "url": "https://repositorioslatinoamericanos.uchile.cl/handle/2250/1063426",
+    "opened": false
+   },
+   {
+    "title": "ENSAIS engineer report, 2001",
+    "url": "https://www.econology.info/report-engineer-ENSAIS-engine-pantone/",
+    "opened": true
+   },
+   {
+    "title": "US 5,794,601",
+    "url": "https://patents.google.com/patent/US5794601A/en",
+    "opened": true
+   }
+  ],
+  "checker_note": "The thesis page would not load. Search text confirms the 80%, 96% and 99% figures, but not the 65% extra fuel. ENSAIS page opened: very few claims verified."
+ },
+ {
+  "id": "ENG-003",
+  "name": "On-board HHO (Brown's gas) kits",
+  "group": "Fuel-saver add-ons",
+  "what": "An electrolyser, which splits water with electricity, feeds a little hydrogen and oxygen into the engine's air. The engine's own alternator supplies the electricity.",
+  "benefit": "A 2026 Polish test saved about 4% diesel on average, but the electrolyser drew power equal to about 12% of the engine load. The authors judged the overall balance unfavourable.",
+  "use": "Do not fit it to save fuel. The same measuring method would suit any later test of adding hydrogen from a tank.",
+  "catch": "Many papers report savings but leave out the electricity used to make the gas. One energy study says small savings remain possible on very small engines.",
+  "first_test": "On a small generator, power the electrolyser from the generator itself and compare weighed fuel at equal useful output.",
+  "evidence": "X",
+  "evidence_note": "An independent bench test found a net loss. A separate theoretical study (Salerno) allows about 2.7% saving in some small diesel cases.",
+  "rights": "unknown",
+  "rights_note": "Many old kits and patents exist. None was checked.",
+  "ready": "watch",
+  "when": "ground",
+  "problems": [],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Assessment of Brown's gas in a diesel generator, 2026",
+    "url": "https://czasopisma.uwm.edu.pl/index.php/ts/article/download/12677/9122/57592",
+    "opened": true
+   },
+   {
+    "title": "Energy needs of on-board HHO, Salerno preprint",
+    "url": "https://www.iris.unisa.it/bitstream/11386/4720544/6/33%20Arsie%20Pre-print.pdf",
+    "opened": true
+   }
+  ],
+  "open_route": "Not needed, since the kits lose energy overall. For hydrogen from a tank, follow open studies such as ENG-025 instead. Needs a lawyer's check.",
+  "checker_note": "Both papers opened. The 4%, 12% and 2.7% figures match. Search also found a 2012 student thesis with a net loss and one positive report, so results are not unanimous."
+ },
+ {
+  "id": "ENG-004",
+  "name": "Fuel-line magnets",
+  "group": "Fuel-saver add-ons",
+  "what": "Magnets clamped around the fuel pipe. Sellers say they change the fuel so that it burns more completely. The Super FuelMAX was a well-known example.",
+  "benefit": "The maker claimed up to 27% better mileage. The US Environmental Protection Agency tested two cars before fitting, with the magnets, and after removal, and found no effect on fuel use or emissions.",
+  "use": "None as a fuel saver. The EPA report is a good short model for our own before, during and after tests.",
+  "catch": "The test covered one product on two petrol cars, so it does not rule out every electrical or magnetic fuel treatment.",
+  "first_test": "No test needed. Copy the EPA test order, including the final run with the device removed, for any device we do study.",
+  "evidence": "X",
+  "evidence_note": "A government laboratory ran repeated tests on two cars, before and after 2,500 km of driving, and found no benefit.",
+  "rights": "open",
+  "rights_note": "The EPA report is US government work. Patents on magnet products were not checked.",
+  "ready": "watch",
+  "when": "ground",
+  "problems": [],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "EPA analysis of Super FuelMAX, 2005",
+    "url": "https://www.epa.gov/sites/production/files/2016-10/documents/ftc_fuelmax_analysis1.pdf",
+    "opened": true
+   }
+  ],
+  "checker_note": "EPA report opened. The 27% claim, two cars, over 2,500 km of driving and no effect all match."
+ },
+ {
+  "id": "ENG-005",
+  "name": "EPA archive of fuel-saver tests",
+  "group": "Fuel-saver add-ons",
+  "what": "A public list of 92 US government reports on fuel-saving devices tested or evaluated from 1970 to 2005. It covers vapour injectors, ignition boxes, additives and more.",
+  "benefit": "It gives us ready-made test methods and decades of results. The FuelMAX report, for example, compares a 27% maker claim with repeated laboratory runs that showed no change.",
+  "use": "Use it as a screening list. Before spending on a device, check whether something similar was already tested.",
+  "catch": "The devices were for road vehicles, mostly with old carburettor engines. Results may not carry over to turbines.",
+  "first_test": "Read ten reports on the vapour and air-bleed devices and write a one-page test checklist for our own ground engine.",
+  "evidence": "A",
+  "evidence_note": "The programme used the same laboratory driving tests that certify cars. We opened the index and one report.",
+  "rights": "open",
+  "rights_note": "US government reports. The devices themselves may have been patented.",
+  "ready": "now",
+  "when": "ground",
+  "problems": [],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "EPA test reports for retrofit devices",
+    "url": "https://www.epa.gov/ve-certification/test-reports-aftermarket-retrofit-devices",
+    "opened": true
+   },
+   {
+    "title": "Example report: Super FuelMAX",
+    "url": "https://www.epa.gov/sites/production/files/2016-10/documents/ftc_fuelmax_analysis1.pdf",
+    "opened": true
+   }
+  ],
+  "checker_note": "Index and example report opened. We counted 92 report links, which matches the card."
+ },
+ {
+  "id": "ENG-006",
+  "name": "Electric-field fuel thinning",
+  "group": "Fuel-saver add-ons",
+  "what": "A charged section of fuel line puts a strong electric field through the fuel just before injection. The aim is to make the fuel flow more easily and spray as finer drops.",
+  "benefit": "The Temple University inventor reported 32 to 38 miles per gallon on the highway in one diesel car over six months, about 20% better. City driving gained 12 to 15%.",
+  "use": "Finer spray could help a small diesel generator on a test aircraft, if the effect proves real with jet fuel.",
+  "catch": "High voltage beside fuel needs careful safety design. RAND's 2007 review called the results for the licensee's related magnetic device mixed at best.",
+  "first_test": "Measure jet fuel viscosity and spray drop size with the field on and off in a university spray laboratory. No engine is needed.",
+  "evidence": "C",
+  "evidence_note": "One road car, reported by the inventor. No independent repeat was found. RAND reviewed a related magnetic device, not this exact one.",
+  "rights": "patented",
+  "rights_note": "US 9,316,184, Temple University, from a 2007 filing and granted in 2016. It normally ends in 2027, plus any extension. Claims not analysed.",
+  "ready": "watch",
+  "when": "test aircraft",
+  "problems": [],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Temple device report, 2008",
+    "url": "https://phys.org/news141566725.html",
+    "opened": true
+   },
+   {
+    "title": "RAND TR-313 on the licensee's device",
+    "url": "https://www.rand.org/pubs/technical_reports/TR313.html",
+    "opened": true
+   },
+   {
+    "title": "US 9,316,184: electric-field fuel treatment",
+    "url": "https://patentimages.storage.googleapis.com/1b/83/71/21232870821d31/US9316184.pdf",
+    "opened": true
+   }
+  ],
+  "open_route": "Leave out the electric field: warm the fuel with waste heat, or use finer or higher-pressure nozzles. Both also thin or break up the fuel. Needs a lawyer's check.",
+  "checker_note": "News page, RAND page and the patent opened. Figures match and come from the inventor. Rights changed from unknown to patented."
+ },
+ {
+  "id": "ENG-007",
+  "name": "Ferrous picrate fuel catalyst",
+  "group": "Fuel-saver add-ons",
+  "what": "An iron compound added to diesel in tiny amounts, about one part in 3,200 to 10,000. It is meant to help soot and fuel burn faster inside the cylinder.",
+  "benefit": "University of Western Australia engine tests found 2.1 to 2.7% less fuel per unit of work at full load and 6.7 to 26.2% less smoke. A later paper gave 3.3 to 4.2% at light load and 2.0 to 2.4% at heavy load.",
+  "use": "Possible small saving for diesel ground equipment, a diesel generator or a diesel-powered test aircraft.",
+  "catch": "A turbine already burns nearly all its fuel, so the gain may not carry over. Iron deposits and approval of the additive for aviation are open questions.",
+  "first_test": "Repeat the light-load test on a small diesel generator with weighed fuel and blind-labelled cans.",
+  "evidence": "C",
+  "evidence_note": "Peer-reviewed university bench tests, but one group whose programme was partly funded by the maker. No outside repeat was found.",
+  "rights": "expired",
+  "rights_note": "The basic recipe is in US 4,129,421, filed in 1977 and listed as expired. We saw this in search only. Newer recipes were not checked.",
+  "ready": "now",
+  "when": "ground",
+  "problems": [],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Zhu, Ma and Zhang, Energy, 2011",
+    "url": "https://ideas.repec.org/a/eee/energy/v36y2011i10p6004-6009.html",
+    "opened": true
+   },
+   {
+    "title": "Applied Energy paper, 2012",
+    "url": "https://ideas.repec.org/a/eee/appene/v91y2012i1p166-172.html",
+    "opened": true
+   }
+  ],
+  "open_route": "Use the recipe in the expired 1977 patent as older public work, and stay away from newer additive mixtures until they are checked. Needs a lawyer's check.",
+  "checker_note": "Both abstracts opened and match. Added the full light and heavy load ranges. Rights changed from unknown to expired for the basic recipe. No outside repeat found."
+ },
+ {
+  "id": "ENG-008",
+  "name": "Cerium oxide fuel additive",
+  "group": "Fuel-saver add-ons",
+  "what": "Particles of cerium oxide, a few billionths of a metre across, are mixed into diesel at about 5 parts per million. They carry oxygen and help burn off soot.",
+  "benefit": "UK bus operator Stagecoach reported about 5% less fuel in 1,000 buses, with 500 others for comparison, during 2003 and 2004. The maker claimed up to 15% less soot.",
+  "use": "Mostly a lesson for ground vehicles and diesel generators. Not recommended for a cabin or cargo aircraft yet.",
+  "catch": "The metal leaves in the exhaust as very fine particles, and US regulators raised health concerns.",
+  "first_test": "Read the bus trial method first. If it holds up, compare weighed fuel in one ground generator with exhaust filtering.",
+  "evidence": "C",
+  "evidence_note": "Reported by a customer and the maker. We found no published independent fuel test, and an Italian trial's result was disputed.",
+  "rights": "unknown",
+  "rights_note": "Sold as Envirox. Patents were not checked.",
+  "ready": "watch",
+  "when": "ground",
+  "problems": [],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "MIT Technology Review, 2006",
+    "url": "https://www.technologyreview.com/2006/08/28/228325/cleaning-up-combustion/amp/",
+    "opened": true
+   }
+  ],
+  "open_route": "Leave out the metal particles: a particle filter or a cleaner low-soot fuel (ENG-046) cuts soot without adding metal to the exhaust. Needs a lawyer's check.",
+  "checker_note": "Article opened. Added the comparison group. A search extract says the Italian test firm disputed the maker's reading of its 2008 trial, but that page did not load."
+ },
+ {
+  "id": "ENG-009",
+  "name": "Water mixed into diesel fuel",
+  "group": "Water and steam",
+  "what": "Fine water droplets are held in diesel by a soap-like additive. The water cools the flame and may help break up fuel drops as it boils.",
+  "benefit": "A review of many engine tests found NOx, a smog-forming gas, down about 9 to 37% in several studies, and soot down 20 to 94%. Fuel-use results disagreed.",
+  "use": "Could clean up a diesel generator or a diesel engine on the ground or on a test aircraft.",
+  "catch": "Water can separate, freeze or corrode parts. One study saw NOx rise 24% at high injection pressure, and some saw higher fuel use.",
+  "first_test": "Run a small diesel at fixed load on 0, 5 and 10% water. Weigh the diesel alone and measure NOx and smoke.",
+  "evidence": "B",
+  "evidence_note": "Several independent teams measured lower NOx and soot. The fuel saving is not settled.",
+  "rights": "mixed",
+  "rights_note": "Making simple mixtures is old. Commercial additive recipes may be patented and were not checked.",
+  "ready": "now",
+  "when": "ground",
+  "problems": [],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Review of water-in-diesel fuel, 2014",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3916022",
+    "opened": true
+   }
+  ],
+  "open_route": "Leave out the special additive: spray plain water into the intake air or cylinder, an old public method that also lowers NOx. Needs a lawyer's check.",
+  "checker_note": "Review opened. The 37% and 94% best cases and the 24% rise in NOx at high pressure match."
+ },
+ {
+  "id": "ENG-010",
+  "name": "Water injection for takeoff",
+  "group": "Water and steam",
+  "what": "Water, often with methanol, is sprayed into a turbine for a short time. It cools the air and lets the engine make more power, or the same power at a lower temperature.",
+  "benefit": "The J33 jet gained 17% thrust at sea level. A Boeing and NASA study estimated 47% less NOx and turbine inlet temperature up to 436 F (242 C) lower, using water misted into the inlet.",
+  "use": "P9: extra power for the few minutes when hull drag peaks. The aircraft could carry the water only when hot weather or a heavy load calls for it.",
+  "catch": "It needs very pure water, not sea water. Tanks add weight, water can freeze, and only engine models approved for it may use it.",
+  "first_test": "Ask which certified engines in our power class have an approved water kit, then add takeoff boost and tank weight to the sizing tool.",
+  "evidence": "A",
+  "evidence_note": "Used in service on older aircraft. Honeywell lists water-methanol equipment for its TPE331 turboprop. NOx and temperature figures are estimates.",
+  "rights": "open",
+  "rights_note": "The NASA report is public. Kits for a given engine belong to their makers and were not checked.",
+  "ready": "now",
+  "when": "first aircraft",
+  "problems": [
+   "P9"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Water misting and injection, NASA",
+    "url": "https://ntrs.nasa.gov/citations/20040035576",
+    "opened": true
+   },
+   {
+    "title": "Water injection in engines",
+    "url": "https://en.wikipedia.org/wiki/Water_injection_(engine)",
+    "opened": true
+   },
+   {
+    "title": "Flight article on the 747 study",
+    "url": "https://www.flightglobal.com/water-injection-makes-new-splash/56423.article",
+    "opened": true
+   },
+   {
+    "title": "Honeywell TPE331 turboprop",
+    "url": "https://aerospace.honeywell.com/us/en/products-and-services/products/power-and-propulsion/engines/turboprop-engines/tpe331-turboprop-engine",
+    "opened": true
+   }
+  ],
+  "checker_note": "All sources opened and figures match. Added the TPE331 turboprop, which is close to our engine class and offers this from its maker."
+ },
+ {
+  "id": "ENG-011",
+  "name": "Water-enhanced turbofan (WET)",
+  "group": "Water and steam",
+  "what": "Exhaust heat boils water, the steam goes back into the burner, and a condenser recovers the water from the exhaust for reuse. MTU and German research institutes are developing it.",
+  "benefit": "The aim is better efficiency with less NOx and fewer contrails. The pages we read give no measured fuel figure. A test rig is being built from a Rolls-Royce M250 helicopter engine.",
+  "use": "Watch the M250 rig closely, because that engine is nearer our size than an airliner engine.",
+  "catch": "A boiler and condenser add weight and drag, and salty air could foul them.",
+  "first_test": "Make a one-page heat and weight balance for a 600 kW turboprop with a boiler and condenser, using public data.",
+  "evidence": "C",
+  "evidence_note": "Developer project with rigs under construction. No measured engine result was found.",
+  "rights": "unknown",
+  "rights_note": "Developed by MTU. We found no patent number, so patents are likely but not confirmed.",
+  "ready": "later",
+  "when": "later aircraft",
+  "problems": [
+   "P10"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "DLR news on the WET engine, 2024",
+    "url": "https://www.dlr.de/en/vt/latest/news/six-institutes-join-forces-to-improve-the-wet-engine-concept",
+    "opened": true
+   },
+   {
+    "title": "Clean Aviation SWITCH project",
+    "url": "https://www.airbus.com/en/newsroom/press-releases/2022-11-clean-aviation-switch-project-to-advance-hybrid-electric-and-water",
+    "opened": true
+   }
+  ],
+  "open_route": "Start from the expired Cheng steam cycle (ENG-012), which already puts exhaust-made steam in the burner. The water recovery step would need our own design. Needs a lawyer's check.",
+  "checker_note": "Both pages opened. No measured fuel figure exists yet. Rights changed from patented to unknown, because that label was only an assumption."
+ },
+ {
+  "id": "ENG-012",
+  "name": "Cheng steam-injected turbine cycle",
+  "group": "Water and steam",
+  "what": "Turbine exhaust makes steam, which is pushed back into the same turbine. It needs no separate steam turbine. Dah Yu Cheng patented it in the 1970s.",
+  "benefit": "The engine maker's 1983 tests on an Allison 501-KB showed about 30% better thermal efficiency and about 60% more power, with no hotter turbine inlet. A magazine lists 28% rising to 40% efficiency for a similar plant.",
+  "use": "Best for shore power at a base. It also gives an expired, fully described starting point for thinking about steam in aircraft engines.",
+  "catch": "It uses a steady supply of very pure water and a heavy boiler, which suits the ground far better than flight.",
+  "first_test": "Model the cycle in open software using the 1983 results as the check, then size the water needed for one flight hour.",
+  "evidence": "A",
+  "evidence_note": "In regular use in power plants since 1984. The efficiency figures come from the engine maker and a trade magazine.",
+  "rights": "expired",
+  "rights_note": "US 4,128,994, filed 14 July 1976 and listed as expired. Later improvement patents exist and were not all checked.",
+  "ready": "now",
+  "when": "ground",
+  "problems": [],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Test results, 1983 conference paper",
+    "url": "https://www.osti.gov/scitech/biblio/5416843",
+    "opened": true
+   },
+   {
+    "title": "US 4,128,994",
+    "url": "https://patents.google.com/patent/US4128994A/en",
+    "opened": true
+   },
+   {
+    "title": "US 5,233,826, later version",
+    "url": "https://patents.google.com/patent/US5233826",
+    "opened": false
+   },
+   {
+    "title": "POWER magazine on the Cheng cycle",
+    "url": "https://www.powermag.com/cheng-cycle-flirts-with-2-ppm-nox-and-co/",
+    "opened": true
+   }
+  ],
+  "checker_note": "Test summary and a power industry article opened. Grade raised from C to A, because such plants have run since 1984. Patent date confirmed by search."
+ },
+ {
+  "id": "ENG-013",
+  "name": "Recuperated turboshaft engine",
+  "group": "Exhaust energy recovery",
+  "what": "A recuperator is a heat exchanger that uses hot exhaust to warm air before it reaches the burner, so less fuel is needed. Allison flew one on a small YOH-6A helicopter.",
+  "benefit": "A later US design study calculated 22% less fuel per horsepower-hour at 60% power than a simple engine. It also expected the engine to weigh 50 to 60% more.",
+  "use": "Later aircraft that cruise at part power, or a 100 to 300 kW generator in a hybrid. The gain is largest when the engine is throttled back.",
+  "catch": "Extra weight, cost and cracks from heating and cooling. Salt could block the narrow passages.",
+  "first_test": "Put a small printed exchanger in the exhaust of a used turbine, spray salt water and track pressure loss for 20 hours.",
+  "evidence": "C",
+  "evidence_note": "The helicopter flew, but the 22% figure is a design calculation. We did not open the flight-test report.",
+  "rights": "open",
+  "rights_note": "The NASA-hosted study is public. The 1960s patents should have expired but were not checked one by one.",
+  "ready": "later",
+  "when": "later aircraft",
+  "problems": [
+   "P1",
+   "P10"
+  ],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "US regenerative turboshaft study, 1977",
+    "url": "https://ntrs.nasa.gov/api/citations/19770011211/downloads/19770011211.pdf",
+    "opened": true
+   },
+   {
+    "title": "Recuperated aeroengines, early history",
+    "url": "https://www.emeraldinsight.com/insight/content/doi/10.1108/00022660810859364/full/html",
+    "opened": false
+   }
+  ],
+  "checker_note": "1977 study opened. The 22% at 60% power and the 50 to 60% weight increase match. The history paper blocked us."
+ },
+ {
+  "id": "ENG-014",
+  "name": "Printed gyroid heat exchangers",
+  "group": "Exhaust energy recovery",
+  "what": "Metal heat exchangers printed as a smooth maze of curved walls, called a gyroid. Two fluids pass close together without mixing, and no brazed joints are needed.",
+  "benefit": "Printed 316L steel samples for small gas turbines passed on 63.5 to 71% of the available heat, and a second shape reached 72.8%. Heat transfer beat a standard etched-plate design, but friction was much higher.",
+  "use": "Oil coolers, fuel-cell cooling, warming hydrogen and a future recuperator. Also a good first metal printing project.",
+  "catch": "Measured pressure loss was 50 to 70% above the simulation because printed walls are rough. Trapped powder and salt fouling are risks.",
+  "first_test": "Print one palm-sized sample, measure heat and pressure loss with warm water and air, and compare with the paper.",
+  "evidence": "C",
+  "evidence_note": "One research team built and measured two samples, at low temperature and small scale.",
+  "rights": "open",
+  "rights_note": "The article is CC BY 4.0. Gyroid shapes are old mathematics, but some uses may be patented.",
+  "ready": "soon",
+  "when": "test aircraft",
+  "problems": [
+   "P8",
+   "P10"
+  ],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "Printed exchangers for micro gas turbines, 2025",
+    "url": "https://www.mdpi.com/2226-4310/12/5/416",
+    "opened": true
+   }
+  ],
+  "checker_note": "Paper opened. The old range of 64 to 73% mixed two shapes, so the gyroid and the diamond-like shape are now separate. The 50 to 70% extra pressure loss matches."
+ },
+ {
+  "id": "ENG-015",
+  "name": "Fuel-driven waste heat cycle",
+  "group": "Exhaust energy recovery",
+  "what": "A small closed loop boils a liquid with exhaust heat, spins a tiny turbine and makes electricity. This Greek study uses the aircraft's own jet fuel as the working liquid to save weight.",
+  "benefit": "Calculated up to 50 kW extra from a 1,000 hp class turboprop, a 10.1% better engine thermal efficiency. The exchanger was put at about 3% of engine weight, or 5 kg.",
+  "use": "Could feed electrical systems or a small propeller motor in cruise without loading the engine.",
+  "catch": "Hot fuel vapour beside the exhaust is a serious fire hazard. The study assumes an ideal turbine and pump, so real gains would be lower.",
+  "first_test": "Repeat the paper's sums with realistic pump and turbine losses, exhaust back-pressure and a safer fluid.",
+  "evidence": "C",
+  "evidence_note": "A single computer study with ideal parts. Nothing was built.",
+  "rights": "open",
+  "rights_note": "Open-access article under CC BY 4.0.",
+  "ready": "later",
+  "when": "later aircraft",
+  "problems": [
+   "P10"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Organic Rankine cycle for turboprops, 2021",
+    "url": "https://www.cambridge.org/core/product/A8766E4C75EAF040D535CC7163827E9A/core-reader",
+    "opened": true
+   },
+   {
+    "title": "TU Delft turboshaft study",
+    "url": "https://repository.tudelft.nl/record/uuid:3eca4e81-1449-4cce-8e6c-cf8d2929d6ea",
+    "opened": true
+   }
+  ],
+  "checker_note": "Study opened. The 50 kW, 10.1% and 3% weight figures match. All are calculated with ideal parts. Licence confirmed as CC BY 4.0."
+ },
+ {
+  "id": "ENG-016",
+  "name": "Thermoelectric exhaust generators",
+  "group": "Exhaust energy recovery",
+  "what": "Solid plates that make electricity when one side is hot and the other cool. They have no moving parts. A European project tried to power a helicopter engine's controls this way.",
+  "benefit": "The THETAGEN team could not design a working demonstrator. It was allowed to use at most 10% of the exhaust gas, and that was enough only near full power.",
+  "use": "At most a small backup supply for sensors. A useful warning before anyone proposes covering the exhaust with plates.",
+  "catch": "Low efficiency, extra weight and no dependable cold side at every speed and power setting.",
+  "first_test": "Fix one commercial module to a generator exhaust and record watts, weight and temperature at three loads.",
+  "evidence": "C",
+  "evidence_note": "A negative result published by the project's own team. It covers one engine and one set of requirements.",
+  "rights": "unknown",
+  "rights_note": "The project report is public. Rights in the design were not checked.",
+  "ready": "watch",
+  "when": "test aircraft",
+  "problems": [],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "THETAGEN final report",
+    "url": "https://cordis.europa.eu/project/id/255853/reporting",
+    "opened": true
+   }
+  ],
+  "open_route": "Thermoelectric plates are sold as ordinary parts and the principle is over a century old. Mount standard plates in our own frame. Needs a lawyer's check.",
+  "checker_note": "Report opened. The failed demonstrator and the 10% gas limit match. It is a useful negative result."
+ },
+ {
+  "id": "ENG-017",
+  "name": "Turbo-compound piston engine",
+  "group": "Exhaust energy recovery",
+  "what": "Small turbines in the exhaust of a piston engine feed power back to the crankshaft. The Wright R-3350 used three of them on airliners in the 1950s.",
+  "benefit": "It gained about 550 hp at takeoff and 240 hp in cruise over a similar engine without it, for about 500 lb. Cruise fuel use could be as low as 0.40 lb per horsepower-hour.",
+  "use": "A proven idea for a future diesel version. An electric generator on the exhaust turbine would now avoid the gear link to the crankshaft.",
+  "catch": "The FAA issued eight safety orders on these engines from 1954 to 1960, some about the recovery turbines. Complexity was a real cost.",
+  "first_test": "Estimate the exhaust energy left after the turbocharger of a certified aircraft diesel, using its data sheet.",
+  "evidence": "A",
+  "evidence_note": "Used for years on airliners and military aircraft. The figures come from an engine history article.",
+  "rights": "expired",
+  "rights_note": "1940s and 1950s technology, so original patents are long past 20 years. Modern electric versions were not checked.",
+  "ready": "later",
+  "when": "later aircraft",
+  "problems": [
+   "P9"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Curtiss-Wright turbo-compound history",
+    "url": "https://enginehistory.org/Piston/Wright/Kuhns/CurtissWrightTC18/TurboCompounds.shtml",
+    "opened": true
+   }
+  ],
+  "checker_note": "History article opened. The power gains, weight, fuel use and eight safety orders all match."
+ },
+ {
+  "id": "ENG-018",
+  "name": "Piston core inside a turbine engine",
+  "group": "Exhaust energy recovery",
+  "what": "Pistons do the highest-pressure burning and a turbine uses what is left. The Napier Nomad ran in the 1950s, and German researchers now study the idea as a composite cycle engine.",
+  "benefit": "The Nomad II was listed at 0.327 lb per horsepower-hour. A modern study predicts 15.6% less fuel than a comparable turbofan.",
+  "use": "A long-range engine for a later, larger member of the family.",
+  "catch": "Heavy: the Nomad II weighed 1,620 kg for 3,135 hp and was cancelled in 1955. The modern version exists only as studies.",
+  "first_test": "Put the Nomad's fuel use and weight in our sizing tool and find the trip length where the extra weight pays for itself.",
+  "evidence": "C",
+  "evidence_note": "The Nomad ran on test stands. The 15.6% saving is a study result, not a measurement.",
+  "rights": "mixed",
+  "rights_note": "The study is CC BY 4.0 and 1950s patents have expired. Patents on the modern concept were not checked.",
+  "ready": "watch",
+  "when": "later aircraft",
+  "problems": [
+   "P1"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Composite cycle and recuperation study",
+    "url": "https://zenodo.org/record/1489114",
+    "opened": true
+   },
+   {
+    "title": "Napier Nomad",
+    "url": "https://en.wikipedia.org/wiki/Napier_Nomad",
+    "opened": true
+   }
+  ],
+  "open_route": "Use the 1950s Nomad layout and other expired engine patents as the base, and search the modern composite-cycle patents before adding newer features. Needs a lawyer's check.",
+  "checker_note": "Both pages opened. The 15.6% is a study result. The Nomad's 0.327 fuel figure and 1955 cancellation match."
+ },
+ {
+  "id": "ENG-019",
+  "name": "Rearward exhaust stacks for thrust",
+  "group": "Exhaust energy recovery",
+  "what": "Exhaust pipes shaped and pointed backwards so the leaving gas pushes the aircraft. NACA, the forerunner of NASA, worked out how to size them in the 1940s.",
+  "benefit": "Flight tests on an XP-41 fighter gained up to 18 mph at 20,000 ft compared with a single collector pipe. The engine also made slightly more power and ran cooler.",
+  "use": "Shape the nacelle exhaust for thrust while keeping soot and hot gas off the wing and tail booms. It costs little weight.",
+  "catch": "The gain was on a fast piston fighter. A slow turboprop has less to gain, and a small outlet can cost shaft power.",
+  "first_test": "Take exhaust flow and temperature from an engine manual and calculate thrust against lost shaft power for five outlet sizes.",
+  "evidence": "B",
+  "evidence_note": "Measured in flight by a government laboratory. It has not been measured for our type of aircraft.",
+  "rights": "open",
+  "rights_note": "NASA marks the report as US government work with public use permitted.",
+  "ready": "now",
+  "when": "first aircraft",
+  "problems": [
+   "P9"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "NACA XP-41 exhaust stack flight tests, 1940",
+    "url": "https://ntrs.nasa.gov/citations/20090014185",
+    "opened": true
+   }
+  ],
+  "checker_note": "NACA record opened. The 18 mph gain at 20,000 ft matches. It was measured on a fast fighter."
+ },
+ {
+  "id": "ENG-020",
+  "name": "Rotating detonation burner",
+  "group": "New ways to burn fuel",
+  "what": "A wave of supersonic burning races around a ring-shaped chamber. In theory it raises pressure as it burns, so the engine gets more work from the same fuel.",
+  "benefit": "The US Air Force ran a complete T63 helicopter engine with this burner on hydrogen gas. Earlier work reported little harm to the turbine. We found no published fuel saving for a complete engine.",
+  "use": "Watch for later generators or hydrogen turbines. NASA's printed copper rocket version shows that printing suits the shape.",
+  "catch": "It is loud, hot and shakes hard, and most tests burn hydrogen. Losses in the inlet can cancel the pressure gain.",
+  "first_test": "Calculate ideal and realistic gains for a small turboprop in open cycle software. Do not build one.",
+  "evidence": "C",
+  "evidence_note": "Developer tests only. The turbine finding is from an abstract, and no measured engine fuel saving was found.",
+  "rights": "mixed",
+  "rights_note": "Government papers are public. Company patents exist and were not checked.",
+  "ready": "watch",
+  "when": "later aircraft",
+  "problems": [
+   "P10"
+  ],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "Air Force T63 burner abstract",
+    "url": "https://asme-turboexpo.secure-platform.com/a/solicitations/223/sessiongallery/15687/application/122373",
+    "opened": true
+   },
+   {
+    "title": "NASA printed detonation rocket engine",
+    "url": "https://www.nasa.gov/centers/marshall/feature/nasa-validates-revolutionary-propulsion-design-for-deep-space-missions",
+    "opened": true
+   }
+  ],
+  "open_route": "The basic burner has been in public papers since the 1950s. Build from government reports, and leave out company inlet and cooling details until checked. Needs a lawyer's check.",
+  "checker_note": "Both pages opened. The Air Force work is further along than the card said, with the burner built into a running engine. Still no fuel figure."
+ },
+ {
+  "id": "ENG-021",
+  "name": "Wave rotor topping stage",
+  "group": "New ways to burn fuel",
+  "what": "A spinning drum of open channels sits between compressor and turbine. Pressure waves inside it squeeze fresh air with hot gas, adding a stage that never gets as hot as the gas.",
+  "benefit": "NASA calculated about 15 to 23% less fuel and 23 to 41% more power for wave-engine versions of a 576 hp turboshaft, at the same turbine inlet temperature.",
+  "use": "It targets engines of almost our size, where ordinary improvements are hardest. A research topic for a university partner.",
+  "catch": "Sealing the drum ends and joining it to an engine are hard. A planned Allison 250 demonstrator left no fuel result that we could find.",
+  "first_test": "Repeat NASA's one-dimensional wave calculation in open code and match one published case before changing anything.",
+  "evidence": "C",
+  "evidence_note": "NASA calculations for a real engine size. No engine test was found.",
+  "rights": "open",
+  "rights_note": "NASA marks the paper as US government work with public use permitted. Related patents were not checked.",
+  "ready": "watch",
+  "when": "later aircraft",
+  "problems": [
+   "P9"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Wave Engine Topping Cycle Assessment",
+    "url": "https://ntrs.nasa.gov/citations/19970010414",
+    "opened": true
+   },
+   {
+    "title": "Wave-rotor-topped turboshaft simulation",
+    "url": "https://ntrs.nasa.gov/citations/20000018016",
+    "opened": true
+   }
+  ],
+  "checker_note": "Full NASA paper opened: 14.9 to 23.1% less fuel and 23.1 to 41.2% more power, all calculated. The second NASA paper is also only a preliminary design."
+ },
+ {
+  "id": "ENG-022",
+  "name": "Pulsed plasma flame holding",
+  "group": "New ways to burn fuel",
+  "what": "Very short high-voltage pulses, billionths of a second long, make sparks in the burner. They keep a weak, cool flame alight that would otherwise blow out.",
+  "benefit": "French laboratory work held flames of up to 100 kW using less than 0.2% of the flame's power. A search extract said NOx was also lower, which we could not confirm. The fuel was methane.",
+  "use": "More dependable relighting in heavy spray, and cleaner burning at low power, especially for an engine that has been resting in cruise.",
+  "catch": "Tests were at normal air pressure with gas fuel. Electrode wear, radio interference and jet fuel at pressure remain open.",
+  "first_test": "Ask a university burner laboratory for relight data with jet fuel spray, water mist and cold air.",
+  "evidence": "C",
+  "evidence_note": "Several papers from one research group. We opened one record; the other blocked us.",
+  "rights": "unknown",
+  "rights_note": "Research papers found; patents and licence terms were not checked.",
+  "ready": "later",
+  "when": "later aircraft",
+  "problems": [
+   "P6"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Blanchard and others, 2023",
+    "url": "https://doaj.org/article/621312d343274d429b006dbb28686098",
+    "opened": false
+   },
+   {
+    "title": "Lean flame stabilization, HAL record",
+    "url": "https://hal-centralesupelec.archives-ouvertes.fr/hal-03966404",
+    "opened": true
+   }
+  ],
+  "open_route": "Leave out the plasma: a small pilot flame or a standard high-energy igniter also keeps a weak flame alight. Both are old public methods. Needs a lawyer's check.",
+  "checker_note": "One record opened. The 100 kW and 0.2% figures match. The lower NOx claim is not on that page, so the card now says it is unconfirmed."
+ },
+ {
+  "id": "ENG-023",
+  "name": "Catalytic burner (Xonon)",
+  "group": "New ways to burn fuel",
+  "what": "Fuel and air react on a coated metal surface instead of in an open flame. The gas stays cool enough that almost no NOx forms.",
+  "benefit": "An EPA-backed field test on a 1.5 MW Kawasaki turbine measured 1.13 parts per million NOx and 1.36 of carbon monoxide at full load. The burner had already run over 4,000 hours.",
+  "use": "Clean shore power or a clean ground generator. It also shows what very low NOx looks like on a small turbine.",
+  "catch": "Proven on natural gas at full load only. Jet fuel, salt, sulphur and quick power changes could harm the catalyst.",
+  "first_test": "Test catalyst samples in a jet fuel vapour stream with a little salt and measure how fast they lose activity.",
+  "evidence": "B",
+  "evidence_note": "Independently verified under an EPA programme in 2000. It measured emissions, not a fuel saving.",
+  "rights": "unknown",
+  "rights_note": "Originally Catalytica Energy Systems. Patents from the 1990s may have expired but were not checked.",
+  "ready": "later",
+  "when": "ground",
+  "problems": [],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "EPA verification statement for Xonon",
+    "url": "https://archive.epa.gov/research/nrmrl/archive-etv/web/pdf/05_vs_xonon.pdf",
+    "opened": true
+   }
+  ],
+  "open_route": "Use older published lean-burn methods, which leave out the catalyst, or base the design on the 1990s catalyst patents once their expiry is confirmed. Needs a lawyer's check.",
+  "checker_note": "EPA statement opened. The 1.13 and 1.36 parts per million and the running time of over 4,000 hours match."
+ },
+ {
+  "id": "ENG-024",
+  "name": "Flameless jet burner for liquid fuel",
+  "group": "New ways to burn fuel",
+  "what": "Fast jets of fuel and air pull hot burnt gas back into the mixture. The reaction spreads through the chamber, with no hot flame front. DLR in Germany calls it FLOX.",
+  "benefit": "One paper reported 5 to 7 parts per million NOx for a liquid-fuel burner built for a 30 kW Capstone turbine and tested at normal air pressure.",
+  "use": "A clean, fuel-flexible small generator for a hybrid test aircraft or a remote base.",
+  "catch": "An EU project summary says the idea had not been explored for aircraft turbines on kerosene. Starting and low-power running are harder.",
+  "first_test": "Look for the final report of DLR's liquid-fuel project, which ended in December 2025, and list the fuels tested.",
+  "evidence": "C",
+  "evidence_note": "Developer tests on a laboratory rig. We read the figure in a search abstract, not in the paper.",
+  "rights": "unknown",
+  "rights_note": "FLOX is a registered name. Patents and licences were not checked.",
+  "ready": "later",
+  "when": "ground",
+  "problems": [],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "DLR MikroliqFLOX project",
+    "url": "https://www.dlr.de/en/research-and-transfer/projects-and-missions/mikroliqflox",
+    "opened": true
+   },
+   {
+    "title": "Liquid FLOX burner paper",
+    "url": "https://core.ac.uk/download/483448151.pdf",
+    "opened": false
+   }
+  ],
+  "open_route": "Flameless burning has been in public papers since about 1990. Design our own jet layout from them, and do not use the FLOX name. Needs a lawyer's check.",
+  "checker_note": "DLR project page opened. The paper blocked us, so the 5 to 7 parts per million figure is not confirmed by the checker."
+ },
+ {
+  "id": "ENG-025",
+  "name": "Adding tank hydrogen to a kerosene turbine",
+  "group": "New ways to burn fuel",
+  "what": "Hydrogen from a tank is burned together with kerosene in the same turbine. Polish researchers tried it on a small GTM400 jet engine.",
+  "benefit": "At the higher speed, hydrogen gave 28.7% of the fuel energy, kerosene flow fell 33% and exhaust CO2 fell about 15%. NOx rose 58%.",
+  "use": "A step towards the hydrogen trip and kerosene reserve plan. It can be learned on an uncrewed aircraft engine.",
+  "catch": "This swaps one fuel for another. It does not show a large efficiency gain, and the hotter flame made more NOx and hotter exhaust.",
+  "first_test": "Repeat on a small jet engine at a university test stand, adding a water mist to see whether NOx can be brought back down.",
+  "evidence": "C",
+  "evidence_note": "Measured by one university team on one small engine.",
+  "rights": "open",
+  "rights_note": "The article is CC BY 4.0. Engine changes would need the maker's agreement.",
+  "ready": "soon",
+  "when": "test aircraft",
+  "problems": [
+   "P10"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Hydrogen and kerosene co-combustion, 2024",
+    "url": "https://mdpi.com/1996-1073/17/21/5397",
+    "opened": true
+   }
+  ],
+  "checker_note": "Paper opened. The 28.7%, 33%, 15% and 58% figures match. Licence confirmed as CC BY."
+ },
+ {
+  "id": "ENG-026",
+  "name": "GE Catalyst turboprop",
+  "group": "Printed and ceramic parts",
+  "what": "A new certified turboprop that starts at about 1,200 to 1,400 shaft horsepower. Printing replaced 855 ordinary parts with 12, and one computer controls both the engine and propeller.",
+  "benefit": "The maker claims up to 18% less fuel and up to 10% more cruise power than rivals in its class. The FAA certified the engine in early 2025.",
+  "use": "A main candidate for the first aircraft, and strong proof that printed metal parts can pass engine certification.",
+  "catch": "The fuel figure is the maker's own. Fit for a twin-engine seaplane, salt exposure and price are not established.",
+  "first_test": "Ask for the installation manual through the project owner, then compare fuel for our trip with a PT6A in the sizing tool.",
+  "evidence": "C",
+  "evidence_note": "The engine is certified, but the fuel saving is a maker's claim. No independent fuel test was found.",
+  "rights": "unknown",
+  "rights_note": "Commercial GE Aerospace product. We did not find or check patent numbers.",
+  "ready": "soon",
+  "when": "first aircraft",
+  "problems": [
+   "P8",
+   "P9"
+  ],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "3DPrint on Catalyst certification",
+    "url": "https://3dprint.com/316685/dcatalyst-engine-gets-faa-aprovals/",
+    "opened": true
+   },
+   {
+    "title": "AOPA on Catalyst certification",
+    "url": "https://www.aopa.org/news-and-media/all-news/2025/march/06/ge-catalyst-engine-certified",
+    "opened": true
+   },
+   {
+    "title": "AIN: Catalyst gets FAA approval",
+    "url": "https://www.ainonline.com/aviation-news/business-aviation/2025-02-27/ge-catalyst-turboprop-engine-gets-faa-nod",
+    "opened": true
+   }
+  ],
+  "open_route": "Buy the engine, which needs no licence from us, or choose another certified turboprop. Our own nacelle and mounts can still be open. Needs a lawyer's check.",
+  "checker_note": "Three articles opened. Power class corrected from 1,000 to about 1,200 to 1,400 hp. The 18% and 10% are GE's claims. Rights changed from patented to unknown."
+ },
+ {
+  "id": "ENG-027",
+  "name": "Printed jet fuel nozzle tip",
+  "group": "Printed and ceramic parts",
+  "what": "A fuel nozzle tip printed as one metal piece, with inner passages that could not be drilled. It flies in every CFM LEAP airliner engine.",
+  "benefit": "About 20 welded and brazed parts became one, with 25% less weight, according to GE. The company had shipped 100,000 by August 2021.",
+  "use": "The best precedent for our printed-parts plan: a small, hot, safety-critical part with a long service record.",
+  "catch": "GE spent years controlling powder, machines and inspection. A small team cannot copy the part or skip that proof.",
+  "first_test": "Study how it was qualified, then print and flow-test a simple water spray nozzle in ten copies to see how much they vary.",
+  "evidence": "A",
+  "evidence_note": "In daily airline service. The weight and part-count figures are the maker's.",
+  "rights": "patented",
+  "rights_note": "GE holds US 8,181,891 on a one-piece fuel injector. We saw it in search only and did not confirm that it covers this tip.",
+  "ready": "now",
+  "when": "design tool",
+  "problems": [
+   "P8"
+  ],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "GE ships its 100,000th nozzle",
+    "url": "https://3dprint.com/284243/ge-aviation-announces-100000th-3d-printed-fuel-nozzle-shipped-from-auburn-plant/",
+    "opened": true
+   }
+  ],
+  "open_route": "Do not copy the nozzle. Practise on a less critical printed part, such as an oil cooler or bracket, with our own shape and published inspection steps. Needs a lawyer's check.",
+  "checker_note": "Article opened. The 20 parts, 25% and 100,000 figures match and come from GE. A related GE patent number was added from a search."
+ },
+ {
+  "id": "ENG-028",
+  "name": "Ceramic composite turbine shroud",
+  "group": "Printed and ceramic parts",
+  "what": "A ring around the hottest turbine blades made from ceramic fibres in a ceramic body. It is light and survives heat that would soften metal.",
+  "benefit": "The LEAP shroud works at up to 2,400 F (about 1,315 C) and needs less cooling air. It is one part of a package that gives about 15% less fuel than the older CFM56.",
+  "use": "Later engines may bring this to our size. We would benefit by choosing such an engine, not by making the part.",
+  "catch": "Very costly to make. Water vapour and salt attack these ceramics unless coated.",
+  "first_test": "Ask engine makers which engines of 700 to 1,200 hp will use ceramic parts, and what they say about sea salt.",
+  "evidence": "A",
+  "evidence_note": "In regular airline use. The share of the fuel saving due to the shroud alone is not given.",
+  "rights": "unknown",
+  "rights_note": "Commercial technology. We did not find or check patent numbers.",
+  "ready": "later",
+  "when": "later aircraft",
+  "problems": [
+   "P6"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Oak Ridge on the LEAP shroud",
+    "url": "https://www.ornl.gov/news/ceramic-matrix-composites-take-flight-leap-jet-engine",
+    "opened": true
+   }
+  ],
+  "open_route": "Buy an engine that already has it. For our own burner tests, use cooled metal and older public ceramic coatings instead. Needs a lawyer's check.",
+  "checker_note": "Oak Ridge page opened. The 2,400 F and 15% figures match, and 15% is for the whole engine. Rights changed from patented to unknown."
+ },
+ {
+  "id": "ENG-029",
+  "name": "Hard coatings for compressor blades",
+  "group": "Printed and ceramic parts",
+  "what": "Very thin layers of hard ceramic and metal are applied to compressor blades in a vacuum. They slow wear from sand and corrosion from salt.",
+  "benefit": "Coated T64 helicopter engines averaged over 1,000 hours between removals. In a T56 test with 135 lb of sand, the coated engine kept better power and fuel use than the uncoated one.",
+  "use": "Spray, beach sand and salt are our daily conditions. Ask for an approved coating when ordering or overhauling engines.",
+  "catch": "Coatings must be approved for the exact engine. We found no measured fuel percentage in the pages we opened.",
+  "first_test": "Ask engine makers and overhaul shops whether an approved coating exists for the engine we choose, with cost and hours data.",
+  "evidence": "A",
+  "evidence_note": "Reported in service on US Navy T64 engines, plus one two-engine sand test. No comparison baseline was given for the 1,000 hours.",
+  "rights": "patented",
+  "rights_note": "A US energy department paper says MDS holds patents on its coating, seen in search only. Numbers and dates were not checked.",
+  "ready": "now",
+  "when": "first aircraft",
+  "problems": [
+   "P6"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Navy and industry coating project",
+    "url": "https://ncms.org/ctma-project/erosion-corrosion-resistant-coatings-for-gas-turbine-engine-compressor-systems-operating-in-both-sand-and-maritime-environments/",
+    "opened": true
+   },
+   {
+    "title": "T56 coating engine test, SAE 2013",
+    "url": "https://saemobilus.sae.org/papers/compressor-airfoil-protective-coating-turbine-engine-fuel-efficiency-2013-01-2187",
+    "opened": true
+   },
+   {
+    "title": "US Department of Energy: erosion-resistant coatings",
+    "url": "https://www.osti.gov/biblio/1117659",
+    "opened": true
+   }
+  ],
+  "open_route": "Look for older hard coatings, such as plain titanium nitride, whose first patents should have ended. An engine still needs a coating approved by its maker. Needs a lawyer's check.",
+  "checker_note": "Both pages opened and match. Added a power-plant report with over 13,000 running hours and ten times less wear in a laboratory test."
+ },
+ {
+  "id": "ENG-030",
+  "name": "Daily fresh-water engine rinse",
+  "group": "Turboprop operation and care",
+  "what": "After the last flight of the day, clean drinking-quality water is run through the turning engine to wash out salt. The engine is then run to dry it.",
+  "benefit": "Pratt & Whitney Canada advises a daily rinse in salty coastal air. It says salt lowers efficiency and corrodes parts. It gives no percentage, and we found no PT6 test with one.",
+  "use": "P6: build in a rinse connection at each engine, a fresh-water tank and safe access while the aircraft is afloat.",
+  "catch": "It adds work and fresh water to every flying day. Water left inside can cause corrosion.",
+  "first_test": "Mock up the nacelle and time one person rinsing both engines from a dock or small boat. Aim for under 15 minutes.",
+  "evidence": "A",
+  "evidence_note": "Routine advice from the engine maker for coastal operators.",
+  "rights": "open",
+  "rights_note": "A maintenance practice. Follow the approved manual for the exact engine; the manual itself is copyrighted.",
+  "ready": "now",
+  "when": "first aircraft",
+  "problems": [
+   "P6"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "P&WC advice on desalination washes",
+    "url": "https://www.rtx.com/prattwhitney/blogs/airtime/2017/03/31/desalination-washes---keep-your-engine-salt-free",
+    "opened": true
+   }
+  ],
+  "checker_note": "Engine maker's page opened. The daily rinse advice for salty coasts matches. No percentage is given. A similar card exists in the water file."
+ },
+ {
+  "id": "ENG-031",
+  "name": "Resting one engine in cruise",
+  "group": "Turboprop operation and care",
+  "what": "Turbines waste fuel at low power. Resting one engine lets the other work harder and more efficiently. P-3 patrol crews do this with one of four engines.",
+  "benefit": "Airbus projects 15% less fuel for its two-engine Racer helicopter at about 330 km/h. In March 2026 it was still preparing to fly the test, with restart meant to take seconds.",
+  "use": "Adds a live twin-engine project to follow for our own slow-cruise idea, along with its restart safety method.",
+  "catch": "One propeller then pulls to one side, and the resting engine must restart every time. Rules for a passenger or cargo twin are unsettled.",
+  "first_test": "Fly it in the simulator first: slow cruise, one propeller feathered, then failure of the working engine at 1,000 ft.",
+  "evidence": "C",
+  "evidence_note": "Shutting one of four engines down is routine on the P-3. The saving for a twin is still a projection.",
+  "rights": "mixed",
+  "rights_note": "The practice is old. Safran's US 10,371,062 and Airbus applications on restart systems came up in search. Claims not read.",
+  "ready": "soon",
+  "when": "first aircraft",
+  "problems": [
+   "P9"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Airbus Racer update, March 2026",
+    "url": "https://www.airbus.com/en/newsroom/stories/2026-03-beyond-speed-racer-demonstrator-proves-agility-and-stability-in-latest-test-campaign",
+    "opened": true
+   },
+   {
+    "title": "Lockheed P-3 Orion",
+    "url": "https://en.wikipedia.org/wiki/Lockheed_P-3_Orion",
+    "opened": true
+   },
+   {
+    "title": "FlightGlobal: Airbus Helicopters eco-mode safety",
+    "url": "https://www.flightglobal.com/helicopters/2024/12/airbus-prepares-the-ground-for-eco-mode-introduction-with-automated-safety-systems/",
+    "opened": true
+   }
+  ],
+  "open_route": "Leave out the special fast-restart system: keep the resting engine idling, or restart with the normal starter as P-3 crews do, and prove the height needed. Needs a lawyer's check.",
+  "checker_note": "All three pages opened. The 15% is Airbus's projection. One engine goes to stand-by, not a full stop. Added a report of a 5 to 7 second restart by battery."
+ },
+ {
+  "id": "ENG-032",
+  "name": "Propeller brake for ground power",
+  "group": "Turboprop operation and care",
+  "what": "A brake holds one propeller still while its engine core keeps running. ATR airliners use this 'hotel mode' for air and electricity at the gate.",
+  "benefit": "It replaces a separate auxiliary power engine and its weight. We found no measured fuel use for it in the sources we could open.",
+  "use": "Power for pumps, lights and the ramp while cargo is loaded, with no propeller turning near people or boats.",
+  "catch": "It is noisy, hot behind the engine, and crews report overheat warnings in a tailwind. Crews also mention wear on the brake.",
+  "first_test": "Compare the weight and fuel of a brake, a battery and a small auxiliary engine for a 45-minute cargo stop.",
+  "evidence": "A",
+  "evidence_note": "Normal equipment on ATR aircraft. Details here come from a pilots' forum, not the manual.",
+  "rights": "unknown",
+  "rights_note": "Long-used equipment. Patents were not checked.",
+  "ready": "now",
+  "when": "first aircraft",
+  "problems": [
+   "P1"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Pilots' discussion of ATR hotel mode",
+    "url": "https://www.pprune.org/archive/index.php/t-155055.html",
+    "opened": true
+   }
+  ],
+  "open_route": "Use a simple shaft brake and lock of our own, or leave the brake out and use shore power or a small battery for loading. Needs a lawyer's check.",
+  "checker_note": "Forum page opened. Hotel mode and brake wear match. Slipping was not found there, so that word was removed."
+ },
+ {
+  "id": "ENG-033",
+  "name": "Electric boost for engine speed changes",
+  "group": "Turboprop operation and care",
+  "what": "Electric machines on a turbine's shafts add or take power for a few seconds during throttle changes. The engine can then be designed closer to its best point. NASA calls it TEEM.",
+  "benefit": "In a 2022 NASA test, megawatt-class motors linked to a simulated turbofan made the simulated engine more stable during throttle moves. No fuel saving was given in the abstract.",
+  "use": "Quicker power for a go-around or rough-water takeoff, using the starter-generator and a small battery.",
+  "catch": "The engine in the test was a computer model. A real certified engine would need its maker's full support.",
+  "first_test": "Simulate a small turboprop with a 30 kW boost in NASA's free T-MATS toolbox and compare throttle response.",
+  "evidence": "C",
+  "evidence_note": "A NASA test with real motors and a simulated engine.",
+  "rights": "unknown",
+  "rights_note": "NASA report is public. NASA may hold patents on the control method; not checked.",
+  "ready": "later",
+  "when": "later aircraft",
+  "problems": [
+   "P9"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "NASA hybrid propulsion controls test",
+    "url": "https://ntrs.nasa.gov/citations/20230009959",
+    "opened": true
+   }
+  ],
+  "open_route": "NASA's report is public. Use a plain battery boost with fixed limits, which leaves out NASA's own shaft control method, until its patent is checked. Needs a lawyer's check.",
+  "checker_note": "NASA record opened and matches. The engine in the test was simulated. A NASA patent file for the method exists, but its status is unchecked."
+ },
+ {
+  "id": "ENG-034",
+  "name": "Lean running with tuned spark timing",
+  "group": "Piston and rotary engines",
+  "what": "Aircraft petrol engines often burn extra fuel for cooling. Running with more air than needed, and moving the spark to the best moment, uses less.",
+  "benefit": "NASA-funded work in 1979 showed 17% better fuel economy in flight on a twin Beechcraft Duke at the same cruise power. No harmful knocking occurred.",
+  "use": "Petrol-powered uncrewed test aircraft and chase planes. It could stretch test flights at little cost.",
+  "catch": "Rough running set the limit. A poorly balanced engine cannot be leaned as far, and each engine has its own approved settings.",
+  "first_test": "On a small test engine, measure fuel flow against mixture and spark timing at one fixed propeller load.",
+  "evidence": "B",
+  "evidence_note": "Tested in a cell and in flight by a government laboratory. It also found that adding hydrogen was not necessary.",
+  "rights": "open",
+  "rights_note": "Public NASA contractor report. Modern ignition products have their own rights.",
+  "ready": "now",
+  "when": "test aircraft",
+  "problems": [],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Ultralean combustion in aircraft engines, 1979",
+    "url": "https://ntrs.nasa.gov/citations/19800013943",
+    "opened": true
+   }
+  ],
+  "checker_note": "NASA record opened. The 17% gain in flight at equal cruise power matches."
+ },
+ {
+  "id": "ENG-035",
+  "name": "RED A03 aviation diesel",
+  "group": "Piston and rotary engines",
+  "what": "A certified German V12 diesel for aircraft that burns jet fuel and makes about 500 hp.",
+  "benefit": "Listed fuel use is 210 g per kWh (0.35 lb per horsepower-hour) at 400 hp. A small PT6A turboprop is listed at about 0.58.",
+  "use": "A half-power engine for a smaller family member, or a generator in a hybrid. Too small for the first aircraft on its own.",
+  "catch": "It weighs about 363 kg before radiators, more than twice a PT6A-135A. Two would give only about 1,000 hp.",
+  "first_test": "Add engine, radiator and fuel weight in the sizing tool for trips of 2, 4 and 8 hours and find the break-even point.",
+  "evidence": "A",
+  "evidence_note": "Certified in Europe since 2014 and in the US since 2016. The fuel figure is certification data quoted by Wikipedia.",
+  "rights": "unknown",
+  "rights_note": "Commercial product. We did not find or check patent numbers.",
+  "ready": "now",
+  "when": "later aircraft",
+  "problems": [
+   "P1",
+   "P9"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "RED A03",
+    "url": "https://en.wikipedia.org/wiki/RED_A03",
+    "opened": true
+   },
+   {
+    "title": "European type certificate data sheet",
+    "url": "https://www.easa.europa.eu/documents/type-certificates/engine-cs-e/easae150",
+    "opened": true
+   }
+  ],
+  "open_route": "Buy the certified engine, which needs no licence from us. The basic V12 diesel layout is about a century old. Needs a lawyer's check.",
+  "checker_note": "Encyclopedia and European certificate page opened. Fuel use and 363 kg match. Rights changed from patented to unknown, since no patent was found."
+ },
+ {
+  "id": "ENG-036",
+  "name": "DeltaHawk two-stroke jet-fuel engine",
+  "group": "Piston and rotary engines",
+  "what": "A 180 hp piston engine that burns jet fuel and has no spark plugs or exhaust valves. The FAA certified it in April 2023.",
+  "benefit": "Listed fuel use is 7.3 US gallons an hour at 135 hp. The maker's sheet says it is up to 40% more fuel efficient than petrol engines. One home builder reports about 7 gallons an hour at 167 knots.",
+  "use": "A large uncrewed test aircraft could use the same jet fuel as the full-size aircraft and gain long endurance.",
+  "catch": "The 162 kg dry weight is high for its power. The builder's flight report is useful, but it is not a controlled fuel test.",
+  "first_test": "Compare two of these with a small turboprop and an electric motor for a half-size test aircraft.",
+  "evidence": "C",
+  "evidence_note": "The engine is certified. Fuel figures come from the maker.",
+  "rights": "unknown",
+  "rights_note": "Commercial product. We did not find or check patent numbers.",
+  "ready": "soon",
+  "when": "test aircraft",
+  "problems": [],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "DeltaHawk DH180",
+    "url": "https://en.wikipedia.org/wiki/DeltaHawk_DH180",
+    "opened": true
+   },
+   {
+    "title": "DeltaHawk specification sheet",
+    "url": "https://www.deltahawk.com/wp-content/uploads/2023/06/DHE-Gov-Spec-Sheet.pdf",
+    "opened": true
+   },
+   {
+    "title": "Kitplanes: DeltaHawk in an RV-14",
+    "url": "https://www.kitplanes.com/deltahawk-and-the-rv-14-first-performance-numbers/",
+    "opened": true
+   }
+  ],
+  "open_route": "Buy the certified engine, or use the opposed-piston and two-stroke diesel layouts of the 1930s, whose patents ended long ago. Needs a lawyer's check.",
+  "checker_note": "Maker's sheet and a builder's report opened and added. The old wording said 40% less fuel; the maker says up to 40% more efficient, which is a smaller saving."
+ },
+ {
+  "id": "ENG-037",
+  "name": "Opposed-piston diesel",
+  "group": "Piston and rotary engines",
+  "what": "Two pistons share one cylinder and move towards each other. There is no cylinder head, so less heat is lost. German aircraft used this layout in the 1930s.",
+  "benefit": "Achates reported about 10% better fuel economy than the best comparable truck engine in fleet use, from 4 to 21% by route, while meeting very low NOx limits.",
+  "use": "A future jet-fuel engine or generator. The flat, narrow shape could fit well in a nacelle or wing.",
+  "catch": "Two crankshafts or long rods add complexity. Achates built a truck engine, not a certified aircraft engine.",
+  "first_test": "Compare the published weight and fuel use of historic aircraft versions with RED and DeltaHawk engines.",
+  "evidence": "C",
+  "evidence_note": "Developer results from a publicly funded truck trial. No separate outside fuel report was found.",
+  "rights": "mixed",
+  "rights_note": "The 1930s layout is free of patents. Achates holds modern ones, such as US 12,320,312, seen in search only.",
+  "ready": "later",
+  "when": "later aircraft",
+  "problems": [],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Achates truck results, DieselNet 2023",
+    "url": "https://dieselnet.com/news/2023/12achates.php",
+    "opened": true
+   },
+   {
+    "title": "California road demonstration",
+    "url": "https://ww2.arb.ca.gov/opposed-piston-engine-class-8-heavy-duty-road-demonstration",
+    "opened": true
+   }
+  ],
+  "open_route": "Build on the Junkers aircraft diesels of the 1930s as older public work, and leave out Achates' newer chamber shapes and controls. Needs a lawyer's check.",
+  "checker_note": "Both pages opened. The 10% average and 4 to 21% range match and are the developer's own results."
+ },
+ {
+  "id": "ENG-038",
+  "name": "LiquidPiston rotary engine",
+  "group": "Piston and rotary engines",
+  "what": "A compact rotary engine in which the seals stay in the housing, unlike the older Wankel design. It is being developed to burn jet fuel for US Army generators.",
+  "benefit": "The company and an Army programme say it can be up to 90% smaller than a piston diesel of equal power. We found no published fuel-use test.",
+  "use": "A small generator for a hybrid test aircraft, if fuel use and seal life prove good.",
+  "catch": "Rotary engines often use more fuel and wear their seals. No independent endurance or fuel figures were found.",
+  "first_test": "Ask for a fuel map, weight with cooling, and hours run at full load. Drop it if these cannot be shown.",
+  "evidence": "C",
+  "evidence_note": "Size claims come from the maker and its Army sponsor. The Army reports laboratory tests in 2024 but gives no results.",
+  "rights": "patented",
+  "rights_note": "EP 3268585, filed 10 March 2016. US 8,523,546 and 11,149,547 came up in search. We did not analyse the claims.",
+  "ready": "soon",
+  "when": "test aircraft",
+  "problems": [],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "US Army article on LiquidPiston, 2025",
+    "url": "https://www.army.mil/article/285532/army_innovation_programs_propel_liquidpistons_rotary_engine_hybrid_power_systems_tech",
+    "opened": true
+   },
+   {
+    "title": "EP 3268585: LiquidPiston engine",
+    "url": "https://data.epo.org/publication-server/rest/v1.2/patents/EP3268585NWA1/document.html",
+    "opened": true
+   }
+  ],
+  "open_route": "Leave out its peanut-shaped rotor and housing seals: use an ordinary Wankel engine, whose basic patents ended long ago, or a small diesel. Needs a lawyer's check.",
+  "checker_note": "Army article and European patent opened. Up to 90% smaller matches. No fuel or life test was found. Patent numbers added."
+ },
+ {
+  "id": "ENG-039",
+  "name": "Free-piston generator",
+  "group": "Piston and rotary engines",
+  "what": "Pistons push magnets back and forth to make electricity directly. There is no crankshaft, and the squeeze can be adjusted for each fuel.",
+  "benefit": "Sandia's hydrogen-fuelled prototype turned 50 to 55% of the fuel energy into work on the pistons, and some runs reached 60%. After mechanical and electrical losses, the total was reported as close to 30%.",
+  "use": "A fuel-flexible hybrid generator that could change between kerosene, methanol and hydrogen.",
+  "catch": "Keeping the pistons in step after a misfire is difficult, and vibration and bearing life are unproven in flight.",
+  "first_test": "Build a small air-driven piston and magnet model and prove that the controls can hold the stroke steady.",
+  "evidence": "C",
+  "evidence_note": "A US national laboratory built and ran it. The 30% total was seen only in search text, not in the pages we opened.",
+  "rights": "unknown",
+  "rights_note": "The Sandia report is public. Patents were not checked.",
+  "ready": "later",
+  "when": "later aircraft",
+  "problems": [
+   "P10"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Sandia free-piston report, 2015",
+    "url": "https://www.osti.gov/biblio/1177159",
+    "opened": true
+   },
+   {
+    "title": "SAE 2016: prototype free-piston generator tests",
+    "url": "https://saemobilus.sae.org/papers/experimental-evaluation-a-prototype-free-piston-engine-linear-alternator-fpla-system-2016-01-0677",
+    "opened": true
+   }
+  ],
+  "open_route": "Free-piston machines date from the 1920s and 1930s. Combine that older public layout with an ordinary linear generator and our own control method. Needs a lawyer's check.",
+  "checker_note": "The Sandia web link was dead and has been replaced by a paper that gives 50 to 55%, and up to 60%. The 30% total could not be confirmed."
+ },
+ {
+  "id": "ENG-040",
+  "name": "Jet ignition pre-chamber",
+  "group": "Piston and rotary engines",
+  "what": "A spark lights a thimble-sized chamber first. Hot jets shoot out of it and light a very weak mixture in the main cylinder in many places at once.",
+  "benefit": "MAHLE reported 42% peak efficiency, about 20% better than the same engine with normal ignition. The fuel was petrol.",
+  "use": "A light, efficient petrol or gas generator for uncrewed test aircraft. Jet fuel versions would need new work.",
+  "catch": "It needs precise fuel dosing in a very small space. We found no matching result for jet fuel.",
+  "first_test": "Print or machine a simple pre-chamber plug for a small engine and measure how lean it runs before misfiring.",
+  "evidence": "C",
+  "evidence_note": "Laboratory engine results published by the developer.",
+  "rights": "mixed",
+  "rights_note": "MAHLE holds US 9,353,674, filed 2014 with a 2010 first date, seen in search only. The basic pre-chamber idea is much older.",
+  "ready": "soon",
+  "when": "test aircraft",
+  "problems": [],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "MAHLE jet ignition study, 2020",
+    "url": "https://www.frontiersin.org/articles/10.3389/fmech.2020.629243/pdf",
+    "opened": true
+   }
+  ],
+  "open_route": "Leave out MAHLE's fuel injector inside the chamber: use a simple unfuelled pre-chamber, or an older design whose patent has ended. Needs a lawyer's check.",
+  "checker_note": "Paper opened. The 42% and 20% figures match and are the developer's. A MAHLE patent number was added from a search."
+ },
+ {
+  "id": "ENG-041",
+  "name": "Heat-holding piston coatings",
+  "group": "Piston and rotary engines",
+  "what": "A thin insulating layer on the piston keeps heat in the gas, where it can do work. The US Army tried a fully uncooled truck engine in the 1980s, and Toyota sells a coated diesel.",
+  "benefit": "The Army truck study projected 16 to 37% better fuel economy, depending on the route. Toyota says its coating cut piston heat loss by 30%.",
+  "use": "Aircraft diesels with smaller radiators would have less drag. Ask diesel makers about it for a later version.",
+  "catch": "The Army figure came partly from a computer model and covers a whole engine change. Hot walls are hard on oil and coatings.",
+  "first_test": "Coat one piston in a small two-cylinder diesel and compare exhaust, coolant and oil heat with the uncoated side.",
+  "evidence": "C",
+  "evidence_note": "Results come from the developers. Toyota's 15% fuel gain covers the whole engine, not just the coating.",
+  "rights": "mixed",
+  "rights_note": "1980s engine work is old enough to have expired. Toyota's coating may be patented; not checked.",
+  "ready": "later",
+  "when": "later aircraft",
+  "problems": [],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Uncooled Army truck engine, SAE 1989",
+    "url": "https://saemobilus.sae.org/papers/performance-assessment-us-army-truck-adiabatic-diesel-engine-890142",
+    "opened": true
+   },
+   {
+    "title": "Toyota coated piston engine, DieselNet",
+    "url": "https://dieselnet.com/news/2015/06toyota.php",
+    "opened": true
+   }
+  ],
+  "open_route": "Use older public ceramic coatings from the 1980s Army work, and leave out Toyota's porous silica layer until its patents are checked. Needs a lawyer's check.",
+  "checker_note": "Both pages opened. The 16 to 37%, 30% and 15% figures match and come from the developers."
+ },
+ {
+  "id": "ENG-042",
+  "name": "Singh grooves in cylinder heads",
+  "group": "Piston and rotary engines",
+  "what": "Shallow grooves cut in the flat edge of a combustion chamber. As the piston rises, they squirt mixture towards the spark to make it burn faster. An Indian mechanic patented them.",
+  "benefit": "One test, quoted in a car forum, found better fuel efficiency at moderate load and higher speed, but no gain at high load. Exhaust ran cooler, while NOx and CO rose at high load. No percentage was quoted.",
+  "use": "A cheap experiment for petrol ground engines or a small uncrewed aircraft engine.",
+  "catch": "Cutting metal also changes compression, which can explain a gain or loss. A cut head cannot be put back.",
+  "first_test": "Buy two identical small engines, groove one, match compression, and swap the heads between them during fuel tests.",
+  "evidence": "C",
+  "evidence_note": "A forum lists the conclusions of one test paper. We did not see the paper or its measurements.",
+  "rights": "expired",
+  "rights_note": "US 6,237,579, filed 26 January 1999 and listed as expired. The normal 20 years ended in 2019.",
+  "ready": "now",
+  "when": "ground",
+  "problems": [],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "US 6,237,579",
+    "url": "https://patents.google.com/patent/US6237579B1/en",
+    "opened": true
+   },
+   {
+    "title": "Forum discussion of a groove test",
+    "url": "https://forums.hybridz.org/topic/100795-higher-efficiency-cylinder-head-by-grooving/page/2",
+    "opened": true
+   }
+  ],
+  "checker_note": "Forum page opened, and it lists a test's conclusions. Grade changed from D to C on that single study. Patent date confirmed by search."
+ },
+ {
+  "id": "ENG-043",
+  "name": "Yunick hot-vapour engine",
+  "group": "Piston and rotary engines",
+  "what": "Racing engineer Henry 'Smokey' Yunick used coolant and exhaust heat to turn petrol fully to vapour before it entered the engine. He showed it in a small car in the 1980s.",
+  "benefit": "Fans quote 48 to 51 miles per gallon with strong power. A forum reader says a Southwest Research Institute report shows only a little over half that. We could not obtain the report.",
+  "use": "A historical idea worth a careful look for small petrol engines, not for a turbine.",
+  "catch": "Hot mixture can knock and carries less air per stroke. Fuel vapour near the exhaust is a fire risk.",
+  "first_test": "Find the Southwest Research report before building anything. It may answer the question at no cost.",
+  "evidence": "D",
+  "evidence_note": "Only magazine and forum figures were found, and they conflict. The one named laboratory report was not seen.",
+  "rights": "expired",
+  "rights_note": "Listed as US 4,503,833, which we could not confirm. A related one, US 4,592,329, was filed 21 June 1984. Both are over 20 years old.",
+  "ready": "watch",
+  "when": "ground",
+  "problems": [],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "US 4,503,833",
+    "url": "https://patents.google.com/patent/US4503833A/en",
+    "opened": true
+   },
+   {
+    "title": "Forum thread citing the laboratory report",
+    "url": "https://eng-tips.com/threads/another-henry-smokey-yunick-hot-vapor-engine-thread.481323/page-3",
+    "opened": false
+   }
+  ],
+  "checker_note": "The forum blocked us, but search text gives about 29 miles per gallon in the laboratory against 48 claimed. The report was not found. Patent number needs checking."
+ },
+ {
+  "id": "ENG-044",
+  "name": "Coates spherical rotary valve",
+  "group": "Piston and rotary engines",
+  "what": "Turning balls with holes replace the usual popping valves in a piston engine. That removes springs and hot exhaust valves, and may allow higher compression.",
+  "benefit": "The inventor claims better economy and long life. A European project from 1998 to 2002 called the idea viable but found several significant problems. No fuel figure was published on its page.",
+  "use": "Possible quiet, simple engine for a later generator. Low priority.",
+  "catch": "Sealing and lubrication are the usual weak points of rotary valves. No independent fuel or endurance result was found.",
+  "first_test": "Print a plastic see-through valve model and measure airflow against a normal valve on a simple flow bench.",
+  "evidence": "D",
+  "evidence_note": "Inventor claims and a project summary without final results.",
+  "rights": "expired",
+  "rights_note": "US 4,953,527, filed 14 November 1988, is past its normal life. Later patents, such as 5,361,739 from 1993, are also over 20 years old.",
+  "ready": "watch",
+  "when": "ground",
+  "problems": [],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "European rotary valve project",
+    "url": "https://cordis.europa.eu/project/id/BRST985220",
+    "opened": true
+   },
+   {
+    "title": "US 4,953,527: spherical rotary valve",
+    "url": "https://patentimages.storage.googleapis.com/fe/e5/97/f9c60dd31da85a/US4953527.pdf",
+    "opened": true
+   }
+  ],
+  "checker_note": "Project page and first patent opened. No fuel figure was found. Rights changed from unknown to expired."
+ },
+ {
+  "id": "ENG-045",
+  "name": "Argon power cycle",
+  "group": "Piston and rotary engines",
+  "what": "An engine breathes argon and oxygen instead of air. Argon heats up more when squeezed, so more heat becomes work. The argon is recovered from the exhaust and used again.",
+  "benefit": "Tests on a truck-size diesel found about 14% better efficiency, relative to air, when argon replaced all the nitrogen. Replacing 30% gave about 6%.",
+  "use": "Shore power at a hydrogen base, where the weight of tanks and condensers does not matter. Also NOx-free if no nitrogen is present.",
+  "catch": "It must carry oxygen and clean its argon loop. That makes it heavy for flight.",
+  "first_test": "Calculate the oxygen, argon and cooler weight for a 100 kW ground unit and compare it with a fuel cell.",
+  "evidence": "C",
+  "evidence_note": "Measured on one engine in 2026, well below the 60 to 80% totals given in theory papers.",
+  "rights": "patented",
+  "rights_note": "US 10,830,185, University of California, filed 31 July 2015 and issued 10 November 2020. Claims were not reviewed.",
+  "ready": "later",
+  "when": "ground",
+  "problems": [
+   "P10"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Argon cycle model and tests, SAE 2026",
+    "url": "https://saemobilus.sae.org/papers/a-modeling-experimental-study-argon-power-cycle-using-mixing-controlled-combustion-2026-01-5043",
+    "opened": true
+   },
+   {
+    "title": "University of California: argon power cycle patent",
+    "url": "https://techtransfer.universityofcalifornia.edu/NCD/24288.html",
+    "opened": true
+   }
+  ],
+  "open_route": "Closed-loop engines that reuse their working gas appear in 1950s patents such as US 2,884,912. Start there, and leave out the newer gas-recovery steps. Needs a lawyer's check.",
+  "checker_note": "SAE summary and the university's patent page opened. The 6% and 14% match. Patent dates added. The 1950s patent came from search only."
+ },
+ {
+  "id": "ENG-046",
+  "name": "Unblended sustainable jet fuel",
+  "group": "Fuels",
+  "what": "Jet fuel made from waste oils and fats. It works in today's engines and has almost none of the ring-shaped molecules that make soot. Fuel is normally limited to a 50% blend.",
+  "benefit": "In-flight measurements behind an Airbus A350 found 35% fewer soot particles and 56% fewer contrail ice crystals per kilogram of fuel. An ATR 72 turboprop flew on it in both engines in 2022.",
+  "use": "The easiest cleaner fuel for the first aircraft, with no new tanks. Less soot may also help the engine stay clean.",
+  "catch": "It costs more and is scarce. It does not cut the fuel burned by much, and use without blending still needs approval.",
+  "first_test": "Soak our planned seals and tank coating in it for 28 days and compare swelling with ordinary jet fuel.",
+  "evidence": "B",
+  "evidence_note": "Measured in flight by a research team led by DLR. The result is for a large jet, not a turboprop.",
+  "rights": "mixed",
+  "rights_note": "The measurement paper is CC BY 4.0. Fuel processes belong to their makers.",
+  "ready": "now",
+  "when": "first aircraft",
+  "problems": [],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Contrail measurements on 100% SAF, 2024",
+    "url": "https://acp.copernicus.org/articles/24/3813/2024/",
+    "opened": true
+   },
+   {
+    "title": "ATR 72 flight on 100% SAF, 2022",
+    "url": "https://www.afraa.org/pratt-whitney-canada-successfully-conducts-100-saf-flight-test-with-pw127m-engines-powering-braathens-atr-aircraft/",
+    "opened": true
+   }
+  ],
+  "open_route": "Buy approved fuel, which needs no licence from us. The basic step of treating oils with hydrogen is old public chemistry. Needs a lawyer's check.",
+  "checker_note": "Both pages opened. The 35% and 56% figures match. The ATR 72 flight used the fuel in both engines."
+ },
+ {
+  "id": "ENG-047",
+  "name": "Burner that tunes itself with AI",
+  "group": "AI and open engine tools",
+  "what": "A test burner with many small fuel valves is run by a computer. A learning program picks the next setting to try, builds a map of the results and predicts the best mix.",
+  "benefit": "In a German study the program needed 76 test points out of 69,360 possible settings. Its NOx predictions were within 4.4% of measurements on average.",
+  "use": "The same method can cut test runs for propellers, spray strips and cooling ducts, as well as burners.",
+  "catch": "It was a ground burner. The map is only as good as the measurements, and safe limits must be set outside the program.",
+  "first_test": "Use the open method on a cheap desk test, such as three jet settings on a water spray, and compare with a full grid.",
+  "evidence": "C",
+  "evidence_note": "Measured on a real burner by its developers. It shows fewer tests, not a proven fuel saving.",
+  "rights": "open",
+  "rights_note": "Article is CC BY 4.0. The data and code terms were not checked.",
+  "ready": "now",
+  "when": "design tool",
+  "problems": [
+   "P6"
+  ],
+  "ai_or_printing": "both",
+  "sources": [
+   {
+    "title": "Data-driven combustor optimization, 2024",
+    "url": "https://www.cambridge.org/core/product/0415A99D66D539ACBB9173AE2A1CD7A6/core-reader",
+    "opened": true
+   }
+  ],
+  "checker_note": "Paper opened. The 76 test points, 69,360 settings and 4.4% error match. Licence confirmed as CC BY."
+ },
+ {
+  "id": "ENG-048",
+  "name": "DeepFlame",
+  "group": "AI and open engine tools",
+  "what": "Free software that simulates burning gas. It joins OpenFOAM for flow, Cantera for chemistry and a neural network that replaces the slowest chemistry sums.",
+  "benefit": "The authors report chemistry about 100 times faster on a graphics card in a hydrogen ignition case. They checked it against standard test cases.",
+  "use": "Studying hydrogen or low-NOx burners with a university partner on a rented computer.",
+  "catch": "A trained network can be wrong outside its training range. Turbine burner results still need physical tests.",
+  "first_test": "Run the supplied hydrogen example with and without the neural network and compare time and answers.",
+  "evidence": "C",
+  "evidence_note": "Speed and accuracy were reported by the developers.",
+  "rights": "open",
+  "rights_note": "GPL version 3, licence file read by the checker. Trained models may have other terms.",
+  "ready": "now",
+  "when": "design tool",
+  "problems": [
+   "P10"
+  ],
+  "ai_or_printing": "ai",
+  "sources": [
+   {
+    "title": "DeepFlame paper",
+    "url": "https://arxiv.org/abs/2210.07094",
+    "opened": true
+   },
+   {
+    "title": "DeepFlame source code",
+    "url": "https://github.com/deepmodeling/deepflame-dev",
+    "opened": true
+   }
+  ],
+  "checker_note": "Paper and code page opened. The 100 times figure is the authors' own. Licence now confirmed as GPL version 3."
+ },
+ {
+  "id": "ENG-049",
+  "name": "Cantera with HyChem jet fuel models",
+  "group": "AI and open engine tools",
+  "what": "Cantera is a free chemistry calculator. HyChem from Stanford supplies recipes for how real jet fuels break down and burn, including Jet A and some renewable fuels.",
+  "benefit": "It lets us compare flame speed, ignition delay and NOx trends between fuels on a laptop. We did not find one single accuracy figure to quote.",
+  "use": "First check on fuel blends, hydrogen mixing and water injection before paying for tests or large simulations.",
+  "catch": "It treats simple reactors and flames, not a whole burner. HyChem says some NOx versions are untested against experiments.",
+  "first_test": "Reproduce one published Jet A ignition-delay curve and save it as a case in our validation folder.",
+  "evidence": "C",
+  "evidence_note": "Widely used by researchers. Model checks come mainly from the developers.",
+  "rights": "mixed",
+  "rights_note": "Cantera's licence file allows free reuse with conditions. HyChem shows only a copyright notice, so ask before redistributing.",
+  "ready": "now",
+  "when": "design tool",
+  "problems": [
+   "P10"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Cantera licence",
+    "url": "https://raw.githubusercontent.com/Cantera/cantera/main/License.txt",
+    "opened": true
+   },
+   {
+    "title": "HyChem downloads",
+    "url": "https://web.stanford.edu/group/haiwanglab/HyChem/pages/download.html",
+    "opened": true
+   }
+  ],
+  "open_route": "Use Cantera with openly licensed fuel recipes, or ask Stanford for permission. Leave HyChem files out of anything we publish. Needs a lawyer's check.",
+  "checker_note": "Both pages opened. Cantera's free licence is confirmed. HyChem shows only a copyright notice."
+ },
+ {
+  "id": "ENG-050",
+  "name": "NASA CEA, modern version",
+  "group": "AI and open engine tools",
+  "what": "NASA's classic program for finding what hot burnt gas contains and how hot it gets. It now has a rewritten, open-source version with a Python link.",
+  "benefit": "It gives ideal flame temperature and exhaust make-up in seconds. NASA code of this kind has been a standard reference for decades.",
+  "use": "A quick truth check on any fuel or water-injection claim: it shows the most energy the fuel can release.",
+  "catch": "It assumes the chemistry has time to finish, so it misjudges NOx, CO and soot in a real engine.",
+  "first_test": "Calculate kerosene and air with 0, 2 and 5% water, then check the answers by hand and with Cantera.",
+  "evidence": "A",
+  "evidence_note": "In regular use across industry and research. We opened the code page but did not run it.",
+  "rights": "open",
+  "rights_note": "Apache 2.0, shown on NASA's GitHub page.",
+  "ready": "now",
+  "when": "design tool",
+  "problems": [
+   "P9",
+   "P10"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "NASA CEA on GitHub",
+    "url": "https://github.com/nasa/cea",
+    "opened": true
+   }
+  ],
+  "checker_note": "Code page opened. Apache 2.0 confirmed. We did not run the program."
+ },
+ {
+  "id": "ENG-051",
+  "name": "pyCycle engine modelling",
+  "group": "AI and open engine tools",
+  "what": "Free Python software from NASA researchers for calculating how a turbine engine performs at each speed, height and power setting.",
+  "benefit": "A 2019 paper reported results within 0.03% of NPSS, the tool used by engine companies, for the same model. One item, inlet drag, differed by 0.15%.",
+  "use": "Compare water injection, recuperators, resting one engine and hybrid boost with one consistent method.",
+  "catch": "Its own page says there is almost no documentation. We did not confirm a ready turboprop case. Good answers need good engine data.",
+  "first_test": "Build a PT6A-class model and match three published power and fuel points within 3% before using it.",
+  "evidence": "C",
+  "evidence_note": "The comparison was made by the developers and is against other software, not an engine.",
+  "rights": "open",
+  "rights_note": "Apache 2.0, licence file read.",
+  "ready": "now",
+  "when": "design tool",
+  "problems": [
+   "P9"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "pyCycle on GitHub",
+    "url": "https://github.com/OpenMDAO/pyCycle",
+    "opened": true
+   },
+   {
+    "title": "pyCycle licence",
+    "url": "https://raw.githubusercontent.com/OpenMDAO/pyCycle/master/LICENSE.txt",
+    "opened": true
+   },
+   {
+    "title": "Hendricks and Gray, 2019",
+    "url": "https://mdpi.com/2226-4310/6/8/87",
+    "opened": true
+   }
+  ],
+  "checker_note": "Code page, licence and 2019 paper opened. The 0.03% matches with one exception, now added. The lack of instructions is also added."
+ },
+ {
+  "id": "ENG-052",
+  "name": "NASA engine wear dataset (N-CMAPSS)",
+  "group": "AI and open engine tools",
+  "what": "Simulated sensor records from a small fleet of jet engines run until they wear out, using real flight conditions. It is made for training programs that spot trouble early.",
+  "benefit": "It gives free practice data for predicting remaining engine life. The abstract gives no accuracy score, because it is data, not a finished tool.",
+  "use": "Develop our engine health monitor before we own an engine. It could later help choose wash dates from real power loss.",
+  "catch": "The data comes from a turbofan simulation, not a salty turboprop. A program trained on it must not make airworthiness decisions.",
+  "first_test": "Train a simple model, test it on engines it has not seen, and publish how early and how often it is wrong.",
+  "evidence": "C",
+  "evidence_note": "Produced by one team from a NASA model. The wear is simulated.",
+  "rights": "open",
+  "rights_note": "The dataset paper states CC0 1.0, which allows free reuse. The old NASA download link may have moved, so confirm on the download page.",
+  "ready": "now",
+  "when": "design tool",
+  "problems": [
+   "P6"
+  ],
+  "ai_or_printing": "ai",
+  "sources": [
+   {
+    "title": "Run-to-failure dataset, NASA record",
+    "url": "https://ntrs.nasa.gov/citations/20205001125",
+    "opened": true
+   },
+   {
+    "title": "Dataset paper, 2021",
+    "url": "https://mdpi.com/2306-5729/6/1/5",
+    "opened": true
+   }
+  ],
+  "checker_note": "NASA record and dataset paper opened. The CC0 licence and simulated wear are confirmed."
+ },
+ {
+  "id": "ENG-053",
+  "name": "Engine Combustion Network data",
+  "group": "AI and open engine tools",
+  "what": "An open collaboration led by Sandia National Laboratories. It shares careful measurements of fuel sprays and engines so that others can check their simulations.",
+  "benefit": "Many laboratories measure the same spray, which shows how far results differ. It includes diesel, petrol and hydrogen data.",
+  "use": "Check a spray simulation here before trusting it for a burner, a diesel or a water-injection nozzle.",
+  "catch": "Most cases are car and truck injectors at high pressure, not turboprop nozzles.",
+  "first_test": "Reproduce one spray length curve in OpenFOAM and report the error, whether or not it is good.",
+  "evidence": "A",
+  "evidence_note": "In regular use by engine researchers. Eleven workshops are listed on its site.",
+  "rights": "unknown",
+  "rights_note": "Free to view. The home page does not state reuse terms, so read its legal notice first.",
+  "ready": "now",
+  "when": "design tool",
+  "problems": [],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Engine Combustion Network",
+    "url": "https://ecn.sandia.gov/",
+    "opened": true
+   }
+  ],
+  "open_route": "Use it for private checking and cite it. For data we want to share again, ask the laboratory that measured it. Needs a lawyer's check.",
+  "checker_note": "Home page opened and matches. It states no reuse terms, so rights stay unknown."
+ },
+ {
+  "id": "ENG-054",
+  "name": "Speeduino open engine controller",
+  "group": "AI and open engine tools",
+  "what": "A low-cost engine computer with open circuit designs and code. It controls fuel and spark on petrol engines and records data. The project counts over 1,000 installations.",
+  "benefit": "It gives full control of mixture and timing for experiments. No fuel-saving figure is claimed on the page.",
+  "use": "Ground rigs for testing fuel savers, lean running and jet ignition. Every setting can be logged and shared.",
+  "catch": "It is hobby equipment, not flight-approved. The similar rusEFI project states that it is not approved for crewed aircraft.",
+  "first_test": "Fit it to a small generator engine and map fuel use against spark timing at three loads.",
+  "evidence": "A",
+  "evidence_note": "Widely used by hobbyists on running engines. That does not make it suitable for flight.",
+  "rights": "open",
+  "rights_note": "The licence file is GPL version 2, though a badge on the page says version 3. Board designs have separate terms.",
+  "ready": "now",
+  "when": "ground",
+  "problems": [],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Speeduino on GitHub",
+    "url": "https://github.com/speeduino/speeduino",
+    "opened": true
+   },
+   {
+    "title": "rusEFI licence and aircraft limit",
+    "url": "https://raw.githubusercontent.com/rusefi/rusefi/master/license.txt",
+    "opened": true
+   }
+  ],
+  "checker_note": "Both pages opened. GPL version 2 and the rusEFI warning about crewed aircraft match."
+ }
+]

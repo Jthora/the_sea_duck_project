@@ -1,0 +1,46 @@
+{
+ "job": "dtc-coarse",
+ "question": "Can a coarse grid find the drag of a ship model that was measured in a tank?",
+ "cells": 114199,
+ "cores": 4,
+ "openfoam": "OpenFOAM-v2606",
+ "processor": "arm64",
+ "steps": 4000.0,
+ "sessions": [
+  {
+   "start": "2026-12-29 18:16 CST",
+   "finish": "2026-12-29 18:16 CST",
+   "hours": 0.005,
+   "steps": 48,
+   "last": 48.0,
+   "seconds_per_step": 0.228,
+   "peak_GB": 0.54,
+   "hottest_C": null,
+   "gentle": false,
+   "clean_exit": true
+  },
+  {
+   "start": "2026-12-29 18:17 CST",
+   "finish": "2026-12-29 18:28 CST",
+   "hours": 0.185,
+   "steps": 3952,
+   "last": 4000.0,
+   "seconds_per_step": 0.157,
+   "peak_GB": 0.58,
+   "hottest_C": null,
+   "gentle": false,
+   "clean_exit": true
+  }
+ ],
+ "reported": "2026-12-29 18:28 CST",
+ "drag_N": 33.94,
+ "pressure_drag_N": 10.51,
+ "friction_drag_N": 23.43,
+ "drag_swing_percent": 6.0,
+ "drag_drift_percent": -2.7,
+ "settled": false,
+ "tank_drag_N": 31.83,
+ "drag_error_percent": 6.6,
+ "within_10_percent": true,
+ "passed": false
+}

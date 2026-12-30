@@ -1,0 +1,38 @@
+name,watts,minutes
+audio panel,30.4,20
+GTN 650 standby,6.2,20
+NAV 1,8.3,20
+gear pump,289.8,0.2
+gear relay,1.4,0.2
+flap motor,34.5,0.2
+annunciator,17.3,20
+air temperature and flap indicator,34.5,20
+throttle encoder left,1.4,20
+battery manager A,4.1,20
+display,5.2,20
+propeller pitch left,20.7,2
+propeller pitch right,20.7,2
+gear lights,1.4,20
+stall warning,12.6,20
+throttle encoder right,1.4,20
+battery manager B,4.1,20
+audio annunciator,10.4,20
+UHF transmit,260.7,4
+UHF standby,41.4,16
+28 V supply A,92.3,20
+28 V supply B,92.3,20
+g meter,1.4,20
+data box A,1.7,20
+data box B,1.7,20
+wing relay A,1.4,20
+controller LA,28.8,20
+data box LCA,1.7,20
+left recorder,8.6,20
+controller RA,28.8,20
+data box RCA,1.7,20
+wing relay B,1.4,20
+controller RB,28.8,20
+data box RCB,1.7,20
+right recorder,8.6,20
+controller LB,28.8,20
+data box LCB,1.7,20

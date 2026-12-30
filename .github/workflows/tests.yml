@@ -1,0 +1,22 @@
+name: tests
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  calculator-and-documents:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Calculator tests
+        run: python3 -m unittest discover tools/sizing
+      - name: Document links
+        run: python3 tools/check_docs.py
+  concept-model:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - name: Build the concept shape at two sizes
+        run: |
+          uv run --group shape python models/concept/concept.py --span 22.9
+          uv run --group shape python models/concept/concept.py --span 18

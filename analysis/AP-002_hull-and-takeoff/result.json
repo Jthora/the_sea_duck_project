@@ -1,0 +1,304 @@
+{
+  "check_on_real_S40": {
+    "time_s": 38.0,
+    "naca_time_s": 38,
+    "real_aircraft_time_s": 40,
+    "run_ft": 2578,
+    "naca_run_ft": 2600,
+    "hump_drag_lb": 6142,
+    "naca_hump_drag_lb": 6050,
+    "hump_speed_fps": 42.2,
+    "naca_hump_speed_fps": 44
+  },
+  "same_with_friction_scaled": {
+    "time_s": 31.1,
+    "real_aircraft_time_s": 40,
+    "run_ft": 2041,
+    "hump_drag_lb": 5473,
+    "hump_speed_fps": 43.1
+  },
+  "base": {
+    "stall_kt": 67.1,
+    "liftoff_kt": 73.8,
+    "hump_speed_kt": 25.5,
+    "hump_drag_kN": 16.6,
+    "thrust_at_hump_kN": 31.6,
+    "spare_thrust_at_hump_pct": 91.0,
+    "least_spare_after_hump_pct": 3.0,
+    "time_s": 58.7,
+    "run_m": 1778
+  },
+  "cases": {
+    "target weight 7,938 kg": {
+      "stall_kt": 64.4,
+      "liftoff_kt": 70.8,
+      "hump_speed_kt": 22.1,
+      "hump_drag_kN": 15.1,
+      "thrust_at_hump_kN": 32.4,
+      "spare_thrust_at_hump_pct": 114.0,
+      "least_spare_after_hump_pct": 13.0,
+      "time_s": 28.1,
+      "run_m": 716
+    },
+    "hull drag as tested (x1.00)": {
+      "stall_kt": 67.1,
+      "liftoff_kt": 73.8,
+      "hump_speed_kt": 25.5,
+      "hump_drag_kN": 14.5,
+      "thrust_at_hump_kN": 31.6,
+      "spare_thrust_at_hump_pct": 118.0,
+      "least_spare_after_hump_pct": 13.0,
+      "time_s": 31.9,
+      "run_m": 849
+    },
+    "hull drag x1.35": {
+      "stall_kt": 67.1,
+      "liftoff_kt": 73.8,
+      "hump_speed_kt": 25.5,
+      "hump_drag_kN": 19.3,
+      "thrust_at_hump_kN": 31.6,
+      "spare_thrust_at_hump_pct": 64.0,
+      "least_spare_after_hump_pct": 1.0,
+      "time_s": null,
+      "run_m": null
+    },
+    "750 hp engines": {
+      "stall_kt": 67.1,
+      "liftoff_kt": 73.8,
+      "hump_speed_kt": 25.5,
+      "hump_drag_kN": 16.6,
+      "thrust_at_hump_kN": 24.8,
+      "spare_thrust_at_hump_pct": 50.0,
+      "least_spare_after_hump_pct": -0.0,
+      "time_s": null,
+      "run_m": null
+    },
+    "2.69 m propellers": {
+      "stall_kt": 67.1,
+      "liftoff_kt": 73.8,
+      "hump_speed_kt": 25.5,
+      "hump_drag_kN": 16.6,
+      "thrust_at_hump_kN": 28.1,
+      "spare_thrust_at_hump_pct": 70.0,
+      "least_spare_after_hump_pct": 0.0,
+      "time_s": null,
+      "run_m": null
+    },
+    "3.0 m propellers": {
+      "stall_kt": 67.1,
+      "liftoff_kt": 73.8,
+      "hump_speed_kt": 25.5,
+      "hump_drag_kN": 16.6,
+      "thrust_at_hump_kN": 29.9,
+      "spare_thrust_at_hump_pct": 80.0,
+      "least_spare_after_hump_pct": 1.0,
+      "time_s": null,
+      "run_m": null
+    },
+    "2.6 m planing width": {
+      "stall_kt": 67.1,
+      "liftoff_kt": 73.8,
+      "hump_speed_kt": 24.1,
+      "hump_drag_kN": 18.4,
+      "thrust_at_hump_kN": 31.9,
+      "spare_thrust_at_hump_pct": 73.0,
+      "least_spare_after_hump_pct": 10.0,
+      "time_s": 31.1,
+      "run_m": 791
+    },
+    "50 m2 wing": {
+      "stall_kt": 74.1,
+      "liftoff_kt": 81.5,
+      "hump_speed_kt": 25.5,
+      "hump_drag_kN": 16.8,
+      "thrust_at_hump_kN": 31.6,
+      "spare_thrust_at_hump_pct": 89.0,
+      "least_spare_after_hump_pct": -0.0,
+      "time_s": null,
+      "run_m": null
+    },
+    "hot day at 1,500 m lake": {
+      "stall_kt": 75.0,
+      "liftoff_kt": 82.5,
+      "hump_speed_kt": 25.5,
+      "hump_drag_kN": 16.8,
+      "thrust_at_hump_kN": 25.3,
+      "spare_thrust_at_hump_pct": 50.0,
+      "least_spare_after_hump_pct": 0.0,
+      "time_s": null,
+      "run_m": null
+    },
+    "one engine stopped": {
+      "stall_kt": 67.1,
+      "liftoff_kt": 73.8,
+      "hump_speed_kt": 21.6,
+      "hump_drag_kN": 16.3,
+      "thrust_at_hump_kN": 16.2,
+      "spare_thrust_at_hump_pct": -0.0,
+      "least_spare_after_hump_pct": null,
+      "time_s": null,
+      "run_m": null
+    },
+    "no takeoff flap": {
+      "stall_kt": 75.5,
+      "liftoff_kt": 83.0,
+      "hump_speed_kt": 25.5,
+      "hump_drag_kN": 16.9,
+      "thrust_at_hump_kN": 31.6,
+      "spare_thrust_at_hump_pct": 88.0,
+      "least_spare_after_hump_pct": -0.0,
+      "time_s": null,
+      "run_m": null
+    },
+    "less wing lift on the water (1.0)": {
+      "stall_kt": 67.1,
+      "liftoff_kt": 73.8,
+      "hump_speed_kt": 25.5,
+      "hump_drag_kN": 16.8,
+      "thrust_at_hump_kN": 31.6,
+      "spare_thrust_at_hump_pct": 88.0,
+      "least_spare_after_hump_pct": 0.0,
+      "time_s": null,
+      "run_m": null
+    },
+    "wing set 2 deg higher": {
+      "stall_kt": 67.1,
+      "liftoff_kt": 73.8,
+      "hump_speed_kt": 22.1,
+      "hump_drag_kN": 16.5,
+      "thrust_at_hump_kN": 32.4,
+      "spare_thrust_at_hump_pct": 97.0,
+      "least_spare_after_hump_pct": 10.0,
+      "time_s": 40.1,
+      "run_m": 1104
+    },
+    "wing set 4 deg higher": {
+      "stall_kt": 67.1,
+      "liftoff_kt": 73.8,
+      "hump_speed_kt": 22.1,
+      "hump_drag_kN": 16.4,
+      "thrust_at_hump_kN": 32.4,
+      "spare_thrust_at_hump_pct": 97.0,
+      "least_spare_after_hump_pct": 18.0,
+      "time_s": 33.5,
+      "run_m": 870
+    },
+    "friction scaled to full size": {
+      "stall_kt": 67.1,
+      "liftoff_kt": 73.8,
+      "hump_speed_kt": 25.0,
+      "hump_drag_kN": 14.8,
+      "thrust_at_hump_kN": 31.7,
+      "spare_thrust_at_hump_pct": 114.0,
+      "least_spare_after_hump_pct": 21.0,
+      "time_s": 28.0,
+      "run_m": 713
+    },
+    "wing 2 deg higher and friction scaled": {
+      "stall_kt": 67.1,
+      "liftoff_kt": 73.8,
+      "hump_speed_kt": 25.0,
+      "hump_drag_kN": 14.7,
+      "thrust_at_hump_kN": 31.7,
+      "spare_thrust_at_hump_pct": 116.0,
+      "least_spare_after_hump_pct": 29.0,
+      "time_s": 26.3,
+      "run_m": 654
+    },
+    "narrow hull, 50 m2 wing, 2.69 m propellers": {
+      "stall_kt": 74.1,
+      "liftoff_kt": 81.5,
+      "hump_speed_kt": 24.5,
+      "hump_drag_kN": 18.7,
+      "thrust_at_hump_kN": 28.3,
+      "spare_thrust_at_hump_pct": 51.0,
+      "least_spare_after_hump_pct": -1.0,
+      "time_s": null,
+      "run_m": null
+    },
+    "2.69 m propellers, wing 4 deg higher": {
+      "stall_kt": 67.1,
+      "liftoff_kt": 73.8,
+      "hump_speed_kt": 22.1,
+      "hump_drag_kN": 16.4,
+      "thrust_at_hump_kN": 28.6,
+      "spare_thrust_at_hump_pct": 75.0,
+      "least_spare_after_hump_pct": 9.0,
+      "time_s": 49.5,
+      "run_m": 1348
+    },
+    "2.69 m propellers, wing 4 deg higher, 7,938 kg": {
+      "stall_kt": 64.4,
+      "liftoff_kt": 70.8,
+      "hump_speed_kt": 22.1,
+      "hump_drag_kN": 15.0,
+      "thrust_at_hump_kN": 28.6,
+      "spare_thrust_at_hump_pct": 91.0,
+      "least_spare_after_hump_pct": 22.0,
+      "time_s": 30.0,
+      "run_m": 724
+    },
+    "wing 4 deg higher and friction scaled": {
+      "stall_kt": 67.1,
+      "liftoff_kt": 73.8,
+      "hump_speed_kt": 25.0,
+      "hump_drag_kN": 14.6,
+      "thrust_at_hump_kN": 31.7,
+      "spare_thrust_at_hump_pct": 117.0,
+      "least_spare_after_hump_pct": 38.0,
+      "time_s": 24.9,
+      "run_m": 604
+    },
+    "wing 2 deg higher, friction scaled, 1,200 hp, flap to 2.1": {
+      "stall_kt": 63.8,
+      "liftoff_kt": 70.2,
+      "hump_speed_kt": 25.0,
+      "hump_drag_kN": 14.7,
+      "thrust_at_hump_kN": 34.9,
+      "spare_thrust_at_hump_pct": 138.0,
+      "least_spare_after_hump_pct": 49.0,
+      "time_s": 18.1,
+      "run_m": 404
+    }
+  },
+  "spread_10_50_90": {
+    "samples": 300,
+    "failed_to_take_off": 63,
+    "run_m": [
+      588.2,
+      856.0,
+      1527.0
+    ],
+    "time_s": [
+      24.0,
+      32.4,
+      52.3
+    ],
+    "spare_thrust_at_hump_pct": [
+      84.6,
+      103.0,
+      128.0
+    ],
+    "least_spare_after_hump_pct": [
+      4.0,
+      14.0,
+      27.0
+    ],
+    "hump_drag_kN": [
+      14.3,
+      15.7,
+      17.5
+    ],
+    "share_with_25pct_spare_at_hump": 1.0,
+    "share_with_25pct_spare_everywhere": 0.14
+  },
+  "planing_formula_over_scaled_tank_near_hump": 0.84,
+  "hull_comparison": {
+    "deadrise_ours_deg": 19.3,
+    "deadrise_s40_deg": 22,
+    "forebody_over_beam_ours": 2.87,
+    "forebody_over_beam_s40": 2.82,
+    "load_coefficient_ours": 0.298,
+    "load_coefficient_s40": 0.47
+  }
+}

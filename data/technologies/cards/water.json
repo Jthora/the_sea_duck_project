@@ -1,0 +1,1430 @@
+[
+ {
+  "id": "WAT-001",
+  "name": "Planing-tail hull",
+  "group": "Hull shapes",
+  "what": "A flying-boat hull with a very deep step and a slim raised tail boom, so the back of the hull stays clear of the water at speed.",
+  "benefit": "NACA wind-tunnel tests in 1947 found up to 44% less minimum air drag with the step faired in, compared with an ordinary stepped hull with a long afterbody.",
+  "use": "A rival shape to test against our wide cargo hull, or a source of ideas for the area behind the step.",
+  "catch": "The slimmest version had water drag about as high as a float seaplane, and it landed steadily only with the balance point well aft. It is also too narrow for our hold.",
+  "first_test": "Tow two small printed hulls side by side, one ordinary and one with a deep step and raised tail, both at our width.",
+  "evidence": "C",
+  "evidence_note": "Measured by NACA in a wind tunnel and a towing tank. The air and water results come from different models.",
+  "rights": "open",
+  "rights_note": "US government reports from 1947 and 1948, marked public. No patent search was done.",
+  "ready": "now",
+  "when": "design tool",
+  "problems": [
+   "P2",
+   "P9"
+  ],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "NACA RM L7C18, three deep-stepped planing-tail hulls",
+    "url": "https://ntrs.nasa.gov/citations/20090022391",
+    "opened": true
+   },
+   {
+    "title": "NACA RM L8G16, water tests of a refined planing-tail hull",
+    "url": "https://ntrs.nasa.gov/citations/20050019278",
+    "opened": true
+   }
+  ],
+  "checker_note": "Both reports checked; water-test PDF opened. NACA developed and tested this hull itself, so B was lowered to C. Also see AIR-020."
+ },
+ {
+  "id": "WAT-002",
+  "name": "Slender hull with a length-beam ratio of 15",
+  "group": "Hull shapes",
+  "what": "A hull that is very long for its width. Length-beam ratio means length divided by width. NACA compared a ratio of 15 with a more usual 6.",
+  "benefit": "NACA model tests reported takeoff time, distance and water drag about the same as the ratio-6 hull. A companion wind-tunnel series found lower air drag as hulls got slimmer.",
+  "use": "Supports the idea of a narrow planing surface under a wide cargo body, with the wide part kept above the water.",
+  "catch": "We read only the catalogue records and search extracts because the PDFs exceed our size limit. A wide body above a narrow bottom was not tested there.",
+  "first_test": "Read TN 1570 in full, then put its bottom shape and ours through the same planing calculator at our weight.",
+  "evidence": "C",
+  "evidence_note": "NACA model tests, but the results here come from search extracts, not from our reading of the full report.",
+  "rights": "open",
+  "rights_note": "US government reports from 1947 and 1948, marked public. No patent search was done.",
+  "ready": "now",
+  "when": "design tool",
+  "problems": [
+   "P2",
+   "P9"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "NACA TN 1570, flying boat with a length-beam ratio of 15",
+    "url": "https://ntrs.nasa.gov/citations/19930082382",
+    "opened": true
+   },
+   {
+    "title": "NACA TN 1305, effect of length-beam ratio on air drag",
+    "url": "https://ntrs.nasa.gov/citations/19930081937",
+    "opened": true
+   }
+  ],
+  "checker_note": "PDFs are over the size limit. A search extract supports similar takeoff figures. Read the full reports before using any number."
+ },
+ {
+  "id": "WAT-003",
+  "name": "Retractable planing flap that hides the step",
+  "group": "Hull shapes",
+  "what": "A hinged panel on the hull bottom ahead of the step. Lowered, it makes a normal step. Raised, the bottom has no step at all.",
+  "benefit": "In NACA's 1944 tank test the step-free model landed very steadily, and the landing run down to about hump speed fell from 2,100 ft to 1,100 ft (640 m to 335 m).",
+  "use": "Shorter water landings, and possibly less air drag in cruise if the step disappears in flight.",
+  "catch": "NACA warned that a very shallow step can cause violent instability, so a half-open flap could be dangerous. It is also a moving part in salt water.",
+  "first_test": "Build a 1 m towed model with the flap fixed at three positions and film where it starts to bounce.",
+  "evidence": "C",
+  "evidence_note": "Measured by NACA in its towing tank on a 1/12-scale model. No full-size aircraft was tested in this report.",
+  "rights": "open",
+  "rights_note": "US government wartime report, now public. No patent search was done.",
+  "ready": "later",
+  "when": "later aircraft",
+  "problems": [
+   "P2"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "NACA RB 4B08, landing with the step reduced to zero by a planing flap",
+    "url": "https://ntrs.nasa.gov/citations/19930093021",
+    "opened": true
+   }
+  ],
+  "checker_note": "PDF opened: 2,100 to 1,100 ft confirmed, and 21 to 12 seconds. One developer study on a model, so B was lowered to C."
+ },
+ {
+  "id": "WAT-005",
+  "name": "Feeding air to the step (ventilated step)",
+  "group": "Hull shapes",
+  "what": "Air ducts or openings that let air reach the space behind the hull step, so water breaks away cleanly. Often suggested as a way to cut water drag.",
+  "benefit": "NACA tried several air-feed layouts in 1937. Water drag of its normal hull did not change noticeably. On a P3M-1 hull, air removed a sudden jump in the drag curve.",
+  "use": "Useful as a cure if our hull shows a sudden drag jump or sticks to the water. Do not count on it to save takeoff power.",
+  "catch": "Results depend on hull shape. The test covered resistance, so it does not settle what air does for landing steadiness.",
+  "first_test": "Drill closable air holes behind the step of a towed model and measure pull with them open and closed.",
+  "evidence": "X",
+  "evidence_note": "NACA tank tests contradict the general claim of lower drag, but support a narrower use.",
+  "rights": "open",
+  "rights_note": "US government report from 1937, marked public. No patent search was done.",
+  "ready": "now",
+  "when": "test aircraft",
+  "problems": [
+   "P2",
+   "P9"
+  ],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "NACA TN 594, effect of ventilating the step",
+    "url": "https://ntrs.nasa.gov/citations/19930081416",
+    "opened": true
+   }
+  ],
+  "checker_note": "PDF opened. No clear drag change on the normal hull, and the P3M-1 result, both confirmed. X holds for the general claim."
+ },
+ {
+  "id": "WAT-006",
+  "name": "Bow spray groove of the ShinMaywa US-2",
+  "group": "Spray control",
+  "what": "A groove along each side of the bow that catches rising water and turns it down, with spray strips farther back. Used on Japan's US-2 rescue amphibian.",
+  "benefit": "Naval Technology says the spray suppressor and strips let the US-2 work in waves up to about 3 m. It gives no figure for spray with and without them.",
+  "use": "Keeps water out of the engines and propellers, and off the windscreen, during takeoff in waves.",
+  "catch": "The US-2 also flies very slowly using blown wings, so the groove is only part of the reason it copes with rough water. We found no design paper in English.",
+  "first_test": "Print two bows, one with a groove, tow both through small waves and compare spray height on video.",
+  "evidence": "A",
+  "evidence_note": "In service on the US-2. The share of the benefit due to the groove alone was not found.",
+  "rights": "unknown",
+  "rights_note": "We did not search Japanese patents. The idea is decades old, but newer details could be protected.",
+  "open_route": "The groove was developed in the 1950s, so its first patents should be expired by age. Shape our own groove, and compare NACA spray strips (WAT-007).",
+  "ready": "now",
+  "when": "first aircraft",
+  "problems": [
+   "P6"
+  ],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "ShinMaywa US-2 STOL search and rescue amphibian",
+    "url": "https://www.naval-technology.com/projects/shinmaywa-us-2-stol-search-and-rescue-amphibian/",
+    "opened": true
+   },
+   {
+    "title": "MiGFlug: ShinMaywa US-2",
+    "url": "https://migflug.com/aircraft/us-2/",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened both. The first source says spray suppressor and strip, not groove; the added source describes the groove. No test figure exists."
+ },
+ {
+  "id": "WAT-007",
+  "name": "Vertical spray strips along the hull edge",
+  "group": "Spray control",
+  "what": "Thin strips fixed to the chine, the sharp edge where the hull bottom meets the side. They knock spray down before it reaches the propellers.",
+  "benefit": "Mixed in NACA tank tests. On the P3M-1 model the best of five layouts helped, but not enough. Extracts from a 1945 XPBB-1 test call unfilleted vertical strips very effective.",
+  "use": "A cheap add-on that can be tried in many shapes once the hull and propeller positions are known.",
+  "catch": "Rounding the inside corner reportedly spoiled the effect on the XPBB-1. Strips also add some air drag. Strips cannot rescue badly placed propellers.",
+  "first_test": "Tape strips of several heights to a radio-controlled hull and photograph wetting on paper propeller discs.",
+  "evidence": "B",
+  "evidence_note": "Measured by NACA. We read the P3M-1 summary, but only search extracts of the XPBB-1 report.",
+  "rights": "open",
+  "rights_note": "US government reports from 1933 and 1945, marked public. No patent search was done.",
+  "ready": "now",
+  "when": "first aircraft",
+  "problems": [
+   "P6"
+  ],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "NACA TN 482, spray strips on the P3M-1 hull",
+    "url": "https://ntrs.nasa.gov/citations/19930081381",
+    "opened": true
+   },
+   {
+    "title": "NACA ACR L5F07, spray on a powered XPBB-1 model",
+    "url": "https://ntrs.nasa.gov/citations/19930093024",
+    "opened": true
+   }
+  ],
+  "checker_note": "P3M-1 summary confirmed. The XPBB-1 PDF is over the size limit; its result comes from a search extract."
+ },
+ {
+  "id": "WAT-008",
+  "name": "Penetrating hydro-ski",
+  "group": "Softer water landings",
+  "what": "A small streamlined ski on a leg below the hull. It cuts into the wave first and opens a hollow in the water, so the hull lands more gently.",
+  "benefit": "A 1959 NASA model test measured peak loads 30 to 70% lower in smooth water and 50 to 80% lower in rough water than the same model without the ski.",
+  "use": "Could reduce hull loads in waves, and so skin and frame weight. It was shaped to fold flush into the hull.",
+  "catch": "The leg, its hinge and its salt-water seals add weight and can fail. The model hit the water at fixed angles, so handling was not tested.",
+  "first_test": "Drop a weighted panel into a pool with and without a small ski ahead of it and record the peak acceleration.",
+  "evidence": "C",
+  "evidence_note": "Measured by NASA at the Langley impact basin on a model. We did not confirm any aircraft in service with this type.",
+  "rights": "open",
+  "rights_note": "NASA report from 1959, marked public. Old ski patents should have expired but were not checked.",
+  "ready": "later",
+  "when": "later aircraft",
+  "problems": [
+   "P5"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "NASA MEMO 1-9-59L, impact load alleviation with a penetrating hydro-ski",
+    "url": "https://ntrs.nasa.gov/citations/19980228305",
+    "opened": true
+   }
+  ],
+  "checker_note": "PDF opened. The summary says 30 to 70% in smooth water; its conclusion says 34 to 66%. One developer model test, so B was lowered to C."
+ },
+ {
+  "id": "WAT-009",
+  "name": "Sprung hulls (WAM-V)",
+  "group": "Softer water landings",
+  "what": "A catamaran whose two flexible hulls are joined to the deck by springs, dampers and joints. The hulls follow the waves and the deck stays calmer.",
+  "benefit": "An Iowa computer model, checked against sea trials, gave 73% less payload bounce than a rigid deck. Virginia Tech's trials found 60 to 76% shock absorption.",
+  "use": "A steady launch, recovery or instrument boat for tests. It may also inspire sprung cargo floors or seats in the aircraft.",
+  "catch": "Two hulls on springs would be heavy and draggy on an aircraft. Virginia Tech found that the better spring set changed with wave height.",
+  "first_test": "Mount a phone accelerometer on a sprung tray and on the hull of a small boat, then compare them in chop.",
+  "evidence": "B",
+  "evidence_note": "Two university studies on real boats. We read the abstracts only.",
+  "rights": "patented",
+  "rights_note": "US 8,640,640, filed January 2010, covers two inflatable hulls carrying a body on legs. It would normally run to about 2030.",
+  "open_route": "Use a sprung seat, tray or cargo floor on a rigid hull. That leaves out the two inflatable hulls that the patent requires. Lawyer check advised.",
+  "ready": "now",
+  "when": "ground",
+  "problems": [
+   "P5"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Coupled fluid and multi-body dynamics of the WAM-V, University of Iowa",
+    "url": "https://iro.uiowa.edu/esploro/outputs/journalArticle/Coupled-computational-fluid-and-multi-body-dynamics/9984196632002771",
+    "opened": true
+   },
+   {
+    "title": "Evaluation of WAM-V suspension systems, Virginia Tech",
+    "url": "https://vtechworks.lib.vt.edu/items/34a30787-7ec5-480d-bc82-923710db522c",
+    "opened": true
+   },
+   {
+    "title": "US 8,640,640 Inflatable hull configuration",
+    "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/8640640",
+    "opened": false
+   }
+  ],
+  "checker_note": "Opened both study summaries. Corrected: 73% is from a computer model checked against sea trials. The patent page refused my request."
+ },
+ {
+  "id": "WAT-010",
+  "name": "Slam tests on ribbed composite panels",
+  "group": "Softer water landings",
+  "what": "Researchers pushed a stiffened composite boat panel into water at steady speed, turned it to different angles, and compared a computer model with the strains.",
+  "benefit": "Water crossing the ribs gave the largest strain. The authors name about 75 degrees between flow and rib as the critical case for the rib cap.",
+  "use": "Tells us which way to run ribs in printed or composite bottom panels, and which angles to test.",
+  "catch": "One panel design from one group. Printed metal or plastic panels may behave differently.",
+  "first_test": "Fit strain gauges to one ribbed printed panel and drop it at 0, 45, 75 and 90 degrees to the ribs.",
+  "evidence": "C",
+  "evidence_note": "A single peer-reviewed study with test and simulation. We read the abstract page.",
+  "rights": "open",
+  "rights_note": "The paper is open access under CC BY.",
+  "ready": "now",
+  "when": "design tool",
+  "problems": [
+   "P5",
+   "P8"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Slamming of a stringer-stiffened composite panel, EPFL record",
+    "url": "https://infoscience.epfl.ch/items/9b9dad11-7c28-4c92-a949-450d8a5444a9",
+    "opened": true
+   }
+  ],
+  "checker_note": "Summary page opened; 75 degrees and CC BY confirmed. The full paper was not read."
+ },
+ {
+  "id": "WAT-011",
+  "name": "Retractable takeoff hydrofoil for an amphibian",
+  "group": "Hydrofoils",
+  "what": "An underwater wing that lifts the hull during the takeoff run, then folds away. A 2021 study designed one for a 10-seat amphibian based on the Twin Otter.",
+  "benefit": "By calculation, the optimized foil shortened the water takeoff by about 3.5% compared with no foil. The first, unoptimized foil made it longer.",
+  "use": "Possible help for takeoff from water. The study also found the largest tail force needed fell by almost half.",
+  "catch": "The gain is small, and the study left out waves, air drawn down the strut and any foil control. A strut and hinge add weight, too.",
+  "first_test": "Add a small fixed foil to a radio-controlled flying boat of similar shape and time ten takeoffs with and without it.",
+  "evidence": "C",
+  "evidence_note": "Simulation by one university team. The foil section was checked against older water-tunnel data.",
+  "rights": "unknown",
+  "rights_note": "We did not check the paper's licence or hydrofoil patents.",
+  "open_route": "NACA published hydrofoil tests for seaplanes in the 1940s. Use those public shapes with our own strut and test a fixed foil on a model.",
+  "ready": "later",
+  "when": "later aircraft",
+  "problems": [
+   "P9"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Hydrofoil design framework for amphibious aircraft, Aerospace 8(1) 10",
+    "url": "https://www.mdpi.com/2226-4310/8/1/10",
+    "opened": true
+   }
+  ],
+  "checker_note": "Paper opened: 3.5% confirmed, for calm water. A 2026 Chalmers thesis reportedly found no shorter takeoff with a fixed foil; I could not open it."
+ },
+ {
+  "id": "WAT-012",
+  "name": "Computer-balanced electric foiling boats (Candela)",
+  "group": "Hydrofoils",
+  "what": "Electric boats that rise on underwater wings above about 16 knots. Sensors and a computer adjust the wings up to 100 times a second.",
+  "benefit": "Boote gives 0.9 kWh per nautical mile and up to 80% less energy than planing boats. A reviewer on a ride saw 1 to 1.2 kWh per nautical mile.",
+  "use": "Shows that fast automatic foil control works on a boat people can buy. Such a boat could also serve as a quiet chase or support boat.",
+  "catch": "A boat foils for hours, while an aircraft needs only seconds of help. We found no independent test of the 80% figure.",
+  "first_test": "Borrow or rent one and log battery energy against GPS distance at three speeds.",
+  "evidence": "C",
+  "evidence_note": "Figures from a magazine report that appear to come from the maker.",
+  "rights": "unknown",
+  "rights_note": "A commercial product. Its patents were not checked.",
+  "open_route": "Build our own foil control on the open ArduPilot software (WAT-014) with a height sensor. The boat's own design and software are not needed.",
+  "ready": "now",
+  "when": "ground",
+  "problems": [
+   "P9"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Candela C-8: is this the electric future? Boote magazine",
+    "url": "https://www.boote-magazin.de/en/boats/electric-boats/candela-c-8-is-this-the-electric-future/",
+    "opened": true
+   },
+   {
+    "title": "Electrek: Candela C-8 first flight",
+    "url": "https://electrek.co/2022/07/13/candela-c-8-first-flight-electric-boat/",
+    "opened": true
+   }
+  ],
+  "checker_note": "Opened Boote and added a reviewer's ride: 1 to 1.2 kWh per nautical mile, a little worse than the 0.9 quoted. The 80% is still the maker's."
+ },
+ {
+  "id": "WAT-013",
+  "name": "REGENT Viceroy seaglider",
+  "group": "Hydrofoils",
+  "what": "A 12-passenger electric craft that floats, then rides on hydrofoils, then flies low over the water. A full-size prototype carried people on its foils in 2025.",
+  "benefit": "In September 2026 it flew with a crew for 596 m in 30 seconds, about 10 m up. The company says foils help in waves, but gives no wave height or energy use.",
+  "use": "A full-size example, with a 65 ft span against our 75 ft, for watching how foils, propellers and salt spray get along.",
+  "catch": "The published material is mostly company news. One short flight says little about range, waves or safety.",
+  "first_test": "Study public videos frame by frame to estimate foiling speed, spray height and pitch changes.",
+  "evidence": "D",
+  "evidence_note": "The foil tests and a short flight took place, but we found no adequate measurements for the claimed advantages.",
+  "rights": "unknown",
+  "rights_note": "Company design. Patents were not checked.",
+  "open_route": "Combine public NASA ground-effect reports (AIR-033) with open foil control software (WAT-014). No part of this company's design is needed.",
+  "ready": "watch",
+  "when": "later aircraft",
+  "problems": [
+   "P6",
+   "P9"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Viceroy seaglider takes flight, sort of, in first crewed foil test, gCaptain",
+    "url": "https://gcaptain.com/viceroy-seaglider-takes-flight-sort-of-in-first-crewed-foil-test/",
+    "opened": true
+   },
+   {
+    "title": "Maritime Executive: first crewed flight",
+    "url": "https://maritime-executive.com/article/regent-s-prototype-seaglider-completes-first-human-crewed-flight",
+    "opened": true
+   }
+  ],
+  "checker_note": "Updated: it made its first crewed flight in September 2026. Removed the wrong statement that its 65 ft span is close to our 75 ft."
+ },
+ {
+  "id": "WAT-014",
+  "name": "Student foiling boat with printed parts",
+  "group": "Hydrofoils",
+  "what": "A bachelor-thesis model boat that rides on hydrofoils. It has 3D-printed parts and an off-the-shelf drone autopilot running ArduPilot.",
+  "benefit": "The builder reports several minutes of stable foiling. Height was still set by hand with the throttle, because the autopilot's altitude-hold modes did not work for him.",
+  "use": "A low-cost starting point for our own foil and porpoising experiments at model size.",
+  "catch": "Waves can fool a height sensor that points at the water. Forum members advised smoothing its signal before using it.",
+  "first_test": "Copy the layout at about 1 m length and log pitch, height and power on calm water.",
+  "evidence": "C",
+  "evidence_note": "Reported by the builder on a forum. No measured data were posted in the thread we read.",
+  "rights": "mixed",
+  "rights_note": "ArduPilot is GPL-3.0. No licence was found for the boat's own parts.",
+  "open_route": "Use ArduPilot, which is GPL-3.0, with foils and mounts we draw and publish ourselves. Do not copy the student's unlicensed parts.",
+  "ready": "now",
+  "when": "test aircraft",
+  "problems": [
+   "P9"
+  ],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "Height control for hydrofoil boat, ArduPilot forum",
+    "url": "https://discuss.ardupilot.org/t/height-altitude-control-for-hydrofoil-boat/138045",
+    "opened": true
+   },
+   {
+    "title": "ArduPilot source code",
+    "url": "https://github.com/ArduPilot/ardupilot",
+    "opened": true
+   }
+  ],
+  "checker_note": "Forum thread and ArduPilot page opened. Claims match the thread. No measured data or part licence were found."
+ },
+ {
+  "id": "WAT-016",
+  "name": "Water scoops on emergency floats",
+  "group": "Staying upright",
+  "what": "Fabric pockets on inflatable floats that fill with water. Their weight resists tipping, as on many life rafts. Studied for ditched helicopters.",
+  "benefit": "Model tests for the UK CAA raised the capsize limit by about one sea state on eight of nine helicopter types.",
+  "use": "An emergency kit to keep a damaged or drifting aircraft upright in waves long enough to get people out.",
+  "catch": "In the cases studied the scoops raised float forces by 12 to 17%, so attachments must be stronger. A flying boat floats differently from a helicopter.",
+  "first_test": "Add small cloth pockets to a floating model's wing floats and find the wave height that tips it over.",
+  "evidence": "B",
+  "evidence_note": "Tests commissioned by a safety regulator and published. The follow-up study estimated about 0.28% higher helicopter cost.",
+  "rights": "unknown",
+  "rights_note": "The CAA report limits copying. Patents on scoops were not checked.",
+  "open_route": "Water pockets are old practice on life rafts. Sew our own simple pockets and test them on a model; do not copy a commercial float.",
+  "ready": "now",
+  "when": "first aircraft",
+  "problems": [],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "CAA Paper 2005/06, helicopter ditching and crashworthiness research",
+    "url": "https://www.caa.co.uk/publication/download/13100",
+    "opened": true
+   }
+  ],
+  "checker_note": "CAA report opened: eight of nine types, 12 to 17% and 0.28% confirmed."
+ },
+ {
+  "id": "WAT-017",
+  "name": "Interceptor blades with a stern flap",
+  "group": "Trim and porpoising",
+  "what": "A thin blade pushed a little way down at the back edge of a planing hull, combined with a small flap. Together they lower the bow and reduce drag.",
+  "benefit": "Tank tests in Taiwan on a 20 m patrol boat model showed 21% less drag at the best speed and 12% at the 40-knot design speed, compared with the bare hull.",
+  "use": "A small device at the step or stern could reduce the drag peak in the takeoff run and adjust trim angle.",
+  "catch": "The gain depends on speed. Lowering the nose too far at high speed can make a hull unstable, and a flying boat needs to raise its nose to lift off.",
+  "first_test": "Glue thin strips of 1, 2 and 3 mm to a towed hull model and measure pull and nose angle at each speed.",
+  "evidence": "B",
+  "evidence_note": "University and commercial tank tests on models of two patrol boats.",
+  "rights": "unknown",
+  "rights_note": "The principle is widely used on boats. Specific products may be patented, and we did not check.",
+  "open_route": "Stern blades are old. US 6,006,689, filed in 1998, is expired by age and describes a moving type. Test a fixed strip of our own first.",
+  "ready": "now",
+  "when": "test aircraft",
+  "problems": [
+   "P9"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Compound effects of interceptor with stern flap for two fast monohulls",
+    "url": "https://scholars.lib.ntu.edu.tw/bitstream/123456789/71477/1/01405650.pdf",
+    "opened": true
+   }
+  ],
+  "checker_note": "Paper opened: 21% and 12% confirmed, on boat models only."
+ },
+ {
+  "id": "WAT-018",
+  "name": "Automatic trim control for planing hulls",
+  "group": "Trim and porpoising",
+  "what": "Software that moves an interceptor blade to hold the best nose angle as speed changes. The study uses a standard control method called LQR.",
+  "benefit": "In simulation the controller followed the best-trim target for two of three speed profiles. It lagged at the start of the fastest-changing one.",
+  "use": "A starting point for software that helps a pilot avoid porpoising, the rocking bounce a flying boat can develop on the water.",
+  "catch": "It was tested only by calculation, in calm water and without wings or an elevator. Its failure during quick speed changes matters for takeoff.",
+  "first_test": "Repeat the published model in Python, add wing lift and an elevator, and see whether it still holds trim.",
+  "evidence": "C",
+  "evidence_note": "A single simulation study using standard planing-hull formulas.",
+  "rights": "unknown",
+  "rights_note": "The paper is open access, but its licence terms were not checked.",
+  "open_route": "Write our own code from published planing formulas, using OpenPlaning (WAT-040) as the free starting point.",
+  "ready": "soon",
+  "when": "test aircraft",
+  "problems": [
+   "P9"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Control of dynamic trim for planing vessels with interceptors, Brodogradnja 2023",
+    "url": "https://hrcak.srce.hr/file/416769",
+    "opened": true
+   }
+  ],
+  "checker_note": "Paper opened: simulation only, best trim followed in two of three cases. Confirmed."
+ },
+ {
+  "id": "WAT-019",
+  "name": "Air bubbles and air pockets under ships",
+  "group": "Air and drag",
+  "what": "Compressors feed bubbles under a ship, or keep air in shallow pockets in its flat bottom, so less of the hull rubs against water.",
+  "benefit": "Lloyd's Register found a 6.5% median net power saving on a cruise ship with bubbles, and 7 to 8% less fuel on a cargo ship with air pockets.",
+  "use": "A lesson more than a part: count the pump power, and test with the system on and off on the same day.",
+  "catch": "These are large, slow ships with flat bottoms. A flying boat already draws air under its step. IMO gives 2 to 8% and says savings are hard to prove in service.",
+  "first_test": "Feed air from a small pump under a flat towed plate and weigh the pull saved against the pump's power.",
+  "evidence": "B",
+  "evidence_note": "Lloyd's Register analysed the data. For the air pockets, the maker supplied the sea-trial data.",
+  "rights": "unknown",
+  "rights_note": "Commercial systems. Patents were not checked.",
+  "open_route": "NACA published hulls with air fed to the step in 1937 (WAT-005). Use our own pump and holes in a towed plate; no commercial system is needed.",
+  "ready": "watch",
+  "when": "design tool",
+  "problems": [
+   "P9"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "LR: 9.6% gross and 6.5% net savings from Silverstream system",
+    "url": "https://www.lr.org/en/knowledge/press-room/press-listing/press-release/2026/assessment-confirms-9.6-gross-and-6.5-net-propulsion-power-savings-from-silverstream-system-on-cruise-ship",
+    "opened": true
+   },
+   {
+    "title": "LR verifies Damen Air Cavity System",
+    "url": "https://www.lr.org/en/knowledge/press-room/press-listing/press-release/2025/lr-verifies-damen-air-cavity-system-fuel-efficiency/",
+    "opened": true
+   },
+   {
+    "title": "IMO GreenVoyage2050: air cavity lubrication",
+    "url": "https://greenvoyage2050.imo.org/technology/air-cavity-lubrication/",
+    "opened": true
+   }
+  ],
+  "checker_note": "Both Lloyd's Register pages confirmed. The EU agency link refused my request, so I replaced it with an opened IMO page giving 2 to 8%."
+ },
+ {
+  "id": "WAT-020",
+  "name": "Water-repellent micro-trenches that hold air",
+  "group": "Air and drag",
+  "what": "Tiny lengthwise grooves covered in even smaller needles. They trap a thin film of air, so moving water slides over air instead of a solid surface.",
+  "benefit": "UCLA measured up to 27% less friction than a smooth surface in a fast towing tank. The benefit shrank again at higher speeds.",
+  "use": "Perhaps small patches on parts of the hull that stay wet at taxi speed.",
+  "catch": "Samples were only 4 by 7 cm. Air can be lost through waves, depth or dirt, and nobody has shown it surviving sand, landings and cleaning.",
+  "first_test": "Coat a small plate with a shop-bought water-repellent spray, tow it, and time how long the silvery air film lasts.",
+  "evidence": "C",
+  "evidence_note": "Peer-reviewed tests by the developers, in a tank and later under a small motorboat.",
+  "rights": "unknown",
+  "rights_note": "The paper is CC BY. Patents on the surface were not checked.",
+  "open_route": "NASA riblets (AIR-005) need no trapped air and their early patent is expired. Test a printed ribbed plate against a water-repellent one.",
+  "ready": "watch",
+  "when": "later aircraft",
+  "problems": [
+   "P9"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Superhydrophobic drag reduction in high-speed towing tank, UCLA",
+    "url": "https://escholarship.org/content/qt98c298z2/qt98c298z2.pdf",
+    "opened": true
+   },
+   {
+    "title": "Sustainability of the air film in high-speed open water",
+    "url": "https://par.nsf.gov/biblio/10451567",
+    "opened": true
+   }
+  ],
+  "checker_note": "Paper opened: 27% and the 4 by 7 cm samples confirmed. The licence covers the paper, not any patent."
+ },
+ {
+  "id": "WAT-021",
+  "name": "AIRCOAT stick-on air-holding film",
+  "group": "Air and drag",
+  "what": "An EU project copied the floating fern Salvinia, whose hairs hold air under water. The result is a textured adhesive film for ship hulls.",
+  "benefit": "The project reports up to 9% less friction in near-operational tests, mainly at higher speeds. One patch stayed intact for several weeks on a commercial ship.",
+  "use": "A film is easier to try and replace than a special hull. It could be tested on a float before anyone changes the paint.",
+  "catch": "Longer sea trials showed marine growth, possibly because the air had dissolved away. The project says long-term air holding is not solved.",
+  "first_test": "Stick a square of any air-holding film on a test float for a month and photograph it each week.",
+  "evidence": "C",
+  "evidence_note": "Reported by the project team to the European Commission. We found no independent test.",
+  "rights": "unknown",
+  "rights_note": "The report names a film product, but we did not find its patents or licence.",
+  "open_route": "Test a plain ribbed film based on public NASA riblet reports. A long-lasting open air-holding film still has to be invented.",
+  "ready": "watch",
+  "when": "later aircraft",
+  "problems": [
+   "P9"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "AIRCOAT results, CORDIS",
+    "url": "https://cordis.europa.eu/project/id/764553/reporting",
+    "opened": true
+   }
+  ],
+  "checker_note": "EU project page opened: up to 9% and the growth problem confirmed. No independent test was found."
+ },
+ {
+  "id": "WAT-022",
+  "name": "Soft dolphin-skin coatings",
+  "group": "Air and drag",
+  "what": "Rubbery coatings meant to calm the thin layer of flow beside a surface. Max Kramer claimed large drag cuts around 1960, inspired by dolphins.",
+  "benefit": "Large savings have been claimed. A US National Bureau of Standards test in air found friction no different, in any meaningful way, from a rigid surface.",
+  "use": "A caution against building savings from soft skins into our estimates. The idea is still being researched.",
+  "catch": "Reviews found in our search say several early attempts to repeat Kramer's result failed. Some later laboratory tests report savings of a few percent.",
+  "first_test": "Tow two identical plates, one with a soft silicone layer, and swap them several times without telling the person measuring.",
+  "evidence": "X",
+  "evidence_note": "A government laboratory found no meaningful gain on a soft membrane. It was not Kramer's exact coating.",
+  "rights": "unknown",
+  "rights_note": "Kramer's old patents should have expired but were not checked. Newer coatings may be protected.",
+  "open_route": "No route is needed while tests show no clear gain. Kramer's patents from about 1960 should be expired by age if anyone repeats his work.",
+  "ready": "watch",
+  "when": "design tool",
+  "problems": [],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Experimental investigation of drag on a compliant surface, NBS 1979",
+    "url": "https://ntrs.nasa.gov/citations/19810042112",
+    "opened": true
+   },
+   {
+    "title": "Compliant coatings: a decade of progress",
+    "url": "https://typeset.io/pdf/compliant-coatings-a-decade-of-progress-58eof2bq01.pdf",
+    "opened": false
+   }
+  ],
+  "checker_note": "NBS summary opened: no significant change, so X holds. The review paper was not opened."
+ },
+ {
+  "id": "WAT-023",
+  "name": "Sharklet shark-skin texture against growth",
+  "group": "Keeping the hull clean",
+  "what": "A pattern of tiny ribs, copied from shark skin, that makes it harder for algae and other life to settle. It uses shape instead of poison.",
+  "benefit": "In laboratory tests by its developers, 77% fewer algae spores settled than on smooth silicone, according to a 2007 abstract found in our search.",
+  "use": "Hull areas that stay in the water between flights, sensor windows and cooling-water inlets.",
+  "catch": "Laboratory results used one kind of algae. A review extract says one shark-skin texture lost much of its effect after six months in the sea.",
+  "first_test": "Hang textured and smooth silicone tiles from a dock for eight weeks and photograph both every week.",
+  "evidence": "C",
+  "evidence_note": "Laboratory results from the developing group. The pages with the numbers could not be opened.",
+  "rights": "expired",
+  "rights_note": "US 7,650,848 (University of Florida) is listed as expired in February 2024. Related patents may still be active.",
+  "ready": "soon",
+  "when": "first aircraft",
+  "problems": [],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "US 7,650,848 Surface topographies for non-toxic bioadhesion control",
+    "url": "https://patents.google.com/patent/US7650848B2/en",
+    "opened": true
+   },
+   {
+    "title": "Engineered antifouling microtopographies, University of Birmingham record",
+    "url": "https://research.birmingham.ac.uk/en/publications/engineered-antifouling-microtopographies-effect-of-feature-size-g/",
+    "opened": false
+   }
+  ],
+  "checker_note": "I could not open the patent or the study. A search extract supports 77% and similar averages in later tests. Expiry comes from the scout's record."
+ },
+ {
+  "id": "WAT-024",
+  "name": "Ultrasonic hull cleaning",
+  "group": "Keeping the hull clean",
+  "what": "Small speakers fixed inside the hull make it vibrate at high pitch, to discourage slime and shellfish from settling.",
+  "benefit": "Practical Boat Owner ran four systems for one summer against two boats without them. Slime was lighter and wiped off more easily, but no hull stayed fully clean.",
+  "use": "Only worth considering for an aircraft moored for weeks. The sound units could also be tried on water inlets.",
+  "catch": "The benefit was small, some crews switched the units off because of noise, and steady vibration near aircraft joints has not been studied here.",
+  "first_test": "Run one unit on one of two identical moored test hulls for two months and weigh the growth scraped off each.",
+  "evidence": "B",
+  "evidence_note": "An independent magazine comparison, but with only six boats and one season.",
+  "rights": "unknown",
+  "rights_note": "Several commercial makers. Patents were not checked.",
+  "open_route": "Pull the aircraft out and rinse it, which needs no device. If tried, build a simple driver from standard ultrasonic parts and test it.",
+  "ready": "now",
+  "when": "ground",
+  "problems": [],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Ultrasonic antifouling tested, Practical Boat Owner",
+    "url": "https://www.pbo.co.uk/gear/ultrasonic-antifouling-tested-hull-72549",
+    "opened": true
+   }
+  ],
+  "checker_note": "Magazine test opened: small benefit and no fully clean hull confirmed. B is for six boats and one season."
+ },
+ {
+  "id": "WAT-025",
+  "name": "Aircraft corrosion sensors (Luna LS2A)",
+  "group": "Salt and corrosion",
+  "what": "A small wired or wireless box that records humidity, temperature, salt wetness and how quickly a sample of aluminium is corroding inside the aircraft.",
+  "benefit": "On a US Navy UH-1N helicopter for five months, onboard readings described the real exposure much better than local weather-station data, according to the maker.",
+  "use": "Place sensors in the bilge, tail booms and ramp hinge to learn where salt collects and when to inspect.",
+  "catch": "The maker's page gives no accuracy figures. A sensor watches one spot, so its location matters.",
+  "first_test": "Put cheap humidity loggers and bare aluminium strips in three parts of a boat for two months and compare them.",
+  "evidence": "C",
+  "evidence_note": "Reported by the maker from a Navy aircraft trial. We found no flying-boat trial.",
+  "rights": "unknown",
+  "rights_note": "Commercial product. Patents were not checked.",
+  "open_route": "Build our own logger from bare aluminium strips and an open humidity sensor board (WAT-031), then weigh the strips to check it.",
+  "ready": "now",
+  "when": "first aircraft",
+  "problems": [
+   "P8"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Aircraft corrosion sensing and service environmental monitoring, Luna",
+    "url": "https://lunainc.com/blog/aircraft-corrosion-sensing-and-service-environmental-monitoring",
+    "opened": true
+   }
+  ],
+  "checker_note": "Maker's page opened: UH-1N trial of five months confirmed. No accuracy figure or independent test was found."
+ },
+ {
+  "id": "WAT-026",
+  "name": "Aluminium-rich primer without chromate",
+  "group": "Salt and corrosion",
+  "what": "A paint primer filled with a special aluminium alloy powder that corrodes in place of the aircraft skin. It aims to replace toxic chromate primers.",
+  "benefit": "US Navy researchers report significantly better protection against mixed-metal corrosion than leading primers. The new project's target is at least 25% better.",
+  "use": "Protection for joints where aluminium meets steel or carbon fibre in salt water.",
+  "catch": "The page gives no field results, and its pigment still used some chromium treatment when written. Completion was expected in 2026.",
+  "first_test": "Salt-spray small riveted coupons painted with two primers already approved for aircraft, to set a baseline for later comparison.",
+  "evidence": "C",
+  "evidence_note": "Laboratory results reported by the developers. Aircraft trials were planned but not reported.",
+  "rights": "unknown",
+  "rights_note": "Developed by the US Navy. Patents and licences were not checked.",
+  "open_route": "Buy a primer already approved without chromate. Magnesium-rich primers from university work are an older lead; their patents were not checked.",
+  "ready": "soon",
+  "when": "first aircraft",
+  "problems": [
+   "P8"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Aluminium-rich primer project, SERDP-ESTCP",
+    "url": "https://serdp-estcp.mil/projects/details/7e2f9eff-5ce8-4544-8b29-833d6f5c0b31",
+    "opened": true
+   }
+  ],
+  "checker_note": "Project page opened: the 25% is a target, not a result. Field results were not found."
+ },
+ {
+  "id": "WAT-027",
+  "name": "Water-displacing oils in riveted joints",
+  "group": "Salt and corrosion",
+  "what": "Thin oils and waxes sprayed into aircraft joints to push out water and slow corrosion. The aircraft industry already uses them widely.",
+  "benefit": "Known for corrosion protection, but there is a cost. RMIT University found that treated lap joints lasted half as many load cycles or fewer at middle loads.",
+  "use": "Protects seams in the hull and booms, as long as the strength tests are done on treated joints.",
+  "catch": "The oil lets riveted plates slip, so rivets and holes carry more load. At the lowest loads tested the effect was not significant.",
+  "first_test": "Make ten small riveted joints, oil five, and run all of them to failure on a fatigue machine.",
+  "evidence": "A",
+  "evidence_note": "In wide use, according to the paper. The loss of fatigue life was measured by a university.",
+  "rights": "unknown",
+  "rights_note": "Commercial products with their own terms. The practice itself is old.",
+  "open_route": "Old oil and lanolin mixtures from the 1940s are public. For crewed aircraft, buy an approved product and test treated joints.",
+  "ready": "now",
+  "when": "first aircraft",
+  "problems": [
+   "P8"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Influence of corrosion treatments on fatigue of joints, ICAS 2010",
+    "url": "https://icas.org/ICAS_ARCHIVE/ICAS2010/PAPERS/354.PDF",
+    "opened": true
+   }
+  ],
+  "checker_note": "Paper opened: treated joints lasted half as long or less at middle loads. Confirmed."
+ },
+ {
+  "id": "WAT-028",
+  "name": "Daily fresh-water rinse for turboprop engines",
+  "group": "Salt and corrosion",
+  "what": "Clean drinking-quality water is sprayed through the engine after the last flight to remove salt, first the compressor and then the turbine.",
+  "benefit": "Pratt & Whitney Canada advises it daily in salty air to limit corrosion of the compressor and hot turbine parts. The article gives no figure for added life.",
+  "use": "Sets a design need: rinse fittings, drains and a clean-water supply that one person can use at a remote dock.",
+  "catch": "Rinsing only the compressor moves salt into the turbine. Water left inside also causes corrosion, so the engine must be run dry.",
+  "first_test": "Add rinse points, drain paths and about ten minutes of access to the engine layout, then walk through it on a mock-up.",
+  "evidence": "A",
+  "evidence_note": "Standard practice recommended by the engine maker. No comparison data were given.",
+  "rights": "unknown",
+  "rights_note": "The procedure is in the maker's manuals, which are copyrighted. The method itself is common.",
+  "open_route": "Fresh-water rinsing is common practice. Design our own fittings and drains, and follow the engine maker's manual for the procedure.",
+  "ready": "now",
+  "when": "first aircraft",
+  "problems": [
+   "P6"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Desalination washes: keep your engine salt-free, Pratt & Whitney",
+    "url": "https://www.rtx.com/prattwhitney/blogs/airtime/2017/03/31/desalination-washes---keep-your-engine-salt-free",
+    "opened": true
+   }
+  ],
+  "checker_note": "Engine maker's article opened and confirmed. It gives no figure for added life."
+ },
+ {
+  "id": "WAT-029",
+  "name": "Printable aluminium made for sea water",
+  "group": "Salt and corrosion",
+  "what": "A new aluminium alloy with manganese, chromium and zirconium, designed for metal 3D printing instead of borrowed from casting.",
+  "benefit": "Chalmers researchers found it resisted corrosion better than the common printing alloy AlSi10Mg, in salt solution and in natural sea water.",
+  "use": "A candidate for printed brackets, frames or fittings that get wet.",
+  "catch": "The page does not cover fatigue, welding, joints with other metals or long exposure, and the alloy has no aircraft approval that we know of.",
+  "first_test": "Hang printed AlSi10Mg and ordinary marine aluminium coupons in sea water for three months to set a baseline.",
+  "evidence": "C",
+  "evidence_note": "One research group. We read the abstract, which gives no corrosion rates.",
+  "rights": "unknown",
+  "rights_note": "The alloy's patent status and suppliers were not checked.",
+  "open_route": "Use standard printed AlSi10Mg with a sealed surface, or machined marine aluminium. An open alloy recipe would need our own tests.",
+  "ready": "soon",
+  "when": "later aircraft",
+  "problems": [
+   "P8"
+  ],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "Corrosion of additively manufactured aluminium for marine use, Chalmers",
+    "url": "https://research.chalmers.se/en/publication/?id=541071",
+    "opened": true
+   }
+  ],
+  "checker_note": "Summary page opened and confirmed. It gives no corrosion rates, so the size of the gain is unknown."
+ },
+ {
+  "id": "WAT-030",
+  "name": "Martin's double-acting seal for hull doors",
+  "group": "Doors and flooding",
+  "what": "A rubber sheet stiffened by metal fingers seals a door in a flying-boat hull. One air tube presses it shut and another pulls it clear before the door moves.",
+  "benefit": "Water pressure pushes the seal tighter. The 1957 patent sets a design target of 100 psi (690 kPa) and says the seal passed tests simulating its use.",
+  "use": "A direct starting point for sealing our ramp or its inner door, because it bridges gaps of 1 to 2 inches and uneven surfaces.",
+  "catch": "It needs working air pressure and many moving fingers. The patent gives no leak rate, weight or service life.",
+  "first_test": "Build a 30 cm square door with a bicycle inner tube and rubber sheet, then hold 1 m of water behind it for a day.",
+  "evidence": "C",
+  "evidence_note": "Claimed by the inventors in a patent. No separate test report was found.",
+  "rights": "expired",
+  "rights_note": "US 2,792,599, Glenn L. Martin Company, filed 1955, granted 1957, is listed as expired.",
+  "ready": "now",
+  "when": "first aircraft",
+  "problems": [
+   "P3"
+  ],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "US 2,792,599 Seal",
+    "url": "https://patents.google.com/patent/US2792599",
+    "opened": true
+   }
+  ],
+  "checker_note": "Patent page refused my request, so the scout's reading was not repeated. A 1955 filing is certainly expired. No test report was found."
+ },
+ {
+  "id": "WAT-031",
+  "name": "SensESP water alarm for each compartment",
+  "group": "Doors and flooding",
+  "what": "Free software for a cheap Wi-Fi chip, the ESP32, that reads boat sensors and shares them with a display. A bilge water alarm is one listed use.",
+  "benefit": "The project saves writing sensor code from scratch. We found no published reliability figures.",
+  "use": "Flood, humidity and door sensors on test hulls, towing models and the uncrewed aircraft.",
+  "catch": "This is hobby-grade and wireless. A crewed aircraft would need a certified system that still works after a power failure.",
+  "first_test": "Fit three float switches and one ESP32 board in a test hull, then flood each compartment and time the alarm.",
+  "evidence": "C",
+  "evidence_note": "Function described by the open-source project. No independent test was found.",
+  "rights": "open",
+  "rights_note": "Apache-2.0, shown in the repository.",
+  "ready": "now",
+  "when": "test aircraft",
+  "problems": [
+   "P3"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "SensESP repository",
+    "url": "https://github.com/signalk/sensesp",
+    "opened": true
+   }
+  ],
+  "checker_note": "Code page opened: Apache-2.0 and the bilge alarm example confirmed."
+ },
+ {
+  "id": "WAT-032",
+  "name": "Floating seaplane dock with ramp and turntable",
+  "group": "Docking and beaching",
+  "what": "A U-shaped floating dock with a hinged ramp. A winch or buoyancy tank lifts the seaplane clear of the water, and a turntable points it back out.",
+  "benefit": "The inventor says a pilot can taxi on, turn and leave without manoeuvring in the water. The patent gives no test results. Smaller drive-on seaplane docks are sold today.",
+  "use": "Keeps the aircraft dry for rinsing, inspection and cargo work in places with no slipway.",
+  "catch": "Our aircraft weighs up to 8.6 tonnes, far more than a small floatplane. Waves at the dock edge and hull scraping need study.",
+  "first_test": "Make a 1/10 floating ramp with toy winches and see whether a weighted hull rides up without tipping it.",
+  "evidence": "D",
+  "evidence_note": "A patent description with no measurements.",
+  "rights": "expired",
+  "rights_note": "US 5,551,366, filed 1995, is listed as lapsed in 2000 for unpaid fees. Commercial docks have other patents.",
+  "ready": "now",
+  "when": "ground",
+  "problems": [
+   "P3"
+  ],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "US 5,551,366 Seaplane docking facility and telescoping hangar",
+    "url": "https://patents.google.com/patent/US5551366A/en",
+    "opened": true
+   },
+   {
+    "title": "JetDock AquaPad floatplane dock",
+    "url": "https://www.jetdock.com/products/economy-universal-float-plane-aquapad.asp",
+    "opened": true
+   }
+  ],
+  "checker_note": "Dock maker's page opened. The patent page refused my request; a 1995 filing is expired by age. No measurements exist."
+ },
+ {
+  "id": "WAT-033",
+  "name": "Roboat self-latching boats",
+  "group": "Docking and beaching",
+  "what": "Small robot boats from MIT that find each other by camera and lock together with a ball and socket, which lets them move with the waves.",
+  "benefit": "The team reports lining up to within millimetres, and automatic retries after a miss. It tested indoors, then outdoors in calm and rough water.",
+  "use": "A model for latching our aircraft to a buoy or dock without a person leaning out near propellers.",
+  "catch": "The boats are small and slow. An aircraft has wind on its wings and tail, and the abstract gives no success rate.",
+  "first_test": "Print a funnel and ball latch, fit it to a model boat and a buoy, and count successes in 50 tries.",
+  "evidence": "C",
+  "evidence_note": "Reported by the developers. We read the abstract page.",
+  "rights": "unknown",
+  "rights_note": "The paper is CC BY-NC-SA 4.0, which bars commercial reuse. Code and patents were not checked.",
+  "open_route": "Draw our own funnel and ball latch, which is a very old mechanism, and use open camera-marker software. Do not reuse the paper's drawings.",
+  "ready": "soon",
+  "when": "first aircraft",
+  "problems": [],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "Autonomous latching system for robotic boats, MIT",
+    "url": "https://dspace.mit.edu/handle/1721.1/137595",
+    "opened": true
+   }
+  ],
+  "checker_note": "Summary page opened; claims and the non-commercial licence confirmed. The full paper was not read."
+ },
+ {
+  "id": "WAT-034",
+  "name": "ArduPilot position holding for boats",
+  "group": "Docking and beaching",
+  "what": "Free autopilot software used in drones and model boats. Its Loiter mode drives a boat back whenever it drifts out of a chosen circle.",
+  "benefit": "The manual says it returns at 0.5 m/s for each metre outside the circle, up to a set limit. It gives no accuracy figures.",
+  "use": "Holding an uncrewed test aircraft or a support boat near one place while waiting for a launch or a tow.",
+  "catch": "The boat drifts freely inside the circle, so it is not exact enough for docking. Wind on a large wing would be much harder to resist.",
+  "first_test": "Put it on a small twin-motor boat with a flat board as a wing, and log its drift in wind for 20 minutes.",
+  "evidence": "C",
+  "evidence_note": "Described by the project's own manual. We found no independent accuracy test.",
+  "rights": "open",
+  "rights_note": "ArduPilot is GPL-3.0. Changes that are distributed must be shared under the same licence.",
+  "ready": "now",
+  "when": "test aircraft",
+  "problems": [],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Loiter mode, ArduPilot Rover manual",
+    "url": "https://ardupilot.org/rover/docs/loiter-mode.html",
+    "opened": true
+   },
+   {
+    "title": "ArduPilot source code",
+    "url": "https://github.com/ArduPilot/ardupilot",
+    "opened": true
+   }
+  ],
+  "checker_note": "Manual page opened: 0.5 m/s for each metre outside the circle confirmed. GPL-3.0 confirmed."
+ },
+ {
+  "id": "WAT-035",
+  "name": "Air cushion landing gear",
+  "group": "Docking and beaching",
+  "what": "A rubber bag under the fuselage, blown up like a hovercraft skirt, replaces wheels. It can cross water, mud, snow and grass in one movement.",
+  "benefit": "Bell first flew it in 1967 on a Lake LA-4 amphibian. An 18.6-tonne Buffalo transport later made 57 air cushion takeoffs or landings.",
+  "use": "Could replace wheels and allow beaching anywhere. NASA's 1979 study called amphibians its most attractive use.",
+  "catch": "The Buffalo's bag cracked, needed heavy upkeep and also suffered from flutter. The report called bag life the most important unknown.",
+  "first_test": "Build a 2 m hover model with a fabric skirt and a leaf blower, then drive it from pond to beach 50 times.",
+  "evidence": "C",
+  "evidence_note": "Real aircraft flew with it, but the history was written by the developer for NASA.",
+  "rights": "expired",
+  "rights_note": "US 3,275,270, Bell Aerospace, filed 1965, is listed as expired. Later patents were not checked.",
+  "ready": "later",
+  "when": "later aircraft",
+  "problems": [
+   "P1",
+   "P5"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Air cushion landing gear applications study, NASA CR-159002",
+    "url": "https://ntrs.nasa.gov/citations/19790017874",
+    "opened": true
+   },
+   {
+    "title": "US 3,275,270 Aircraft with ground effect type landing gear",
+    "url": "https://patents.google.com/patent/US3275270A/en",
+    "opened": true
+   }
+  ],
+  "checker_note": "NASA record opened: 1967 flight and NASA's view of amphibians confirmed. I did not find the 57 landings again. Patent page refused my request."
+ },
+ {
+  "id": "WAT-036",
+  "name": "OpenMetBuoy wave buoy",
+  "group": "Reading the sea",
+  "what": "A lunch-box-sized buoy anyone can build. It measures waves and drift and sends the results by satellite.",
+  "benefit": "Its wave spectra agreed within 5% with a commercial Spotter buoy, according to a later paper citing the developers' tests.",
+  "use": "Drop a few at a test site to learn whether the waves are safe, and to compare with landing-load records.",
+  "catch": "Satellite messages cost money, and a small buoy measures only the place where it floats. Battery disposal at sea needs thought.",
+  "first_test": "Build one and float it beside a tide gauge or a borrowed commercial buoy for a week.",
+  "evidence": "C",
+  "evidence_note": "Accuracy was reported by the developers and cited in a later study.",
+  "rights": "open",
+  "rights_note": "MIT licence, shown in the repository.",
+  "ready": "now",
+  "when": "ground",
+  "problems": [
+   "P5"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "OpenMetBuoy-v2021 paper",
+    "url": "https://arxiv.org/abs/2201.08384",
+    "opened": true
+   },
+   {
+    "title": "OpenMetBuoy drifters in the Agulhas Current",
+    "url": "https://arxiv.org/pdf/2409.20096",
+    "opened": true
+   },
+   {
+    "title": "OpenMetBuoy repository",
+    "url": "https://github.com/jerabaul29/OpenMetBuoy-v2021a",
+    "opened": true
+   }
+  ],
+  "checker_note": "All three opened: within 5% and the MIT licence confirmed. The accuracy test is the developers' own."
+ },
+ {
+  "id": "WAT-037",
+  "name": "WASS: 3D wave shapes from two cameras",
+  "group": "Reading the sea",
+  "what": "Free software from Venice that turns pairs of photos of the sea into a 3D surface, in the way two eyes judge depth.",
+  "benefit": "The developers say it works out the camera positions by itself, so little calibration is needed at sea. We did not find a single accuracy figure.",
+  "use": "Measure waves in a towing tank or landing area, and check wave simulations against real water.",
+  "catch": "It needs two steady cameras set apart and good light. It is a processing tool and was not made for live use in a cockpit.",
+  "first_test": "Film a pool or lake with two action cameras on a beam and compare the wave height with a marked pole.",
+  "evidence": "C",
+  "evidence_note": "Peer-reviewed tool described and tested by its developers.",
+  "rights": "open",
+  "rights_note": "GPL-3.0, shown in the repository.",
+  "ready": "now",
+  "when": "design tool",
+  "problems": [
+   "P5",
+   "P6"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "WASS repository",
+    "url": "https://github.com/fbergama/wass",
+    "opened": true
+   },
+   {
+    "title": "WASS paper, Computers and Geosciences 2017",
+    "url": "https://www.dais.unive.it/wass/papers/1-s2.0-S0098300417304302-main.pdf",
+    "opened": true
+   }
+  ],
+  "checker_note": "Both opened, including the paper. GPL-3.0 confirmed. The authors tested it themselves."
+ },
+ {
+  "id": "WAT-038",
+  "name": "Radar that measures waves before landing",
+  "group": "Reading the sea",
+  "what": "A Thales method that uses an aircraft's own radar to estimate wave height from how fast patches of water move toward or away from it.",
+  "benefit": "The patent sets goals: error of about 50 cm at most and an answer in under about 10 seconds. It reports no measured accuracy.",
+  "use": "Would tell a crew or autopilot whether a landing area is too rough before the aircraft commits.",
+  "catch": "It is protected and needs a capable radar. An error of 50 cm is large when the landing limit may be only about 1 m.",
+  "first_test": "Fly a drone with a cheap laser or radar height sensor over waves and compare its readings with a buoy.",
+  "evidence": "D",
+  "evidence_note": "The patent states targets and shows no test data.",
+  "rights": "patented",
+  "rights_note": "US 11,668,813, Thales, filed 2019, listed as active until about 2040.",
+  "open_route": "Use a drone with a laser height sensor, which leaves out the aircraft radar. A 2018 study reportedly had about 5 cm error; not yet opened.",
+  "ready": "watch",
+  "when": "later aircraft",
+  "problems": [
+   "P5"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "US 11,668,813 Method for measuring wave height by airborne radar",
+    "url": "https://patents.google.com/patent/US11668813B2/en",
+    "opened": true
+   }
+  ],
+  "checker_note": "Patent page refused my request; a search extract supports the filing date and active status. No measured accuracy was found."
+ },
+ {
+  "id": "WAT-039",
+  "name": "ERA5 wave history since 1940",
+  "group": "Reading the sea",
+  "what": "A free global record of weather and waves, hour by hour, made by combining past observations with a computer model.",
+  "benefit": "It covers 1940 to today, with ocean waves on a 0.5 degree grid, about 55 km. Against 326 coastal buoys the correlation was 0.90, but wave heights read low.",
+  "use": "Count how many days a year a planned route or base would be calm enough for water landings.",
+  "catch": "The grid is too coarse for bays, harbours and lee shores, where we would actually land.",
+  "first_test": "Download one year for one place and plot how often waves stay below 0.5, 1 and 1.5 m.",
+  "evidence": "A",
+  "evidence_note": "A public data service in regular use. The buoy comparison is a published 2023 study.",
+  "rights": "open",
+  "rights_note": "CC BY, shown on the data page.",
+  "ready": "now",
+  "when": "design tool",
+  "problems": [],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "ERA5 hourly data on single levels, Copernicus",
+    "url": "https://cds.climate.copernicus.eu/datasets/reanalysis-era5-single-levels",
+    "opened": true
+   },
+   {
+    "title": "ERA5 waves compared with 326 coastal buoys, 2023",
+    "url": "https://www.nature.com/articles/s43247-023-00819-0",
+    "opened": true
+   }
+  ],
+  "checker_note": "Data page opened. The 0.90 figure was linked to the wrong paper; I replaced it with the study it comes from and opened that."
+ },
+ {
+  "id": "WAT-040",
+  "name": "OpenPlaning hull calculator",
+  "group": "Free hull design tools",
+  "what": "A small Python program that uses Savitsky's well-known formulas to estimate how a planing hull will sit, drag and bounce at a given speed.",
+  "benefit": "In one step it gives trim angle, drag, power, a porpoising warning and added drag in waves. We found no accuracy test on its main page.",
+  "use": "Fast first estimates of takeoff drag for dozens of hull widths and bottom angles on a laptop.",
+  "catch": "It assumes a plain boat bottom. We found no mention of steps, and wing lift during takeoff would have to be added by us.",
+  "first_test": "Reproduce its built-in 1976 example, then compare it with one NACA flying-boat tank test.",
+  "evidence": "C",
+  "evidence_note": "Uses long-established formulas. The software's own accuracy was not independently confirmed.",
+  "rights": "open",
+  "rights_note": "MIT licence, shown in the documentation and repository.",
+  "ready": "now",
+  "when": "design tool",
+  "problems": [
+   "P2",
+   "P9"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "OpenPlaning documentation",
+    "url": "https://openplaning.readthedocs.io/en/latest/readme.html",
+    "opened": true
+   }
+  ],
+  "checker_note": "Documentation opened: MIT licence, 1976 example and porpoising check confirmed. No test against a stepped hull was found."
+ },
+ {
+  "id": "WAT-041",
+  "name": "DualSPHysics splash simulator",
+  "group": "Free hull design tools",
+  "what": "Free software that treats water as many moving particles, which suits splashes, breaking waves and spray. It can run on a gaming graphics card.",
+  "benefit": "It is built for violent free-surface flow that grid methods find hard. We found no measured accuracy for our case.",
+  "use": "Spray paths toward the propellers, water entering an open ramp, and hull impact.",
+  "catch": "Fine spray needs huge numbers of particles, and results still need a tank test. The project's Mac has no suitable NVIDIA card.",
+  "first_test": "On a rented computer, drop a simple wedge into water and compare pressure with a published experiment.",
+  "evidence": "C",
+  "evidence_note": "A published seaplane-float study compared the program with a plate-impact experiment, not with a real float landing.",
+  "rights": "open",
+  "rights_note": "LGPL-2.1, shown in the repository.",
+  "ready": "now",
+  "when": "design tool",
+  "problems": [
+   "P3",
+   "P5",
+   "P6"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "DualSPHysics repository",
+    "url": "https://github.com/DualSPHysics/DualSPHysics",
+    "opened": true
+   },
+   {
+    "title": "Seaplane float water landing with DualSPHysics",
+    "url": "https://semarakilmu.com.my/journals/index.php/arnht/article/download/3960/2316/20557",
+    "opened": true
+   }
+  ],
+  "checker_note": "Both opened. The float study can now be read; it checks the program against a plate-impact experiment. LGPL-2.1 confirmed."
+ },
+ {
+  "id": "WAT-042",
+  "name": "Capytaine wave-motion solver",
+  "group": "Free hull design tools",
+  "what": "A Python tool that calculates how waves push a floating object and how it rocks in reply. It is a rewrite of the Nemoh wave code.",
+  "benefit": "It gives wave forces and motions on a laptop, without a full flow simulation. We did not find one headline accuracy figure.",
+  "use": "How our aircraft would roll and pitch at anchor, beside a dock or with the ramp open in small waves.",
+  "catch": "It assumes small, gentle waves and little or no forward speed, so it cannot predict planing, slamming or spray.",
+  "first_test": "Model a simple floating box and compare its natural rocking time with a wooden box in a bath.",
+  "evidence": "C",
+  "evidence_note": "Described by its developers. We did not check a validation report.",
+  "rights": "open",
+  "rights_note": "Apache-2.0, according to the repository. An older package page lists GPL, so check your version.",
+  "ready": "now",
+  "when": "design tool",
+  "problems": [
+   "P3"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Capytaine repository",
+    "url": "https://github.com/capytaine/capytaine",
+    "opened": true
+   }
+  ],
+  "checker_note": "Code page opened: Apache-2.0 from version 3 confirmed. No validation report was checked."
+ },
+ {
+  "id": "WAT-043",
+  "name": "C-ShipGen AI hull generator",
+  "group": "Free hull design tools",
+  "what": "An AI model from MIT that draws new ship hulls to suit a requested size. It learned from 82,168 computer-made hulls.",
+  "benefit": "It produces a few hundred candidates in seconds. Depending on ship type, 15 to 100% beat the best hull found by a standard search that took about an hour.",
+  "use": "Its open code shows how to train a similar tool on flying-boat hulls, using our own simulations and NACA data.",
+  "catch": "The drag figures come from simple calculations, not water tests. It covers slow ships, and it ignores stability, waves and ease of building.",
+  "first_test": "Run the sample notebook, then replace its drag formula with a planing-hull calculator and see what it suggests.",
+  "evidence": "C",
+  "evidence_note": "Developers' own simulations. No hull from it was tested in water in the page we read.",
+  "rights": "open",
+  "rights_note": "MIT licence, shown in the C-ShipGen repository. The separate Ship-D repository shows no licence.",
+  "ready": "now",
+  "when": "design tool",
+  "problems": [
+   "P2"
+  ],
+  "ai_or_printing": "ai",
+  "sources": [
+   {
+    "title": "C-ShipGen project page",
+    "url": "https://decode.mit.edu/projects/C_ShipGen/",
+    "opened": true
+   },
+   {
+    "title": "C-ShipGen repository",
+    "url": "https://github.com/noahbagz/C_ShipGen",
+    "opened": true
+   }
+  ],
+  "checker_note": "Project and code pages opened: 82,168 hulls, 15 to 100% and the MIT licence confirmed. All results are calculated."
+ },
+ {
+  "id": "WAT-044",
+  "name": "Marine Systems Simulator (MSS)",
+  "group": "Free hull design tools",
+  "what": "A free library of ship and boat motion models, autopilots and position-holding controllers. It works in MATLAB and in the free program Octave.",
+  "benefit": "It includes ready-made dynamic positioning, which means using thrust to stay in one place. No accuracy figure is given on the page.",
+  "use": "Design and test low-speed water handling with two propellers before trying it on a model.",
+  "catch": "Its craft are ships and underwater robots. We would have to add wings, propellers in air and wind on the tail.",
+  "first_test": "Run its supply-ship position-holding example in Octave, then add a steady side wind.",
+  "evidence": "C",
+  "evidence_note": "Widely known teaching library described by its author. We found no independent accuracy check.",
+  "rights": "open",
+  "rights_note": "MIT licence, stated on the repository page.",
+  "ready": "now",
+  "when": "design tool",
+  "problems": [],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "MSS repository",
+    "url": "https://www.github.com/cybergalactic/MSS",
+    "opened": true
+   }
+  ],
+  "checker_note": "Code page opened: MIT licence and position-holding examples confirmed."
+ },
+ {
+  "id": "WAT-045",
+  "name": "Virtual RobotX harbour simulator",
+  "group": "Free hull design tools",
+  "what": "A free virtual harbour for robot boats, built on the Gazebo robot simulator. It copies the arenas and tasks of student RobotX competitions.",
+  "benefit": "It lets teams rehearse robot-boat tasks before touching water. The page gives no figures on how closely it matches real boats.",
+  "use": "Practice for automatic taxiing, docking and obstacle avoidance with our uncrewed test aircraft.",
+  "catch": "It contains boats, not flying boats. Wind on wings and propeller wash would be ours to add.",
+  "first_test": "Load the example boat, place a dock, and see whether a simple controller can park it.",
+  "evidence": "C",
+  "evidence_note": "Described by the project. Realism was not independently checked.",
+  "rights": "open",
+  "rights_note": "Apache-2.0, shown in the repository.",
+  "ready": "now",
+  "when": "test aircraft",
+  "problems": [],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "VRX repository",
+    "url": "https://github.com/osrf/vrx",
+    "opened": true
+   }
+  ],
+  "checker_note": "Code page opened: Apache-2.0 confirmed. No comparison with real boats was found."
+ },
+ {
+  "id": "WAT-046",
+  "name": "Printed hull models for the towing tank",
+  "group": "Models and test craft",
+  "what": "The US Navy's Carderock laboratory had a 20 ft (6.2 m) destroyer model made on a very large 3D printer and towed it beside the usual fibreglass one.",
+  "benefit": "Early results show total drag and flexing similar to the fibreglass model. An engineer said models could be made much faster and cheaper, but gave no figures.",
+  "use": "Lets us test several hull bottoms for the price of one traditional model.",
+  "catch": "Results were preliminary and in calm water. The team was still looking at soaking, cracks and strength.",
+  "first_test": "Print one 1 m hull twice, sand and seal one of them, and tow both to see how much surface finish matters.",
+  "evidence": "B",
+  "evidence_note": "Tested by a Navy tank that did not make the print. Only preliminary findings are public.",
+  "rights": "unknown",
+  "rights_note": "News release only. The hull design is not offered for reuse, and none is needed.",
+  "open_route": "Print our own hull shape on any large printer and seal it. Nothing from the Navy design is needed.",
+  "ready": "now",
+  "when": "design tool",
+  "problems": [
+   "P2",
+   "P5",
+   "P6"
+  ],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "Carderock conducts AM feasibility study at the David Taylor Model Basin",
+    "url": "http://www.dvidshub.net/news/460347/carderock-conducts-am-feasibility-study-david-taylor-model-basin",
+    "opened": true
+   }
+  ],
+  "checker_note": "News release opened: 20 ft model and early agreement confirmed. No final numbers were found."
+ },
+ {
+  "id": "WAT-047",
+  "name": "3Dirigo X printed 30-foot boat",
+  "group": "Models and test craft",
+  "what": "A 9 m boat printed at the University of Maine from plastic mixed with wood fibre. Launched in 2026, it follows a smaller printed boat from 2019.",
+  "benefit": "News reports say it approached 40 knots, and that the printers now lay down about 500 lb (227 kg) an hour. Durability results are not out yet.",
+  "use": "The closest public example of a large printed hull meeting fast water. Worth following for cracks, joints and wear.",
+  "catch": "Boat plastic is heavy, and the reports give no weight, strength or water-absorption figures.",
+  "first_test": "Print two small bottom panels in wood-filled and glass-filled plastic, soak them for a month and compare their stiffness.",
+  "evidence": "C",
+  "evidence_note": "Speed and print rate reported by news sites from the developers. Sea trials are continuing.",
+  "rights": "unknown",
+  "rights_note": "University project. No design files, licence or patents were checked.",
+  "open_route": "Use our own hull shape and a commercial glass-filled plastic. Test panels for soaking and stiffness; the university's recipe is not needed.",
+  "ready": "watch",
+  "when": "test aircraft",
+  "problems": [
+   "P5",
+   "P8"
+  ],
+  "ai_or_printing": "printing",
+  "sources": [
+   {
+    "title": "US team demonstrates 30-foot 3D-printed vessel, Interesting Engineering",
+    "url": "https://interestingengineering.com/innovation/us-team-demonstrates-30-foot-3d-printed-vessel-at-speeds-up-to-40-knots",
+    "opened": true
+   },
+   {
+    "title": "UMaine launches 3Dirigo X, 3D Printing Industry",
+    "url": "https://3dprintingindustry.com/news/umaine-launches-3dirigo-x-a-3d-printed-30-foot-boat-254357/",
+    "opened": true
+   }
+  ],
+  "checker_note": "Both news pages opened: near 40 knots and 500 lb an hour confirmed as the developers' figures."
+ },
+ {
+  "id": "WAT-048",
+  "name": "Flying Fish self-launching seaplane",
+  "group": "Models and test craft",
+  "what": "A 7 ft (2.1 m) uncrewed seaplane from the University of Michigan that drifts as a buoy, then takes off and lands by itself when it has moved too far.",
+  "benefit": "In 2007 the team reported 22 automatic takeoffs and landings at sea off Monterey. It left the water within about 10 m.",
+  "use": "Shows that small uncrewed flying boats can gather real sea data early and cheaply.",
+  "catch": "It took off without sensing waves, and its very short run does not scale up to a heavy cargo aircraft.",
+  "first_test": "Build a 2 m radio-controlled version of our hull with an open autopilot and try automatic takeoffs on a lake.",
+  "evidence": "C",
+  "evidence_note": "Reported by the university that built it.",
+  "rights": "unknown",
+  "rights_note": "We did not find released plans, and patents were not checked.",
+  "open_route": "Build our own hull and use the open ArduPilot software. The Michigan plans are not needed.",
+  "ready": "now",
+  "when": "test aircraft",
+  "problems": [
+   "P6",
+   "P9"
+  ],
+  "ai_or_printing": "neither",
+  "sources": [
+   {
+    "title": "Flying Fish unmanned aircraft takes off and lands on water, Phys.org",
+    "url": "https://phys.org/news116094951.html",
+    "opened": true
+   }
+  ],
+  "checker_note": "News page opened: 22 takeoffs and landings and about 10 m confirmed as the team's own report."
+ }
+]
