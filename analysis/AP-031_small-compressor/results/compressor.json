@@ -1,0 +1,435 @@
+{
+ "status": "estimate, not approved for any use",
+ "size_power": {
+  "all sizes": {
+   "power": -0.112,
+   "range_90": [
+    -0.14,
+    -0.083
+   ],
+   "points": 26,
+   "typical_at_our_size": 0.854
+  },
+  "under 6 lb/s": {
+   "power": -0.158,
+   "range_90": [
+    -0.197,
+    -0.11
+   ],
+   "points": 14,
+   "typical_at_our_size": 0.854
+  },
+  "axial": {
+   "power": -0.088,
+   "range_90": [
+    -0.157,
+    -0.027
+   ],
+   "points": 19,
+   "typical_at_our_size": 0.861
+  },
+  "centrifugal": {
+   "power": -0.141,
+   "range_90": [
+    -0.309,
+    -0.062
+   ],
+   "points": 7,
+   "typical_at_our_size": 0.854
+  }
+ },
+ "size_power_of_our_method": {
+  "CC3": {
+   "gap shrinks too": -0.039,
+   "same gap in mm": -0.064
+  },
+  "TM X-3552": {
+   "gap shrinks too": -0.056,
+   "same gap in mm": -0.12
+  }
+ },
+ "friction_against_smooth": {
+  "Ra 0.2 micrometres": 1.15,
+  "Ra 0.4 micrometres": 1.26,
+  "Ra 0.8 micrometres": 1.42,
+  "Ra 3 micrometres": 1.92,
+  "Ra 10 micrometres": 2.72
+ },
+ "routes": {
+  "last_wheel_exit_height_mm": 9.8,
+  "last_axial_blade_mm": 13.2,
+  "halve_the_gap_points": [
+   0.67,
+   0.81
+  ],
+  "of_which_last_wheel": [
+   0.14,
+   0.28
+  ],
+  "polish_ra_08_to_02_points_last_stages": [
+   1.06,
+   1.49
+  ],
+  "polish_whole_compressor_half_of_that": [
+   0.53,
+   0.74
+  ],
+  "as_printed_ra_10_points_last_stages": [
+   -5.04,
+   -7.05
+  ],
+  "demonstrator_above_trend_points": 3.5
+ },
+ "levels_at_0.48_kg_s": {
+  "typical": 0.854,
+  "best_measured": 0.874,
+  "large_demonstrator_scaled": 0.888,
+  "nasa_1986_goal": 0.903
+ },
+ "levels_with_other_powers": {
+  "0.11": {
+   "best_measured": 0.872,
+   "large_demonstrator_scaled": 0.897
+  },
+  "0.2": {
+   "best_measured": 0.876,
+   "large_demonstrator_scaled": 0.879
+  }
+ },
+ "start_B_turbine_efficiencies": [
+  0.838,
+  0.86
+ ],
+ "today_cargo_kg": 2210,
+ "designs": {
+  "A typical at 8:1": {
+   "pr": 8.0,
+   "comp": 0.868,
+   "exit_kg_s": 0.9,
+   "air_kg_s": 5.21,
+   "fuel_saved_pct": -6.5,
+   "cargo_kg": 1964,
+   "gain_kg": -246
+  },
+  "A typical at 12:1": {
+   "pr": 12.0,
+   "comp": 0.86,
+   "exit_kg_s": 0.64,
+   "air_kg_s": 5.21,
+   "fuel_saved_pct": 2.5,
+   "cargo_kg": 2304,
+   "gain_kg": 94
+  },
+  "A typical at 17:1": {
+   "pr": 17.0,
+   "comp": 0.855,
+   "exit_kg_s": 0.51,
+   "air_kg_s": 5.56,
+   "fuel_saved_pct": 5.8,
+   "cargo_kg": 2430,
+   "gain_kg": 220
+  },
+  "A typical at 25:1": {
+   "pr": 25.0,
+   "comp": 0.852,
+   "exit_kg_s": 0.43,
+   "air_kg_s": 6.51,
+   "fuel_saved_pct": 4.6,
+   "cargo_kg": 2384,
+   "gain_kg": 174
+  },
+  "A best_measured at 8:1": {
+   "pr": 8.0,
+   "comp": 0.885,
+   "exit_kg_s": 0.86,
+   "air_kg_s": 5.06,
+   "fuel_saved_pct": -4.4,
+   "cargo_kg": 2042,
+   "gain_kg": -168
+  },
+  "A best_measured at 12:1": {
+   "pr": 12.0,
+   "comp": 0.879,
+   "exit_kg_s": 0.61,
+   "air_kg_s": 5.0,
+   "fuel_saved_pct": 5.1,
+   "cargo_kg": 2402,
+   "gain_kg": 192
+  },
+  "A best_measured at 17:1": {
+   "pr": 17.0,
+   "comp": 0.874,
+   "exit_kg_s": 0.48,
+   "air_kg_s": 5.24,
+   "fuel_saved_pct": 9.2,
+   "cargo_kg": 2559,
+   "gain_kg": 349
+  },
+  "A best_measured at 25:1": {
+   "pr": 25.0,
+   "comp": 0.87,
+   "exit_kg_s": 0.39,
+   "air_kg_s": 5.96,
+   "fuel_saved_pct": 9.6,
+   "cargo_kg": 2575,
+   "gain_kg": 365
+  },
+  "A large_demonstrator_scaled at 8:1": {
+   "pr": 8.0,
+   "comp": 0.898,
+   "exit_kg_s": 0.84,
+   "air_kg_s": 4.97,
+   "fuel_saved_pct": -3.2,
+   "cargo_kg": 2091,
+   "gain_kg": -119
+  },
+  "A large_demonstrator_scaled at 12:1": {
+   "pr": 12.0,
+   "comp": 0.891,
+   "exit_kg_s": 0.59,
+   "air_kg_s": 4.87,
+   "fuel_saved_pct": 6.7,
+   "cargo_kg": 2463,
+   "gain_kg": 253
+  },
+  "A large_demonstrator_scaled at 17:1": {
+   "pr": 17.0,
+   "comp": 0.887,
+   "exit_kg_s": 0.45,
+   "air_kg_s": 5.05,
+   "fuel_saved_pct": 11.2,
+   "cargo_kg": 2636,
+   "gain_kg": 426
+  },
+  "A large_demonstrator_scaled at 25:1": {
+   "pr": 25.0,
+   "comp": 0.883,
+   "exit_kg_s": 0.37,
+   "air_kg_s": 5.65,
+   "fuel_saved_pct": 12.6,
+   "cargo_kg": 2686,
+   "gain_kg": 476
+  },
+  "A nasa_1986_goal at 8:1": {
+   "pr": 8.0,
+   "comp": 0.911,
+   "exit_kg_s": 0.82,
+   "air_kg_s": 4.88,
+   "fuel_saved_pct": -1.9,
+   "cargo_kg": 2140,
+   "gain_kg": -70
+  },
+  "A nasa_1986_goal at 12:1": {
+   "pr": 12.0,
+   "comp": 0.905,
+   "exit_kg_s": 0.57,
+   "air_kg_s": 4.74,
+   "fuel_saved_pct": 8.2,
+   "cargo_kg": 2522,
+   "gain_kg": 312
+  },
+  "A nasa_1986_goal at 17:1": {
+   "pr": 17.0,
+   "comp": 0.901,
+   "exit_kg_s": 0.44,
+   "air_kg_s": 4.87,
+   "fuel_saved_pct": 13.2,
+   "cargo_kg": 2711,
+   "gain_kg": 501
+  },
+  "A nasa_1986_goal at 25:1": {
+   "pr": 25.0,
+   "comp": 0.897,
+   "exit_kg_s": 0.35,
+   "air_kg_s": 5.35,
+   "fuel_saved_pct": 15.4,
+   "cargo_kg": 2792,
+   "gain_kg": 582
+  },
+  "A nasa_1986_goal, best ratio": {
+   "pr": 24.5,
+   "comp": 0.898,
+   "exit_kg_s": 0.35,
+   "air_kg_s": 5.32,
+   "fuel_saved_pct": 15.3,
+   "cargo_kg": 2791,
+   "gain_kg": 581
+  },
+  "A one point better at 17:1": {
+   "pr": 17.0,
+   "comp": 0.838,
+   "exit_kg_s": 0.55,
+   "air_kg_s": 5.9,
+   "fuel_saved_pct": 2.1,
+   "cargo_kg": 2292,
+   "gain_kg": 82
+  },
+  "B typical at 8:1": {
+   "pr": 8.0,
+   "comp": 0.869,
+   "exit_kg_s": 0.94,
+   "air_kg_s": 5.5,
+   "fuel_saved_pct": -11.7,
+   "cargo_kg": 1765,
+   "gain_kg": -445
+  },
+  "B typical at 12:1": {
+   "pr": 12.0,
+   "comp": 0.862,
+   "exit_kg_s": 0.68,
+   "air_kg_s": 5.52,
+   "fuel_saved_pct": -2.8,
+   "cargo_kg": 2103,
+   "gain_kg": -107
+  },
+  "B typical at 17:1": {
+   "pr": 17.0,
+   "comp": 0.857,
+   "exit_kg_s": 0.54,
+   "air_kg_s": 5.93,
+   "fuel_saved_pct": 0.0,
+   "cargo_kg": 2210,
+   "gain_kg": 0
+  },
+  "B typical at 25:1": {
+   "pr": 25.0,
+   "comp": 0.853,
+   "exit_kg_s": 0.47,
+   "air_kg_s": 7.06,
+   "fuel_saved_pct": -2.5,
+   "cargo_kg": 2114,
+   "gain_kg": -96
+  },
+  "B best_measured at 8:1": {
+   "pr": 8.0,
+   "comp": 0.886,
+   "exit_kg_s": 0.91,
+   "air_kg_s": 5.33,
+   "fuel_saved_pct": -9.5,
+   "cargo_kg": 1851,
+   "gain_kg": -359
+  },
+  "B best_measured at 12:1": {
+   "pr": 12.0,
+   "comp": 0.88,
+   "exit_kg_s": 0.64,
+   "air_kg_s": 5.29,
+   "fuel_saved_pct": 0.0,
+   "cargo_kg": 2212,
+   "gain_kg": 2
+  },
+  "B best_measured at 17:1": {
+   "pr": 17.0,
+   "comp": 0.875,
+   "exit_kg_s": 0.51,
+   "air_kg_s": 5.58,
+   "fuel_saved_pct": 3.8,
+   "cargo_kg": 2356,
+   "gain_kg": 146
+  },
+  "B best_measured at 25:1": {
+   "pr": 25.0,
+   "comp": 0.872,
+   "exit_kg_s": 0.42,
+   "air_kg_s": 6.43,
+   "fuel_saved_pct": 3.3,
+   "cargo_kg": 2336,
+   "gain_kg": 126
+  },
+  "B large_demonstrator_scaled at 8:1": {
+   "pr": 8.0,
+   "comp": 0.898,
+   "exit_kg_s": 0.89,
+   "air_kg_s": 5.23,
+   "fuel_saved_pct": -8.1,
+   "cargo_kg": 1905,
+   "gain_kg": -305
+  },
+  "B large_demonstrator_scaled at 12:1": {
+   "pr": 12.0,
+   "comp": 0.892,
+   "exit_kg_s": 0.62,
+   "air_kg_s": 5.14,
+   "fuel_saved_pct": 1.8,
+   "cargo_kg": 2279,
+   "gain_kg": 69
+  },
+  "B large_demonstrator_scaled at 17:1": {
+   "pr": 17.0,
+   "comp": 0.888,
+   "exit_kg_s": 0.48,
+   "air_kg_s": 5.37,
+   "fuel_saved_pct": 6.1,
+   "cargo_kg": 2443,
+   "gain_kg": 233
+  },
+  "B large_demonstrator_scaled at 25:1": {
+   "pr": 25.0,
+   "comp": 0.884,
+   "exit_kg_s": 0.4,
+   "air_kg_s": 6.07,
+   "fuel_saved_pct": 6.7,
+   "cargo_kg": 2464,
+   "gain_kg": 254
+  },
+  "B nasa_1986_goal at 8:1": {
+   "pr": 8.0,
+   "comp": 0.911,
+   "exit_kg_s": 0.86,
+   "air_kg_s": 5.13,
+   "fuel_saved_pct": -6.6,
+   "cargo_kg": 1959,
+   "gain_kg": -251
+  },
+  "B nasa_1986_goal at 12:1": {
+   "pr": 12.0,
+   "comp": 0.906,
+   "exit_kg_s": 0.6,
+   "air_kg_s": 5.0,
+   "fuel_saved_pct": 3.6,
+   "cargo_kg": 2346,
+   "gain_kg": 136
+  },
+  "B nasa_1986_goal at 17:1": {
+   "pr": 17.0,
+   "comp": 0.902,
+   "exit_kg_s": 0.46,
+   "air_kg_s": 5.17,
+   "fuel_saved_pct": 8.4,
+   "cargo_kg": 2529,
+   "gain_kg": 319
+  },
+  "B nasa_1986_goal at 25:1": {
+   "pr": 25.0,
+   "comp": 0.899,
+   "exit_kg_s": 0.37,
+   "air_kg_s": 5.74,
+   "fuel_saved_pct": 9.9,
+   "cargo_kg": 2586,
+   "gain_kg": 376
+  },
+  "B nasa_1986_goal, best ratio": {
+   "pr": 23.0,
+   "comp": 0.899,
+   "exit_kg_s": 0.39,
+   "air_kg_s": 5.57,
+   "fuel_saved_pct": 10.0,
+   "cargo_kg": 2587,
+   "gain_kg": 377
+  },
+  "B one point better at 17:1": {
+   "pr": 17.0,
+   "comp": 0.866,
+   "exit_kg_s": 0.52,
+   "air_kg_s": 5.75,
+   "fuel_saved_pct": 2.0,
+   "cargo_kg": 2285,
+   "gain_kg": 75
+  }
+ },
+ "planning": {
+  "today, planning weight": 1075,
+  "A best_measured at 17:1, planning": 1429,
+  "B best_measured at 17:1, planning": 1221
+ }
+}

@@ -1,0 +1,67 @@
+{
+ "passed": false,
+ "efficiency_passed": true,
+ "slope_passed": false,
+ "mean_points": 0.68,
+ "worst_points": 1.5,
+ "slope_predicted": -0.445,
+ "slope_measured": -0.166,
+ "slope_measured_to_8_9_percent": -0.24,
+ "impeller_slope_predicted": -0.47,
+ "impeller_slope_measured": -0.49,
+ "pr_mean_miss_pct": 7.4,
+ "pr_within_5_pct": false,
+ "sealed_ok": true,
+ "rows": {
+  "3.9": {
+   "predicted": 0.7909,
+   "measured": 0.785,
+   "miss_points": 0.6,
+   "pr_predicted": 5.647,
+   "pr_measured": 6.15,
+   "pr_miss_pct": -8.2
+  },
+  "6.4": {
+   "predicted": 0.7801,
+   "measured": 0.779,
+   "miss_points": 0.1,
+   "pr_predicted": 5.5965,
+   "pr_measured": 6.03,
+   "pr_miss_pct": -7.2
+  },
+  "8.9": {
+   "predicted": 0.7689,
+   "measured": 0.774,
+   "miss_points": -0.5,
+   "pr_predicted": 5.5376,
+   "pr_measured": 5.95,
+   "pr_miss_pct": -6.9
+  },
+  "11.3": {
+   "predicted": 0.758,
+   "measured": 0.773,
+   "miss_points": -1.5,
+   "pr_predicted": 5.4743,
+   "pr_measured": 5.9,
+   "pr_miss_pct": -7.2
+  }
+ },
+ "not_blind": {
+  "TP-1091 at 7.6% gap": {
+   "predicted": 0.746,
+   "measured": 0.765,
+   "pr_predicted": 5.03,
+   "pr_measured": 5.9
+  },
+  "TP-1091 slope, 7.6 to 20.7% gap": {
+   "predicted": -0.47,
+   "measured": -0.26
+  },
+  "TM X-3552 at 0.98 kg/s, 3.9% gap": {
+   "predicted": 0.788,
+   "measured": 0.785,
+   "pr_predicted": 5.8,
+   "pr_measured": 6.15
+  }
+ }
+}
