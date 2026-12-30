@@ -41,9 +41,12 @@ if __name__ == "__main__":
     if "--urls" in sys.argv or "--archive" in sys.argv:
         base = git("remote", "get-url", "origin").removesuffix(".git"); sha = git("rev-parse", "HEAD")
         if git("status", "--porcelain", "docs/prior-art"): sys.exit("Commit and push docs/prior-art first, so the addresses show what was published.")
-        urls = [f"{base}/blob/{sha}/docs/prior-art/{r['file']}" for r in rows] + [f"{base}/blob/{sha}/docs/prior-art/manifest.json"]; print("\n".join(urls))
+        log = DIR / "archive-log.csv"; new = not log.exists(); have = set()                      # files whose present text already has a dated copy
+        for x in ([] if new else csv.DictReader(open(log))):
+            m = re.search(r"/([0-9a-f]{40})/docs/prior-art/(.+)$", x["address"])
+            if m and x["result"] == "200" and git("rev-parse", f"{m[1]}:docs/prior-art/{m[2]}") == git("rev-parse", f"HEAD:docs/prior-art/{m[2]}"): have.add(m[2])
+        names = [n for n in [r["file"] for r in rows] + ["manifest.json"] if n not in have]; urls = [f"{base}/blob/{sha}/docs/prior-art/{n}" for n in names]; print(len(have), "already archived;", len(urls), "to send"); print("\n".join(urls), flush=True)
         if "--archive" in sys.argv:
-            log = DIR / "archive-log.csv"; new = not log.exists()
             with open(log, "a", newline="") as f:
                 w = csv.writer(f)
                 if new: w.writerow(["time_utc", "address", "result", "archive_copy"])
@@ -52,5 +55,6 @@ if __name__ == "__main__":
                     try:
                         with urllib.request.urlopen(req, timeout=120) as r: res, copy = r.status, r.geturl()
                     except Exception as e: res, copy = f"failed: {e}", ""
+                    if not copy and "/blob/" in u: urls.append(u.replace("https://github.com/", "https://raw.githubusercontent.com/").replace("/blob/", "/"))      # try the plain-text address as well
                     w.writerow([datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds"), u, res, copy]); print(res, copy); time.sleep(15)      # the archive limits how fast one address may ask
             print("Also save the whole repository with the form at https://archive.softwareheritage.org/save/ using", base)

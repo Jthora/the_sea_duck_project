@@ -1,0 +1,21 @@
+{
+ "compared": "2026-12-29 22:53 CST",
+ "calculix": {
+  "beams": 12,
+  "average_size_of_error_percent": 32.4,
+  "average_error_percent": 32.4,
+  "rms_percent": 39.7,
+  "largest_percent": 68.1,
+  "right_failure": "6 of 12",
+  "pass": false
+ },
+ "hand": {
+  "beams": 12,
+  "average_size_of_error_percent": 8.5,
+  "average_error_percent": -0.5,
+  "rms_percent": 10.3,
+  "largest_percent": 20.7,
+  "right_failure": "11 of 12",
+  "pass": true
+ }
+}

@@ -1,6 +1,7 @@
 """V-05: one repeating bay of a thin-web shear beam in CalculiX. Used by predict.py and mesh_check.py.
 
-The bay is cut at mid-span between two uprights, and its two cut faces are tied so that the pattern repeats along the beam.
+The piece is cut halfway between uprights, and its two cut faces are tied so that the pattern repeats along the beam. Neighbouring
+uprights could bow in opposite directions, which one bay forbids, so mesh_check.py repeats two beams with bays=2.
 Web, flange angles and upright are solid bricks (C3D20R) on one shared grid, so nothing needs gluing. The top end is slid past the
 bottom end slowly (implicit dynamics, large movements, metal that yields). The answer is the force that this takes.
 
@@ -47,14 +48,14 @@ def merge(v):
     return o
 
 
-def build(b, e, gmax, bow=1e-3, wave=.5, dt=.01):
+def build(b, e, gmax, bow=1e-3, wave=.5, dt=.01, heavy=1, bays=1):
     """Returns the CalculiX input text and what is needed to read the answer. e = size of a web element, in."""
     t, d, tu, D = b["t"], b["d"], b["tu"], b["D"]; tf = b["tf"]; clear = D / 2 - b["leg"]; hu = b["hu"] / 2; z0 = t / 2
     double, Z = b["kind"] == "double-angle", b["kind"] == "single-Z"
     wa, wo = b["sec"][0], b["sec"][1]; xh = d / 2 - wa / 2                    # attached leg xh..xh+wa, standing leg at its heel
     xs = lines(0, xh, e) + [xh, xh + tu] + lines(xh + tu, xh + wa, e) + lines(xh + wa, d, e)
     if Z: x3 = xh + tu - b["sec"][2]; xs = lines(0, x3, e) + lines(x3, xh, e) + [xh, xh + tu] + lines(xh + tu, xh + wa, e) + lines(xh + wa, d, e)
-    xs = merge(xs)
+    xs = merge([x + d * n for n in range(bays) for x in xs])                 # neighbouring bays may buckle in opposite directions
     cap = 0 if b.get("plain") else tf; hu = min(hu, D / 2 - cap - .01) if hu > clear + .05 else clear
     half = lines(0, clear, e)[1:]; top = ([hu] if hu > clear + .05 else []) + lines(max(hu, clear), D / 2 - cap, max(e, b["leg"] / 3))[1:] + ([D / 2] if cap else [])
     ys = merge([-y for y in half + top] + [0] + half + top)
@@ -62,6 +63,7 @@ def build(b, e, gmax, bow=1e-3, wave=.5, dt=.01):
     lv = [z0, z0 + tu, z0 + tf] + lines(z0 + tu, z0 + wo - (tu if Z else 0), max(.3, e / 2 if e < 1 else e * .6)) + [z0 + wo] + ([z0 + b["leg"]] if cap else [])
     lv = merge(lv); zs = merge([-z for z in lv] + lv)
     def what(x, y, z):                                                       # which part fills the cell with this centre
+        x %= d
         a = abs(z); s = a - z0
         if a < z0: return "WEB"
         in_x = xh < x < xh + wa; heel = xh < x < xh + tu; side = z > 0 or double
@@ -87,10 +89,10 @@ def build(b, e, gmax, bow=1e-3, wave=.5, dt=.01):
     def z_off(x, y):
         if abs(y) >= clear: return 0
         env = math.cos(math.pi * y / 2 / clear)
-        return env * (wave * t * (.7 * math.cos(2 * math.pi * (x - y) * 1 / d) + .5 * math.sin(2 * math.pi * n_w * (x - .8 * y) / d)) * min(1, abs(x - xh - wa / 2) / (.25 * d)) + bow * b["hu"])
+        return env * (wave * t * (.7 * math.cos(2 * math.pi * (x - y) * 1 / d) + .5 * math.sin(2 * math.pi * n_w * (x - .8 * y) / d)) * min(1, abs(x % d - xh - wa / 2) / (.25 * d)) + bow * b["hu"] * (1 if bays == 1 else 1.2 - 2.2 * (x >= d) if bays == 2 else 1.4 * math.cos(2 * math.pi * x / d / bays - math.pi * y / 2 / clear)))
     L = ["*NODE,NSET=NALL"] + [f"{n},{X[i]:.7g},{Y[j]:.7g},{ZZ[k] + z_off(X[i], Y[j]):.7g}" for (i, j, k), n in node.items()]
     A, G, F = len(node) + 1, len(node) + 2, []
-    L += [f"{A},0,{-D:g},0", f"{G},{d:g},{-D:g},0", f"*NSET,NSET=REF\n{G}"]
+    L += [f"{A},0,{-D:g},0", f"{G},{d*bays:g},{-D:g},0", f"*NSET,NSET=REF\n{G}"]
     for s in ("WEB", "FLANGE", "UP"): L += [f"*ELEMENT,TYPE=C3D20R,ELSET={s}"] + [f"{n+1}," + ",".join(map(str, q[3][:15])) + ",\n" + ",".join(map(str, q[3][15:])) for n, q in enumerate(els) if q[0] == s]
     last = 2 * (len(xs) - 1); inner = lambda j: abs(Y[j]) < clear - 1e-6
     for (i, j, k), n in node.items():                                        # the right face repeats the left face
@@ -105,21 +107,21 @@ def build(b, e, gmax, bow=1e-3, wave=.5, dt=.01):
             if Y[j] in yf: L.append(f"{n},1,1")
             if not done and Y[j] < 0 and abs(ZZ[k]) < z0 * 1.01: L.append(f"{n},2,2"); done = True
         if abs(abs(ZZ[k]) - z0) < 1e-9: L.append(f"{n},3,3")
-    pick = [n for (i, j, k), n in node.items() if abs(ZZ[k] - z0) < 1e-9 and xh <= X[i] <= xh + wa and i % 2 == 0 and abs(Y[j]) <= clear + 1e-6]
+    pick = [n for (i, j, k), n in node.items() if abs(ZZ[k] - z0) < 1e-9 and xh - 1e-9 <= X[i] % d <= xh + wa + 1e-9 and i % 2 == 0 and abs(Y[j]) <= clear + 1e-6]
     where = {n: (X[i], Y[j]) for (i, j, k), n in node.items()}
-    tip = [n for (i, j, k), n in node.items() if xh - 1e-9 <= X[i] <= xh + tu + 1e-9 and abs(ZZ[k] - z0 - wo) < 1e-9 and abs(Y[j]) <= clear + 1e-6]
+    tip = [n for (i, j, k), n in node.items() if xh - 1e-9 <= X[i] % d <= xh + tu + 1e-9 and abs(ZZ[k] - z0 - wo) < 1e-9 and abs(Y[j]) <= clear + 1e-6]
     L += ["*NSET,NSET=SPINE"] + [f"{n}," for n in pick + tip]
     for s, met, key in (("WEB", b["web"], "web"), ("UP", b["upm"], "up")):
-        m = METAL[met]; L += [f"*MATERIAL,NAME={s}", f"*ELASTIC\n{m['E']*1e3:g},.33", "*DENSITY\n2.6e-4", "*PLASTIC"] + [f"{x*1e3:g},{p:g}" for x, p in m[key]] + [f"*SOLID SECTION,ELSET={s},MATERIAL={s}"]
-    L += ["*MATERIAL,NAME=FL", f"*ELASTIC\n{29e6 if b['steel'] else 10.6e6:g},.3", f"*DENSITY\n{7.3e-4 if b['steel'] else 2.6e-4:g}", "*SOLID SECTION,ELSET=FLANGE,MATERIAL=FL"]
-    L += ["*AMPLITUDE,NAME=RAMP\n0,0,1,1", "*STEP,NLGEOM,INC=5000", "*DYNAMIC,ALPHA=-0.3", f"{dt/4:g},1.,1e-7,{dt:g}", "*BOUNDARY,AMPLITUDE=RAMP", f"{G},2,2,{gmax*d:g}",
+        m = METAL[met]; L += [f"*MATERIAL,NAME={s}", f"*ELASTIC\n{m['E']*1e3:g},.33", f"*DENSITY\n{2.6e-4 * heavy:g}", "*PLASTIC"] + [f"{x*1e3:g},{p:g}" for x, p in m[key]] + [f"*SOLID SECTION,ELSET={s},MATERIAL={s}"]
+    L += ["*MATERIAL,NAME=FL", f"*ELASTIC\n{29e6 if b['steel'] else 10.6e6:g},.3", f"*DENSITY\n{(7.3e-4 if b['steel'] else 2.6e-4) * heavy:g}", "*SOLID SECTION,ELSET=FLANGE,MATERIAL=FL"]
+    L += ["*AMPLITUDE,NAME=RAMP\n0,0,1,1", "*STEP,NLGEOM,INC=5000", "*DYNAMIC,ALPHA=-0.3", f"{dt/4:g},1.,1e-7,{dt:g}", "*BOUNDARY,AMPLITUDE=RAMP", f"{G},2,2,{gmax*d*bays:g}",
           "*NODE PRINT,NSET=REF\nU,RF", "*NODE PRINT,NSET=SPINE\nU", "*EL PRINT,ELSET=WEB\nS", "*EL PRINT,ELSET=UP\nPEEQ", "*END STEP"]
-    return "\n".join(L) + "\n", dict(els=els, G=G, spine=pick, tip=tip, where=where, clear=clear, n=len(node), e=e, xh=xh, wa=wa, X=X, Y=Y)
+    return "\n".join(L) + "\n", dict(els=els, G=G, spine=pick, tip=tip, where=where, clear=clear, d=d, n=len(node), e=e, xh=xh, wa=wa, X=X, Y=Y)
 
 
 class Reader:
     """Reads the growing result file: force, tearing measure, bow and yielding at each saved moment.
-    patch = web elements averaged each way, so that finer meshes are judged over the same area."""
+    patch = 1 judges each web element alone. A length in inches averages finer elements over squares of that size."""
     def __init__(s, path, k, patch=1):
         s.path, s.pos, s.kind, s.h, s.patch, s.k = path, 0, None, [], patch, k; s.tail = ""
         s.webs = {n + 1: q for n, q in enumerate(k["els"]) if q[0] == "WEB" and abs(q[5]) < k["clear"]}; s.sp = set(k["spine"])
@@ -129,10 +131,12 @@ class Reader:
         if "S" not in c: return
         cell = {}
         for n, v in c["S"].items():
-            _, i, j, *_ = s.webs[n]; g = cell.setdefault((i // s.patch, j // s.patch), [0] * 7); [g.__setitem__(a, g[a] + v[a]) for a in range(7)]
+            q = s.webs[n]; g = cell.setdefault(q[1:3] if s.patch == 1 else (int(q[4] / s.patch), int((q[5] + s.k['clear']) / s.patch)), [0] * 7); [g.__setitem__(a, g[a] + v[a]) for a in range(7)]
         vm = lambda v: math.sqrt(max(0, .5 * ((v[0]-v[1])**2 + (v[1]-v[2])**2 + (v[2]-v[0])**2) + 3 * (v[3]**2 + v[4]**2 + v[5]**2)))
         c["web"] = max((vm([x / g[6] for x in g[:6]]) for g in cell.values()), default=None); c["web"] = c["web"] and c["web"] / 1e3
-        amp = [2 * u[2] * math.cos(math.pi * s.k["where"][n][1] / 2 / s.k["clear"]) for n, u in c["bow"].items()]; c["bow1"] = sum(amp) / max(1, len(amp))
+        amp = {}                                                             # half-wave bow of each upright; the largest one counts
+        for n, u in c["bow"].items(): x, y = s.k["where"][n]; amp.setdefault(int(x // s.k["d"]), []).append(2 * u[2] * math.cos(math.pi * y / 2 / s.k["clear"]))
+        c["bow1"] = max((sum(v) / len(v) for v in amp.values()), key=abs, default=0)
         c["bow_max"] = max((abs(u[2]) for u in c["bow"].values()), default=0); c["twist"] = max((abs(u[0]) for u in c["tip"].values()), default=0)
         del c["S"], c["bow"], c["tip"]
 
@@ -167,7 +171,7 @@ def solve(b, e, work, gmax=.05, patch=1, limit=1500, **kw):
     while p.poll() is None:                                                  # stop once the web is torn, or the force has clearly fallen
         time.sleep(3); h = r.more() if dat.exists() else []
         if time.time() - t0 > limit: p.kill(); why = "time limit"; break
-        if h and h[-1]["V"] < .92 * max(c["V"] for c in h): p.kill(); why = "force fell"; break
+        if h and h[-1]["time"] * gmax > .002 and h[-1]["V"] < .92 * max(c["V"] for c in h): p.kill(); why = "force fell"; break
         if h and max(c["web"] or 0 for c in h) > 1.01 * TEAR * ftu: p.kill(); why = "web torn"; break
     p.wait(); txt = f.with_suffix(".log").read_text(errors="replace"); h = r.more(final=why in ("time limit", "force fell", "web torn"))
     if why == "end of push": h = [c for c in (([r.close(r.h[-1])] if "S" in r.h[-1] else []) and r.h)] or h

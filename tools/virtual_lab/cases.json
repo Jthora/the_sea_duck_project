@@ -1,0 +1,1804 @@
+{
+ "note": "One entry per case. record names the file, written at the time, that must hold the same fingerprint. Text here is read by people through lab.py and validation/scoreboard.csv.",
+ "not_built": {
+  "V-02": "V-bottom planing plates: done as V-10",
+  "V-06": "Stiffened one-piece panel, NASA/TP-2012-217584: open",
+  "V-08": "Seaplane landing loads, JRS-1: open"
+ },
+ "cases": {
+  "V-01": {
+   "title": "Sikorsky S-40 flying-boat hull, water drag",
+   "folder": "V-01_s40-hull",
+   "method": "OpenPlaning (Savitsky planing formulas)",
+   "blind": "no",
+   "needs": [
+    "openplaning",
+    "scipy",
+    "matplotlib"
+   ],
+   "use": "Drag at speed coefficient 2 to 3 (the hump), within 15% at 38 of 45 usable points",
+   "not_for": "Near takeoff speed (drag about 75% too low), below the hump, balance",
+   "marks": [
+    {
+     "what": "average drag error at the hump",
+     "file": "result.json",
+     "at": [
+      "groups",
+      "hump, Cv 2 to 3",
+      "drag_error_mean_pct"
+     ],
+     "unit": "%"
+    },
+    {
+     "what": "average drag error near takeoff",
+     "file": "result.json",
+     "at": [
+      "groups",
+      "fast planing, Cv 5 and over",
+      "drag_error_mean_pct"
+     ],
+     "unit": "%"
+    }
+   ],
+   "stages": [
+    {
+     "what": "compare",
+     "steps": [
+      {
+       "run": "run.py"
+      }
+     ],
+     "compare": [
+      "result.json",
+      "comparison.csv"
+     ]
+    }
+   ],
+   "computer": "A laptop with 4 GB of memory (estimate) and the project's small tool sets"
+  },
+  "V-03": {
+   "title": "AGARD 445.6 swept wing, flutter",
+   "folder": "V-03_agard-445-flutter",
+   "method": "SDPM air forces with measured vibration frequencies",
+   "blind": "no, the answers were known",
+   "needs": [
+    "sdpm",
+    "gmsh",
+    "scipy"
+   ],
+   "use": "Bare wing held at the root, Mach 0.34 to 0.95, when its vibration frequencies have been measured",
+   "not_for": "Booms, tails, controls, propellers; a design whose frequencies are only calculated",
+   "marks": [
+    {
+     "what": "flutter speed error, Mach 0.338",
+     "file": "result.json",
+     "at": [
+      "rows",
+      0,
+      "speed_error_pct_damping_0.02"
+     ],
+     "max": 10,
+     "unit": "%"
+    },
+    {
+     "what": "flutter speed error, Mach 0.499",
+     "file": "result.json",
+     "at": [
+      "rows",
+      1,
+      "speed_error_pct_damping_0.02"
+     ],
+     "max": 10,
+     "unit": "%"
+    },
+    {
+     "what": "flutter speed error, Mach 0.678",
+     "file": "result.json",
+     "at": [
+      "rows",
+      2,
+      "speed_error_pct_damping_0.02"
+     ],
+     "max": 10,
+     "unit": "%"
+    },
+    {
+     "what": "flutter speed error, Mach 0.901",
+     "file": "result.json",
+     "at": [
+      "rows",
+      3,
+      "speed_error_pct_damping_0.02"
+     ],
+     "max": 10,
+     "unit": "%"
+    },
+    {
+     "what": "flutter speed error, Mach 0.954",
+     "file": "result.json",
+     "at": [
+      "rows",
+      4,
+      "speed_error_pct_damping_0.02"
+     ],
+     "max": 10,
+     "unit": "%"
+    }
+   ],
+   "stages": [
+    {
+     "what": "predict and compare",
+     "steps": [
+      {
+       "run": "run.py"
+      }
+     ],
+     "compare": [
+      "result.json"
+     ]
+    }
+   ],
+   "computer": "A laptop with 4 GB of memory (estimate) and the full tool set, which so far installs only on Apple Silicon Macs"
+  },
+  "V-04": {
+   "title": "Straight wing carrying weights, flutter",
+   "folder": "V-04_weighted-wing-flutter",
+   "method": "SDPM and a beam model",
+   "blind": "yes",
+   "needs": [
+    "sdpm",
+    "gmsh",
+    "scipy",
+    "matplotlib",
+    "pypk"
+   ],
+   "use": "Straight slender wings with rigid weights, below about Mach 0.75. Lower every calculated speed by 15% first",
+   "not_for": "Clearing a design (it can only reject one), booms and tail, loose or moving controls, propellers, swept wings, a wing free to move with the aircraft",
+   "seals": {
+    "validation/V-04_weighted-wing-flutter/prediction.csv": {
+     "sha256": "19b39a214ac7ce104ed08cff6233c4e4d3a5aad3bea89e4ff86eb98f66df2577",
+     "record": "validation/V-04_weighted-wing-flutter/README.md"
+    }
+   },
+   "marks": [
+    {
+     "what": "average size of speed error",
+     "file": "result.json",
+     "at": [
+      "sdpm",
+      "all runs without end plate",
+      "average_size_of_error_pct"
+     ],
+     "max": 15,
+     "unit": "%"
+    },
+    {
+     "what": "runs within 15%",
+     "file": "result.json",
+     "at": [
+      "sdpm",
+      "all runs without end plate",
+      "within_15pct"
+     ],
+     "min": 80,
+     "unit": "%"
+    },
+    {
+     "what": "average size of frequency error",
+     "file": "result.json",
+     "at": [
+      "sdpm",
+      "flutter frequency",
+      "average_size_of_error_pct"
+     ],
+     "max": 15,
+     "unit": "%"
+    },
+    {
+     "what": "still-air bending frequency, average size of error",
+     "file": "result.json",
+     "at": [
+      "still-air frequencies",
+      "first bending",
+      "average_size_of_error_pct"
+     ],
+     "max": 10,
+     "unit": "%"
+    },
+    {
+     "what": "still-air twisting frequency, average size of error",
+     "file": "result.json",
+     "at": [
+      "still-air frequencies",
+      "first twisting",
+      "average_size_of_error_pct"
+     ],
+     "max": 10,
+     "unit": "%"
+    },
+    {
+     "what": "average speed error with sign",
+     "file": "result.json",
+     "at": [
+      "sdpm",
+      "all runs without end plate",
+      "average_error_pct"
+     ],
+     "unit": "%"
+    }
+   ],
+   "stages": [
+    {
+     "what": "predict again",
+     "remove": [
+      "prediction.csv",
+      "sdpm_forces.npy"
+     ],
+     "steps": [
+      {
+       "run": "predict.py --save"
+      }
+     ],
+     "compare": [
+      "prediction.csv"
+     ]
+    },
+    {
+     "what": "score",
+     "steps": [
+      {
+       "run": "score.py"
+      },
+      {
+       "run": "check_solver.py"
+      }
+     ],
+     "compare": [
+      "result.json"
+     ]
+    }
+   ],
+   "computer": "A laptop with 4 GB of memory (estimate) and the full tool set, which so far installs only on Apple Silicon Macs"
+  },
+  "V-05": {
+   "title": "Thin-web metal beams, breaking load",
+   "folder": "V-05_thin-web-beams",
+   "method": "CalculiX, one repeating bay (this run repeats 2 of the 34 beams; card v05-all-beams repeats the rest)",
+   "blind": "yes",
+   "library": "T04",
+   "needs": [
+    "matplotlib"
+   ],
+   "programs": [
+    "ccx"
+   ],
+   "use": "Strength of flat riveted aluminium webs 0.26 to 3.1 mm thick for study only. For design use NACA's hand formulas with the load divided by 1.25",
+   "not_for": "Any design choice (up to 68% too strong, and it cannot tell which part fails first), curved skins, repeated loads, carbon, bonded or printed parts",
+   "seals": {
+    "validation/V-05_thin-web-beams/prediction_calculix.csv": {
+     "sha256": "ce84312bf8f77f4b9021274616641b71cbf7a7103f123bebbffdea0ec026769a",
+     "record": "validation/V-05_thin-web-beams/README.md"
+    },
+    "validation/V-05_thin-web-beams/prediction_hand.csv": {
+     "sha256": "971aa1c2a4fdd4af24985848fbfb0193923c33f41aa29183d5a4886ffb6f253e",
+     "record": "validation/V-05_thin-web-beams/README.md"
+    }
+   },
+   "marks": [
+    {
+     "what": "practice, average size of load error",
+     "file": "result_practice.json",
+     "at": [
+      "calculix",
+      "average_size_of_error_percent"
+     ],
+     "max": 10,
+     "unit": "%"
+    },
+    {
+     "what": "practice, worst beam",
+     "file": "result_practice.json",
+     "at": [
+      "calculix",
+      "largest_percent"
+     ],
+     "max": 25,
+     "unit": "%"
+    },
+    {
+     "what": "practice, right failure named",
+     "file": "result_practice.json",
+     "at": [
+      "calculix",
+      "right_failure"
+     ],
+     "share": 0.75
+    },
+    {
+     "what": "held back, average size of load error",
+     "file": "result_held-back.json",
+     "at": [
+      "calculix",
+      "average_size_of_error_percent"
+     ],
+     "max": 10,
+     "unit": "%"
+    },
+    {
+     "what": "held back, worst beam",
+     "file": "result_held-back.json",
+     "at": [
+      "calculix",
+      "largest_percent"
+     ],
+     "max": 25,
+     "unit": "%"
+    },
+    {
+     "what": "held back, right failure named",
+     "file": "result_held-back.json",
+     "at": [
+      "calculix",
+      "right_failure"
+     ],
+     "share": 0.75
+    },
+    {
+     "what": "hand formulas, held back, average size of load error",
+     "file": "result_held-back.json",
+     "at": [
+      "hand",
+      "average_size_of_error_percent"
+     ],
+     "unit": "%"
+    }
+   ],
+   "stages": [
+    {
+     "what": "simulate two beams again",
+     "remove": [
+      "runs.jsonl"
+     ],
+     "steps": [
+      {
+       "run": "predict.py I-25-7D I-40-1D"
+      }
+     ],
+     "compare": [
+      {
+       "file": "runs.jsonl",
+       "part": true,
+       "tolerance": 0.005
+      }
+     ]
+    },
+    {
+     "what": "hand formulas again",
+     "remove": [
+      "prediction_hand.csv",
+      "prediction_calculix.csv"
+     ],
+     "steps": [
+      {
+       "run": "predict.py --freeze"
+      }
+     ],
+     "compare": [
+      "prediction_hand.csv",
+      "prediction_calculix.csv"
+     ]
+    },
+    {
+     "what": "score",
+     "remove": [
+      "result_practice.json",
+      "result_held-back.json"
+     ],
+     "steps": [
+      {
+       "run": "compare.py practice"
+      },
+      {
+       "run": "compare.py held-back"
+      },
+      {
+       "run": "compare_data.py"
+      },
+      {
+       "run": "web_stress.py"
+      },
+      {
+       "run": "plot.py"
+      }
+     ],
+     "compare": [
+      "result_practice.json",
+      "result_held-back.json"
+     ]
+    }
+   ],
+   "computer": "A laptop with 4 GB of memory (estimate) and the full tool set, which so far installs only on Apple Silicon Macs"
+  },
+  "V-05b": {
+   "title": "Wing, body and tail weight of a small twin",
+   "folder": "V-05_thin-web-beams/small-twin-weight",
+   "method": "AP-008 load-based wing and tail, AP-001 body formula",
+   "blind": "partly: the AI may have met the 414A weights in training",
+   "needs": [],
+   "use": "A first estimate for a small metal twin. Add about 15% to the wing (untested allowance)",
+   "not_for": "A complete empty weight: 13 of 16 groups are not compared",
+   "seals": {
+    "validation/V-05_thin-web-beams/small-twin-weight/prediction.json": {
+     "sha256": "fe126047946368a7760fc981f5fd4409f8dab1fca5d1ba7e858eab0fcac2c5ea",
+     "record": "validation/V-05_thin-web-beams/small-twin-weight/README.md"
+    },
+    "validation/V-05_thin-web-beams/small-twin-weight/prediction_2.json": {
+     "sha256": "714fbb18a2e0a46d816eaf7c253207b0e197d037496b1d7d8e54f7d7830149f0",
+     "record": "validation/V-05_thin-web-beams/small-twin-weight/README.md"
+    }
+   },
+   "marks": [
+    {
+     "what": "Cessna 414A, three parts, share of takeoff weight",
+     "file": "result.json",
+     "at": [
+      "Cessna 414A",
+      "sum_percent_of_takeoff_weight"
+     ],
+     "max": 4,
+     "unit": "%"
+    }
+   ],
+   "stages": [
+    {
+     "what": "predict again",
+     "remove": [
+      "prediction.json",
+      "prediction_2.json"
+     ],
+     "steps": [
+      {
+       "run": "predict.py --freeze"
+      },
+      {
+       "run": "predict_2.py --freeze"
+      }
+     ],
+     "compare": [
+      "prediction.json",
+      "prediction_2.json"
+     ]
+    },
+    {
+     "what": "score",
+     "steps": [
+      {
+       "run": "compare.py"
+      }
+     ],
+     "compare": [
+      "result.json"
+     ]
+    }
+   ],
+   "computer": "Any computer with Python 3.9 and 2 GB of memory (estimate)"
+  },
+  "V-07": {
+   "title": "NACA 0012 wing section, lift and drag",
+   "folder": "V-07_naca-0012",
+   "method": "XFOIL and NeuralFoil",
+   "blind": "no",
+   "needs": [
+    "aerosandbox",
+    "neuralfoil",
+    "matplotlib"
+   ],
+   "programs": [
+    "xfoil"
+   ],
+   "use": "Lift slope after taking 6% off; drag of a rough (tripped) surface before the stall",
+   "not_for": "Smooth-surface drag (12 to 13% too low), highest lift",
+   "marks": [
+    {
+     "what": "tripped, XFOIL: lift slope",
+     "file": "result.json",
+     "at": [
+      "tripped XFOIL",
+      "slope_error_pct"
+     ],
+     "max": 5,
+     "unit": "%"
+    },
+    {
+     "what": "tripped, XFOIL: average drag",
+     "file": "result.json",
+     "at": [
+      "tripped XFOIL",
+      "drag_error_mean_pct"
+     ],
+     "max": 10,
+     "unit": "%"
+    },
+    {
+     "what": "tripped, NeuralFoil: lift slope",
+     "file": "result.json",
+     "at": [
+      "tripped NeuralFoil",
+      "slope_error_pct"
+     ],
+     "max": 5,
+     "unit": "%"
+    },
+    {
+     "what": "tripped, NeuralFoil: average drag",
+     "file": "result.json",
+     "at": [
+      "tripped NeuralFoil",
+      "drag_error_mean_pct"
+     ],
+     "max": 10,
+     "unit": "%"
+    },
+    {
+     "what": "smooth, XFOIL: lift slope",
+     "file": "result.json",
+     "at": [
+      "smooth XFOIL",
+      "slope_error_pct"
+     ],
+     "max": 5,
+     "unit": "%"
+    },
+    {
+     "what": "smooth, XFOIL: average drag",
+     "file": "result.json",
+     "at": [
+      "smooth XFOIL",
+      "drag_error_mean_pct"
+     ],
+     "max": 10,
+     "unit": "%"
+    },
+    {
+     "what": "smooth, NeuralFoil: lift slope",
+     "file": "result.json",
+     "at": [
+      "smooth NeuralFoil",
+      "slope_error_pct"
+     ],
+     "max": 5,
+     "unit": "%"
+    },
+    {
+     "what": "smooth, NeuralFoil: average drag",
+     "file": "result.json",
+     "at": [
+      "smooth NeuralFoil",
+      "drag_error_mean_pct"
+     ],
+     "max": 10,
+     "unit": "%"
+    }
+   ],
+   "stages": [
+    {
+     "what": "predict and compare",
+     "steps": [
+      {
+       "run": "run.py"
+      }
+     ],
+     "compare": [
+      "result.json"
+     ]
+    }
+   ],
+   "computer": "A laptop with 4 GB of memory (estimate) and the full tool set, which so far installs only on Apple Silicon Macs"
+  },
+  "V-09": {
+   "title": "Savoia S-55-X flying-boat hull, water drag",
+   "folder": "V-09_savoia-hull",
+   "method": "S-40 tank data, corrected by floating sums and planing formulas",
+   "blind": "yes",
+   "library": "T01",
+   "needs": [
+    "openplaning",
+    "scipy",
+    "matplotlib"
+   ],
+   "use": "Best-trim drag at speed coefficient 2 to 3.5, front hull 2.6 to 2.8 widths long: allow 15%, and up to 33% too high",
+   "not_for": "Our own hull, except to compare shapes. Balance and trim, speed coefficient over 5.5 (about twice too high), waves, spray, two hulls side by side",
+   "seals": {
+    "validation/V-09_savoia-hull/predictions/1_tank_plus_corrections.csv": {
+     "sha256": "485293a46beb6b961a991ae3f90cfbc76e6930dbdeb16c89b731a7e852854dbd",
+     "record": "validation/V-09_savoia-hull/README.md"
+    },
+    "validation/V-09_savoia-hull/predictions/2_plain_tank_scaling.csv": {
+     "sha256": "bc5372c824be23bb9cf3220b39a4e64f1339cfe692f7a40f73d4ca223e9b49fb",
+     "record": "validation/V-09_savoia-hull/README.md"
+    },
+    "validation/V-09_savoia-hull/predictions/3_planing_formulas_only.csv": {
+     "sha256": "d6f84d1ea0a7096643f6d1d74036314f1bcc6f790b1ffce9faeb48f1fa5f2b1e",
+     "record": "validation/V-09_savoia-hull/README.md"
+    },
+    "validation/V-09_savoia-hull/predictions/4_free_to_pitch.csv": {
+     "sha256": "e5577bf00caa99454895bc3ee61077a76161c7a82fc487e3e6c1d93399e9da74",
+     "record": "validation/V-09_savoia-hull/README.md"
+    }
+   },
+   "marks": [
+    {
+     "what": "held-back drag, typical error",
+     "file": "result.json",
+     "at": [
+      "1_tank_plus_corrections",
+      "held-back",
+      "all",
+      "typical_pct_of_average"
+     ],
+     "max": 10,
+     "unit": "%"
+    },
+    {
+     "what": "held-back moment, typical error",
+     "file": "result.json",
+     "at": [
+      "1_tank_plus_corrections",
+      "held-back",
+      "moment",
+      "typical_error"
+     ],
+     "max": 10,
+     "unit": " lb ft"
+    },
+    {
+     "what": "free to pitch, drag",
+     "file": "result.json",
+     "at": [
+      "free_to_pitch",
+      "resistance_lb, all",
+      "typical_pct"
+     ],
+     "max": 10,
+     "unit": "%"
+    },
+    {
+     "what": "free to pitch, trim",
+     "file": "result.json",
+     "at": [
+      "free_to_pitch",
+      "trim_deg, all",
+      "typical_error"
+     ],
+     "max": 1.5,
+     "unit": " degrees"
+    }
+   ],
+   "stages": [
+    {
+     "what": "predict again",
+     "remove": [
+      "predictions/1_tank_plus_corrections.csv",
+      "predictions/2_plain_tank_scaling.csv",
+      "predictions/3_planing_formulas_only.csv",
+      "predictions/4_free_to_pitch.csv"
+     ],
+     "steps": [
+      {
+       "run": "predict.py --save"
+      }
+     ],
+     "compare": [
+      "predictions/1_tank_plus_corrections.csv",
+      "predictions/2_plain_tank_scaling.csv",
+      "predictions/3_planing_formulas_only.csv",
+      "predictions/4_free_to_pitch.csv"
+     ]
+    },
+    {
+     "what": "score",
+     "steps": [
+      {
+       "run": "check_method.py"
+      },
+      {
+       "run": "score.py"
+      },
+      {
+       "run": "slim_hull.py",
+       "needs": [
+        "build123d"
+       ],
+       "programs": [
+        "avl"
+       ]
+      }
+     ],
+     "compare": [
+      "check_method.json",
+      "result.json",
+      {
+       "file": "slim_hull.json",
+       "made_by": "slim_hull.py"
+      }
+     ]
+    }
+   ],
+   "computer": "A laptop with 4 GB of memory (estimate) and the project's small tool sets"
+  },
+  "V-10": {
+   "title": "V-shaped planing plate, water drag",
+   "folder": "V-10_planing-plate",
+   "method": "OpenPlaning (Savitsky planing formulas)",
+   "blind": "partly: the formulas were probably fitted to this plate, among others",
+   "library": "T02",
+   "needs": [
+    "openplaning",
+    "scipy",
+    "matplotlib"
+   ],
+   "use": "Drag of a plain V bottom with 20-degree faces, trim 2 to 12 degrees, speed coefficient 4.6 to 25: allow 10%",
+   "not_for": "Balance, trim or wet length; the rear part of a stepped hull",
+   "seals": {
+    "validation/V-10_planing-plate/predictions/1_openplaning.csv": {
+     "sha256": "1b2b9448c2615147281683150130d0293e87555e4e8e8650fae3e4181c9d9ef0",
+     "record": "validation/V-10_planing-plate/README.md"
+    },
+    "validation/V-10_planing-plate/predictions/2_shuford.csv": {
+     "sha256": "53d48b4833635768bd366161b79a1f3016de51c14dd5e5a7702e765ac21b6410",
+     "record": "validation/V-10_planing-plate/README.md"
+    }
+   },
+   "marks": [
+    {
+     "what": "drag, typical error",
+     "file": "result.json",
+     "at": [
+      "1_openplaning, held-back, inside limits",
+      "drag_without_doubtful",
+      "typical_pct"
+     ],
+     "max": 10,
+     "unit": "%"
+    },
+    {
+     "what": "lift at the measured wet length",
+     "file": "result.json",
+     "at": [
+      "1_openplaning, held-back, inside limits",
+      "lift_at_measured_length",
+      "typical_pct"
+     ],
+     "max": 15,
+     "unit": "%"
+    },
+    {
+     "what": "balance point",
+     "file": "result.json",
+     "at": [
+      "1_openplaning, held-back, inside limits",
+      "centre_of_pressure",
+      "typical_pct"
+     ],
+     "max": 15,
+     "unit": "%"
+    },
+    {
+     "what": "wet length",
+     "file": "result.json",
+     "at": [
+      "1_openplaning, held-back, inside limits",
+      "mean_wet_length",
+      "typical_pct"
+     ],
+     "max": 15,
+     "unit": "%"
+    }
+   ],
+   "stages": [
+    {
+     "what": "predict again",
+     "remove": [
+      "predictions/1_openplaning.csv",
+      "predictions/2_shuford.csv"
+     ],
+     "steps": [
+      {
+       "run": "predict.py --save"
+      }
+     ],
+     "compare": [
+      "predictions/1_openplaning.csv",
+      "predictions/2_shuford.csv"
+     ]
+    },
+    {
+     "what": "score",
+     "steps": [
+      {
+       "run": "score.py"
+      }
+     ],
+     "compare": [
+      "result.json"
+     ]
+    }
+   ],
+   "computer": "A laptop with 4 GB of memory (estimate) and the project's small tool sets"
+  },
+  "V-11": {
+   "title": "Twin-boom wing and tail in a wind tunnel",
+   "folder": "V-11_twin-boom-wing-tail",
+   "method": "AeroSandbox lattice, NeuralFoil sections with our V-07 allowances",
+   "blind": "yes",
+   "library": "T03",
+   "needs": [
+    "aerosandbox",
+    "neuralfoil",
+    "matplotlib"
+   ],
+   "use": "Lift below the first stall on straight thick wings; how much a tail between two fins changes the pitching moment; first flap estimates",
+   "not_for": "Drag of a complete shape, trim angle, neutral point closer than 5% of the chord, stall, hulls, running propellers",
+   "seals": {
+    "validation/V-11_twin-boom-wing-tail/prediction.csv": {
+     "sha256": "1affd27dfdf2e45672d42af1c831fbf1b11a0d1f3e7e17322c907e376cd69280",
+     "record": "validation/V-11_twin-boom-wing-tail/README.md"
+    },
+    "validation/V-11_twin-boom-wing-tail/prediction-no-allowance.csv": {
+     "sha256": "4193166b86859a97133a59eadd9707f1e8a175028e3fb748123db5481176cc07",
+     "record": "validation/V-11_twin-boom-wing-tail/README.md"
+    },
+    "validation/V-11_twin-boom-wing-tail/prediction-other-centre.csv": {
+     "sha256": "c5cc4979d14ae0fa3c713cb4a38e269f7ecd8295c27e3402ebe5f2f1934319f3",
+     "record": "validation/V-11_twin-boom-wing-tail/README.md"
+    }
+   },
+   "marks": [
+    {
+     "what": "lift slope, held back",
+     "file": "result-held-back.json",
+     "at": [
+      "prediction.csv",
+      "lift slope, tail 5.8, removed",
+      "error_pct"
+     ],
+     "max": 7,
+     "unit": "%"
+    },
+    {
+     "what": "lift slope, practice, propellers off",
+     "file": "result-practice.json",
+     "at": [
+      "prediction.csv",
+      "lift slope, tail 0.0, removed",
+      "error_pct"
+     ],
+     "max": 7,
+     "unit": "%"
+    },
+    {
+     "what": "lift slope, practice, windmilling",
+     "file": "result-practice.json",
+     "at": [
+      "prediction.csv",
+      "lift slope, tail 5.4, windmilling",
+      "error_pct"
+     ],
+     "max": 7,
+     "unit": "%"
+    },
+    {
+     "what": "tail effect, held back",
+     "file": "result-held-back.json",
+     "at": [
+      "prediction.csv",
+      "tail effect on moment per degree",
+      "error_pct"
+     ],
+     "max": 15,
+     "unit": "%"
+    },
+    {
+     "what": "tail effect, practice",
+     "file": "result-practice.json",
+     "at": [
+      "prediction.csv",
+      "tail effect on moment per degree",
+      "error_pct"
+     ],
+     "max": 15,
+     "unit": "%"
+    },
+    {
+     "what": "neutral point, held back",
+     "file": "result-held-back.json",
+     "at": [
+      "prediction.csv",
+      "neutral point behind moment centre, tail 5.8, removed, % chord",
+      "error_points"
+     ],
+     "max": 5,
+     "unit": " points"
+    },
+    {
+     "what": "neutral point, practice, propellers off",
+     "file": "result-practice.json",
+     "at": [
+      "prediction.csv",
+      "neutral point behind moment centre, tail 0.0, removed, % chord",
+      "error_points"
+     ],
+     "max": 5,
+     "unit": " points"
+    },
+    {
+     "what": "neutral point, practice, windmilling",
+     "file": "result-practice.json",
+     "at": [
+      "prediction.csv",
+      "neutral point behind moment centre, tail 5.4, windmilling, % chord",
+      "error_points"
+     ],
+     "max": 5,
+     "unit": " points"
+    },
+    {
+     "what": "drag, propellers off (typical size)",
+     "file": "result-practice.json",
+     "at": [
+      "prediction.csv",
+      "drag at low lift, propellers removed",
+      "error_pct"
+     ],
+     "max": 15,
+     "unit": "%"
+    },
+    {
+     "what": "drag, windmilling (typical size)",
+     "file": "result-practice.json",
+     "at": [
+      "prediction.csv",
+      "drag at low lift, propellers windmilling",
+      "error_pct"
+     ],
+     "max": 15,
+     "unit": "%"
+    },
+    {
+     "what": "flap 15 degrees",
+     "file": "result-practice.json",
+     "at": [
+      "prediction.csv",
+      "extra lift from 15 degrees of flap",
+      "error_pct"
+     ],
+     "max": 20,
+     "unit": "%"
+    },
+    {
+     "what": "flap 30 degrees, held back",
+     "file": "result-held-back.json",
+     "at": [
+      "prediction.csv",
+      "extra lift from 30 degrees of flap",
+      "error_pct"
+     ],
+     "max": 20,
+     "unit": "%"
+    },
+    {
+     "what": "flap 40 degrees, held back",
+     "file": "result-held-back.json",
+     "at": [
+      "prediction.csv",
+      "extra lift from 40 degrees of flap",
+      "error_pct"
+     ],
+     "max": 20,
+     "unit": "%"
+    }
+   ],
+   "stages": [
+    {
+     "what": "predict again",
+     "remove": [
+      "prediction.csv",
+      "prediction-no-allowance.csv",
+      "prediction-other-centre.csv"
+     ],
+     "steps": [
+      {
+       "run": "check_lattice.py",
+       "programs": [
+        "avl"
+       ]
+      },
+      {
+       "run": "predict.py --save"
+      }
+     ],
+     "compare": [
+      "prediction.csv",
+      "prediction-no-allowance.csv",
+      "prediction-other-centre.csv",
+      "sensitivity.json"
+     ]
+    },
+    {
+     "what": "score",
+     "steps": [
+      {
+       "run": "score.py practice"
+      },
+      {
+       "run": "score.py held-back --plot"
+      },
+      {
+       "run": "v07_cause.py",
+       "programs": [
+        "xfoil"
+       ]
+      }
+     ],
+     "compare": [
+      "result-practice.json",
+      "result-held-back.json",
+      {
+       "file": "v07_cause.json",
+       "made_by": "v07_cause.py"
+      }
+     ]
+    }
+   ],
+   "computer": "A laptop with 4 GB of memory (estimate) and the project's small tool sets"
+  },
+  "V-12": {
+   "title": "Electric motor of a 2010 Prius",
+   "folder": "V-12_electric-motor",
+   "method": "Our own flat (two-dimensional) magnetic field solver",
+   "blind": "yes",
+   "needs": [
+    "gmsh",
+    "scipy"
+   ],
+   "use": "Shape of the torque curve only, until the cause of the miss is found",
+   "not_for": "Peak torque (21 to 34% too high), voltage, sizing a motor",
+   "seals": {
+    "validation/V-12_electric-motor/prediction_efficiency.csv": {
+     "sha256": "72fd0709873af2345b00e3252709d760ccc270a7979e980c037bac66748fa68b",
+     "record": null,
+     "note": "as published in commit 586d62a, before the measured results were opened"
+    },
+    "validation/V-12_electric-motor/prediction_torque.csv": {
+     "sha256": "d828a098effb22b7ece79a7698b1b79b12f30e76d75a2545488d937979960d17",
+     "record": null,
+     "note": "as published in commit 586d62a, before the measured results were opened"
+    },
+    "validation/V-12_electric-motor/prediction_voltage.csv": {
+     "sha256": "761a938d26a7fdf121c0cf59cb9895253d7c8b2ba7bc86deef696deb50be2057",
+     "record": null,
+     "note": "as published in commit 586d62a, before the measured results were opened"
+    }
+   },
+   "marks": [
+    {
+     "what": "voltage, average size of error",
+     "file": "result.json",
+     "at": [
+      "voltage",
+      "average_error_pct"
+     ],
+     "max": 5,
+     "unit": "%"
+    },
+    {
+     "what": "peak torque from 50 A, worst error",
+     "file": "result.json",
+     "at": [
+      "peak_torque",
+      "errors_pct"
+     ],
+     "worst_of": [
+      "50.0",
+      "75.0",
+      "100.0",
+      "125.0",
+      "150.0",
+      "200.0",
+      "250.0"
+     ],
+     "max": 10,
+     "unit": "%"
+    },
+    {
+     "what": "torque curve, share of highest torque",
+     "file": "result.json",
+     "at": [
+      "torque_curve",
+      "share_of_highest_pct"
+     ],
+     "max": 10,
+     "unit": "%"
+    },
+    {
+     "what": "efficiency, average size of error",
+     "file": "result.json",
+     "at": [
+      "efficiency",
+      "average_error_points"
+     ],
+     "max": 2,
+     "unit": " points"
+    }
+   ],
+   "stages": [
+    {
+     "what": "predict again",
+     "remove": [
+      "prediction_torque.csv",
+      "prediction_voltage.csv",
+      "prediction_efficiency.csv"
+     ],
+     "steps": [
+      {
+       "run": "field.py"
+      },
+      {
+       "run": "mesh_check.py"
+      },
+      {
+       "run": "predict.py torque"
+      },
+      {
+       "run": "predict.py rest"
+      }
+     ],
+     "compare": [
+      "prediction_torque.csv",
+      "prediction_voltage.csv",
+      {
+       "file": "prediction_efficiency.csv",
+       "tolerance": 0.005
+      }
+     ]
+    },
+    {
+     "what": "score",
+     "steps": [
+      {
+       "run": "score.py"
+      }
+     ],
+     "compare": [
+      "result.json"
+     ]
+    }
+   ],
+   "computer": "A laptop with 4 GB of memory (estimate) and the full tool set, which so far installs only on Apple Silicon Macs"
+  },
+  "V-13": {
+   "title": "Real propellers with 3 and 4 blades, thrust",
+   "folder": "V-13_propeller",
+   "method": "NASA CR-2066 (Hamilton Standard) method, as coded in Aviary",
+   "blind": "yes",
+   "needs": [
+    "scipy",
+    "matplotlib"
+   ],
+   "use": "Climb thrust of 3 and 4 blade propellers at ordinary tip speeds",
+   "not_for": "Blades loaded harder than ours (7.5% too high), fast tips, 5 or 6 blades (untested)",
+   "seals": {
+    "validation/V-13_propeller/prediction.csv": {
+     "sha256": "bfb77e531957eccea6396b57c5e04473e1f0b72946559726e11834a61d6c5cba",
+     "record": "validation/V-13_propeller/pass-mark.md"
+    },
+    "validation/V-13_propeller/predict.py": {
+     "sha256": "d34a3c7e577780f3e1ec1a7b2df33f2569c137ad473c64ece0502a918661cb09",
+     "record": "validation/V-13_propeller/pass-mark.md"
+    },
+    "validation/V-13_propeller/method.py": {
+     "sha256": "6c79875febfb2abba2510adb0e040fd2138efbe0b9df17093cba0249e58d9cdb",
+     "record": "validation/V-13_propeller/pass-mark.md"
+    }
+   },
+   "marks": [
+    {
+     "what": "average size of thrust error",
+     "file": "result.json",
+     "at": [
+      "scored, 3 and 4 blades",
+      "average_size_pct"
+     ],
+     "max": 5,
+     "unit": "%"
+    },
+    {
+     "what": "worst point",
+     "file": "result.json",
+     "at": [
+      "scored, 3 and 4 blades",
+      "worst_pct"
+     ],
+     "max": 10,
+     "unit": "%"
+    }
+   ],
+   "stages": [
+    {
+     "what": "predict again",
+     "remove": [
+      "prediction.csv"
+     ],
+     "steps": [
+      {
+       "run": "method.py"
+      },
+      {
+       "run": "predict.py"
+      }
+     ],
+     "compare": [
+      "prediction.csv"
+     ]
+    },
+    {
+     "what": "score",
+     "steps": [
+      {
+       "run": "score.py"
+      },
+      {
+       "run": "our_propeller.py"
+      },
+      {
+       "run": "after.py"
+      },
+      {
+       "run": "plot.py"
+      }
+     ],
+     "compare": [
+      "result.json",
+      "comparison.csv",
+      "summary.json"
+     ]
+    }
+   ],
+   "computer": "A laptop with 4 GB of memory (estimate) and the project's small tool sets"
+  },
+  "V-14": {
+   "title": "Empty weight of large flying boats",
+   "folder": "V-14_flying-boat-weights",
+   "method": "AP-001 weight formulas, version 2",
+   "blind": "yes, though the AI may remember published weights",
+   "needs": [],
+   "use": "Postwar piston twin amphibians, usually within 2 points (checked afterwards, not blind)",
+   "not_for": "Trusting one figure for our aircraft: misses ran from 18 points light to 13 heavy",
+   "seals": {
+    "validation/V-14_flying-boat-weights/predictions.csv": {
+     "sha256": "83673acdbfcaca558110a7934e629888cf45ec249f82b21b01261dcca33d183e",
+     "record": "validation/V-14_flying-boat-weights/frozen.txt"
+    },
+    "validation/V-14_flying-boat-weights/inputs.py": {
+     "sha256": "5cd6062e8a3a7dcfb5216adf1c02d2ae6664b5c14f7452a93f9ca27d0c8e8128",
+     "record": "validation/V-14_flying-boat-weights/frozen.txt"
+    },
+    "validation/V-14_flying-boat-weights/predict.py": {
+     "sha256": "abf31227cae3f4741a61da27b0a5fb6a9194245da00412ee635f9d676c436919",
+     "record": "validation/V-14_flying-boat-weights/frozen.txt"
+    },
+    "analysis/AP-001_empty-weight/weights_v1.py": {
+     "sha256": "e6df58dc0a38eb0d59d8f9dc530d6a1956d552a7338a21d995061c70955cf555",
+     "record": "validation/V-14_flying-boat-weights/frozen.txt"
+    },
+    "analysis/AP-001_empty-weight/weights_v2.py": {
+     "sha256": "eeda652a0a11d3e24ff04add4d72414a5bfb36d6ae0d74b43917afed41d6d737",
+     "record": "validation/V-14_flying-boat-weights/frozen.txt"
+    },
+    "analysis/AP-001_empty-weight/inputs/calibration.json": {
+     "sha256": "2cb512550f265fecde5e4a8d5c4df7436ac908968552174853bf34be40600039",
+     "record": "validation/V-14_flying-boat-weights/frozen.txt"
+    },
+    "data/group-weights.csv": {
+     "sha256": "bd4028b0c1189ca66c82b0c00f3f63d697cd476c005127d7aa16ddda442542e8",
+     "record": "validation/V-14_flying-boat-weights/frozen.txt",
+     "bytes": 10799
+    }
+   },
+   "marks": [
+    {
+     "what": "Martin PBM-5A Mariner",
+     "file": "result.json",
+     "at": [
+      "scores",
+      "Martin PBM-5A Mariner",
+      "miss_points"
+     ],
+     "max": 3,
+     "unit": " points"
+    },
+    {
+     "what": "Beriev Be-6",
+     "file": "result.json",
+     "at": [
+      "scores",
+      "Beriev Be-6",
+      "miss_points"
+     ],
+     "max": 3,
+     "unit": " points"
+    },
+    {
+     "what": "Douglas DF",
+     "file": "result.json",
+     "at": [
+      "scores",
+      "Douglas DF",
+      "miss_points"
+     ],
+     "max": 3,
+     "unit": " points"
+    },
+    {
+     "what": "Dornier Do 24T",
+     "file": "result.json",
+     "at": [
+      "scores",
+      "Dornier Do 24T",
+      "miss_points"
+     ],
+     "max": 3,
+     "unit": " points"
+    }
+   ],
+   "stages": [
+    {
+     "what": "predict again",
+     "remove": [
+      "predictions.csv"
+     ],
+     "steps": [
+      {
+       "run": "predict.py --write"
+      }
+     ],
+     "compare": [
+      "predictions.csv"
+     ]
+    },
+    {
+     "what": "score",
+     "steps": [
+      {
+       "run": "score.py"
+      },
+      {
+       "run": "more_checks.py"
+      },
+      {
+       "run": "estimate.py",
+       "needs": [
+        "build123d",
+        "scipy"
+       ]
+      }
+     ],
+     "compare": [
+      {
+       "file": "result.json",
+       "ignore": [
+        "frozen_files_unchanged"
+       ]
+      },
+      "more_checks.json",
+      {
+       "file": "estimate.json",
+       "made_by": "estimate.py"
+      }
+     ]
+    }
+   ],
+   "computer": "Any computer with Python 3.9 and 2 GB of memory (estimate). One extra step needs the small tool sets"
+  },
+  "V-15": {
+   "title": "Aircraft generator against real aircraft",
+   "folder": "V-15_generator-vs-real-aircraft",
+   "method": "AP-018 trip, climb and drag sums",
+   "blind": "partly: only the rows marked frozen",
+   "needs": [
+    "build123d",
+    "scipy"
+   ],
+   "use": "Drag of CL-215, PBY, Twin Otter and C-212 shapes; fuel of small turboprops at high power",
+   "not_for": "Climb on one engine (too pessimistic), fuel of other aircraft (23% too little to 40% too much)",
+   "seals": {
+    "validation/V-15_generator-vs-real-aircraft/predict.py": {
+     "sha256": "b227c469f2f4613941d7116c3c70c6a7b71fb3be441d2b3cc85a5eb27e143b63",
+     "record": "validation/V-15_generator-vs-real-aircraft/results/frozen.txt"
+    },
+    "validation/V-15_generator-vs-real-aircraft/inputs.json": {
+     "sha256": "1277f9d35872b52f28e3510130b0342c88077f2e884a2894f83a3224ec3e2d4f",
+     "record": "validation/V-15_generator-vs-real-aircraft/results/frozen.txt"
+    },
+    "validation/V-15_generator-vs-real-aircraft/results/prediction.json": {
+     "sha256": "81d9f281483f15489c9abf57672ab4377dfce590380e5e37977283c58c839830",
+     "record": "validation/V-15_generator-vs-real-aircraft/results/frozen.txt"
+    },
+    "analysis/AP-018_aircraft-generator/generate.py": {
+     "sha256": "0df5179c1ba8ab3824af347f75eea76ca97eb7fe0a0817e0555eb3dd3195e1b8",
+     "record": "validation/V-15_generator-vs-real-aircraft/results/frozen.txt"
+    }
+   },
+   "marks": [
+    {
+     "what": "climb figures within the mark",
+     "file": "results/score.json",
+     "at": [
+      "climb"
+     ],
+     "share": 1
+    },
+    {
+     "what": "fuel figures within the mark",
+     "file": "results/score.json",
+     "at": [
+      "fuel"
+     ],
+     "share": 1
+    },
+    {
+     "what": "drag figures within the mark",
+     "file": "results/score.json",
+     "at": [
+      "drag"
+     ],
+     "share": 1
+    }
+   ],
+   "stages": [
+    {
+     "what": "predict again",
+     "remove": [
+      "results/prediction.json"
+     ],
+     "steps": [
+      {
+       "run": "predict.py --write"
+      }
+     ],
+     "compare": [
+      "results/prediction.json"
+     ]
+    },
+    {
+     "what": "score",
+     "steps": [
+      {
+       "run": "score.py"
+      },
+      {
+       "run": "corrected.py"
+      },
+      {
+       "run": "hand_check.py"
+      }
+     ],
+     "compare": [
+      "results/score.json",
+      "results/corrected.json"
+     ]
+    }
+   ],
+   "computer": "A laptop with 4 GB of memory (estimate) and the project's small tool sets"
+  },
+  "V-16": {
+   "title": "CN-235, Saab 340B and Dash 8-300, range and climb",
+   "folder": "V-16_cn-235",
+   "method": "AP-022 generator, version 2",
+   "blind": "yes, except the Saab climb",
+   "needs": [
+    "build123d",
+    "scipy"
+   ],
+   "use": "None yet. It tends to be too pessimistic on range and one-engine climb",
+   "not_for": "Range, fuel or climb promises",
+   "seals": {
+    "validation/V-16_cn-235/prediction.json": {
+     "sha256": "02a78740dadf0819c182f6bd4bc5b682e6e35ea98f8de27795a5c3725cd2f470",
+     "record": "validation/V-16_cn-235/seal.txt"
+    },
+    "validation/V-16_cn-235/predict.py": {
+     "sha256": "738ded87d5953001c9aaa86b80d91d388899b135c0e110ae01b6eb7d2be42eab",
+     "record": "validation/V-16_cn-235/seal.txt"
+    },
+    "validation/V-16_cn-235/pass-mark.md": {
+     "sha256": "b78ba98f4f711b9cc4ed436d90b83355df7ea5cd3197ae8cb7c9b9e2f60a02d3",
+     "record": "validation/V-16_cn-235/seal.txt"
+    },
+    "validation/V-16_cn-235/inputs/aircraft.json": {
+     "sha256": "5adf3c86298fef12dc28015877338d042050e3e4dcc22928b80ec62f9337798e",
+     "record": "validation/V-16_cn-235/seal.txt"
+    },
+    "analysis/AP-022_generator-2/generate2.py": {
+     "sha256": "7ee8ace4d24485bc9fbe03f355663d6386f12ffa05e6dde46d333afbe30b0286",
+     "record": "validation/V-16_cn-235/seal.txt"
+    },
+    "analysis/AP-021_engine-and-altitude/engine.py": {
+     "sha256": "f2695c79cb675d66ef20fa88c4bebc2b42db89457ab798320e1cbc1922334bc5",
+     "record": "validation/V-16_cn-235/seal.txt"
+    },
+    "analysis/AP-021_engine-and-altitude/trips.py": {
+     "sha256": "e244742b3f0772e385009bee0fcc819f991d75c1a772cfd497daac66d537387e",
+     "record": "validation/V-16_cn-235/seal.txt"
+    }
+   },
+   "marks": [
+    {
+     "what": "range",
+     "file": "results.json",
+     "at": [
+      "totals",
+      "range"
+     ],
+     "share": 1
+    },
+    {
+     "what": "fuel per hour",
+     "file": "results.json",
+     "at": [
+      "totals",
+      "fuel/h"
+     ],
+     "share": 1
+    },
+    {
+     "what": "trip fuel",
+     "file": "results.json",
+     "at": [
+      "totals",
+      "fuel"
+     ],
+     "share": 1
+    },
+    {
+     "what": "climb on two engines",
+     "file": "results.json",
+     "at": [
+      "totals",
+      "climb 2"
+     ],
+     "share": 1
+    },
+    {
+     "what": "slope on one engine",
+     "file": "results.json",
+     "at": [
+      "totals",
+      "climb 1, now"
+     ],
+     "share": 1
+    },
+    {
+     "what": "height limit on one engine",
+     "file": "results.json",
+     "at": [
+      "totals",
+      "ceiling, now"
+     ],
+     "share": 1
+    }
+   ],
+   "stages": [
+    {
+     "what": "predict again",
+     "remove": [
+      "prediction.json"
+     ],
+     "steps": [
+      {
+       "run": "predict.py --write"
+      }
+     ],
+     "compare": [
+      "prediction.json"
+     ]
+    },
+    {
+     "what": "score",
+     "steps": [
+      {
+       "run": "score.py"
+      },
+      {
+       "run": "after.py"
+      }
+     ],
+     "compare": [
+      "results.json",
+      "after.json"
+     ]
+    }
+   ],
+   "computer": "A laptop with 4 GB of memory (estimate) and the project's small tool sets"
+  },
+  "V-17": {
+   "title": "Wing, body, tail and wheel weights, C-130 and F-28",
+   "folder": "V-17_part-weights",
+   "method": "AP-023 part-by-part sums from loads",
+   "blind": "yes, though the AI may remember published weights",
+   "needs": [],
+   "use": "Straight-winged propeller cargo aircraft of 49 to 70 tonnes, all-metal",
+   "not_for": "Pressurised or fast aircraft (26% light on the F-28), water hulls and folding wheels (untested)",
+   "seals": {
+    "validation/V-17_part-weights/prediction.json": {
+     "sha256": "f4eb476097409548e390a0e85481c9e60aa5ddafc3fd73d681a0bba58102764b",
+     "record": "validation/V-17_part-weights/sealed.txt"
+    },
+    "analysis/AP-023_part-by-part-weight/method.py": {
+     "sha256": "251fad98789dfdf9e3d532bfae72ccf00561d7d5e075f9db25eac1995fafcd25",
+     "record": "validation/V-17_part-weights/sealed.txt"
+    },
+    "validation/V-17_part-weights/aircraft.py": {
+     "sha256": "ac8cfb14d8b2696f682b05c07e4dfcced31b066af6252445e0e94623703b1620",
+     "record": "validation/V-17_part-weights/sealed.txt"
+    },
+    "analysis/AP-008_structure-weight/sizing.py": {
+     "sha256": "adfc5ced32461c4824a7d056475986707e987170c940ec8cb69e785a0759b4cd",
+     "record": "validation/V-17_part-weights/sealed.txt"
+    }
+   },
+   "marks": [
+    {
+     "what": "C-130A wing",
+     "file": "result.json",
+     "at": [
+      "C-130A",
+      "wing",
+      "miss_pct"
+     ],
+     "max": 15,
+     "unit": "%"
+    },
+    {
+     "what": "C-130A body",
+     "file": "result.json",
+     "at": [
+      "C-130A",
+      "body",
+      "miss_pct"
+     ],
+     "max": 15,
+     "unit": "%"
+    },
+    {
+     "what": "C-130A structure",
+     "file": "result.json",
+     "at": [
+      "C-130A",
+      "structure",
+      "miss_pct"
+     ],
+     "max": 8,
+     "unit": "%"
+    },
+    {
+     "what": "C-130E wing",
+     "file": "result.json",
+     "at": [
+      "C-130E",
+      "wing",
+      "miss_pct"
+     ],
+     "max": 15,
+     "unit": "%"
+    },
+    {
+     "what": "C-130E body",
+     "file": "result.json",
+     "at": [
+      "C-130E",
+      "body",
+      "miss_pct"
+     ],
+     "max": 15,
+     "unit": "%"
+    },
+    {
+     "what": "C-130E gear",
+     "file": "result.json",
+     "at": [
+      "C-130E",
+      "gear",
+      "miss_pct"
+     ],
+     "max": 15,
+     "unit": "%"
+    },
+    {
+     "what": "C-130E structure",
+     "file": "result.json",
+     "at": [
+      "C-130E",
+      "structure",
+      "miss_pct"
+     ],
+     "max": 8,
+     "unit": "%"
+    },
+    {
+     "what": "F-28 wing",
+     "file": "result.json",
+     "at": [
+      "F-28",
+      "wing",
+      "miss_pct"
+     ],
+     "max": 15,
+     "unit": "%"
+    },
+    {
+     "what": "F-28 body",
+     "file": "result.json",
+     "at": [
+      "F-28",
+      "body",
+      "miss_pct"
+     ],
+     "max": 15,
+     "unit": "%"
+    },
+    {
+     "what": "F-28 gear",
+     "file": "result.json",
+     "at": [
+      "F-28",
+      "gear",
+      "miss_pct"
+     ],
+     "max": 15,
+     "unit": "%"
+    },
+    {
+     "what": "F-28 structure",
+     "file": "result.json",
+     "at": [
+      "F-28",
+      "structure",
+      "miss_pct"
+     ],
+     "max": 8,
+     "unit": "%"
+    }
+   ],
+   "stages": [
+    {
+     "what": "predict again",
+     "remove": [
+      "prediction.json",
+      "sealed.txt"
+     ],
+     "steps": [
+      {
+       "run": "predict.py --seal"
+      }
+     ],
+     "compare": [
+      "prediction.json"
+     ]
+    },
+    {
+     "what": "score",
+     "steps": [
+      {
+       "run": "score.py"
+      }
+     ],
+     "compare": [
+      "result.json"
+     ]
+    }
+   ],
+   "computer": "Any computer with Python 3.9 and 2 GB of memory (estimate)"
+  }
+ }
+}

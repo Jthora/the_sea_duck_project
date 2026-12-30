@@ -6,6 +6,11 @@ We replayed three old wind-tunnel experiments on a computer. For two of them we 
 
 **Lift and flutter came out well. Drag and balance did not.** This is the project's first reproduced flutter test, which the plan asked for before we study our own booms.
 
+> **Correction, 2026-12-30.** See the [skeptic's report](5-skeptic.md).
+> - Lowering flutter speeds by 15% leaves 5 of 86 runs still too high, one by 21%. Use the method to reject a wing, not to clear it.
+> - Move the calculated neutral point forward by 6% of the chord, not 5%, because the held-back miss was 5.6 points. For AP-003 that gives 56%, and a rear limit of 46%.
+> - The largest memory use is 1.1 GB, in V-04's check with more panels, and the longest single job took 156 seconds.
+
 ## Results
 
 | Test | Blind? | What we predicted | Result |

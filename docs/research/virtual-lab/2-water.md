@@ -4,6 +4,12 @@ Started 2026-12-29 19:10 CST. Finished 2026-12-29 19:22 CST. One AI agent; no pe
 
 **Partly.** We predicted two old towing-tank tests, saved the answers, and then looked. Both missed their pass marks. The drag peak early in a takeoff, called the **hump**, came out within about 15% at the best trim (nose-up angle). Drag close to takeoff speed came out about twice too high, and balance was wrong throughout.
 
+> **Correction, 2026-12-30.** See the [skeptic's report](5-skeptic.md).
+> - At the hump and the best nose angle, the plain planing formulas did better than the corrected S-40 data: 8% typical error against 15%, in the same 14 cases. This was noticed afterwards. Show both until a blind test decides.
+> - The errors in the table below are typical sizes, not limits.
+> - The slim hull below weighs 8.6 tonnes. The main design now weighs 14.3 tonnes on the water. Its front hull is 4.1 widths long and its load coefficient at rest is 1.04. Both are outside the two tests.
+> - The Latécoère mark ("80% of speeds fall between them") is too easy, because S-40 predictions near takeoff reach 2.6 times the Savoia's measured drag. Predict one number, within 15% at the hump and 25% near takeoff.
+
 ## The two tests
 
 | Test | Method | Typical error, held-back half | Pass mark | |

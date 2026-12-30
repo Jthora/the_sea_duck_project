@@ -1,0 +1,8 @@
+Saved 2026-12-30 01:03:00 CST, before the skeptic opened any sealed value of T01 or any single prediction of V-09.
+
+    R165 {'Cv': 2.784, 'wet_length_widths': 1.183, 'lean_lb': 8.807, 'friction_lb': 1.892, 'drag_lb': 10.698}
+    R170 {'Cv': 5.632, 'wet_length_widths': 0.083, 'lean_lb': 8.807, 'friction_lb': 0.784, 'drag_lb': 9.591}
+
+Main: R165, 10.7 lb. I expect the tank within 15% (9.1 to 12.3 lb), more likely above than below, because the rear hull still touches the water.
+Extra: R170, 9.6 lb. I expect the tank to be higher, because at this trim the end of the rear hull sits 47 mm lower than the step.
+Script SHA-256: eb1f11d3fd423947bf15573162a4ab4bc0c9f8f425ae9fa62472e0d72e90e963

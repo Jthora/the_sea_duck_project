@@ -1,0 +1,22 @@
+# Skeptic's own typing from the page images of NACA TN 1594, Table II (PDF 10 to 14). Random fifth, 20 of 96 runs, seed 20261230.
+# run weight station_in density speed_fps frequency_Hz(- = none) event | still-air fh1 fh2 ft, each line of the source with this weight; NC = "not clear"
+2 1 36.5 .008274 171.4 15.95 flutter | 4.46 39.2 24.33 | 4.43 39.2 24.26
+11 4 29 .007775 208.0 - divergence | 5.22 35.10 24.5 | 5.30 36.11 24.5
+14 4 41 .007750 206 - divergence | 4.17 38.50 23.9 | 4.17 38.3 23.9
+21 4 44 .005233 264 - divergence | 3.80 35.64 23.33
+23 4 44 .003620 304 - divergence | 3.84 35.83 23.29
+25 4 44 .002008 383.3 - divergence | 3.87 36.35 23.52
+26 4 44 .001708 386 - divergence
+29 5 37 .002282 247 12.56 flutter | 4.32 37.17 22.13
+42 none - .002245 253 37.19 flutter
+46 6 44 .002206 365.2 - divergence | 3.10 33.92 17.29
+58 7e 21 .002332 286 17.6 flutter | 5.57 29.4 29.1
+61 7d 48 .002190 382 9.27 flutter | 3.07 27.6 20.7 | 2.97 27.4 20.6
+63 7d 39 .002175 365 11.2 flutter | 3.60 34.4 22.5 | 3.59 34.0 22.4
+64 7d 33 .00220 343 13.2 flutter | 4.2 33.5 24.1 | 4.2 33.0 23.0
+67 7d 11 .002210 320 20.0 flutter | 6.13 24.0 33.3 | 6.05 25.0 33.2
+74 7c 11 .002157 326 19.6 flutter | 6.19 26.63 34.59 | 6.12 26.73 34.43
+82 7f 40 .002219 262.5 9.86 flutter | 3.7 33.9 22.0 | 3.65 34.3 22.0
+87 7a 48 .002135 320 21.4 flutter | 2.41 29.6 NC | 3.0 30 NC
+90 7a 45 .002077 382.8 - divergence | 2.12 31.4 18.0
+93 7a 14 .002093 342.3 16.3 flutter | 6.05 NC 20.6

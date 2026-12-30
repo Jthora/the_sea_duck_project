@@ -1,0 +1,85 @@
+{
+  "note": "Optional larger jobs. Nothing in the project waits for them. Hours are for 4 ordinary laptop cores. s40-hump-medium is already in compute/jobs.json.",
+  "order": [
+    "v05-all-beams",
+    "v05-four-bays",
+    "s40-hump-12mm-deeper",
+    "s40-hump-25mm-deeper",
+    "s40-hump-fine-step"
+  ],
+  "jobs": {
+    "v05-all-beams": {
+      "question": "Do all 34 CalculiX beams of V-05 give the saved loads again? The normal run repeats two of them",
+      "pass": "Every load within 0.5% and the same failure named",
+      "input_files": "validation/V-05_thin-web-beams/ and library test T04. The script makes its own copy",
+      "command": "python3 tools/virtual_lab/bigger_jobs.py v05-all-beams",
+      "hours": 2.7,
+      "memory_GB": 0.5,
+      "disk_GB": 0.5,
+      "basis": "Hours are the sum of the 34 times in runs.jsonl. Disk is an estimate; the solver files of each beam are deleted when it finishes",
+      "tools": "CalculiX, from the full tool set",
+      "how_to_pause": "Press Ctrl-C. Finished beams are kept, so at most 13 minutes are lost. The same command carries on",
+      "status": "Not run as a whole"
+    },
+    "v05-four-bays": {
+      "question": "Does a longer piece of beam II-25-8S, with four bays, show the upright failure that one bay hides?",
+      "pass": "No pass mark, because the answer is known. It is useful if the load falls from 14.8 kip towards the tested value and the failure is an upright",
+      "input_files": "validation/V-05_thin-web-beams/fe_model.py with bays=4",
+      "command": "python3 tools/virtual_lab/bigger_jobs.py v05-four-bays",
+      "hours": 2,
+      "memory_GB": 1,
+      "disk_GB": 1,
+      "basis": "Weak estimate. It was stopped unfinished after 25 minutes; a different beam with four bays took 12 minutes",
+      "tools": "CalculiX, from the full tool set",
+      "how_to_pause": "It cannot be saved half way. Ctrl-C ends it and it starts again from zero. It stops by itself after 6 hours",
+      "status": "Tried once, unfinished"
+    },
+    "s40-hump-12mm-deeper": {
+      "question": "Does the tank's lift of 267 N appear when the S-40 hull sits 12 mm deeper?",
+      "pass": "No pass mark, because this looks for a cause. Record the lift, drag and moment at this depth. If the lift stays below 227 N (15% under the tank), depth alone is not the reason",
+      "input_files": "None to download. compute/cases.py writes the case from the hull table; tools/virtual_lab/bigger_jobs.py lowers the hull",
+      "command": "python3 tools/virtual_lab/bigger_jobs.py s40-hump-12mm-deeper trial. Then the same with run --minutes 60, stop or report. Use this script, not the compute/flow.py command that the trial prints",
+      "hours": 0.6,
+      "memory_GB": 1.0,
+      "disk_GB": 0.2,
+      "basis": "The 265,510-cell run at the normal depth took 0.57 h on 4 cores and used 0.87 GB. A trial at this depth on 2026-12-30 had 263,400 cells, 0.53 s a step and 0.9 GB, so 0.6 h for the rest",
+      "tools": "OpenFOAM, see compute/README.md. The script refuses to start with less than 5 GB of free disk",
+      "how_to_pause": "Press Ctrl-C, or give the stop action from another terminal. It saves first. The run action carries on",
+      "status": "Built and tried for 43 of 4,000 steps, then deleted. No answer yet",
+      "change": {
+        "same_as": "s40-hump-coarse",
+        "deeper_m": 0.012
+      }
+    },
+    "s40-hump-25mm-deeper": {
+      "question": "Does the tank's lift of 267 N appear when the S-40 hull sits 25 mm deeper?",
+      "pass": "No pass mark, because this looks for a cause. Record the lift, drag and moment at this depth. If the lift stays below 227 N (15% under the tank), depth alone is not the reason",
+      "input_files": "None to download. compute/cases.py writes the case from the hull table; tools/virtual_lab/bigger_jobs.py lowers the hull",
+      "command": "python3 tools/virtual_lab/bigger_jobs.py s40-hump-25mm-deeper trial. Then the same with run --minutes 60, stop or report. Use this script, not the compute/flow.py command that the trial prints",
+      "hours": 0.6,
+      "memory_GB": 1.0,
+      "disk_GB": 0.2,
+      "basis": "The 265,510-cell run at the normal depth took 0.57 h on 4 cores and used 0.87 GB",
+      "tools": "OpenFOAM, see compute/README.md. The script refuses to start with less than 5 GB of free disk",
+      "how_to_pause": "Press Ctrl-C, or give the stop action from another terminal. It saves first. The run action carries on",
+      "status": "Not run",
+      "change": {
+        "same_as": "s40-hump-coarse",
+        "deeper_m": 0.025
+      }
+    },
+    "s40-hump-fine-step": {
+      "question": "With 3 mm cells at the step instead of 12 mm, does air reach the gap behind it and does the missing lift return?",
+      "pass": "Drag and lift both within 15% of the tank, the mark already set in compute/jobs.json",
+      "input_files": "Not prepared. compute/cases.py needs a finer box around the step (two more halvings) in snappyHexMeshDict. Someone with OpenFOAM should build and check that grid first",
+      "command": "None yet",
+      "hours": 6,
+      "memory_GB": 2,
+      "disk_GB": 0.5,
+      "basis": "Weak estimate: smaller cells also force smaller time steps",
+      "tools": "OpenFOAM",
+      "how_to_pause": "Press Ctrl-C, or give the stop action from another terminal. It saves first. The run action carries on",
+      "status": "Idea only. Run the two deeper hulls and compute's s40-hump-medium first"
+    }
+  }
+}

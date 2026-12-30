@@ -6,6 +6,8 @@ We need to know which of our tools can be trusted. A fair way to find out is to 
 
 **Four tests are ready** in the [test library](../../../validation/library/README.md). They ask for 696 predictions, and 276 of those (40%) are held back for a final check. The library describes the shapes and conditions. The measurements sit in separate `sealed/` folders, and this report does not reveal them.
 
+> **Correction, 2026-12-30.** A second reader retyped a random fifth of the tables in four reports, two of them in this library (T02 and T04), and found no error in 867 values. Reading 39 Savoia drag points again gave differences of 0.16 lb at most. The planing plate's lightest runs, under about 1 lb of drag, are too close to the tank's own accuracy (0.15 lb) to test a method. See the [skeptic's report](5-skeptic.md).
+
 ## Ready to predict
 
 | Test | Why it helps a Sea Duck | Predictions wanted | Held back |

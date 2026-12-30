@@ -1,0 +1,9 @@
+# Skeptic's own typing from the page images of NACA TN 2662, Tables 1 and 2 (PDF 39 and 40). Random fifth, 7 of 34 beams, seed 20261230.
+# beam he hU t d AU AUe AU/dt AUe/dt rho R/RR(- = none) wd | highest_load_kip stress_ksi failure
+I-40-1D 40.0 38.6 .0425 10.0 .338 .338 .795 .795 .256 .705 .88 | 27.4 16.1 column
+I-40-4Db 41.4 38.6 .0390 20.0 .353 .353 .454 .454 .351 .832 1.20 | 32.1 19.9 column
+I-25-1D 25.0 23.9 .0102 10.0 .123 .123 1.206 1.206 .232 .665 .98 | 6.8 26.6 web
+II-25-1S 24.3 23.3 .0265 20.0 .212 .0955 .400 .180 .309 - 2.52 | 13.2 20.5 web after rivets pulled through (footnote b)
+II-25-5S 24.3 23.3 .0249 10.0 .194 .0740 .778 .297 .377 - 1.24 | 15.5 25.6 web
+II-25-9S 24.3 23.3 .0245 10.0 .156 .0795 .637 .324 .358 - 1.23 | 15.4 25.8 web
+III-25-4D 24.3 23.3 .0206 10.0 .136 .136 .659 .659 .231 .765 1.16 | 14.3 28.5 column

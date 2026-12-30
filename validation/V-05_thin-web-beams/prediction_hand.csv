@@ -1,0 +1,36 @@
+# saved 2026-12-29 20:27 CST, NACA diagonal-tension formulas recalled from textbooks; not blind because NACA partly fitted them to these beams
+beam,highest_load_kip,failure_seen,highest_load_kN,low_kip,high_kip
+I-40-1D,29.969,upright column,133.31,25.47,34.46
+I-40-2D,41.716,web,185.56,35.46,47.97
+I-40-3D,38.298,web,170.36,32.55,44.04
+I-40-4Da,29.249,upright column,130.11,24.86,33.64
+I-40-4Db,29.249,upright column,130.11,24.86,33.64
+I-40-4Dc,29.249,upright column,130.11,24.86,33.64
+I-25-1D,6.080,web,27.05,5.17,6.99
+I-25-2D,4.812,upright column,21.40,4.09,5.53
+I-25-3D,5.379,upright column,23.93,4.57,6.19
+I-25-4D,7.057,upright column,31.39,6.00,8.12
+I-25-5D,7.879,web,35.05,6.70,9.06
+I-25-6D,8.407,web,37.40,7.15,9.67
+I-25-7D,14.576,forced crippling,64.84,12.39,16.76
+II-25-1S,12.386,forced crippling,55.10,10.53,14.24
+II-25-2S,10.805,forced crippling,48.06,9.18,12.43
+II-25-3S,12.842,web,57.12,10.92,14.77
+II-25-4S,14.070,forced crippling,62.59,11.96,16.18
+II-25-5S,14.274,web,63.49,12.13,16.42
+II-25-6S,11.719,forced crippling,52.13,9.96,13.48
+II-25-7S,7.237,forced crippling,32.19,6.15,8.32
+II-25-8S,10.027,forced crippling,44.60,8.52,11.53
+II-25-9S,14.057,web,62.53,11.95,16.17
+III-25-1S,7.588,forced crippling,33.75,6.45,8.73
+III-25-2S,10.576,forced crippling,47.04,8.99,12.16
+III-25-3S,15.095,forced crippling,67.15,12.83,17.36
+III-25-4D,12.541,web,55.79,10.66,14.42
+III-25-5S,12.304,web,54.73,10.46,14.15
+III-25-6D,13.756,forced crippling,61.19,11.69,15.82
+III-25-7D,9.231,upright column,41.06,7.85,10.62
+III-25-8S,12.509,web,55.64,10.63,14.39
+IV-72-1D,180.543,forced crippling,803.10,153.46,207.62
+IV-72-2S,188.142,forced crippling,836.90,159.92,216.36
+IV-72-3D,227.111,web,1010.24,193.04,261.18
+IV-72-4S,158.907,forced crippling,706.85,135.07,182.74
