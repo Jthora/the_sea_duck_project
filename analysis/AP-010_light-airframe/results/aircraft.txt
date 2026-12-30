@@ -1,0 +1,140 @@
+EMPTY WEIGHT BY GROUP, KG
+                                      concept    PROVEN  IMPROVED   RADICAL
+  wing                                   1264       845       732       570
+  booms                                   398       253       226       188
+  tail                                    296       195       167       130
+  body                                   1424      1228       954       706
+  gear                                    639       639       604       604
+  engines                                 442       442       442       442
+  propellers                              300       237       237       237
+  propulsion_systems                      158       158       158       158
+  fuel_system                              39        39        39        39
+  nacelles                                149       135       119       101
+  floats                                  136       126       111        94
+  controls                                123       123       123       123
+  hydraulics                               72        42        42        42
+  instruments                              36        36        36        36
+  avionics                                145       145       145       145
+  electrical                              291       314       299       299
+  furnishings                             316       150       150       150
+  air_and_ice                             211        86        86        86
+  mooring                                  36        11        11        11
+  cargo_body                              363       274       245       210
+  salt_protection_paint_sealant            40        40        40        40
+  legs_kneeling_ramps                       0        50        50        50
+  drag_fixes                                0        49        74       194
+  better_flaps                              0         0        30        30
+  growth 5%                               344       281       256       234
+  EMPTY                                  7220      5897      5377      4920
+  if member 5's corrections were also true (-444)                            5453      4932      4476
+
+STRUCTURE, TWO WAYS, KG: formulas x member 4's multipliers / member 3's sums from loads / used
+  PROVEN    wing 961 / 729 / 845; booms 328 / 178 / 253; tail 210 / 180 / 195; body 1010 / 1446 / 1228; four groups 2508 / 2533
+  IMPROVED  wing 839 / 624 / 732; booms 290 / 163 / 226; tail 184 / 150 / 167; body 779 / 1130 / 954; four groups 2092 / 2066
+  RADICAL   wing 698 / 441 / 570; booms 245 / 131 / 188; tail 155 / 104 / 130; body 654 / 758 / 706; four groups 1752 / 1434
+  PROVEN     whole aircraft with formulas only 5884 kg, with loads only 5910 kg
+  IMPROVED   whole aircraft with formulas only 5390 kg, with loads only 5363 kg
+  RADICAL    whole aircraft with formulas only 5087 kg, with loads only 4753 kg
+
+DRAG AREA, M2
+  bare sum of the new shape, no fixes: wing 0.465, hull 0.340, nacelles 0.163, upswept stern 0.152, propeller wash 0.152, windscreen 0.132, tailplane 0.110, booms 0.102, rivets and joints 0.096, two fins 0.092, wing struts 0.085, blunt rear end 0.075, control gaps 0.074, hull chines 0.068, hull step 0.051, tail joints 0.048, stowed floats 0.040, intakes and exhausts 0.039, cooling air 0.034, doors and leaks 0.029, aerials and probes 0.025
+  hull alone: member 2's method 0.69 m2 bare, member 1's NACA fit 0.68. The stern term may lie between 0.01 and 0.30; 0.15 used
+  whole aircraft, no fixes: member 2 2.37 bare, 2.78 as used, 3.04 scaled by its full miss; member 1 on AP-005's rates 1.71; member 6's narrow twin boom 2.11, or 2.53 with its 20% shortfall
+  PROVEN    2.39 m2 used (2.08 to 2.61); fixes save 0.39 m2 for 49 kg: Engine cowls 1.0 m wide instead of 1.5 m 0.095, Sealed control gaps and door edges 0.063, Blunt rear end drawn to an edge 0.050, Smooth fillets at tail and strut joints 0.074, Rounded, faired windscreen 0.066, Ducted cooling air and rear-facing exhausts 0.030, Fewer, blade-shaped aerials 0.012
+  IMPROVED  2.17 m2 used (1.89 to 2.37); fixes save 0.61 m2 for 74 kg: Faired step and rounded bow edges 0.077, Bonded or filled skin joints 0.078, Smooth (laminar) flow over 10% of the wing, on average 0.066
+  RADICAL   1.82 m2 used (1.59 to 1.99); fixes save 0.96 m2 for 194 kg: Step that folds away in flight 0.043, Smooth flow over 28% of wing, 20% of tail 0.159, Air jets or suction around the stern 0.145
+
+CARGO IN KG BY DISTANCE, 8,618 KG, 130 KT, 10 KT HEADWIND, FULL RESERVES (10% extra distance, 100 nm to an alternate, 45 minutes)
+                                    empty     50 nm    100 nm    200 nm    300 nm    400 nm    600 nm    farthest with 500 / 1,000 kg
+  concept, AP-005's 2.10 m2          7220       649       547       344       144       -55      -447                 120 / 0 nm
+  concept, member 2's 3.23 m2        7220       561       439       197       -43      -280      -748                  70 / 0 nm
+  PROVEN                             5897     1,966     1,862     1,656     1,452     1,249       848                 775 / 520 nm
+  IMPROVED                           5377     2,504     2,404     2,206     2,009     1,814     1,428                1090 / 825 nm
+  RADICAL                            4920     2,988     2,895     2,708     2,523     2,340     1,977                1445 / 1155 nm
+  PROVEN, formulas only              5884     1,979     1,875     1,669     1,465     1,262       861                 780 / 530 nm
+  IMPROVED, formulas only            5390     2,491     2,391     2,193     1,996     1,800     1,415                1085 / 815 nm
+  RADICAL, formulas only             5087     2,822     2,728     2,541     2,356     2,173     1,811                1345 / 1055 nm
+  PROVEN, loads only                 5910     1,953     1,850     1,643     1,439     1,236       835                 765 / 515 nm
+  IMPROVED, loads only               5363     2,518     2,418     2,219     2,022     1,827     1,441                1100 / 830 nm
+  RADICAL, loads only                4753     3,155     3,061     2,875     2,690     2,507     2,144                1545 / 1250 nm
+  PROVEN with corrections            5453     2,410     2,307     2,100     1,896     1,693     1,292                1000 / 745 nm
+  PROVEN 500 kg heavier              6397     1,466     1,362     1,156       952       749       348                 520 / 275 nm
+
+TAKEOFF FROM WATER, CLIMB
+  PROVEN     run 752 m in 32 s, least spare thrust 36% near 67 kt (member 6's narrow-hull rule: 19%, 1073 m); one-engine climb 2.3%, at member 2's full drag miss 2.0%
+  IMPROVED   run 573 m in 27 s, least spare thrust 44% near 62 kt (member 6's narrow-hull rule: 27%, 751 m); one-engine climb 2.8%, at member 2's full drag miss 2.6%
+  RADICAL    run 563 m in 27 s, least spare thrust 46% near 62 kt (member 6's narrow-hull rule: 28%, 731 m); one-engine climb 3.2%, at member 2's full drag miss 3.0%
+
+FROM 7,220 KG TO THE NEW WEIGHT, KG, growth included
+  Start: concept, AP-001 formulas                                      start   +7220
+  Structure averaged with member 3's sums from loads               corrected     +65     7285
+  Slim hull with a stern deck, same metal                               real    -520     6765
+  Longer legs, kneeling, loose ramps                                    real     +52     6818
+  Struts, 25 m span, smaller tail                                       real     -80     6737
+  Smaller propellers, one more battery                                  real     -42     6696
+  Bare hold                                                             real    -174     6522
+  No hold heating, no approval for ice                                  real    -131     6391
+  No central hydraulics                                                 real     -32     6360
+  Built-in ramp replaced by a door, deck and stern cover               moved     -50     6310
+  Anchor kit ashore                                                    moved     -26     6284
+  Carbon wing, booms, tail, cowls, floats and floor                     real    -438     5846
+  Parts that lower drag                                                 real     +51     5897
+  PROVEN                                                               total   +5897
+  Better carbon, carbon hull above the water, stronger flaps            real    -494     5403
+  More drag-lowering parts                                              real     +26     5429
+  Lighter wheels and wiring                                             real     -52     5377
+  IMPROVED                                                             total   +5377
+  Thinnest carbon everywhere, gust control                              real    -583     4794
+  More drag-lowering parts                                              real    +126     4920
+  RADICAL                                                              total   +4920
+  up to PROVEN: real -1312 kg, moved -76 kg, corrected +65 kg
+  up to IMPROVED: real -1833 kg, moved -76 kg, corrected +65 kg
+  up to RADICAL: real -2290 kg, moved -76 kg, corrected +65 kg
+  not spent: member 5's corrections to wheels, propellers, electrics and avionics, -444 kg
+
+SIZED DOWN (OR UP) TO THE JOB: hull and hold unchanged; wing, engines, wheels and fuel follow the weight
+                           mission  takeoff   empty   fuel  drag m2  wing m2  span m  kW each
+  PROVEN            500 kg, 200 nm    6,586   5,156    731     2.24     46.6    21.9      630
+  PROVEN          1,000 kg, 300 nm    7,760   5,567    994     2.33     54.9    23.7      704
+  PROVEN          1,000 kg, 600 nm    8,842   5,956   1686     2.41     62.6    25.3      780
+  IMPROVED          500 kg, 200 nm    5,725   4,382    643     1.99     40.5    20.4      558
+  IMPROVED        1,000 kg, 300 nm    6,766   4,700    866     2.06     47.9    22.2      603
+  IMPROVED        1,000 kg, 600 nm    7,663   5,002   1461     2.11     54.2    23.6      667
+  RADICAL           500 kg, 200 nm    5,089   3,822    567     1.64     36.0    19.2      522
+  RADICAL         1,000 kg, 300 nm    6,048   4,087    761     1.69     42.8    20.9      561
+  RADICAL         1,000 kg, 600 nm    6,730   4,275   1255     1.73     47.6    22.1      590
+
+CHOICES TESTED ON PROVEN: change in empty weight, drag, cargo at 200 / 600 nm, one-engine climb
+  as built                                                      +0 kg (formulas +0, loads +0) +0.00 m2     +0 /     +0 kg, climb 2.3%, spare thrust 36%
+  no wing struts                                              +110 kg (formulas +221, loads -1) -0.07 m2   -101 /    -92 kg, climb 2.4%, spare thrust 37%
+  span 22.9 m, struts                                          -71 kg (formulas -101, loads -41) -0.01 m2    +45 /    +23 kg, climb 1.3%, spare thrust 31%
+  span 22.9 m, no struts                                       +23 kg (formulas +98, loads -52) -0.07 m2    -40 /    -52 kg, climb 1.4%, spare thrust 32%
+  wing 50 m2 (landing speed rises)                              +5 kg (formulas -31, loads +42) -0.10 m2     +8 /    +22 kg, climb 2.1%, spare thrust unknown, no tank data
+  propellers 3.0 m                                             +22 kg (formulas +22, loads +22) -0.03 m2    -19 /    -15 kg, climb 2.7%, spare thrust 42%
+  rival: single body, side door (member 6's difference)       -397 kg (formulas -397, loads -397) -0.39 m2   +448 /   +501 kg, climb 2.8%, spare thrust 38%
+  rival: single body, rear ramp (member 6)                    -276 kg (formulas -276, loads -276) -0.19 m2   +301 /   +327 kg, climb 2.6%, spare thrust 37%
+  twin boom, side door (member 6)                             -120 kg (formulas -120, loads -120) -0.20 m2   +146 /   +173 kg, climb 2.6%, spare thrust 37%
+  one boom instead of two (member 3)                           -75 kg (formulas -75, loads -75) -0.09 m2    +87 /    +99 kg, climb 2.4%, spare thrust 37%
+  keep the 2.24 m military pallet (member 1)                  +315 kg (formulas +315, loads +315) +0.44 m2   -373 /   -433 kg, climb 1.7%, spare thrust 34%
+  keep heated hold and ice approval (member 5)                +131 kg (formulas +131, loads +131) +0.00 m2   -131 /   -131 kg, climb 2.3%, spare thrust 36%
+  keep a built-in ramp (member 5)                             +110 kg (formulas +110, loads +110) +0.00 m2   -110 /   -110 kg, climb 2.3%, spare thrust 36%
+  water only, wheels left ashore (member 5)                   -420 kg (formulas -420, loads -420) +0.00 m2   +420 /   +420 kg, climb 2.3%, spare thrust 36%
+
+PREDICTED MEASUREMENT: a 1/10 scale hull floated in still fresh water, weighted to scale, kept from rolling by light side outriggers. Ranges: balance point 0.11 m (4% of chord) out at full size
+  crew only: 6097 kg full size = 6.10 kg model, balanced 0.738 m from the nose. Rests 3.5 deg tail-down (3.2 to 3.7); deck edge 42 mm above the water (40 to 44); roll stiffness -0.91 m, so without side support it rolls over
+  cargo in place, trip fuel: 7411 kg full size = 7.41 kg model, balanced 0.746 m from the nose. Rests 3.6 deg tail-down (3.3 to 3.9); deck edge 34 mm above the water (31 to 37); roll stiffness -1.10 m, so without side support it rolls over
+
+CHANCES FROM RANDOM DRAWS. They assume each case's technology exists; they do not include the chance that it never does
+  PROVEN    as tested, 8.5 points                          empty 5,985 (4,937 to 6,988) kg, drag 2.57 (2.3 to 2.87) m2; chance of 500 kg over 200 nm 90%, 1,000 kg over 300 nm 65%, 1,000 kg over 600 nm 36%
+  PROVEN    if a weight method good to 4 points existed    empty 5,985 (5,410 to 6,546) kg, drag 2.57 (2.3 to 2.87) m2; chance of 500 kg over 200 nm 99%, 1,000 kg over 300 nm 76%, 1,000 kg over 600 nm 25%
+            first 300 draws, at 8,618 kg                   climbs at 2% 68%, leaves the water 78%, keeps 25% spare thrust 70%
+            same draws, at the weight each job needs       cargo, climb and 25% spare thrust together (a) 88%, (b) 64%, (c) 37%; if leaving the water at all is enough (a) 89%, (b) 66%, (c) 39%
+  IMPROVED  as tested, 8.5 points                          empty 5,498 (4,414 to 6,546) kg, drag 2.39 (2.13 to 2.68) m2; chance of 500 kg over 200 nm 97%, 1,000 kg over 300 nm 85%, 1,000 kg over 600 nm 60%
+  IMPROVED  if a weight method good to 4 points existed    empty 5,505 (4,874 to 6,127) kg, drag 2.39 (2.13 to 2.68) m2; chance of 500 kg over 200 nm 100%, 1,000 kg over 300 nm 95%, 1,000 kg over 600 nm 67%
+            first 300 draws, at 8,618 kg                   climbs at 2% 96%, leaves the water 100%, keeps 25% spare thrust 97%
+            same draws, at the weight each job needs       cargo, climb and 25% spare thrust together (a) 98%, (b) 87%, (c) 63%; if leaving the water at all is enough (a) 98%, (b) 87%, (c) 63%
+  RADICAL   as tested, 8.5 points                          empty 5,102 (3,982 to 6,159) kg, drag 2.11 (1.84 to 2.41) m2; chance of 500 kg over 200 nm 99%, 1,000 kg over 300 nm 94%, 1,000 kg over 600 nm 80%
+  RADICAL   if a weight method good to 4 points existed    empty 5,097 (4,430 to 5,748) kg, drag 2.11 (1.84 to 2.41) m2; chance of 500 kg over 200 nm 100%, 1,000 kg over 300 nm 99%, 1,000 kg over 600 nm 91%
+            first 300 draws, at 8,618 kg                   climbs at 2% 100%, leaves the water 100%, keeps 25% spare thrust 97%
+            same draws, at the weight each job needs       cargo, climb and 25% spare thrust together (a) 100%, (b) 93%, (c) 81%; if leaving the water at all is enough (a) 100%, (b) 93%, (c) 81%
+  3,000 draws per case; seed fixed

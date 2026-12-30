@@ -1,0 +1,62 @@
+1. EMPTY WEIGHT. AP-010 PROVEN: 5,897 kg = 68.4% of takeoff weight
+   CL-215, land limit                     64.7%  ->  5575 kg at our weight   weighed 1972, data/group-weights.csv
+   Goose                                  67.8%  ->  5844 kg at our weight   published
+   Twin Otter 300-G, amphibious floats    68.6%  ->  5909 kg at our weight   maker's sheet, July 2026: equipped empty
+   PBY-5A at its design weight            69.8%  ->  6019 kg at our weight   itemised 1941 weights
+   Seastar, 4,600 kg                      71.5%  ->  6162 kg at our weight   derived
+   G-111 Albatross, civil                 71.9%  ->  6195 kg at our weight   published, no interior
+   Mallard                                73.3%  ->  6320 kg at our weight   published
+   Seastar, 5,100 kg                      74.5%  ->  6421 kg at our weight   maker, 9 seats
+   CL-215, water limit                    74.6%  ->  6433 kg at our weight   same aircraft
+   average 70.8% -> 6,098 kg. Lower published figures, not used: Turbo Goose 53% (one secondary source), HU-16 61%, PBY-5A 59% (both military overload)
+   SkyCourier (real, 8,618 kg, 5,080 kg empty) + Wipaire's 708 kg Twin Otter float exchange scaled by weight + 100 kg est = 6,256 kg (72.6%)
+   AP-001's formulas on the seven aircraft designed after 1960: -2.7 points = +230 kg on ours. On the twin-boom freighter, the one with our weight and the newest composite amphibian: -5.9 points = +511 kg
+   Left out, kg, low / middle / high, all est:
+      wheels 3.6 m apart: longer legs, bigger wells                                  40   100   200
+      loose ramps (member 5: 50 to 75 kg) and kneeling do not fit in 50 kg           20    45    80
+      stern cover edge frames, seals, actuators, second lock                         20    45    90
+      0.8 m tail edge: 6 m2 of skin at PBY weight, less the 25 kg allowed             0    38    60
+      unusable fuel and oil                                                          20    35    50
+      stiffer booms against flutter                                                   0    40   100
+      growth 10% instead of 5%                                                        0   281   562
+   Taken off too timidly, kg:
+      propellers at the certified weight (member 5)                                  60    81    90
+      wheels nearer to float-kit weights (half of member 5's 180 kg)                  0    94   260
+   AP-010 corrected item by item: 6,305 kg (73.2%)
+   four routes 6,098, 6,256, 6,127, 6,305 -> skeptic's estimate 6,197 kg (71.9%)
+
+2. CARGO
+   First on a real aircraft: Twin Otter 300-G on amphibious floats, maker's sheet, 45 minutes in reserve. Drag from its own 162 kt top speed at 10,000 ft (est 80% propeller, 430 kW left at height)
+      100 nm: calculated 1,287 kg, maker 1,271 kg (+16); drag area 2.33 m2
+      250 nm: calculated 1,052 kg, maker 1,038 kg (+14); drag area 2.33 m2
+   AP-010 PROVEN              5,897 kg 2.39 m2: 200 nm 1,657 kg, 300 nm 1,452 kg, 600 nm 849 kg
+   AP-010's own middle draw   5,985 kg 2.57 m2: 200 nm 1,545 kg, 300 nm 1,334 kg, 600 nm 713 kg
+   skeptic                    6,197 kg 2.60 m2: 200 nm 1,329 kg, 300 nm 1,118 kg, 600 nm 493 kg
+   250 nm on the maker's rule (45 minutes only), share of takeoff weight that is cargo: Twin Otter 1,038 kg, 18.3%; AP-010 PROVEN 1,788 kg, 20.7%; skeptic 1,465 kg, 17.0%
+   reserves alone take 395 kg of cargo; with 45 minutes only, 200 nm gives 1,882 kg
+
+3. DRAG. Our skin, about 320 m2 (hull 102, wing 114, tails 45, cowls and booms 59, est)
+      as dirty as the C-119, twin booms           1.82 m2
+      as dirty as the DC-3 (recalled answer)      1.98 m2
+      as dirty as the PBY-5A                      2.62 m2
+      as dirty as the Twin Otter, fixed wheels    2.84 m2
+      as dirty as the CL-215, fixed floats        2.88 m2
+   AP-010: 2.78 m2 before fixes, 2.39 after. With AP-007's full miss (1.26 instead of 1.15): 2.61. If half the sealing, fillet and cooling gains fade in salt: 2.47
+
+4. FLOATING, fresh water, still. Deck 1.348 m above the keel (AP-006), ending 13.345 m from the nose; AP-010 adds a 0.10 m lip that is not in its test instructions. Rule: 0.30 m
+   500 kg cargo, 200 nm fuel (AP-010's model test)                7,412 kg  +3.6 deg, deck edge +0.240 m, top of lip +0.340 m, hold floor at the inner door +0.52 m
+   8,618 kg, same balance point                                   8,618 kg  +3.6 deg, deck edge +0.184 m, top of lip +0.284 m, hold floor at the inner door +0.46 m
+   8,618 kg, balance point 0.11 m further back                    8,618 kg  +3.9 deg, deck edge +0.155 m, top of lip +0.255 m, hold floor at the inner door +0.45 m
+   loading: empty, 400 kg fuel, 500 kg pallet at the deck edge    6,797 kg  +4.6 deg, deck edge +0.171 m, top of lip +0.271 m, hold floor at the inner door +0.53 m
+   loading: empty, 400 kg fuel, 1,000 kg at the deck edge         7,297 kg  +5.5 deg, deck edge +0.065 m, top of lip +0.165 m, hold floor at the inner door +0.49 m
+
+5. CLIMB ON ONE ENGINE at 8,618 kg, needs 2.0%
+   15 C, 2.39 m2: 2.3% (AP-010 2.3%). 2.6 m2: 2.0%. 2.6 m2, 30 C, full power: 1.8%; same with 5% less power: 1.3%
+   heaviest weight that climbs 2.0%, 30 C, full power, 2.39 m2: 8,618 kg, so 0 kg less cargo or fuel
+   heaviest weight that climbs 2.0%, 30 C, full power, 2.6 m2: 8,496 kg, so 122 kg less cargo or fuel
+   heaviest weight that climbs 2.0%, 30 C, 5% less power (est), 2.6 m2: 8,211 kg, so 407 kg less cargo or fuel
+
+6. CHANCES at 8,618 kg. They do not say whether anyone pays for it or certifies it
+   PROVEN: 6,197 +- 500 kg, 2.60 +- 0.22 m2: (a) 95%, (b) 58%, (c) 15%. Times 0.85 (est) for what nobody has calculated (spray, bouncing, narrow-hull takeoff, flutter, wheel legs): (a) 81%, (b) 50%, (c) 13%
+   IMPROVED, if its technology arrives and gives 70% of the promise (est): 5,833 +- 500 kg, 2.45 +- 0.22 m2: (a) 99%, (b) 84%, (c) 41%. Times 0.85 (est) for what nobody has calculated (spray, bouncing, narrow-hull takeoff, flutter, wheel legs): (a) 84%, (b) 71%, (c) 35%
+   RADICAL, same rule: 5,513 +- 500 kg, 2.20 +- 0.22 m2: (a) 100%, (b) 96%, (c) 70%. Times 0.85 (est) for what nobody has calculated (spray, bouncing, narrow-hull takeoff, flutter, wheel legs): (a) 85%, (b) 81%, (c) 60%

@@ -1,0 +1,120 @@
+PROVEN: empty 5,897 kg (68.4%), drag area 2.39 m2. 30 pass, 3 miss, 5 not run
+  PASS    Takeoff weight for 500 kg over 200 nm                             7,412 kg                                        target 8,618 kg or less; margin +1,206 kg
+  PASS    Longest trip with 500 kg and full reserves                        778 nm                                          target 200 nm; margin +578 nm
+  PASS    Most cargo over 200 nm                                            1,657 kg                                        target 500 kg; margin +1,157 kg
+  PASS    Same trip at the heavy end of the weight range                    646 kg                                          target 500 kg; margin the threshold member 5 proposes
+  MISS    Original goal: most cargo over 600 nm (GOAL-4)                    850 kg                                          target 1,000 kg; margin -150 kg
+  PASS    Fuel for the trip fits the tanks                                  814 kg                                          target 1,700 kg; margin +886 kg
+  PASS    People, load, wheels and doors fit (AP-006 list)                  21 of 21 checks                                 target all; margin tightest wheels beside the load +0.004 m
+  PASS    Loose 15 degree ramp, aircraft kneeling                           3.6 m (no ramp built in)                        target 4.0 m (est); margin standing it would be 6.2 m
+  PASS    Tallest load through the rear, three Euro pallets in a row        1.30 m                                          target 1.20 m; margin +0.10
+  PASS    main tyre rating over static load                                 1.04                                            target 1.00; margin +0.04
+  PASS    nose tyre rating over static load                                 1.29                                            target 1.00; margin +0.29
+  MISS    Main wheels wide enough not to tip sideways                       must stand 3.6 m apart; hull is 2.1 m wide      target 63 deg guide; margin no leg drawn that reaches it
+  PASS    engine and firewall ahead of the front spar                       0.00                                            target 0.00; margin +0.00
+  PASS    Every loading inside the limits, AP-001's part positions slid with the wing18.0 to 25.9% chord                             target 12 to 27%; margin front +6.0 (cargo 1 m further forward, low fuel), rear +1.1 (empty)
+  PASS    Every loading inside the limits, this hull's own layout           12.9 to 19.5% chord                             target 12 to 27%; margin front +0.9 (cargo 1 m further forward, low fuel), rear +7.5 (crew, full tanks)
+  PASS    Rear balance point ahead of the neutral point                     45% chord                                       target 10% or more; margin +35 points
+  PASS    Points straight into the wind (yaw)                               0.114 per rad                                   target above 0.05 (est); margin +0.064
+  PASS    Rudder needed at 74 kt, propeller feathered / not                 14 / 15 deg                                     target 20 deg of 25; margin +5 deg
+  PASS    Climb on one engine, 15 C at sea level (AC-4)                     2.3% (3.4% with a better propeller)             target 2.0%; margin +0.3 points
+  PASS    Reserve buoyancy (AC-5)                                           555%                                            target 80%; margin +475 points
+  UNKNOWN Deepest point in fresh water, and rest angle                      0.80 m at the balance point, +3.6 deg           target none set; margin -
+  MISS    Lowest edge of the rear opening above still water                 0.29 m (if it floated level: 0.68)              target 0.30 m; margin -0.01 m
+  PASS    Hold floor at the inner door above still water                    0.21 m                                          target 0.15 m; margin +0.06 m
+  PASS    Side float strength against tipping                               10.4 times                                      target 1.5 (recalled); margin +8.9
+  PASS    Two neighbouring spaces flooded: finds a floating position        16 of 16 pairs                                  target all; margin worst angle +8 deg
+  PASS    Roof hatch stays dry (AC-14)                                      1.71 m in pairs that float                      target 0.30 m; margin +1.41 m (space 2 + space 3)
+  PASS    Side float still holds it upright                                 10.4 times                                      target 1.0; margin space 1 + space 2
+  PASS    Spare thrust at the hump (P9)                                     55%                                             target 25%; margin +30 points
+  PASS    Spare thrust all the way to liftoff                               36% near 67 kt                                  target 25%; margin +11 points
+  PASS    Leaves calm water                                                 752 m, 32 s                                     target yes; margin liftoff 74 kt
+  PASS    Propeller tip speed at liftoff                                    Mach 0.71                                       target 0.80 (est); margin +0.09
+  PASS    Propeller tip above still water                                   1.47 m                                          target 0.46 m; margin +1.01 m
+  PASS    One generator carries night flight in ice                         122 A                                           target 240 A; margin +118 A
+  PASS    Batteries run essentials for 2 h, loads 25% higher                147 min                                         target 120 min; margin +27 min
+  UNKNOWN Spray, waves and bouncing on the water                                                                            target ; margin no whole-aircraft calculation yet
+  UNKNOWN Flutter of the whole aircraft                                                                                     target ; margin no whole-aircraft calculation yet
+  UNKNOWN Structure of hull, wing and joints at this weight                                                                 target ; margin member 3 sized main parts only; joints, fatigue and corrosion not run
+  UNKNOWN Icing, noise, stall and spin                                                                                      target ; margin no whole-aircraft calculation yet
+
+IMPROVED: empty 5,377 kg (62.4%), drag area 2.17 m2. 32 pass, 1 miss, 5 not run
+  PASS    Takeoff weight for 500 kg over 200 nm                             6,840 kg                                        target 8,618 kg or less; margin +1,778 kg
+  PASS    Longest trip with 500 kg and full reserves                        1097 nm                                         target 200 nm; margin +897 nm
+  PASS    Most cargo over 200 nm                                            2,206 kg                                        target 500 kg; margin +1,706 kg
+  PASS    Same trip at the heavy end of the weight range                    1,199 kg                                        target 500 kg; margin the threshold member 5 proposes
+  PASS    Original goal: most cargo over 600 nm (GOAL-4)                    1,430 kg                                        target 1,000 kg; margin +430 kg
+  PASS    Fuel for the trip fits the tanks                                  764 kg                                          target 1,700 kg; margin +936 kg
+  PASS    People, load, wheels and doors fit (AP-006 list)                  21 of 21 checks                                 target all; margin tightest wheels beside the load +0.004 m
+  PASS    Loose 15 degree ramp, aircraft kneeling                           3.6 m (no ramp built in)                        target 4.0 m (est); margin standing it would be 6.2 m
+  PASS    Tallest load through the rear, three Euro pallets in a row        1.30 m                                          target 1.20 m; margin +0.10
+  PASS    main tyre rating over static load                                 1.04                                            target 1.00; margin +0.04
+  PASS    nose tyre rating over static load                                 1.27                                            target 1.00; margin +0.27
+  MISS    Main wheels wide enough not to tip sideways                       must stand 3.7 m apart; hull is 2.1 m wide      target 63 deg guide; margin no leg drawn that reaches it
+  PASS    engine and firewall ahead of the front spar                       0.00                                            target 0.00; margin +0.00
+  PASS    Every loading inside the limits, AP-001's part positions slid with the wing17.9 to 26.0% chord                             target 12 to 27%; margin front +5.9 (cargo 1 m further forward, low fuel), rear +0.7 (empty)
+  PASS    Every loading inside the limits, this hull's own layout           13.0 to 19.7% chord                             target 12 to 27%; margin front +1.0 (cargo 1 m further forward, low fuel), rear +6.9 (crew, full tanks)
+  PASS    Rear balance point ahead of the neutral point                     45% chord                                       target 10% or more; margin +35 points
+  PASS    Points straight into the wind (yaw)                               0.114 per rad                                   target above 0.05 (est); margin +0.064
+  PASS    Rudder needed at 69 kt, propeller feathered / not                 16 / 18 deg                                     target 20 deg of 25; margin +2 deg
+  PASS    Climb on one engine, 15 C at sea level (AC-4)                     2.8% (3.9% with a better propeller)             target 2.0%; margin +0.8 points
+  PASS    Reserve buoyancy (AC-5)                                           555%                                            target 80%; margin +475 points
+  UNKNOWN Deepest point in fresh water, and rest angle                      0.79 m at the balance point, +3.4 deg           target none set; margin -
+  PASS    Lowest edge of the rear opening above still water                 0.32 m (if it floated level: 0.68)              target 0.30 m; margin +0.02 m
+  PASS    Hold floor at the inner door above still water                    0.23 m                                          target 0.15 m; margin +0.08 m
+  PASS    Side float strength against tipping                               10.1 times                                      target 1.5 (recalled); margin +8.6
+  PASS    Two neighbouring spaces flooded: finds a floating position        16 of 16 pairs                                  target all; margin worst angle +8 deg
+  PASS    Roof hatch stays dry (AC-14)                                      1.71 m in pairs that float                      target 0.30 m; margin +1.41 m (space 2 + space 3)
+  PASS    Side float still holds it upright                                 10.1 times                                      target 1.0; margin hold + ramp space
+  PASS    Spare thrust at the hump (P9)                                     56%                                             target 25%; margin +31 points
+  PASS    Spare thrust all the way to liftoff                               44% near 62 kt                                  target 25%; margin +19 points
+  PASS    Leaves calm water                                                 573 m, 27 s                                     target yes; margin liftoff 69 kt
+  PASS    Propeller tip speed at liftoff                                    Mach 0.71                                       target 0.80 (est); margin +0.09
+  PASS    Propeller tip above still water                                   1.47 m                                          target 0.46 m; margin +1.01 m
+  PASS    One generator carries night flight in ice                         122 A                                           target 240 A; margin +118 A
+  PASS    Batteries run essentials for 2 h, loads 25% higher                147 min                                         target 120 min; margin +27 min
+  UNKNOWN Spray, waves and bouncing on the water                                                                            target ; margin no whole-aircraft calculation yet
+  UNKNOWN Flutter of the whole aircraft                                                                                     target ; margin no whole-aircraft calculation yet
+  UNKNOWN Structure of hull, wing and joints at this weight                                                                 target ; margin member 3 sized main parts only; joints, fatigue and corrosion not run
+  UNKNOWN Icing, noise, stall and spin                                                                                      target ; margin no whole-aircraft calculation yet
+
+RADICAL: empty 4,920 kg (57.1%), drag area 1.82 m2. 32 pass, 1 miss, 5 not run
+  PASS    Takeoff weight for 500 kg over 200 nm                             6,320 kg                                        target 8,618 kg or less; margin +2,298 kg
+  PASS    Longest trip with 500 kg and full reserves                        1453 nm                                         target 200 nm; margin +1253 nm
+  PASS    Most cargo over 200 nm                                            2,708 kg                                        target 500 kg; margin +2,208 kg
+  PASS    Same trip at the heavy end of the weight range                    1,701 kg                                        target 500 kg; margin the threshold member 5 proposes
+  PASS    Original goal: most cargo over 600 nm (GOAL-4)                    1,979 kg                                        target 1,000 kg; margin +979 kg
+  PASS    Fuel for the trip fits the tanks                                  700 kg                                          target 1,700 kg; margin +1,000 kg
+  PASS    People, load, wheels and doors fit (AP-006 list)                  21 of 21 checks                                 target all; margin tightest wheels beside the load +0.004 m
+  PASS    Loose 15 degree ramp, aircraft kneeling                           3.6 m (no ramp built in)                        target 4.0 m (est); margin standing it would be 6.2 m
+  PASS    Tallest load through the rear, three Euro pallets in a row        1.30 m                                          target 1.20 m; margin +0.10
+  PASS    main tyre rating over static load                                 1.04                                            target 1.00; margin +0.04
+  PASS    nose tyre rating over static load                                 1.23                                            target 1.00; margin +0.23
+  MISS    Main wheels wide enough not to tip sideways                       must stand 3.8 m apart; hull is 2.1 m wide      target 63 deg guide; margin no leg drawn that reaches it
+  PASS    engine and firewall ahead of the front spar                       0.00                                            target 0.00; margin +0.00
+  PASS    Every loading inside the limits, AP-001's part positions slid with the wing17.8 to 25.7% chord                             target 12 to 27%; margin front +5.8 (cargo 1 m further forward, low fuel), rear +0.8 (empty)
+  PASS    Every loading inside the limits, this hull's own layout           13.4 to 20.0% chord                             target 12 to 27%; margin front +1.4 (cargo 1 m further forward, low fuel), rear +6.5 (crew, full tanks)
+  PASS    Rear balance point ahead of the neutral point                     45% chord                                       target 10% or more; margin +35 points
+  PASS    Points straight into the wind (yaw)                               0.114 per rad                                   target above 0.05 (est); margin +0.064
+  PASS    Rudder needed at 69 kt, propeller feathered / not                 16 / 18 deg                                     target 20 deg of 25; margin +2 deg
+  PASS    Climb on one engine, 15 C at sea level (AC-4)                     3.2% (4.3% with a better propeller)             target 2.0%; margin +1.2 points
+  PASS    Reserve buoyancy (AC-5)                                           555%                                            target 80%; margin +475 points
+  UNKNOWN Deepest point in fresh water, and rest angle                      0.78 m at the balance point, +2.9 deg           target none set; margin -
+  PASS    Lowest edge of the rear opening above still water                 0.37 m (if it floated level: 0.68)              target 0.30 m; margin +0.07 m
+  PASS    Hold floor at the inner door above still water                    0.28 m                                          target 0.15 m; margin +0.13 m
+  PASS    Side float strength against tipping                               10.1 times                                      target 1.5 (recalled); margin +8.6
+  PASS    Two neighbouring spaces flooded: finds a floating position        16 of 16 pairs                                  target all; margin worst angle +7 deg
+  PASS    Roof hatch stays dry (AC-14)                                      1.77 m in pairs that float                      target 0.30 m; margin +1.47 m (space 2 + space 3)
+  PASS    Side float still holds it upright                                 10.1 times                                      target 1.0; margin space 8 + ramp space
+  PASS    Spare thrust at the hump (P9)                                     56%                                             target 25%; margin +31 points
+  PASS    Spare thrust all the way to liftoff                               46% near 62 kt                                  target 25%; margin +21 points
+  PASS    Leaves calm water                                                 563 m, 27 s                                     target yes; margin liftoff 69 kt
+  PASS    Propeller tip speed at liftoff                                    Mach 0.71                                       target 0.80 (est); margin +0.09
+  PASS    Propeller tip above still water                                   1.46 m                                          target 0.46 m; margin +1.00 m
+  PASS    One generator carries night flight in ice                         122 A                                           target 240 A; margin +118 A
+  PASS    Batteries run essentials for 2 h, loads 25% higher                147 min                                         target 120 min; margin +27 min
+  UNKNOWN Spray, waves and bouncing on the water                                                                            target ; margin no whole-aircraft calculation yet
+  UNKNOWN Flutter of the whole aircraft                                                                                     target ; margin no whole-aircraft calculation yet
+  UNKNOWN Structure of hull, wing and joints at this weight                                                                 target ; margin member 3 sized main parts only; joints, fatigue and corrosion not run
+  UNKNOWN Icing, noise, stall and spin                                                                                      target ; margin no whole-aircraft calculation yet
+

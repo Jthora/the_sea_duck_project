@@ -1,0 +1,25 @@
+{
+ "name": "contents_only",
+ "options": {
+  "load": "three Euro pallets",
+  "side": 0.85,
+  "stand": 1.7,
+  "stern": "deck",
+  "end": 0.62,
+  "narrow": null,
+  "dry": true
+ },
+ "variables": [
+  3.055,
+  1.005,
+  1.01,
+  7.093,
+  11.425,
+  8.142,
+  12.413,
+  1.38,
+  2.617,
+  5.074,
+  3.195
+ ]
+}

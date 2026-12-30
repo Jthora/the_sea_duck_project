@@ -1,0 +1,177 @@
+LOADS (limit)
+  concept: manoeuvre 2.93 g, 50 ft/s gust at 165 kt 2.93 g, water step landing 3.51 g (dead rise 19 deg, stall 62 kt), local bottom pressure 188 kPa (27 psi), average 71 kPa, one float 14.7 kN, one wheel 85 kN, bow landing 1.54 g and 69 kNm
+     wing root skin 4.2 mm smeared; boom (1.78, 1.24) mm smeared; thickest bottom 2.10 mm
+  best candidate: manoeuvre 2.93 g, 50 ft/s gust at 165 kt 3.02 g, water step landing 2.87 g (dead rise 25 deg, stall 62 kt), local bottom pressure 139 kPa (20 psi), average 53 kPa, one float 14.7 kN, one wheel 85 kN, bow landing 1.27 g and 139 kNm
+     wing root skin 3.22 mm smeared; boom (1.74, 1.23) mm smeared; thickest bottom 1.81 mm
+
+Concept, wing: 941 kg
+   covers                                491 kg     11% at minimum thickness
+   spar webs                              99 kg     32% at minimum thickness
+   ribs                                   97 kg    100% at minimum thickness
+   leading edge                           79 kg    100% at minimum thickness
+   trailing edge, fixed                   51 kg    100% at minimum thickness
+   flaps                                  87 kg    100% at minimum thickness
+   ailerons or rudders                    37 kg    100% at minimum thickness
+
+Concept, booms: 290 kg
+   skin and stringers                    262 kg      0% at minimum thickness
+   frames                                 28 kg    100% at minimum thickness
+
+Concept, tail: 255 kg
+   covers                                 93 kg     69% at minimum thickness
+   spar webs                              23 kg    100% at minimum thickness
+   ribs                                   26 kg    100% at minimum thickness
+   leading edge                           28 kg    100% at minimum thickness
+   trailing edge, fixed                    7 kg    100% at minimum thickness
+   flaps                                   0 kg      0% at minimum thickness
+   ailerons or rudders                    78 kg    100% at minimum thickness
+
+Concept, hull: 2096 kg
+   bottom plating                        237 kg      4% at minimum thickness
+   bottom stringers                      196 kg      4% at minimum thickness
+   bottom frames                         344 kg      3% at minimum thickness
+   side and roof frames                  361 kg      1% at minimum thickness
+   side and roof skin                    259 kg    100% at minimum thickness
+   side and roof stringers                91 kg    100% at minimum thickness
+   keel and chines                        47 kg      0% at minimum thickness
+   watertight bulkheads                   99 kg     52% at minimum thickness
+   strong frames                          84 kg      0% at minimum thickness
+   cockpit glass and frame                35 kg      0% at minimum thickness
+   windows and hatches                    47 kg      0% at minimum thickness
+   side door and its edge                 35 kg      0% at minimum thickness
+   nose wheel well and door               51 kg      0% at minimum thickness
+   main wheel wells                       65 kg      0% at minimum thickness
+   wing-to-hull fairing                   30 kg      0% at minimum thickness
+   extra keels at the wheels              26 kg      0% at minimum thickness
+   paint and sealant                      30 kg      0% at minimum thickness
+   wheel frames                           60 kg      0% at minimum thickness
+
+Best candidate, wing: 1011 kg
+   covers                                481 kg      9% at minimum thickness
+   spar webs                             106 kg     24% at minimum thickness
+   ribs                                   89 kg    100% at minimum thickness
+   leading edge                           79 kg    100% at minimum thickness
+   trailing edge, fixed                   51 kg    100% at minimum thickness
+   flaps                                  87 kg    100% at minimum thickness
+   ailerons or rudders                    37 kg    100% at minimum thickness
+   struts                                 81 kg      0% at minimum thickness
+
+Best candidate, booms: 272 kg
+   skin and stringers                    245 kg      0% at minimum thickness
+   frames                                 27 kg    100% at minimum thickness
+
+Best candidate, tail: 220 kg
+   covers                                 83 kg     57% at minimum thickness
+   spar webs                              20 kg    100% at minimum thickness
+   ribs                                   20 kg    100% at minimum thickness
+   leading edge                           24 kg    100% at minimum thickness
+   trailing edge, fixed                    6 kg    100% at minimum thickness
+   flaps                                   0 kg      0% at minimum thickness
+   ailerons or rudders                    67 kg    100% at minimum thickness
+
+Best candidate, hull: 2001 kg
+   bottom plating                        210 kg      5% at minimum thickness
+   bottom stringers                      154 kg      5% at minimum thickness
+   bottom frames                         229 kg     21% at minimum thickness
+   side and roof frames                  386 kg      1% at minimum thickness
+   side and roof skin                    303 kg    100% at minimum thickness
+   side and roof stringers               106 kg    100% at minimum thickness
+   keel and chines                        54 kg      0% at minimum thickness
+   watertight bulkheads                   93 kg     47% at minimum thickness
+   strong frames                          87 kg      0% at minimum thickness
+   cockpit glass and frame                35 kg      0% at minimum thickness
+   windows and hatches                    47 kg      0% at minimum thickness
+   side door and its edge                 35 kg      0% at minimum thickness
+   nose wheel well and door               51 kg      0% at minimum thickness
+   main wheel wells                       65 kg      0% at minimum thickness
+   wing-to-hull fairing                   30 kg      0% at minimum thickness
+   extra keels at the wheels              26 kg      0% at minimum thickness
+   paint and sealant                      30 kg      0% at minimum thickness
+   wheel frames                           60 kg      0% at minimum thickness
+
+Held up by minimum thickness, share of the four groups: concept 31%, best candidate 33%
+
+COMPARISONS, kg                                               wing  booms   tail   hull   total
+  AP-001 formulas, concept                                     1264    398    296   1424    3382  
+  AP-001 formulas, best candidate                              1152    398    258   1443    3252  
+  concept, sized                                                941    290    255   2096    3582  
+  concept, braced wing                                          951    290    255   2096    3592  strut 76 kg, 0.17 m2, pushes 123 kN
+  span 20 m, cantilever                                         860    290    255   2097    3502  
+  span 20 m, braced                                             877    290    255   2096    3519  strut 55 kg, 0.15 m2, pushes 132 kN
+  span 21.5 m, cantilever                                       896    290    255   2096    3538  
+  span 21.5 m, braced                                           913    290    255   2096    3554  strut 65 kg, 0.16 m2, pushes 127 kN
+  span 22.9 m, cantilever                                       941    290    255   2096    3582  
+  span 22.9 m, braced                                           951    290    255   2096    3592  strut 76 kg, 0.17 m2, pushes 123 kN
+  span 25 m, cantilever                                        1035    290    255   2096    3677  
+  span 25 m, braced                                            1033    290    255   2096    3675  strut 108 kg, 0.18 m2, pushes 135 kN
+  span 27 m, cantilever                                        1152    290    255   2097    3794  
+  span 27 m, braced                                            1134    290    255   2097    3776  strut 153 kg, 0.20 m2, pushes 151 kN
+  wing 12% thick, cantilever                                   1001    290    255   2095    3642  
+  wing 18% thick, cantilever                                    912    290    255   2096    3553  
+  wing area 50 m2 (water and stall loads rise)                  912    290    255   2308    3765  
+  carbon 2026: wing only                                        685    290    255   2099    3330  
+  carbon 2026: booms only                                       941    190    255   2096    3481  stiffness 128 kN/m each, skin area 38 m2, 4.3 Hz
+  carbon 2026: tail only                                        941    290    223   2096    3550  
+  carbon 2026: hull only                                        941    290    255   1655    3141  
+  carbon 2032: wing only                                        582    290    255   2100    3227  
+  carbon 2032: booms only                                       941    174    255   2096    3465  stiffness 132 kN/m each, skin area 38 m2, 4.4 Hz
+  carbon 2032: tail only                                        941    290    185   2096    3511  
+  carbon 2032: hull only                                        941    290    255   1410    2897  
+  carbon radical: wing only                                     419    290    255   2102    3067  
+  carbon radical: booms only                                    941    140    255   2096    3432  stiffness 146 kN/m each, skin area 38 m2, 4.7 Hz
+  carbon radical: tail only                                     941    290    127   2096    3454  
+  carbon radical: hull only                                     941    290    255   1025    2511  
+  one boom, 0.7 m wide at the root                              896    412    255   2103    3666  stiffness 242 kN/m each, skin area 15 m2, 3.9 Hz
+  one boom, 0.9 m wide at the root                              896    257    255   2103    3511  stiffness 242 kN/m each, skin area 19 m2, 4.1 Hz
+  one boom, 1.1 m wide at the root                              896    225    255   2103    3480  stiffness 310 kN/m each, skin area 23 m2, 4.7 Hz
+  one boom, 1.3 m wide at the root                              896    220    255   2103    3474  stiffness 417 kN/m each, skin area 28 m2, 5.5 Hz
+  two booms, strength only, no stiffness target                 941    290    255   2096    3582  stiffness 135 kN/m each, skin area 38 m2, 4.3 Hz
+  two booms, twice the stiffness                                941    498    255   2096    3790  stiffness 242 kN/m each, skin area 38 m2, 5.4 Hz
+  gust load cut by 30% with active controls                     925    290    255   2087    3558  
+  braced, strut meets the wing at 4.2 m                         949    290    255   2096    3590  strut 43 kg, 0.14 m2, pushes 148 kN
+  braced, strut meets the wing at 7.0 m                         986    290    255   2095    3627  strut 139 kg, 0.21 m2, pushes 109 kN
+  braced, strut meets the wing at 8.0 m                        1031    290    255   2095    3671  strut 196 kg, 0.24 m2, pushes 101 kN
+  wing without the twist from two tail booms                    884    290    255   2096    3526  stiffness 135 kN/m each, skin area 38 m2, 4.3 Hz
+  wing without water landing and float loads                    941    290    255   2096    3582  
+  hull that never lands on water                                941    290    255   1370    2856  
+  hull chine 20% narrower, same body                            941    290    255   1735    3221  
+  landing flaps to lift 2.6, takeoff 2.2                        941    290    255   1957    3443  
+  hull frames 0.35 m, stringers 0.08 m                          941    290    255   1982    3469  
+  hull frames 0.35 m, stringers 0.1 m                           941    290    255   1999    3485  
+  hull frames 0.35 m, stringers 0.15 m                          941    290    255   2071    3558  
+  hull frames 0.4 m, stringers 0.08 m                           941    290    255   2002    3489  
+  hull frames 0.4 m, stringers 0.1 m                            941    290    255   2020    3506  
+  hull frames 0.4 m, stringers 0.15 m                           941    290    255   2094    3581  
+  hull frames 0.5 m, stringers 0.08 m                           941    290    255   2008    3495  
+  hull frames 0.5 m, stringers 0.1 m                            941    290    255   2024    3511  
+  hull frames 0.5 m, stringers 0.15 m                           941    290    255   2096    3582  
+  hull frames 0.6 m, stringers 0.08 m                           941    290    255   2057    3544  
+  hull frames 0.6 m, stringers 0.1 m                            941    290    255   2073    3559  
+  hull frames 0.6 m, stringers 0.15 m                           941    290    255   2145    3632  
+  best candidate, sized                                        1011    272    220   2001    3503  strut 81 kg, 0.18 m2
+
+THREE CASES, kg. Reference for savings: metal, same shape wing  booms   tail   hull   total
+  METAL, same shape                                             935    272    220   1964    3391  empty 7205 kg, saves 0 (0 to 0), cargo 200/600 nm 344/-463 kg at 2.23 m2, 40% held by minimum
+  METAL, chine 20% narrower                                     935    272    220   1718    3145  empty 6946 kg, saves 246 (123 to 271), cargo 200/600 nm 602/-205 kg at 2.23 m2, 44% held by minimum
+  PROVEN                                                        681    178    190   1967    3016  empty 6811 kg, saves 375 (187 to 412), cargo 200/600 nm 737/-70 kg at 2.23 m2, 44% held by minimum
+  PROVEN, chine 20% narrower                                    681    178    190   1721    2770  empty 6553 kg, saves 621 (310 to 683), cargo 200/600 nm 995/189 kg at 2.23 m2, 49% held by minimum
+  IMPROVED                                                      578    163    158   1505    2404  empty 6168 kg, saves 987 (494 to 1086), cargo 200/600 nm 1380/573 kg at 2.23 m2, 47% held by minimum
+  RADICAL                                                       410    131    110    952    1603  empty 5327 kg, saves 1788 (894 to 1967), cargo 200/600 nm 2221/1414 kg at 2.23 m2, 42% held by minimum
+  LIMIT: metal of unlimited strength, same sheets               676    188    212   1388    2464  empty 6231 kg, saves 927 (463 to 1020), cargo 200/600 nm 1317/510 kg at 2.23 m2, 83% held by minimum
+  LIMIT: carbon of unlimited strength, 2026 sheets              575    159    188   1214    2136  empty 5887 kg, saves 1255 (627 to 1380), cargo 200/600 nm 1661/854 kg at 2.23 m2, 83% held by minimum
+
+WHAT IT DOES TO THE AIRCRAFT (other groups and 5% growth from AP-001). Induced drag shown as m2 at 130 kt, 8,618 kg
+  concept, sized                     empty   7430 kg, drag 2.10 m2 + induced 1.41 m2, cargo over 200 / 600 nm    135 /   -655 kg
+  concept, braced                    empty   7441 kg, drag 2.27 m2 + induced 1.41 m2, cargo over 200 / 600 nm    102 /   -711 kg
+  concept, span 25 m                 empty   7530 kg, drag 2.10 m2 + induced 1.19 m2, cargo over 200 / 600 nm     62 /   -705 kg
+  concept, span 27 m                 empty   7653 kg, drag 2.10 m2 + induced 1.02 m2, cargo over 200 / 600 nm    -42 /   -792 kg
+  concept, span 25 m braced          empty   7528 kg, drag 2.28 m2 + induced 1.19 m2, cargo over 200 / 600 nm     39 /   -753 kg
+  concept, one boom 0.9 m            empty   7356 kg, drag 2.02 m2 + induced 1.41 m2, cargo over 200 / 600 nm    220 /   -559 kg
+  concept, one boom 1.1 m            empty   7323 kg, drag 2.04 m2 + induced 1.41 m2, cargo over 200 / 600 nm    250 /   -531 kg
+  Shaking, first bending: metal wing 2.4 Hz, each metal boom with its tail 4.3 Hz, one 0.9 m boom 4.1 Hz
+  Span again, with the PROVEN carbon wing, booms and tail on the best-candidate hull, no struts:
+       20 m: wing 644 kg, empty 6773 kg, cargo over 200 / 600 nm 724 / -124 kg
+     21.5 m: wing 662 kg, empty 6791 kg, cargo over 200 / 600 nm 735 / -90 kg
+     22.9 m: wing 681 kg, empty 6811 kg, cargo over 200 / 600 nm 737 / -70 kg
+       25 m: wing 728 kg, empty 6862 kg, cargo over 200 / 600 nm 713 / -72 kg
+       27 m: wing 792 kg, empty 6931 kg, cargo over 200 / 600 nm 664 / -104 kg

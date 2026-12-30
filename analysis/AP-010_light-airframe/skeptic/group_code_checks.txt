@@ -1,0 +1,21 @@
+1. THE '+65 kg CORRECTED' LINE is two large changes that nearly cancel, kg with growth: wing -170, booms -57, tail -21, body +313; hull +313, the rest -248
+
+2. BALANCE WITH MORE CARGO THAN 500 kg. Allowed 12 to 27% of wing depth. nose cut = where the wing sits (1.00 m is AP-010's choice)
+     500 kg, wing as AP-010 put it: 12.9 to 25.9% -> inside; with the load in its best place 15.9%, the outer figures include a load 1 m too far forward
+         best wing place for this load (nose cut 1.00 m): 12.9 to 25.9% -> inside by 0.9 points
+    1000 kg, wing as AP-010 put it: 11.0 to 25.9% -> OUTSIDE; with the load in its best place 16.6%, the outer figures include a load 1 m too far forward
+         best wing place for this load (nose cut 1.05 m): 12.0 to 26.6% -> inside by 0.0 points
+    1650 kg, wing as AP-010 put it: 8.9 to 25.9% -> OUTSIDE; with the load in its best place 17.3%, the outer figures include a load 1 m too far forward
+         best wing place for this load (nose cut 1.10 m): 11.1 to 27.3% -> OUTSIDE by 0.9 points
+
+3. TAKEOFF, 8,618 kg, engines at full power
+   15 C, 2.39 m2, member 1's width : 752 m, least spare thrust 36%
+   15 C, 2.39 m2, member 6's rule  : 1073 m, least spare thrust 19%
+   15 C, 2.60 m2, member 1's width : 764 m, least spare thrust 35%
+   15 C, 2.60 m2, member 6's rule  : 1102 m, least spare thrust 18%
+   30 C, 2.39 m2, member 1's width : no answer, it needs speeds beyond the tank data
+   30 C, 2.39 m2, member 6's rule  : 1362 m, least spare thrust 14%
+   30 C, 2.60 m2, member 1's width : no answer, it needs speeds beyond the tank data
+   30 C, 2.60 m2, member 6's rule  : 1411 m, least spare thrust 13%
+
+4. SPRAY NUMBER, load / (bottom width x forebody length squared), t/m3: 0.067. NACA TN 1524 calls 0.103 excessive; member 1 allowed up to 0.081. Lower is better

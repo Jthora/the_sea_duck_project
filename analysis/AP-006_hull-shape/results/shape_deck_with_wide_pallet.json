@@ -1,0 +1,24 @@
+{
+ "name": "deck_with_wide_pallet",
+ "options": {
+  "load": "463L pallet",
+  "side": 0.85,
+  "stand": 1.7,
+  "stern": "deck",
+  "end": 1.16,
+  "narrow": null
+ },
+ "variables": [
+  3.526,
+  1.498,
+  1.588,
+  7.084,
+  11.814,
+  8.397,
+  12.548,
+  1.444,
+  2.573,
+  5.327,
+  3.927
+ ]
+}

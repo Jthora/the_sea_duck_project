@@ -1,0 +1,2656 @@
+{
+ "status": "estimate, not approved for any use",
+ "waterfall": [
+  [
+   "Start: concept, AP-001 formulas",
+   "start",
+   7220.1886906586005
+  ],
+  [
+   "Structure averaged with member 3's sums from loads",
+   "corrected",
+   65.2393283486275
+  ],
+  [
+   "Slim hull with a stern deck, same metal",
+   "real",
+   -520.2544612843608
+  ],
+  [
+   "Longer legs, kneeling, loose ramps",
+   "real",
+   52.5
+  ],
+  [
+   "Struts, 25 m span, smaller tail",
+   "real",
+   -80.20963257749861
+  ],
+  [
+   "Smaller propellers, one more battery",
+   "real",
+   -41.528761412645814
+  ],
+  [
+   "Bare hold",
+   "real",
+   -173.84009476963553
+  ],
+  [
+   "No hold heating, no approval for ice",
+   "real",
+   -130.9390896740781
+  ],
+  [
+   "No central hydraulics",
+   "real",
+   -31.5
+  ],
+  [
+   "Built-in ramp replaced by a door, deck and stern cover",
+   "moved",
+   -50.15310041473873
+  ],
+  [
+   "Anchor kit ashore",
+   "moved",
+   -25.771100689155965
+  ],
+  [
+   "Carbon wing, booms, tail, cowls, floats and floor",
+   "real",
+   -437.9333913013059
+  ],
+  [
+   "Parts that lower drag",
+   "real",
+   51.45
+  ],
+  [
+   "PROVEN",
+   "total",
+   5897.248386883809
+  ],
+  [
+   "Better carbon, carbon hull above the water, stronger flaps",
+   "real",
+   -494.4563988014114
+  ],
+  [
+   "More drag-lowering parts",
+   "real",
+   26.25
+  ],
+  [
+   "Lighter wheels and wiring",
+   "real",
+   -52.5
+  ],
+  [
+   "IMPROVED",
+   "total",
+   5376.541988082397
+  ],
+  [
+   "Thinnest carbon everywhere, gust control",
+   "real",
+   -582.6903407147945
+  ],
+  [
+   "More drag-lowering parts",
+   "real",
+   126.0
+  ],
+  [
+   "RADICAL",
+   "total",
+   4919.851647367604
+  ]
+ ],
+ "sized": {
+  "PROVEN a": {
+   "takeoff_kg": 6586.43,
+   "empty_kg": 5155.78,
+   "drag_m2": 2.24,
+   "wing_m2": 46.62,
+   "span_m": 21.86,
+   "kw_each": 629.69,
+   "fuel_kg": 730.65,
+   "power_found": 1
+  },
+  "PROVEN b": {
+   "takeoff_kg": 7760.5,
+   "empty_kg": 5566.79,
+   "drag_m2": 2.33,
+   "wing_m2": 54.93,
+   "span_m": 23.72,
+   "kw_each": 703.52,
+   "fuel_kg": 993.71,
+   "power_found": 1
+  },
+  "PROVEN c": {
+   "takeoff_kg": 8842.29,
+   "empty_kg": 5956.17,
+   "drag_m2": 2.41,
+   "wing_m2": 62.59,
+   "span_m": 25.32,
+   "kw_each": 779.98,
+   "fuel_kg": 1686.11,
+   "power_found": 1
+  },
+  "IMPROVED a": {
+   "takeoff_kg": 5725.1,
+   "empty_kg": 4382.06,
+   "drag_m2": 1.99,
+   "wing_m2": 40.52,
+   "span_m": 20.38,
+   "kw_each": 558.5,
+   "fuel_kg": 643.04,
+   "power_found": 1
+  },
+  "IMPROVED b": {
+   "takeoff_kg": 6765.87,
+   "empty_kg": 4700.34,
+   "drag_m2": 2.06,
+   "wing_m2": 47.89,
+   "span_m": 22.15,
+   "kw_each": 603.32,
+   "fuel_kg": 865.53,
+   "power_found": 1
+  },
+  "IMPROVED c": {
+   "takeoff_kg": 7663.09,
+   "empty_kg": 5001.68,
+   "drag_m2": 2.11,
+   "wing_m2": 54.24,
+   "span_m": 23.57,
+   "kw_each": 666.6,
+   "fuel_kg": 1461.4,
+   "power_found": 1
+  },
+  "RADICAL a": {
+   "takeoff_kg": 5089.36,
+   "empty_kg": 3822.25,
+   "drag_m2": 1.64,
+   "wing_m2": 36.02,
+   "span_m": 19.21,
+   "kw_each": 521.58,
+   "fuel_kg": 567.1,
+   "power_found": 1
+  },
+  "RADICAL b": {
+   "takeoff_kg": 6048.1,
+   "empty_kg": 4087.31,
+   "drag_m2": 1.69,
+   "wing_m2": 42.81,
+   "span_m": 20.94,
+   "kw_each": 561.13,
+   "fuel_kg": 760.78,
+   "power_found": 1
+  },
+  "RADICAL c": {
+   "takeoff_kg": 6729.98,
+   "empty_kg": 4275.05,
+   "drag_m2": 1.73,
+   "wing_m2": 47.64,
+   "span_m": 22.09,
+   "kw_each": 590.14,
+   "fuel_kg": 1254.93,
+   "power_found": 1
+  }
+ },
+ "float crew only": [
+  [
+   3.240403223423511,
+   0.4417603242448309,
+   0.6625590689945966,
+   -0.9102350910206429
+  ],
+  [
+   3.4727849064224623,
+   0.4185479449294647,
+   0.6677418027247768,
+   -0.9087915247618064
+  ],
+  [
+   3.7072781787321616,
+   0.395316385423633,
+   0.6736108299228363,
+   -0.9075465507448115
+  ]
+ ],
+ "float cargo in place, trip fuel": [
+  [
+   3.3497676666359277,
+   0.3660918101945554,
+   0.731292603755719,
+   -1.101471819458199
+  ],
+  [
+   3.6138409809998615,
+   0.3395613663338821,
+   0.7370593909872696,
+   -1.0985978482379704
+  ],
+  [
+   3.8798044083144765,
+   0.3130789493845414,
+   0.743589103105478,
+   -1.09549268405467
+  ]
+ ],
+ "chance": {
+  "PROVEN": {
+   "as tested, 8.5 points": {
+    "empty": [
+     4937,
+     5985,
+     6988
+    ],
+    "drag": [
+     2.3,
+     2.57,
+     2.87
+    ],
+    "chance": {
+     "a": 0.905,
+     "b": 0.6513333333333333,
+     "c": 0.35533333333333333
+    },
+    "cargo": {
+     "a": [
+      532,
+      1538,
+      2581
+     ],
+     "b": [
+      319,
+      1325,
+      2366
+     ],
+     "c": [
+      -308,
+      696,
+      1748
+     ]
+    }
+   },
+   "if a weight method good to 4 points existed": {
+    "empty": [
+     5410,
+     5985,
+     6546
+    ],
+    "drag": [
+     2.3,
+     2.57,
+     2.87
+    ],
+    "chance": {
+     "a": 0.9886666666666667,
+     "b": 0.762,
+     "c": 0.24633333333333332
+    },
+    "cargo": {
+     "a": [
+      967,
+      1537,
+      2111
+     ],
+     "b": [
+      754,
+      1326,
+      1901
+     ],
+     "c": [
+      134,
+      694,
+      1271
+     ]
+    }
+   },
+   "water and climb": {
+    "draws": 300,
+    "full weight": {
+     "climb": 0.6766666666666666,
+     "leaves_water": 0.7766666666666666,
+     "spare_25": 0.7033333333333334,
+     "all_with_cargo": 0.47333333333333333,
+     "all_but_25pct_spare": 0.52
+    },
+    "a": {
+     "climb": 0.95,
+     "leaves_water": 0.9766666666666667,
+     "spare_25": 0.95,
+     "all_with_cargo": 0.8766666666666667,
+     "all_but_25pct_spare": 0.8866666666666667
+    },
+    "b": {
+     "climb": 0.86,
+     "leaves_water": 0.92,
+     "spare_25": 0.8666666666666667,
+     "all_with_cargo": 0.6433333333333333,
+     "all_but_25pct_spare": 0.6566666666666666
+    },
+    "c": {
+     "climb": 0.7666666666666667,
+     "leaves_water": 0.8566666666666667,
+     "spare_25": 0.7833333333333333,
+     "all_with_cargo": 0.37,
+     "all_but_25pct_spare": 0.38666666666666666
+    }
+   },
+   "draws": 3000
+  },
+  "IMPROVED": {
+   "as tested, 8.5 points": {
+    "empty": [
+     4414,
+     5498,
+     6546
+    ],
+    "drag": [
+     2.13,
+     2.39,
+     2.68
+    ],
+    "chance": {
+     "a": 0.9706666666666667,
+     "b": 0.8483333333333334,
+     "c": 0.6043333333333333
+    },
+    "cargo": {
+     "a": [
+      1000,
+      2048,
+      3135
+     ],
+     "b": [
+      790,
+      1838,
+      2929
+     ],
+     "c": [
+      184,
+      1225,
+      2323
+     ]
+    }
+   },
+   "if a weight method good to 4 points existed": {
+    "empty": [
+     4874,
+     5505,
+     6127
+    ],
+    "drag": [
+     2.13,
+     2.39,
+     2.68
+    ],
+    "chance": {
+     "a": 0.999,
+     "b": 0.9546666666666667,
+     "c": 0.6726666666666666
+    },
+    "cargo": {
+     "a": [
+      1409,
+      2043,
+      2679
+     ],
+     "b": [
+      1200,
+      1841,
+      2478
+     ],
+     "c": [
+      591,
+      1228,
+      1872
+     ]
+    }
+   },
+   "water and climb": {
+    "draws": 300,
+    "full weight": {
+     "climb": 0.96,
+     "leaves_water": 1.0,
+     "spare_25": 0.97,
+     "all_with_cargo": 0.93,
+     "all_but_25pct_spare": 0.96
+    },
+    "a": {
+     "climb": 1.0,
+     "leaves_water": 1.0,
+     "spare_25": 1.0,
+     "all_with_cargo": 0.9766666666666667,
+     "all_but_25pct_spare": 0.9766666666666667
+    },
+    "b": {
+     "climb": 0.9866666666666667,
+     "leaves_water": 1.0,
+     "spare_25": 0.9966666666666667,
+     "all_with_cargo": 0.8666666666666667,
+     "all_but_25pct_spare": 0.8666666666666667
+    },
+    "c": {
+     "climb": 0.97,
+     "leaves_water": 1.0,
+     "spare_25": 0.9866666666666667,
+     "all_with_cargo": 0.63,
+     "all_but_25pct_spare": 0.6333333333333333
+    }
+   },
+   "draws": 3000
+  },
+  "RADICAL": {
+   "as tested, 8.5 points": {
+    "empty": [
+     3982,
+     5102,
+     6159
+    ],
+    "drag": [
+     1.84,
+     2.11,
+     2.41
+    ],
+    "chance": {
+     "a": 0.991,
+     "b": 0.9393333333333334,
+     "c": 0.8006666666666666
+    },
+    "cargo": {
+     "a": [
+      1420,
+      2484,
+      3611
+     ],
+     "b": [
+      1226,
+      2285,
+      3410
+     ],
+     "c": [
+      648,
+      1703,
+      2832
+     ]
+    }
+   },
+   "if a weight method good to 4 points existed": {
+    "empty": [
+     4430,
+     5097,
+     5748
+    ],
+    "drag": [
+     1.84,
+     2.11,
+     2.41
+    ],
+    "chance": {
+     "a": 1.0,
+     "b": 0.9943333333333333,
+     "c": 0.9146666666666666
+    },
+    "cargo": {
+     "a": [
+      1829,
+      2491,
+      3155
+     ],
+     "b": [
+      1628,
+      2294,
+      2960
+     ],
+     "c": [
+      1043,
+      1712,
+      2384
+     ]
+    }
+   },
+   "water and climb": {
+    "draws": 300,
+    "full weight": {
+     "climb": 1.0,
+     "leaves_water": 1.0,
+     "spare_25": 0.97,
+     "all_with_cargo": 0.97,
+     "all_but_25pct_spare": 1.0
+    },
+    "a": {
+     "climb": 1.0,
+     "leaves_water": 1.0,
+     "spare_25": 1.0,
+     "all_with_cargo": 0.9966666666666667,
+     "all_but_25pct_spare": 0.9966666666666667
+    },
+    "b": {
+     "climb": 1.0,
+     "leaves_water": 1.0,
+     "spare_25": 1.0,
+     "all_with_cargo": 0.9333333333333333,
+     "all_but_25pct_spare": 0.9333333333333333
+    },
+    "c": {
+     "climb": 1.0,
+     "leaves_water": 1.0,
+     "spare_25": 0.9966666666666667,
+     "all_with_cargo": 0.8066666666666666,
+     "all_but_25pct_spare": 0.8066666666666666
+    }
+   },
+   "draws": 3000
+  }
+ },
+ "PROVEN": {
+  "params": {
+   "name": "New aircraft, PROVEN",
+   "takeoff_kg": 8618,
+   "cargo_kg": 500,
+   "range_nm": 200,
+   "people_kg": 200,
+   "span_m": 25.0,
+   "wing_area_m2": 61.0,
+   "braced": true,
+   "wing_shift_m": 0.4,
+   "wing_angle_extra_deg": 4,
+   "hull_width_factor": 1.0,
+   "hull_depth_factor": 1.0,
+   "wing_height_factor": 1.0378,
+   "stern": "concept",
+   "planing_beam_m": 2.5,
+   "nose_cut_m": 1.0,
+   "rear_opening": "above the floor",
+   "sill_lip_m": 0.1,
+   "side_door_height_m": 1.22,
+   "load_centre_m": "auto",
+   "tail_factor": 0.8,
+   "engine": "PT6A-60A",
+   "propeller_m": 2.69,
+   "blades": 5,
+   "propeller_rpm": 1700,
+   "engine_forward_m": 0.0,
+   "ramp": true,
+   "retracting_floats": true,
+   "load": "three Euro pallets in a row",
+   "standing_room_m": 1.7,
+   "drag_area_m2": 2.1,
+   "cruise_kt": 130,
+   "fuel_capacity_kg": 1700,
+   "hull_drag_factor": 1.15,
+   "propeller_quality": 0.7,
+   "climb_propeller_quality": 0.74,
+   "clmax_takeoff": 1.9,
+   "friction_scaling": 0.0,
+   "growth": 0.05,
+   "generator_a": 300,
+   "extra_batteries": 1,
+   "hull_step_m": 8.016,
+   "case": "PROVEN",
+   "cl5": 1.26
+  },
+  "empty_kg": 5897,
+  "drag_m2": 2.388,
+  "groups_kg": {
+   "wing": 844.8,
+   "booms": 252.8,
+   "tail": 195.2,
+   "body": 1227.8,
+   "gear": 639.4,
+   "engines": 442.0,
+   "propellers": 237.1,
+   "propulsion_systems": 158.1,
+   "fuel_system": 38.6,
+   "nacelles": 134.6,
+   "floats": 125.7,
+   "controls": 122.6,
+   "hydraulics": 42.0,
+   "instruments": 36.0,
+   "avionics": 145.3,
+   "electrical": 314.5,
+   "furnishings": 150.0,
+   "air_and_ice": 86.0,
+   "mooring": 11.0,
+   "cargo_body": 273.7,
+   "salt_protection_paint_sealant": 40.0,
+   "legs_kneeling_ramps": 50.0,
+   "drag_fixes": 49.0,
+   "better_flaps": 0.0
+  },
+  "formulas_kg": {
+   "wing": 960.5,
+   "booms": 327.9,
+   "tail": 210.4,
+   "body": 1009.7
+  },
+  "loads_kg": {
+   "wing": 729.1,
+   "booms": 177.8,
+   "tail": 180.1,
+   "body": 1446.0
+  },
+  "checks": [
+   {
+    "area": "Weight",
+    "check": "Takeoff weight for 500 kg over 200 nm",
+    "value": "7,412 kg",
+    "target": "8,618 kg or less",
+    "result": "PASS",
+    "margin": "+1,206 kg",
+    "confidence": "one run; low"
+   },
+   {
+    "area": "Range",
+    "check": "Longest trip with 500 kg and full reserves",
+    "value": "778 nm",
+    "target": "200 nm",
+    "result": "PASS",
+    "margin": "+578 nm",
+    "confidence": "low"
+   },
+   {
+    "area": "Cargo",
+    "check": "Most cargo over 200 nm",
+    "value": "1,657 kg",
+    "target": "500 kg",
+    "result": "PASS",
+    "margin": "+1,157 kg",
+    "confidence": "low"
+   },
+   {
+    "area": "Cargo",
+    "check": "Same trip at the heavy end of the weight range",
+    "value": "646 kg",
+    "target": "500 kg",
+    "result": "PASS",
+    "margin": "the threshold member 5 proposes",
+    "confidence": "low"
+   },
+   {
+    "area": "Cargo",
+    "check": "Original goal: most cargo over 600 nm (GOAL-4)",
+    "value": "850 kg",
+    "target": "1,000 kg",
+    "result": "MISS",
+    "margin": "-150 kg",
+    "confidence": "low"
+   },
+   {
+    "area": "Cargo",
+    "check": "Fuel for the trip fits the tanks",
+    "value": "814 kg",
+    "target": "1,700 kg",
+    "result": "PASS",
+    "margin": "+886 kg",
+    "confidence": "medium"
+   },
+   {
+    "area": "Layout",
+    "check": "People, load, wheels and doors fit (AP-006 list)",
+    "value": "21 of 21 checks",
+    "target": "all",
+    "result": "PASS",
+    "margin": "tightest wheels beside the load +0.004 m",
+    "confidence": "low: member 1's own list, not a 3D model"
+   },
+   {
+    "area": "Layout",
+    "check": "Loose 15 degree ramp, aircraft kneeling",
+    "value": "3.6 m (no ramp built in)",
+    "target": "4.0 m (est)",
+    "result": "PASS",
+    "margin": "standing it would be 6.2 m",
+    "confidence": "low: kneeling legs not drawn"
+   },
+   {
+    "area": "Layout",
+    "check": "Tallest load through the rear, three Euro pallets in a row",
+    "value": "1.30 m",
+    "target": "1.20 m",
+    "result": "PASS",
+    "margin": "+0.10",
+    "confidence": "low: cover structure not drawn"
+   },
+   {
+    "area": "Layout",
+    "check": "main tyre rating over static load",
+    "value": "1.04",
+    "target": "1.00",
+    "result": "PASS",
+    "margin": "+0.04",
+    "confidence": "medium"
+   },
+   {
+    "area": "Layout",
+    "check": "nose tyre rating over static load",
+    "value": "1.29",
+    "target": "1.00",
+    "result": "PASS",
+    "margin": "+0.29",
+    "confidence": "medium"
+   },
+   {
+    "area": "Layout",
+    "check": "Main wheels wide enough not to tip sideways",
+    "value": "must stand 3.6 m apart; hull is 2.1 m wide",
+    "target": "63 deg guide",
+    "result": "MISS",
+    "margin": "no leg drawn that reaches it",
+    "confidence": "medium"
+   },
+   {
+    "area": "Layout",
+    "check": "engine and firewall ahead of the front spar",
+    "value": "0.00",
+    "target": "0.00",
+    "result": "PASS",
+    "margin": "+0.00",
+    "confidence": "medium"
+   },
+   {
+    "area": "Balance",
+    "check": "Every loading inside the limits, AP-001's part positions slid with the wing",
+    "value": "18.0 to 25.9% chord",
+    "target": "12 to 27%",
+    "result": "PASS",
+    "margin": "front +6.0 (cargo 1 m further forward, low fuel), rear +1.1 (empty)",
+    "confidence": "low: positions good to about 4 points"
+   },
+   {
+    "area": "Balance",
+    "check": "Every loading inside the limits, this hull's own layout",
+    "value": "12.9 to 19.5% chord",
+    "target": "12 to 27%",
+    "result": "PASS",
+    "margin": "front +0.9 (cargo 1 m further forward, low fuel), rear +7.5 (crew, full tanks)",
+    "confidence": "low: positions good to about 4 points"
+   },
+   {
+    "area": "Stability",
+    "check": "Rear balance point ahead of the neutral point",
+    "value": "45% chord",
+    "target": "10% or more",
+    "result": "PASS",
+    "margin": "+35 points",
+    "confidence": "medium: AVL plus a recalled hull formula"
+   },
+   {
+    "area": "Stability",
+    "check": "Points straight into the wind (yaw)",
+    "value": "0.114 per rad",
+    "target": "above 0.05 (est)",
+    "result": "PASS",
+    "margin": "+0.064",
+    "confidence": "low"
+   },
+   {
+    "area": "Engine out",
+    "check": "Rudder needed at 74 kt, propeller feathered / not",
+    "value": "14 / 15 deg",
+    "target": "20 deg of 25",
+    "result": "PASS",
+    "margin": "+5 deg",
+    "confidence": "medium"
+   },
+   {
+    "area": "Engine out",
+    "check": "Climb on one engine, 15 C at sea level (AC-4)",
+    "value": "2.3% (3.4% with a better propeller)",
+    "target": "2.0%",
+    "result": "PASS",
+    "margin": "+0.3 points",
+    "confidence": "one run; hot day not run"
+   },
+   {
+    "area": "Floating",
+    "check": "Reserve buoyancy (AC-5)",
+    "value": "555%",
+    "target": "80%",
+    "result": "PASS",
+    "margin": "+475 points",
+    "confidence": "high for this shape"
+   },
+   {
+    "area": "Floating",
+    "check": "Deepest point in fresh water, and rest angle",
+    "value": "0.80 m at the balance point, +3.6 deg",
+    "target": "none set",
+    "result": "UNKNOWN",
+    "margin": "",
+    "confidence": "medium"
+   },
+   {
+    "area": "Floating",
+    "check": "Lowest edge of the rear opening above still water",
+    "value": "0.29 m (if it floated level: 0.68)",
+    "target": "0.30 m",
+    "result": "MISS",
+    "margin": "-0.01 m",
+    "confidence": "medium"
+   },
+   {
+    "area": "Floating",
+    "check": "Hold floor at the inner door above still water",
+    "value": "0.21 m",
+    "target": "0.15 m",
+    "result": "PASS",
+    "margin": "+0.06 m",
+    "confidence": "medium"
+   },
+   {
+    "area": "Floating",
+    "check": "Side float strength against tipping",
+    "value": "10.4 times",
+    "target": "1.5 (recalled)",
+    "result": "PASS",
+    "margin": "+8.9",
+    "confidence": "low"
+   },
+   {
+    "area": "Flooding",
+    "check": "Two neighbouring spaces flooded: finds a floating position",
+    "value": "16 of 16 pairs",
+    "target": "all",
+    "result": "PASS",
+    "margin": "worst angle +8 deg",
+    "confidence": "medium: calm water, sealed doors"
+   },
+   {
+    "area": "Flooding",
+    "check": "Roof hatch stays dry (AC-14)",
+    "value": "1.71 m in pairs that float",
+    "target": "0.30 m",
+    "result": "PASS",
+    "margin": "+1.41 m (space 2 + space 3)",
+    "confidence": "medium"
+   },
+   {
+    "area": "Flooding",
+    "check": "Side float still holds it upright",
+    "value": "10.4 times",
+    "target": "1.0",
+    "result": "PASS",
+    "margin": "space 1 + space 2",
+    "confidence": "low"
+   },
+   {
+    "area": "Takeoff",
+    "check": "Spare thrust at the hump (P9)",
+    "value": "55%",
+    "target": "25%",
+    "result": "PASS",
+    "margin": "+30 points",
+    "confidence": "medium: one tank-tested hull"
+   },
+   {
+    "area": "Takeoff",
+    "check": "Spare thrust all the way to liftoff",
+    "value": "36% near 67 kt",
+    "target": "25%",
+    "result": "PASS",
+    "margin": "+11 points",
+    "confidence": "one run"
+   },
+   {
+    "area": "Takeoff",
+    "check": "Leaves calm water",
+    "value": "752 m, 32 s",
+    "target": "yes",
+    "result": "PASS",
+    "margin": "liftoff 74 kt",
+    "confidence": "one run"
+   },
+   {
+    "area": "Takeoff",
+    "check": "Propeller tip speed at liftoff",
+    "value": "Mach 0.71",
+    "target": "0.80 (est)",
+    "result": "PASS",
+    "margin": "+0.09",
+    "confidence": "high for this diameter and rpm"
+   },
+   {
+    "area": "Takeoff",
+    "check": "Propeller tip above still water",
+    "value": "1.47 m",
+    "target": "0.46 m",
+    "result": "PASS",
+    "margin": "+1.01 m",
+    "confidence": "medium; spray unknown"
+   },
+   {
+    "area": "Electrical",
+    "check": "One generator carries night flight in ice",
+    "value": "122 A",
+    "target": "240 A",
+    "result": "PASS",
+    "margin": "+118 A",
+    "confidence": "low: 6% of watts have data"
+   },
+   {
+    "area": "Electrical",
+    "check": "Batteries run essentials for 2 h, loads 25% higher",
+    "value": "147 min",
+    "target": "120 min",
+    "result": "PASS",
+    "margin": "+27 min",
+    "confidence": "low: 25% of watts have data"
+   },
+   {
+    "area": "Not run",
+    "check": "Spray, waves and bouncing on the water",
+    "value": "",
+    "target": "",
+    "result": "UNKNOWN",
+    "margin": "no whole-aircraft calculation yet",
+    "confidence": "none"
+   },
+   {
+    "area": "Not run",
+    "check": "Flutter of the whole aircraft",
+    "value": "",
+    "target": "",
+    "result": "UNKNOWN",
+    "margin": "no whole-aircraft calculation yet",
+    "confidence": "none"
+   },
+   {
+    "area": "Not run",
+    "check": "Structure of hull, wing and joints at this weight",
+    "value": "",
+    "target": "",
+    "result": "UNKNOWN",
+    "margin": "member 3 sized main parts only; joints, fatigue and corrosion not run",
+    "confidence": "none"
+   },
+   {
+    "area": "Not run",
+    "check": "Icing, noise, stall and spin",
+    "value": "",
+    "target": "",
+    "result": "UNKNOWN",
+    "margin": "no whole-aircraft calculation yet",
+    "confidence": "none"
+   }
+  ],
+  "details": {
+   "balance AP-001": {
+    "loadings": {
+     "empty": {
+      "kg": 5897,
+      "pct": 25.9,
+      "x": 7.67
+     },
+     "crew only": {
+      "kg": 6097,
+      "pct": 20.9,
+      "x": 7.54
+     },
+     "crew, full tanks": {
+      "kg": 7797,
+      "pct": 24.5,
+      "x": 7.63
+     },
+     "cargo in place, trip fuel": {
+      "kg": 7412,
+      "pct": 22.4,
+      "x": 7.58
+     },
+     "cargo in place, low fuel": {
+      "kg": 6767,
+      "pct": 21.0,
+      "x": 7.54
+     },
+     "cargo 1 m further forward, low fuel": {
+      "kg": 6767,
+      "pct": 18.0,
+      "x": 7.47
+     }
+    },
+    "over_weight_limit": [],
+    "tip_limit_pct": 27.0,
+    "load_centre_m": 7.45,
+    "load_centre_may_lie_between_m": [
+     4.43,
+     9.47
+    ]
+   },
+   "balance layout": {
+    "loadings": {
+     "empty": {
+      "kg": 5897,
+      "pct": 19.4,
+      "x": 7.51
+     },
+     "crew only": {
+      "kg": 6097,
+      "pct": 14.5,
+      "x": 7.38
+     },
+     "crew, full tanks": {
+      "kg": 7797,
+      "pct": 19.5,
+      "x": 7.51
+     },
+     "cargo in place, trip fuel": {
+      "kg": 7412,
+      "pct": 17.8,
+      "x": 7.46
+     },
+     "cargo in place, low fuel": {
+      "kg": 6767,
+      "pct": 15.9,
+      "x": 7.42
+     },
+     "cargo 1 m further forward, low fuel": {
+      "kg": 6767,
+      "pct": 12.9,
+      "x": 7.34
+     }
+    },
+    "over_weight_limit": [],
+    "tip_limit_pct": 27.0,
+    "load_centre_m": 7.65,
+    "load_centre_may_lie_between_m": [
+     6.34,
+     11.38
+    ]
+   },
+   "rest_deg": 3.597587856633041,
+   "name": "New aircraft, PROVEN",
+   "drag_area_m2": 2.39,
+   "empty_kg": 5897,
+   "empty_share_pct": 68.4,
+   "groups_kg": {
+    "wing": 845,
+    "booms": 253,
+    "tail": 195,
+    "body": 1228,
+    "gear": 639,
+    "engines": 442,
+    "propellers": 237,
+    "propulsion_systems": 158,
+    "fuel_system": 39,
+    "nacelles": 135,
+    "floats": 126,
+    "controls": 123,
+    "hydraulics": 42,
+    "instruments": 36,
+    "avionics": 145,
+    "electrical": 314,
+    "furnishings": 150,
+    "air_and_ice": 86,
+    "mooring": 11,
+    "cargo_body": 274,
+    "salt_protection_paint_sealant": 40,
+    "legs_kneeling_ramps": 50,
+    "drag_fixes": 49,
+    "better_flaps": 0
+   },
+   "trip_fuel_with_reserves_kg": 814,
+   "chance": {},
+   "flooding": {
+    "space 1 + space 2": {
+     "deg": 2.1,
+     "hatch_m": 2.42,
+     "inner_door_m": 0.3,
+     "front_wall_of_hold_m": 0.65,
+     "float_ratio": 10.4
+    },
+    "space 2 + space 3": {
+     "deg": -5.1,
+     "hatch_m": 1.71,
+     "inner_door_m": 0.71,
+     "front_wall_of_hold_m": -0.13,
+     "float_ratio": 16.3
+    },
+    "space 3 + space 4": {
+     "deg": 0.6,
+     "hatch_m": 2.1,
+     "inner_door_m": 0.22,
+     "front_wall_of_hold_m": 0.31,
+     "float_ratio": 14.2
+    },
+    "space 4 + space 5": {
+     "deg": 2.9,
+     "hatch_m": 2.34,
+     "inner_door_m": 0.11,
+     "front_wall_of_hold_m": 0.58,
+     "float_ratio": 12.3
+    },
+    "space 5 + space 6": {
+     "deg": 4.3,
+     "hatch_m": 2.46,
+     "inner_door_m": 0.01,
+     "front_wall_of_hold_m": 0.72,
+     "float_ratio": 11.3
+    },
+    "space 6 + space 7": {
+     "deg": 6.6,
+     "hatch_m": 2.51,
+     "inner_door_m": -0.32,
+     "front_wall_of_hold_m": 0.78,
+     "float_ratio": 12.9
+    },
+    "space 7 + space 8": {
+     "deg": 8.3,
+     "hatch_m": 2.65,
+     "inner_door_m": -0.44,
+     "front_wall_of_hold_m": 0.94,
+     "float_ratio": 13.3
+    },
+    "space 8 + ramp space": {
+     "deg": 5.8,
+     "hatch_m": 2.62,
+     "inner_door_m": -0.08,
+     "front_wall_of_hold_m": 0.89,
+     "float_ratio": 10.8
+    },
+    "hold + space 2": {
+     "deg": 2.1,
+     "hatch_m": 2.42,
+     "inner_door_m": 0.3,
+     "front_wall_of_hold_m": 0.65,
+     "float_ratio": 10.4
+    },
+    "hold + space 3": {
+     "deg": 1.7,
+     "hatch_m": 2.34,
+     "inner_door_m": 0.28,
+     "front_wall_of_hold_m": 0.57,
+     "float_ratio": 11.1
+    },
+    "hold + space 4": {
+     "deg": 2.8,
+     "hatch_m": 2.39,
+     "inner_door_m": 0.16,
+     "front_wall_of_hold_m": 0.63,
+     "float_ratio": 11.5
+    },
+    "hold + space 5": {
+     "deg": 3.6,
+     "hatch_m": 2.52,
+     "inner_door_m": 0.17,
+     "front_wall_of_hold_m": 0.77,
+     "float_ratio": 10.7
+    },
+    "hold + space 6": {
+     "deg": 4.2,
+     "hatch_m": 2.51,
+     "inner_door_m": 0.07,
+     "front_wall_of_hold_m": 0.76,
+     "float_ratio": 10.7
+    },
+    "hold + space 7": {
+     "deg": 5.4,
+     "hatch_m": 2.57,
+     "inner_door_m": -0.07,
+     "front_wall_of_hold_m": 0.84,
+     "float_ratio": 10.4
+    },
+    "hold + space 8": {
+     "deg": 6.0,
+     "hatch_m": 2.62,
+     "inner_door_m": -0.1,
+     "front_wall_of_hold_m": 0.9,
+     "float_ratio": 10.5
+    },
+    "hold + ramp space": {
+     "deg": 3.6,
+     "hatch_m": 2.56,
+     "inner_door_m": 0.21,
+     "front_wall_of_hold_m": 0.8,
+     "float_ratio": 10.4
+    }
+   },
+   "stability": {
+    "neutral_pct": 70.719,
+    "rear_pct": 60.719,
+    "front_pct": -11.77,
+    "yaw": 0.114,
+    "rudder_deg": 13.602,
+    "rudder_windmill_deg": 15.358,
+    "at_kt": 73.777,
+    "hull_angle_cruise_deg": -1.52
+   },
+   "float_volume_m3": 1.1,
+   "roll_stiffness_at_rest_m": -1.16,
+   "hull": {
+    "skin_m2": 104.49,
+    "width_m": 2.08,
+    "depth_m": 3.15
+   },
+   "layout_targets_missed": [
+    "ramp no steeper than the target angle (spare degrees): -75.00, target 0.00",
+    "463L pallet with 1.2 m load through the rear opening: -0.14, target 1.20",
+    "spare degrees before the 63 degree tip-over guide: -5.64, target 0.00"
+   ],
+   "hold": {
+    "length_m": 9.45,
+    "clear_width_m": 1.3,
+    "standing_room_m": 1.7,
+    "tallest_load_through_ramp_m": {
+     "463L pallet, 2.24 m wide": 0,
+     "1.60 m wide": 0,
+     "Euro pallet, 0.80 m wide": 0.14
+    }
+   },
+   "track_m": 3.640752854933653,
+   "nose_cut_m": 1.0,
+   "wheel_x_m": 8.457288275999847,
+   "takeoff_member6_rule": {
+    "least_spare": 19.035788392051955,
+    "run_m": 1072.8779324423103
+   }
+  }
+ },
+ "IMPROVED": {
+  "params": {
+   "name": "New aircraft, IMPROVED",
+   "takeoff_kg": 8618,
+   "cargo_kg": 500,
+   "range_nm": 200,
+   "people_kg": 200,
+   "span_m": 25.0,
+   "wing_area_m2": 61.0,
+   "braced": true,
+   "wing_shift_m": 0.4,
+   "wing_angle_extra_deg": 4,
+   "hull_width_factor": 1.0,
+   "hull_depth_factor": 1.0,
+   "wing_height_factor": 1.0378,
+   "stern": "concept",
+   "planing_beam_m": 2.5,
+   "nose_cut_m": 1.1,
+   "rear_opening": "above the floor",
+   "sill_lip_m": 0.1,
+   "side_door_height_m": 1.22,
+   "load_centre_m": "auto",
+   "tail_factor": 0.8,
+   "engine": "PT6A-60A",
+   "propeller_m": 2.69,
+   "blades": 5,
+   "propeller_rpm": 1700,
+   "engine_forward_m": 0.0,
+   "ramp": true,
+   "retracting_floats": true,
+   "load": "three Euro pallets in a row",
+   "standing_room_m": 1.7,
+   "drag_area_m2": 2.1,
+   "cruise_kt": 130,
+   "fuel_capacity_kg": 1700,
+   "hull_drag_factor": 1.15,
+   "propeller_quality": 0.7,
+   "climb_propeller_quality": 0.74,
+   "clmax_takeoff": 2.2,
+   "friction_scaling": 0.0,
+   "growth": 0.05,
+   "generator_a": 300,
+   "extra_batteries": 1,
+   "hull_step_m": 8.016,
+   "case": "IMPROVED",
+   "cl5": 1.41
+  },
+  "empty_kg": 5377,
+  "drag_m2": 2.167,
+  "groups_kg": {
+   "wing": 731.7,
+   "booms": 226.1,
+   "tail": 167.0,
+   "body": 954.3,
+   "gear": 604.4,
+   "engines": 442.0,
+   "propellers": 237.1,
+   "propulsion_systems": 158.1,
+   "fuel_system": 38.6,
+   "nacelles": 118.7,
+   "floats": 110.8,
+   "controls": 122.6,
+   "hydraulics": 42.0,
+   "instruments": 36.0,
+   "avionics": 145.3,
+   "electrical": 299.5,
+   "furnishings": 150.0,
+   "air_and_ice": 86.0,
+   "mooring": 11.0,
+   "cargo_body": 245.5,
+   "salt_protection_paint_sealant": 40.0,
+   "legs_kneeling_ramps": 50.0,
+   "drag_fixes": 74.0,
+   "better_flaps": 30.0
+  },
+  "formulas_kg": {
+   "wing": 839.4,
+   "booms": 289.6,
+   "tail": 184.1,
+   "body": 778.7
+  },
+  "loads_kg": {
+   "wing": 624.0,
+   "booms": 162.5,
+   "tail": 149.9,
+   "body": 1129.9
+  },
+  "checks": [
+   {
+    "area": "Weight",
+    "check": "Takeoff weight for 500 kg over 200 nm",
+    "value": "6,840 kg",
+    "target": "8,618 kg or less",
+    "result": "PASS",
+    "margin": "+1,778 kg",
+    "confidence": "one run; low"
+   },
+   {
+    "area": "Range",
+    "check": "Longest trip with 500 kg and full reserves",
+    "value": "1097 nm",
+    "target": "200 nm",
+    "result": "PASS",
+    "margin": "+897 nm",
+    "confidence": "low"
+   },
+   {
+    "area": "Cargo",
+    "check": "Most cargo over 200 nm",
+    "value": "2,206 kg",
+    "target": "500 kg",
+    "result": "PASS",
+    "margin": "+1,706 kg",
+    "confidence": "low"
+   },
+   {
+    "area": "Cargo",
+    "check": "Same trip at the heavy end of the weight range",
+    "value": "1,199 kg",
+    "target": "500 kg",
+    "result": "PASS",
+    "margin": "the threshold member 5 proposes",
+    "confidence": "low"
+   },
+   {
+    "area": "Cargo",
+    "check": "Original goal: most cargo over 600 nm (GOAL-4)",
+    "value": "1,430 kg",
+    "target": "1,000 kg",
+    "result": "PASS",
+    "margin": "+430 kg",
+    "confidence": "low"
+   },
+   {
+    "area": "Cargo",
+    "check": "Fuel for the trip fits the tanks",
+    "value": "764 kg",
+    "target": "1,700 kg",
+    "result": "PASS",
+    "margin": "+936 kg",
+    "confidence": "medium"
+   },
+   {
+    "area": "Layout",
+    "check": "People, load, wheels and doors fit (AP-006 list)",
+    "value": "21 of 21 checks",
+    "target": "all",
+    "result": "PASS",
+    "margin": "tightest wheels beside the load +0.004 m",
+    "confidence": "low: member 1's own list, not a 3D model"
+   },
+   {
+    "area": "Layout",
+    "check": "Loose 15 degree ramp, aircraft kneeling",
+    "value": "3.6 m (no ramp built in)",
+    "target": "4.0 m (est)",
+    "result": "PASS",
+    "margin": "standing it would be 6.2 m",
+    "confidence": "low: kneeling legs not drawn"
+   },
+   {
+    "area": "Layout",
+    "check": "Tallest load through the rear, three Euro pallets in a row",
+    "value": "1.30 m",
+    "target": "1.20 m",
+    "result": "PASS",
+    "margin": "+0.10",
+    "confidence": "low: cover structure not drawn"
+   },
+   {
+    "area": "Layout",
+    "check": "main tyre rating over static load",
+    "value": "1.04",
+    "target": "1.00",
+    "result": "PASS",
+    "margin": "+0.04",
+    "confidence": "medium"
+   },
+   {
+    "area": "Layout",
+    "check": "nose tyre rating over static load",
+    "value": "1.27",
+    "target": "1.00",
+    "result": "PASS",
+    "margin": "+0.27",
+    "confidence": "medium"
+   },
+   {
+    "area": "Layout",
+    "check": "Main wheels wide enough not to tip sideways",
+    "value": "must stand 3.7 m apart; hull is 2.1 m wide",
+    "target": "63 deg guide",
+    "result": "MISS",
+    "margin": "no leg drawn that reaches it",
+    "confidence": "medium"
+   },
+   {
+    "area": "Layout",
+    "check": "engine and firewall ahead of the front spar",
+    "value": "0.00",
+    "target": "0.00",
+    "result": "PASS",
+    "margin": "+0.00",
+    "confidence": "medium"
+   },
+   {
+    "area": "Balance",
+    "check": "Every loading inside the limits, AP-001's part positions slid with the wing",
+    "value": "17.9 to 26.0% chord",
+    "target": "12 to 27%",
+    "result": "PASS",
+    "margin": "front +5.9 (cargo 1 m further forward, low fuel), rear +0.7 (empty)",
+    "confidence": "low: positions good to about 4 points"
+   },
+   {
+    "area": "Balance",
+    "check": "Every loading inside the limits, this hull's own layout",
+    "value": "13.0 to 19.7% chord",
+    "target": "12 to 27%",
+    "result": "PASS",
+    "margin": "front +1.0 (cargo 1 m further forward, low fuel), rear +6.9 (crew, full tanks)",
+    "confidence": "low: positions good to about 4 points"
+   },
+   {
+    "area": "Stability",
+    "check": "Rear balance point ahead of the neutral point",
+    "value": "45% chord",
+    "target": "10% or more",
+    "result": "PASS",
+    "margin": "+35 points",
+    "confidence": "medium: AVL plus a recalled hull formula"
+   },
+   {
+    "area": "Stability",
+    "check": "Points straight into the wind (yaw)",
+    "value": "0.114 per rad",
+    "target": "above 0.05 (est)",
+    "result": "PASS",
+    "margin": "+0.064",
+    "confidence": "low"
+   },
+   {
+    "area": "Engine out",
+    "check": "Rudder needed at 69 kt, propeller feathered / not",
+    "value": "16 / 18 deg",
+    "target": "20 deg of 25",
+    "result": "PASS",
+    "margin": "+2 deg",
+    "confidence": "medium"
+   },
+   {
+    "area": "Engine out",
+    "check": "Climb on one engine, 15 C at sea level (AC-4)",
+    "value": "2.8% (3.9% with a better propeller)",
+    "target": "2.0%",
+    "result": "PASS",
+    "margin": "+0.8 points",
+    "confidence": "one run; hot day not run"
+   },
+   {
+    "area": "Floating",
+    "check": "Reserve buoyancy (AC-5)",
+    "value": "555%",
+    "target": "80%",
+    "result": "PASS",
+    "margin": "+475 points",
+    "confidence": "high for this shape"
+   },
+   {
+    "area": "Floating",
+    "check": "Deepest point in fresh water, and rest angle",
+    "value": "0.79 m at the balance point, +3.4 deg",
+    "target": "none set",
+    "result": "UNKNOWN",
+    "margin": "",
+    "confidence": "medium"
+   },
+   {
+    "area": "Floating",
+    "check": "Lowest edge of the rear opening above still water",
+    "value": "0.32 m (if it floated level: 0.68)",
+    "target": "0.30 m",
+    "result": "PASS",
+    "margin": "+0.02 m",
+    "confidence": "medium"
+   },
+   {
+    "area": "Floating",
+    "check": "Hold floor at the inner door above still water",
+    "value": "0.23 m",
+    "target": "0.15 m",
+    "result": "PASS",
+    "margin": "+0.08 m",
+    "confidence": "medium"
+   },
+   {
+    "area": "Floating",
+    "check": "Side float strength against tipping",
+    "value": "10.1 times",
+    "target": "1.5 (recalled)",
+    "result": "PASS",
+    "margin": "+8.6",
+    "confidence": "low"
+   },
+   {
+    "area": "Flooding",
+    "check": "Two neighbouring spaces flooded: finds a floating position",
+    "value": "16 of 16 pairs",
+    "target": "all",
+    "result": "PASS",
+    "margin": "worst angle +8 deg",
+    "confidence": "medium: calm water, sealed doors"
+   },
+   {
+    "area": "Flooding",
+    "check": "Roof hatch stays dry (AC-14)",
+    "value": "1.71 m in pairs that float",
+    "target": "0.30 m",
+    "result": "PASS",
+    "margin": "+1.41 m (space 2 + space 3)",
+    "confidence": "medium"
+   },
+   {
+    "area": "Flooding",
+    "check": "Side float still holds it upright",
+    "value": "10.1 times",
+    "target": "1.0",
+    "result": "PASS",
+    "margin": "hold + ramp space",
+    "confidence": "low"
+   },
+   {
+    "area": "Takeoff",
+    "check": "Spare thrust at the hump (P9)",
+    "value": "56%",
+    "target": "25%",
+    "result": "PASS",
+    "margin": "+31 points",
+    "confidence": "medium: one tank-tested hull"
+   },
+   {
+    "area": "Takeoff",
+    "check": "Spare thrust all the way to liftoff",
+    "value": "44% near 62 kt",
+    "target": "25%",
+    "result": "PASS",
+    "margin": "+19 points",
+    "confidence": "one run"
+   },
+   {
+    "area": "Takeoff",
+    "check": "Leaves calm water",
+    "value": "573 m, 27 s",
+    "target": "yes",
+    "result": "PASS",
+    "margin": "liftoff 69 kt",
+    "confidence": "one run"
+   },
+   {
+    "area": "Takeoff",
+    "check": "Propeller tip speed at liftoff",
+    "value": "Mach 0.71",
+    "target": "0.80 (est)",
+    "result": "PASS",
+    "margin": "+0.09",
+    "confidence": "high for this diameter and rpm"
+   },
+   {
+    "area": "Takeoff",
+    "check": "Propeller tip above still water",
+    "value": "1.47 m",
+    "target": "0.46 m",
+    "result": "PASS",
+    "margin": "+1.01 m",
+    "confidence": "medium; spray unknown"
+   },
+   {
+    "area": "Electrical",
+    "check": "One generator carries night flight in ice",
+    "value": "122 A",
+    "target": "240 A",
+    "result": "PASS",
+    "margin": "+118 A",
+    "confidence": "low: 6% of watts have data"
+   },
+   {
+    "area": "Electrical",
+    "check": "Batteries run essentials for 2 h, loads 25% higher",
+    "value": "147 min",
+    "target": "120 min",
+    "result": "PASS",
+    "margin": "+27 min",
+    "confidence": "low: 25% of watts have data"
+   },
+   {
+    "area": "Not run",
+    "check": "Spray, waves and bouncing on the water",
+    "value": "",
+    "target": "",
+    "result": "UNKNOWN",
+    "margin": "no whole-aircraft calculation yet",
+    "confidence": "none"
+   },
+   {
+    "area": "Not run",
+    "check": "Flutter of the whole aircraft",
+    "value": "",
+    "target": "",
+    "result": "UNKNOWN",
+    "margin": "no whole-aircraft calculation yet",
+    "confidence": "none"
+   },
+   {
+    "area": "Not run",
+    "check": "Structure of hull, wing and joints at this weight",
+    "value": "",
+    "target": "",
+    "result": "UNKNOWN",
+    "margin": "member 3 sized main parts only; joints, fatigue and corrosion not run",
+    "confidence": "none"
+   },
+   {
+    "area": "Not run",
+    "check": "Icing, noise, stall and spin",
+    "value": "",
+    "target": "",
+    "result": "UNKNOWN",
+    "margin": "no whole-aircraft calculation yet",
+    "confidence": "none"
+   }
+  ],
+  "details": {
+   "balance AP-001": {
+    "loadings": {
+     "empty": {
+      "kg": 5377,
+      "pct": 26.0,
+      "x": 7.57
+     },
+     "crew only": {
+      "kg": 5577,
+      "pct": 20.5,
+      "x": 7.43
+     },
+     "crew, full tanks": {
+      "kg": 7277,
+      "pct": 24.5,
+      "x": 7.53
+     },
+     "cargo in place, trip fuel": {
+      "kg": 6840,
+      "pct": 22.5,
+      "x": 7.48
+     },
+     "cargo in place, low fuel": {
+      "kg": 6247,
+      "pct": 21.1,
+      "x": 7.45
+     },
+     "cargo 1 m further forward, low fuel": {
+      "kg": 6247,
+      "pct": 17.9,
+      "x": 7.37
+     }
+    },
+    "over_weight_limit": [],
+    "tip_limit_pct": 26.6,
+    "load_centre_m": 7.47,
+    "load_centre_may_lie_between_m": [
+     4.64,
+     9.18
+    ]
+   },
+   "balance layout": {
+    "loadings": {
+     "empty": {
+      "kg": 5377,
+      "pct": 19.6,
+      "x": 7.41
+     },
+     "crew only": {
+      "kg": 5577,
+      "pct": 14.4,
+      "x": 7.28
+     },
+     "crew, full tanks": {
+      "kg": 7277,
+      "pct": 19.7,
+      "x": 7.41
+     },
+     "cargo in place, trip fuel": {
+      "kg": 6840,
+      "pct": 18.0,
+      "x": 7.37
+     },
+     "cargo in place, low fuel": {
+      "kg": 6247,
+      "pct": 16.2,
+      "x": 7.33
+     },
+     "cargo 1 m further forward, low fuel": {
+      "kg": 6247,
+      "pct": 13.0,
+      "x": 7.25
+     }
+    },
+    "over_weight_limit": [],
+    "tip_limit_pct": 26.6,
+    "load_centre_m": 7.65,
+    "load_centre_may_lie_between_m": [
+     6.35,
+     10.89
+    ]
+   },
+   "rest_deg": 3.3543247594714414,
+   "name": "New aircraft, IMPROVED",
+   "drag_area_m2": 2.17,
+   "empty_kg": 5377,
+   "empty_share_pct": 62.4,
+   "groups_kg": {
+    "wing": 732,
+    "booms": 226,
+    "tail": 167,
+    "body": 954,
+    "gear": 604,
+    "engines": 442,
+    "propellers": 237,
+    "propulsion_systems": 158,
+    "fuel_system": 39,
+    "nacelles": 119,
+    "floats": 111,
+    "controls": 123,
+    "hydraulics": 42,
+    "instruments": 36,
+    "avionics": 145,
+    "electrical": 299,
+    "furnishings": 150,
+    "air_and_ice": 86,
+    "mooring": 11,
+    "cargo_body": 245,
+    "salt_protection_paint_sealant": 40,
+    "legs_kneeling_ramps": 50,
+    "drag_fixes": 74,
+    "better_flaps": 30
+   },
+   "trip_fuel_with_reserves_kg": 764,
+   "chance": {},
+   "flooding": {
+    "space 1 + space 2": {
+     "deg": 1.7,
+     "hatch_m": 2.39,
+     "inner_door_m": 0.34,
+     "front_wall_of_hold_m": 0.62,
+     "float_ratio": 10.2
+    },
+    "space 2 + space 3": {
+     "deg": -5.3,
+     "hatch_m": 1.71,
+     "inner_door_m": 0.74,
+     "front_wall_of_hold_m": -0.13,
+     "float_ratio": 15.8
+    },
+    "space 3 + space 4": {
+     "deg": 0.4,
+     "hatch_m": 2.1,
+     "inner_door_m": 0.25,
+     "front_wall_of_hold_m": 0.32,
+     "float_ratio": 13.5
+    },
+    "space 4 + space 5": {
+     "deg": 2.6,
+     "hatch_m": 2.32,
+     "inner_door_m": 0.13,
+     "front_wall_of_hold_m": 0.55,
+     "float_ratio": 12.1
+    },
+    "space 5 + space 6": {
+     "deg": 4.4,
+     "hatch_m": 2.43,
+     "inner_door_m": -0.06,
+     "front_wall_of_hold_m": 0.68,
+     "float_ratio": 11.6
+    },
+    "space 6 + space 7": {
+     "deg": 6.2,
+     "hatch_m": 2.49,
+     "inner_door_m": -0.26,
+     "front_wall_of_hold_m": 0.76,
+     "float_ratio": 12.0
+    },
+    "space 7 + space 8": {
+     "deg": 7.5,
+     "hatch_m": 2.63,
+     "inner_door_m": -0.33,
+     "front_wall_of_hold_m": 0.92,
+     "float_ratio": 12.0
+    },
+    "space 8 + ramp space": {
+     "deg": 5.7,
+     "hatch_m": 2.61,
+     "inner_door_m": -0.07,
+     "front_wall_of_hold_m": 0.87,
+     "float_ratio": 10.5
+    },
+    "hold + space 2": {
+     "deg": 1.7,
+     "hatch_m": 2.39,
+     "inner_door_m": 0.34,
+     "front_wall_of_hold_m": 0.62,
+     "float_ratio": 10.2
+    },
+    "hold + space 3": {
+     "deg": 1.6,
+     "hatch_m": 2.34,
+     "inner_door_m": 0.31,
+     "front_wall_of_hold_m": 0.57,
+     "float_ratio": 10.9
+    },
+    "hold + space 4": {
+     "deg": 2.6,
+     "hatch_m": 2.39,
+     "inner_door_m": 0.2,
+     "front_wall_of_hold_m": 0.62,
+     "float_ratio": 11.1
+    },
+    "hold + space 5": {
+     "deg": 3.4,
+     "hatch_m": 2.49,
+     "inner_door_m": 0.18,
+     "front_wall_of_hold_m": 0.74,
+     "float_ratio": 10.6
+    },
+    "hold + space 6": {
+     "deg": 4.3,
+     "hatch_m": 2.49,
+     "inner_door_m": 0.03,
+     "front_wall_of_hold_m": 0.75,
+     "float_ratio": 10.6
+    },
+    "hold + space 7": {
+     "deg": 4.5,
+     "hatch_m": 2.55,
+     "inner_door_m": 0.07,
+     "front_wall_of_hold_m": 0.81,
+     "float_ratio": 10.2
+    },
+    "hold + space 8": {
+     "deg": 5.7,
+     "hatch_m": 2.61,
+     "inner_door_m": -0.08,
+     "front_wall_of_hold_m": 0.88,
+     "float_ratio": 10.3
+    },
+    "hold + ramp space": {
+     "deg": 3.4,
+     "hatch_m": 2.54,
+     "inner_door_m": 0.23,
+     "front_wall_of_hold_m": 0.79,
+     "float_ratio": 10.1
+    }
+   },
+   "stability": {
+    "neutral_pct": 70.673,
+    "rear_pct": 60.673,
+    "front_pct": -11.79,
+    "yaw": 0.114,
+    "rudder_deg": 16.197,
+    "rudder_windmill_deg": 17.953,
+    "at_kt": 68.563,
+    "hull_angle_cruise_deg": -1.52
+   },
+   "float_volume_m3": 1.1,
+   "roll_stiffness_at_rest_m": -1.18,
+   "hull": {
+    "skin_m2": 104.49,
+    "width_m": 2.08,
+    "depth_m": 3.15
+   },
+   "layout_targets_missed": [
+    "ramp no steeper than the target angle (spare degrees): -75.00, target 0.00",
+    "463L pallet with 1.2 m load through the rear opening: -0.14, target 1.20",
+    "spare degrees before the 63 degree tip-over guide: -5.71, target 0.00"
+   ],
+   "hold": {
+    "length_m": 9.45,
+    "clear_width_m": 1.31,
+    "standing_room_m": 1.7,
+    "tallest_load_through_ramp_m": {
+     "463L pallet, 2.24 m wide": 0,
+     "1.60 m wide": 0,
+     "Euro pallet, 0.80 m wide": 0.14
+    }
+   },
+   "track_m": 3.7054135003703377,
+   "nose_cut_m": 1.1,
+   "wheel_x_m": 8.357288275999847,
+   "takeoff_member6_rule": {
+    "least_spare": 26.58046314353344,
+    "run_m": 751.2056879586464
+   }
+  }
+ },
+ "RADICAL": {
+  "params": {
+   "name": "New aircraft, RADICAL",
+   "takeoff_kg": 8618,
+   "cargo_kg": 500,
+   "range_nm": 200,
+   "people_kg": 200,
+   "span_m": 25.0,
+   "wing_area_m2": 61.0,
+   "braced": true,
+   "wing_shift_m": 0.4,
+   "wing_angle_extra_deg": 4,
+   "hull_width_factor": 1.0,
+   "hull_depth_factor": 1.0,
+   "wing_height_factor": 1.0378,
+   "stern": "concept",
+   "planing_beam_m": 2.5,
+   "nose_cut_m": 1.3,
+   "rear_opening": "above the floor",
+   "sill_lip_m": 0.1,
+   "side_door_height_m": 1.22,
+   "load_centre_m": "auto",
+   "tail_factor": 0.8,
+   "engine": "PT6A-60A",
+   "propeller_m": 2.69,
+   "blades": 5,
+   "propeller_rpm": 1700,
+   "engine_forward_m": 0.0,
+   "ramp": true,
+   "retracting_floats": true,
+   "load": "three Euro pallets in a row",
+   "standing_room_m": 1.7,
+   "drag_area_m2": 2.1,
+   "cruise_kt": 130,
+   "fuel_capacity_kg": 1700,
+   "hull_drag_factor": 1.15,
+   "propeller_quality": 0.7,
+   "climb_propeller_quality": 0.74,
+   "clmax_takeoff": 2.2,
+   "friction_scaling": 0.0,
+   "growth": 0.05,
+   "generator_a": 300,
+   "extra_batteries": 1,
+   "hull_step_m": 8.016,
+   "case": "RADICAL",
+   "cl5": 1.41
+  },
+  "empty_kg": 4920,
+  "drag_m2": 1.82,
+  "groups_kg": {
+   "wing": 569.5,
+   "booms": 187.9,
+   "tail": 129.7,
+   "body": 706.0,
+   "gear": 604.4,
+   "engines": 442.0,
+   "propellers": 237.1,
+   "propulsion_systems": 158.1,
+   "fuel_system": 38.6,
+   "nacelles": 101.4,
+   "floats": 94.0,
+   "controls": 122.6,
+   "hydraulics": 42.0,
+   "instruments": 36.0,
+   "avionics": 145.3,
+   "electrical": 299.5,
+   "furnishings": 150.0,
+   "air_and_ice": 86.0,
+   "mooring": 11.0,
+   "cargo_body": 210.4,
+   "salt_protection_paint_sealant": 40.0,
+   "legs_kneeling_ramps": 50.0,
+   "drag_fixes": 194.0,
+   "better_flaps": 30.0
+  },
+  "formulas_kg": {
+   "wing": 698.0,
+   "booms": 244.9,
+   "tail": 155.1,
+   "body": 654.1
+  },
+  "loads_kg": {
+   "wing": 441.1,
+   "booms": 130.9,
+   "tail": 104.3,
+   "body": 758.0
+  },
+  "checks": [
+   {
+    "area": "Weight",
+    "check": "Takeoff weight for 500 kg over 200 nm",
+    "value": "6,320 kg",
+    "target": "8,618 kg or less",
+    "result": "PASS",
+    "margin": "+2,298 kg",
+    "confidence": "one run; low"
+   },
+   {
+    "area": "Range",
+    "check": "Longest trip with 500 kg and full reserves",
+    "value": "1453 nm",
+    "target": "200 nm",
+    "result": "PASS",
+    "margin": "+1253 nm",
+    "confidence": "low"
+   },
+   {
+    "area": "Cargo",
+    "check": "Most cargo over 200 nm",
+    "value": "2,708 kg",
+    "target": "500 kg",
+    "result": "PASS",
+    "margin": "+2,208 kg",
+    "confidence": "low"
+   },
+   {
+    "area": "Cargo",
+    "check": "Same trip at the heavy end of the weight range",
+    "value": "1,701 kg",
+    "target": "500 kg",
+    "result": "PASS",
+    "margin": "the threshold member 5 proposes",
+    "confidence": "low"
+   },
+   {
+    "area": "Cargo",
+    "check": "Original goal: most cargo over 600 nm (GOAL-4)",
+    "value": "1,979 kg",
+    "target": "1,000 kg",
+    "result": "PASS",
+    "margin": "+979 kg",
+    "confidence": "low"
+   },
+   {
+    "area": "Cargo",
+    "check": "Fuel for the trip fits the tanks",
+    "value": "700 kg",
+    "target": "1,700 kg",
+    "result": "PASS",
+    "margin": "+1,000 kg",
+    "confidence": "medium"
+   },
+   {
+    "area": "Layout",
+    "check": "People, load, wheels and doors fit (AP-006 list)",
+    "value": "21 of 21 checks",
+    "target": "all",
+    "result": "PASS",
+    "margin": "tightest wheels beside the load +0.004 m",
+    "confidence": "low: member 1's own list, not a 3D model"
+   },
+   {
+    "area": "Layout",
+    "check": "Loose 15 degree ramp, aircraft kneeling",
+    "value": "3.6 m (no ramp built in)",
+    "target": "4.0 m (est)",
+    "result": "PASS",
+    "margin": "standing it would be 6.2 m",
+    "confidence": "low: kneeling legs not drawn"
+   },
+   {
+    "area": "Layout",
+    "check": "Tallest load through the rear, three Euro pallets in a row",
+    "value": "1.30 m",
+    "target": "1.20 m",
+    "result": "PASS",
+    "margin": "+0.10",
+    "confidence": "low: cover structure not drawn"
+   },
+   {
+    "area": "Layout",
+    "check": "main tyre rating over static load",
+    "value": "1.04",
+    "target": "1.00",
+    "result": "PASS",
+    "margin": "+0.04",
+    "confidence": "medium"
+   },
+   {
+    "area": "Layout",
+    "check": "nose tyre rating over static load",
+    "value": "1.23",
+    "target": "1.00",
+    "result": "PASS",
+    "margin": "+0.23",
+    "confidence": "medium"
+   },
+   {
+    "area": "Layout",
+    "check": "Main wheels wide enough not to tip sideways",
+    "value": "must stand 3.8 m apart; hull is 2.1 m wide",
+    "target": "63 deg guide",
+    "result": "MISS",
+    "margin": "no leg drawn that reaches it",
+    "confidence": "medium"
+   },
+   {
+    "area": "Layout",
+    "check": "engine and firewall ahead of the front spar",
+    "value": "0.00",
+    "target": "0.00",
+    "result": "PASS",
+    "margin": "+0.00",
+    "confidence": "medium"
+   },
+   {
+    "area": "Balance",
+    "check": "Every loading inside the limits, AP-001's part positions slid with the wing",
+    "value": "17.8 to 25.7% chord",
+    "target": "12 to 27%",
+    "result": "PASS",
+    "margin": "front +5.8 (cargo 1 m further forward, low fuel), rear +0.8 (empty)",
+    "confidence": "low: positions good to about 4 points"
+   },
+   {
+    "area": "Balance",
+    "check": "Every loading inside the limits, this hull's own layout",
+    "value": "13.4 to 20.0% chord",
+    "target": "12 to 27%",
+    "result": "PASS",
+    "margin": "front +1.4 (cargo 1 m further forward, low fuel), rear +6.5 (crew, full tanks)",
+    "confidence": "low: positions good to about 4 points"
+   },
+   {
+    "area": "Stability",
+    "check": "Rear balance point ahead of the neutral point",
+    "value": "45% chord",
+    "target": "10% or more",
+    "result": "PASS",
+    "margin": "+35 points",
+    "confidence": "medium: AVL plus a recalled hull formula"
+   },
+   {
+    "area": "Stability",
+    "check": "Points straight into the wind (yaw)",
+    "value": "0.114 per rad",
+    "target": "above 0.05 (est)",
+    "result": "PASS",
+    "margin": "+0.064",
+    "confidence": "low"
+   },
+   {
+    "area": "Engine out",
+    "check": "Rudder needed at 69 kt, propeller feathered / not",
+    "value": "16 / 18 deg",
+    "target": "20 deg of 25",
+    "result": "PASS",
+    "margin": "+2 deg",
+    "confidence": "medium"
+   },
+   {
+    "area": "Engine out",
+    "check": "Climb on one engine, 15 C at sea level (AC-4)",
+    "value": "3.2% (4.3% with a better propeller)",
+    "target": "2.0%",
+    "result": "PASS",
+    "margin": "+1.2 points",
+    "confidence": "one run; hot day not run"
+   },
+   {
+    "area": "Floating",
+    "check": "Reserve buoyancy (AC-5)",
+    "value": "555%",
+    "target": "80%",
+    "result": "PASS",
+    "margin": "+475 points",
+    "confidence": "high for this shape"
+   },
+   {
+    "area": "Floating",
+    "check": "Deepest point in fresh water, and rest angle",
+    "value": "0.78 m at the balance point, +2.9 deg",
+    "target": "none set",
+    "result": "UNKNOWN",
+    "margin": "",
+    "confidence": "medium"
+   },
+   {
+    "area": "Floating",
+    "check": "Lowest edge of the rear opening above still water",
+    "value": "0.37 m (if it floated level: 0.68)",
+    "target": "0.30 m",
+    "result": "PASS",
+    "margin": "+0.07 m",
+    "confidence": "medium"
+   },
+   {
+    "area": "Floating",
+    "check": "Hold floor at the inner door above still water",
+    "value": "0.28 m",
+    "target": "0.15 m",
+    "result": "PASS",
+    "margin": "+0.13 m",
+    "confidence": "medium"
+   },
+   {
+    "area": "Floating",
+    "check": "Side float strength against tipping",
+    "value": "10.1 times",
+    "target": "1.5 (recalled)",
+    "result": "PASS",
+    "margin": "+8.6",
+    "confidence": "low"
+   },
+   {
+    "area": "Flooding",
+    "check": "Two neighbouring spaces flooded: finds a floating position",
+    "value": "16 of 16 pairs",
+    "target": "all",
+    "result": "PASS",
+    "margin": "worst angle +7 deg",
+    "confidence": "medium: calm water, sealed doors"
+   },
+   {
+    "area": "Flooding",
+    "check": "Roof hatch stays dry (AC-14)",
+    "value": "1.77 m in pairs that float",
+    "target": "0.30 m",
+    "result": "PASS",
+    "margin": "+1.47 m (space 2 + space 3)",
+    "confidence": "medium"
+   },
+   {
+    "area": "Flooding",
+    "check": "Side float still holds it upright",
+    "value": "10.1 times",
+    "target": "1.0",
+    "result": "PASS",
+    "margin": "space 8 + ramp space",
+    "confidence": "low"
+   },
+   {
+    "area": "Takeoff",
+    "check": "Spare thrust at the hump (P9)",
+    "value": "56%",
+    "target": "25%",
+    "result": "PASS",
+    "margin": "+31 points",
+    "confidence": "medium: one tank-tested hull"
+   },
+   {
+    "area": "Takeoff",
+    "check": "Spare thrust all the way to liftoff",
+    "value": "46% near 62 kt",
+    "target": "25%",
+    "result": "PASS",
+    "margin": "+21 points",
+    "confidence": "one run"
+   },
+   {
+    "area": "Takeoff",
+    "check": "Leaves calm water",
+    "value": "563 m, 27 s",
+    "target": "yes",
+    "result": "PASS",
+    "margin": "liftoff 69 kt",
+    "confidence": "one run"
+   },
+   {
+    "area": "Takeoff",
+    "check": "Propeller tip speed at liftoff",
+    "value": "Mach 0.71",
+    "target": "0.80 (est)",
+    "result": "PASS",
+    "margin": "+0.09",
+    "confidence": "high for this diameter and rpm"
+   },
+   {
+    "area": "Takeoff",
+    "check": "Propeller tip above still water",
+    "value": "1.46 m",
+    "target": "0.46 m",
+    "result": "PASS",
+    "margin": "+1.00 m",
+    "confidence": "medium; spray unknown"
+   },
+   {
+    "area": "Electrical",
+    "check": "One generator carries night flight in ice",
+    "value": "122 A",
+    "target": "240 A",
+    "result": "PASS",
+    "margin": "+118 A",
+    "confidence": "low: 6% of watts have data"
+   },
+   {
+    "area": "Electrical",
+    "check": "Batteries run essentials for 2 h, loads 25% higher",
+    "value": "147 min",
+    "target": "120 min",
+    "result": "PASS",
+    "margin": "+27 min",
+    "confidence": "low: 25% of watts have data"
+   },
+   {
+    "area": "Not run",
+    "check": "Spray, waves and bouncing on the water",
+    "value": "",
+    "target": "",
+    "result": "UNKNOWN",
+    "margin": "no whole-aircraft calculation yet",
+    "confidence": "none"
+   },
+   {
+    "area": "Not run",
+    "check": "Flutter of the whole aircraft",
+    "value": "",
+    "target": "",
+    "result": "UNKNOWN",
+    "margin": "no whole-aircraft calculation yet",
+    "confidence": "none"
+   },
+   {
+    "area": "Not run",
+    "check": "Structure of hull, wing and joints at this weight",
+    "value": "",
+    "target": "",
+    "result": "UNKNOWN",
+    "margin": "member 3 sized main parts only; joints, fatigue and corrosion not run",
+    "confidence": "none"
+   },
+   {
+    "area": "Not run",
+    "check": "Icing, noise, stall and spin",
+    "value": "",
+    "target": "",
+    "result": "UNKNOWN",
+    "margin": "no whole-aircraft calculation yet",
+    "confidence": "none"
+   }
+  ],
+  "details": {
+   "balance AP-001": {
+    "loadings": {
+     "empty": {
+      "kg": 4920,
+      "pct": 25.7,
+      "x": 7.36
+     },
+     "crew only": {
+      "kg": 5120,
+      "pct": 20.1,
+      "x": 7.22
+     },
+     "crew, full tanks": {
+      "kg": 6820,
+      "pct": 24.4,
+      "x": 7.33
+     },
+     "cargo in place, trip fuel": {
+      "kg": 6320,
+      "pct": 22.6,
+      "x": 7.28
+     },
+     "cargo in place, low fuel": {
+      "kg": 5790,
+      "pct": 21.2,
+      "x": 7.25
+     },
+     "cargo 1 m further forward, low fuel": {
+      "kg": 5790,
+      "pct": 17.8,
+      "x": 7.16
+     }
+    },
+    "over_weight_limit": [],
+    "tip_limit_pct": 26.5,
+    "load_centre_m": 7.41,
+    "load_centre_may_lie_between_m": [
+     4.75,
+     8.92
+    ]
+   },
+   "balance layout": {
+    "loadings": {
+     "empty": {
+      "kg": 4920,
+      "pct": 19.6,
+      "x": 7.21
+     },
+     "crew only": {
+      "kg": 5120,
+      "pct": 14.2,
+      "x": 7.08
+     },
+     "crew, full tanks": {
+      "kg": 6820,
+      "pct": 20.0,
+      "x": 7.22
+     },
+     "cargo in place, trip fuel": {
+      "kg": 6320,
+      "pct": 18.6,
+      "x": 7.19
+     },
+     "cargo in place, low fuel": {
+      "kg": 5790,
+      "pct": 16.9,
+      "x": 7.14
+     },
+     "cargo 1 m further forward, low fuel": {
+      "kg": 5790,
+      "pct": 13.4,
+      "x": 7.06
+     }
+    },
+    "over_weight_limit": [],
+    "tip_limit_pct": 26.5,
+    "load_centre_m": 7.65,
+    "load_centre_may_lie_between_m": [
+     6.24,
+     10.41
+    ]
+   },
+   "rest_deg": 2.8702644885853337,
+   "name": "New aircraft, RADICAL",
+   "drag_area_m2": 1.82,
+   "empty_kg": 4920,
+   "empty_share_pct": 57.1,
+   "groups_kg": {
+    "wing": 570,
+    "booms": 188,
+    "tail": 130,
+    "body": 706,
+    "gear": 604,
+    "engines": 442,
+    "propellers": 237,
+    "propulsion_systems": 158,
+    "fuel_system": 39,
+    "nacelles": 101,
+    "floats": 94,
+    "controls": 123,
+    "hydraulics": 42,
+    "instruments": 36,
+    "avionics": 145,
+    "electrical": 299,
+    "furnishings": 150,
+    "air_and_ice": 86,
+    "mooring": 11,
+    "cargo_body": 210,
+    "salt_protection_paint_sealant": 40,
+    "legs_kneeling_ramps": 50,
+    "drag_fixes": 194,
+    "better_flaps": 30
+   },
+   "trip_fuel_with_reserves_kg": 700,
+   "chance": {},
+   "flooding": {
+    "space 1 + space 2": {
+     "deg": 0.8,
+     "hatch_m": 2.33,
+     "inner_door_m": 0.41,
+     "front_wall_of_hold_m": 0.55,
+     "float_ratio": 10.3
+    },
+    "space 2 + space 3": {
+     "deg": -5.2,
+     "hatch_m": 1.77,
+     "inner_door_m": 0.78,
+     "front_wall_of_hold_m": -0.07,
+     "float_ratio": 14.2
+    },
+    "space 3 + space 4": {
+     "deg": 0.0,
+     "hatch_m": 2.1,
+     "inner_door_m": 0.31,
+     "front_wall_of_hold_m": 0.31,
+     "float_ratio": 13.2
+    },
+    "space 4 + space 5": {
+     "deg": 1.9,
+     "hatch_m": 2.25,
+     "inner_door_m": 0.16,
+     "front_wall_of_hold_m": 0.47,
+     "float_ratio": 12.5
+    },
+    "space 5 + space 6": {
+     "deg": 3.8,
+     "hatch_m": 2.39,
+     "inner_door_m": 0.01,
+     "front_wall_of_hold_m": 0.64,
+     "float_ratio": 11.5
+    },
+    "space 6 + space 7": {
+     "deg": 5.5,
+     "hatch_m": 2.46,
+     "inner_door_m": -0.18,
+     "front_wall_of_hold_m": 0.73,
+     "float_ratio": 11.3
+    },
+    "space 7 + space 8": {
+     "deg": 7.1,
+     "hatch_m": 2.59,
+     "inner_door_m": -0.3,
+     "front_wall_of_hold_m": 0.88,
+     "float_ratio": 11.9
+    },
+    "space 8 + ramp space": {
+     "deg": 5.1,
+     "hatch_m": 2.57,
+     "inner_door_m": -0.01,
+     "front_wall_of_hold_m": 0.83,
+     "float_ratio": 10.1
+    },
+    "hold + space 2": {
+     "deg": 0.8,
+     "hatch_m": 2.33,
+     "inner_door_m": 0.41,
+     "front_wall_of_hold_m": 0.55,
+     "float_ratio": 10.3
+    },
+    "hold + space 3": {
+     "deg": 1.4,
+     "hatch_m": 2.36,
+     "inner_door_m": 0.35,
+     "front_wall_of_hold_m": 0.58,
+     "float_ratio": 10.6
+    },
+    "hold + space 4": {
+     "deg": 1.9,
+     "hatch_m": 2.33,
+     "inner_door_m": 0.25,
+     "front_wall_of_hold_m": 0.56,
+     "float_ratio": 11.2
+    },
+    "hold + space 5": {
+     "deg": 2.9,
+     "hatch_m": 2.45,
+     "inner_door_m": 0.21,
+     "front_wall_of_hold_m": 0.69,
+     "float_ratio": 10.6
+    },
+    "hold + space 6": {
+     "deg": 3.7,
+     "hatch_m": 2.47,
+     "inner_door_m": 0.11,
+     "front_wall_of_hold_m": 0.72,
+     "float_ratio": 10.4
+    },
+    "hold + space 7": {
+     "deg": 4.0,
+     "hatch_m": 2.52,
+     "inner_door_m": 0.11,
+     "front_wall_of_hold_m": 0.77,
+     "float_ratio": 10.1
+    },
+    "hold + space 8": {
+     "deg": 5.0,
+     "hatch_m": 2.57,
+     "inner_door_m": -0.0,
+     "front_wall_of_hold_m": 0.83,
+     "float_ratio": 10.1
+    },
+    "hold + ramp space": {
+     "deg": 2.9,
+     "hatch_m": 2.52,
+     "inner_door_m": 0.28,
+     "front_wall_of_hold_m": 0.75,
+     "float_ratio": 10.1
+    }
+   },
+   "stability": {
+    "neutral_pct": 70.563,
+    "rear_pct": 60.563,
+    "front_pct": -11.839,
+    "yaw": 0.114,
+    "rudder_deg": 16.197,
+    "rudder_windmill_deg": 17.953,
+    "at_kt": 68.563,
+    "hull_angle_cruise_deg": -1.52
+   },
+   "float_volume_m3": 1.1,
+   "roll_stiffness_at_rest_m": -1.18,
+   "hull": {
+    "skin_m2": 104.49,
+    "width_m": 2.08,
+    "depth_m": 3.15
+   },
+   "layout_targets_missed": [
+    "ramp no steeper than the target angle (spare degrees): -75.00, target 0.00",
+    "463L pallet with 1.2 m load through the rear opening: -0.14, target 1.20",
+    "spare degrees before the 63 degree tip-over guide: -5.84, target 0.00"
+   ],
+   "hold": {
+    "length_m": 9.45,
+    "clear_width_m": 1.31,
+    "standing_room_m": 1.7,
+    "tallest_load_through_ramp_m": {
+     "463L pallet, 2.24 m wide": 0,
+     "1.60 m wide": 0,
+     "Euro pallet, 0.80 m wide": 0.14
+    }
+   },
+   "track_m": 3.762323016911539,
+   "nose_cut_m": 1.3,
+   "wheel_x_m": 8.157288275999846,
+   "takeoff_member6_rule": {
+    "least_spare": 28.253771286660513,
+    "run_m": 731.3937751992707
+   }
+  }
+ }
+}

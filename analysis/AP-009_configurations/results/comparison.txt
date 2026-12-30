@@ -1,0 +1,124 @@
+NACA rule: length squared x width = 330 m3 at 8,618 kg in fresh water. Concept as drawn 505 m3.
+
+ALL AT 8,618 KG, same engines (2 x 783 kW). Cargo in kg after full reserves, 130 kt, 10 kt headwind
+layout                                          empty  drag   100   200   300   400   600   200*  600*  spare  climb liftoff    run
+as drawn                                         7222  2.43   514   300    88  -121  -534    236  -663    11%   1.8%    74kt  1138m
+twin boom, rear ramp                             6359  2.11  1428  1231  1037   844   464   1176   351    25%   3.0%    74kt   864m
+single body, rear ramp                           6113  1.93  1691  1501  1313  1126   758   1451   654    26%   3.2%    74kt   850m
+single body, side door                           5993  1.72  1831  1648  1467  1288   933   1603   841    27%   3.5%    74kt   834m
+single body, nose door                           6153  1.83  1661  1475  1290  1107   745   1427   648    27%   3.4%    74kt   842m
+single body, H-tail, rear ramp                   6130  1.95  1672  1481  1292  1104   735   1430   630    26%   3.2%    74kt   852m
+single body, H-tail, side door                   6010  1.74  1812  1628  1446  1266   910   1583   817    27%   3.5%    74kt   836m
+twin boom, side door, no ramp                    6239  1.90  1568  1379  1191  1006   639   1329   538    26%   3.3%    74kt   847m
+twin boom, ramp, sponsons                        6344  2.18  1436  1237  1040   845   459   1180   342    25%   2.9%    74kt   870m
+twin boom, ramp, fixed tip floats                6326  2.21  1452  1252  1054   858   471   1194   353    25%   2.9%    74kt   872m
+twin boom, ramp, push-pull engines               6437  2.03  1348  1151   956   763   382   1097   270    26%   3.2%    74kt   858m
+single body, side door, blown flaps              6000  1.50  1832  1652  1474  1298   952   1613   872    26%   3.3%    73kt   838m
+single body, side door, electric fans            6149  1.38  1689  1512  1336  1163   821   1476   748    28%   3.3%    74kt   829m
+box wing, side door                              6317  1.69  1538  1365  1193  1023   686   1321   595    27%   5.0%    74kt   832m
+single body, side door, hydrofoils               6140  1.76  1681  1497  1314  1134   777   1451   683    27%   3.5%    74kt   837m
+* = drag 20% higher, the average shortfall of the drag sum on five real landplanes (checks.txt)
+
+CONVERTED CERTIFIED AIRCRAFT (weights from makers' figures, float weight scaled from the Twin Otter's 708 kg)
+Twin Otter 300-G on amphibious floats (real)     3888  2.46  1076   914   754   595   282   at 5,670 kg
+SkyCourier on amphibious floats (imagined)       6166  2.86  1505  1268  1034   802   347   at 8,618 kg
+
+DIFFERENCES FROM THE FITTED TWIN-BOOM AIRCRAFT, 10% / middle / 90% of 400 mixes. Every rate moves together in all layouts.
+                                                    empty weight, kg           drag area, m2     cargo at 200 nm, kg              600 nm, kg
+as drawn                                          +863    +863    +863   +0.26   +0.32   +0.38    -938    -931    -923   -1011    -997    -980
+single body, rear ramp                            -397    -276    -190   -0.22   -0.19   -0.16    +216    +301    +420    +239    +326    +451
+single body, side door                            -519    -397    -303   -0.45   -0.39   -0.33    +353    +447    +573    +407    +501    +624
+single body, nose door                            -365    -234    -142   -0.33   -0.29   -0.25    +179    +272    +404    +218    +311    +443
+single body, H-tail, rear ramp                    -381    -260    -172   -0.20   -0.16   -0.14    +194    +281    +401    +217    +301    +428
+single body, H-tail, side door                    -504    -378    -282   -0.43   -0.37   -0.31    +331    +427    +550    +380    +479    +601
+twin boom, side door, no ramp                     -147    -120     -92   -0.25   -0.20   -0.14    +119    +146    +173    +144    +172    +203
+twin boom, ramp, sponsons                          -33     -10     +16   +0.06   +0.08   +0.12     -28      -0     +22     -42     -11     +12
+twin boom, ramp, fixed tip floats                  -34     -34     -34   +0.10   +0.10   +0.10     +20     +21     +21      +6      +7      +8
+twin boom, ramp, push-pull engines                 +65     +83    +105   -0.08   -0.08   -0.08    -107     -85     -68    -109     -87     -70
+single body, side door, blown flaps               -511    -381    -255   -0.69   -0.63   -0.56    +319    +440    +574    +387    +510    +642
+single body, side door, electric fans             -352    -213     -58   -0.81   -0.74   -0.68    +130    +286    +423    +208    +366    +503
+box wing, side door                               -325     +26    +419   -0.48   -0.43   -0.36    -340     +65    +418    -254    +154    +505
+single body, side door, hydrofoils                -366    -239    -115   -0.41   -0.36   -0.29    +165    +283    +415    +214    +335    +468
+
+TAKEOFF WEIGHT NEEDED, KG. 8,618 kg is the limit for the small-aircraft rules. Drag as summed / drag 20% higher. Last column: 20% drag and 5% more empty weight (est) for airline-type rules
+                                                  500 kg 200 nm    500 kg 300 nm   1000 kg 200 nm   1000 kg 300 nm   1000 kg 600 nm   1000/600, Part 25
+as drawn                                          8,906 / 9,077    9,506 / 9,739  10,449 / 10,631  11,125 / 11,375  13,566 / 14,110              16,201
+twin boom, rear ramp                              6,117 / 6,241    6,534 / 6,702    8,002 / 8,145    8,515 / 8,700  10,133 / 10,535              11,923
+twin boom, side door, no ramp                     5,783 / 5,887    6,158 / 6,301    7,619 / 7,743    8,088 / 8,258    9,627 / 9,936              11,135
+single body, rear ramp                            5,580 / 5,683    5,935 / 6,076    7,351 / 7,470    7,791 / 7,953    9,264 / 9,554              10,545
+single body, side door                            5,269 / 5,355    5,587 / 5,704    6,994 / 7,096    7,394 / 7,533    8,794 / 9,044               9,926
+single body, side door, blown flaps               5,262 / 5,338    5,573 / 5,676    6,986 / 7,075    7,378 / 7,498    8,745 / 8,958               9,827
+single body, side door, electric fans             5,504 / 5,579    5,835 / 5,937    7,292 / 7,379    7,707 / 7,825    9,105 / 9,312              10,260
+box wing, side door                               5,726 / 5,824    6,080 / 6,214    7,614 / 7,729    8,061 / 8,218    9,522 / 9,804              11,028
+
+WHERE THE FITTED TWIN BOOM'S SAVING COMES FROM, one step after another: empty kg, drag m2
+  as drawn                                        7,222  2.43
+  hull 2.10 m wide, 2.65 m deep, 14.0 m long      6,539  2.00   (-683 kg, -0.44 m2)
+  struts under the wing                           6,300  2.13   (-239 kg, +0.13 m2)
+  span 25 m, 5-blade 3.0 m propellers             6,359  2.11   (+60 kg, -0.02 m2)
+
+COST OF A WIDER HOLD for a 2.24 m military pallet: hull 2.95 m wide, 2.95 m deep
+  twin boom, rear ramp                             +504 kg +0.28 m2
+  single body, side door                           +521 kg +0.19 m2
+
+PREDICTED MEASUREMENT: hull, booms and tail only, no wing or engines, two rear ends on one 1:8 front
+  drag ratio, single body with side door / twin boom with ramp: 0.65 (0.62 to 0.69). Force gap at 25 m/s about 2.4 N out of 6.9 N, before a model-size correction
+
+TWIN-BOOM AND SIDE-DOOR GROUPS, KG (before 5% growth)
+  wing                            1264    1152    1152    1152
+  tail                             296     274     274     274
+  engines                          442     442     442     442
+  propellers                       300     258     258     258
+  propulsion_systems               158     158     158     158
+  fuel_system                       39      39      39      39
+  controls                         123     123     123     123
+  instruments                       36      36      36      36
+  electrical                       291     291     291     291
+  avionics                         145     145     145     145
+  hydraulics                        72      72      72      72
+  furnishings                      315     241     241     241
+  air_and_ice                      211     176     176     176
+  body                            1425     998     998     998
+  cargo_body                       363     254     254     140
+  gear                             639     639     639     639
+  nacelles                         149     149     149     149
+  floats                           136     136     136     136
+  mooring                           36      36      36      36
+  booms                            398     398       0       0
+  salt_protection                   40      40      40      40
+  tail_cone                          0       0     163     163
+  wing drag, m2                   0.52    0.52    0.52    0.52
+  tail drag, m2                   0.23    0.21    0.21    0.21
+  body drag, m2                   0.61    0.42    0.44    0.44
+  rear_opening drag, m2           0.39    0.19    0.19    0.00
+  booms drag, m2                  0.19    0.19    0.00    0.00
+  nacelles drag, m2               0.14    0.14    0.14    0.14
+  struts drag, m2                 0.00    0.12    0.12    0.12
+  fixed drag, m2                  0.03    0.03    0.03    0.03
+  windscreen drag, m2             0.05    0.05    0.05    0.05
+  wheel_wells drag, m2            0.05    0.05    0.05    0.05
+  gaps_and_junctions drag, m2     0.22    0.19    0.18    0.16
+
+LONGEST STIFF BOX THAT TURNS THROUGH A SIDE DOOR into a hold 1.6 m wide (corner formula, a safe-side answer)
+  box 0.1 m wide: 1.4 m door 4.0 m, 1.8 m door 4.6 m, 2.2 m door 5.2 m
+  box 0.4 m wide: 1.4 m door 3.4 m, 1.8 m door 4.0 m, 2.2 m door 4.5 m
+  box 0.6 m wide: 1.4 m door 3.0 m, 1.8 m door 3.6 m, 2.2 m door 4.1 m
+  box 0.8 m wide: 1.4 m door 2.6 m, 1.8 m door 3.2 m, 2.2 m door 3.7 m
+
+SCORES (our judgement, 0 to 5) times weights. Cargo score = middle cargo at 200 nm / 400, held to 0-5
+                                               as weighted  character 0%  character 30%
+single body, H-tail, side door                        3.76          3.90           3.48
+single body, side door                                3.73          3.97           3.23
+single body, H-tail, rear ramp                        3.52          3.57           3.40
+twin boom, side door, no ramp                         3.50          3.39           3.72
+twin boom, ramp, sponsons                             3.50          3.44           3.61
+twin boom, rear ramp                                  3.46          3.29           3.80
+single body, rear ramp                                3.43          3.59           3.11
+single body, side door, blown flaps                   3.19          3.38           2.82
+twin boom, ramp, push-pull engines                    3.18          3.26           3.03
+converted freighter on floats                         3.04          3.32           2.47
+single body, nose door                                2.85          3.06           2.44
+single body, side door, electric fans                 2.74          2.93           2.35
+single body, side door, hydrofoils                    2.57          2.69           2.33
+box wing, side door                                   2.37          2.58           1.96
+Share of 4,000 random sets of weights that each layout wins: single body, side door 30%, twin boom, rear ramp 22%, single body, H-tail, side door 21%, twin boom, side door, no ramp 15%, twin boom, ramp, sponsons 11%, single body, H-tail, rear ramp 1%, single body, rear ramp 0%

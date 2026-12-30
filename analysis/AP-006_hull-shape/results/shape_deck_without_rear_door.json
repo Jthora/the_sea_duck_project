@@ -1,0 +1,25 @@
+{
+ "name": "deck_without_rear_door",
+ "options": {
+  "load": "three Euro pallets",
+  "side": 0.85,
+  "stand": 1.7,
+  "stern": "deck",
+  "end": 0.12,
+  "narrow": null,
+  "plain": true
+ },
+ "variables": [
+  4.2,
+  1.008,
+  1.009,
+  7.883,
+  12.703,
+  8.969,
+  13.315,
+  1.334,
+  2.613,
+  5.034,
+  2.872
+ ]
+}

@@ -7,16 +7,16 @@ This stage ends with a digital aircraft that balances, floats and meets its miss
 | Step | What we will have | How we know it is done | State |
 |---|---|---|---|
 | 1. Workspace | Tested tools and an easy way in | Every tool passes its check, and a newcomer can run the calculator | Done |
-| 2. Concept shape | A resizable outer shape | The hull volume matches a hand sum, and one number rescales the aircraft | Done |
+| 2. Concept shape | A resizable outer shape | The hull volume matches a hand sum, and one number rescales the aircraft | Done for the concept. **Reopened** to draw the slimmer hull |
 | 3. Weight and range ([AP-001](../analysis/AP-001_empty-weight/README.md)) | Empty weight added up part by part | Three real aircraft predicted within 3 percentage points | **Missed.** Errors were -4.7, -0.6 and up to -8.0 points. Next: calculate hull, wing and wheels from real parts |
 | 4. Hull and takeoff ([AP-002](../analysis/AP-002_hull-and-takeoff/README.md)) | Our water-drag method compared with a 1934 tank test | Every difference is plotted and explained | First result. The formulas fail near takeoff speed, so we use the tank data |
 | 5. Working layout | Hold, ramp, doors, engines, gear and people inside the shape | It still fits when resized, because people and engines keep their real size | First version fits. The ramp misses three targets |
 | 6. Balance and floating ([AP-005](../analysis/AP-005_closure/README.md)) | Safe loading limits, including two flooded compartments | Requirements AC-5 and AC-6 are met on paper | Balances on paper. The concept floats about 9° tail-down, and two flooding cases fail |
 | 7. Stability and flutter ([AP-003](../analysis/AP-003_stability-and-loads/README.md)) | First tail size and boom stiffness | A published flutter test is reproduced before we study our own shape | Stable on paper. No published flutter test reproduced yet |
 | 8. Published structure tests | Strength calculations compared with old panel and beam tests | Predictions saved first; misses published | Open. A printed joint trial can follow if it becomes affordable |
-| 9. Virtual test laboratory | Old towing-tank and wind-tunnel tests rebuilt as calculations that run with one command | At least two hull tests and two others, with safe ranges stated | Approved, starting after the airframe group |
+| 9. Virtual test laboratory | Old towing-tank and wind-tunnel tests rebuilt as calculations that run with one command | At least two hull tests and two others, with safe ranges stated | Running |
 
-No design we have tried does the full mission. The [credibility summary](research/credibility-think-tank/README.md) gives a 12-step path to a design that an outside engineer could confirm.
+No design we have tried does the full mission. The [airframe summary](research/airframe-think-tank/README.md) proposes the next shape and a smaller first mission. The [credibility summary](research/credibility-think-tank/README.md) gives a 12-step path to a design that an outside engineer could confirm.
 
 Steps 3 and 4 give possible partners something to repeat. The [funding study](research/funding/README.md) explains why that matters.
 

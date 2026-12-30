@@ -1,0 +1,11 @@
+{
+ "name": "Best candidate, version 1: 500 kg over 200 nm",
+ "about": "Found with sweep.py, then adjusted by hand. Keys left out keep the value in concept.json. Every shape value is a proposal to test.",
+ "cargo_kg": 500, "range_nm": 200,
+ "span_m": 25.0, "wing_area_m2": 61.0, "braced": true, "wing_shift_m": 0.4, "wing_angle_extra_deg": 4,
+ "hull_width_factor": 0.85, "hull_depth_factor": 1.15, "wing_height_factor": 1.15, "nose_cut_m": 0.6, "stern": "long low",
+ "rear_opening": "above the floor", "sill_lip_m": 0.10, "side_door_height_m": 1.22, "standing_room_m": 1.70,
+ "load": "three Euro pallets in a row", "load_centre_m": "auto",
+ "tail_factor": 0.8,
+ "engine": "PT6A-60A", "propeller_m": 2.69, "blades": 5, "extra_batteries": 1
+}

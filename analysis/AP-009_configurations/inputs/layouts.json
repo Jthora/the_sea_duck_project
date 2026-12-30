@@ -1,0 +1,479 @@
+{
+ "common": {
+  "wing_m2": 61,
+  "span_m": 25.0,
+  "hull_width": 2.1,
+  "hull_depth": 2.65,
+  "nose": 3.6,
+  "behind_hold": 5.2,
+  "about": "Same hold for every layout: 5.2 m long, 1.6 m wide inside, 1.6 m high, for three 1.2 m Euro pallets in a row"
+ },
+ "rates": {
+  "about": "low, middle, high. Mostly estimates; the source is in README.md",
+  "wing": [
+   0.008,
+   0.0085,
+   0.0095
+  ],
+  "hull_scale": [
+   0.9,
+   1.0,
+   1.15
+  ],
+  "upsweep": [
+   0.02,
+   0.04,
+   0.055
+  ],
+  "boom": [
+   0.0038,
+   0.0045,
+   0.006
+  ],
+  "junctions": [
+   1.05,
+   1.1,
+   1.2
+  ],
+  "fixed_gear": [
+   0.2,
+   0.3,
+   0.4
+  ],
+  "side_door": [
+   0.35,
+   0.55,
+   0.75
+  ],
+  "nose_door": [
+   0.9,
+   1.15,
+   1.4
+  ],
+  "boom_kg": [
+   0.75,
+   1.0,
+   1.6
+  ],
+  "cone_kg": [
+   0.7,
+   1.0,
+   1.4
+  ],
+  "sponson_kg": [
+   0.01,
+   0.014,
+   0.02
+  ],
+  "sponson_drag": [
+   0.06,
+   0.1,
+   0.16
+  ],
+  "narrow_hull": [
+   1.0,
+   1.15,
+   1.35
+  ],
+  "box_wing": [
+   1.0,
+   1.35,
+   2.0
+  ],
+  "box_e": [
+   1.15,
+   1.35,
+   1.46
+  ],
+  "blown_flap": [
+   1.1,
+   1.2,
+   1.35
+  ],
+  "fans_kg": [
+   150,
+   240,
+   400
+  ],
+  "foils_kg": [
+   170,
+   260,
+   400
+  ],
+  "foil_hull_saving": [
+   0.8,
+   0.88,
+   0.97
+  ],
+  "pylon_kg": [
+   20,
+   45,
+   90
+  ]
+ },
+ "layouts": {
+  "as drawn": {
+   "case": "reference",
+   "door": "ramp",
+   "booms": true,
+   "width": 3.39,
+   "depth": 3.37,
+   "stern": 12.82,
+   "wing": 61,
+   "span": 22.9,
+   "braced": false,
+   "blades": 6,
+   "prop": 3.32,
+   "about": "concept.py"
+  },
+  "twin boom, rear ramp": {
+   "case": "PROVEN",
+   "door": "ramp",
+   "booms": true
+  },
+  "single body, rear ramp": {
+   "case": "PROVEN",
+   "door": "ramp",
+   "booms": false,
+   "cone": 4.0
+  },
+  "single body, side door": {
+   "case": "PROVEN",
+   "door": "side",
+   "booms": false,
+   "cone": 4.0
+  },
+  "single body, nose door": {
+   "case": "PROVEN",
+   "door": "nose",
+   "booms": false,
+   "cone": 4.0
+  },
+  "single body, H-tail, rear ramp": {
+   "case": "PROVEN",
+   "door": "ramp",
+   "booms": false,
+   "cone": 4.0,
+   "cone_weight": 1.1,
+   "extra_drag": 0.02
+  },
+  "single body, H-tail, side door": {
+   "case": "PROVEN",
+   "door": "side",
+   "booms": false,
+   "cone": 4.0,
+   "cone_weight": 1.1,
+   "extra_drag": 0.02
+  },
+  "twin boom, side door, no ramp": {
+   "case": "PROVEN",
+   "door": "side",
+   "booms": true
+  },
+  "twin boom, ramp, sponsons": {
+   "case": "PROVEN",
+   "door": "ramp",
+   "booms": true,
+   "floats": "sponsons"
+  },
+  "twin boom, ramp, fixed tip floats": {
+   "case": "PROVEN",
+   "door": "ramp",
+   "booms": true,
+   "floats": "fixed"
+  },
+  "twin boom, ramp, push-pull engines": {
+   "case": "PROVEN",
+   "door": "ramp",
+   "booms": true,
+   "nacelle_count": 1.5,
+   "fin": 0.65,
+   "wing_weight": 1.06,
+   "prop_eff": 0.97,
+   "centreline": true,
+   "extra": {
+    "pylon": "pylon_kg"
+   }
+  },
+  "single body, side door, blown flaps": {
+   "case": "IMPROVED",
+   "door": "side",
+   "booms": false,
+   "cone": 4.0,
+   "wing": 47,
+   "span": 23.5,
+   "blown": true,
+   "clmax": 2.5,
+   "cl_extra": 0.45
+  },
+  "single body, side door, electric fans": {
+   "case": "RADICAL",
+   "door": "side",
+   "booms": false,
+   "cone": 4.0,
+   "wing": 40,
+   "span": 23.0,
+   "blown": true,
+   "clmax": 2.9,
+   "cl_extra": 0.85,
+   "extra": {
+    "fans_and_battery": "fans_kg"
+   }
+  },
+  "box wing, side door": {
+   "case": "RADICAL",
+   "door": "side",
+   "booms": false,
+   "cone": 4.0,
+   "box": true,
+   "htail": 0.3,
+   "extra_drag": 0.05
+  },
+  "single body, side door, hydrofoils": {
+   "case": "RADICAL",
+   "door": "side",
+   "booms": false,
+   "cone": 4.0,
+   "foils": true,
+   "extra": {
+    "foils": "foils_kg"
+   },
+   "extra_drag": 0.03
+  }
+ },
+ "sizing": [
+  "as drawn",
+  "twin boom, rear ramp",
+  "twin boom, side door, no ramp",
+  "single body, rear ramp",
+  "single body, side door",
+  "single body, side door, blown flaps",
+  "single body, side door, electric fans",
+  "box wing, side door"
+ ],
+ "converted": {
+  "about": "Twin Otter: maker's equipped empty weight. SkyCourier on floats does not exist: freighter 4,990 kg (Wikipedia) + 708 x 8618/5670 kg of floats + 100 kg of strengthening and salt protection (est). Drag: implied by published speeds, plus floats scaled with weight^(2/3)",
+  "Twin Otter 300-G on amphibious floats (real)": {
+   "W": 5670,
+   "empty": 3888,
+   "drag": 2.46,
+   "b": 19.81,
+   "kw": 462
+  },
+  "SkyCourier on amphibious floats (imagined)": {
+   "W": 8618,
+   "empty": 6166,
+   "drag": 2.86,
+   "b": 22.02,
+   "kw": 830
+  }
+ },
+ "real": {
+  "about": "Sizes and speeds of real aircraft. kw = power assumed at the published speed: at sea level the rating; at 10,000 ft our estimate from the engine's thermodynamic limit. Body sizes partly estimates, see AP-001 inputs/blind.json",
+  "Twin Otter 300-G, wheels": {
+   "S": 39,
+   "Sh": 9.12,
+   "Sv": 7.07,
+   "b": 19.81,
+   "L": 15.09,
+   "w": 1.75,
+   "d": 1.9,
+   "upsweep": 0,
+   "braced": 1,
+   "fixed_gear": 1,
+   "W": 5400,
+   "kw_rated": 462,
+   "kw": 462,
+   "alt": 0,
+   "kt": 170
+  },
+  "Twin Otter 300-G, floats": {
+   "S": 39,
+   "Sh": 9.12,
+   "Sv": 7.07,
+   "b": 19.81,
+   "L": 15.09,
+   "w": 1.75,
+   "d": 1.9,
+   "upsweep": 0,
+   "braced": 1,
+   "fixed_gear": 0,
+   "fixed": 0.6,
+   "W": 5400,
+   "kw_rated": 462,
+   "kw": 462,
+   "alt": 0,
+   "kt": 150
+  },
+  "Skyvan": {
+   "S": 35.12,
+   "b": 19.79,
+   "L": 12.21,
+   "w": 2.2,
+   "d": 2.2,
+   "upsweep": 1,
+   "braced": 1,
+   "fixed_gear": 1,
+   "W": 5400,
+   "kw_rated": 533,
+   "kw": 430,
+   "alt": 10000,
+   "kt": 175
+  },
+  "Arava 201": {
+   "S": 43.68,
+   "b": 20.96,
+   "L": 9.3,
+   "w": 2.5,
+   "d": 2.5,
+   "upsweep": 1,
+   "braced": 1,
+   "fixed_gear": 1,
+   "boom_wet": 26.4,
+   "W": 6500,
+   "kw_rated": 560,
+   "kw": 470,
+   "alt": 10000,
+   "kt": 176
+  },
+  "C-212-400": {
+   "S": 41,
+   "b": 20.28,
+   "L": 15.2,
+   "w": 2.3,
+   "d": 2.3,
+   "upsweep": 1,
+   "braced": 0,
+   "fixed_gear": 1,
+   "W": 7600,
+   "kw_rated": 671,
+   "kw": 590,
+   "alt": 10000,
+   "kt": 191
+  },
+  "SkyCourier": {
+   "S": 40.97,
+   "b": 22.02,
+   "L": 16.0,
+   "w": 2.2,
+   "d": 2.2,
+   "upsweep": 0,
+   "braced": 1,
+   "fixed_gear": 1,
+   "W": 8200,
+   "kw_rated": 830,
+   "kw": 720,
+   "alt": 10000,
+   "kt": 210
+  }
+ },
+ "score_weights": {
+  "about": "Weights are our judgement. Change them and rerun",
+  "cargo": 0.3,
+  "loading": 0.18,
+  "water": 0.17,
+  "certification": 0.15,
+  "simplicity": 0.1,
+  "character": 0.1
+ },
+ "scores": {
+  "twin boom, rear ramp": {
+   "loading": 5,
+   "water": 3,
+   "certification": 2.5,
+   "simplicity": 2.5,
+   "character": 5
+  },
+  "single body, rear ramp": {
+   "loading": 4,
+   "water": 3,
+   "certification": 3.5,
+   "simplicity": 3.5,
+   "character": 2
+  },
+  "single body, side door": {
+   "loading": 2.5,
+   "water": 4.5,
+   "certification": 4.5,
+   "simplicity": 4.5,
+   "character": 1.5
+  },
+  "single body, nose door": {
+   "loading": 3.5,
+   "water": 2,
+   "certification": 2.5,
+   "simplicity": 3,
+   "character": 1
+  },
+  "single body, H-tail, rear ramp": {
+   "loading": 4,
+   "water": 3,
+   "certification": 3.5,
+   "simplicity": 3.5,
+   "character": 3
+  },
+  "single body, H-tail, side door": {
+   "loading": 2.5,
+   "water": 4.5,
+   "certification": 4.5,
+   "simplicity": 4,
+   "character": 2.5
+  },
+  "twin boom, side door, no ramp": {
+   "loading": 2.5,
+   "water": 4.5,
+   "certification": 3,
+   "simplicity": 3.5,
+   "character": 4.5
+  },
+  "twin boom, ramp, sponsons": {
+   "loading": 5,
+   "water": 3.5,
+   "certification": 2.5,
+   "simplicity": 3,
+   "character": 4
+  },
+  "twin boom, ramp, push-pull engines": {
+   "loading": 5,
+   "water": 3.5,
+   "certification": 2.5,
+   "simplicity": 2,
+   "character": 2.5
+  },
+  "single body, side door, blown flaps": {
+   "loading": 2.5,
+   "water": 4,
+   "certification": 2.5,
+   "simplicity": 3,
+   "character": 1.5
+  },
+  "single body, side door, electric fans": {
+   "loading": 2.5,
+   "water": 4,
+   "certification": 1.5,
+   "simplicity": 1.5,
+   "character": 1
+  },
+  "box wing, side door": {
+   "loading": 2.5,
+   "water": 2.5,
+   "certification": 1.5,
+   "simplicity": 2,
+   "character": 0.5
+  },
+  "single body, side door, hydrofoils": {
+   "loading": 2.5,
+   "water": 2.5,
+   "certification": 1.5,
+   "simplicity": 2,
+   "character": 1.5
+  },
+  "converted freighter on floats": {
+   "loading": 2.5,
+   "water": 3,
+   "certification": 4.5,
+   "simplicity": 4,
+   "character": 0.5
+  }
+ }
+}

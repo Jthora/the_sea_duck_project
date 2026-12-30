@@ -1,0 +1,24 @@
+{
+ "name": "slim",
+ "options": {
+  "load": "three Euro pallets",
+  "side": 0.85,
+  "stand": 1.7,
+  "stern": "ramp",
+  "end": 0.8,
+  "narrow": 2.05
+ },
+ "variables": [
+  6.898,
+  1.012,
+  1.063,
+  9.372,
+  12.655,
+  12.659,
+  15.186,
+  1.502,
+  2.63,
+  6.412,
+  5.642
+ ]
+}

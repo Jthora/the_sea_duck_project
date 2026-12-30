@@ -1,0 +1,234 @@
+{
+ "frozen": "2026-12-29 17:25:02 CST",
+ "kg": {
+  "PBY-5A wing": {
+   "covers": 672.5,
+   "spar webs": 242.5,
+   "ribs": 533.0,
+   "leading edge": 168.1,
+   "trailing edge, ribs and fabric": 162.8,
+   "ailerons": 68.6,
+   "struts": 193.6,
+   "total": 2041.0
+  },
+  "Metro II wing": {
+   "covers": 171.8,
+   "spar webs": 35.3,
+   "ribs": 35.5,
+   "leading edge": 33.3,
+   "trailing edge, fixed": 21.5,
+   "flaps": 36.9,
+   "ailerons or rudders": 15.8,
+   "total": 350.1
+  },
+  "CV-600 wing": {
+   "covers": 1286.6,
+   "spar webs": 217.0,
+   "ribs": 126.7,
+   "leading edge": 98.1,
+   "trailing edge, fixed": 63.4,
+   "flaps": 108.5,
+   "ailerons or rudders": 46.6,
+   "total": 1946.7
+  },
+  "PBY-5A tail": {
+   "covers": 89.8,
+   "spar webs": 22.8,
+   "ribs": 28.8,
+   "leading edge": 26.9,
+   "trailing edge, ribs and fabric": 5.3,
+   "ailerons": 67.6,
+   "total": 241.4
+  },
+  "Metro II tail": {
+   "covers": 34.6,
+   "spar webs": 9.0,
+   "ribs": 6.7,
+   "leading edge": 10.7,
+   "trailing edge, fixed": 2.8,
+   "flaps": 0.0,
+   "ailerons or rudders": 29.5,
+   "total": 93.2
+  },
+  "CV-600 tail": {
+   "covers": 139.4,
+   "spar webs": 29.1,
+   "ribs": 28.5,
+   "leading edge": 31.3,
+   "trailing edge, fixed": 8.2,
+   "flaps": 0.0,
+   "ailerons or rudders": 86.7,
+   "total": 323.2
+  },
+  "PBY-5A hull": {
+   "bottom plating": 139.4,
+   "bottom stringers": 132.6,
+   "bottom frames": 197.1,
+   "side and roof frames": 298.1,
+   "side and roof skin": 311.7,
+   "side and roof stringers": 109.1,
+   "keel and chines": 51.0,
+   "watertight bulkheads": 109.1,
+   "strong frames": 118.5,
+   "total": 1466.4
+  }
+ },
+ "pby_bottom_plating_mm": [
+  [
+   0.3,
+   1.0
+  ],
+  [
+   0.8,
+   1.0
+  ],
+  [
+   1.3,
+   1.0
+  ],
+  [
+   1.8,
+   1.0
+  ],
+  [
+   2.3,
+   1.0
+  ],
+  [
+   2.8,
+   1.0
+  ],
+  [
+   3.3,
+   1.0
+  ],
+  [
+   3.9,
+   1.0
+  ],
+  [
+   4.4,
+   1.0
+  ],
+  [
+   4.9,
+   1.0
+  ],
+  [
+   5.4,
+   1.0
+  ],
+  [
+   5.9,
+   1.0
+  ],
+  [
+   6.4,
+   1.0
+  ],
+  [
+   7.0,
+   1.0
+  ],
+  [
+   7.5,
+   1.0
+  ],
+  [
+   8.0,
+   1.0
+  ],
+  [
+   8.5,
+   1.0
+  ],
+  [
+   9.0,
+   1.0
+  ],
+  [
+   9.5,
+   1.0
+  ],
+  [
+   10.0,
+   1.0
+  ],
+  [
+   10.6,
+   1.0
+  ],
+  [
+   11.1,
+   1.0
+  ],
+  [
+   11.6,
+   1.0
+  ],
+  [
+   12.1,
+   1.0
+  ],
+  [
+   12.6,
+   0.8
+  ],
+  [
+   13.1,
+   0.8
+  ],
+  [
+   13.6,
+   0.8
+  ],
+  [
+   14.2,
+   0.8
+  ],
+  [
+   14.7,
+   0.8
+  ],
+  [
+   15.2,
+   0.8
+  ],
+  [
+   15.7,
+   0.8
+  ],
+  [
+   16.2,
+   0.8
+  ],
+  [
+   16.7,
+   0.8
+  ],
+  [
+   17.2,
+   0.8
+  ],
+  [
+   17.8,
+   0.8
+  ],
+  [
+   18.3,
+   0.8
+  ],
+  [
+   18.8,
+   0.8
+  ],
+  [
+   19.3,
+   0.8
+  ],
+  [
+   19.8,
+   0.8
+  ]
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "name": "DHC-6 Twin Otter",
+ "source": "AP-001 blind.json (span, areas, body); body skin 76 m2 from hobby 3D model in references/models, measured by mesh area; rest est",
+ "condition": {
+  "kt": 145,
+  "alt_m": 1800,
+  "kg": 5000
+ },
+ "span_m": 19.81,
+ "wing_area_m2": 39.0,
+ "surfaces": [
+  {
+   "name": "wing",
+   "exposed_m2": 35.5,
+   "chord_m": 1.98,
+   "tc": 0.16,
+   "skin": "flush",
+   "wash": 0.25
+  },
+  {
+   "name": "tail",
+   "exposed_m2": 16.2,
+   "chord_m": 1.5,
+   "tc": 0.12,
+   "q": 1.05,
+   "skin": "flush"
+  }
+ ],
+ "bodies": [
+  {
+   "name": "body",
+   "wet_m2": 74,
+   "length_m": 15.0,
+   "frontal_m2": 2.9,
+   "box": 1.1,
+   "skin": "flush",
+   "rise_m": 0.75,
+   "aft_m": 6,
+   "windscreen_m2": 0.7,
+   "windscreen_cd": 0.15
+  },
+  {
+   "name": "nacelles",
+   "n": 2,
+   "wet_m2": 6.2,
+   "length_m": 2.9,
+   "frontal_m2": 0.5,
+   "nacelle": true,
+   "q": 1.3,
+   "skin": "flush",
+   "wash": 1
+  }
+ ],
+ "struts": [
+  {
+   "name": "wing struts",
+   "n": 2,
+   "length_m": 4.0,
+   "chord_m": 0.27,
+   "tc": 0.3,
+   "ends": 2
+  }
+ ],
+ "bluff": [
+  {
+   "name": "fixed wheels",
+   "n": 2,
+   "frontal_m2": 0.23,
+   "cd": 0.3
+  },
+  {
+   "name": "fixed wheels",
+   "n": 1,
+   "frontal_m2": 0.15,
+   "cd": 0.3
+  },
+  {
+   "name": "wheel legs",
+   "n": 2,
+   "frontal_m2": 0.2,
+   "cd": 0.1
+  },
+  {
+   "name": "wheel legs",
+   "n": 1,
+   "frontal_m2": 0.06,
+   "cd": 0.3
+  },
+  {
+   "name": "flap hinge arms",
+   "n": 10,
+   "frontal_m2": 0.012,
+   "cd": 0.25
+  }
+ ],
+ "engines": {
+  "n": 2,
+  "kw": 462,
+  "type": "turboprop",
+  "prop_m": 2.59
+ }
+}

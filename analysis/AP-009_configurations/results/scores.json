@@ -1,0 +1,72 @@
+{
+ "twin boom, rear ramp": [
+  3.46,
+  3.29,
+  3.8
+ ],
+ "single body, rear ramp": [
+  3.43,
+  3.59,
+  3.11
+ ],
+ "single body, side door": [
+  3.73,
+  3.97,
+  3.23
+ ],
+ "single body, nose door": [
+  2.85,
+  3.06,
+  2.44
+ ],
+ "single body, H-tail, rear ramp": [
+  3.52,
+  3.57,
+  3.4
+ ],
+ "single body, H-tail, side door": [
+  3.76,
+  3.9,
+  3.48
+ ],
+ "twin boom, side door, no ramp": [
+  3.5,
+  3.39,
+  3.72
+ ],
+ "twin boom, ramp, sponsons": [
+  3.5,
+  3.44,
+  3.61
+ ],
+ "twin boom, ramp, push-pull engines": [
+  3.18,
+  3.26,
+  3.03
+ ],
+ "single body, side door, blown flaps": [
+  3.19,
+  3.38,
+  2.82
+ ],
+ "single body, side door, electric fans": [
+  2.74,
+  2.93,
+  2.35
+ ],
+ "box wing, side door": [
+  2.37,
+  2.58,
+  1.96
+ ],
+ "single body, side door, hydrofoils": [
+  2.57,
+  2.69,
+  2.33
+ ],
+ "converted freighter on floats": [
+  3.04,
+  3.32,
+  2.47
+ ]
+}

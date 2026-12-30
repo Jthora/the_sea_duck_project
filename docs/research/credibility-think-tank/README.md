@@ -31,7 +31,7 @@ We adopt this:
 
 The suggested gate is 20 points, with no zero on six key items; five are zero now. Digital work alone reaches about 19.
 
-**The gap may be wider.** The airframe group, still working, suggests planning with 3.2 m² of drag area where our best candidate used 2.35. Rerun at 3.2 (`drag_area_m2` set to 2.95), it misses 8 checks instead of 4, carries 389 kg over 200 nm instead of 501, and climbs at 1.3% on one engine against a 2% target.
+**The gap may be wider.** The airframe group suggests planning with [3.2 m² of drag area](../airframe-think-tank/2-drag.md) where our best candidate used 2.35. Rerun at 3.2 (`drag_area_m2` set to 2.95), it misses 8 checks instead of 4, carries 389 kg over 200 nm instead of 501, and climbs at 1.3% on one engine against a 2% target.
 
 ## Path to the threshold
 

@@ -1,0 +1,25 @@
+{
+ "name": "short_wide",
+ "options": {
+  "load": "three Euro pallets",
+  "side": 0.85,
+  "stand": 1.7,
+  "stern": "ramp",
+  "end": 0.8,
+  "narrow": null,
+  "wide": 2.8
+ },
+ "variables": [
+  4.377,
+  1.411,
+  1.418,
+  7.837,
+  10.831,
+  10.872,
+  13.443,
+  1.463,
+  2.656,
+  7.048,
+  5.88
+ ]
+}

@@ -1,0 +1,17 @@
+1. STRUCTURE: average of the two methods on the three aircraft with published groups. Neither is blind: F was fitted to them, L was frozen before its details were opened
+   pby    wing   formulas   -6%   loads  +10%   average   +2%
+   pby    tail   formulas  +43%   loads   +3%   average  +23%
+   pby    hull   formulas   +0%   loads  +12%   average   +6%
+   metro  wing   formulas  -17%   loads  -44%   average  -30%
+   metro  tail   formulas  -28%   loads  -45%   average  -37%
+   cv600  wing   formulas  +28%   loads   +6%   average  +17%
+   cv600  tail   formulas   -3%   loads  -35%   average  -19%
+   typical miss: formulas 23%, loads 28%, average 22%. Mean of the averages -5% (minus = we predict too light)
+
+2. CARGO SUM: this script against AP-005's own, new aircraft
+   200 nm 1553 / 1554 kg, 300 nm 1349 / 1350 kg, 600 nm 745 / 747 kg
+
+3. WHOLE CARGO SUM ON A REAL AIRCRAFT WITH OUR EXACT TAKEOFF WEIGHT: Cessna SkyCourier freighter
+   2,268 kg at 150 kt, 45 minutes in reserve: predicted 530 nm
+   2,268 kg at 180 kt, 45 minutes in reserve: predicted 463 nm
+   2,268 kg at 200 kt, 45 minutes in reserve: predicted 400 nm, published 400 nm (+0%)

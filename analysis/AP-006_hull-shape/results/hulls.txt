@@ -1,0 +1,41 @@
+hull                          skin    bottom     front    volume    length     width      beam     depth      drag drag_ap00 kg_formul  kg_parts  kg_floor
+concept                        127     39.09      9.39     91.32     12.82      3.39      3.07      3.38      1.19      0.57      1413      1542       360
+best_candidate                 143     39.80      9.18       102     14.63      2.88      2.61      3.88      1.10      0.64      1428      1622       364
+slim                           117     30.76      6.30     66.35     15.19      2.15      2.04      3.30      0.71      0.53      1125      1305       286
+narrow_bottom                  113     23.28      6.26     64.43     14.88      2.63      1.61      3.13      0.70      0.51      1217      1260       310
+short_wide                     122     38.47      8.26     78.53     13.44      2.86      2.84      3.26      0.99      0.55      1284      1454       327
+stern_deck                     102     26.54      5.85     56.43     13.35      2.08      2.01      3.15      0.68      0.46       997      1168       254
+deck_with_wide_pallet          120     38.35      8.88     80.79     12.55      3.20      3.02      3.24      1.12      0.54      1324      1468       337
+deck_with_1.9m_room            108     27.25      6.33     61.64     13.42      2.13      2.03      3.32      0.74      0.48      1040      1222       265
+deck_without_rear_door         102     27.01      5.82     56.56     13.31      2.04      2.04      3.13      0.68      0.46       989      1171       252
+contents_only                98.19     25.46      5.90     54.73     12.41      2.04      2.03      3.18      0.71      0.44       951      1136       242
+
+hull                      floor m rest deg  water m opening above water m sill up m kneeling m  15 deg ramp m, standing / kneeling
+concept                      0.00      0.0     0.00                  0.00      1.29       1.01               5.0 / 3.9
+best_candidate               0.00      0.0     0.00                  0.00      1.54       1.14               6.0 / 4.4
+slim                         1.50      5.6     0.86                  0.36      1.75       1.26               6.8 / 4.9
+narrow_bottom                1.33      2.5     0.81                  0.34      1.58       0.85               6.1 / 3.3
+short_wide                   1.46      5.9     0.81                  0.36      1.71       1.26               6.6 / 4.9
+stern_deck                   1.35      3.0     0.79                  0.34      1.60       0.94               6.2 / 3.6
+deck_with_wide_pallet        1.44      3.9     0.77                  0.35      1.69       1.07               6.5 / 4.1
+deck_with_1.9m_room          1.32      2.7     0.77                  0.35      1.57       0.90               6.1 / 3.5
+deck_without_rear_door       1.33      2.9     0.77                  0.35      1.58       0.92               6.1 / 3.6
+contents_only                1.38      3.2     0.79                  0.35      1.63       1.00               6.3 / 3.9
+
+Against the concept: hull kg by formula, hull kg by parts, drag m2 by the NACA fit, drag m2 by skin alone
+best_candidate               +16     +81   -0.09   +0.07
+slim                        -288    -236   -0.48   -0.04
+narrow_bottom               -196    -281   -0.49   -0.06
+short_wide                  -129     -88   -0.20   -0.02
+stern_deck                  -416    -373   -0.51   -0.11
+deck_with_wide_pallet        -89     -74   -0.07   -0.03
+deck_with_1.9m_room         -373    -320   -0.45   -0.09
+deck_without_rear_door      -423    -370   -0.51   -0.11
+contents_only               -461    -406   -0.48   -0.13
+
+Friction-only limit for the stern_deck hull: 0.35 m2, so 0.33 m2 is step and shape drag
+Wind tunnel or pool models at 1/10 scale and 3.5 million Reynolds number: drag ratio stern_deck / concept = 0.59; skin-only rate says 0.80
+
+Add-ons tried on stern_deck (hand sums, est)
+Side sponsons instead of tip floats: 130 kg and 0.09 m2 against 136 kg of retracting floats; upright stiffness -1.25 becomes +0.59 m while both touch the water
+Hydrofoil carrying half the weight at the 26 kt hump: 0.8 m2 of foil, 120 to 200 kg with legs. The hull it allows (contents_only) saves 33 kg

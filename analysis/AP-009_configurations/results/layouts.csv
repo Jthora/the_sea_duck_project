@@ -1,0 +1,16 @@
+layout,case,empty_kg,drag_m2,cargo_100nm_kg,cargo_200nm_kg,cargo_300nm_kg,cargo_400nm_kg,cargo_600nm_kg,cargo_200nm_high_drag_kg,cargo_600nm_high_drag_kg,spare_thrust_pct,climb_pct,liftoff_kt,run_m
+as drawn,reference,7222,2.43,514,300,88,-121,-534,236,-663,11,1.8,74,1138
+"twin boom, rear ramp",PROVEN,6359,2.11,1428,1231,1037,844,464,1176,351,25,3.0,74,864
+"single body, rear ramp",PROVEN,6113,1.93,1691,1501,1313,1126,758,1451,654,26,3.2,74,850
+"single body, side door",PROVEN,5993,1.72,1831,1648,1467,1288,933,1603,841,27,3.5,74,834
+"single body, nose door",PROVEN,6153,1.83,1661,1475,1290,1107,745,1427,648,27,3.4,74,842
+"single body, H-tail, rear ramp",PROVEN,6130,1.95,1672,1481,1292,1104,735,1430,630,26,3.2,74,852
+"single body, H-tail, side door",PROVEN,6010,1.74,1812,1628,1446,1266,910,1583,817,27,3.5,74,836
+"twin boom, side door, no ramp",PROVEN,6239,1.9,1568,1379,1191,1006,639,1329,538,26,3.3,74,847
+"twin boom, ramp, sponsons",PROVEN,6344,2.18,1436,1237,1040,845,459,1180,342,25,2.9,74,870
+"twin boom, ramp, fixed tip floats",PROVEN,6326,2.21,1452,1252,1054,858,471,1194,353,25,2.9,74,872
+"twin boom, ramp, push-pull engines",PROVEN,6437,2.03,1348,1151,956,763,382,1097,270,26,3.2,74,858
+"single body, side door, blown flaps",IMPROVED,6000,1.5,1832,1652,1474,1298,952,1613,872,26,3.3,73,838
+"single body, side door, electric fans",RADICAL,6149,1.38,1689,1512,1336,1163,821,1476,748,28,3.3,74,829
+"box wing, side door",RADICAL,6317,1.69,1538,1365,1193,1023,686,1321,595,27,5.0,74,832
+"single body, side door, hydrofoils",RADICAL,6140,1.76,1681,1497,1314,1134,777,1451,683,27,3.5,74,837

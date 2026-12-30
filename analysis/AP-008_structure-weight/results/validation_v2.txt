@@ -1,0 +1,86 @@
+
+PBY-5A wing (limit load factor 2.71): 2041 kg
+   covers                                672 kg     42% at minimum thickness
+   spar webs                             242 kg     30% at minimum thickness
+   ribs                                  533 kg    100% at minimum thickness
+   leading edge                          168 kg    100% at minimum thickness
+   trailing edge, ribs and fabric        163 kg    100% at minimum thickness
+   ailerons                               69 kg    100% at minimum thickness
+   struts                                194 kg      0% at minimum thickness
+
+Metro II wing (limit load factor 3.17): 350 kg
+   covers                                172 kg     12% at minimum thickness
+   spar webs                              35 kg     34% at minimum thickness
+   ribs                                   36 kg    100% at minimum thickness
+   leading edge                           33 kg    100% at minimum thickness
+   trailing edge, fixed                   22 kg    100% at minimum thickness
+   flaps                                  37 kg    100% at minimum thickness
+   ailerons or rudders                    16 kg    100% at minimum thickness
+
+CV-600 wing (limit load factor 2.88): 1947 kg
+   covers                               1287 kg      2% at minimum thickness
+   spar webs                             217 kg      9% at minimum thickness
+   ribs                                  127 kg    100% at minimum thickness
+   leading edge                           98 kg    100% at minimum thickness
+   trailing edge, fixed                   63 kg    100% at minimum thickness
+   flaps                                 108 kg    100% at minimum thickness
+   ailerons or rudders                    47 kg    100% at minimum thickness
+
+PBY-5A tail: 241 kg
+   covers                                 90 kg     59% at minimum thickness
+   spar webs                              23 kg    100% at minimum thickness
+   ribs                                   29 kg    100% at minimum thickness
+   leading edge                           27 kg    100% at minimum thickness
+   trailing edge, ribs and fabric          5 kg    100% at minimum thickness
+   ailerons                               68 kg    100% at minimum thickness
+
+Metro II tail: 93 kg
+   covers                                 35 kg     60% at minimum thickness
+   spar webs                               9 kg    100% at minimum thickness
+   ribs                                    7 kg    100% at minimum thickness
+   leading edge                           11 kg    100% at minimum thickness
+   trailing edge, fixed                    3 kg    100% at minimum thickness
+   flaps                                   0 kg      0% at minimum thickness
+   ailerons or rudders                    29 kg    100% at minimum thickness
+
+CV-600 tail: 323 kg
+   covers                                139 kg     23% at minimum thickness
+   spar webs                              29 kg     66% at minimum thickness
+   ribs                                   28 kg    100% at minimum thickness
+   leading edge                           31 kg    100% at minimum thickness
+   trailing edge, fixed                    8 kg    100% at minimum thickness
+   flaps                                   0 kg      0% at minimum thickness
+   ailerons or rudders                    87 kg    100% at minimum thickness
+
+PBY-5A hull: 1349 kg
+   bottom plating                        174 kg      8% at minimum thickness
+   bottom stringers                      133 kg      8% at minimum thickness
+   bottom frames                         219 kg     14% at minimum thickness
+   side and roof frames                  124 kg     17% at minimum thickness
+   side and roof skin                    312 kg     28% at minimum thickness
+   side and roof stringers               109 kg     28% at minimum thickness
+   keel and chines                        51 kg      0% at minimum thickness
+   watertight bulkheads                  109 kg    100% at minimum thickness
+   strong frames                         118 kg      0% at minimum thickness
+
+AGAINST THE REAL WEIGHTS, kg                                predicted  actual   miss
+  PBY-5A wing, whole group                                      2041    2061     -1%
+  PBY-5A wing without tank, armour, de-icer, nacelle parts      2041    1859    +10%
+  Metro II wing                                                  350     620    -43%
+  CV-600 wing                                                   1947    1845     +6%
+  PBY-5A tail                                                    241     234     +3%
+  Metro II tail (areas are rule-of-thumb)                         93     169    -45%
+  CV-600 tail (areas are rule-of-thumb)                          323     498    -35%
+  PBY-5A hull structure                                         1349    1205    +12%
+  PBY-5A item by item, without the 1.35 factor, because its fittings and rivets are listed separately
+  wing covers and spars                                          678     915    -26%
+  wing ribs (the real ones are open trusses)                     395     195   +102%
+  wing leading edge                                              125     206    -40%
+  struts                                                         143     102    +40%
+  hull bottom plating                                            129     151    -14%
+  hull side and deck plating                                     231     187    +23%
+  hull bottom stringers                                           98      78    +26%
+  hull side and deck stringers                                    81      79     +3%
+  hull frames, all                                               254     240     +6%
+  hull watertight bulkheads                                       81     142    -43%
+  Bottom sheet: ahead of the step 1.33 mm against 1.45 mm (0.057 in); behind it 1.20 against 1.02 mm (0.040 in); sides 0.80 against 0.76 mm (0.030 in)

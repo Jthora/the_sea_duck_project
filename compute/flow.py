@@ -113,11 +113,12 @@ def set_stop(case, value): cases.swap(case / "system/controlDict", (r"^stopAt\s.
 
 
 def steps(text):
-    """Pairs of (step, processor seconds) from a solver log."""
+    """Pairs of (step, elapsed seconds) from a solver log. ExecutionTime counts processor time only, which would
+    look far too short when a graphics card does the work, so we read ClockTime. It is rounded to whole seconds."""
     out, now = [], None
     for line in text.splitlines():
         if line.startswith("Time = "): now = line[7:].strip()
-        elif line.startswith("ExecutionTime = ") and now: out.append((float(now), float(line.split()[2]))); now = None
+        elif line.startswith("ExecutionTime = ") and now: out.append((float(now), float(line.split("ClockTime =")[1].split()[0]))); now = None
     return out
 
 

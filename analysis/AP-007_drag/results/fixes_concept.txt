@@ -1,0 +1,48 @@
+Concept as drawn: start from 3.23 m2 (bare sum 2.81). Fuel for 600 nm with reserves 1943 kg at 8,618 kg takeoff weight.
+Each 0.01 m2 (1 dm2) saved is worth 2.66 kg of fuel, or 1.15 nm on the same fuel.
+  at 100 kt the same trip needs 1980 kg
+  at 115 kt the same trip needs 1916 kg
+  at 130 kt the same trip needs 1943 kg
+  at 145 kt the same trip needs 2039 kg
+
+PROVEN
+  fix                                                     m2 saved         range  fuel kg added kg  net kg
+  Engine cowls 1.0 m wide instead of 1.5 m                   0.090  0.078-0.099     23.9        0     +24   needs a compact sand and spray separator in the intake
+  Sealed control gaps and door edges                         0.064  0.056-0.070     17.0        8      +9   seals wear and hide corrosion; inspect every year
+  Blunt rear end drawn to an edge                            0.095  0.083-0.104     25.2       25      +0   0.8 m longer; a more complex door
+  Smooth fillets at tail and strut joints                    0.062  0.054-0.068     16.6        5     +12   covers must come off for inspection
+  Rounded, faired windscreen                                 0.065  0.056-0.071     17.3        5     +12   curved glass costs more
+  Ducted cooling air and rear-facing exhausts                0.030  0.026-0.033      8.0        6      +2   needs an engine cooling test
+  Fewer, blade-shaped aerials                                0.012  0.010-0.013      3.1        0      +3   some radios need outside aerials
+  One pair of fins on the stern                              0.050  0.044-0.055     13.4        3     +10   spray, docks and cargo handling
+  PROVEN total: 2.76 m2, saved 0.47 (0.41 to 0.51); fuel 124 kg less, parts 52 kg more, net +72 kg of cargo; or 58 nm further
+
+IMPROVED (added to the rows above)
+  fix                                                     m2 saved         range  fuel kg added kg  net kg
+  Longer, gentler stern (concept only)                       0.337  0.293-0.369     89.6       60     +30   moves weight back; worse for balance
+  Stern fins shaped by tunnel test                           0.023  0.020-0.025      6.1        2      +4   some fin layouts raised drag
+  Faired step and rounded bow edges                          0.104  0.091-0.114     27.7       15     +13   takeoff run, bouncing and spray all need a tank test
+  Bonded or filled skin joints                               0.083  0.072-0.091     22.1       10     +12   harder to repair in the field
+  Smooth (laminar) flow over 10% of the wing, on average     0.059  0.051-0.064     15.6        0     +16   lost in rain, salt and insects; must still fly safely without it
+  IMPROVED total: 2.16 m2, saved 1.07 (0.93 to 1.18); fuel 285 kg less, parts 139 kg more, net +146 kg of cargo; or 147 nm further
+
+RADICAL (added to the rows above)
+  fix                                                     m2 saved         range  fuel kg added kg  net kg
+  Step that folds away in flight                             0.059  0.051-0.065     15.7       60     -44   moving parts under water load
+  Smooth flow over 28% of wing, 20% of tail                  0.156  0.135-0.171     41.4       20     +21   limit: XFOIL gives a perfectly clean section 36% less drag, and propeller wash spoils 30% of the wing
+  Air jets or suction around the stern                       0.102  0.089-0.112     27.1       40     -13   uses about 10 kW and fails to a draggier shape
+  RADICAL total: 1.84 m2, saved 1.39 (1.21 to 1.52); fuel 370 kg less, parts 259 kg more, net +111 kg of cargo; or 202 nm further
+
+Floor for this skin area with turbulent flow, nothing but friction: 1.01 m2
+
+WHAT FEATURES COST (each alone, against the start)
+  fixed floats instead of folding ones           +0.243 m2     +65 kg of fuel on 600 nm
+  adding wing struts                             +0.103 m2     +27 kg of fuel on 600 nm
+  hull step and chines                           +0.199 m2     +53 kg of fuel on 600 nm
+  rear opening: upswept stern and blunt end      +0.625 m2    +166 kg of fuel on 600 nm
+  twin booms and their tail joints               +0.205 m2     +54 kg of fuel on 600 nm
+  propeller wash                                 +0.140 m2     +37 kg of fuel on 600 nm
+
+LIFT DRAG (span efficiency 0.75 before)
+  winglets: efficiency 0.75 to 0.79 (est)        fuel    15 kg less, structure about 40 kg more (est), net -25 kg
+  2 m more span, same area                       fuel    45 kg less, structure about 110 kg more (est), net -65 kg

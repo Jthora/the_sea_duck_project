@@ -1,0 +1,24 @@
+{
+ "name": "narrow_bottom",
+ "options": {
+  "load": "three Euro pallets",
+  "side": 0.85,
+  "stand": 1.7,
+  "stern": "deck",
+  "end": 0.62,
+  "narrow": 1.6
+ },
+ "variables": [
+  6.968,
+  0.796,
+  1.301,
+  9.338,
+  14.272,
+  10.738,
+  14.885,
+  1.326,
+  2.465,
+  4.718,
+  2.472
+ ]
+}

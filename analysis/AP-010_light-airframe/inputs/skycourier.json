@@ -1,0 +1,19 @@
+{
+ "name": "Cessna SkyCourier freighter",
+ "about": "Prediction written before the maker's page was opened for its range figure. I half remember a figure near 390 nm, so this is not cleanly blind. Empty weight, span and power: data/comparable-aircraft.csv. Drag: member 6's part sum 1.56 m2 plus its 20% average shortfall. people_kg = one pilot, est.",
+ "empty_kg": 5080,
+ "span_m": 22.02,
+ "drag_m2": 1.87,
+ "kw": 828,
+ "people_kg": 90,
+ "payload_kg": 2268,
+ "try_kt": [
+  150,
+  180,
+  200
+ ],
+ "published_nm": 400,
+ "published_kt": 200,
+ "published_source": "Distributor listing seen as a search summary on 2026-12-29, after the prediction: 400 nm with 5,000 lb, cruise 200 kt, reserve and altitude not stated. The maker's page gives 940 nm with no payload or conditions, so it cannot test this sum.",
+ "prediction_frozen": "2026-12-29 18:00:21 CST: 530, 463 and 400 nm at 150, 180 and 200 kt"
+}

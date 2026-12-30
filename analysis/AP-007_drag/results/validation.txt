@@ -1,0 +1,24 @@
+ZERO-LIFT DRAG, frozen prediction against the answer
+  PBY-5A Catalina                predicted 0.0237  answer 0.0309  miss  -23%  drag per m2 of skin 8.2 thousandths  published, but seen before the prediction
+  DHC-6 Twin Otter               predicted 0.0364  answer 0.0450  miss  -19%  drag per m2 of skin 8.9 thousandths  NASA flight test, first seen after the freeze
+  Canadair CL-215                predicted 0.0313  answer 0.0436  miss  -28%  drag per m2 of skin 9.0 thousandths  worked out from US Army climb tests
+  Fairchild C-119 (twin booms)   predicted 0.0250  answer 0.0280  miss  -11%  drag per m2 of skin 5.7 thousandths  worked out from a Navy speed table
+  Douglas DC-3                   predicted 0.0207  answer 0.0249  miss  -17%  drag per m2 of skin 6.2 thousandths  NOT COUNTED: recalled from Loftin SP-468, page not opened
+  counted: 4. The answer is on average 1.26 times the prediction (spread 0.12)
+  C-130 upswept rear: predicted 10% of cruise drag; Lockheed engineers report up to about 11% (AIAA 2013-105, abstract)
+  SkyCourier 408: 210 kt on all its power means 2.25 m2 or less, if that speed is at 10,000 ft (est)
+
+HULL ALONE, NACA RM L7C18 (not blind; the step and chine shares come from the sister report TN 1307)
+  stepped hull 203         predicted 0.109  measured 0.095 on frontal area  miss +14%
+  fully faired hull 221F   predicted 0.062  measured 0.053 on frontal area  miss +17%
+
+OUR AIRCRAFT, m2
+  Concept as drawn         parts 2.81; times 1.26 for the miss 3.55; second way, 366 m2 of skin: 2.92 (2.10 to 3.30); plan with 3.2; AP-005 used 2.10
+  AP-005 best candidate    parts 2.79; times 1.26 for the miss 3.53; second way, 386 m2 of skin: 3.07 (2.22 to 3.48); plan with 3.3; AP-005 used 2.35
+aircraft                     predicted CD0  published    miss  note
+PBY-5A Catalina                     0.0237     0.0309    -23%  published, but seen before the prediction
+DHC-6 Twin Otter                    0.0364     0.0450    -19%  NASA flight test, first seen after the freeze
+Canadair CL-215                     0.0313     0.0436    -28%  worked out from US Army climb tests
+Fairchild C-119 (twin booms)        0.0250     0.0280    -11%  worked out from a Navy speed table
+Douglas DC-3                        0.0207     0.0249    -17%  NOT COUNTED: recalled from Loftin SP-468, page not opened
+counted aircraft: 4, average miss -20%, spread 7% (one standard deviation)

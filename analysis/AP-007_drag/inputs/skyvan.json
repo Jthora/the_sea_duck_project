@@ -1,0 +1,102 @@
+{
+ "name": "Short Skyvan",
+ "source": "data/comparable-aircraft.csv (span, area, length); skin areas from hobby 3D model in references/models, measured by mesh area; rest est",
+ "condition": {
+  "kt": 150,
+  "alt_m": 3000,
+  "kg": 5200
+ },
+ "span_m": 19.79,
+ "wing_area_m2": 35.12,
+ "surfaces": [
+  {
+   "name": "wing",
+   "exposed_m2": 31,
+   "chord_m": 1.78,
+   "tc": 0.14,
+   "skin": "smooth",
+   "wash": 0.3
+  },
+  {
+   "name": "tail",
+   "exposed_m2": 15.5,
+   "chord_m": 1.2,
+   "tc": 0.12,
+   "q": 1.08,
+   "skin": "flush"
+  }
+ ],
+ "bodies": [
+  {
+   "name": "body",
+   "wet_m2": 84,
+   "length_m": 11.6,
+   "frontal_m2": 4.7,
+   "box": 1.3,
+   "skin": "flush",
+   "rise_m": 0.9,
+   "aft_m": 4.2,
+   "windscreen_m2": 0.8,
+   "windscreen_cd": 0.15
+  },
+  {
+   "name": "nacelles",
+   "n": 2,
+   "wet_m2": 4.0,
+   "length_m": 2.0,
+   "frontal_m2": 0.45,
+   "nacelle": true,
+   "q": 1.3,
+   "skin": "flush",
+   "wash": 1
+  }
+ ],
+ "struts": [
+  {
+   "name": "wing struts",
+   "n": 2,
+   "length_m": 4.1,
+   "chord_m": 0.33,
+   "tc": 0.25,
+   "ends": 2
+  }
+ ],
+ "bluff": [
+  {
+   "name": "fixed wheels",
+   "n": 2,
+   "frontal_m2": 0.23,
+   "cd": 0.3
+  },
+  {
+   "name": "fixed wheels",
+   "n": 1,
+   "frontal_m2": 0.14,
+   "cd": 0.3
+  },
+  {
+   "name": "wheel legs",
+   "n": 2,
+   "frontal_m2": 0.25,
+   "cd": 0.12
+  },
+  {
+   "name": "wheel legs",
+   "n": 1,
+   "frontal_m2": 0.06,
+   "cd": 0.3
+  },
+  {
+   "name": "flap hinge arms",
+   "n": 8,
+   "frontal_m2": 0.012,
+   "cd": 0.25
+  }
+ ],
+ "engines": {
+  "n": 2,
+  "kw": 533,
+  "type": "turboprop",
+  "prop_m": 2.59
+ }
+}

@@ -1,0 +1,26 @@
+KNOWN ANSWERS (AP-001 and AP-005 / here)
+  concept empty weight 7,220 / 7,222 kg; hull skin 128.8 / 129.1 m2; booms 398 / 398 kg
+  cargo at 7,220 kg and 2.1 m2: 200 nm 345 / 345 kg; 600 nm -445 / -444 kg; empty needed for 1,000 kg over 600 nm 5,775 / 5776
+  least spare thrust 3 / 3%; run 1,778 / 1782 m; one-engine climb 2.2 / 2.2%
+  drag built up from parts for the concept 2.43 m2, project value 2.1, project range 1.78 to 2.25: wing 0.52, tail 0.23, body 0.61, rear_opening 0.39, booms 0.19, nacelles 0.14, struts 0.00, fixed 0.03, windscreen 0.05, wheel_wells 0.05, gaps_and_junctions 0.22
+  NACA TN 1570 flying boat, 75,000 lb, length/width 6: NACA takes off in 22 s and 1,600 ft. Our takeoff sum: it never leaves the water. A MISS: the 1933 S-40 tank data look too draggy for a 1940s hull (propeller size and drag area here are estimates)
+
+DRAG AGAINST REAL AIRCRAFT: predicted and published top level speed. Not blind: published speeds were seen first. Nothing was adjusted.
+                                     drag m2  implied predicted published  error
+  Twin Otter 300-G, wheels              1.40     1.71      182       170   +7.2%
+  Twin Otter 300-G, floats              1.78     2.46      168       150  +11.8%
+  Skyvan                                1.52     1.91      190       175   +8.3%
+  Arava 201                             1.79     2.01      183       176   +4.0%
+  C-212-400                             1.64     1.95      203       191   +6.2%
+  SkyCourier                            1.56     1.87      223       210   +6.4%
+  drag needed over drag summed, five landplanes: 1.20 times. Average speed error +7.3%, spread 2.6%. Drag error is about three times as large and opposite in sign.
+
+WHOLE CHAIN AGAINST A REAL AMPHIBIAN: Twin Otter Classic 300-G, 5,670 kg, maker's cargo at maximum cruise, 45 minutes' reserve, no wind
+  wheels, our empty weight               empty  3327 kg; 100 nm  1898 / 2004 kg; 250 nm  1715 / 1787 kg (ours / maker's, one pilot assumed)
+  amphibious floats, ours + 708 kg       empty  4035 kg; 100 nm  1191 / 1271 kg; 250 nm   998 / 1038 kg (ours / maker's, one pilot assumed)
+  amphibious floats, maker's 3,888 kg    empty  3888 kg; 100 nm  1338 / 1271 kg; 250 nm  1145 / 1038 kg (ours / maker's, one pilot assumed)
+
+WHAT REAL AIRCRAFT SAY ABOUT TWIN BOOMS
+  Arava 201: method gives 3793 kg with 252 kg of booms, published 3,999 kg. If the whole miss were booms they would weigh 458 kg, 1.8 times the formula.
+  five twin-boom freighters: empty weight 58% of takeoff weight (Packet 60, Boxcar 54, Arava 59, Argosy 53, Noratlas 63)
+  three single-body freighters: empty weight 55% of takeoff weight (C-212 47, Skyvan 59, SkyCourier 59)

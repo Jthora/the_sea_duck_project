@@ -1,0 +1,4 @@
+concept: model 1.07 m long, frontal 653 cm2, Reynolds 1.8 million (full size about 46). Hull alone, sand strip near the nose, level:
+   as drawn 4.78 N (range 3.8 to 6.0); rear end drawn to an edge 4.55 N; saving 0.23 N or 5% (range 2 to 9%)
+best_candidate: model 1.22 m long, frontal 638 cm2, Reynolds 2.1 million (full size about 52). Hull alone, sand strip near the nose, level:
+   as drawn 4.43 N (range 3.5 to 5.5); rear end drawn to an edge 4.11 N; saving 0.31 N or 7% (range 4 to 14%)

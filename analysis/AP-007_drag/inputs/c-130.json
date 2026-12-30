@@ -1,0 +1,68 @@
+{
+ "name": "Lockheed C-130",
+ "source": "wing, span, tail areas: JSBSim C130 file with the wing corrected to 162.1 m2 from memory; body 4.33 m wide, rest est",
+ "condition": {
+  "kt": 290,
+  "alt_m": 6700,
+  "kg": 58000
+ },
+ "span_m": 40.4,
+ "wing_area_m2": 162.1,
+ "surfaces": [
+  {
+   "name": "wing",
+   "exposed_m2": 143,
+   "chord_m": 4.1,
+   "tc": 0.15,
+   "skin": "flush",
+   "wash": 0.35
+  },
+  {
+   "name": "tail",
+   "exposed_m2": 78,
+   "chord_m": 3.6,
+   "tc": 0.12,
+   "q": 1.05,
+   "skin": "flush"
+  }
+ ],
+ "bodies": [
+  {
+   "name": "body",
+   "wet_m2": 320,
+   "length_m": 29,
+   "frontal_m2": 14.7,
+   "skin": "flush",
+   "rise_m": 1.6,
+   "aft_m": 9.5,
+   "windscreen_m2": 1.5,
+   "windscreen_cd": 0.12
+  },
+  {
+   "name": "wheel bulges",
+   "n": 2,
+   "wet_m2": 30,
+   "length_m": 13,
+   "frontal_m2": 1.3,
+   "q": 1.2,
+   "skin": "flush"
+  },
+  {
+   "name": "nacelles",
+   "n": 4,
+   "wet_m2": 15,
+   "length_m": 5,
+   "frontal_m2": 1.1,
+   "nacelle": true,
+   "q": 1.3,
+   "skin": "flush",
+   "wash": 1
+  }
+ ],
+ "engines": {
+  "n": 4,
+  "kw": 3020,
+  "type": "turboprop",
+  "prop_m": 4.11
+ }
+}

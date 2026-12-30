@@ -1,0 +1,10 @@
+hull                       empty kg  drag m2 cargo 200nm cargo 600nm rest deg level m opening m flooded pairs  run m spare %
+concept (AP-005)              7,220     2.10         345        -445      9.1    0.87     -0.66      10 of 12   1778       3
+best_candidate (AP-005)       7,059     2.35         501        -300      5.6    0.87      0.30      16 of 16    796      31
+slim                          6,566     1.74       1,072         354      6.3    0.87      0.29      16 of 16    717      40
+narrow_bottom                 6,710     1.73         930         212      2.8    0.81      0.31      18 of 18    717      40
+short_wide                    6,799     2.02         803          46      6.7    0.83      0.31      14 of 14    732      38
+stern_deck                    6,374     1.71       1,269         554      3.5    0.79      0.31      16 of 16    716      40
+deck_with_wide_pallet         6,876     2.15         709         -66      4.8    0.79      0.30      16 of 16    831      28
+deck_with_1.9m_room           6,449     1.77       1,186         463      3.4    0.78      0.28      16 of 16    719      40
+deck_without_rear_door        6,359     1.71       1,283         569      3.5    0.78      0.30      16 of 16    716      40

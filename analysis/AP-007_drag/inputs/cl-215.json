@@ -1,0 +1,87 @@
+{
+ "name": "Canadair CL-215",
+ "source": "US Army evaluation 1972, dimensions appendix only (areas, chords, sections, beam); CL-415 skin area from hobby 3D model in references/models, measured by mesh area; floats, struts est",
+ "condition": {
+  "kt": 157,
+  "alt_m": 3000,
+  "kg": 17000
+ },
+ "span_m": 28.6,
+ "wing_area_m2": 100.33,
+ "surfaces": [
+  {
+   "name": "wing",
+   "exposed_m2": 91,
+   "chord_m": 3.54,
+   "tc": 0.17,
+   "skin": "flush",
+   "wash": 0.25
+  },
+  {
+   "name": "tail",
+   "exposed_m2": 44.5,
+   "chord_m": 2.7,
+   "tc": 0.14,
+   "q": 1.05,
+   "skin": "flush"
+  }
+ ],
+ "bodies": [
+  {
+   "name": "hull",
+   "wet_m2": 150,
+   "length_m": 19.4,
+   "frontal_m2": 7.0,
+   "skin": "flush",
+   "hull": true,
+   "rise_m": 1.5,
+   "aft_m": 10,
+   "windscreen_m2": 1.2,
+   "windscreen_cd": 0.15
+  },
+  {
+   "name": "nacelles",
+   "n": 2,
+   "wet_m2": 19,
+   "length_m": 5.0,
+   "frontal_m2": 2.0,
+   "nacelle": true,
+   "q": 1.3,
+   "skin": "flush",
+   "wash": 1
+  },
+  {
+   "name": "side floats",
+   "n": 2,
+   "wet_m2": 6.5,
+   "length_m": 3.6,
+   "frontal_m2": 0.55,
+   "float": true,
+   "skin": "flush"
+  }
+ ],
+ "struts": [
+  {
+   "name": "float struts",
+   "n": 2,
+   "length_m": 1.2,
+   "chord_m": 1.0,
+   "tc": 0.15,
+   "ends": 2
+  }
+ ],
+ "bluff": [
+  {
+   "name": "part-exposed wheels",
+   "n": 2,
+   "frontal_m2": 0.35,
+   "cd": 0.2
+  }
+ ],
+ "engines": {
+  "n": 2,
+  "kw": 1566,
+  "type": "piston",
+  "prop_m": 4.34
+ }
+}

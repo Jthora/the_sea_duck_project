@@ -1,0 +1,62 @@
+{
+ "about": "The three aircraft. Everything not listed comes from inputs/concept.json. All share AP-006's stern_deck hull. est = our estimate. A null in struts means the cheaper choice is found by integrate.py --choices.",
+ "shape": {
+  "hull_from": "analysis/AP-006_hull-shape/inputs/stern_deck.json",
+  "span_m": 25.0, "wing_area_m2": 61.0, "braced": true, "tail_factor": 0.8, "wing_angle_extra_deg": 4, "engine": "PT6A-60A", "propeller_m": 2.69, "blades": 5, "extra_batteries": 1,
+  "cargo_kg": 500, "range_nm": 200, "takeoff_kg": 8618, "planing_beam_m": 2.5, "wing_shift_m": 0.4
+ },
+ "cases": {
+  "PROVEN": {
+   "structure_materials": {"wing": "carbon 2026", "booms": "carbon 2026", "tail": "carbon 2026", "hull": "metal"},
+   "multiplier_case": "PROVEN", "hull_multiplier": 1.0,
+   "clmax_landing": 2.2, "clmax_takeoff": 1.9, "gust_relief": 0.0, "flap_extra_kg": 0,
+   "drag_cases": ["PROVEN"], "wheel_saving_kg": 0, "wiring_saving_kg": 0
+  },
+  "IMPROVED": {
+   "structure_materials": {"wing": "carbon 2032", "booms": "carbon 2032", "tail": "carbon 2032", "hull": "metal+carbon 2032"},
+   "multiplier_case": "IMPROVED", "hull_multiplier": null,
+   "clmax_landing": 2.6, "clmax_takeoff": 2.2, "gust_relief": 0.0, "flap_extra_kg": 30,
+   "drag_cases": ["PROVEN", "IMPROVED"], "wheel_saving_kg": 35, "wiring_saving_kg": 15
+  },
+  "RADICAL": {
+   "structure_materials": {"wing": "carbon radical", "booms": "carbon radical", "tail": "carbon radical", "hull": "carbon radical"},
+   "multiplier_case": "RADICAL", "hull_multiplier": null,
+   "clmax_landing": 2.6, "clmax_takeoff": 2.2, "gust_relief": 0.3, "flap_extra_kg": 30,
+   "drag_cases": ["PROVEN", "IMPROVED", "RADICAL"], "wheel_saving_kg": 35, "wiring_saving_kg": 15
+  }
+ },
+ "drag_fixes_left_out": {
+  "One pair of fins on the stern": "made for a swept-up tail; this stern slopes down from the roof instead",
+  "Stern fins shaped by tunnel test": "same reason",
+  "Longer, gentler stern (concept only)": "the new hull already has it"
+ },
+ "equipment_kg": {
+  "furnishings": [150, "member 5, bare hold (E06). A final weight, so the narrower hull is not counted twice"],
+  "air_and_ice": [86, "member 5, cockpit heat only and no ice approval (E07, E08)"],
+  "hydraulics_saving": [30, "member 5 (E10)"],
+  "mooring": [11, "member 5 (E12); 25 kg anchor kit goes ashore"],
+  "door_frame_latches_tiedowns": [138, "member 5: 15 + 56 + 45 + 22"],
+  "lifting_cover_hinges": [35, "est: hinges, latches and lifting strut of member 1's stern cover, which member 1 did not weigh"],
+  "legs_kneeling_ramps": [50, "member 1, est: longer legs, kneeling, two loose 3.6 m ramps"],
+  "salt_protection": [40, "AP-001"]
+ },
+ "corrections_not_spent_kg": {
+  "gear": [180, 60, 260], "propellers": [77, 60, 85], "electrical": [85, 30, 120], "avionics": [81, 45, 110],
+  "about": "member 5's corrected estimates: middle, low, high. Shown separately, never inside the headline weight"
+ },
+ "uncertainty": {
+  "about": "low, high, most likely for a triangular draw unless noted. Sources in README.md, line 6",
+  "method_error_share_of_takeoff_weight": 0.085,
+  "growth": [0.0, 0.10, 0.05],
+  "structure_mix": [0.0, 1.0],
+  "material_delivery": {"PROVEN": [-0.45, 1.7, 0.86], "IMPROVED": [0.0, 1.4, 0.86], "RADICAL": [0.25, 1.2, 0.86]},
+  "equipment_delivery": [0.5, 1.35, 1.0],
+  "drag_scale": [0.95, 1.40, 1.15],
+  "drag_fix_delivery": [0.4, 1.1, 0.9],
+  "hull_shape_drag_m2": [-0.05, 0.30, 0.0],
+  "span_efficiency": [0.70, 0.82, 0.75],
+  "propeller_efficiency_cruise": [0.78, 0.85, 0.82],
+  "fuel_burn_scale": [0.96, 1.06, 1.0],
+  "propeller_quality": [0.62, 0.78, 0.70], "climb_propeller_quality": [0.70, 0.82, 0.74], "clmax_scale": [0.90, 1.10, 1.0], "cl5": [1.05, 1.45, 1.26], "friction_scaling": [0.0, 1.0, 0.3], "hull_drag_factor": [1.0, 1.45, 1.15]
+ }
+}

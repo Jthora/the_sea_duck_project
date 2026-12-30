@@ -1,0 +1,23 @@
+{
+ "name": "Concept as drawn, 29 December 2026",
+ "about": "One parameter file for every check. SI units. x from the nose, z above the keel. est = estimate. Leave a key out of another file to keep the value here.",
+ "takeoff_kg": 8618, "cargo_kg": 1000, "range_nm": 600, "people_kg": 200,
+ "span_m": 22.9, "wing_area_m2": 61.0, "braced": false, "wing_shift_m": 0.0, "wing_angle_extra_deg": 0,
+ "hull_width_factor": 1.0, "hull_depth_factor": 1.0, "wing_height_factor": 1.0, "stern": "concept", "planing_beam_m": null,
+ "nose_cut_m": 0.0, "rear_opening": "cut through the bottom", "sill_lip_m": 0.0, "side_door_height_m": 1.42, "load_centre_m": null,
+ "tail_factor": 1.0,
+ "engine": "PT6A-60A", "propeller_m": 3.32, "blades": 6, "propeller_rpm": 1700, "engine_forward_m": 0.0,
+ "ramp": true, "retracting_floats": true, "load": "463L pallet", "standing_room_m": 1.90,
+ "drag_area_m2": 2.1, "cruise_kt": 130, "fuel_capacity_kg": 1700,
+ "hull_drag_factor": 1.15, "propeller_quality": 0.70, "climb_propeller_quality": 0.74, "clmax_takeoff": 1.9, "friction_scaling": 0.0,
+ "growth": 0.05, "generator_a": 300, "extra_batteries": 0,
+ "sources": {
+  "size, weight, cargo, drag_area_m2": "docs/decisions.md, working assumptions",
+  "weights, growth, positions, cruise, reserves, fuel_capacity_kg": "analysis/AP-001_empty-weight/inputs/sea_duck.json",
+  "propeller 3.32 m, 6 blades": "models/concept/concept.py. Member 1 proposes 2.69 m, member 2 studied 3.0 m",
+  "hull_drag_factor, propeller_quality, clmax_takeoff, friction_scaling": "est, analysis/AP-002_hull-and-takeoff/takeoff.py",
+  "climb_propeller_quality": "est, analysis/AP-003_stability-and-loads/stability.py",
+  "standing_room_m, load": "models/layout/layout.py",
+  "generator_a": "models/systems/electrical_sizing.py, proposed size"
+ }
+}

@@ -8,8 +8,11 @@ Each folder here answers one question in a way that another person can repeat. A
 | [AP-002](AP-002_hull-and-takeoff/README.md) | Does it leave the water? | Yes in the base case, with only 3% thrust to spare |
 | [AP-003](AP-003_stability-and-loads/README.md) | Is it stable and strong? | Stable on paper; the bare boom skin is too thin |
 | [AP-005](AP-005_closure/README.md) | Does one design pass everything? | No. The best trial still misses four checks |
-
-The airframe group is still writing AP-006 to AP-010.
+| [AP-006](AP-006_hull-shape/README.md) | Which hull shape is best? | A slim one, 2.1 m wide, with a low rear deck |
+| [AP-007](AP-007_drag/README.md) | How much air drag does it have? | Plan with 3.2 m² for the concept |
+| [AP-008](AP-008_structure-weight/README.md) | How heavy is the structure? | About 3,680 kg in metal for the four main groups |
+| [AP-009](AP-009_configurations/README.md) | Would another layout do better? | A single body with a side door carries more |
+| [AP-010](AP-010_light-airframe/README.md) | What do all the savings add up to? | About 6,200 kg empty, after the skeptic's corrections |
 
 To start one, copy `_template/` to a name such as `AP-001_empty-weight/`. Add the folders you need: `inputs/`, `model/`, `environment/`, `verification/`, `validation/`, `results/` and `review/`.
 

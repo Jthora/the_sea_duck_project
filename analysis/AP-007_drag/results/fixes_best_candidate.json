@@ -1,0 +1,188 @@
+{
+ "aircraft": "AP-005 best candidate",
+ "start_m2": 3.2070554738187185,
+ "fuel_600nm_kg": 1889.5381748714462,
+ "per_dm2": {
+  "fuel_kg": 2.6730398116863396,
+  "nm": 1.1840712765324384
+ },
+ "cases": {
+  "PROVEN": {
+   "rows": [
+    {
+     "fix": "Engine cowls 1.0 m wide instead of 1.5 m",
+     "m2": 0.09718317107584577,
+     "low": 0.08450710528334415,
+     "high": 0.10647895265701364,
+     "fuel_kg": 25.97744853116601,
+     "added_kg": 0,
+     "penalty": "needs a compact sand and spray separator in the intake"
+    },
+    {
+     "fix": "Sealed control gaps and door edges",
+     "m2": 0.06850713848805669,
+     "low": 0.059571424772223214,
+     "high": 0.07505999521300125,
+     "fuel_kg": 18.312230856328505,
+     "added_kg": 8,
+     "penalty": "seals wear and hide corrosion; inspect every year"
+    },
+    {
+     "fix": "Blunt rear end drawn to an edge",
+     "m2": 0.13900731419847193,
+     "low": 0.1208759253899756,
+     "high": 0.15230366599136927,
+     "fuel_kg": 37.157208496810725,
+     "added_kg": 25,
+     "penalty": "0.8 m longer; a more complex door"
+    },
+    {
+     "fix": "Smooth fillets at tail and strut joints",
+     "m2": 0.07439272619290935,
+     "low": 0.064689327124269,
+     "high": 0.08150855217657894,
+     "fuel_kg": 19.88547188135278,
+     "added_kg": 5,
+     "penalty": "covers must come off for inspection"
+    },
+    {
+     "fix": "Rounded, faired windscreen",
+     "m2": 0.06580695802958982,
+     "low": 0.057223441764860716,
+     "high": 0.0721015366237245,
+     "fuel_kg": 17.590461869906562,
+     "added_kg": 5,
+     "penalty": "curved glass costs more"
+    },
+    {
+     "fix": "Ducted cooling air and rear-facing exhausts",
+     "m2": 0.030475160148256863,
+     "low": 0.026500139259353794,
+     "high": 0.03339017546678578,
+     "fuel_kg": 8.146131634380756,
+     "added_kg": 6,
+     "penalty": "needs an engine cooling test"
+    },
+    {
+     "fix": "Fewer, blade-shaped aerials",
+     "m2": 0.011964901459925747,
+     "low": 0.010404262139065867,
+     "high": 0.013109370295222992,
+     "fuel_kg": 3.198265794528553,
+     "added_kg": 0,
+     "penalty": "some radios need outside aerials"
+    },
+    {
+     "fix": "One pair of fins on the stern",
+     "m2": 0.027022358902581933,
+     "low": 0.023497703393549507,
+     "high": 0.029607106275872378,
+     "fuel_kg": 7.22318411522783,
+     "added_kg": 3,
+     "penalty": "spray, docks and cargo handling"
+    }
+   ],
+   "drag_m2": 2.6926957453230806,
+   "saved_m2": 0.514359728495638,
+   "saved_low": 0.44726932912664186,
+   "saved_high": 0.5635593546995687,
+   "fuel_saved_kg": 137.4621594658256,
+   "added_kg": 52,
+   "nm_gain": 66.11320142081127
+  },
+  "IMPROVED": {
+   "rows": [
+    {
+     "fix": "Stern fins shaped by tunnel test",
+     "m2": 0.040533538353872384,
+     "low": 0.03524655509032382,
+     "high": 0.04441065941380801,
+     "fuel_kg": 10.834776172841606,
+     "added_kg": 2,
+     "penalty": "some fin layouts raised drag"
+    },
+    {
+     "fix": "Faired step and rounded bow edges",
+     "m2": 0.11152845076444803,
+     "low": 0.09698126153430264,
+     "high": 0.12219638953322133,
+     "fuel_kg": 29.81199890290694,
+     "added_kg": 15,
+     "penalty": "takeoff run, bouncing and spray all need a tank test"
+    },
+    {
+     "fix": "Bonded or filled skin joints",
+     "m2": 0.0852190703149444,
+     "low": 0.07410353940429948,
+     "high": 0.09337045964941734,
+     "fuel_kg": 22.77939676667439,
+     "added_kg": 10,
+     "penalty": "harder to repair in the field"
+    },
+    {
+     "fix": "Smooth (laminar) flow over 10% of the wing, on average",
+     "m2": 0.06367010346630403,
+     "low": 0.05536530736200351,
+     "high": 0.06976028727612443,
+     "fuel_kg": 17.01927213796191,
+     "added_kg": 0,
+     "penalty": "lost in rain, salt and insects; must still fly safely without it"
+    }
+   ],
+   "drag_m2": 2.3917445824235117,
+   "saved_m2": 0.815310891395207,
+   "saved_low": 0.7089659925175713,
+   "saved_high": 0.8932971505721399,
+   "fuel_saved_kg": 217.86489427351808,
+   "added_kg": 79,
+   "nm_gain": 110.32150223604015
+  },
+  "RADICAL": {
+   "rows": [
+    {
+     "fix": "Step that folds away in flight",
+     "m2": 0.06322613764878009,
+     "low": 0.05497925012937399,
+     "high": 0.06927385516301122,
+     "fuel_kg": 16.900598307434972,
+     "added_kg": 60,
+     "penalty": "moving parts under water load"
+    },
+    {
+     "fix": "Smooth flow over 28% of wing, 20% of tail",
+     "m2": 0.15852140228727452,
+     "low": 0.1378446976411083,
+     "high": 0.17368431902779646,
+     "fuel_kg": 42.373401931823075,
+     "added_kg": 20,
+     "penalty": "limit: XFOIL gives a perfectly clean section 36% less drag, and propeller wash spoils 30% of the wing"
+    },
+    {
+     "fix": "Air jets or suction around the stern",
+     "m2": 0.16881463548980827,
+     "low": 0.14679533520852894,
+     "high": 0.18496212236274648,
+     "fuel_kg": 45.12482414595751,
+     "added_kg": 40,
+     "penalty": "uses about 10 kW and fails to a draggier shape"
+    }
+   ],
+   "drag_m2": 2.001182406997649,
+   "saved_m2": 1.2058730668210698,
+   "saved_low": 1.0485852754965825,
+   "saved_high": 1.3212174471256941,
+   "fuel_saved_kg": 322.1794887336382,
+   "added_kg": 199,
+   "nm_gain": 175.15535243651027
+  }
+ },
+ "friction_floor_m2": 1.0425184912681655,
+ "features_m2": {
+  "fixed floats instead of folding ones": 0.24642829810225503,
+  "removing the wing struts": -0.10495599641367771,
+  "hull step and chines": 0.20215639087859752,
+  "rear opening: upswept stern and blunt end": 0.45691443372441826,
+  "twin booms and their tail joints": 0.1733573865128784,
+  "propeller wash": 0.19597656513446488
+ }
+}

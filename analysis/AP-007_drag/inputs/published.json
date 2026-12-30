@@ -1,0 +1,35 @@
+{
+ "about": "counts: used in the average",
+ "aircraft": {
+  "pby-5a": {
+   "cd0": 0.0309,
+   "counts": true,
+   "short": "published, but seen before the prediction",
+   "source": "data/comparable-aircraft.csv, operator page quoting manual data"
+  },
+  "twin-otter": {
+   "cd0": 0.045,
+   "counts": true,
+   "short": "NASA flight test, first seen after the freeze",
+   "source": "NASA TM-83564 (NTRS 19840005105), table III: CD = 0.045 + 0.0414 CL2, e 0.7635"
+  },
+  "cl-215": {
+   "cd0": 0.0436,
+   "counts": true,
+   "short": "worked out from US Army climb tests",
+   "source": "ADA109513 para 15 and figs 1, 5: 500 and 1,090 ft/min at 10,000 ft, 105 kt indicated, about 1,345 bhp each, maker's 80% propeller. Also gives e 0.80. Cowl flaps 7 deg open"
+  },
+  "c-119": {
+   "cd0": 0.028,
+   "counts": true,
+   "short": "worked out from a Navy speed table",
+   "source": "R4Q-1 characteristics sheet, 1949: 228 and 235 kt at 18,000 ft, 2,300 bhp each. est: 85% propeller, e 0.8. The sheet's figures come from XC-82 flight tests"
+  },
+  "dc-3": {
+   "cd0": 0.0249,
+   "counts": false,
+   "short": "NOT COUNTED: recalled from Loftin SP-468, page not opened",
+   "source": "recalled"
+  }
+ }
+}

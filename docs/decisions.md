@@ -27,7 +27,9 @@ What has been settled, what is still open, and what earlier reports got wrong. N
 
 | Question | Suggested answer | Why it matters |
 |---|---|---|
-| What is the first aircraft's mission? | 500 kg over 200 nm, met even if it comes out heavy | The next redesign needs a fixed target. See the [credibility summary](research/credibility-think-tank/README.md) |
+| What is the first aircraft's mission? | Promise 500 kg over 200 nm, aim for 1,000 kg over 300 nm, and leave 600 nm for a later aircraft | The next redesign needs a fixed target. See the [airframe summary](research/airframe-think-tank/README.md) |
+| Do we give up the wide military pallet, the heated hold and flight in ice? | Yes, for the first aircraft | The pallet alone costs about 370 kg of cargo over 200 nm |
+| Do we also draw a rival with one body and a side door? | Yes, as a fair comparison | It might carry 450 kg more, but looks less like the Sea Duck |
 | Do we adopt three products: the aircraft, the engineering tools, and the workshop and laboratory? | Yes, with the aircraft leading | It changes what we build first. See the [engineering capability plan](research/engineering-capability-plan.md) |
 | Who is the named project lead? | One person, in writing | Funders, reviewers and later the FAA need one |
 | Which country and US state? Any students involved? | Record here | Decides which grants are possible |
@@ -42,7 +44,8 @@ What has been settled, what is still open, and what earlier reports got wrong. N
 | Size | Span 22.9 m (75 ft), length 19.9 m (65 ft), wing area 61 m² | [Dimensions](research/sea-duck-dimensions.md) |
 | Weight | 8,618 kg (19,000 lb) limit; 7,938 kg (17,500 lb) target | [Certification](research/certification-path.md) |
 | Cargo | Goal of 1,000 kg over about 600 nm. **No design meets it yet;** the best trial carries about 500 kg over 200 nm | [Closure check](../analysis/AP-005_closure/README.md) |
-| Drag area | Disputed: 2.1 m² in most studies, with drafts from the airframe group up to 3.2 m² | [Propulsion think tank](research/propulsion-think-tank/README.md) |
+| Empty weight | 7,220 kg for the concept. A slimmer redesign might reach 6,200 kg (5,550 to 6,850), not yet drawn | [Airframe summary](research/airframe-think-tank/README.md) |
+| Drag area | 3.2 m² for the concept and 2.6 m² for the slimmer redesign. Calculated, not measured | [Drag report](research/airframe-think-tank/2-drag.md) |
 | Landing gear | Wheels fold into closed wells in the hull sides. Avoid wheels in side floats or shoes, and wheels that poke through a shell moving with them | [Open alternatives](research/open-alternatives.md). Needs a patent lawyer's check |
 | Baseline hull | Conventional stepped hull with a rear body. The planing-tail hull is a rival to test | Correction below |
 
@@ -52,6 +55,9 @@ Older reports keep their original text. Where they disagree with this table, use
 
 | Date | What was said | Correction |
 |---|---|---|
+| 2026-12-29 | The concept's drag area is 2.1 m² | Plan with 3.2 m². Our method guessed four real aircraft too low, by 20% on average. Energy studies that used 2.1 show ranges about 15% too long for the concept. Solar panels still add almost no range. See the [drag report](research/airframe-think-tank/2-drag.md) |
+| 2026-12-29 | Airframe integration report: the redesign weighs 5,897 kg empty | Use 6,200 kg. The first figure left out about 300 kg of parts, such as wheel legs and the rear cover. See the [skeptic's report](research/airframe-think-tank/8-skeptic.md) |
+| 2026-12-29 | Airframe reports: wheels 3.1 m apart; struts save 240 kg; the pool model's deck sits 34 mm above water | Wheels need 3.6 m. Struts save between nothing and 220 kg. The deck should sit at 24 mm |
 | 2026-12-29 | A hull simulation needs 300 to 1,080 processor-core hours and a rented computer | That is one study at about 20 million cells. A coarse run of ours took 11 minutes on four laptop cores and came within 7% of a tank test, though it had not fully settled. See the [computing check](research/computing-check.md) |
 | 2026-12-29 | Sizing calculator: 8,249 kg takeoff weight carries 1,000 kg over a 695 nm leg | Too hopeful. The part-by-part check needs 10,213 kg for 600 nm. Use the calculator for comparing routes only |
 | 2026-12-29 | Layout report: the ramp opening is 0.10 m under water | That assumed level floating. The concept floats about 9° tail-down, so it is about 0.66 m under |

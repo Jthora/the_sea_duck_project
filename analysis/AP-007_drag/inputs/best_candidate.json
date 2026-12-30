@@ -1,0 +1,116 @@
+{
+ "name": "AP-005 best candidate",
+ "source": "AP-005 parameter file through closure.set_shape; estimates marked est in shapes.py",
+ "condition": {
+  "kt": 130,
+  "alt_m": 3048,
+  "kg": 8618
+ },
+ "span_m": 25.0,
+ "wing_area_m2": 61.0,
+ "surfaces": [
+  {
+   "name": "wing",
+   "exposed_m2": 52.981,
+   "chord_m": 2.44,
+   "tc": 0.15,
+   "skin": "flush",
+   "wash": 0.3
+  },
+  {
+   "name": "tailplane",
+   "exposed_m2": 11.765,
+   "chord_m": 1.044,
+   "tc": 0.11,
+   "q": 1.05,
+   "skin": "flush",
+   "wash": 0.5
+  },
+  {
+   "name": "two fins",
+   "exposed_m2": 11.579,
+   "chord_m": 1.462,
+   "tc": 0.11,
+   "q": 1.05,
+   "skin": "flush",
+   "wash": 0.6
+  }
+ ],
+ "bodies": [
+  {
+   "name": "hull",
+   "wet_m2": 145.757,
+   "length_m": 14.628,
+   "frontal_m2": 9.19,
+   "skin": "flush",
+   "hull": true,
+   "rise_m": 0.856,
+   "aft_m": 6.412,
+   "base_m2": 1.319,
+   "windscreen_m2": 1.1,
+   "windscreen_cd": 0.12
+  },
+  {
+   "name": "nacelles",
+   "n": 2,
+   "wet_m2": 20.641,
+   "length_m": 4.901,
+   "frontal_m2": 1.74,
+   "nacelle": true,
+   "q": 1.3,
+   "skin": "flush",
+   "wash": 1
+  },
+  {
+   "name": "booms",
+   "n": 2,
+   "wet_m2": 17.888,
+   "length_m": 8.931,
+   "frontal_m2": 0.692,
+   "nacelle": true,
+   "q": 1.1,
+   "skin": "flush",
+   "wash": 1
+  }
+ ],
+ "struts": [
+  {
+   "name": "wing struts",
+   "n": 2,
+   "length_m": 3.8,
+   "chord_m": 0.4,
+   "tc": 0.25,
+   "ends": 2
+  }
+ ],
+ "joints": [
+  {
+   "name": "tail joints",
+   "n": 12,
+   "chord_m": 1.462,
+   "tc": 0.11
+  }
+ ],
+ "bluff": [
+  {
+   "name": "stowed floats",
+   "n": 2,
+   "frontal_m2": 0.25,
+   "cd": 0.08
+  }
+ ],
+ "engines": {
+  "n": 2,
+  "kw": 783,
+  "type": "turboprop",
+  "prop_m": 2.69
+ },
+ "reference": {
+  "fixed_float_wet_m2": 6.63,
+  "fixed_float_frontal_m2": 0.472,
+  "ap005_drag_area_m2": 2.347,
+  "hull_width_m": 2.881,
+  "hull_depth_m": 3.884,
+  "step_depth_m": 0.263
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "name": "stern_deck",
+ "options": {
+  "load": "three Euro pallets",
+  "side": 0.85,
+  "stand": 1.7,
+  "stern": "deck",
+  "end": 0.62,
+  "narrow": null
+ },
+ "variables": [
+  4.635,
+  0.993,
+  1.029,
+  8.016,
+  12.736,
+  9.152,
+  13.345,
+  1.348,
+  2.538,
+  4.822,
+  3.041
+ ]
+}

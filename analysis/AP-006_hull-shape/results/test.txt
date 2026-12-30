@@ -1,0 +1,12 @@
+DRAG: four NACA hulls in a wind tunnel, hull alone (TN 1686). Same job, growing slimmer.
+  L/b  slimness  measured  skin-only rate  model B, frozen first  model C, fitted after
+    6     6.50            +0%            +0%            +0%            +0%   C/measured 0.963
+    9     7.66           -16%            +1%            -7%           -15%   C/measured 0.979
+   12     8.81           -25%            +0%           -13%           -24%   C/measured 0.971
+   15     9.80           -29%            +5%           -13%           -27%   C/measured 0.990
+  extra drag x slimness / frontal area: 0.303, 0.295, 0.308, 0.290; mean 0.299, used 0.277
+
+WEIGHT: PBY-5A hull skin thickness from the water pressure rule. Not blind: the list had been seen
+  keel pressure 157 kPa at 64 kt; bottom 1.79 mm x 36 m2 = 179 kg, listed 151 kg (+18%)
+  sides and deck at 0.8 mm x 100 m2 = 222 kg, listed 187 kg (+18%)
+  whole list put back together: 1510 kg against 1,710 kg without armour and flooring (it is built from that list; wheel wells were cut by 40%)

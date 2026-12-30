@@ -1,0 +1,621 @@
+{
+ "AP-001 concept": {
+  "wing": 1264.1,
+  "booms": 398.4,
+  "tail": 295.6,
+  "hull": 1423.7
+ },
+ "AP-001 best candidate": {
+  "wing": 1151.7,
+  "booms": 398.4,
+  "tail": 258.1,
+  "hull": 1443.4
+ },
+ "concept, sized": {
+  "wing": 941,
+  "booms": 290,
+  "tail": 255,
+  "hull": 2096,
+  "total": 3582,
+  "note": ""
+ },
+ "concept, braced wing": {
+  "wing": 951,
+  "booms": 290,
+  "tail": 255,
+  "hull": 2096,
+  "total": 3592,
+  "note": "strut 76 kg, 0.17 m2, pushes 123 kN"
+ },
+ "span 20 m, cantilever": {
+  "wing": 860,
+  "booms": 290,
+  "tail": 255,
+  "hull": 2097,
+  "total": 3502,
+  "note": ""
+ },
+ "span 20 m, braced": {
+  "wing": 877,
+  "booms": 290,
+  "tail": 255,
+  "hull": 2096,
+  "total": 3519,
+  "note": "strut 55 kg, 0.15 m2, pushes 132 kN"
+ },
+ "span 21.5 m, cantilever": {
+  "wing": 896,
+  "booms": 290,
+  "tail": 255,
+  "hull": 2096,
+  "total": 3538,
+  "note": ""
+ },
+ "span 21.5 m, braced": {
+  "wing": 913,
+  "booms": 290,
+  "tail": 255,
+  "hull": 2096,
+  "total": 3554,
+  "note": "strut 65 kg, 0.16 m2, pushes 127 kN"
+ },
+ "span 22.9 m, cantilever": {
+  "wing": 941,
+  "booms": 290,
+  "tail": 255,
+  "hull": 2096,
+  "total": 3582,
+  "note": ""
+ },
+ "span 22.9 m, braced": {
+  "wing": 951,
+  "booms": 290,
+  "tail": 255,
+  "hull": 2096,
+  "total": 3592,
+  "note": "strut 76 kg, 0.17 m2, pushes 123 kN"
+ },
+ "span 25 m, cantilever": {
+  "wing": 1035,
+  "booms": 290,
+  "tail": 255,
+  "hull": 2096,
+  "total": 3677,
+  "note": ""
+ },
+ "span 25 m, braced": {
+  "wing": 1033,
+  "booms": 290,
+  "tail": 255,
+  "hull": 2096,
+  "total": 3675,
+  "note": "strut 108 kg, 0.18 m2, pushes 135 kN"
+ },
+ "span 27 m, cantilever": {
+  "wing": 1152,
+  "booms": 290,
+  "tail": 255,
+  "hull": 2097,
+  "total": 3794,
+  "note": ""
+ },
+ "span 27 m, braced": {
+  "wing": 1134,
+  "booms": 290,
+  "tail": 255,
+  "hull": 2097,
+  "total": 3776,
+  "note": "strut 153 kg, 0.20 m2, pushes 151 kN"
+ },
+ "wing 12% thick, cantilever": {
+  "wing": 1001,
+  "booms": 290,
+  "tail": 255,
+  "hull": 2095,
+  "total": 3642,
+  "note": ""
+ },
+ "wing 18% thick, cantilever": {
+  "wing": 912,
+  "booms": 290,
+  "tail": 255,
+  "hull": 2096,
+  "total": 3553,
+  "note": ""
+ },
+ "wing area 50 m2 (water and stall loads rise)": {
+  "wing": 912,
+  "booms": 290,
+  "tail": 255,
+  "hull": 2308,
+  "total": 3765,
+  "note": ""
+ },
+ "carbon 2026: wing only": {
+  "wing": 685,
+  "booms": 290,
+  "tail": 255,
+  "hull": 2099,
+  "total": 3330,
+  "note": ""
+ },
+ "carbon 2026: booms only": {
+  "wing": 941,
+  "booms": 190,
+  "tail": 255,
+  "hull": 2096,
+  "total": 3481,
+  "note": "stiffness 128 kN/m each, skin area 38 m2, 4.3 Hz"
+ },
+ "carbon 2026: tail only": {
+  "wing": 941,
+  "booms": 290,
+  "tail": 223,
+  "hull": 2096,
+  "total": 3550,
+  "note": ""
+ },
+ "carbon 2026: hull only": {
+  "wing": 941,
+  "booms": 290,
+  "tail": 255,
+  "hull": 1655,
+  "total": 3141,
+  "note": ""
+ },
+ "carbon 2032: wing only": {
+  "wing": 582,
+  "booms": 290,
+  "tail": 255,
+  "hull": 2100,
+  "total": 3227,
+  "note": ""
+ },
+ "carbon 2032: booms only": {
+  "wing": 941,
+  "booms": 174,
+  "tail": 255,
+  "hull": 2096,
+  "total": 3465,
+  "note": "stiffness 132 kN/m each, skin area 38 m2, 4.4 Hz"
+ },
+ "carbon 2032: tail only": {
+  "wing": 941,
+  "booms": 290,
+  "tail": 185,
+  "hull": 2096,
+  "total": 3511,
+  "note": ""
+ },
+ "carbon 2032: hull only": {
+  "wing": 941,
+  "booms": 290,
+  "tail": 255,
+  "hull": 1410,
+  "total": 2897,
+  "note": ""
+ },
+ "carbon radical: wing only": {
+  "wing": 419,
+  "booms": 290,
+  "tail": 255,
+  "hull": 2102,
+  "total": 3067,
+  "note": ""
+ },
+ "carbon radical: booms only": {
+  "wing": 941,
+  "booms": 140,
+  "tail": 255,
+  "hull": 2096,
+  "total": 3432,
+  "note": "stiffness 146 kN/m each, skin area 38 m2, 4.7 Hz"
+ },
+ "carbon radical: tail only": {
+  "wing": 941,
+  "booms": 290,
+  "tail": 127,
+  "hull": 2096,
+  "total": 3454,
+  "note": ""
+ },
+ "carbon radical: hull only": {
+  "wing": 941,
+  "booms": 290,
+  "tail": 255,
+  "hull": 1025,
+  "total": 2511,
+  "note": ""
+ },
+ "one boom, 0.7 m wide at the root": {
+  "wing": 896,
+  "booms": 412,
+  "tail": 255,
+  "hull": 2103,
+  "total": 3666,
+  "note": "stiffness 242 kN/m each, skin area 15 m2, 3.9 Hz"
+ },
+ "one boom, 0.9 m wide at the root": {
+  "wing": 896,
+  "booms": 257,
+  "tail": 255,
+  "hull": 2103,
+  "total": 3511,
+  "note": "stiffness 242 kN/m each, skin area 19 m2, 4.1 Hz"
+ },
+ "one boom, 1.1 m wide at the root": {
+  "wing": 896,
+  "booms": 225,
+  "tail": 255,
+  "hull": 2103,
+  "total": 3480,
+  "note": "stiffness 310 kN/m each, skin area 23 m2, 4.7 Hz"
+ },
+ "one boom, 1.3 m wide at the root": {
+  "wing": 896,
+  "booms": 220,
+  "tail": 255,
+  "hull": 2103,
+  "total": 3474,
+  "note": "stiffness 417 kN/m each, skin area 28 m2, 5.5 Hz"
+ },
+ "two booms, strength only, no stiffness target": {
+  "wing": 941,
+  "booms": 290,
+  "tail": 255,
+  "hull": 2096,
+  "total": 3582,
+  "note": "stiffness 135 kN/m each, skin area 38 m2, 4.3 Hz"
+ },
+ "two booms, twice the stiffness": {
+  "wing": 941,
+  "booms": 498,
+  "tail": 255,
+  "hull": 2096,
+  "total": 3790,
+  "note": "stiffness 242 kN/m each, skin area 38 m2, 5.4 Hz"
+ },
+ "gust load cut by 30% with active controls": {
+  "wing": 925,
+  "booms": 290,
+  "tail": 255,
+  "hull": 2087,
+  "total": 3558,
+  "note": ""
+ },
+ "braced, strut meets the wing at 4.2 m": {
+  "wing": 949,
+  "booms": 290,
+  "tail": 255,
+  "hull": 2096,
+  "total": 3590,
+  "note": "strut 43 kg, 0.14 m2, pushes 148 kN"
+ },
+ "braced, strut meets the wing at 7.0 m": {
+  "wing": 986,
+  "booms": 290,
+  "tail": 255,
+  "hull": 2095,
+  "total": 3627,
+  "note": "strut 139 kg, 0.21 m2, pushes 109 kN"
+ },
+ "braced, strut meets the wing at 8.0 m": {
+  "wing": 1031,
+  "booms": 290,
+  "tail": 255,
+  "hull": 2095,
+  "total": 3671,
+  "note": "strut 196 kg, 0.24 m2, pushes 101 kN"
+ },
+ "wing without the twist from two tail booms": {
+  "wing": 884,
+  "booms": 290,
+  "tail": 255,
+  "hull": 2096,
+  "total": 3526,
+  "note": "stiffness 135 kN/m each, skin area 38 m2, 4.3 Hz"
+ },
+ "wing without water landing and float loads": {
+  "wing": 941,
+  "booms": 290,
+  "tail": 255,
+  "hull": 2096,
+  "total": 3582,
+  "note": ""
+ },
+ "hull that never lands on water": {
+  "wing": 941,
+  "booms": 290,
+  "tail": 255,
+  "hull": 1370,
+  "total": 2856,
+  "note": ""
+ },
+ "hull chine 20% narrower, same body": {
+  "wing": 941,
+  "booms": 290,
+  "tail": 255,
+  "hull": 1735,
+  "total": 3221,
+  "note": ""
+ },
+ "landing flaps to lift 2.6, takeoff 2.2": {
+  "wing": 941,
+  "booms": 290,
+  "tail": 255,
+  "hull": 1957,
+  "total": 3443,
+  "note": ""
+ },
+ "hull frames 0.35 m, stringers 0.08 m": {
+  "wing": 941,
+  "booms": 290,
+  "tail": 255,
+  "hull": 1982,
+  "total": 3469,
+  "note": ""
+ },
+ "hull frames 0.35 m, stringers 0.1 m": {
+  "wing": 941,
+  "booms": 290,
+  "tail": 255,
+  "hull": 1999,
+  "total": 3485,
+  "note": ""
+ },
+ "hull frames 0.35 m, stringers 0.15 m": {
+  "wing": 941,
+  "booms": 290,
+  "tail": 255,
+  "hull": 2071,
+  "total": 3558,
+  "note": ""
+ },
+ "hull frames 0.4 m, stringers 0.08 m": {
+  "wing": 941,
+  "booms": 290,
+  "tail": 255,
+  "hull": 2002,
+  "total": 3489,
+  "note": ""
+ },
+ "hull frames 0.4 m, stringers 0.1 m": {
+  "wing": 941,
+  "booms": 290,
+  "tail": 255,
+  "hull": 2020,
+  "total": 3506,
+  "note": ""
+ },
+ "hull frames 0.4 m, stringers 0.15 m": {
+  "wing": 941,
+  "booms": 290,
+  "tail": 255,
+  "hull": 2094,
+  "total": 3581,
+  "note": ""
+ },
+ "hull frames 0.5 m, stringers 0.08 m": {
+  "wing": 941,
+  "booms": 290,
+  "tail": 255,
+  "hull": 2008,
+  "total": 3495,
+  "note": ""
+ },
+ "hull frames 0.5 m, stringers 0.1 m": {
+  "wing": 941,
+  "booms": 290,
+  "tail": 255,
+  "hull": 2024,
+  "total": 3511,
+  "note": ""
+ },
+ "hull frames 0.5 m, stringers 0.15 m": {
+  "wing": 941,
+  "booms": 290,
+  "tail": 255,
+  "hull": 2096,
+  "total": 3582,
+  "note": ""
+ },
+ "hull frames 0.6 m, stringers 0.08 m": {
+  "wing": 941,
+  "booms": 290,
+  "tail": 255,
+  "hull": 2057,
+  "total": 3544,
+  "note": ""
+ },
+ "hull frames 0.6 m, stringers 0.1 m": {
+  "wing": 941,
+  "booms": 290,
+  "tail": 255,
+  "hull": 2073,
+  "total": 3559,
+  "note": ""
+ },
+ "hull frames 0.6 m, stringers 0.15 m": {
+  "wing": 941,
+  "booms": 290,
+  "tail": 255,
+  "hull": 2145,
+  "total": 3632,
+  "note": ""
+ },
+ "best candidate, sized": {
+  "wing": 1011,
+  "booms": 272,
+  "tail": 220,
+  "hull": 2001,
+  "total": 3503
+ },
+ "case METAL, same shape": {
+  "wing": 935,
+  "booms": 272,
+  "tail": 220,
+  "hull": 1964,
+  "total": 3391,
+  "empty": 7205,
+  "saves": 0,
+  "saves_low": 0,
+  "saves_high": 0,
+  "held_by_minimum": 0.4
+ },
+ "case METAL, chine 20% narrower": {
+  "wing": 935,
+  "booms": 272,
+  "tail": 220,
+  "hull": 1718,
+  "total": 3145,
+  "empty": 6946,
+  "saves": 246,
+  "saves_low": 123,
+  "saves_high": 271,
+  "held_by_minimum": 0.44
+ },
+ "case PROVEN": {
+  "wing": 681,
+  "booms": 178,
+  "tail": 190,
+  "hull": 1967,
+  "total": 3016,
+  "empty": 6811,
+  "saves": 375,
+  "saves_low": 187,
+  "saves_high": 412,
+  "held_by_minimum": 0.44
+ },
+ "case PROVEN, chine 20% narrower": {
+  "wing": 681,
+  "booms": 178,
+  "tail": 190,
+  "hull": 1721,
+  "total": 2770,
+  "empty": 6553,
+  "saves": 621,
+  "saves_low": 310,
+  "saves_high": 683,
+  "held_by_minimum": 0.49
+ },
+ "case IMPROVED": {
+  "wing": 578,
+  "booms": 163,
+  "tail": 158,
+  "hull": 1505,
+  "total": 2404,
+  "empty": 6168,
+  "saves": 987,
+  "saves_low": 494,
+  "saves_high": 1086,
+  "held_by_minimum": 0.47
+ },
+ "case RADICAL": {
+  "wing": 410,
+  "booms": 131,
+  "tail": 110,
+  "hull": 952,
+  "total": 1603,
+  "empty": 5327,
+  "saves": 1788,
+  "saves_low": 894,
+  "saves_high": 1967,
+  "held_by_minimum": 0.42
+ },
+ "case LIMIT: metal of unlimited strength, same sheets": {
+  "wing": 676,
+  "booms": 188,
+  "tail": 212,
+  "hull": 1388,
+  "total": 2464,
+  "empty": 6231,
+  "saves": 927,
+  "saves_low": 463,
+  "saves_high": 1020,
+  "held_by_minimum": 0.83
+ },
+ "case LIMIT: carbon of unlimited strength, 2026 sheets": {
+  "wing": 575,
+  "booms": 159,
+  "tail": 188,
+  "hull": 1214,
+  "total": 2136,
+  "empty": 5887,
+  "saves": 1255,
+  "saves_low": 627,
+  "saves_high": 1380,
+  "held_by_minimum": 0.83
+ },
+ "aircraft concept, sized": {
+  "empty": 7430,
+  "drag": 2.1,
+  "cargo200": 135,
+  "cargo600": -655
+ },
+ "aircraft concept, braced": {
+  "empty": 7441,
+  "drag": 2.27,
+  "cargo200": 102,
+  "cargo600": -711
+ },
+ "aircraft concept, span 25 m": {
+  "empty": 7530,
+  "drag": 2.1,
+  "cargo200": 62,
+  "cargo600": -705
+ },
+ "aircraft concept, span 27 m": {
+  "empty": 7653,
+  "drag": 2.1,
+  "cargo200": -42,
+  "cargo600": -792
+ },
+ "aircraft concept, span 25 m braced": {
+  "empty": 7528,
+  "drag": 2.28,
+  "cargo200": 39,
+  "cargo600": -753
+ },
+ "aircraft concept, one boom 0.9 m": {
+  "empty": 7356,
+  "drag": 2.02,
+  "cargo200": 220,
+  "cargo600": -559
+ },
+ "aircraft concept, one boom 1.1 m": {
+  "empty": 7323,
+  "drag": 2.04,
+  "cargo200": 250,
+  "cargo600": -531
+ },
+ "proven span 20": {
+  "wing": 644,
+  "empty": 6773,
+  "cargo200": 724,
+  "cargo600": -124
+ },
+ "proven span 21.5": {
+  "wing": 662,
+  "empty": 6791,
+  "cargo200": 735,
+  "cargo600": -90
+ },
+ "proven span 22.9": {
+  "wing": 681,
+  "empty": 6811,
+  "cargo200": 737,
+  "cargo600": -70
+ },
+ "proven span 25": {
+  "wing": 728,
+  "empty": 6862,
+  "cargo200": 713,
+  "cargo600": -72
+ },
+ "proven span 27": {
+  "wing": 792,
+  "empty": 6931,
+  "cargo200": 664,
+  "cargo600": -104
+ }
+}

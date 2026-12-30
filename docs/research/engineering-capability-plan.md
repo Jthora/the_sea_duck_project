@@ -1,6 +1,6 @@
 # Plan: build the aircraft and the ability to build aircraft, for $0
 
-*Written 2026-12-29 17:18 CST, rewritten 2026-12-29 17:49 CST. Wave 1 is approved and starts when the airframe group finishes. Waves 2 and 3 still need approval.*
+*Written 2026-12-29 17:18 CST, rewritten 2026-12-29 17:49 CST. The airframe group has finished and Wave 1 is running. Waves 2 and 3 still need approval.*
 
 **What changed:** the project has no budget. The first version made later work wait for a physical model. That was a mistake, and those conditions are gone. **Digital work can continue without buying anything.**
 
@@ -51,7 +51,9 @@ Removing the physical conditions brings back a risk: a computer can produce repo
 
 ## The groups
 
-### Running now: a lighter, slicker airframe
+### Finished: a lighter, slicker airframe
+
+**Result:** a slimmer aircraft of about 6,200 kg, not yet drawn. See the [summary](airframe-think-tank/README.md).
 
 This is still the most important work. The best trial aircraft is 7,059 kg empty, and the full mission needs about 5,760 kg. The group sorts the 1,300 kg gap into real savings, items left ashore and errors in our estimate. It also compares different layouts, so today's shape may not survive.
 

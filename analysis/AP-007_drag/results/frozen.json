@@ -1,0 +1,48 @@
+{
+ "files": {
+  "drag.py": "1ca18c5071e2ca8fdf4462e97ca65a0e6491112540df05c02d782c1cf16ecef4",
+  "inputs/pby-5a.json": "be48d8591c7723eb05691ece011a0651701f6ed442b0ead6811474723d79e50e",
+  "inputs/twin-otter.json": "32acd3a3813b574d1f3b3cd5624b38f573e54badd54377f9e499afb4b1ceddd5",
+  "inputs/skyvan.json": "773f88b72c2934ec09f7f4ef5efb21781a223e670fc087644a64ba2c1bd1b605",
+  "inputs/cl-215.json": "85046c5dd4d05b561d2f607db9ba885ee9b05296f94a58e9c8c984f30f02ffb4",
+  "inputs/dc-3.json": "361094d553d3521e0cae2c7dad33a8fc3d6321769345d57ea00a02de95955b09",
+  "inputs/c-119.json": "26efd2e264214e7b5f56245751f245adc785d4fbd82c33d0669305c195c4afe4",
+  "inputs/c-130.json": "e574c071779be562dd51c0e10abdf834dc4f2c85da87d91690dd8ed429b3055b",
+  "inputs/c-212.json": "b3027d5b7c3614106314d72527d5825719325cb7f5b919374e99d023823e4d78"
+ },
+ "predicted_CD0": {
+  "pby-5a": {
+   "with_wash": 0.0237,
+   "no_wash": 0.0233
+  },
+  "twin-otter": {
+   "with_wash": 0.0364,
+   "no_wash": 0.0359
+  },
+  "skyvan": {
+   "with_wash": 0.0522,
+   "no_wash": 0.0515
+  },
+  "cl-215": {
+   "with_wash": 0.0313,
+   "no_wash": 0.0307
+  },
+  "dc-3": {
+   "with_wash": 0.0207,
+   "no_wash": 0.0203
+  },
+  "c-119": {
+   "with_wash": 0.025,
+   "no_wash": 0.0243
+  },
+  "c-130": {
+   "with_wash": 0.028,
+   "no_wash": 0.0276
+  },
+  "c-212": {
+   "with_wash": 0.0384,
+   "no_wash": 0.0379
+  }
+ },
+ "time": "2026-12-29 17:24:47 CST"
+}

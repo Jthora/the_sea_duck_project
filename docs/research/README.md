@@ -51,6 +51,20 @@ New here? Read the two marked "Start here", then follow what interests you.
 | [Joining the results](credibility-think-tank/7-integration.md) | The concept misses 14 checks; the best trial misses 4 | 2026-12-29 17:21 |
 | [Finding the flaws](credibility-think-tank/8-skeptic.md) | Everything repeats. The concept's fins touch the water | 2026-12-29 17:34 |
 
+## A lighter, slicker airframe
+
+| Report | Main answer | Last edited (CST) |
+|---|---|---|
+| [**Start here:** what to do now](airframe-think-tank/README.md) | A hull 2.1 m wide and a bare hold might bring it to 6,200 kg. It could then carry 500 kg over 200 nm, with 81% odds by our own estimate | 2026-12-29 18:27 |
+| [Hull shape](airframe-think-tank/1-hull-shape.md) | A slim hull saves about 360 kg and gets the rear opening out of the water | 2026-12-29 17:52 |
+| [Drag](airframe-think-tank/2-drag.md) | Plan with 3.2 m², not 2.1. Cutting drag cannot close the weight gap alone | 2026-12-29 17:33 |
+| [Structure](airframe-think-tank/3-structure.md) | The hull is the heaviest part. Carbon wings, booms and tail save about 375 kg | 2026-12-29 17:35 |
+| [Materials and making](airframe-think-tank/4-materials-and-making.md) | Print the moulds and fittings, not metal skins | 2026-12-29 17:29 |
+| [Equipment](airframe-think-tank/5-equipment-diet.md) | What to leave ashore, and what each item weighs | 2026-12-29 17:26 |
+| [Other layouts](airframe-think-tank/6-configuration.md) | A single body with a side door carries more | 2026-12-29 17:28 |
+| [Joining the results](airframe-think-tank/7-integration.md) | One aircraft from all the savings. Its first weight was about 300 kg too low | 2026-12-29 18:26 |
+| [Finding the flaws](airframe-think-tank/8-skeptic.md) | The sums are right, but the inputs were hopeful | 2026-12-29 18:20 |
+
 ## Energy and propulsion
 
 | Report | Main answer | Last edited (CST) |
@@ -115,9 +129,9 @@ New here? Read the two marked "Start here", then follow what interests you.
 
 Plans for two more groups, on [digital credibility and solar power](next-think-tanks.md), were approved on 29 December 2026. The solar group finished at 17:12 CST. The credibility group finished at 17:39 CST.
 
-A group on a [lighter, slicker airframe](engineering-capability-plan.md#running-now-a-lighter-slicker-airframe) started at 17:18 CST the same day. The [engineering capability plan](engineering-capability-plan.md) proposes five more groups in three waves, using only free tools. Wave 1 is approved and starts when the airframe group finishes.
+A group on a [lighter, slicker airframe](airframe-think-tank/README.md) ran from 17:18 to 18:27 CST the same day. The [engineering capability plan](engineering-capability-plan.md) proposes five more groups in three waves, using only free tools. Wave 1 is running.
 
-A third group, looking for unpatented ground and preparing open design disclosures, started 2026-12-29 16:37 CST. Its drafts are not in the public repository, because publishing cannot be undone and needs a maintainer's decision first.
+A third group, looking for unpatented ground and preparing open design disclosures, ran from 16:37 to 18:39 CST on 2026-12-29. Its drafts are not in the public repository, because publishing cannot be undone and needs a maintainer's decision first.
 
 ## Calculations
 

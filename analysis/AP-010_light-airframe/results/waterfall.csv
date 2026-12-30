@@ -1,0 +1,22 @@
+step,kind,kg
+"Start: concept, AP-001 formulas",start,7220
+Structure averaged with member 3's sums from loads,corrected,65
+"Slim hull with a stern deck, same metal",real,-520
+"Longer legs, kneeling, loose ramps",real,52
+"Struts, 25 m span, smaller tail",real,-80
+"Smaller propellers, one more battery",real,-42
+Bare hold,real,-174
+"No hold heating, no approval for ice",real,-131
+No central hydraulics,real,-32
+"Built-in ramp replaced by a door, deck and stern cover",moved,-50
+Anchor kit ashore,moved,-26
+"Carbon wing, booms, tail, cowls, floats and floor",real,-438
+Parts that lower drag,real,51
+PROVEN,total,5897
+"Better carbon, carbon hull above the water, stronger flaps",real,-494
+More drag-lowering parts,real,26
+Lighter wheels and wiring,real,-52
+IMPROVED,total,5377
+"Thinnest carbon everywhere, gust control",real,-583
+More drag-lowering parts,real,126
+RADICAL,total,4920

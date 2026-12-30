@@ -1,0 +1,367 @@
+kind,item,property,value,low,high,unit,case,evidence,source,note
+material,2024-T3 aluminium sheet,density,2780,,,kg/m3,,observed by others,"Commonly quoted MIL-HDBK-5J value, recalled, not opened",
+material,2024-T3 aluminium sheet,stiffness,72.4,,,GPa,,observed by others,"Commonly quoted MIL-HDBK-5J value, recalled, not opened",
+material,2024-T3 aluminium sheet,tested strength,450,,,MPa,,observed by others,"Commonly quoted MIL-HDBK-5J value, recalled, not opened",
+material,2024-T3 aluminium sheet,"scatter, one standard deviation",3,,,%,,assumed,Estimate made for this study,
+material,2024-T3 aluminium sheet,design strength after knockdown,345,,,MPa,,assumed,Estimate made for this study,
+material,2024-T3 aluminium sheet,tested strength per kg,162,,,kNm/kg,,calculated,This script,
+material,2024-T3 aluminium sheet,design strength per kg,124,,,kNm/kg,,calculated,This script,
+material,2024-T3 aluminium sheet,stiffness per kg,26.0,,,MNm/kg,,calculated,This script,
+material,2024-T3 aluminium sheet,thinnest practical skin,0.5,,,mm,,assumed,Estimate made for this study,
+material,2024-T3 aluminium sheet,"weight against aluminium, strength-sized",1.0,,,ratio,,calculated,This script,
+material,2024-T3 aluminium sheet,"weight against aluminium, buckling-sized",1.0,,,ratio,,calculated,This script,
+material,2024-T3 aluminium sheet,"weight against aluminium, thinnest skin",0.78,,,ratio,,calculated,This script,
+material,2024-T3 aluminium sheet,fatigue,"about 138 MPa at 10 million cycles, smooth",,,,,observed by others,"Recalled textbook or data-sheet value, not opened",
+material,2024-T3 aluminium sheet,salt water,"Pits in salt water; needs cladding, primer and rinsing",,,,,observed by others,"Recalled textbook or data-sheet value, not opened",
+material,2024-T3 aluminium sheet,inspection,"Eye, eddy current",,,,,assumed,Estimate made for this study,
+material,2024-T3 aluminium sheet,repair,"Riveted patch, any workshop",,,,,assumed,Estimate made for this study,
+material,2024-T3 aluminium sheet,cost,"300 (150-600) USD/kg finished, est",,,,,assumed,Estimate made for this study,
+material,2024-T3 aluminium sheet,effort to qualify,Lowest: published design values,,,,,assumed,Estimate made for this study,
+material,7075-T6 aluminium sheet,density,2800,,,kg/m3,,observed by others,"Commonly quoted MIL-HDBK-5J value, recalled, not opened",
+material,7075-T6 aluminium sheet,stiffness,71.0,,,GPa,,observed by others,"Commonly quoted MIL-HDBK-5J value, recalled, not opened",
+material,7075-T6 aluminium sheet,tested strength,560,,,MPa,,observed by others,"Commonly quoted MIL-HDBK-5J value, recalled, not opened",
+material,7075-T6 aluminium sheet,"scatter, one standard deviation",3,,,%,,assumed,Estimate made for this study,
+material,7075-T6 aluminium sheet,design strength after knockdown,380,,,MPa,,assumed,Estimate made for this study,
+material,7075-T6 aluminium sheet,tested strength per kg,200,,,kNm/kg,,calculated,This script,
+material,7075-T6 aluminium sheet,design strength per kg,136,,,kNm/kg,,calculated,This script,
+material,7075-T6 aluminium sheet,stiffness per kg,25.4,,,MNm/kg,,calculated,This script,
+material,7075-T6 aluminium sheet,thinnest practical skin,0.5,,,mm,,assumed,Estimate made for this study,
+material,7075-T6 aluminium sheet,"weight against aluminium, strength-sized",0.91,,,ratio,,calculated,This script,
+material,7075-T6 aluminium sheet,"weight against aluminium, buckling-sized",1.01,,,ratio,,calculated,This script,
+material,7075-T6 aluminium sheet,"weight against aluminium, thinnest skin",0.79,,,ratio,,calculated,This script,
+material,7075-T6 aluminium sheet,fatigue,"about 159 MPa at 500 million cycles, smooth",,,,,observed by others,"Recalled textbook or data-sheet value, not opened",
+material,7075-T6 aluminium sheet,salt water,Stress-corrosion cracks across the grain; poor choice below the waterline,,,,,observed by others,"Recalled textbook or data-sheet value, not opened",
+material,7075-T6 aluminium sheet,inspection,"Eye, eddy current",,,,,assumed,Estimate made for this study,
+material,7075-T6 aluminium sheet,repair,Riveted patch,,,,,assumed,Estimate made for this study,
+material,7075-T6 aluminium sheet,cost,"300 (150-600) USD/kg finished, est",,,,,assumed,Estimate made for this study,
+material,7075-T6 aluminium sheet,effort to qualify,Lowest,,,,,assumed,Estimate made for this study,
+material,5083-H116 marine aluminium,density,2660,,,kg/m3,,observed by others,"Commonly quoted MIL-HDBK-5J value, recalled, not opened",
+material,5083-H116 marine aluminium,stiffness,71.0,,,GPa,,observed by others,"Commonly quoted MIL-HDBK-5J value, recalled, not opened",
+material,5083-H116 marine aluminium,tested strength,317,,,MPa,,observed by others,"Commonly quoted MIL-HDBK-5J value, recalled, not opened",
+material,5083-H116 marine aluminium,"scatter, one standard deviation",4,,,%,,assumed,Estimate made for this study,
+material,5083-H116 marine aluminium,design strength after knockdown,215,,,MPa,,assumed,Estimate made for this study,
+material,5083-H116 marine aluminium,tested strength per kg,119,,,kNm/kg,,calculated,This script,
+material,5083-H116 marine aluminium,design strength per kg,81,,,kNm/kg,,calculated,This script,
+material,5083-H116 marine aluminium,stiffness per kg,26.7,,,MNm/kg,,calculated,This script,
+material,5083-H116 marine aluminium,thinnest practical skin,1.0,,,mm,,assumed,Estimate made for this study,
+material,5083-H116 marine aluminium,"weight against aluminium, strength-sized",1.54,,,ratio,,calculated,This script,
+material,5083-H116 marine aluminium,"weight against aluminium, buckling-sized",0.96,,,ratio,,calculated,This script,
+material,5083-H116 marine aluminium,"weight against aluminium, thinnest skin",1.5,,,ratio,,calculated,This script,
+material,5083-H116 marine aluminium,fatigue,"low when welded, about 100 MPa range",,,,,observed by others,"Recalled textbook or data-sheet value, not opened",
+material,5083-H116 marine aluminium,salt water,Best sheet choice for bare salt water; keep below 65 C,,,,,observed by others,"Recalled textbook or data-sheet value, not opened",
+material,5083-H116 marine aluminium,inspection,"Eye, ultrasound at welds",,,,,assumed,Estimate made for this study,
+material,5083-H116 marine aluminium,repair,Weld or patch,,,,,assumed,Estimate made for this study,
+material,5083-H116 marine aluminium,cost,"250 (120-500) USD/kg finished, est",,,,,assumed,Estimate made for this study,
+material,5083-H116 marine aluminium,effort to qualify,"Low for sheet, medium for welds",,,,,assumed,Estimate made for this study,
+material,"Carbon/epoxy fabric, vacuum cured",density,1520,,,kg/m3,,observed by others,"AGATE-WP3.3-033051-134, Toray T700SC/2510 fabric, table 3.1.1 (opened)",
+material,"Carbon/epoxy fabric, vacuum cured",stiffness,39.9,,,GPa,,observed by others,"AGATE-WP3.3-033051-134, Toray T700SC/2510 fabric, table 3.1.1 (opened)",
+material,"Carbon/epoxy fabric, vacuum cured",tested strength,473,,,MPa,,observed by others,"AGATE-WP3.3-033051-134, Toray T700SC/2510 fabric, table 3.1.1 (opened)","hot, wet crushing strength of a layer"
+material,"Carbon/epoxy fabric, vacuum cured","scatter, one standard deviation",5,,,%,,assumed,Estimate made for this study,
+material,"Carbon/epoxy fabric, vacuum cured",design strength after knockdown,160,,,MPa,,assumed,Estimate made for this study,
+material,"Carbon/epoxy fabric, vacuum cured",tested strength per kg,311,,,kNm/kg,,calculated,This script,
+material,"Carbon/epoxy fabric, vacuum cured",design strength per kg,105,,,kNm/kg,,calculated,This script,
+material,"Carbon/epoxy fabric, vacuum cured",stiffness per kg,26.2,,,MNm/kg,,calculated,This script,
+material,"Carbon/epoxy fabric, vacuum cured",thinnest practical skin,0.66,,,mm,,assumed,Estimate made for this study,
+material,"Carbon/epoxy fabric, vacuum cured","weight against aluminium, strength-sized",1.18,,,ratio,,calculated,This script,
+material,"Carbon/epoxy fabric, vacuum cured","weight against aluminium, buckling-sized",0.67,,,ratio,,calculated,This script,
+material,"Carbon/epoxy fabric, vacuum cured","weight against aluminium, thinnest skin",0.56,,,ratio,,calculated,This script,
+material,"Carbon/epoxy fabric, vacuum cured",fatigue,little loss below 0.4% strain,,,,,observed by others,"Recalled textbook or data-sheet value, not opened",
+material,"Carbon/epoxy fabric, vacuum cured",salt water,"Does not rust, but eats bare aluminium beside it; glass layer needed",,,,,observed by others,"Recalled textbook or data-sheet value, not opened",
+material,"Carbon/epoxy fabric, vacuum cured",inspection,"Ultrasound, tap test",,,,,assumed,Estimate made for this study,
+material,"Carbon/epoxy fabric, vacuum cured",repair,"Scarf or bolted patch, clean dry shop",,,,,assumed,Estimate made for this study,
+material,"Carbon/epoxy fabric, vacuum cured",cost,"500 (250-1000) USD/kg finished, est",,,,,assumed,Estimate made for this study,
+material,"Carbon/epoxy fabric, vacuum cured",effort to qualify,"Medium: shared public data, then own equivalence tests",,,,,assumed,Estimate made for this study,
+material,"Carbon/epoxy tape, aimed fibres",density,1560,,,kg/m3,,observed by others,"Recalled textbook or data-sheet value, not opened",
+material,"Carbon/epoxy tape, aimed fibres",stiffness,68.0,,,GPa,,observed by others,"Recalled textbook or data-sheet value, not opened",
+material,"Carbon/epoxy tape, aimed fibres",tested strength,900,,,MPa,,observed by others,"Recalled textbook or data-sheet value, not opened",
+material,"Carbon/epoxy tape, aimed fibres","scatter, one standard deviation",5,,,%,,assumed,Estimate made for this study,
+material,"Carbon/epoxy tape, aimed fibres",design strength after knockdown,272,,,MPa,,assumed,Estimate made for this study,
+material,"Carbon/epoxy tape, aimed fibres",tested strength per kg,577,,,kNm/kg,,calculated,This script,
+material,"Carbon/epoxy tape, aimed fibres",design strength per kg,174,,,kNm/kg,,calculated,This script,
+material,"Carbon/epoxy tape, aimed fibres",stiffness per kg,43.6,,,MNm/kg,,calculated,This script,
+material,"Carbon/epoxy tape, aimed fibres",thinnest practical skin,0.55,,,mm,,assumed,Estimate made for this study,
+material,"Carbon/epoxy tape, aimed fibres","weight against aluminium, strength-sized",0.71,,,ratio,,calculated,This script,
+material,"Carbon/epoxy tape, aimed fibres","weight against aluminium, buckling-sized",0.57,,,ratio,,calculated,This script,
+material,"Carbon/epoxy tape, aimed fibres","weight against aluminium, thinnest skin",0.48,,,ratio,,calculated,This script,
+material,"Carbon/epoxy tape, aimed fibres",fatigue,little loss below 0.4% strain,,,,,observed by others,"Recalled textbook or data-sheet value, not opened",
+material,"Carbon/epoxy tape, aimed fibres",salt water,As above,,,,,observed by others,"Recalled textbook or data-sheet value, not opened",
+material,"Carbon/epoxy tape, aimed fibres",inspection,Ultrasound,,,,,assumed,Estimate made for this study,
+material,"Carbon/epoxy tape, aimed fibres",repair,As above,,,,,assumed,Estimate made for this study,
+material,"Carbon/epoxy tape, aimed fibres",cost,"600 (300-1200) USD/kg finished, est",,,,,assumed,Estimate made for this study,
+material,"Carbon/epoxy tape, aimed fibres",effort to qualify,Medium,,,,,assumed,Estimate made for this study,
+material,"Carbon/PPS tape, placed and welded by robot",density,1600,,,kg/m3,,observed by others,"Chadwick and others 2025, elib.dlr.de/212551, tables 1 and 7 (opened)",
+material,"Carbon/PPS tape, placed and welded by robot",stiffness,45.0,,,GPa,,observed by others,"Recalled textbook or data-sheet value, not opened",
+material,"Carbon/PPS tape, placed and welded by robot",tested strength,652,,,MPa,,observed by others,"Chadwick and others 2025, elib.dlr.de/212551, tables 1 and 7 (opened)",
+material,"Carbon/PPS tape, placed and welded by robot","scatter, one standard deviation",5,,,%,,assumed,Estimate made for this study,
+material,"Carbon/PPS tape, placed and welded by robot",design strength after knockdown,170,,,MPa,,assumed,Estimate made for this study,
+material,"Carbon/PPS tape, placed and welded by robot",tested strength per kg,408,,,kNm/kg,,calculated,This script,
+material,"Carbon/PPS tape, placed and welded by robot",design strength per kg,106,,,kNm/kg,,calculated,This script,
+material,"Carbon/PPS tape, placed and welded by robot",stiffness per kg,28.1,,,MNm/kg,,calculated,This script,
+material,"Carbon/PPS tape, placed and welded by robot",thinnest practical skin,0.55,,,mm,,assumed,Estimate made for this study,
+material,"Carbon/PPS tape, placed and welded by robot","weight against aluminium, strength-sized",1.17,,,ratio,,calculated,This script,
+material,"Carbon/PPS tape, placed and welded by robot","weight against aluminium, buckling-sized",0.67,,,ratio,,calculated,This script,
+material,"Carbon/PPS tape, placed and welded by robot","weight against aluminium, thinnest skin",0.49,,,ratio,,calculated,This script,
+material,"Carbon/PPS tape, placed and welded by robot",fatigue,good; delamination resistant,,,,,observed by others,"Recalled textbook or data-sheet value, not opened",
+material,"Carbon/PPS tape, placed and welded by robot",salt water,Low water uptake; same aluminium problem,,,,,observed by others,"Recalled textbook or data-sheet value, not opened",
+material,"Carbon/PPS tape, placed and welded by robot",inspection,Ultrasound at welds,,,,,assumed,Estimate made for this study,
+material,"Carbon/PPS tape, placed and welded by robot",repair,Reheat or bolt,,,,,assumed,Estimate made for this study,
+material,"Carbon/PPS tape, placed and welded by robot",cost,"700 (350-1500) USD/kg finished, est",,,,,assumed,Estimate made for this study,
+material,"Carbon/PPS tape, placed and welded by robot",effort to qualify,High: weld process has little light-aircraft history,,,,,assumed,Estimate made for this study,
+material,"Scalmalloy, laser printed",density,2670,,,kg/m3,,observed by others,Velo3D Scalmalloy data sheet (search summary; page refused),
+material,"Scalmalloy, laser printed",stiffness,70.0,,,GPa,,observed by others,"Recalled textbook or data-sheet value, not opened",
+material,"Scalmalloy, laser printed",tested strength,503,,,MPa,,observed by others,Velo3D Scalmalloy data sheet (search summary; page refused),
+material,"Scalmalloy, laser printed","scatter, one standard deviation",5,,,%,,assumed,Estimate made for this study,
+material,"Scalmalloy, laser printed",design strength after knockdown,300,,,MPa,,assumed,Estimate made for this study,
+material,"Scalmalloy, laser printed",tested strength per kg,188,,,kNm/kg,,calculated,This script,
+material,"Scalmalloy, laser printed",design strength per kg,112,,,kNm/kg,,calculated,This script,
+material,"Scalmalloy, laser printed",stiffness per kg,26.2,,,MNm/kg,,calculated,This script,
+material,"Scalmalloy, laser printed",thinnest practical skin,1.0,,,mm,,assumed,"ESAFORM 2024 thin AlSi10Mg specimens, munin.uit.no/handle/10037/35846 (search summary)",
+material,"Scalmalloy, laser printed","weight against aluminium, strength-sized",1.1,,,ratio,,calculated,This script,
+material,"Scalmalloy, laser printed","weight against aluminium, buckling-sized",0.97,,,ratio,,calculated,This script,
+material,"Scalmalloy, laser printed","weight against aluminium, thinnest skin",1.5,,,ratio,,calculated,This script,
+material,"Scalmalloy, laser printed",fatigue,"130 MPa as printed, 265 MPa turned",,,,,observed by others,"Raab and others, quoted in a later paper (search summary)",
+material,"Scalmalloy, laser printed",salt water,Beat 5182 in one salt test; no long service record,,,,,observed by others,"Swansea University, cronfa.swansea.ac.uk/Record/cronfa64683 (search summary)",
+material,"Scalmalloy, laser printed",inspection,CT scan for small parts only,,,,,assumed,Estimate made for this study,
+material,"Scalmalloy, laser printed",repair,Bolt-on patch; no approved weld repair found,,,,,assumed,Estimate made for this study,
+material,"Scalmalloy, laser printed",cost,"450 (300-1500) USD/kg printed, plus finishing",,,,,assumed,Powder supplier estimate in metal-am.com (search summary; page refused),
+material,"Scalmalloy, laser printed",effort to qualify,High: about 2 to 10 million USD if new,,,,,assumed,"3dprint.com trade article, 2 to 10 million USD for a new alloy (search summary)",
+material,"AlSi10Mg or F357, laser printed",density,2670,,,kg/m3,,observed by others,"SFF 2024 paper 58, University of Texas archive (opened)",
+material,"AlSi10Mg or F357, laser printed",stiffness,70.0,,,GPa,,observed by others,"Recalled textbook or data-sheet value, not opened",
+material,"AlSi10Mg or F357, laser printed",tested strength,355,,,MPa,,observed by others,"SFF 2024 paper 58, University of Texas archive (opened)",
+material,"AlSi10Mg or F357, laser printed","scatter, one standard deviation",6,,,%,,assumed,Estimate made for this study,
+material,"AlSi10Mg or F357, laser printed",design strength after knockdown,200,,,MPa,,assumed,Estimate made for this study,
+material,"AlSi10Mg or F357, laser printed",tested strength per kg,133,,,kNm/kg,,calculated,This script,
+material,"AlSi10Mg or F357, laser printed",design strength per kg,75,,,kNm/kg,,calculated,This script,
+material,"AlSi10Mg or F357, laser printed",stiffness per kg,26.2,,,MNm/kg,,calculated,This script,
+material,"AlSi10Mg or F357, laser printed",thinnest practical skin,1.0,,,mm,,assumed,"ESAFORM 2024 thin AlSi10Mg specimens, munin.uit.no/handle/10037/35846 (search summary)",
+material,"AlSi10Mg or F357, laser printed","weight against aluminium, strength-sized",1.66,,,ratio,,calculated,This script,
+material,"AlSi10Mg or F357, laser printed","weight against aluminium, buckling-sized",0.97,,,ratio,,calculated,This script,
+material,"AlSi10Mg or F357, laser printed","weight against aluminium, thinnest skin",1.5,,,ratio,,calculated,This script,
+material,"AlSi10Mg or F357, laser printed",fatigue,"45 to 63 MPa as printed, 2 million cycles",,,,,observed by others,mdpi.com/1996-1944/16/17/5964 (page read by a summarising tool),
+material,"AlSi10Mg or F357, laser printed",salt water,Pits; salt spray lowered fatigue life,,,,,observed by others,mdpi.com/1996-1944/16/17/5964 (page read by a summarising tool),
+material,"AlSi10Mg or F357, laser printed",inspection,CT scan for small parts only,,,,,assumed,Estimate made for this study,
+material,"AlSi10Mg or F357, laser printed",repair,Bolt-on patch,,,,,assumed,Estimate made for this study,
+material,"AlSi10Mg or F357, laser printed",cost,450 (300-1500) USD/kg printed,,,,,assumed,Powder supplier estimate in metal-am.com (search summary; page refused),
+material,"AlSi10Mg or F357, laser printed",effort to qualify,High,,,,,assumed,Estimate made for this study,
+material,"Ti-6Al-4V, laser printed, hot pressed",density,4430,,,kg/m3,,observed by others,"Recalled textbook or data-sheet value, not opened",
+material,"Ti-6Al-4V, laser printed, hot pressed",stiffness,114.0,,,GPa,,observed by others,"Recalled textbook or data-sheet value, not opened",
+material,"Ti-6Al-4V, laser printed, hot pressed",tested strength,950,,,MPa,,observed by others,"Recalled textbook or data-sheet value, not opened",
+material,"Ti-6Al-4V, laser printed, hot pressed","scatter, one standard deviation",3,,,%,,assumed,Estimate made for this study,
+material,"Ti-6Al-4V, laser printed, hot pressed",design strength after knockdown,700,,,MPa,,assumed,Estimate made for this study,
+material,"Ti-6Al-4V, laser printed, hot pressed",tested strength per kg,214,,,kNm/kg,,calculated,This script,
+material,"Ti-6Al-4V, laser printed, hot pressed",design strength per kg,158,,,kNm/kg,,calculated,This script,
+material,"Ti-6Al-4V, laser printed, hot pressed",stiffness per kg,25.7,,,MNm/kg,,calculated,This script,
+material,"Ti-6Al-4V, laser printed, hot pressed",thinnest practical skin,0.8,,,mm,,assumed,"ESAFORM 2024 thin AlSi10Mg specimens, munin.uit.no/handle/10037/35846 (search summary)",
+material,"Ti-6Al-4V, laser printed, hot pressed","weight against aluminium, strength-sized",0.79,,,ratio,,calculated,This script,
+material,"Ti-6Al-4V, laser printed, hot pressed","weight against aluminium, buckling-sized",1.37,,,ratio,,calculated,This script,
+material,"Ti-6Al-4V, laser printed, hot pressed","weight against aluminium, thinnest skin",1.99,,,ratio,,calculated,This script,
+material,"Ti-6Al-4V, laser printed, hot pressed",fatigue,"about 550 MPa machined, 200 MPa as printed, recalled",,,,,observed by others,"Recalled textbook or data-sheet value, not opened",
+material,"Ti-6Al-4V, laser printed, hot pressed",salt water,"Excellent in salt water, safe beside carbon",,,,,observed by others,"Recalled textbook or data-sheet value, not opened",
+material,"Ti-6Al-4V, laser printed, hot pressed",inspection,"CT scan, dye",,,,,assumed,Estimate made for this study,
+material,"Ti-6Al-4V, laser printed, hot pressed",repair,Replace the part,,,,,assumed,Estimate made for this study,
+material,"Ti-6Al-4V, laser printed, hot pressed",cost,1500 (800-4000) USD/kg,,,,,assumed,Estimate made for this study,
+material,"Ti-6Al-4V, laser printed, hot pressed",effort to qualify,Medium: public data set in progress at NIAR,,,,,assumed,Estimate made for this study,
+material,"Continuous carbon in nylon, desktop printed",density,1400,,,kg/m3,,observed by others,"Recalled textbook or data-sheet value, not opened",
+material,"Continuous carbon in nylon, desktop printed",stiffness,23.0,,,GPa,,observed by others,"Recalled textbook or data-sheet value, not opened",
+material,"Continuous carbon in nylon, desktop printed",tested strength,300,,,MPa,,observed by others,"Recalled textbook or data-sheet value, not opened",
+material,"Continuous carbon in nylon, desktop printed","scatter, one standard deviation",8,,,%,,assumed,Estimate made for this study,
+material,"Continuous carbon in nylon, desktop printed",design strength after knockdown,60,,,MPa,,assumed,Estimate made for this study,
+material,"Continuous carbon in nylon, desktop printed",tested strength per kg,214,,,kNm/kg,,calculated,This script,
+material,"Continuous carbon in nylon, desktop printed",design strength per kg,43,,,kNm/kg,,calculated,This script,
+material,"Continuous carbon in nylon, desktop printed",stiffness per kg,16.4,,,MNm/kg,,calculated,This script,
+material,"Continuous carbon in nylon, desktop printed",thinnest practical skin,0.5,,,mm,,assumed,Estimate made for this study,
+material,"Continuous carbon in nylon, desktop printed","weight against aluminium, strength-sized",2.9,,,ratio,,calculated,This script,
+material,"Continuous carbon in nylon, desktop printed","weight against aluminium, buckling-sized",0.74,,,ratio,,calculated,This script,
+material,"Continuous carbon in nylon, desktop printed","weight against aluminium, thinnest skin",0.39,,,ratio,,calculated,This script,
+material,"Continuous carbon in nylon, desktop printed",fatigue,little data,,,,,observed by others,"Recalled textbook or data-sheet value, not opened",
+material,"Continuous carbon in nylon, desktop printed",salt water,Nylon takes up water,,,,,observed by others,"Recalled textbook or data-sheet value, not opened",
+material,"Continuous carbon in nylon, desktop printed",inspection,CT scan,,,,,assumed,Estimate made for this study,
+material,"Continuous carbon in nylon, desktop printed",repair,Replace the part,,,,,assumed,Estimate made for this study,
+material,"Continuous carbon in nylon, desktop printed",cost,400 (200-900) USD/kg,,,,,assumed,Estimate made for this study,
+material,"Continuous carbon in nylon, desktop printed",effort to qualify,High: no public design values found,,,,,assumed,Estimate made for this study,
+material,"ULTEM 9085, printed plastic",density,1270,,,kg/m3,,observed by others,NCAMP material specification NMS 085/1 Rev A (search summary),
+material,"ULTEM 9085, printed plastic",stiffness,2.2,,,GPa,,observed by others,"Recalled textbook or data-sheet value, not opened",
+material,"ULTEM 9085, printed plastic",tested strength,63,,,MPa,,observed by others,NCAMP material specification NMS 085/1 Rev A (search summary),
+material,"ULTEM 9085, printed plastic","scatter, one standard deviation",6,,,%,,assumed,Estimate made for this study,
+material,"ULTEM 9085, printed plastic",design strength after knockdown,30,,,MPa,,assumed,Estimate made for this study,
+material,"ULTEM 9085, printed plastic",tested strength per kg,50,,,kNm/kg,,calculated,This script,
+material,"ULTEM 9085, printed plastic",design strength per kg,24,,,kNm/kg,,calculated,This script,
+material,"ULTEM 9085, printed plastic",stiffness per kg,1.7,,,MNm/kg,,calculated,This script,
+material,"ULTEM 9085, printed plastic",thinnest practical skin,1.0,,,mm,,assumed,Estimate made for this study,
+material,"ULTEM 9085, printed plastic","weight against aluminium, strength-sized",5.25,,,ratio,,calculated,This script,
+material,"ULTEM 9085, printed plastic","weight against aluminium, buckling-sized",1.46,,,ratio,,calculated,This script,
+material,"ULTEM 9085, printed plastic","weight against aluminium, thinnest skin",0.71,,,ratio,,calculated,This script,
+material,"ULTEM 9085, printed plastic",fatigue,creeps under steady load,,,,,observed by others,"Recalled textbook or data-sheet value, not opened",
+material,"ULTEM 9085, printed plastic",salt water,Not harmed by salt,,,,,observed by others,"Recalled textbook or data-sheet value, not opened",
+material,"ULTEM 9085, printed plastic",inspection,"Eye, weighing",,,,,assumed,Estimate made for this study,
+material,"ULTEM 9085, printed plastic",repair,Replace the part,,,,,assumed,Estimate made for this study,
+material,"ULTEM 9085, printed plastic",cost,400 (200-900) USD/kg,,,,,assumed,Estimate made for this study,
+material,"ULTEM 9085, printed plastic",effort to qualify,Low: free public data exists,,,,,assumed,Estimate made for this study,
+material,"Short carbon in ABS, large-format print",density,1140,,,kg/m3,,observed by others,"Recalled textbook or data-sheet value, not opened",
+material,"Short carbon in ABS, large-format print",stiffness,10.0,,,GPa,,observed by others,"Recalled textbook or data-sheet value, not opened",
+material,"Short carbon in ABS, large-format print",tested strength,60,,,MPa,,observed by others,"Recalled textbook or data-sheet value, not opened",
+material,"Short carbon in ABS, large-format print","scatter, one standard deviation",10,,,%,,assumed,Estimate made for this study,
+material,"Short carbon in ABS, large-format print",design strength after knockdown,8,,,MPa,,assumed,Estimate made for this study,
+material,"Short carbon in ABS, large-format print",tested strength per kg,53,,,kNm/kg,,calculated,This script,
+material,"Short carbon in ABS, large-format print",design strength per kg,7,,,kNm/kg,,calculated,This script,
+material,"Short carbon in ABS, large-format print",stiffness per kg,8.8,,,MNm/kg,,calculated,This script,
+material,"Short carbon in ABS, large-format print",thinnest practical skin,4.0,,,mm,,assumed,Estimate made for this study,
+material,"Short carbon in ABS, large-format print","weight against aluminium, strength-sized",17.68,,,ratio,,calculated,This script,
+material,"Short carbon in ABS, large-format print","weight against aluminium, buckling-sized",0.79,,,ratio,,calculated,This script,
+material,"Short carbon in ABS, large-format print","weight against aluminium, thinnest skin",2.56,,,ratio,,calculated,This script,
+material,"Short carbon in ABS, large-format print",fatigue,layers part first,,,,,observed by others,"Recalled textbook or data-sheet value, not opened",
+material,"Short carbon in ABS, large-format print",salt water,"Softens near 100 C, burns",,,,,observed by others,"Recalled textbook or data-sheet value, not opened",
+material,"Short carbon in ABS, large-format print",inspection,"Eye, tap",,,,,assumed,Estimate made for this study,
+material,"Short carbon in ABS, large-format print",repair,Cut out and glue,,,,,assumed,Estimate made for this study,
+material,"Short carbon in ABS, large-format print",cost,30 (15-60) USD/kg,,,,,assumed,Estimate made for this study,
+material,"Short carbon in ABS, large-format print",effort to qualify,Not suitable for main structure; good for moulds,,,,,assumed,Estimate made for this study,
+joint,riveted or bolted strap,"weight per metre, 0.8 mm skin",0.514,0.308,0.823,kg/m,,calculated,This script,range is an estimate
+joint,bonded and bolted strap,"weight per metre, 0.8 mm skin",0.224,0.134,0.358,kg/m,,calculated,This script,range is an estimate
+joint,friction stir butt weld,"weight per metre, 0.8 mm skin",0.05,0.03,0.079,kg/m,,calculated,This script,range is an estimate
+joint,carbon bolted strap,"weight per metre, 0.8 mm skin",1.24,0.744,1.985,kg/m,,calculated,This script,range is an estimate
+joint,riveted or bolted strap,"weight per metre, 1.2 mm skin",0.821,0.493,1.314,kg/m,,calculated,This script,range is an estimate
+joint,bonded and bolted strap,"weight per metre, 1.2 mm skin",0.392,0.235,0.627,kg/m,,calculated,This script,range is an estimate
+joint,friction stir butt weld,"weight per metre, 1.2 mm skin",0.064,0.039,0.103,kg/m,,calculated,This script,range is an estimate
+joint,carbon bolted strap,"weight per metre, 1.2 mm skin",1.166,0.699,1.865,kg/m,,calculated,This script,range is an estimate
+joint,riveted or bolted strap,"weight per metre, 1.6 mm skin",1.541,0.925,2.466,kg/m,,calculated,This script,range is an estimate
+joint,bonded and bolted strap,"weight per metre, 1.6 mm skin",0.623,0.374,0.996,kg/m,,calculated,This script,range is an estimate
+joint,friction stir butt weld,"weight per metre, 1.6 mm skin",0.079,0.048,0.127,kg/m,,calculated,This script,range is an estimate
+joint,carbon bolted strap,"weight per metre, 1.6 mm skin",1.151,0.69,1.841,kg/m,,calculated,This script,range is an estimate
+joint,riveted or bolted strap,"weight per metre, 2.4 mm skin",2.603,1.562,4.165,kg/m,,calculated,This script,range is an estimate
+joint,bonded and bolted strap,"weight per metre, 2.4 mm skin",1.256,0.754,2.01,kg/m,,calculated,This script,range is an estimate
+joint,friction stir butt weld,"weight per metre, 2.4 mm skin",0.109,0.065,0.174,kg/m,,calculated,This script,range is an estimate
+joint,carbon bolted strap,"weight per metre, 2.4 mm skin",1.48,0.888,2.368,kg/m,,calculated,This script,range is an estimate
+joint,riveted or bolted strap,hull joints with 0.25 m panels,846,508,1354,kg,,calculated,This script,+729 kg against riveted sheet
+joint,bonded and bolted strap,hull joints with 0.25 m panels,404,242,646,kg,,calculated,This script,+286 kg against riveted sheet
+joint,friction stir butt weld,hull joints with 0.25 m panels,66,40,106,kg,,calculated,This script,-51 kg against riveted sheet
+joint,riveted or bolted strap,hull joints with 0.4 m panels,529,317,846,kg,,calculated,This script,+411 kg against riveted sheet
+joint,bonded and bolted strap,hull joints with 0.4 m panels,252,151,404,kg,,calculated,This script,+135 kg against riveted sheet
+joint,friction stir butt weld,hull joints with 0.4 m panels,42,25,66,kg,,calculated,This script,-76 kg against riveted sheet
+joint,riveted or bolted strap,hull joints with 0.6 m panels,353,212,564,kg,,calculated,This script,+235 kg against riveted sheet
+joint,bonded and bolted strap,hull joints with 0.6 m panels,168,101,269,kg,,calculated,This script,+51 kg against riveted sheet
+joint,friction stir butt weld,hull joints with 0.6 m panels,28,17,44,kg,,calculated,This script,-90 kg against riveted sheet
+joint,riveted or bolted strap,hull joints with 0.8 m panels,264,159,423,kg,,calculated,This script,+147 kg against riveted sheet
+joint,bonded and bolted strap,hull joints with 0.8 m panels,126,76,202,kg,,calculated,This script,+9 kg against riveted sheet
+joint,friction stir butt weld,hull joints with 0.8 m panels,21,12,33,kg,,calculated,This script,-97 kg against riveted sheet
+joint,riveted or bolted strap,hull joints with 1.2 m panels,176,106,282,kg,,calculated,This script,+59 kg against riveted sheet
+joint,bonded and bolted strap,hull joints with 1.2 m panels,84,50,135,kg,,calculated,This script,-33 kg against riveted sheet
+joint,friction stir butt weld,hull joints with 1.2 m panels,14,8,22,kg,,calculated,This script,-104 kg against riveted sheet
+joint,riveted or bolted strap,hull joints with 2.0 m panels,106,63,169,kg,,calculated,This script,-12 kg against riveted sheet
+joint,bonded and bolted strap,hull joints with 2.0 m panels,50,30,81,kg,,calculated,This script,-67 kg against riveted sheet
+joint,friction stir butt weld,hull joints with 2.0 m panels,8,5,13,kg,,calculated,This script,-109 kg against riveted sheet
+joint,riveted or bolted strap,hull joints with 3.0 m panels,71,42,113,kg,,calculated,This script,-47 kg against riveted sheet
+joint,bonded and bolted strap,hull joints with 3.0 m panels,34,20,54,kg,,calculated,This script,-84 kg against riveted sheet
+joint,friction stir butt weld,hull joints with 3.0 m panels,6,3,9,kg,,calculated,This script,-112 kg against riveted sheet
+joint,riveted or bolted strap,hull joints with 5.0 m panels,42,25,68,kg,,calculated,This script,-75 kg against riveted sheet
+joint,bonded and bolted strap,hull joints with 5.0 m panels,20,12,32,kg,,calculated,This script,-97 kg against riveted sheet
+joint,friction stir butt weld,hull joints with 5.0 m panels,3,2,5,kg,,calculated,This script,-114 kg against riveted sheet
+joint,riveted or bolted strap,"weight per metre, 1.2 mm skin, lightly loaded seam",0.564,0.338,0.902,kg/m,,calculated,This script,
+joint,friction stir on sheet,hull saving scaled from the Eclipse 500,25,,,kg,PROVEN,calculated,"2002 conference paper, sites.ualberta.ca/~pmendez, second-hand estimate (search summary)","0.18 kg/m over 143 m; use this, not the larger model value"
+joint,take-apart wing joint,share of wing weight,15,10,20,%,,observed by others,"Udin and Anderson 1992 wing mass formula, coefficient table (search summary)",
+joint,"250 m wind blade cut into segments, bolted",added weight,,4.1,62,%,,simulated,"osti.gov/pages/biblio/1840617, 250 m blade study, abstract (opened)",
+joint,"250 m wind blade cut into segments, bonded",added weight,,0.4,3.6,%,,simulated,"osti.gov/pages/biblio/1840617, 250 m blade study, abstract (opened)",
+cost,"printed aluminium, bolted",cheapest square panel size,0.77,0.63,1.01,m,,calculated,This script,about 12735 USD/m2; largest size assumed practical 0.8 m; every price is an estimate
+cost,"printed aluminium, bonded and bolted",cheapest square panel size,0.68,0.58,0.9,m,,calculated,This script,about 10471 USD/m2; largest size assumed practical 0.8 m; every price is an estimate
+cost,"printed aluminium, friction stir",cheapest square panel size,0.61,0.5,0.77,m,,calculated,This script,about 7611 USD/m2; largest size assumed practical 0.8 m; every price is an estimate
+cost,"aluminium sheet, riveted",cheapest square panel size,2.4,1.97,3.03,m,,calculated,This script,about 4380 USD/m2; largest size assumed practical 3.6 m; every price is an estimate
+cost,"aluminium sheet, friction stir",cheapest square panel size,1.68,1.38,2.13,m,,calculated,This script,about 2687 USD/m2; largest size assumed practical 3.6 m; every price is an estimate
+cost,"carbon on printed moulds, bolted",cheapest square panel size,2.7,2.22,3.41,m,,calculated,This script,about 5554 USD/m2; largest size assumed practical 8.0 m; every price is an estimate
+cost,"carbon on printed moulds, bonded and bolted",cheapest square panel size,2.4,1.97,3.03,m,,calculated,This script,about 4585 USD/m2; largest size assumed practical 8.0 m; every price is an estimate
+route,"hull: riveted sheet, 1.2 by 3.6 m (today)",weight against today's estimate,1.0,,,ratio,,calculated,This script,joints +0 kg
+route,"hull: friction stir sheet, same size",weight against today's estimate,0.92,,,ratio,,calculated,This script,joints -108 kg
+route,"hull: printed aluminium, 0.4 m, riveted or bolted strap",weight against today's estimate,1.46,,,ratio,,calculated,This script,joints +411 kg
+route,"hull: printed aluminium, 0.4 m, bonded and bolted strap",weight against today's estimate,1.27,,,ratio,,calculated,This script,joints +135 kg
+route,"hull: printed aluminium, 0.4 m, friction stir butt weld",weight against today's estimate,1.12,,,ratio,,calculated,This script,joints -76 kg
+route,"hull: printed aluminium, 0.8 m, riveted or bolted strap",weight against today's estimate,1.28,,,ratio,,calculated,This script,joints +147 kg
+route,"hull: printed aluminium, 0.8 m, bonded and bolted strap",weight against today's estimate,1.18,,,ratio,,calculated,This script,joints +9 kg
+route,"hull: printed aluminium, 0.8 m, friction stir butt weld",weight against today's estimate,1.11,,,ratio,,calculated,This script,joints -97 kg
+route,"hull: carbon on printed moulds, 3 m, bolted",weight against today's estimate,0.88,,,ratio,,calculated,This script,joints -19 kg
+multiplier,hull,weight against AP-001 group,0.91,0.84,0.99,ratio,PROVEN,calculated,This script,group 1424 kg; 0.88 with the average delivery factor; do not add another material saving
+multiplier,hull,weight against AP-001 group,0.8,0.71,0.91,ratio,IMPROVED,calculated,This script,group 1424 kg; 0.77 with the average delivery factor; do not add another material saving
+multiplier,hull,weight against AP-001 group,0.69,0.59,0.8,ratio,RADICAL,calculated,This script,group 1424 kg; 0.65 with the average delivery factor; do not add another material saving
+multiplier,wing,weight against AP-001 group,0.87,0.77,0.99,ratio,PROVEN,calculated,This script,group 1264 kg; 0.83 with the average delivery factor; do not add another material saving
+multiplier,wing,weight against AP-001 group,0.76,0.66,0.89,ratio,IMPROVED,calculated,This script,group 1264 kg; 0.73 with the average delivery factor; do not add another material saving
+multiplier,wing,weight against AP-001 group,0.65,0.54,0.78,ratio,RADICAL,calculated,This script,group 1264 kg; 0.61 with the average delivery factor; do not add another material saving
+multiplier,booms,weight against AP-001 group,0.86,0.75,0.99,ratio,PROVEN,calculated,This script,group 398 kg; 0.82 with the average delivery factor; do not add another material saving
+multiplier,booms,weight against AP-001 group,0.76,0.65,0.89,ratio,IMPROVED,calculated,This script,group 398 kg; 0.73 with the average delivery factor; do not add another material saving
+multiplier,booms,weight against AP-001 group,0.66,0.55,0.79,ratio,RADICAL,calculated,This script,group 398 kg; 0.61 with the average delivery factor; do not add another material saving
+multiplier,tail,weight against AP-001 group,0.89,0.79,0.99,ratio,PROVEN,calculated,This script,group 296 kg; 0.85 with the average delivery factor; do not add another material saving
+multiplier,tail,weight against AP-001 group,0.78,0.68,0.9,ratio,IMPROVED,calculated,This script,group 296 kg; 0.75 with the average delivery factor; do not add another material saving
+multiplier,tail,weight against AP-001 group,0.67,0.57,0.79,ratio,RADICAL,calculated,This script,group 296 kg; 0.63 with the average delivery factor; do not add another material saving
+multiplier,"cargo floor, ramp, doors",weight against AP-001 group,0.9,0.82,0.99,ratio,PROVEN,calculated,This script,group 363 kg; 0.87 with the average delivery factor; do not add another material saving
+multiplier,"cargo floor, ramp, doors",weight against AP-001 group,0.81,0.72,0.91,ratio,IMPROVED,calculated,This script,group 363 kg; 0.78 with the average delivery factor; do not add another material saving
+multiplier,"cargo floor, ramp, doors",weight against AP-001 group,0.7,0.61,0.81,ratio,RADICAL,calculated,This script,group 363 kg; 0.67 with the average delivery factor; do not add another material saving
+multiplier,nacelles,weight against AP-001 group,0.93,0.86,0.99,ratio,PROVEN,calculated,This script,group 149 kg; 0.90 with the average delivery factor; do not add another material saving
+multiplier,nacelles,weight against AP-001 group,0.83,0.74,0.92,ratio,IMPROVED,calculated,This script,group 149 kg; 0.79 with the average delivery factor; do not add another material saving
+multiplier,nacelles,weight against AP-001 group,0.71,0.63,0.82,ratio,RADICAL,calculated,This script,group 149 kg; 0.68 with the average delivery factor; do not add another material saving
+multiplier,floats,weight against AP-001 group,0.95,0.9,1.0,ratio,PROVEN,calculated,This script,group 136 kg; 0.93 with the average delivery factor; do not add another material saving
+multiplier,floats,weight against AP-001 group,0.85,0.77,0.93,ratio,IMPROVED,calculated,This script,group 136 kg; 0.82 with the average delivery factor; do not add another material saving
+multiplier,floats,weight against AP-001 group,0.73,0.64,0.83,ratio,RADICAL,calculated,This script,group 136 kg; 0.69 with the average delivery factor; do not add another material saving
+multiplier,wheels,weight against AP-001 group,0.99,0.98,1.0,ratio,PROVEN,calculated,This script,group 639 kg; 0.99 with the average delivery factor; do not add another material saving
+multiplier,wheels,weight against AP-001 group,0.96,0.94,0.98,ratio,IMPROVED,calculated,This script,group 639 kg; 0.96 with the average delivery factor; do not add another material saving
+multiplier,wheels,weight against AP-001 group,0.92,0.87,0.95,ratio,RADICAL,calculated,This script,group 639 kg; 0.91 with the average delivery factor; do not add another material saving
+multiplier,engine and fuel systems,weight against AP-001 group,1.0,0.99,1.0,ratio,PROVEN,calculated,This script,group 197 kg; 0.99 with the average delivery factor; do not add another material saving
+multiplier,engine and fuel systems,weight against AP-001 group,0.98,0.97,0.99,ratio,IMPROVED,calculated,This script,group 197 kg; 0.98 with the average delivery factor; do not add another material saving
+multiplier,engine and fuel systems,weight against AP-001 group,0.95,0.93,0.97,ratio,RADICAL,calculated,This script,group 197 kg; 0.95 with the average delivery factor; do not add another material saving
+multiplier,controls and hydraulics,weight against AP-001 group,0.99,0.99,1.0,ratio,PROVEN,calculated,This script,group 195 kg; 0.99 with the average delivery factor; do not add another material saving
+multiplier,controls and hydraulics,weight against AP-001 group,0.97,0.95,0.99,ratio,IMPROVED,calculated,This script,group 195 kg; 0.96 with the average delivery factor; do not add another material saving
+multiplier,controls and hydraulics,weight against AP-001 group,0.93,0.89,0.96,ratio,RADICAL,calculated,This script,group 195 kg; 0.92 with the average delivery factor; do not add another material saving
+multiplier,furnishings,weight against AP-001 group,0.99,0.98,1.0,ratio,PROVEN,calculated,This script,group 315 kg; 0.99 with the average delivery factor; do not add another material saving
+multiplier,furnishings,weight against AP-001 group,0.96,0.93,0.98,ratio,IMPROVED,calculated,This script,group 315 kg; 0.95 with the average delivery factor; do not add another material saving
+multiplier,furnishings,weight against AP-001 group,0.91,0.88,0.94,ratio,RADICAL,calculated,This script,group 315 kg; 0.90 with the average delivery factor; do not add another material saving
+multiplier,engines,weight against AP-001 group,1.0,1.0,1.0,ratio,PROVEN,calculated,This script,group 442 kg; 1.00 with the average delivery factor; do not add another material saving
+multiplier,engines,weight against AP-001 group,1.0,1.0,1.0,ratio,IMPROVED,calculated,This script,group 442 kg; 1.00 with the average delivery factor; do not add another material saving
+multiplier,engines,weight against AP-001 group,1.0,1.0,1.0,ratio,RADICAL,calculated,This script,group 442 kg; 1.00 with the average delivery factor; do not add another material saving
+multiplier,propellers,weight against AP-001 group,1.0,1.0,1.0,ratio,PROVEN,calculated,This script,group 300 kg; 1.00 with the average delivery factor; do not add another material saving
+multiplier,propellers,weight against AP-001 group,1.0,1.0,1.0,ratio,IMPROVED,calculated,This script,group 300 kg; 1.00 with the average delivery factor; do not add another material saving
+multiplier,propellers,weight against AP-001 group,1.0,1.0,1.0,ratio,RADICAL,calculated,This script,group 300 kg; 1.00 with the average delivery factor; do not add another material saving
+multiplier,electrics,weight against AP-001 group,1.0,1.0,1.0,ratio,PROVEN,calculated,This script,group 291 kg; 1.00 with the average delivery factor; do not add another material saving
+multiplier,electrics,weight against AP-001 group,1.0,1.0,1.0,ratio,IMPROVED,calculated,This script,group 291 kg; 1.00 with the average delivery factor; do not add another material saving
+multiplier,electrics,weight against AP-001 group,1.0,1.0,1.0,ratio,RADICAL,calculated,This script,group 291 kg; 1.00 with the average delivery factor; do not add another material saving
+multiplier,air and anti-ice,weight against AP-001 group,1.0,1.0,1.0,ratio,PROVEN,calculated,This script,group 211 kg; 1.00 with the average delivery factor; do not add another material saving
+multiplier,air and anti-ice,weight against AP-001 group,1.0,1.0,1.0,ratio,IMPROVED,calculated,This script,group 211 kg; 1.00 with the average delivery factor; do not add another material saving
+multiplier,air and anti-ice,weight against AP-001 group,1.0,1.0,1.0,ratio,RADICAL,calculated,This script,group 211 kg; 1.00 with the average delivery factor; do not add another material saving
+multiplier,avionics,weight against AP-001 group,1.0,1.0,1.0,ratio,PROVEN,calculated,This script,group 181 kg; 1.00 with the average delivery factor; do not add another material saving
+multiplier,avionics,weight against AP-001 group,1.0,1.0,1.0,ratio,IMPROVED,calculated,This script,group 181 kg; 1.00 with the average delivery factor; do not add another material saving
+multiplier,avionics,weight against AP-001 group,1.0,1.0,1.0,ratio,RADICAL,calculated,This script,group 181 kg; 1.00 with the average delivery factor; do not add another material saving
+multiplier,anchor gear,weight against AP-001 group,1.0,1.0,1.0,ratio,PROVEN,calculated,This script,group 36 kg; 1.00 with the average delivery factor; do not add another material saving
+multiplier,anchor gear,weight against AP-001 group,1.0,1.0,1.0,ratio,IMPROVED,calculated,This script,group 36 kg; 1.00 with the average delivery factor; do not add another material saving
+multiplier,anchor gear,weight against AP-001 group,1.0,1.0,1.0,ratio,RADICAL,calculated,This script,group 36 kg; 1.00 with the average delivery factor; do not add another material saving
+multiplier,salt protection,weight against AP-001 group,1.0,1.0,1.0,ratio,PROVEN,calculated,This script,group 40 kg; 1.00 with the average delivery factor; do not add another material saving
+multiplier,salt protection,weight against AP-001 group,1.0,1.0,1.0,ratio,IMPROVED,calculated,This script,group 40 kg; 1.00 with the average delivery factor; do not add another material saving
+multiplier,salt protection,weight against AP-001 group,1.0,1.0,1.0,ratio,RADICAL,calculated,This script,group 40 kg; 1.00 with the average delivery factor; do not add another material saving
+multiplier,printed and computer-shaped fittings alone,"saved, included in the group figures",31,,,kg,PROVEN,calculated,This script,part saving and share of parts redesigned are estimates
+multiplier,whole aircraft,"empty weight saved, with 5% growth",472,52,823,kg,PROVEN,calculated,This script,from 7221 kg; 606 kg with the average delivery factor
+multiplier,printed and computer-shaped fittings alone,"saved, included in the group figures",124,,,kg,IMPROVED,calculated,This script,part saving and share of parts redesigned are estimates
+multiplier,whole aircraft,"empty weight saved, with 5% growth",950,430,1372,kg,IMPROVED,calculated,This script,from 7221 kg; 1096 kg with the average delivery factor
+multiplier,printed and computer-shaped fittings alone,"saved, included in the group figures",278,,,kg,RADICAL,calculated,This script,part saving and share of parts redesigned are estimates
+multiplier,whole aircraft,"empty weight saved, with 5% growth",1499,939,1933,kg,RADICAL,calculated,This script,from 7221 kg; 1672 kg with the average delivery factor
+multiplier,aluminium rival: newer alloys and welded seams,empty weight saved instead of the carbon shell,188,0,300,kg,PROVEN,calculated,This script,7% from flightglobal.com ATR article (opened); share of skins and range are estimates
+check,"PBY-5A hull rivets and bolts, kg",calculated against published,16.4,,,see item,,calculated,"data/group-weights.csv, PBY-5A actual weights 1941",published 26.2; miss -37%; hull skin 130 m2 est; not blind
+check,"L-1011 metal fin assembly hardware, kg",calculated against published,19.9,,,see item,,calculated,"NASA ACEE status 1978, NTRS 19780019240, tables III to VI (opened, read from page images)",published 16.1; miss +24%; skin area est; not blind
+check,"Eclipse 500 saving from 128 m of weld, kg",calculated against published,12.6,,,see item,,calculated,"2002 conference paper, sites.ualberta.ca/~pmendez, second-hand estimate (search summary)",published 22.7; miss -45%; lap 24 mm to 14 mm est; the 22.7 kg is itself second-hand; not blind
+check,"Mean saving of six NASA carbon parts, %",calculated against published,21.8,,,see item,,calculated,"NASA ACEE summary, NTRS 19830003878, component table on printed page 12 (opened)",published 24.6; miss -11%; role shares est; no delivery factor; not blind
+check,"S-75 carbon helicopter airframe saving, %",calculated against published,11.7,,,see item,,calculated,"Sikorsky S-75 archive page, sikorskyarchives.com (search summary)","published 23.0; miss -49%; chosen before the search, but the programme goal was half remembered; not blind"
+prediction,riveted or bolted strap,weight added by a cross joint in 1 m2 of 1.2 mm sheet,1.31,0.79,2.1,kg,,calculated,This script,"flat sheet, no stiffeners; 80% range is an estimate"
+prediction,bonded and bolted strap,weight added by a cross joint in 1 m2 of 1.2 mm sheet,0.63,0.38,1.0,kg,,calculated,This script,"flat sheet, no stiffeners; 80% range is an estimate"
+prediction,friction stir butt weld,weight added by a cross joint in 1 m2 of 1.2 mm sheet,0.13,0.08,0.21,kg,,calculated,This script,"flat sheet, no stiffeners; 80% range is an estimate"
+published part,"DC-10 upper rudder, carbon",weight before and after,30.4,,,kg,PROVEN,observed by others,"NASA ACEE summary, NTRS 19830003878, component table on printed page 12 (opened)","before 41.3 kg; flew with airlines, certified 1976"
+published part,"727 elevator, carbon",weight before and after,44.5,,,kg,PROVEN,observed by others,"NASA ACEE summary, NTRS 19830003878, component table on printed page 12 (opened)","before 59.0 kg; flew with airlines, certified 1980"
+published part,"L-1011 aileron, carbon",weight before and after,48.5,,,kg,PROVEN,observed by others,"NASA ACEE summary, NTRS 19830003878, component table on printed page 12 (opened)","before 63.5 kg; flew with airlines, certified 1981"
+published part,"737 horizontal stabiliser, carbon",weight before and after,92.5,,,kg,PROVEN,observed by others,"NASA ACEE summary, NTRS 19830003878, component table on printed page 12 (opened)",before 118.8 kg; certified 1982
+published part,"DC-10 vertical stabiliser, carbon",weight before and after,353.4,,,kg,PROVEN,observed by others,"NASA ACEE summary, NTRS 19830003878, component table on printed page 12 (opened)",before 455.9 kg; flight check-out 1984
+published part,"L-1011 vertical fin, carbon",weight before and after,282.1,,,kg,PROVEN,observed by others,"NASA ACEE summary, NTRS 19830003878, component table on printed page 12 (opened)",before 389.2 kg; ground test only
+published part,"C-17 tail box, carbon",weight before and after,907,,,kg,PROVEN,observed by others,Boeing press releases 1999 (search summary),"before 1134 kg; in production; 213 to 227 kg saved, about 20%; before and after derived from those"
+published part,"A350 door shafts, set of 16, printed titanium",weight before and after,4.9,,,kg,PROVEN,observed by others,eos.info (search summary),"before 8.9 kg; maker's figures: 45% lighter, more than 4 kg a set; before and after derived"
+published part,"A320 cabin partition, printed aluminium",weight before and after,35,,,kg,PROVEN,observed by others,autodesk.com (search summary),before 65 kg; maker's figures; 45%
+published part,"SkyGuardian air inlet, printed titanium",weight before and after,>30% lighter,,,kg,PROVEN,observed by others,ge.com additive (search summary),"over 30% lighter, flew February 2020; no kg published"
+published aircraft,"Learjet 85, all carbon",whole-structure saving,about 0,,,%,PROVEN,observed by others,flyingmag.com on the Learjet 85 (search summary),aimed for the same weight as aluminium
+published aircraft,"Mitsubishi regional jet, carbon wing",whole-structure saving,about 0,,,%,PROVEN,observed by others,"Mitsubishi statements on its regional jet, americanmachinist.com and flyingmag.com (search summary)",dropped for aluminium: no saving at that size
+published aircraft,"New Seastar, carbon and glass amphibian",whole-structure saving,12% heavier than our metal formula,,,,PROVEN,observed by others,"AP-001 blind_test.txt: metal formula 3,391 kg, published 3,800 kg","our formula also misses metal aircraft, so this is a warning and not proof"
+published aircraft,"S-75, carbon helicopter airframe",whole-structure saving,23,,,%,PROVEN,observed by others,"Sikorsky S-75 archive page, sikorskyarchives.com (search summary)","against a metal design, not a metal twin that was built"
+published part,DC-10 upper rudder,"saving promised, then delivered",26.4,,,%,PROVEN,observed by others,"NASA ACEE summary, NTRS 19830003878, component table on printed page 12 (opened)",promised 40% in earlier reports
+published part,727 elevator,"saving promised, then delivered",24.6,,,%,PROVEN,observed by others,"NASA ACEE summary, NTRS 19830003878, component table on printed page 12 (opened)",promised 26% in earlier reports
+published part,L-1011 aileron,"saving promised, then delivered",23.6,,,%,PROVEN,observed by others,"NASA ACEE summary, NTRS 19830003878, component table on printed page 12 (opened)",promised 25% in earlier reports
+published part,DC-10 vertical stabiliser,"saving promised, then delivered",22.6,,,%,PROVEN,observed by others,"NASA ACEE summary, NTRS 19830003878, component table on printed page 12 (opened)",promised 26.8% in earlier reports
+published part,737 horizontal stabiliser,"saving promised, then delivered",22.1,,,%,PROVEN,observed by others,"NASA ACEE summary, NTRS 19830003878, component table on printed page 12 (opened)",promised 29.7% in earlier reports
+published part,L-1011 vertical fin,"saving promised, then delivered",28.4,,,%,PROVEN,observed by others,"NASA ACEE summary, NTRS 19830003878, component table on printed page 12 (opened)",promised 27.6% in earlier reports

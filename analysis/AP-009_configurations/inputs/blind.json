@@ -1,0 +1,25 @@
+{
+ "about": "Shapes and equipment of the three test aircraft, written down after freezing version 1 and before running it on them. No empty weights here. est = our estimate.",
+ "aircraft": {
+  "Arava 201": {"mtow_kg": 6804, "span_m": 20.96, "wing_area_m2": 43.68, "taper": 1.0, "thickness": 0.17, "braced": true,
+   "cruise_kt_eas": 144, "max_kt": 176, "body_length_m": 9.3, "body_width_m": 2.5, "body_depth_m": 2.5, "cabin_psi": 0,
+   "fuel_capacity_kg": 1330, "engine_dry_kg": 150, "engine_kw": 559, "blades": 3, "prop_m": 2.59, "nacelle_m": 0.8, "crew": 2, "seats": 0,
+   "cabin_length_m": 3.9, "hull": false, "freight_body": true, "gear_in_nacelle": false, "boom_length_m": 7.0, "boom_diameter_m": 0.6,
+   "source": "Wikipedia: weight, span, area, section, speeds, fuel 1,663 L at 0.8 kg/L, engines. est: taper, pod 9.3 x 2.5 m, booms, cabin, propeller, engine dry weight 331 lb, tail areas by rule"},
+  "Twin Otter, wheels": {"mtow_kg": 5670, "span_m": 19.81, "wing_area_m2": 39.0, "taper": 1.0, "thickness": 0.16, "braced": true,
+   "cruise_kt_eas": 155, "max_kt": 182, "body_length_m": 15.09, "body_width_m": 1.75, "body_depth_m": 1.9, "cabin_psi": 0,
+   "htail_area_m2": 9.12, "vtail_area_m2": 7.07, "fuel_capacity_kg": 1144, "engine_dry_kg": 149, "engine_kw": 462, "blades": 3, "prop_m": 2.59,
+   "nacelle_m": 0.8, "crew": 2, "seats": 19, "cabin_length_m": 5.6, "hull": false, "freight_body": false, "gear_in_nacelle": false,
+   "source": "Wikipedia: span, area, fuel 1,430 L, seats, 182 kt; tail areas from the JSBSim DHC-6 file; data/comparable-aircraft.csv: cabin. est: body section, thickness, taper, propeller, engine dry weight 328 lb"},
+  "Seastar CD2, 4,600 kg": {"mtow_kg": 4600, "span_m": 17.74, "wing_area_m2": 30.6, "taper": 0.8, "thickness": 0.15, "braced": true,
+   "cruise_kt_eas": 160, "max_kt": 185, "body_length_m": 12.7, "body_width_m": 1.8, "body_depth_m": 1.9, "cabin_psi": 0,
+   "fuel_capacity_kg": 1387, "engine_dry_kg": 153, "engine_kw": 478, "blades": 4, "prop_m": 2.4, "nacelle_m": 1.0, "crew": 2, "seats": 12,
+   "cabin_length_m": 4.0, "hull": true, "retracting_floats": false, "freight_body": false, "gear_in_nacelle": false,
+   "source": "Wikipedia: span, area, length, fuel, engines, propeller, seats; reference-aircraft.md: section NACA 23015. est: hull section, taper, engine dry weight 338 lb, tail areas by rule. Sponsons counted as fixed floats"},
+  "Seastar new version, 5,100 kg": {"mtow_kg": 5100, "span_m": 17.74, "wing_area_m2": 30.6, "taper": 0.8, "thickness": 0.15, "braced": true,
+   "cruise_kt_eas": 160, "max_kt": 185, "body_length_m": 12.7, "body_width_m": 1.8, "body_depth_m": 1.9, "cabin_psi": 0,
+   "fuel_capacity_kg": 1387, "engine_dry_kg": 153, "engine_kw": 485, "blades": 5, "prop_m": 2.4, "nacelle_m": 1.0, "crew": 2, "seats": 12,
+   "cabin_length_m": 4.0, "hull": true, "retracting_floats": false, "freight_body": false, "gear_in_nacelle": false,
+   "source": "As above, with the higher weight, power and five blades"}
+ }
+}

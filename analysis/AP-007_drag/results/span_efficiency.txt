@@ -1,0 +1,6 @@
+DHC-6 Twin Otter       wing and tail wake only 0.94, with section drag and body 0.89, flight 0.76, miss +16%
+Canadair CL-215        wing and tail wake only 0.95, with section drag and body 0.90, flight 0.80, miss +13%
+concept                wing and tail wake only 1.01, with section drag and body 0.93
+best_candidate         wing and tail wake only 1.01, with section drag and body 0.93
+concept                scaled by the two flight results: 0.81
+best_candidate         scaled by the two flight results: 0.82
