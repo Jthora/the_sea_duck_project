@@ -1,0 +1,135 @@
+{
+ "ffi": {
+  "1": {
+   "flammable_gusts_reach_m": 26.7,
+   "range_m": [
+    20,
+    36
+   ],
+   "mean_4pct_reach_m": 17.5,
+   "gust_share_pct": {
+    "30": 3.4,
+    "50": 1.6,
+    "100": 0.6
+   },
+   "centre_height_at_50m": 4.4
+  },
+  "2": {
+   "flammable_gusts_reach_m": 42.7,
+   "range_m": [
+    34,
+    60
+   ],
+   "mean_4pct_reach_m": 28.3,
+   "gust_share_pct": {
+    "30": 7.3,
+    "50": 3.1,
+    "100": 1.0
+   },
+   "centre_height_at_50m": 3.7
+  },
+  "3": {
+   "flammable_gusts_reach_m": 56.2,
+   "range_m": [
+    42,
+    85
+   ],
+   "mean_4pct_reach_m": 38.1,
+   "gust_share_pct": {
+    "30": 12.4,
+    "50": 5.0,
+    "100": 1.4
+   },
+   "centre_height_at_50m": 1.9
+  },
+  "4": {
+   "flammable_gusts_reach_m": 61.3,
+   "range_m": [
+    46,
+    93
+   ],
+   "mean_4pct_reach_m": 42.6,
+   "gust_share_pct": {
+    "30": 15.6,
+    "50": 5.9,
+    "100": 1.6
+   },
+   "centre_height_at_50m": 1.6
+  },
+  "5": {
+   "flammable_gusts_reach_m": 54.6,
+   "range_m": [
+    42,
+    80
+   ],
+   "mean_4pct_reach_m": 36.6,
+   "gust_share_pct": {
+    "30": 11.3,
+    "50": 4.7,
+    "100": 1.4
+   },
+   "centre_height_at_50m": 2.6
+  },
+  "6": {
+   "flammable_gusts_reach_m": 39.9,
+   "range_m": [
+    29,
+    53
+   ],
+   "mean_4pct_reach_m": 28.0,
+   "gust_share_pct": {
+    "30": 6.9,
+    "50": 2.8,
+    "100": 1.1
+   },
+   "centre_height_at_50m": 7.9
+  },
+  "7": {
+   "flammable_gusts_reach_m": 29.3,
+   "range_m": [
+    22,
+    45
+   ],
+   "mean_4pct_reach_m": 20.6,
+   "gust_share_pct": {
+    "30": 3.9,
+    "50": 1.4,
+    "100": 0.4
+   },
+   "centre_height_at_50m": 0.9
+  }
+ },
+ "note": "Shares are % by volume. 'mean' is averaged over time; short gusts are taken as twice the mean, the usual LFL/2 convention.",
+ "nasa_test_6": {
+  "inputs": "5.11 m3 in 38 s, pond 9.1 m across; wind 2.2 m/s, 15 degC and 29% humidity recalled from memory",
+  "boil_off_s": 90.0,
+  "pool_radius_m": 4.5,
+  "flammable_gusts_reach_m": 81,
+  "mean_4pct_reach_m": 41,
+  "flammable_for_s": 131,
+  "height_of_flammable_top_m": 23
+ },
+ "ri5707_3_litres": {
+  "boil_off_s": 7.7,
+  "flammable_for_s": 27.7,
+  "flammable_top_m": 15.1
+ },
+ "juelich_water": {
+  "inputs": "5 litres/s for 62 s on water",
+  "largest_radius_m": 1.02,
+  "radius_at_40_s_m": 1.02,
+  "gone_after_s": 62.0
+ },
+ "pass_mark": [
+  "MAIN TEST, distance: for the five tests without fire (1, 2, 3, 4, 7) flammable_gusts_reach_m is within a factor of 2 of the farthest point where a sensor ever read 4%, in at least 4 of 5. The measured point is found by a straight line in log(share) against log(distance) between the 30, 50 and 100 m rows, using the highest reading in each row. If no sensor reached 4%, the measured distance is only known to be under 30 m and a prediction up to 45 m passes. If the 100 m row reached 4%, a prediction of 50 m or more passes. Tests 5 and 6 are scored the same way if the report gives readings from before ignition, and shown separately.",
+  "SECOND TEST, duration: flammable_for_s for the 3 litre spill within a factor of 2. The NASA large spill is scored too, but we remembered parts of its answer, so it is not blind.",
+  "Boil-off time means 95% of the liquid gone. Humidity of 95% (FFI) and 50% (3 litres) are estimates.",
+  "V-23 passes only if both the distance test and the 3 litre duration test pass. Pool radius on water, heights and NASA test 6 are reported, not counted."
+ ],
+ "seen_before_sealing": [
+  "FFI tests 1, 2 and 3: the lowest air temperatures in the 30 m row (-2.9, -7.6 and -8.0 degC) slipped past the hiding script. They hint at the gas share there. Tests 4 and 7 were fully hidden.",
+  "The FFI closed room filled with nearly pure hydrogen within seconds (test 8).",
+  "NASA test 6: recalled from memory as about 160 m downwind, 64 m high and about 90 s. A search result said that ground clouds in fast spills travelled 50 to 100 m. The handbook text gave 43 s for boil-off.",
+  "Handbook text gave typical boiling rates of 0.4 to 0.8 mm/s, and 62.9 s as the end of the pool on water. Our film-boiling formula gives about 2 mm/s and was left unchanged."
+ ]
+}
