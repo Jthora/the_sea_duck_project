@@ -1,0 +1,45 @@
+{
+ "pass_mark": "The Do X wing, the C-141A wheels and the C-133B wheels each within 15%. The C-5A is reported but does not count: it kneels and steers all its wheels, which the method leaves out",
+ "decision_rule": "The planning weight may fall only if all three pass, and then only for the part that the test covers",
+ "seen_before_sealing": [
+  "Do X: NOT strictly blind. A masking script failed on AC p. 15. The wing line stayed hidden, but the weights of every other group and the total showed, so the wing could be found by subtraction. We did not do that sum before sealing. Engine, propeller and housing weights from that page are used as loads",
+  "C-141A, C-133B, C-5A: weight rows were masked and not seen. The AI may remember published figures from its training"
+ ],
+ "wing_kg": {
+  "Do X": {
+   "main_wing": 7245,
+   "struts": 402,
+   "upper_wing": 798,
+   "total": 8445
+  }
+ },
+ "gear_kg": {
+  "C-141A": {
+   "rolling": 1577,
+   "main_legs": 1950,
+   "nose": 789,
+   "folding": 574,
+   "total": 4889
+  },
+  "C-133B": {
+   "rolling": 2141,
+   "main_legs": 1433,
+   "nose": 714,
+   "folding": 519,
+   "total": 4806
+  },
+  "C-5A": {
+   "rolling": 5449,
+   "main_legs": 5052,
+   "nose": 1816,
+   "folding": 1321,
+   "total": 13638
+  }
+ },
+ "sensitivity_of_Do_X_kg": {
+  "landing 3 g": 8445,
+  "ribs 0.5 m apart": 9197,
+  "box half the chord": 7969,
+  "metal skin behind the rear spar": 8842
+ }
+}
