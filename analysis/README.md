@@ -22,6 +22,7 @@ Each folder here answers one question in a way that another person can repeat. A
 | [AP-017](AP-017_what-limits-us/README.md) | Which limits stop the round trip, and what does each cost? | Our own 19,000 lb limit costs the most. Its figures for larger aircraft were too hopeful: see AP-018 |
 | [AP-018](AP-018_aircraft-generator/README.md) | What does each size from 8.6 to 20 tonnes deliver, once it can climb on one engine? | At 17 tonnes, about 1,000 to 1,500 kg out and back with near-term improvements, after [a check against real aircraft](../validation/V-15_generator-vs-real-aircraft/README.md). Almost nothing with today's technology |
 | [AP-020](AP-020_large-hull-water/README.md) | What does the water ask of a 15 to 17 tonne Sea Duck? | A 14-tonne limit for leaving from water works if the cargo arrives by runway. Short waves limit it more than we thought, and the propellers sit too close to the spray |
+| [AP-021](AP-021_engine-and-altitude/README.md) | Which real engine fits, and does flying high save fuel? | The GE CT7-9C fits best. Cruising at 5,400 m instead of 3,000 adds 500 to 720 kg of cargo. Our older fuel sums were 14 to 20% too low |
 
 To start one, copy `_template/` to a name such as `AP-001_empty-weight/`. Add the folders you need: `inputs/`, `model/`, `environment/`, `verification/`, `validation/`, `results/` and `review/`.
 

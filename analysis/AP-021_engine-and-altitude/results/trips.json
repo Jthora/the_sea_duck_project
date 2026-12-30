@@ -1,0 +1,4607 @@
+{
+ "status": "estimate, not approved for any use",
+ "rows": [
+  {
+   "engine": "PT6A-67F",
+   "built_for_kg": 15000,
+   "wing_aspect": 10.25,
+   "span_m": 30.5,
+   "climb_limited_kg": 14407,
+   "empty_kg": 9464,
+   "drag_m2": 3.26,
+   "prop_m": 3.42,
+   "trips": {
+    "3000": {
+     "strict": {
+      "cargo_kg": -450,
+      "speed_kt_eas": 125,
+      "fuel_kg": 5192,
+      "island_arrival_kg": 12051,
+      "island_departure_kg": 12501
+     },
+     "expected": {
+      "cargo_kg": 92,
+      "speed_kt_eas": 120,
+      "fuel_kg": 4650,
+      "island_arrival_kg": 12297,
+      "island_departure_kg": 12205
+     },
+     "adverse": {
+      "cargo_kg": -589,
+      "speed_kt_eas": 125,
+      "fuel_kg": 5331,
+      "island_arrival_kg": 12051,
+      "island_departure_kg": 12640
+     }
+    },
+    "4500": {
+     "strict": {
+      "cargo_kg": -4,
+      "speed_kt_eas": 115,
+      "fuel_kg": 4747,
+      "island_arrival_kg": 12265,
+      "island_departure_kg": 12269
+     },
+     "expected": {
+      "cargo_kg": 499,
+      "speed_kt_eas": 115,
+      "fuel_kg": 4244,
+      "island_arrival_kg": 12487,
+      "island_departure_kg": 11988
+     },
+     "adverse": {
+      "cargo_kg": -131,
+      "speed_kt_eas": 115,
+      "fuel_kg": 4874,
+      "island_arrival_kg": 12265,
+      "island_departure_kg": 12396
+     }
+    },
+    "5400": {
+     "strict": {
+      "cargo_kg": 234,
+      "speed_kt_eas": 115,
+      "fuel_kg": 4509,
+      "island_arrival_kg": 12380,
+      "island_departure_kg": 12146
+     },
+     "expected": {
+      "cargo_kg": 713,
+      "speed_kt_eas": 110,
+      "fuel_kg": 4029,
+      "island_arrival_kg": 12576,
+      "island_departure_kg": 11862
+     },
+     "adverse": {
+      "cargo_kg": 119,
+      "speed_kt_eas": 115,
+      "fuel_kg": 4623,
+      "island_arrival_kg": 12380,
+      "island_departure_kg": 12260
+     }
+    },
+    "6000": {
+     "strict": {
+      "cargo_kg": 374,
+      "speed_kt_eas": 110,
+      "fuel_kg": 4368,
+      "island_arrival_kg": 12437,
+      "island_departure_kg": 12062
+     },
+     "expected": {
+      "cargo_kg": 840,
+      "speed_kt_eas": 110,
+      "fuel_kg": 3903,
+      "island_arrival_kg": 12633,
+      "island_departure_kg": 11793
+     },
+     "adverse": {
+      "cargo_kg": 263,
+      "speed_kt_eas": 115,
+      "fuel_kg": 4479,
+      "island_arrival_kg": 12445,
+      "island_departure_kg": 12182
+     }
+    }
+   },
+   "one_engine_ceiling_m": {
+    "full": 1400,
+    "85% weight": 2300
+   },
+   "climb_margin_pct": {
+    "wheels_down": 1.62,
+    "after_takeoff": 0.0,
+    "wheels_up": 1.8,
+    "go_around": 0.41
+   },
+   "water_limit_kg": 12000,
+   "other_checks_missed": []
+  },
+  {
+   "engine": "CT7-9C3",
+   "built_for_kg": 15000,
+   "wing_aspect": 10.25,
+   "span_m": 30.5,
+   "climb_limited_kg": 14832,
+   "empty_kg": 9852,
+   "drag_m2": 3.26,
+   "prop_m": 3.47,
+   "trips": {
+    "3000": {
+     "strict": {
+      "cargo_kg": 255,
+      "speed_kt_eas": 120,
+      "fuel_kg": 4525,
+      "island_arrival_kg": 12757,
+      "island_departure_kg": 12502
+     },
+     "expected": {
+      "cargo_kg": 737,
+      "speed_kt_eas": 115,
+      "fuel_kg": 4043,
+      "island_arrival_kg": 12973,
+      "island_departure_kg": 12236
+     },
+     "adverse": {
+      "cargo_kg": 133,
+      "speed_kt_eas": 125,
+      "fuel_kg": 4647,
+      "island_arrival_kg": 12761,
+      "island_departure_kg": 12628
+     }
+    },
+    "5400": {
+     "strict": {
+      "cargo_kg": 814,
+      "speed_kt_eas": 110,
+      "fuel_kg": 3965,
+      "island_arrival_kg": 13018,
+      "island_departure_kg": 12204
+     },
+     "expected": {
+      "cargo_kg": 1237,
+      "speed_kt_eas": 110,
+      "fuel_kg": 3542,
+      "island_arrival_kg": 13204,
+      "island_departure_kg": 11967
+     },
+     "adverse": {
+      "cargo_kg": 712,
+      "speed_kt_eas": 115,
+      "fuel_kg": 4068,
+      "island_arrival_kg": 13028,
+      "island_departure_kg": 12316
+     }
+    },
+    "6000": {
+     "strict": {
+      "cargo_kg": 931,
+      "speed_kt_eas": 110,
+      "fuel_kg": 3849,
+      "island_arrival_kg": 13074,
+      "island_departure_kg": 12144
+     },
+     "expected": {
+      "cargo_kg": 1339,
+      "speed_kt_eas": 110,
+      "fuel_kg": 3441,
+      "island_arrival_kg": 13250,
+      "island_departure_kg": 11911
+     },
+     "adverse": {
+      "cargo_kg": 832,
+      "speed_kt_eas": 110,
+      "fuel_kg": 3948,
+      "island_arrival_kg": 13074,
+      "island_departure_kg": 12242
+     }
+    }
+   },
+   "one_engine_ceiling_m": {
+    "full": 2300,
+    "85% weight": 3200
+   },
+   "climb_margin_pct": {
+    "wheels_down": 1.62,
+    "after_takeoff": 0.0,
+    "wheels_up": 1.78,
+    "go_around": 0.4
+   },
+   "water_limit_kg": 12000,
+   "other_checks_missed": []
+  },
+  {
+   "engine": "CT7-9C",
+   "built_for_kg": 15000,
+   "wing_aspect": 10.25,
+   "span_m": 30.5,
+   "climb_limited_kg": 15000,
+   "empty_kg": 9885,
+   "drag_m2": 3.25,
+   "prop_m": 3.59,
+   "trips": {
+    "3000": {
+     "strict": {
+      "cargo_kg": 279,
+      "speed_kt_eas": 125,
+      "fuel_kg": 4635,
+      "island_arrival_kg": 12878,
+      "island_departure_kg": 12599
+     },
+     "expected": {
+      "cargo_kg": 768,
+      "speed_kt_eas": 115,
+      "fuel_kg": 4147,
+      "island_arrival_kg": 13092,
+      "island_departure_kg": 12324
+     },
+     "adverse": {
+      "cargo_kg": 157,
+      "speed_kt_eas": 125,
+      "fuel_kg": 4758,
+      "island_arrival_kg": 12878,
+      "island_departure_kg": 12722
+     }
+    },
+    "4500": {
+     "strict": {
+      "cargo_kg": 655,
+      "speed_kt_eas": 115,
+      "fuel_kg": 4260,
+      "island_arrival_kg": 13056,
+      "island_departure_kg": 12401
+     },
+     "expected": {
+      "cargo_kg": 1105,
+      "speed_kt_eas": 115,
+      "fuel_kg": 3810,
+      "island_arrival_kg": 13258,
+      "island_departure_kg": 12153
+     },
+     "adverse": {
+      "cargo_kg": 543,
+      "speed_kt_eas": 115,
+      "fuel_kg": 4372,
+      "island_arrival_kg": 13056,
+      "island_departure_kg": 12514
+     }
+    },
+    "5400": {
+     "strict": {
+      "cargo_kg": 854,
+      "speed_kt_eas": 115,
+      "fuel_kg": 4061,
+      "island_arrival_kg": 13152,
+      "island_departure_kg": 12299
+     },
+     "expected": {
+      "cargo_kg": 1286,
+      "speed_kt_eas": 110,
+      "fuel_kg": 3628,
+      "island_arrival_kg": 13331,
+      "island_departure_kg": 12045
+     },
+     "adverse": {
+      "cargo_kg": 752,
+      "speed_kt_eas": 115,
+      "fuel_kg": 4163,
+      "island_arrival_kg": 13152,
+      "island_departure_kg": 12401
+     }
+    },
+    "6000": {
+     "strict": {
+      "cargo_kg": 974,
+      "speed_kt_eas": 110,
+      "fuel_kg": 3941,
+      "island_arrival_kg": 13199,
+      "island_departure_kg": 12225
+     },
+     "expected": {
+      "cargo_kg": 1392,
+      "speed_kt_eas": 110,
+      "fuel_kg": 3523,
+      "island_arrival_kg": 13379,
+      "island_departure_kg": 11987
+     },
+     "adverse": {
+      "cargo_kg": 873,
+      "speed_kt_eas": 110,
+      "fuel_kg": 4042,
+      "island_arrival_kg": 13199,
+      "island_departure_kg": 12326
+     }
+    }
+   },
+   "one_engine_ceiling_m": {
+    "full": 2200,
+    "85% weight": 3100
+   },
+   "climb_margin_pct": {
+    "wheels_down": 2.28,
+    "after_takeoff": 0.65,
+    "wheels_up": 1.69,
+    "go_around": 1.06
+   },
+   "water_limit_kg": 12000,
+   "other_checks_missed": []
+  },
+  {
+   "engine": "PW118A",
+   "built_for_kg": 15000,
+   "wing_aspect": 10.25,
+   "span_m": 30.5,
+   "climb_limited_kg": 15000,
+   "empty_kg": 9960,
+   "drag_m2": 3.26,
+   "prop_m": 3.52,
+   "trips": {
+    "3000": {
+     "strict": {
+      "cargo_kg": -258,
+      "speed_kt_eas": 125,
+      "fuel_kg": 5097,
+      "island_arrival_kg": 12683,
+      "island_departure_kg": 12941
+     },
+     "expected": {
+      "cargo_kg": 274,
+      "speed_kt_eas": 125,
+      "fuel_kg": 4566,
+      "island_arrival_kg": 12926,
+      "island_departure_kg": 12652
+     },
+     "adverse": {
+      "cargo_kg": -391,
+      "speed_kt_eas": 130,
+      "fuel_kg": 5230,
+      "island_arrival_kg": 12686,
+      "island_departure_kg": 13077
+     }
+    },
+    "5400": {
+     "strict": {
+      "cargo_kg": 410,
+      "speed_kt_eas": 115,
+      "fuel_kg": 4430,
+      "island_arrival_kg": 13004,
+      "island_departure_kg": 12595
+     },
+     "expected": {
+      "cargo_kg": 876,
+      "speed_kt_eas": 115,
+      "fuel_kg": 3964,
+      "island_arrival_kg": 13204,
+      "island_departure_kg": 12328
+     },
+     "adverse": {
+      "cargo_kg": 297,
+      "speed_kt_eas": 115,
+      "fuel_kg": 4542,
+      "island_arrival_kg": 13004,
+      "island_departure_kg": 12707
+     }
+    },
+    "6000": {
+     "strict": {
+      "cargo_kg": 548,
+      "speed_kt_eas": 115,
+      "fuel_kg": 4291,
+      "island_arrival_kg": 13071,
+      "island_departure_kg": 12523
+     },
+     "expected": {
+      "cargo_kg": 1001,
+      "speed_kt_eas": 110,
+      "fuel_kg": 3839,
+      "island_arrival_kg": 13252,
+      "island_departure_kg": 12251
+     },
+     "adverse": {
+      "cargo_kg": 443,
+      "speed_kt_eas": 115,
+      "fuel_kg": 4396,
+      "island_arrival_kg": 13071,
+      "island_departure_kg": 12628
+     }
+    }
+   },
+   "one_engine_ceiling_m": {
+    "full": 2500,
+    "85% weight": 3400
+   },
+   "climb_margin_pct": {
+    "wheels_down": 1.79,
+    "after_takeoff": 0.16,
+    "wheels_up": 1.92,
+    "go_around": 0.57
+   },
+   "water_limit_kg": 12000,
+   "other_checks_missed": []
+  },
+  {
+   "engine": "PW119C",
+   "built_for_kg": 15000,
+   "wing_aspect": 10.25,
+   "span_m": 30.5,
+   "climb_limited_kg": 15000,
+   "empty_kg": 10143,
+   "drag_m2": 3.23,
+   "prop_m": 3.88,
+   "trips": {
+    "3000": {
+     "strict": {
+      "cargo_kg": -776,
+      "speed_kt_eas": 130,
+      "fuel_kg": 5433,
+      "island_arrival_kg": 12549,
+      "island_departure_kg": 13325
+     },
+     "expected": {
+      "cargo_kg": -216,
+      "speed_kt_eas": 130,
+      "fuel_kg": 4873,
+      "island_arrival_kg": 12801,
+      "island_departure_kg": 13017
+     },
+     "adverse": {
+      "cargo_kg": -916,
+      "speed_kt_eas": 130,
+      "fuel_kg": 5573,
+      "island_arrival_kg": 12549,
+      "island_departure_kg": 13466
+     }
+    },
+    "5400": {
+     "strict": {
+      "cargo_kg": -41,
+      "speed_kt_eas": 120,
+      "fuel_kg": 4698,
+      "island_arrival_kg": 12912,
+      "island_departure_kg": 12953
+     },
+     "expected": {
+      "cargo_kg": 452,
+      "speed_kt_eas": 115,
+      "fuel_kg": 4205,
+      "island_arrival_kg": 13111,
+      "island_departure_kg": 12659
+     },
+     "adverse": {
+      "cargo_kg": -155,
+      "speed_kt_eas": 120,
+      "fuel_kg": 4812,
+      "island_arrival_kg": 12912,
+      "island_departure_kg": 13067
+     }
+    },
+    "6000": {
+     "strict": {
+      "cargo_kg": 115,
+      "speed_kt_eas": 115,
+      "fuel_kg": 4541,
+      "island_arrival_kg": 12978,
+      "island_departure_kg": 12863
+     },
+     "expected": {
+      "cargo_kg": 593,
+      "speed_kt_eas": 115,
+      "fuel_kg": 4064,
+      "island_arrival_kg": 13176,
+      "island_departure_kg": 12583
+     },
+     "adverse": {
+      "cargo_kg": 5,
+      "speed_kt_eas": 120,
+      "fuel_kg": 4652,
+      "island_arrival_kg": 12986,
+      "island_departure_kg": 12981
+     }
+    }
+   },
+   "one_engine_ceiling_m": {
+    "full": 3400,
+    "85% weight": 4400
+   },
+   "climb_margin_pct": {
+    "wheels_down": 4.44,
+    "after_takeoff": 2.77,
+    "wheels_up": 2.42,
+    "go_around": 3.22
+   },
+   "water_limit_kg": 12000,
+   "other_checks_missed": []
+  },
+  {
+   "engine": "PW120A",
+   "built_for_kg": 15000,
+   "wing_aspect": 10.25,
+   "span_m": 30.5,
+   "climb_limited_kg": 15000,
+   "empty_kg": 10128,
+   "drag_m2": 3.24,
+   "prop_m": 3.71,
+   "trips": {
+    "3000": {
+     "strict": {
+      "cargo_kg": -420,
+      "speed_kt_eas": 125,
+      "fuel_kg": 5092,
+      "island_arrival_kg": 12689,
+      "island_departure_kg": 13109
+     },
+     "expected": {
+      "cargo_kg": 111,
+      "speed_kt_eas": 125,
+      "fuel_kg": 4561,
+      "island_arrival_kg": 12931,
+      "island_departure_kg": 12820
+     },
+     "adverse": {
+      "cargo_kg": -555,
+      "speed_kt_eas": 130,
+      "fuel_kg": 5227,
+      "island_arrival_kg": 12690,
+      "island_departure_kg": 13245
+     }
+    },
+    "5400": {
+     "strict": {
+      "cargo_kg": 232,
+      "speed_kt_eas": 115,
+      "fuel_kg": 4439,
+      "island_arrival_kg": 13003,
+      "island_departure_kg": 12770
+     },
+     "expected": {
+      "cargo_kg": 699,
+      "speed_kt_eas": 115,
+      "fuel_kg": 3973,
+      "island_arrival_kg": 13202,
+      "island_departure_kg": 12503
+     },
+     "adverse": {
+      "cargo_kg": 120,
+      "speed_kt_eas": 115,
+      "fuel_kg": 4552,
+      "island_arrival_kg": 13003,
+      "island_departure_kg": 12883
+     }
+    },
+    "6000": {
+     "strict": {
+      "cargo_kg": 367,
+      "speed_kt_eas": 115,
+      "fuel_kg": 4305,
+      "island_arrival_kg": 13067,
+      "island_departure_kg": 12700
+     },
+     "expected": {
+      "cargo_kg": 821,
+      "speed_kt_eas": 110,
+      "fuel_kg": 3851,
+      "island_arrival_kg": 13249,
+      "island_departure_kg": 12428
+     },
+     "adverse": {
+      "cargo_kg": 261,
+      "speed_kt_eas": 115,
+      "fuel_kg": 4411,
+      "island_arrival_kg": 13067,
+      "island_departure_kg": 12806
+     }
+    }
+   },
+   "one_engine_ceiling_m": {
+    "full": 1700,
+    "85% weight": 2600
+   },
+   "climb_margin_pct": {
+    "wheels_down": 2.59,
+    "after_takeoff": 0.95,
+    "wheels_up": 2.04,
+    "go_around": 1.35
+   },
+   "water_limit_kg": 12000,
+   "other_checks_missed": []
+  },
+  {
+   "engine": "PW121",
+   "built_for_kg": 15000,
+   "wing_aspect": 10.25,
+   "span_m": 30.5,
+   "climb_limited_kg": 15000,
+   "empty_kg": 10175,
+   "drag_m2": 3.23,
+   "prop_m": 3.85,
+   "trips": {
+    "3000": {
+     "strict": {
+      "cargo_kg": -624,
+      "speed_kt_eas": 130,
+      "fuel_kg": 5249,
+      "island_arrival_kg": 12626,
+      "island_departure_kg": 13250
+     },
+     "expected": {
+      "cargo_kg": -77,
+      "speed_kt_eas": 125,
+      "fuel_kg": 4702,
+      "island_arrival_kg": 12872,
+      "island_departure_kg": 12949
+     },
+     "adverse": {
+      "cargo_kg": -760,
+      "speed_kt_eas": 130,
+      "fuel_kg": 5385,
+      "island_arrival_kg": 12626,
+      "island_departure_kg": 13386
+     }
+    },
+    "5400": {
+     "strict": {
+      "cargo_kg": 60,
+      "speed_kt_eas": 115,
+      "fuel_kg": 4565,
+      "island_arrival_kg": 12953,
+      "island_departure_kg": 12893
+     },
+     "expected": {
+      "cargo_kg": 540,
+      "speed_kt_eas": 115,
+      "fuel_kg": 4085,
+      "island_arrival_kg": 13157,
+      "island_departure_kg": 12617
+     },
+     "adverse": {
+      "cargo_kg": -57,
+      "speed_kt_eas": 115,
+      "fuel_kg": 4681,
+      "island_arrival_kg": 12953,
+      "island_departure_kg": 13010
+     }
+    },
+    "6000": {
+     "strict": {
+      "cargo_kg": 202,
+      "speed_kt_eas": 115,
+      "fuel_kg": 4422,
+      "island_arrival_kg": 13022,
+      "island_departure_kg": 12819
+     },
+     "expected": {
+      "cargo_kg": 666,
+      "speed_kt_eas": 110,
+      "fuel_kg": 3959,
+      "island_arrival_kg": 13206,
+      "island_departure_kg": 12540
+     },
+     "adverse": {
+      "cargo_kg": 94,
+      "speed_kt_eas": 115,
+      "fuel_kg": 4531,
+      "island_arrival_kg": 13022,
+      "island_departure_kg": 12928
+     }
+    }
+   },
+   "one_engine_ceiling_m": {
+    "full": 1800,
+    "85% weight": 2800
+   },
+   "climb_margin_pct": {
+    "wheels_down": 3.33,
+    "after_takeoff": 1.68,
+    "wheels_up": 2.41,
+    "go_around": 2.09
+   },
+   "water_limit_kg": 12000,
+   "other_checks_missed": []
+  },
+  {
+   "engine": "PW123AF",
+   "built_for_kg": 15000,
+   "wing_aspect": 10.25,
+   "span_m": 30.5,
+   "climb_limited_kg": 15000,
+   "empty_kg": 10342,
+   "drag_m2": 3.23,
+   "prop_m": 4.05,
+   "trips": {
+    "3000": {
+     "strict": {
+      "cargo_kg": -966,
+      "speed_kt_eas": 135,
+      "fuel_kg": 5424,
+      "island_arrival_kg": 12563,
+      "island_departure_kg": 13529
+     },
+     "expected": {
+      "cargo_kg": -408,
+      "speed_kt_eas": 130,
+      "fuel_kg": 4866,
+      "island_arrival_kg": 12811,
+      "island_departure_kg": 13219
+     },
+     "adverse": {
+      "cargo_kg": -1101,
+      "speed_kt_eas": 135,
+      "fuel_kg": 5559,
+      "island_arrival_kg": 12563,
+      "island_departure_kg": 13664
+     }
+    },
+    "4500": {
+     "strict": {
+      "cargo_kg": -475,
+      "speed_kt_eas": 125,
+      "fuel_kg": 4933,
+      "island_arrival_kg": 12810,
+      "island_departure_kg": 13285
+     },
+     "expected": {
+      "cargo_kg": 34,
+      "speed_kt_eas": 125,
+      "fuel_kg": 4424,
+      "island_arrival_kg": 13028,
+      "island_departure_kg": 12994
+     },
+     "adverse": {
+      "cargo_kg": -596,
+      "speed_kt_eas": 130,
+      "fuel_kg": 5054,
+      "island_arrival_kg": 12811,
+      "island_departure_kg": 13407
+     }
+    },
+    "5400": {
+     "strict": {
+      "cargo_kg": -215,
+      "speed_kt_eas": 125,
+      "fuel_kg": 4673,
+      "island_arrival_kg": 12937,
+      "island_departure_kg": 13151
+     },
+     "expected": {
+      "cargo_kg": 270,
+      "speed_kt_eas": 120,
+      "fuel_kg": 4188,
+      "island_arrival_kg": 13135,
+      "island_departure_kg": 12865
+     },
+     "adverse": {
+      "cargo_kg": -324,
+      "speed_kt_eas": 125,
+      "fuel_kg": 4782,
+      "island_arrival_kg": 12937,
+      "island_departure_kg": 13261
+     }
+    },
+    "6000": {
+     "strict": {
+      "cargo_kg": -57,
+      "speed_kt_eas": 120,
+      "fuel_kg": 4515,
+      "island_arrival_kg": 13010,
+      "island_departure_kg": 13067
+     },
+     "expected": {
+      "cargo_kg": 416,
+      "speed_kt_eas": 115,
+      "fuel_kg": 4042,
+      "island_arrival_kg": 13195,
+      "island_departure_kg": 12779
+     },
+     "adverse": {
+      "cargo_kg": -163,
+      "speed_kt_eas": 120,
+      "fuel_kg": 4621,
+      "island_arrival_kg": 13010,
+      "island_departure_kg": 13173
+     }
+    }
+   },
+   "one_engine_ceiling_m": {
+    "full": 4100,
+    "85% weight": 4900
+   },
+   "climb_margin_pct": {
+    "wheels_down": 5.82,
+    "after_takeoff": 4.13,
+    "wheels_up": 4.2,
+    "go_around": 4.61
+   },
+   "water_limit_kg": 12000,
+   "other_checks_missed": []
+  },
+  {
+   "engine": "PW127XT-M",
+   "built_for_kg": 15000,
+   "wing_aspect": 10.25,
+   "span_m": 30.5,
+   "climb_limited_kg": 15000,
+   "empty_kg": 10618,
+   "drag_m2": 3.23,
+   "prop_m": 4.35,
+   "trips": {
+    "3000": {
+     "strict": {
+      "cargo_kg": -1437,
+      "speed_kt_eas": 140,
+      "fuel_kg": 5619,
+      "island_arrival_kg": 12493,
+      "island_departure_kg": 13930
+     },
+     "expected": {
+      "cargo_kg": -866,
+      "speed_kt_eas": 135,
+      "fuel_kg": 5048,
+      "island_arrival_kg": 12744,
+      "island_departure_kg": 13610
+     },
+     "adverse": {
+      "cargo_kg": -1572,
+      "speed_kt_eas": 140,
+      "fuel_kg": 5754,
+      "island_arrival_kg": 12493,
+      "island_departure_kg": 14066
+     }
+    },
+    "5400": {
+     "strict": {
+      "cargo_kg": -618,
+      "speed_kt_eas": 125,
+      "fuel_kg": 4800,
+      "island_arrival_kg": 12900,
+      "island_departure_kg": 13518
+     },
+     "expected": {
+      "cargo_kg": -123,
+      "speed_kt_eas": 125,
+      "fuel_kg": 4305,
+      "island_arrival_kg": 13102,
+      "island_departure_kg": 13225
+     },
+     "adverse": {
+      "cargo_kg": -727,
+      "speed_kt_eas": 130,
+      "fuel_kg": 4909,
+      "island_arrival_kg": 12903,
+      "island_departure_kg": 13630
+     }
+    },
+    "6000": {
+     "strict": {
+      "cargo_kg": -445,
+      "speed_kt_eas": 125,
+      "fuel_kg": 4627,
+      "island_arrival_kg": 12985,
+      "island_departure_kg": 13430
+     },
+     "expected": {
+      "cargo_kg": 31,
+      "speed_kt_eas": 125,
+      "fuel_kg": 4151,
+      "island_arrival_kg": 13174,
+      "island_departure_kg": 13143
+     },
+     "adverse": {
+      "cargo_kg": -550,
+      "speed_kt_eas": 125,
+      "fuel_kg": 4732,
+      "island_arrival_kg": 12985,
+      "island_departure_kg": 13535
+     }
+    }
+   },
+   "one_engine_ceiling_m": {
+    "full": 5400,
+    "85% weight": 6200
+   },
+   "climb_margin_pct": {
+    "wheels_down": 8.38,
+    "after_takeoff": 6.65,
+    "wheels_up": 6.36,
+    "go_around": 7.16
+   },
+   "water_limit_kg": 12000,
+   "other_checks_missed": []
+  },
+  {
+   "engine": "TPE331-14GR",
+   "built_for_kg": 15000,
+   "wing_aspect": 10.25,
+   "span_m": 30.5,
+   "climb_limited_kg": 13878,
+   "empty_kg": 9546,
+   "drag_m2": 3.26,
+   "prop_m": 3.37,
+   "trips": {
+    "3000": {
+     "strict": {
+      "cargo_kg": -962,
+      "speed_kt_eas": 130,
+      "fuel_kg": 5094,
+      "island_arrival_kg": 11588,
+      "island_departure_kg": 12551
+     },
+     "expected": {
+      "cargo_kg": -434,
+      "speed_kt_eas": 125,
+      "fuel_kg": 4566,
+      "island_arrival_kg": 11826,
+      "island_departure_kg": 12260
+     },
+     "adverse": {
+      "cargo_kg": -1094,
+      "speed_kt_eas": 130,
+      "fuel_kg": 5226,
+      "island_arrival_kg": 11588,
+      "island_departure_kg": 12682
+     }
+    },
+    "5400": {
+     "strict": {
+      "cargo_kg": -257,
+      "speed_kt_eas": 115,
+      "fuel_kg": 4389,
+      "island_arrival_kg": 11931,
+      "island_departure_kg": 12188
+     },
+     "expected": {
+      "cargo_kg": 205,
+      "speed_kt_eas": 115,
+      "fuel_kg": 3927,
+      "island_arrival_kg": 12125,
+      "island_departure_kg": 11921
+     },
+     "adverse": {
+      "cargo_kg": -369,
+      "speed_kt_eas": 115,
+      "fuel_kg": 4501,
+      "island_arrival_kg": 11931,
+      "island_departure_kg": 12300
+     }
+    },
+    "6000": {
+     "strict": {
+      "cargo_kg": -111,
+      "speed_kt_eas": 115,
+      "fuel_kg": 4243,
+      "island_arrival_kg": 12001,
+      "island_departure_kg": 12112
+     },
+     "expected": {
+      "cargo_kg": 335,
+      "speed_kt_eas": 110,
+      "fuel_kg": 3797,
+      "island_arrival_kg": 12178,
+      "island_departure_kg": 11843
+     },
+     "adverse": {
+      "cargo_kg": -215,
+      "speed_kt_eas": 115,
+      "fuel_kg": 4347,
+      "island_arrival_kg": 12001,
+      "island_departure_kg": 12216
+     }
+    }
+   },
+   "one_engine_ceiling_m": {
+    "full": 1200,
+    "85% weight": 2100
+   },
+   "climb_margin_pct": {
+    "wheels_down": 1.62,
+    "after_takeoff": 0.0,
+    "wheels_up": 1.81,
+    "go_around": 0.41
+   },
+   "water_limit_kg": 12000,
+   "other_checks_missed": []
+  },
+  {
+   "engine": "PT6A-67F",
+   "built_for_kg": 17000,
+   "wing_aspect": 10.25,
+   "span_m": 32.5,
+   "climb_limited_kg": 14854,
+   "empty_kg": 10411,
+   "drag_m2": 3.63,
+   "prop_m": 3.42,
+   "trips": {
+    "3000": {
+     "strict": {
+      "cargo_kg": -1172,
+      "speed_kt_eas": 115,
+      "fuel_kg": 5415,
+      "island_arrival_kg": 12408,
+      "island_departure_kg": 13579
+     },
+     "expected": {
+      "cargo_kg": -589,
+      "speed_kt_eas": 115,
+      "fuel_kg": 4833,
+      "island_arrival_kg": 12676,
+      "island_departure_kg": 13266
+     },
+     "adverse": {
+      "cargo_kg": -1325,
+      "speed_kt_eas": 120,
+      "fuel_kg": 5568,
+      "island_arrival_kg": 12417,
+      "island_departure_kg": 13742
+     }
+    },
+    "4500": {
+     "strict": {
+      "cargo_kg": -703,
+      "speed_kt_eas": 110,
+      "fuel_kg": 4947,
+      "island_arrival_kg": 12637,
+      "island_departure_kg": 13341
+     },
+     "expected": {
+      "cargo_kg": -170,
+      "speed_kt_eas": 110,
+      "fuel_kg": 4414,
+      "island_arrival_kg": 12873,
+      "island_departure_kg": 13043
+     },
+     "adverse": {
+      "cargo_kg": -837,
+      "speed_kt_eas": 115,
+      "fuel_kg": 5081,
+      "island_arrival_kg": 12647,
+      "island_departure_kg": 13484
+     }
+    },
+    "5400": {
+     "strict": {
+      "cargo_kg": -455,
+      "speed_kt_eas": 110,
+      "fuel_kg": 4699,
+      "island_arrival_kg": 12757,
+      "island_departure_kg": 13212
+     },
+     "expected": {
+      "cargo_kg": 47,
+      "speed_kt_eas": 110,
+      "fuel_kg": 4197,
+      "island_arrival_kg": 12972,
+      "island_departure_kg": 12925
+     },
+     "adverse": {
+      "cargo_kg": -582,
+      "speed_kt_eas": 110,
+      "fuel_kg": 4826,
+      "island_arrival_kg": 12757,
+      "island_departure_kg": 13339
+     }
+    },
+    "6000": {
+     "strict": {
+      "cargo_kg": -314,
+      "speed_kt_eas": 110,
+      "fuel_kg": 4558,
+      "island_arrival_kg": 12825,
+      "island_departure_kg": 13139
+     },
+     "expected": {
+      "cargo_kg": 175,
+      "speed_kt_eas": 105,
+      "fuel_kg": 4068,
+      "island_arrival_kg": 13022,
+      "island_departure_kg": 12847
+     },
+     "adverse": {
+      "cargo_kg": -433,
+      "speed_kt_eas": 110,
+      "fuel_kg": 4676,
+      "island_arrival_kg": 12825,
+      "island_departure_kg": 13258
+     }
+    }
+   },
+   "one_engine_ceiling_m": {
+    "full": 1000,
+    "85% weight": 1900
+   },
+   "climb_margin_pct": {
+    "wheels_down": 1.64,
+    "after_takeoff": 0.0,
+    "wheels_up": 1.89,
+    "go_around": 0.44
+   },
+   "water_limit_kg": 13600,
+   "other_checks_missed": []
+  },
+  {
+   "engine": "CT7-9C3",
+   "built_for_kg": 17000,
+   "wing_aspect": 10.25,
+   "span_m": 32.5,
+   "climb_limited_kg": 15294,
+   "empty_kg": 10798,
+   "drag_m2": 3.62,
+   "prop_m": 3.47,
+   "trips": {
+    "3000": {
+     "strict": {
+      "cargo_kg": -414,
+      "speed_kt_eas": 115,
+      "fuel_kg": 4710,
+      "island_arrival_kg": 13149,
+      "island_departure_kg": 13562
+     },
+     "expected": {
+      "cargo_kg": 92,
+      "speed_kt_eas": 115,
+      "fuel_kg": 4204,
+      "island_arrival_kg": 13384,
+      "island_departure_kg": 13292
+     },
+     "adverse": {
+      "cargo_kg": -551,
+      "speed_kt_eas": 115,
+      "fuel_kg": 4847,
+      "island_arrival_kg": 13149,
+      "island_departure_kg": 13700
+     }
+    },
+    "5400": {
+     "strict": {
+      "cargo_kg": 163,
+      "speed_kt_eas": 110,
+      "fuel_kg": 4133,
+      "island_arrival_kg": 13430,
+      "island_departure_kg": 13267
+     },
+     "expected": {
+      "cargo_kg": 608,
+      "speed_kt_eas": 105,
+      "fuel_kg": 3688,
+      "island_arrival_kg": 13616,
+      "island_departure_kg": 13008
+     },
+     "adverse": {
+      "cargo_kg": 53,
+      "speed_kt_eas": 110,
+      "fuel_kg": 4243,
+      "island_arrival_kg": 13430,
+      "island_departure_kg": 13377
+     }
+    },
+    "6000": {
+     "strict": {
+      "cargo_kg": 280,
+      "speed_kt_eas": 105,
+      "fuel_kg": 4016,
+      "island_arrival_kg": 13477,
+      "island_departure_kg": 13197
+     },
+     "expected": {
+      "cargo_kg": 713,
+      "speed_kt_eas": 105,
+      "fuel_kg": 3583,
+      "island_arrival_kg": 13663,
+      "island_departure_kg": 12950
+     },
+     "adverse": {
+      "cargo_kg": 174,
+      "speed_kt_eas": 110,
+      "fuel_kg": 4122,
+      "island_arrival_kg": 13486,
+      "island_departure_kg": 13312
+     }
+    }
+   },
+   "one_engine_ceiling_m": {
+    "full": 1900,
+    "85% weight": 2800
+   },
+   "climb_margin_pct": {
+    "wheels_down": 1.64,
+    "after_takeoff": 0.0,
+    "wheels_up": 1.87,
+    "go_around": 0.44
+   },
+   "water_limit_kg": 13600,
+   "other_checks_missed": []
+  },
+  {
+   "engine": "CT7-9C",
+   "built_for_kg": 17000,
+   "wing_aspect": 10.25,
+   "span_m": 32.5,
+   "climb_limited_kg": 16114,
+   "empty_kg": 10831,
+   "drag_m2": 3.61,
+   "prop_m": 3.59,
+   "trips": {
+    "3000": {
+     "strict": {
+      "cargo_kg": 219,
+      "speed_kt_eas": 115,
+      "fuel_kg": 4863,
+      "island_arrival_kg": 13877,
+      "island_departure_kg": 13657
+     },
+     "expected": {
+      "cargo_kg": 741,
+      "speed_kt_eas": 115,
+      "fuel_kg": 4341,
+      "island_arrival_kg": 14122,
+      "island_departure_kg": 13381
+     },
+     "adverse": {
+      "cargo_kg": 80,
+      "speed_kt_eas": 120,
+      "fuel_kg": 5003,
+      "island_arrival_kg": 13886,
+      "island_departure_kg": 13807
+     }
+    },
+    "4500": {
+     "strict": {
+      "cargo_kg": 606,
+      "speed_kt_eas": 110,
+      "fuel_kg": 4477,
+      "island_arrival_kg": 14064,
+      "island_departure_kg": 13459
+     },
+     "expected": {
+      "cargo_kg": 1086,
+      "speed_kt_eas": 110,
+      "fuel_kg": 3996,
+      "island_arrival_kg": 14282,
+      "island_departure_kg": 13195
+     },
+     "adverse": {
+      "cargo_kg": 486,
+      "speed_kt_eas": 115,
+      "fuel_kg": 4597,
+      "island_arrival_kg": 14075,
+      "island_departure_kg": 13590
+     }
+    },
+    "5400": {
+     "strict": {
+      "cargo_kg": 813,
+      "speed_kt_eas": 110,
+      "fuel_kg": 4270,
+      "island_arrival_kg": 14164,
+      "island_departure_kg": 13351
+     },
+     "expected": {
+      "cargo_kg": 1267,
+      "speed_kt_eas": 110,
+      "fuel_kg": 3815,
+      "island_arrival_kg": 14364,
+      "island_departure_kg": 13097
+     },
+     "adverse": {
+      "cargo_kg": 700,
+      "speed_kt_eas": 110,
+      "fuel_kg": 4382,
+      "island_arrival_kg": 14164,
+      "island_departure_kg": 13464
+     }
+    },
+    "6000": {
+     "strict": {
+      "cargo_kg": 932,
+      "speed_kt_eas": 110,
+      "fuel_kg": 4151,
+      "island_arrival_kg": 14222,
+      "island_departure_kg": 13290
+     },
+     "expected": {
+      "cargo_kg": 1375,
+      "speed_kt_eas": 105,
+      "fuel_kg": 3708,
+      "island_arrival_kg": 14402,
+      "island_departure_kg": 13028
+     },
+     "adverse": {
+      "cargo_kg": 826,
+      "speed_kt_eas": 110,
+      "fuel_kg": 4256,
+      "island_arrival_kg": 14222,
+      "island_departure_kg": 13396
+     }
+    }
+   },
+   "one_engine_ceiling_m": {
+    "full": 1200,
+    "85% weight": 2500
+   },
+   "climb_margin_pct": {
+    "wheels_down": 1.65,
+    "after_takeoff": 0.0,
+    "wheels_up": 1.21,
+    "go_around": 0.42
+   },
+   "water_limit_kg": 13600,
+   "other_checks_missed": []
+  },
+  {
+   "engine": "PW118A",
+   "built_for_kg": 17000,
+   "wing_aspect": 10.25,
+   "span_m": 32.5,
+   "climb_limited_kg": 15635,
+   "empty_kg": 10907,
+   "drag_m2": 3.62,
+   "prop_m": 3.52,
+   "trips": {
+    "3000": {
+     "strict": {
+      "cargo_kg": -794,
+      "speed_kt_eas": 125,
+      "fuel_kg": 5321,
+      "island_arrival_kg": 13233,
+      "island_departure_kg": 14026
+     },
+     "expected": {
+      "cargo_kg": -232,
+      "speed_kt_eas": 115,
+      "fuel_kg": 4759,
+      "island_arrival_kg": 13480,
+      "island_departure_kg": 13712
+     },
+     "adverse": {
+      "cargo_kg": -936,
+      "speed_kt_eas": 125,
+      "fuel_kg": 5464,
+      "island_arrival_kg": 13233,
+      "island_departure_kg": 14169
+     }
+    },
+    "5400": {
+     "strict": {
+      "cargo_kg": -96,
+      "speed_kt_eas": 110,
+      "fuel_kg": 4624,
+      "island_arrival_kg": 13560,
+      "island_departure_kg": 13657
+     },
+     "expected": {
+      "cargo_kg": 398,
+      "speed_kt_eas": 110,
+      "fuel_kg": 4130,
+      "island_arrival_kg": 13773,
+      "island_departure_kg": 13375
+     },
+     "adverse": {
+      "cargo_kg": -216,
+      "speed_kt_eas": 115,
+      "fuel_kg": 4744,
+      "island_arrival_kg": 13569,
+      "island_departure_kg": 13786
+     }
+    },
+    "6000": {
+     "strict": {
+      "cargo_kg": 48,
+      "speed_kt_eas": 110,
+      "fuel_kg": 4480,
+      "island_arrival_kg": 13630,
+      "island_departure_kg": 13582
+     },
+     "expected": {
+      "cargo_kg": 525,
+      "speed_kt_eas": 110,
+      "fuel_kg": 4003,
+      "island_arrival_kg": 13830,
+      "island_departure_kg": 13306
+     },
+     "adverse": {
+      "cargo_kg": -68,
+      "speed_kt_eas": 110,
+      "fuel_kg": 4596,
+      "island_arrival_kg": 13630,
+      "island_departure_kg": 13698
+     }
+    }
+   },
+   "one_engine_ceiling_m": {
+    "full": 2100,
+    "85% weight": 3000
+   },
+   "climb_margin_pct": {
+    "wheels_down": 1.65,
+    "after_takeoff": 0.0,
+    "wheels_up": 1.86,
+    "go_around": 0.43
+   },
+   "water_limit_kg": 13600,
+   "other_checks_missed": []
+  },
+  {
+   "engine": "PW119C",
+   "built_for_kg": 17000,
+   "wing_aspect": 10.25,
+   "span_m": 32.5,
+   "climb_limited_kg": 17000,
+   "empty_kg": 11090,
+   "drag_m2": 3.58,
+   "prop_m": 3.88,
+   "trips": {
+    "3000": {
+     "strict": {
+      "cargo_kg": -22,
+      "speed_kt_eas": 130,
+      "fuel_kg": 5732,
+      "island_arrival_kg": 14393,
+      "island_departure_kg": 14415
+     },
+     "expected": {
+      "cargo_kg": 574,
+      "speed_kt_eas": 125,
+      "fuel_kg": 5136,
+      "island_arrival_kg": 14662,
+      "island_departure_kg": 14088
+     },
+     "adverse": {
+      "cargo_kg": -168,
+      "speed_kt_eas": 130,
+      "fuel_kg": 5879,
+      "island_arrival_kg": 14393,
+      "island_departure_kg": 14562
+     }
+    },
+    "5400": {
+     "strict": {
+      "cargo_kg": 734,
+      "speed_kt_eas": 115,
+      "fuel_kg": 4976,
+      "island_arrival_kg": 14750,
+      "island_departure_kg": 14016
+     },
+     "expected": {
+      "cargo_kg": 1258,
+      "speed_kt_eas": 115,
+      "fuel_kg": 4453,
+      "island_arrival_kg": 14975,
+      "island_departure_kg": 13717
+     },
+     "adverse": {
+      "cargo_kg": 609,
+      "speed_kt_eas": 115,
+      "fuel_kg": 5102,
+      "island_arrival_kg": 14750,
+      "island_departure_kg": 14141
+     }
+    },
+    "6000": {
+     "strict": {
+      "cargo_kg": 893,
+      "speed_kt_eas": 115,
+      "fuel_kg": 4818,
+      "island_arrival_kg": 14827,
+      "island_departure_kg": 13934
+     },
+     "expected": {
+      "cargo_kg": 1397,
+      "speed_kt_eas": 115,
+      "fuel_kg": 4313,
+      "island_arrival_kg": 15039,
+      "island_departure_kg": 13641
+     },
+     "adverse": {
+      "cargo_kg": 775,
+      "speed_kt_eas": 115,
+      "fuel_kg": 4935,
+      "island_arrival_kg": 14827,
+      "island_departure_kg": 14051
+     }
+    }
+   },
+   "one_engine_ceiling_m": {
+    "full": 1400,
+    "85% weight": 3500
+   },
+   "climb_margin_pct": {
+    "wheels_down": 2.74,
+    "after_takeoff": 1.07,
+    "wheels_up": 1.14,
+    "go_around": 1.5
+   },
+   "water_limit_kg": 13600,
+   "other_checks_missed": []
+  },
+  {
+   "engine": "PW120A",
+   "built_for_kg": 17000,
+   "wing_aspect": 10.25,
+   "span_m": 32.5,
+   "climb_limited_kg": 16413,
+   "empty_kg": 11074,
+   "drag_m2": 3.6,
+   "prop_m": 3.71,
+   "trips": {
+    "3000": {
+     "strict": {
+      "cargo_kg": -218,
+      "speed_kt_eas": 125,
+      "fuel_kg": 5357,
+      "island_arrival_kg": 13977,
+      "island_departure_kg": 14195
+     },
+     "expected": {
+      "cargo_kg": 345,
+      "speed_kt_eas": 115,
+      "fuel_kg": 4794,
+      "island_arrival_kg": 14223,
+      "island_departure_kg": 13879
+     },
+     "adverse": {
+      "cargo_kg": -361,
+      "speed_kt_eas": 125,
+      "fuel_kg": 5499,
+      "island_arrival_kg": 13977,
+      "island_departure_kg": 14338
+     }
+    },
+    "5400": {
+     "strict": {
+      "cargo_kg": 453,
+      "speed_kt_eas": 115,
+      "fuel_kg": 4685,
+      "island_arrival_kg": 14297,
+      "island_departure_kg": 13844
+     },
+     "expected": {
+      "cargo_kg": 953,
+      "speed_kt_eas": 110,
+      "fuel_kg": 4185,
+      "island_arrival_kg": 14503,
+      "island_departure_kg": 13550
+     },
+     "adverse": {
+      "cargo_kg": 335,
+      "speed_kt_eas": 115,
+      "fuel_kg": 4803,
+      "island_arrival_kg": 14297,
+      "island_departure_kg": 13963
+     }
+    },
+    "6000": {
+     "strict": {
+      "cargo_kg": 592,
+      "speed_kt_eas": 110,
+      "fuel_kg": 4546,
+      "island_arrival_kg": 14352,
+      "island_departure_kg": 13761
+     },
+     "expected": {
+      "cargo_kg": 1074,
+      "speed_kt_eas": 110,
+      "fuel_kg": 4065,
+      "island_arrival_kg": 14557,
+      "island_departure_kg": 13484
+     },
+     "adverse": {
+      "cargo_kg": 475,
+      "speed_kt_eas": 110,
+      "fuel_kg": 4663,
+      "island_arrival_kg": 14352,
+      "island_departure_kg": 13877
+     }
+    }
+   },
+   "one_engine_ceiling_m": {
+    "full": 1000,
+    "85% weight": 1900
+   },
+   "climb_margin_pct": {
+    "wheels_down": 1.66,
+    "after_takeoff": 0.0,
+    "wheels_up": 1.29,
+    "go_around": 0.41
+   },
+   "water_limit_kg": 13600,
+   "other_checks_missed": []
+  },
+  {
+   "engine": "PW121",
+   "built_for_kg": 17000,
+   "wing_aspect": 10.25,
+   "span_m": 32.5,
+   "climb_limited_kg": 17000,
+   "empty_kg": 11121,
+   "drag_m2": 3.59,
+   "prop_m": 3.85,
+   "trips": {
+    "3000": {
+     "strict": {
+      "cargo_kg": 133,
+      "speed_kt_eas": 125,
+      "fuel_kg": 5545,
+      "island_arrival_kg": 14467,
+      "island_departure_kg": 14334
+     },
+     "expected": {
+      "cargo_kg": 710,
+      "speed_kt_eas": 125,
+      "fuel_kg": 4968,
+      "island_arrival_kg": 14732,
+      "island_departure_kg": 14021
+     },
+     "adverse": {
+      "cargo_kg": -14,
+      "speed_kt_eas": 125,
+      "fuel_kg": 5693,
+      "island_arrival_kg": 14467,
+      "island_departure_kg": 14481
+     }
+    },
+    "5400": {
+     "strict": {
+      "cargo_kg": 831,
+      "speed_kt_eas": 115,
+      "fuel_kg": 4848,
+      "island_arrival_kg": 14798,
+      "island_departure_kg": 13967
+     },
+     "expected": {
+      "cargo_kg": 1341,
+      "speed_kt_eas": 110,
+      "fuel_kg": 4337,
+      "island_arrival_kg": 15008,
+      "island_departure_kg": 13666
+     },
+     "adverse": {
+      "cargo_kg": 709,
+      "speed_kt_eas": 115,
+      "fuel_kg": 4970,
+      "island_arrival_kg": 14798,
+      "island_departure_kg": 14089
+     }
+    },
+    "6000": {
+     "strict": {
+      "cargo_kg": 971,
+      "speed_kt_eas": 110,
+      "fuel_kg": 4708,
+      "island_arrival_kg": 14852,
+      "island_departure_kg": 13882
+     },
+     "expected": {
+      "cargo_kg": 1470,
+      "speed_kt_eas": 110,
+      "fuel_kg": 4208,
+      "island_arrival_kg": 15066,
+      "island_departure_kg": 13596
+     },
+     "adverse": {
+      "cargo_kg": 857,
+      "speed_kt_eas": 115,
+      "fuel_kg": 4822,
+      "island_arrival_kg": 14865,
+      "island_departure_kg": 14008
+     }
+    }
+   },
+   "one_engine_ceiling_m": {
+    "full": 900,
+    "85% weight": 1900
+   },
+   "climb_margin_pct": {
+    "wheels_down": 1.77,
+    "after_takeoff": 0.11,
+    "wheels_up": 1.13,
+    "go_around": 0.51
+   },
+   "water_limit_kg": 13600,
+   "other_checks_missed": []
+  },
+  {
+   "engine": "PW123AF",
+   "built_for_kg": 17000,
+   "wing_aspect": 10.25,
+   "span_m": 32.5,
+   "climb_limited_kg": 17000,
+   "empty_kg": 11288,
+   "drag_m2": 3.58,
+   "prop_m": 4.05,
+   "trips": {
+    "3000": {
+     "strict": {
+      "cargo_kg": -198,
+      "speed_kt_eas": 130,
+      "fuel_kg": 5710,
+      "island_arrival_kg": 14411,
+      "island_departure_kg": 14610
+     },
+     "expected": {
+      "cargo_kg": 389,
+      "speed_kt_eas": 130,
+      "fuel_kg": 5123,
+      "island_arrival_kg": 14677,
+      "island_departure_kg": 14288
+     },
+     "adverse": {
+      "cargo_kg": -345,
+      "speed_kt_eas": 130,
+      "fuel_kg": 5856,
+      "island_arrival_kg": 14411,
+      "island_departure_kg": 14756
+     }
+    },
+    "4500": {
+     "strict": {
+      "cargo_kg": 302,
+      "speed_kt_eas": 125,
+      "fuel_kg": 5210,
+      "island_arrival_kg": 14663,
+      "island_departure_kg": 14361
+     },
+     "expected": {
+      "cargo_kg": 839,
+      "speed_kt_eas": 120,
+      "fuel_kg": 4672,
+      "island_arrival_kg": 14893,
+      "island_departure_kg": 14054
+     },
+     "adverse": {
+      "cargo_kg": 175,
+      "speed_kt_eas": 125,
+      "fuel_kg": 5337,
+      "island_arrival_kg": 14663,
+      "island_departure_kg": 14489
+     }
+    },
+    "5400": {
+     "strict": {
+      "cargo_kg": 568,
+      "speed_kt_eas": 120,
+      "fuel_kg": 4944,
+      "island_arrival_kg": 14787,
+      "island_departure_kg": 14219
+     },
+     "expected": {
+      "cargo_kg": 1087,
+      "speed_kt_eas": 115,
+      "fuel_kg": 4425,
+      "island_arrival_kg": 14998,
+      "island_departure_kg": 13911
+     },
+     "adverse": {
+      "cargo_kg": 449,
+      "speed_kt_eas": 120,
+      "fuel_kg": 5063,
+      "island_arrival_kg": 14787,
+      "island_departure_kg": 14338
+     }
+    },
+    "6000": {
+     "strict": {
+      "cargo_kg": 732,
+      "speed_kt_eas": 115,
+      "fuel_kg": 4780,
+      "island_arrival_kg": 14855,
+      "island_departure_kg": 14124
+     },
+     "expected": {
+      "cargo_kg": 1233,
+      "speed_kt_eas": 115,
+      "fuel_kg": 4278,
+      "island_arrival_kg": 15065,
+      "island_departure_kg": 13832
+     },
+     "adverse": {
+      "cargo_kg": 615,
+      "speed_kt_eas": 115,
+      "fuel_kg": 4897,
+      "island_arrival_kg": 14855,
+      "island_departure_kg": 14240
+     }
+    }
+   },
+   "one_engine_ceiling_m": {
+    "full": 3200,
+    "85% weight": 4100
+   },
+   "climb_margin_pct": {
+    "wheels_down": 3.97,
+    "after_takeoff": 2.28,
+    "wheels_up": 2.72,
+    "go_around": 2.73
+   },
+   "water_limit_kg": 13600,
+   "other_checks_missed": []
+  },
+  {
+   "engine": "PW127XT-M",
+   "built_for_kg": 17000,
+   "wing_aspect": 10.25,
+   "span_m": 32.5,
+   "climb_limited_kg": 17000,
+   "empty_kg": 11564,
+   "drag_m2": 3.58,
+   "prop_m": 4.35,
+   "trips": {
+    "3000": {
+     "strict": {
+      "cargo_kg": -661,
+      "speed_kt_eas": 135,
+      "fuel_kg": 5896,
+      "island_arrival_kg": 14348,
+      "island_departure_kg": 15008
+     },
+     "expected": {
+      "cargo_kg": -61,
+      "speed_kt_eas": 135,
+      "fuel_kg": 5296,
+      "island_arrival_kg": 14615,
+      "island_departure_kg": 14675
+     },
+     "adverse": {
+      "cargo_kg": -807,
+      "speed_kt_eas": 135,
+      "fuel_kg": 6042,
+      "island_arrival_kg": 14348,
+      "island_departure_kg": 15154
+     }
+    },
+    "5400": {
+     "strict": {
+      "cargo_kg": 178,
+      "speed_kt_eas": 125,
+      "fuel_kg": 5058,
+      "island_arrival_kg": 14763,
+      "island_departure_kg": 14585
+     },
+     "expected": {
+      "cargo_kg": 697,
+      "speed_kt_eas": 125,
+      "fuel_kg": 4539,
+      "island_arrival_kg": 14977,
+      "island_departure_kg": 14281
+     },
+     "adverse": {
+      "cargo_kg": 60,
+      "speed_kt_eas": 125,
+      "fuel_kg": 5176,
+      "island_arrival_kg": 14763,
+      "island_departure_kg": 14703
+     }
+    },
+    "6000": {
+     "strict": {
+      "cargo_kg": 350,
+      "speed_kt_eas": 125,
+      "fuel_kg": 4886,
+      "island_arrival_kg": 14846,
+      "island_departure_kg": 14497
+     },
+     "expected": {
+      "cargo_kg": 855,
+      "speed_kt_eas": 120,
+      "fuel_kg": 4380,
+      "island_arrival_kg": 15048,
+      "island_departure_kg": 14193
+     },
+     "adverse": {
+      "cargo_kg": 240,
+      "speed_kt_eas": 125,
+      "fuel_kg": 4996,
+      "island_arrival_kg": 14846,
+      "island_departure_kg": 14607
+     }
+    }
+   },
+   "one_engine_ceiling_m": {
+    "full": 4600,
+    "85% weight": 5500
+   },
+   "climb_margin_pct": {
+    "wheels_down": 6.23,
+    "after_takeoff": 4.5,
+    "wheels_up": 4.62,
+    "go_around": 4.99
+   },
+   "water_limit_kg": 13600,
+   "other_checks_missed": []
+  },
+  {
+   "engine": "TPE331-14GR",
+   "built_for_kg": 17000,
+   "wing_aspect": 10.25,
+   "span_m": 32.5,
+   "climb_limited_kg": 14300,
+   "empty_kg": 10492,
+   "drag_m2": 3.63,
+   "prop_m": 3.37,
+   "trips": {
+    "3000": {
+     "strict": {
+      "cargo_kg": -1702,
+      "speed_kt_eas": 125,
+      "fuel_kg": 5310,
+      "island_arrival_kg": 11930,
+      "island_departure_kg": 13632
+     },
+     "expected": {
+      "cargo_kg": -1148,
+      "speed_kt_eas": 120,
+      "fuel_kg": 4756,
+      "island_arrival_kg": 12181,
+      "island_departure_kg": 13329
+     },
+     "adverse": {
+      "cargo_kg": -1845,
+      "speed_kt_eas": 125,
+      "fuel_kg": 5453,
+      "island_arrival_kg": 11930,
+      "island_departure_kg": 13775
+     }
+    },
+    "5400": {
+     "strict": {
+      "cargo_kg": -968,
+      "speed_kt_eas": 110,
+      "fuel_kg": 4577,
+      "island_arrival_kg": 12284,
+      "island_departure_kg": 13253
+     },
+     "expected": {
+      "cargo_kg": -479,
+      "speed_kt_eas": 110,
+      "fuel_kg": 4088,
+      "island_arrival_kg": 12490,
+      "island_departure_kg": 12969
+     },
+     "adverse": {
+      "cargo_kg": -1086,
+      "speed_kt_eas": 115,
+      "fuel_kg": 4694,
+      "island_arrival_kg": 12291,
+      "island_departure_kg": 13377
+     }
+    },
+    "6000": {
+     "strict": {
+      "cargo_kg": -818,
+      "speed_kt_eas": 110,
+      "fuel_kg": 4426,
+      "island_arrival_kg": 12357,
+      "island_departure_kg": 13174
+     },
+     "expected": {
+      "cargo_kg": -348,
+      "speed_kt_eas": 110,
+      "fuel_kg": 3956,
+      "island_arrival_kg": 12550,
+      "island_departure_kg": 12897
+     },
+     "adverse": {
+      "cargo_kg": -933,
+      "speed_kt_eas": 110,
+      "fuel_kg": 4541,
+      "island_arrival_kg": 12357,
+      "island_departure_kg": 13290
+     }
+    }
+   },
+   "one_engine_ceiling_m": {
+    "full": 800,
+    "85% weight": 1600
+   },
+   "climb_margin_pct": {
+    "wheels_down": 1.64,
+    "after_takeoff": 0.0,
+    "wheels_up": 1.9,
+    "go_around": 0.45
+   },
+   "water_limit_kg": 13600,
+   "other_checks_missed": []
+  },
+  {
+   "engine": "PT6A-67F",
+   "built_for_kg": 15000,
+   "wing_aspect": 12,
+   "span_m": 33.0,
+   "climb_limited_kg": 15000,
+   "empty_kg": 9676,
+   "drag_m2": 3.31,
+   "prop_m": 3.42,
+   "trips": {
+    "3000": {
+     "strict": {
+      "cargo_kg": -44,
+      "speed_kt_eas": 125,
+      "fuel_kg": 5167,
+      "island_arrival_kg": 12652,
+      "island_departure_kg": 12695
+     },
+     "expected": {
+      "cargo_kg": 502,
+      "speed_kt_eas": 115,
+      "fuel_kg": 4622,
+      "island_arrival_kg": 12891,
+      "island_departure_kg": 12390
+     },
+     "adverse": {
+      "cargo_kg": -181,
+      "speed_kt_eas": 125,
+      "fuel_kg": 5305,
+      "island_arrival_kg": 12652,
+      "island_departure_kg": 12833
+     }
+    },
+    "4500": {
+     "strict": {
+      "cargo_kg": 415,
+      "speed_kt_eas": 115,
+      "fuel_kg": 4709,
+      "island_arrival_kg": 12871,
+      "island_departure_kg": 12456
+     },
+     "expected": {
+      "cargo_kg": 915,
+      "speed_kt_eas": 110,
+      "fuel_kg": 4209,
+      "island_arrival_kg": 13084,
+      "island_departure_kg": 12169
+     },
+     "adverse": {
+      "cargo_kg": 290,
+      "speed_kt_eas": 115,
+      "fuel_kg": 4834,
+      "island_arrival_kg": 12871,
+      "island_departure_kg": 12581
+     }
+    },
+    "5400": {
+     "strict": {
+      "cargo_kg": 657,
+      "speed_kt_eas": 110,
+      "fuel_kg": 4467,
+      "island_arrival_kg": 12977,
+      "island_departure_kg": 12320
+     },
+     "expected": {
+      "cargo_kg": 1134,
+      "speed_kt_eas": 110,
+      "fuel_kg": 3990,
+      "island_arrival_kg": 13184,
+      "island_departure_kg": 12050
+     },
+     "adverse": {
+      "cargo_kg": 540,
+      "speed_kt_eas": 115,
+      "fuel_kg": 4584,
+      "island_arrival_kg": 12986,
+      "island_departure_kg": 12446
+     }
+    },
+    "6000": {
+     "strict": {
+      "cargo_kg": 801,
+      "speed_kt_eas": 110,
+      "fuel_kg": 4323,
+      "island_arrival_kg": 13046,
+      "island_departure_kg": 12246
+     },
+     "expected": {
+      "cargo_kg": 1260,
+      "speed_kt_eas": 110,
+      "fuel_kg": 3864,
+      "island_arrival_kg": 13241,
+      "island_departure_kg": 11981
+     },
+     "adverse": {
+      "cargo_kg": 690,
+      "speed_kt_eas": 110,
+      "fuel_kg": 4434,
+      "island_arrival_kg": 13046,
+      "island_departure_kg": 12356
+     }
+    }
+   },
+   "one_engine_ceiling_m": {
+    "full": 1500,
+    "85% weight": 2400
+   },
+   "climb_margin_pct": {
+    "wheels_down": 1.92,
+    "after_takeoff": 0.25,
+    "wheels_up": 1.82,
+    "go_around": 0.49
+   },
+   "water_limit_kg": 12000,
+   "other_checks_missed": []
+  },
+  {
+   "engine": "CT7-9C3",
+   "built_for_kg": 15000,
+   "wing_aspect": 12,
+   "span_m": 33.0,
+   "climb_limited_kg": 15000,
+   "empty_kg": 10064,
+   "drag_m2": 3.31,
+   "prop_m": 3.47,
+   "trips": {
+    "3000": {
+     "strict": {
+      "cargo_kg": 270,
+      "speed_kt_eas": 115,
+      "fuel_kg": 4466,
+      "island_arrival_kg": 12950,
+      "island_departure_kg": 12680
+     },
+     "expected": {
+      "cargo_kg": 749,
+      "speed_kt_eas": 115,
+      "fuel_kg": 3987,
+      "island_arrival_kg": 13175,
+      "island_departure_kg": 12426
+     },
+     "adverse": {
+      "cargo_kg": 142,
+      "speed_kt_eas": 120,
+      "fuel_kg": 4594,
+      "island_arrival_kg": 12958,
+      "island_departure_kg": 12817
+     }
+    },
+    "5400": {
+     "strict": {
+      "cargo_kg": 843,
+      "speed_kt_eas": 110,
+      "fuel_kg": 3893,
+      "island_arrival_kg": 13230,
+      "island_departure_kg": 12387
+     },
+     "expected": {
+      "cargo_kg": 1258,
+      "speed_kt_eas": 105,
+      "fuel_kg": 3478,
+      "island_arrival_kg": 13403,
+      "island_departure_kg": 12146
+     },
+     "adverse": {
+      "cargo_kg": 740,
+      "speed_kt_eas": 110,
+      "fuel_kg": 3996,
+      "island_arrival_kg": 13230,
+      "island_departure_kg": 12490
+     }
+    },
+    "6000": {
+     "strict": {
+      "cargo_kg": 959,
+      "speed_kt_eas": 110,
+      "fuel_kg": 3777,
+      "island_arrival_kg": 13286,
+      "island_departure_kg": 12327
+     },
+     "expected": {
+      "cargo_kg": 1365,
+      "speed_kt_eas": 105,
+      "fuel_kg": 3372,
+      "island_arrival_kg": 13452,
+      "island_departure_kg": 12087
+     },
+     "adverse": {
+      "cargo_kg": 863,
+      "speed_kt_eas": 110,
+      "fuel_kg": 3874,
+      "island_arrival_kg": 13286,
+      "island_departure_kg": 12424
+     }
+    }
+   },
+   "one_engine_ceiling_m": {
+    "full": 2500,
+    "85% weight": 3400
+   },
+   "climb_margin_pct": {
+    "wheels_down": 2.36,
+    "after_takeoff": 0.69,
+    "wheels_up": 2.21,
+    "go_around": 0.94
+   },
+   "water_limit_kg": 12000,
+   "other_checks_missed": []
+  },
+  {
+   "engine": "CT7-9C",
+   "built_for_kg": 15000,
+   "wing_aspect": 12,
+   "span_m": 33.0,
+   "climb_limited_kg": 15000,
+   "empty_kg": 10097,
+   "drag_m2": 3.3,
+   "prop_m": 3.59,
+   "trips": {
+    "3000": {
+     "strict": {
+      "cargo_kg": 131,
+      "speed_kt_eas": 115,
+      "fuel_kg": 4572,
+      "island_arrival_kg": 12905,
+      "island_departure_kg": 12774
+     },
+     "expected": {
+      "cargo_kg": 621,
+      "speed_kt_eas": 115,
+      "fuel_kg": 4081,
+      "island_arrival_kg": 13135,
+      "island_departure_kg": 12514
+     },
+     "adverse": {
+      "cargo_kg": 3,
+      "speed_kt_eas": 120,
+      "fuel_kg": 4700,
+      "island_arrival_kg": 12915,
+      "island_departure_kg": 12912
+     }
+    },
+    "4500": {
+     "strict": {
+      "cargo_kg": 517,
+      "speed_kt_eas": 110,
+      "fuel_kg": 4186,
+      "island_arrival_kg": 13095,
+      "island_departure_kg": 12578
+     },
+     "expected": {
+      "cargo_kg": 966,
+      "speed_kt_eas": 110,
+      "fuel_kg": 3736,
+      "island_arrival_kg": 13297,
+      "island_departure_kg": 12331
+     },
+     "adverse": {
+      "cargo_kg": 406,
+      "speed_kt_eas": 115,
+      "fuel_kg": 4297,
+      "island_arrival_kg": 13105,
+      "island_departure_kg": 12699
+     }
+    },
+    "5400": {
+     "strict": {
+      "cargo_kg": 726,
+      "speed_kt_eas": 110,
+      "fuel_kg": 3977,
+      "island_arrival_kg": 13196,
+      "island_departure_kg": 12470
+     },
+     "expected": {
+      "cargo_kg": 1149,
+      "speed_kt_eas": 110,
+      "fuel_kg": 3553,
+      "island_arrival_kg": 13381,
+      "island_departure_kg": 12232
+     },
+     "adverse": {
+      "cargo_kg": 620,
+      "speed_kt_eas": 110,
+      "fuel_kg": 4082,
+      "island_arrival_kg": 13196,
+      "island_departure_kg": 12576
+     }
+    },
+    "6000": {
+     "strict": {
+      "cargo_kg": 846,
+      "speed_kt_eas": 110,
+      "fuel_kg": 3856,
+      "island_arrival_kg": 13254,
+      "island_departure_kg": 12408
+     },
+     "expected": {
+      "cargo_kg": 1258,
+      "speed_kt_eas": 105,
+      "fuel_kg": 3445,
+      "island_arrival_kg": 13422,
+      "island_departure_kg": 12164
+     },
+     "adverse": {
+      "cargo_kg": 748,
+      "speed_kt_eas": 110,
+      "fuel_kg": 3955,
+      "island_arrival_kg": 13254,
+      "island_departure_kg": 12507
+     }
+    }
+   },
+   "one_engine_ceiling_m": {
+    "full": 2500,
+    "85% weight": 3300
+   },
+   "climb_margin_pct": {
+    "wheels_down": 3.19,
+    "after_takeoff": 1.51,
+    "wheels_up": 2.29,
+    "go_around": 1.77
+   },
+   "water_limit_kg": 12000,
+   "other_checks_missed": []
+  },
+  {
+   "engine": "PW118A",
+   "built_for_kg": 15000,
+   "wing_aspect": 12,
+   "span_m": 33.0,
+   "climb_limited_kg": 15000,
+   "empty_kg": 10173,
+   "drag_m2": 3.31,
+   "prop_m": 3.52,
+   "trips": {
+    "3000": {
+     "strict": {
+      "cargo_kg": -412,
+      "speed_kt_eas": 125,
+      "fuel_kg": 5040,
+      "island_arrival_kg": 12720,
+      "island_departure_kg": 13133
+     },
+     "expected": {
+      "cargo_kg": 113,
+      "speed_kt_eas": 120,
+      "fuel_kg": 4514,
+      "island_arrival_kg": 12959,
+      "island_departure_kg": 12846
+     },
+     "adverse": {
+      "cargo_kg": -547,
+      "speed_kt_eas": 125,
+      "fuel_kg": 5174,
+      "island_arrival_kg": 12720,
+      "island_departure_kg": 13267
+     }
+    },
+    "5400": {
+     "strict": {
+      "cargo_kg": 274,
+      "speed_kt_eas": 115,
+      "fuel_kg": 4354,
+      "island_arrival_kg": 13053,
+      "island_departure_kg": 12780
+     },
+     "expected": {
+      "cargo_kg": 738,
+      "speed_kt_eas": 110,
+      "fuel_kg": 3890,
+      "island_arrival_kg": 13244,
+      "island_departure_kg": 12506
+     },
+     "adverse": {
+      "cargo_kg": 164,
+      "speed_kt_eas": 115,
+      "fuel_kg": 4464,
+      "island_arrival_kg": 13053,
+      "island_departure_kg": 12890
+     }
+    },
+    "6000": {
+     "strict": {
+      "cargo_kg": 417,
+      "speed_kt_eas": 110,
+      "fuel_kg": 4210,
+      "island_arrival_kg": 13114,
+      "island_departure_kg": 12696
+     },
+     "expected": {
+      "cargo_kg": 866,
+      "speed_kt_eas": 110,
+      "fuel_kg": 3762,
+      "island_arrival_kg": 13302,
+      "island_departure_kg": 12437
+     },
+     "adverse": {
+      "cargo_kg": 309,
+      "speed_kt_eas": 115,
+      "fuel_kg": 4318,
+      "island_arrival_kg": 13121,
+      "island_departure_kg": 12811
+     }
+    }
+   },
+   "one_engine_ceiling_m": {
+    "full": 2800,
+    "85% weight": 3700
+   },
+   "climb_margin_pct": {
+    "wheels_down": 2.7,
+    "after_takeoff": 1.02,
+    "wheels_up": 2.52,
+    "go_around": 1.28
+   },
+   "water_limit_kg": 12000,
+   "other_checks_missed": []
+  },
+  {
+   "engine": "PW119C",
+   "built_for_kg": 15000,
+   "wing_aspect": 12,
+   "span_m": 33.0,
+   "climb_limited_kg": 15000,
+   "empty_kg": 10355,
+   "drag_m2": 3.28,
+   "prop_m": 3.88,
+   "trips": {
+    "3000": {
+     "strict": {
+      "cargo_kg": -938,
+      "speed_kt_eas": 130,
+      "fuel_kg": 5382,
+      "island_arrival_kg": 12581,
+      "island_departure_kg": 13519
+     },
+     "expected": {
+      "cargo_kg": -380,
+      "speed_kt_eas": 125,
+      "fuel_kg": 4824,
+      "island_arrival_kg": 12832,
+      "island_departure_kg": 13212
+     },
+     "adverse": {
+      "cargo_kg": -1076,
+      "speed_kt_eas": 130,
+      "fuel_kg": 5521,
+      "island_arrival_kg": 12581,
+      "island_departure_kg": 13658
+     }
+    },
+    "5400": {
+     "strict": {
+      "cargo_kg": -179,
+      "speed_kt_eas": 115,
+      "fuel_kg": 4624,
+      "island_arrival_kg": 12950,
+      "island_departure_kg": 13129
+     },
+     "expected": {
+      "cargo_kg": 309,
+      "speed_kt_eas": 115,
+      "fuel_kg": 4136,
+      "island_arrival_kg": 13155,
+      "island_departure_kg": 12847
+     },
+     "adverse": {
+      "cargo_kg": -297,
+      "speed_kt_eas": 115,
+      "fuel_kg": 4742,
+      "island_arrival_kg": 12950,
+      "island_departure_kg": 13247
+     }
+    },
+    "6000": {
+     "strict": {
+      "cargo_kg": -19,
+      "speed_kt_eas": 115,
+      "fuel_kg": 4464,
+      "island_arrival_kg": 13027,
+      "island_departure_kg": 13046
+     },
+     "expected": {
+      "cargo_kg": 452,
+      "speed_kt_eas": 110,
+      "fuel_kg": 3993,
+      "island_arrival_kg": 13214,
+      "island_departure_kg": 12762
+     },
+     "adverse": {
+      "cargo_kg": -129,
+      "speed_kt_eas": 115,
+      "fuel_kg": 4574,
+      "island_arrival_kg": 13027,
+      "island_departure_kg": 13156
+     }
+    }
+   },
+   "one_engine_ceiling_m": {
+    "full": 3900,
+    "85% weight": 4700
+   },
+   "climb_margin_pct": {
+    "wheels_down": 5.35,
+    "after_takeoff": 3.63,
+    "wheels_up": 3.01,
+    "go_around": 3.93
+   },
+   "water_limit_kg": 12000,
+   "other_checks_missed": []
+  },
+  {
+   "engine": "PW120A",
+   "built_for_kg": 15000,
+   "wing_aspect": 12,
+   "span_m": 33.0,
+   "climb_limited_kg": 15000,
+   "empty_kg": 10340,
+   "drag_m2": 3.29,
+   "prop_m": 3.71,
+   "trips": {
+    "3000": {
+     "strict": {
+      "cargo_kg": -573,
+      "speed_kt_eas": 125,
+      "fuel_kg": 5032,
+      "island_arrival_kg": 12726,
+      "island_departure_kg": 13299
+     },
+     "expected": {
+      "cargo_kg": -47,
+      "speed_kt_eas": 120,
+      "fuel_kg": 4506,
+      "island_arrival_kg": 12965,
+      "island_departure_kg": 13012
+     },
+     "adverse": {
+      "cargo_kg": -707,
+      "speed_kt_eas": 125,
+      "fuel_kg": 5167,
+      "island_arrival_kg": 12726,
+      "island_departure_kg": 13434
+     }
+    },
+    "5400": {
+     "strict": {
+      "cargo_kg": 99,
+      "speed_kt_eas": 115,
+      "fuel_kg": 4361,
+      "island_arrival_kg": 13052,
+      "island_departure_kg": 12953
+     },
+     "expected": {
+      "cargo_kg": 565,
+      "speed_kt_eas": 110,
+      "fuel_kg": 3895,
+      "island_arrival_kg": 13243,
+      "island_departure_kg": 12679
+     },
+     "adverse": {
+      "cargo_kg": -12,
+      "speed_kt_eas": 115,
+      "fuel_kg": 4471,
+      "island_arrival_kg": 13052,
+      "island_departure_kg": 13064
+     }
+    },
+    "6000": {
+     "strict": {
+      "cargo_kg": 240,
+      "speed_kt_eas": 110,
+      "fuel_kg": 4220,
+      "island_arrival_kg": 13111,
+      "island_departure_kg": 12872
+     },
+     "expected": {
+      "cargo_kg": 688,
+      "speed_kt_eas": 110,
+      "fuel_kg": 3771,
+      "island_arrival_kg": 13300,
+      "island_departure_kg": 12611
+     },
+     "adverse": {
+      "cargo_kg": 131,
+      "speed_kt_eas": 110,
+      "fuel_kg": 4329,
+      "island_arrival_kg": 13111,
+      "island_departure_kg": 12981
+     }
+    }
+   },
+   "one_engine_ceiling_m": {
+    "full": 2000,
+    "85% weight": 2800
+   },
+   "climb_margin_pct": {
+    "wheels_down": 3.5,
+    "after_takeoff": 1.81,
+    "wheels_up": 2.64,
+    "go_around": 2.07
+   },
+   "water_limit_kg": 12000,
+   "other_checks_missed": []
+  },
+  {
+   "engine": "PW121",
+   "built_for_kg": 15000,
+   "wing_aspect": 12,
+   "span_m": 33.0,
+   "climb_limited_kg": 15000,
+   "empty_kg": 10387,
+   "drag_m2": 3.29,
+   "prop_m": 3.85,
+   "trips": {
+    "3000": {
+     "strict": {
+      "cargo_kg": -777,
+      "speed_kt_eas": 125,
+      "fuel_kg": 5190,
+      "island_arrival_kg": 12660,
+      "island_departure_kg": 13437
+     },
+     "expected": {
+      "cargo_kg": -236,
+      "speed_kt_eas": 125,
+      "fuel_kg": 4649,
+      "island_arrival_kg": 12906,
+      "island_departure_kg": 13143
+     },
+     "adverse": {
+      "cargo_kg": -916,
+      "speed_kt_eas": 125,
+      "fuel_kg": 5329,
+      "island_arrival_kg": 12660,
+      "island_departure_kg": 13576
+     }
+    },
+    "5400": {
+     "strict": {
+      "cargo_kg": -73,
+      "speed_kt_eas": 115,
+      "fuel_kg": 4486,
+      "island_arrival_kg": 13003,
+      "island_departure_kg": 13076
+     },
+     "expected": {
+      "cargo_kg": 403,
+      "speed_kt_eas": 110,
+      "fuel_kg": 4010,
+      "island_arrival_kg": 13197,
+      "island_departure_kg": 12795
+     },
+     "adverse": {
+      "cargo_kg": -187,
+      "speed_kt_eas": 115,
+      "fuel_kg": 4600,
+      "island_arrival_kg": 13003,
+      "island_departure_kg": 13190
+     }
+    },
+    "6000": {
+     "strict": {
+      "cargo_kg": 72,
+      "speed_kt_eas": 110,
+      "fuel_kg": 4341,
+      "island_arrival_kg": 13064,
+      "island_departure_kg": 12992
+     },
+     "expected": {
+      "cargo_kg": 535,
+      "speed_kt_eas": 110,
+      "fuel_kg": 3878,
+      "island_arrival_kg": 13258,
+      "island_departure_kg": 12723
+     },
+     "adverse": {
+      "cargo_kg": -37,
+      "speed_kt_eas": 115,
+      "fuel_kg": 4450,
+      "island_arrival_kg": 13072,
+      "island_departure_kg": 13109
+     }
+    }
+   },
+   "one_engine_ceiling_m": {
+    "full": 2200,
+    "85% weight": 3000
+   },
+   "climb_margin_pct": {
+    "wheels_down": 4.24,
+    "after_takeoff": 2.53,
+    "wheels_up": 3.0,
+    "go_around": 2.81
+   },
+   "water_limit_kg": 12000,
+   "other_checks_missed": []
+  },
+  {
+   "engine": "PW123AF",
+   "built_for_kg": 15000,
+   "wing_aspect": 12,
+   "span_m": 33.0,
+   "climb_limited_kg": 15000,
+   "empty_kg": 10554,
+   "drag_m2": 3.28,
+   "prop_m": 4.05,
+   "trips": {
+    "3000": {
+     "strict": {
+      "cargo_kg": -1130,
+      "speed_kt_eas": 130,
+      "fuel_kg": 5376,
+      "island_arrival_kg": 12591,
+      "island_departure_kg": 13721
+     },
+     "expected": {
+      "cargo_kg": -577,
+      "speed_kt_eas": 130,
+      "fuel_kg": 4823,
+      "island_arrival_kg": 12839,
+      "island_departure_kg": 13416
+     },
+     "adverse": {
+      "cargo_kg": -1269,
+      "speed_kt_eas": 130,
+      "fuel_kg": 5515,
+      "island_arrival_kg": 12591,
+      "island_departure_kg": 13860
+     }
+    },
+    "4500": {
+     "strict": {
+      "cargo_kg": -630,
+      "speed_kt_eas": 125,
+      "fuel_kg": 4876,
+      "island_arrival_kg": 12846,
+      "island_departure_kg": 13476
+     },
+     "expected": {
+      "cargo_kg": -126,
+      "speed_kt_eas": 120,
+      "fuel_kg": 4372,
+      "island_arrival_kg": 13060,
+      "island_departure_kg": 13186
+     },
+     "adverse": {
+      "cargo_kg": -750,
+      "speed_kt_eas": 125,
+      "fuel_kg": 4996,
+      "island_arrival_kg": 12846,
+      "island_departure_kg": 13596
+     }
+    },
+    "5400": {
+     "strict": {
+      "cargo_kg": -362,
+      "speed_kt_eas": 120,
+      "fuel_kg": 4608,
+      "island_arrival_kg": 12974,
+      "island_departure_kg": 13336
+     },
+     "expected": {
+      "cargo_kg": 124,
+      "speed_kt_eas": 115,
+      "fuel_kg": 4122,
+      "island_arrival_kg": 13170,
+      "island_departure_kg": 13046
+     },
+     "adverse": {
+      "cargo_kg": -474,
+      "speed_kt_eas": 120,
+      "fuel_kg": 4720,
+      "island_arrival_kg": 12974,
+      "island_departure_kg": 13448
+     }
+    },
+    "6000": {
+     "strict": {
+      "cargo_kg": -196,
+      "speed_kt_eas": 115,
+      "fuel_kg": 4442,
+      "island_arrival_kg": 13047,
+      "island_departure_kg": 13243
+     },
+     "expected": {
+      "cargo_kg": 271,
+      "speed_kt_eas": 115,
+      "fuel_kg": 3975,
+      "island_arrival_kg": 13238,
+      "island_departure_kg": 12967
+     },
+     "adverse": {
+      "cargo_kg": -306,
+      "speed_kt_eas": 115,
+      "fuel_kg": 4552,
+      "island_arrival_kg": 13047,
+      "island_departure_kg": 13353
+     }
+    }
+   },
+   "one_engine_ceiling_m": {
+    "full": 4400,
+    "85% weight": 5200
+   },
+   "climb_margin_pct": {
+    "wheels_down": 6.73,
+    "after_takeoff": 4.99,
+    "wheels_up": 4.8,
+    "go_around": 5.32
+   },
+   "water_limit_kg": 12000,
+   "other_checks_missed": []
+  },
+  {
+   "engine": "PW127XT-M",
+   "built_for_kg": 15000,
+   "wing_aspect": 12,
+   "span_m": 33.0,
+   "climb_limited_kg": 15000,
+   "empty_kg": 10830,
+   "drag_m2": 3.28,
+   "prop_m": 4.35,
+   "trips": {
+    "3000": {
+     "strict": {
+      "cargo_kg": -1612,
+      "speed_kt_eas": 135,
+      "fuel_kg": 5581,
+      "island_arrival_kg": 12515,
+      "island_departure_kg": 14126
+     },
+     "expected": {
+      "cargo_kg": -1043,
+      "speed_kt_eas": 135,
+      "fuel_kg": 5013,
+      "island_arrival_kg": 12766,
+      "island_departure_kg": 13809
+     },
+     "adverse": {
+      "cargo_kg": -1750,
+      "speed_kt_eas": 140,
+      "fuel_kg": 5719,
+      "island_arrival_kg": 12514,
+      "island_departure_kg": 14263
+     }
+    },
+    "5400": {
+     "strict": {
+      "cargo_kg": -775,
+      "speed_kt_eas": 125,
+      "fuel_kg": 4744,
+      "island_arrival_kg": 12934,
+      "island_departure_kg": 13709
+     },
+     "expected": {
+      "cargo_kg": -286,
+      "speed_kt_eas": 125,
+      "fuel_kg": 4256,
+      "island_arrival_kg": 13133,
+      "island_departure_kg": 13419
+     },
+     "adverse": {
+      "cargo_kg": -886,
+      "speed_kt_eas": 125,
+      "fuel_kg": 4856,
+      "island_arrival_kg": 12934,
+      "island_departure_kg": 13820
+     }
+    },
+    "6000": {
+     "strict": {
+      "cargo_kg": -601,
+      "speed_kt_eas": 120,
+      "fuel_kg": 4571,
+      "island_arrival_kg": 13017,
+      "island_departure_kg": 13618
+     },
+     "expected": {
+      "cargo_kg": -126,
+      "speed_kt_eas": 120,
+      "fuel_kg": 4096,
+      "island_arrival_kg": 13207,
+      "island_departure_kg": 13333
+     },
+     "adverse": {
+      "cargo_kg": -705,
+      "speed_kt_eas": 125,
+      "fuel_kg": 4675,
+      "island_arrival_kg": 13019,
+      "island_departure_kg": 13724
+     }
+    }
+   },
+   "one_engine_ceiling_m": {
+    "full": 5700,
+    "85% weight": 6400
+   },
+   "climb_margin_pct": {
+    "wheels_down": 9.29,
+    "after_takeoff": 7.51,
+    "wheels_up": 6.95,
+    "go_around": 7.88
+   },
+   "water_limit_kg": 12000,
+   "other_checks_missed": []
+  },
+  {
+   "engine": "TPE331-14GR",
+   "built_for_kg": 15000,
+   "wing_aspect": 12,
+   "span_m": 33.0,
+   "climb_limited_kg": 14694,
+   "empty_kg": 9758,
+   "drag_m2": 3.31,
+   "prop_m": 3.37,
+   "trips": {
+    "3000": {
+     "strict": {
+      "cargo_kg": -351,
+      "speed_kt_eas": 125,
+      "fuel_kg": 5087,
+      "island_arrival_kg": 12396,
+      "island_departure_kg": 12746
+     },
+     "expected": {
+      "cargo_kg": 179,
+      "speed_kt_eas": 125,
+      "fuel_kg": 4558,
+      "island_arrival_kg": 12637,
+      "island_departure_kg": 12458
+     },
+     "adverse": {
+      "cargo_kg": -483,
+      "speed_kt_eas": 130,
+      "fuel_kg": 5219,
+      "island_arrival_kg": 12398,
+      "island_departure_kg": 12880
+     }
+    },
+    "5400": {
+     "strict": {
+      "cargo_kg": 367,
+      "speed_kt_eas": 115,
+      "fuel_kg": 4369,
+      "island_arrival_kg": 12745,
+      "island_departure_kg": 12378
+     },
+     "expected": {
+      "cargo_kg": 826,
+      "speed_kt_eas": 110,
+      "fuel_kg": 3910,
+      "island_arrival_kg": 12932,
+      "island_departure_kg": 12106
+     },
+     "adverse": {
+      "cargo_kg": 257,
+      "speed_kt_eas": 115,
+      "fuel_kg": 4480,
+      "island_arrival_kg": 12745,
+      "island_departure_kg": 12488
+     }
+    },
+    "6000": {
+     "strict": {
+      "cargo_kg": 513,
+      "speed_kt_eas": 115,
+      "fuel_kg": 4224,
+      "island_arrival_kg": 12815,
+      "island_departure_kg": 12302
+     },
+     "expected": {
+      "cargo_kg": 961,
+      "speed_kt_eas": 110,
+      "fuel_kg": 3776,
+      "island_arrival_kg": 12994,
+      "island_departure_kg": 12033
+     },
+     "adverse": {
+      "cargo_kg": 410,
+      "speed_kt_eas": 115,
+      "fuel_kg": 4327,
+      "island_arrival_kg": 12815,
+      "island_departure_kg": 12405
+     }
+    }
+   },
+   "one_engine_ceiling_m": {
+    "full": 1200,
+    "85% weight": 2000
+   },
+   "climb_margin_pct": {
+    "wheels_down": 1.66,
+    "after_takeoff": 0.0,
+    "wheels_up": 1.6,
+    "go_around": 0.24
+   },
+   "water_limit_kg": 12000,
+   "other_checks_missed": []
+  },
+  {
+   "engine": "PT6A-67F",
+   "built_for_kg": 17000,
+   "wing_aspect": 12,
+   "span_m": 35.2,
+   "climb_limited_kg": 15740,
+   "empty_kg": 10657,
+   "drag_m2": 3.68,
+   "prop_m": 3.42,
+   "trips": {
+    "3000": {
+     "strict": {
+      "cargo_kg": -512,
+      "speed_kt_eas": 115,
+      "fuel_kg": 5395,
+      "island_arrival_kg": 13289,
+      "island_departure_kg": 13801
+     },
+     "expected": {
+      "cargo_kg": 67,
+      "speed_kt_eas": 115,
+      "fuel_kg": 4816,
+      "island_arrival_kg": 13559,
+      "island_departure_kg": 13492
+     },
+     "adverse": {
+      "cargo_kg": -670,
+      "speed_kt_eas": 115,
+      "fuel_kg": 5552,
+      "island_arrival_kg": 13289,
+      "island_departure_kg": 13959
+     }
+    },
+    "4500": {
+     "strict": {
+      "cargo_kg": -37,
+      "speed_kt_eas": 110,
+      "fuel_kg": 4920,
+      "island_arrival_kg": 13521,
+      "island_departure_kg": 13558
+     },
+     "expected": {
+      "cargo_kg": 491,
+      "speed_kt_eas": 110,
+      "fuel_kg": 4392,
+      "island_arrival_kg": 13757,
+      "island_departure_kg": 13266
+     },
+     "adverse": {
+      "cargo_kg": -176,
+      "speed_kt_eas": 110,
+      "fuel_kg": 5059,
+      "island_arrival_kg": 13521,
+      "island_departure_kg": 13697
+     }
+    },
+    "5400": {
+     "strict": {
+      "cargo_kg": 209,
+      "speed_kt_eas": 110,
+      "fuel_kg": 4674,
+      "island_arrival_kg": 13640,
+      "island_departure_kg": 13431
+     },
+     "expected": {
+      "cargo_kg": 712,
+      "speed_kt_eas": 105,
+      "fuel_kg": 4170,
+      "island_arrival_kg": 13849,
+      "island_departure_kg": 13137
+     },
+     "adverse": {
+      "cargo_kg": 85,
+      "speed_kt_eas": 110,
+      "fuel_kg": 4798,
+      "island_arrival_kg": 13640,
+      "island_departure_kg": 13555
+     }
+    },
+    "6000": {
+     "strict": {
+      "cargo_kg": 353,
+      "speed_kt_eas": 105,
+      "fuel_kg": 4530,
+      "island_arrival_kg": 13699,
+      "island_departure_kg": 13346
+     },
+     "expected": {
+      "cargo_kg": 842,
+      "speed_kt_eas": 105,
+      "fuel_kg": 4041,
+      "island_arrival_kg": 13907,
+      "island_departure_kg": 13065
+     },
+     "adverse": {
+      "cargo_kg": 233,
+      "speed_kt_eas": 110,
+      "fuel_kg": 4650,
+      "island_arrival_kg": 13708,
+      "island_departure_kg": 13475
+     }
+    }
+   },
+   "one_engine_ceiling_m": {
+    "full": 1000,
+    "85% weight": 1800
+   },
+   "climb_margin_pct": {
+    "wheels_down": 1.69,
+    "after_takeoff": 0.0,
+    "wheels_up": 1.67,
+    "go_around": 0.27
+   },
+   "water_limit_kg": 13600,
+   "other_checks_missed": []
+  },
+  {
+   "engine": "CT7-9C3",
+   "built_for_kg": 17000,
+   "wing_aspect": 12,
+   "span_m": 35.2,
+   "climb_limited_kg": 16205,
+   "empty_kg": 11045,
+   "drag_m2": 3.68,
+   "prop_m": 3.47,
+   "trips": {
+    "3000": {
+     "strict": {
+      "cargo_kg": 272,
+      "speed_kt_eas": 115,
+      "fuel_kg": 4688,
+      "island_arrival_kg": 14057,
+      "island_departure_kg": 13785
+     },
+     "expected": {
+      "cargo_kg": 780,
+      "speed_kt_eas": 110,
+      "fuel_kg": 4180,
+      "island_arrival_kg": 14287,
+      "island_departure_kg": 13507
+     },
+     "adverse": {
+      "cargo_kg": 136,
+      "speed_kt_eas": 115,
+      "fuel_kg": 4824,
+      "island_arrival_kg": 14057,
+      "island_departure_kg": 13920
+     }
+    },
+    "5400": {
+     "strict": {
+      "cargo_kg": 857,
+      "speed_kt_eas": 105,
+      "fuel_kg": 4103,
+      "island_arrival_kg": 14331,
+      "island_departure_kg": 13474
+     },
+     "expected": {
+      "cargo_kg": 1301,
+      "speed_kt_eas": 105,
+      "fuel_kg": 3659,
+      "island_arrival_kg": 14528,
+      "island_departure_kg": 13226
+     },
+     "adverse": {
+      "cargo_kg": 746,
+      "speed_kt_eas": 110,
+      "fuel_kg": 4214,
+      "island_arrival_kg": 14340,
+      "island_departure_kg": 13595
+     }
+    },
+    "6000": {
+     "strict": {
+      "cargo_kg": 978,
+      "speed_kt_eas": 105,
+      "fuel_kg": 3983,
+      "island_arrival_kg": 14389,
+      "island_departure_kg": 13411
+     },
+     "expected": {
+      "cargo_kg": 1405,
+      "speed_kt_eas": 105,
+      "fuel_kg": 3555,
+      "island_arrival_kg": 14575,
+      "island_departure_kg": 13169
+     },
+     "adverse": {
+      "cargo_kg": 871,
+      "speed_kt_eas": 105,
+      "fuel_kg": 4089,
+      "island_arrival_kg": 14389,
+      "island_departure_kg": 13518
+     }
+    }
+   },
+   "one_engine_ceiling_m": {
+    "full": 1900,
+    "85% weight": 2700
+   },
+   "climb_margin_pct": {
+    "wheels_down": 1.69,
+    "after_takeoff": 0.0,
+    "wheels_up": 1.65,
+    "go_around": 0.26
+   },
+   "water_limit_kg": 13600,
+   "other_checks_missed": []
+  },
+  {
+   "engine": "CT7-9C",
+   "built_for_kg": 17000,
+   "wing_aspect": 12,
+   "span_m": 35.2,
+   "climb_limited_kg": 17000,
+   "empty_kg": 11078,
+   "drag_m2": 3.67,
+   "prop_m": 3.59,
+   "trips": {
+    "3000": {
+     "strict": {
+      "cargo_kg": 886,
+      "speed_kt_eas": 115,
+      "fuel_kg": 4836,
+      "island_arrival_kg": 14765,
+      "island_departure_kg": 13879
+     },
+     "expected": {
+      "cargo_kg": 1404,
+      "speed_kt_eas": 115,
+      "fuel_kg": 4318,
+      "island_arrival_kg": 15010,
+      "island_departure_kg": 13606
+     },
+     "adverse": {
+      "cargo_kg": 747,
+      "speed_kt_eas": 115,
+      "fuel_kg": 4975,
+      "island_arrival_kg": 14765,
+      "island_departure_kg": 14018
+     }
+    },
+    "4500": {
+     "strict": {
+      "cargo_kg": 1279,
+      "speed_kt_eas": 110,
+      "fuel_kg": 4443,
+      "island_arrival_kg": 14955,
+      "island_departure_kg": 13676
+     },
+     "expected": {
+      "cargo_kg": 1755,
+      "speed_kt_eas": 110,
+      "fuel_kg": 3967,
+      "island_arrival_kg": 15172,
+      "island_departure_kg": 13418
+     },
+     "adverse": {
+      "cargo_kg": 1156,
+      "speed_kt_eas": 110,
+      "fuel_kg": 4565,
+      "island_arrival_kg": 14955,
+      "island_departure_kg": 13799
+     }
+    },
+    "5400": {
+     "strict": {
+      "cargo_kg": 1485,
+      "speed_kt_eas": 110,
+      "fuel_kg": 4237,
+      "island_arrival_kg": 15055,
+      "island_departure_kg": 13570
+     },
+     "expected": {
+      "cargo_kg": 1940,
+      "speed_kt_eas": 105,
+      "fuel_kg": 3782,
+      "island_arrival_kg": 15246,
+      "island_departure_kg": 13306
+     },
+     "adverse": {
+      "cargo_kg": 1374,
+      "speed_kt_eas": 110,
+      "fuel_kg": 4347,
+      "island_arrival_kg": 15055,
+      "island_departure_kg": 13681
+     }
+    },
+    "6000": {
+     "strict": {
+      "cargo_kg": 1607,
+      "speed_kt_eas": 105,
+      "fuel_kg": 4115,
+      "island_arrival_kg": 15101,
+      "island_departure_kg": 13494
+     },
+     "expected": {
+      "cargo_kg": 2049,
+      "speed_kt_eas": 105,
+      "fuel_kg": 3673,
+      "island_arrival_kg": 15295,
+      "island_departure_kg": 13246
+     },
+     "adverse": {
+      "cargo_kg": 1500,
+      "speed_kt_eas": 110,
+      "fuel_kg": 4222,
+      "island_arrival_kg": 15112,
+      "island_departure_kg": 13612
+     }
+    }
+   },
+   "one_engine_ceiling_m": {
+    "full": 1300,
+    "85% weight": 2500
+   },
+   "climb_margin_pct": {
+    "wheels_down": 1.75,
+    "after_takeoff": 0.06,
+    "wheels_up": 1.09,
+    "go_around": 0.31
+   },
+   "water_limit_kg": 13600,
+   "other_checks_missed": []
+  },
+  {
+   "engine": "PW118A",
+   "built_for_kg": 17000,
+   "wing_aspect": 12,
+   "span_m": 35.2,
+   "climb_limited_kg": 16564,
+   "empty_kg": 11154,
+   "drag_m2": 3.68,
+   "prop_m": 3.52,
+   "trips": {
+    "3000": {
+     "strict": {
+      "cargo_kg": -95,
+      "speed_kt_eas": 120,
+      "fuel_kg": 5306,
+      "island_arrival_kg": 14154,
+      "island_departure_kg": 14249
+     },
+     "expected": {
+      "cargo_kg": 472,
+      "speed_kt_eas": 115,
+      "fuel_kg": 4739,
+      "island_arrival_kg": 14408,
+      "island_departure_kg": 13936
+     },
+     "adverse": {
+      "cargo_kg": -240,
+      "speed_kt_eas": 125,
+      "fuel_kg": 5451,
+      "island_arrival_kg": 14156,
+      "island_departure_kg": 14396
+     }
+    },
+    "5400": {
+     "strict": {
+      "cargo_kg": 617,
+      "speed_kt_eas": 110,
+      "fuel_kg": 4594,
+      "island_arrival_kg": 14489,
+      "island_departure_kg": 13873
+     },
+     "expected": {
+      "cargo_kg": 1106,
+      "speed_kt_eas": 110,
+      "fuel_kg": 4104,
+      "island_arrival_kg": 14702,
+      "island_departure_kg": 13595
+     },
+     "adverse": {
+      "cargo_kg": 495,
+      "speed_kt_eas": 110,
+      "fuel_kg": 4716,
+      "island_arrival_kg": 14489,
+      "island_departure_kg": 13995
+     }
+    },
+    "6000": {
+     "strict": {
+      "cargo_kg": 760,
+      "speed_kt_eas": 110,
+      "fuel_kg": 4450,
+      "island_arrival_kg": 14559,
+      "island_departure_kg": 13798
+     },
+     "expected": {
+      "cargo_kg": 1235,
+      "speed_kt_eas": 105,
+      "fuel_kg": 3976,
+      "island_arrival_kg": 14751,
+      "island_departure_kg": 13516
+     },
+     "adverse": {
+      "cargo_kg": 646,
+      "speed_kt_eas": 110,
+      "fuel_kg": 4564,
+      "island_arrival_kg": 14559,
+      "island_departure_kg": 13912
+     }
+    }
+   },
+   "one_engine_ceiling_m": {
+    "full": 2100,
+    "85% weight": 2900
+   },
+   "climb_margin_pct": {
+    "wheels_down": 1.69,
+    "after_takeoff": 0.0,
+    "wheels_up": 1.64,
+    "go_around": 0.26
+   },
+   "water_limit_kg": 13600,
+   "other_checks_missed": []
+  },
+  {
+   "engine": "PW119C",
+   "built_for_kg": 17000,
+   "wing_aspect": 12,
+   "span_m": 35.2,
+   "climb_limited_kg": 17000,
+   "empty_kg": 11336,
+   "drag_m2": 3.64,
+   "prop_m": 3.88,
+   "trips": {
+    "3000": {
+     "strict": {
+      "cargo_kg": -208,
+      "speed_kt_eas": 125,
+      "fuel_kg": 5671,
+      "island_arrival_kg": 14430,
+      "island_departure_kg": 14638
+     },
+     "expected": {
+      "cargo_kg": 382,
+      "speed_kt_eas": 125,
+      "fuel_kg": 5082,
+      "island_arrival_kg": 14700,
+      "island_departure_kg": 14318
+     },
+     "adverse": {
+      "cargo_kg": -359,
+      "speed_kt_eas": 125,
+      "fuel_kg": 5822,
+      "island_arrival_kg": 14430,
+      "island_departure_kg": 14789
+     }
+    },
+    "5400": {
+     "strict": {
+      "cargo_kg": 571,
+      "speed_kt_eas": 115,
+      "fuel_kg": 4893,
+      "island_arrival_kg": 14806,
+      "island_departure_kg": 14235
+     },
+     "expected": {
+      "cargo_kg": 1089,
+      "speed_kt_eas": 110,
+      "fuel_kg": 4375,
+      "island_arrival_kg": 15018,
+      "island_departure_kg": 13930
+     },
+     "adverse": {
+      "cargo_kg": 447,
+      "speed_kt_eas": 115,
+      "fuel_kg": 5016,
+      "island_arrival_kg": 14806,
+      "island_departure_kg": 14359
+     }
+    },
+    "6000": {
+     "strict": {
+      "cargo_kg": 731,
+      "speed_kt_eas": 110,
+      "fuel_kg": 4732,
+      "island_arrival_kg": 14873,
+      "island_departure_kg": 14142
+     },
+     "expected": {
+      "cargo_kg": 1235,
+      "speed_kt_eas": 110,
+      "fuel_kg": 4228,
+      "island_arrival_kg": 15085,
+      "island_departure_kg": 13850
+     },
+     "adverse": {
+      "cargo_kg": 614,
+      "speed_kt_eas": 115,
+      "fuel_kg": 4850,
+      "island_arrival_kg": 14883,
+      "island_departure_kg": 14269
+     }
+    }
+   },
+   "one_engine_ceiling_m": {
+    "full": 2200,
+    "85% weight": 3800
+   },
+   "climb_margin_pct": {
+    "wheels_down": 3.65,
+    "after_takeoff": 1.93,
+    "wheels_up": 1.73,
+    "go_around": 2.22
+   },
+   "water_limit_kg": 13600,
+   "other_checks_missed": []
+  },
+  {
+   "engine": "PW120A",
+   "built_for_kg": 17000,
+   "wing_aspect": 12,
+   "span_m": 35.2,
+   "climb_limited_kg": 17000,
+   "empty_kg": 11321,
+   "drag_m2": 3.65,
+   "prop_m": 3.71,
+   "trips": {
+    "3000": {
+     "strict": {
+      "cargo_kg": 159,
+      "speed_kt_eas": 120,
+      "fuel_kg": 5320,
+      "island_arrival_kg": 14574,
+      "island_departure_kg": 14415
+     },
+     "expected": {
+      "cargo_kg": 728,
+      "speed_kt_eas": 115,
+      "fuel_kg": 4751,
+      "island_arrival_kg": 14828,
+      "island_departure_kg": 14101
+     },
+     "adverse": {
+      "cargo_kg": 13,
+      "speed_kt_eas": 125,
+      "fuel_kg": 5466,
+      "island_arrival_kg": 14576,
+      "island_departure_kg": 14563
+     }
+    },
+    "5400": {
+     "strict": {
+      "cargo_kg": 850,
+      "speed_kt_eas": 110,
+      "fuel_kg": 4629,
+      "island_arrival_kg": 14897,
+      "island_departure_kg": 14047
+     },
+     "expected": {
+      "cargo_kg": 1343,
+      "speed_kt_eas": 110,
+      "fuel_kg": 4136,
+      "island_arrival_kg": 15112,
+      "island_departure_kg": 13769
+     },
+     "adverse": {
+      "cargo_kg": 728,
+      "speed_kt_eas": 110,
+      "fuel_kg": 4751,
+      "island_arrival_kg": 14897,
+      "island_departure_kg": 14169
+     }
+    },
+    "6000": {
+     "strict": {
+      "cargo_kg": 988,
+      "speed_kt_eas": 110,
+      "fuel_kg": 4490,
+      "island_arrival_kg": 14963,
+      "island_departure_kg": 13975
+     },
+     "expected": {
+      "cargo_kg": 1465,
+      "speed_kt_eas": 105,
+      "fuel_kg": 4014,
+      "island_arrival_kg": 15157,
+      "island_departure_kg": 13692
+     },
+     "adverse": {
+      "cargo_kg": 874,
+      "speed_kt_eas": 110,
+      "fuel_kg": 4605,
+      "island_arrival_kg": 14963,
+      "island_departure_kg": 14090
+     }
+    }
+   },
+   "one_engine_ceiling_m": {
+    "full": 1100,
+    "85% weight": 2000
+   },
+   "climb_margin_pct": {
+    "wheels_down": 2.03,
+    "after_takeoff": 0.32,
+    "wheels_up": 1.4,
+    "go_around": 0.57
+   },
+   "water_limit_kg": 13600,
+   "other_checks_missed": []
+  },
+  {
+   "engine": "PW121",
+   "built_for_kg": 17000,
+   "wing_aspect": 12,
+   "span_m": 35.2,
+   "climb_limited_kg": 17000,
+   "empty_kg": 11368,
+   "drag_m2": 3.65,
+   "prop_m": 3.85,
+   "trips": {
+    "3000": {
+     "strict": {
+      "cargo_kg": -50,
+      "speed_kt_eas": 125,
+      "fuel_kg": 5482,
+      "island_arrival_kg": 14510,
+      "island_departure_kg": 14560
+     },
+     "expected": {
+      "cargo_kg": 530,
+      "speed_kt_eas": 115,
+      "fuel_kg": 4901,
+      "island_arrival_kg": 14765,
+      "island_departure_kg": 14235
+     },
+     "adverse": {
+      "cargo_kg": -196,
+      "speed_kt_eas": 125,
+      "fuel_kg": 5627,
+      "island_arrival_kg": 14510,
+      "island_departure_kg": 14706
+     }
+    },
+    "5400": {
+     "strict": {
+      "cargo_kg": 674,
+      "speed_kt_eas": 110,
+      "fuel_kg": 4758,
+      "island_arrival_kg": 14846,
+      "island_departure_kg": 14172
+     },
+     "expected": {
+      "cargo_kg": 1181,
+      "speed_kt_eas": 110,
+      "fuel_kg": 4251,
+      "island_arrival_kg": 15066,
+      "island_departure_kg": 13885
+     },
+     "adverse": {
+      "cargo_kg": 549,
+      "speed_kt_eas": 115,
+      "fuel_kg": 4882,
+      "island_arrival_kg": 14855,
+      "island_departure_kg": 14306
+     }
+    },
+    "6000": {
+     "strict": {
+      "cargo_kg": 821,
+      "speed_kt_eas": 110,
+      "fuel_kg": 4610,
+      "island_arrival_kg": 14917,
+      "island_departure_kg": 14095
+     },
+     "expected": {
+      "cargo_kg": 1310,
+      "speed_kt_eas": 110,
+      "fuel_kg": 4122,
+      "island_arrival_kg": 15124,
+      "island_departure_kg": 13814
+     },
+     "adverse": {
+      "cargo_kg": 703,
+      "speed_kt_eas": 110,
+      "fuel_kg": 4728,
+      "island_arrival_kg": 14917,
+      "island_departure_kg": 14213
+     }
+    }
+   },
+   "one_engine_ceiling_m": {
+    "full": 1300,
+    "85% weight": 2200
+   },
+   "climb_margin_pct": {
+    "wheels_down": 2.68,
+    "after_takeoff": 0.97,
+    "wheels_up": 1.72,
+    "go_around": 1.22
+   },
+   "water_limit_kg": 13600,
+   "other_checks_missed": []
+  },
+  {
+   "engine": "PW123AF",
+   "built_for_kg": 17000,
+   "wing_aspect": 12,
+   "span_m": 35.2,
+   "climb_limited_kg": 17000,
+   "empty_kg": 11535,
+   "drag_m2": 3.64,
+   "prop_m": 4.05,
+   "trips": {
+    "3000": {
+     "strict": {
+      "cargo_kg": -394,
+      "speed_kt_eas": 130,
+      "fuel_kg": 5659,
+      "island_arrival_kg": 14446,
+      "island_departure_kg": 14840
+     },
+     "expected": {
+      "cargo_kg": 195,
+      "speed_kt_eas": 125,
+      "fuel_kg": 5070,
+      "island_arrival_kg": 14712,
+      "island_departure_kg": 14517
+     },
+     "adverse": {
+      "cargo_kg": -539,
+      "speed_kt_eas": 130,
+      "fuel_kg": 5804,
+      "island_arrival_kg": 14446,
+      "island_departure_kg": 14985
+     }
+    },
+    "4500": {
+     "strict": {
+      "cargo_kg": 120,
+      "speed_kt_eas": 120,
+      "fuel_kg": 5145,
+      "island_arrival_kg": 14702,
+      "island_departure_kg": 14583
+     },
+     "expected": {
+      "cargo_kg": 661,
+      "speed_kt_eas": 115,
+      "fuel_kg": 4604,
+      "island_arrival_kg": 14930,
+      "island_departure_kg": 14269
+     },
+     "adverse": {
+      "cargo_kg": -10,
+      "speed_kt_eas": 125,
+      "fuel_kg": 5275,
+      "island_arrival_kg": 14704,
+      "island_departure_kg": 14714
+     }
+    },
+    "5400": {
+     "strict": {
+      "cargo_kg": 400,
+      "speed_kt_eas": 115,
+      "fuel_kg": 4864,
+      "island_arrival_kg": 14829,
+      "island_departure_kg": 14428
+     },
+     "expected": {
+      "cargo_kg": 912,
+      "speed_kt_eas": 115,
+      "fuel_kg": 4353,
+      "island_arrival_kg": 15046,
+      "island_departure_kg": 14134
+     },
+     "adverse": {
+      "cargo_kg": 278,
+      "speed_kt_eas": 115,
+      "fuel_kg": 4987,
+      "island_arrival_kg": 14829,
+      "island_departure_kg": 14551
+     }
+    },
+    "6000": {
+     "strict": {
+      "cargo_kg": 566,
+      "speed_kt_eas": 115,
+      "fuel_kg": 4699,
+      "island_arrival_kg": 14909,
+      "island_departure_kg": 14343
+     },
+     "expected": {
+      "cargo_kg": 1063,
+      "speed_kt_eas": 110,
+      "fuel_kg": 4202,
+      "island_arrival_kg": 15107,
+      "island_departure_kg": 14044
+     },
+     "adverse": {
+      "cargo_kg": 451,
+      "speed_kt_eas": 115,
+      "fuel_kg": 4814,
+      "island_arrival_kg": 14909,
+      "island_departure_kg": 14458
+     }
+    }
+   },
+   "one_engine_ceiling_m": {
+    "full": 3500,
+    "85% weight": 4400
+   },
+   "climb_margin_pct": {
+    "wheels_down": 4.88,
+    "after_takeoff": 3.14,
+    "wheels_up": 3.31,
+    "go_around": 3.45
+   },
+   "water_limit_kg": 13600,
+   "other_checks_missed": []
+  },
+  {
+   "engine": "PW127XT-M",
+   "built_for_kg": 17000,
+   "wing_aspect": 12,
+   "span_m": 35.2,
+   "climb_limited_kg": 17000,
+   "empty_kg": 11811,
+   "drag_m2": 3.64,
+   "prop_m": 4.35,
+   "trips": {
+    "3000": {
+     "strict": {
+      "cargo_kg": -866,
+      "speed_kt_eas": 135,
+      "fuel_kg": 5854,
+      "island_arrival_kg": 14375,
+      "island_departure_kg": 15241
+     },
+     "expected": {
+      "cargo_kg": -266,
+      "speed_kt_eas": 130,
+      "fuel_kg": 5254,
+      "island_arrival_kg": 14643,
+      "island_departure_kg": 14908
+     },
+     "adverse": {
+      "cargo_kg": -1011,
+      "speed_kt_eas": 135,
+      "fuel_kg": 5999,
+      "island_arrival_kg": 14375,
+      "island_departure_kg": 15386
+     }
+    },
+    "5400": {
+     "strict": {
+      "cargo_kg": -10,
+      "speed_kt_eas": 120,
+      "fuel_kg": 4999,
+      "island_arrival_kg": 14798,
+      "island_departure_kg": 14809
+     },
+     "expected": {
+      "cargo_kg": 509,
+      "speed_kt_eas": 115,
+      "fuel_kg": 4480,
+      "island_arrival_kg": 15008,
+      "island_departure_kg": 14498
+     },
+     "adverse": {
+      "cargo_kg": -127,
+      "speed_kt_eas": 125,
+      "fuel_kg": 5116,
+      "island_arrival_kg": 14801,
+      "island_departure_kg": 14929
+     }
+    },
+    "6000": {
+     "strict": {
+      "cargo_kg": 170,
+      "speed_kt_eas": 115,
+      "fuel_kg": 4819,
+      "island_arrival_kg": 14877,
+      "island_departure_kg": 14708
+     },
+     "expected": {
+      "cargo_kg": 677,
+      "speed_kt_eas": 115,
+      "fuel_kg": 4312,
+      "island_arrival_kg": 15085,
+      "island_departure_kg": 14408
+     },
+     "adverse": {
+      "cargo_kg": 57,
+      "speed_kt_eas": 120,
+      "fuel_kg": 4931,
+      "island_arrival_kg": 14886,
+      "island_departure_kg": 14829
+     }
+    }
+   },
+   "one_engine_ceiling_m": {
+    "full": 4900,
+    "85% weight": 5700
+   },
+   "climb_margin_pct": {
+    "wheels_down": 7.14,
+    "after_takeoff": 5.36,
+    "wheels_up": 5.21,
+    "go_around": 5.71
+   },
+   "water_limit_kg": 13600,
+   "other_checks_missed": []
+  },
+  {
+   "engine": "TPE331-14GR",
+   "built_for_kg": 17000,
+   "wing_aspect": 12,
+   "span_m": 35.2,
+   "climb_limited_kg": 15157,
+   "empty_kg": 10739,
+   "drag_m2": 3.69,
+   "prop_m": 3.37,
+   "trips": {
+    "3000": {
+     "strict": {
+      "cargo_kg": -1085,
+      "speed_kt_eas": 125,
+      "fuel_kg": 5304,
+      "island_arrival_kg": 12779,
+      "island_departure_kg": 13864
+     },
+     "expected": {
+      "cargo_kg": -526,
+      "speed_kt_eas": 115,
+      "fuel_kg": 4745,
+      "island_arrival_kg": 13027,
+      "island_departure_kg": 13553
+     },
+     "adverse": {
+      "cargo_kg": -1227,
+      "speed_kt_eas": 125,
+      "fuel_kg": 5446,
+      "island_arrival_kg": 12779,
+      "island_departure_kg": 14006
+     }
+    },
+    "5400": {
+     "strict": {
+      "cargo_kg": -337,
+      "speed_kt_eas": 110,
+      "fuel_kg": 4555,
+      "island_arrival_kg": 13137,
+      "island_departure_kg": 13473
+     },
+     "expected": {
+      "cargo_kg": 149,
+      "speed_kt_eas": 110,
+      "fuel_kg": 4070,
+      "island_arrival_kg": 13343,
+      "island_departure_kg": 13194
+     },
+     "adverse": {
+      "cargo_kg": -458,
+      "speed_kt_eas": 110,
+      "fuel_kg": 4677,
+      "island_arrival_kg": 13137,
+      "island_departure_kg": 13595
+     }
+    },
+    "6000": {
+     "strict": {
+      "cargo_kg": -187,
+      "speed_kt_eas": 110,
+      "fuel_kg": 4405,
+      "island_arrival_kg": 13209,
+      "island_departure_kg": 13396
+     },
+     "expected": {
+      "cargo_kg": 281,
+      "speed_kt_eas": 105,
+      "fuel_kg": 3937,
+      "island_arrival_kg": 13397,
+      "island_departure_kg": 13116
+     },
+     "adverse": {
+      "cargo_kg": -300,
+      "speed_kt_eas": 110,
+      "fuel_kg": 4519,
+      "island_arrival_kg": 13209,
+      "island_departure_kg": 13509
+     }
+    }
+   },
+   "one_engine_ceiling_m": {
+    "full": 800,
+    "85% weight": 1600
+   },
+   "climb_margin_pct": {
+    "wheels_down": 1.68,
+    "after_takeoff": 0.0,
+    "wheels_up": 1.68,
+    "go_around": 0.27
+   },
+   "water_limit_kg": 13600,
+   "other_checks_missed": []
+  }
+ ],
+ "extra": {
+  "PT6A-67F 15000": {
+   "rest_one": {
+    "1500": {
+     "strict": {
+      "cargo_kg": -97,
+      "speed_kt_eas": 110,
+      "fuel_kg": 4840,
+      "island_arrival_kg": 12194,
+      "island_departure_kg": 12292
+     },
+     "expected": {
+      "cargo_kg": 466,
+      "speed_kt_eas": 105,
+      "fuel_kg": 4276,
+      "island_arrival_kg": 12450,
+      "island_departure_kg": 11984
+     },
+     "adverse": {
+      "cargo_kg": -258,
+      "speed_kt_eas": 110,
+      "fuel_kg": 5001,
+      "island_arrival_kg": 12194,
+      "island_departure_kg": 12453
+     }
+    },
+    "3000": {
+     "strict": {
+      "cargo_kg": 228,
+      "speed_kt_eas": 105,
+      "fuel_kg": 4515,
+      "island_arrival_kg": 12341,
+      "island_departure_kg": 12113
+     },
+     "expected": {
+      "cargo_kg": 747,
+      "speed_kt_eas": 105,
+      "fuel_kg": 3996,
+      "island_arrival_kg": 12575,
+      "island_departure_kg": 11828
+     },
+     "adverse": {
+      "cargo_kg": 83,
+      "speed_kt_eas": 105,
+      "fuel_kg": 4660,
+      "island_arrival_kg": 12341,
+      "island_departure_kg": 12258
+     }
+    },
+    "4500": {
+     "strict": {
+      "cargo_kg": -9999
+     },
+     "expected": {
+      "cargo_kg": -9999
+     },
+     "adverse": {
+      "cargo_kg": -9999
+     }
+    }
+   },
+   "measured_wind": {
+    "3000": {
+     "expected": 92,
+     "adverse": -589
+    },
+    "5400": {
+     "expected": 727,
+     "adverse": 84
+    },
+    "6000": {
+     "expected": 865,
+     "adverse": 214
+    }
+   }
+  },
+  "CT7-9C 15000": {
+   "rest_one": {
+    "1500": {
+     "strict": {
+      "cargo_kg": 512,
+      "speed_kt_eas": 105,
+      "fuel_kg": 4403,
+      "island_arrival_kg": 12949,
+      "island_departure_kg": 12437
+     },
+     "expected": {
+      "cargo_kg": 1026,
+      "speed_kt_eas": 105,
+      "fuel_kg": 3889,
+      "island_arrival_kg": 13196,
+      "island_departure_kg": 12170
+     },
+     "adverse": {
+      "cargo_kg": 367,
+      "speed_kt_eas": 110,
+      "fuel_kg": 4548,
+      "island_arrival_kg": 12960,
+      "island_departure_kg": 12593
+     }
+    },
+    "3000": {
+     "strict": {
+      "cargo_kg": 789,
+      "speed_kt_eas": 105,
+      "fuel_kg": 4126,
+      "island_arrival_kg": 13083,
+      "island_departure_kg": 12293
+     },
+     "expected": {
+      "cargo_kg": 1261,
+      "speed_kt_eas": 100,
+      "fuel_kg": 3654,
+      "island_arrival_kg": 13291,
+      "island_departure_kg": 12030
+     },
+     "adverse": {
+      "cargo_kg": 658,
+      "speed_kt_eas": 105,
+      "fuel_kg": 4257,
+      "island_arrival_kg": 13083,
+      "island_departure_kg": 12425
+     }
+    },
+    "4500": {
+     "strict": {
+      "cargo_kg": -9999
+     },
+     "expected": {
+      "cargo_kg": -9999
+     },
+     "adverse": {
+      "cargo_kg": -9999
+     }
+    }
+   },
+   "measured_wind": {
+    "3000": {
+     "expected": 768,
+     "adverse": 157
+    },
+    "5400": {
+     "expected": 1299,
+     "adverse": 720
+    },
+    "6000": {
+     "expected": 1415,
+     "adverse": 828
+    }
+   }
+  },
+  "PW123AF 15000": {
+   "rest_one": {
+    "1500": {
+     "strict": {
+      "cargo_kg": -653,
+      "speed_kt_eas": 115,
+      "fuel_kg": 5111,
+      "island_arrival_kg": 12698,
+      "island_departure_kg": 13351
+     },
+     "expected": {
+      "cargo_kg": -68,
+      "speed_kt_eas": 110,
+      "fuel_kg": 4526,
+      "island_arrival_kg": 12961,
+      "island_departure_kg": 13029
+     },
+     "adverse": {
+      "cargo_kg": -815,
+      "speed_kt_eas": 115,
+      "fuel_kg": 5273,
+      "island_arrival_kg": 12698,
+      "island_departure_kg": 13513
+     }
+    },
+    "3000": {
+     "strict": {
+      "cargo_kg": -281,
+      "speed_kt_eas": 110,
+      "fuel_kg": 4739,
+      "island_arrival_kg": 12870,
+      "island_departure_kg": 13152
+     },
+     "expected": {
+      "cargo_kg": 255,
+      "speed_kt_eas": 105,
+      "fuel_kg": 4203,
+      "island_arrival_kg": 13101,
+      "island_departure_kg": 12845
+     },
+     "adverse": {
+      "cargo_kg": -426,
+      "speed_kt_eas": 110,
+      "fuel_kg": 4884,
+      "island_arrival_kg": 12870,
+      "island_departure_kg": 13297
+     }
+    },
+    "4500": {
+     "strict": {
+      "cargo_kg": -10,
+      "speed_kt_eas": 105,
+      "fuel_kg": 4468,
+      "island_arrival_kg": 13006,
+      "island_departure_kg": 13017
+     },
+     "expected": {
+      "cargo_kg": 494,
+      "speed_kt_eas": 105,
+      "fuel_kg": 3964,
+      "island_arrival_kg": 13219,
+      "island_departure_kg": 12725
+     },
+     "adverse": {
+      "cargo_kg": -139,
+      "speed_kt_eas": 110,
+      "fuel_kg": 4597,
+      "island_arrival_kg": 13012,
+      "island_departure_kg": 13151
+     }
+    }
+   },
+   "measured_wind": {
+    "3000": {
+     "expected": -408,
+     "adverse": -1101
+    },
+    "5400": {
+     "expected": 283,
+     "adverse": -357
+    },
+    "6000": {
+     "expected": 441,
+     "adverse": -212
+    }
+   }
+  },
+  "PT6A-67F 17000": {
+   "rest_one": {
+    "1500": {
+     "strict": {
+      "cargo_kg": -776,
+      "speed_kt_eas": 105,
+      "fuel_kg": 5019,
+      "island_arrival_kg": 12580,
+      "island_departure_kg": 13355
+     },
+     "expected": {
+      "cargo_kg": -188,
+      "speed_kt_eas": 105,
+      "fuel_kg": 4432,
+      "island_arrival_kg": 12854,
+      "island_departure_kg": 13043
+     },
+     "adverse": {
+      "cargo_kg": -954,
+      "speed_kt_eas": 105,
+      "fuel_kg": 5198,
+      "island_arrival_kg": 12580,
+      "island_departure_kg": 13534
+     }
+    },
+    "3000": {
+     "strict": {
+      "cargo_kg": -448,
+      "speed_kt_eas": 100,
+      "fuel_kg": 4692,
+      "island_arrival_kg": 12729,
+      "island_departure_kg": 13178
+     },
+     "expected": {
+      "cargo_kg": 102,
+      "speed_kt_eas": 100,
+      "fuel_kg": 4141,
+      "island_arrival_kg": 12977,
+      "island_departure_kg": 12874
+     },
+     "adverse": {
+      "cargo_kg": -610,
+      "speed_kt_eas": 100,
+      "fuel_kg": 4854,
+      "island_arrival_kg": 12729,
+      "island_departure_kg": 13339
+     }
+    },
+    "4500": {
+     "strict": {
+      "cargo_kg": -9999
+     },
+     "expected": {
+      "cargo_kg": -9999
+     },
+     "adverse": {
+      "cargo_kg": -9999
+     }
+    }
+   },
+   "measured_wind": {
+    "3000": {
+     "expected": -589,
+     "adverse": -1325
+    },
+    "5400": {
+     "expected": 61,
+     "adverse": -621
+    },
+    "6000": {
+     "expected": 203,
+     "adverse": -488
+    }
+   }
+  },
+  "CT7-9C 17000": {
+   "rest_one": {
+    "1500": {
+     "strict": {
+      "cargo_kg": 476,
+      "speed_kt_eas": 105,
+      "fuel_kg": 4606,
+      "island_arrival_kg": 13974,
+      "island_departure_kg": 13498
+     },
+     "expected": {
+      "cargo_kg": 1012,
+      "speed_kt_eas": 105,
+      "fuel_kg": 4070,
+      "island_arrival_kg": 14232,
+      "island_departure_kg": 13220
+     },
+     "adverse": {
+      "cargo_kg": 316,
+      "speed_kt_eas": 105,
+      "fuel_kg": 4767,
+      "island_arrival_kg": 13974,
+      "island_departure_kg": 13658
+     }
+    },
+    "3000": {
+     "strict": {
+      "cargo_kg": 752,
+      "speed_kt_eas": 105,
+      "fuel_kg": 4331,
+      "island_arrival_kg": 14107,
+      "island_departure_kg": 13355
+     },
+     "expected": {
+      "cargo_kg": 1256,
+      "speed_kt_eas": 100,
+      "fuel_kg": 3827,
+      "island_arrival_kg": 14330,
+      "island_departure_kg": 13074
+     },
+     "adverse": {
+      "cargo_kg": 614,
+      "speed_kt_eas": 105,
+      "fuel_kg": 4468,
+      "island_arrival_kg": 14107,
+      "island_departure_kg": 13493
+     }
+    },
+    "4500": {
+     "strict": {
+      "cargo_kg": -9999
+     },
+     "expected": {
+      "cargo_kg": -9999
+     },
+     "adverse": {
+      "cargo_kg": -9999
+     }
+    }
+   },
+   "measured_wind": {
+    "3000": {
+     "expected": 741,
+     "adverse": 80
+    },
+    "5400": {
+     "expected": 1280,
+     "adverse": 665
+    },
+    "6000": {
+     "expected": 1400,
+     "adverse": 777
+    }
+   }
+  },
+  "PW123AF 17000": {
+   "rest_one": {
+    "1500": {
+     "strict": {
+      "cargo_kg": 134,
+      "speed_kt_eas": 110,
+      "fuel_kg": 5377,
+      "island_arrival_kg": 14540,
+      "island_departure_kg": 14406
+     },
+     "expected": {
+      "cargo_kg": 750,
+      "speed_kt_eas": 110,
+      "fuel_kg": 4762,
+      "island_arrival_kg": 14829,
+      "island_departure_kg": 14079
+     },
+     "adverse": {
+      "cargo_kg": -41,
+      "speed_kt_eas": 115,
+      "fuel_kg": 5552,
+      "island_arrival_kg": 14547,
+      "island_departure_kg": 14588
+     }
+    },
+    "3000": {
+     "strict": {
+      "cargo_kg": 507,
+      "speed_kt_eas": 110,
+      "fuel_kg": 5005,
+      "island_arrival_kg": 14720,
+      "island_departure_kg": 14213
+     },
+     "expected": {
+      "cargo_kg": 1078,
+      "speed_kt_eas": 105,
+      "fuel_kg": 4433,
+      "island_arrival_kg": 14967,
+      "island_departure_kg": 13889
+     },
+     "adverse": {
+      "cargo_kg": 356,
+      "speed_kt_eas": 110,
+      "fuel_kg": 5156,
+      "island_arrival_kg": 14720,
+      "island_departure_kg": 14364
+     }
+    },
+    "4500": {
+     "strict": {
+      "cargo_kg": 783,
+      "speed_kt_eas": 105,
+      "fuel_kg": 4728,
+      "island_arrival_kg": 14855,
+      "island_departure_kg": 14071
+     },
+     "expected": {
+      "cargo_kg": 1314,
+      "speed_kt_eas": 105,
+      "fuel_kg": 4197,
+      "island_arrival_kg": 15084,
+      "island_departure_kg": 13769
+     },
+     "adverse": {
+      "cargo_kg": 646,
+      "speed_kt_eas": 105,
+      "fuel_kg": 4866,
+      "island_arrival_kg": 14855,
+      "island_departure_kg": 14209
+     }
+    }
+   },
+   "measured_wind": {
+    "3000": {
+     "expected": 389,
+     "adverse": -345
+    },
+    "5400": {
+     "expected": 1102,
+     "adverse": 413
+    },
+    "6000": {
+     "expected": 1260,
+     "adverse": 563
+    }
+   }
+  }
+ },
+ "sizes": {
+  "CT7-9C, built for 14000 kg, wing aspect 10.25": {
+   "limit_kg": 14000,
+   "empty_kg": 9411,
+   "cargo_kg_5400m": {
+    "strict": 464,
+    "expected": 879,
+    "adverse": 364
+   }
+  },
+  "CT7-9C, built for 14500 kg, wing aspect 10.25": {
+   "limit_kg": 14500,
+   "empty_kg": 9648,
+   "cargo_kg_5400m": {
+    "strict": 659,
+    "expected": 1083,
+    "adverse": 558
+   }
+  },
+  "CT7-9C, built for 15500 kg, wing aspect 10.25": {
+   "limit_kg": 15500,
+   "empty_kg": 10122,
+   "cargo_kg_5400m": {
+    "strict": 1050,
+    "expected": 1490,
+    "adverse": 945
+   }
+  },
+  "CT7-9C, built for 16000 kg, wing aspect 10.25": {
+   "limit_kg": 15873,
+   "empty_kg": 10359,
+   "cargo_kg_5400m": {
+    "strict": 1129,
+    "expected": 1574,
+    "adverse": 1020
+   }
+  },
+  "PW121, built for 18000 kg, wing aspect 10.25": {
+   "limit_kg": 17367,
+   "empty_kg": 11594,
+   "cargo_kg_5400m": {
+    "strict": 623,
+    "expected": 1150,
+    "adverse": 498
+   }
+  },
+  "PW123AF, built for 18500 kg, wing aspect 10.25": {
+   "limit_kg": 18500,
+   "empty_kg": 11996,
+   "cargo_kg_5400m": {
+    "strict": 1160,
+    "expected": 1701,
+    "adverse": 1031
+   }
+  },
+  "PW123AF, built for 20000 kg, wing aspect 10.25": {
+   "limit_kg": 20000,
+   "empty_kg": 12704,
+   "cargo_kg_5400m": {
+    "strict": 1753,
+    "expected": 2313,
+    "adverse": 1619
+   }
+  },
+  "PT6A-67F, built for 14000 kg, wing aspect 10.25": {
+   "limit_kg": 14000,
+   "empty_kg": 8990,
+   "cargo_kg_5400m": {
+    "strict": 411,
+    "expected": 874,
+    "adverse": 299
+   }
+  },
+  "PT6A-67F, built for 13000 kg, wing aspect 10.25": {
+   "limit_kg": 13000,
+   "empty_kg": 8514,
+   "cargo_kg_5400m": {
+    "strict": 32,
+    "expected": 481,
+    "adverse": -76
+   }
+  }
+ },
+ "sensitivity": {
+  "CT7-9C idle share low 17 t": {
+   "3000": 853,
+   "5400": 1335
+  },
+  "CT7-9C idle share high 17 t": {
+   "3000": 548,
+   "5400": 1153
+  },
+  "PW123AF idle share low 17 t": {
+   "3000": 523,
+   "5400": 1175
+  },
+  "PW123AF idle share high 17 t": {
+   "3000": 277,
+   "5400": 1009
+  },
+  "CT7-9C, 17 t, aspect 12, installation penalty 0%": {
+   "3000": 1608,
+   "5400": 2118
+  },
+  "CT7-9C, 17 t, aspect 12, installation penalty 10%": {
+   "3000": 1200,
+   "5400": 1763
+  },
+  "check: AP-018 fuel, standard air": {
+   "3000": 796,
+   "6000": 1349
+  },
+  "CT7-9C 15 t, standard air": {
+   "3000": 795,
+   "5400": 1308,
+   "6000": 1414
+  },
+  "Dash 8-100 fuel in kg at drag coefficient 0.026": {
+   "6000": 829,
+   "7000": 801
+  },
+  "Dash 8-100 fuel in kg at drag coefficient 0.029": {
+   "6000": 863,
+   "7000": 834
+  },
+  "Dash 8-100 fuel in kg at drag coefficient 0.032": {
+   "6000": 896,
+   "7000": 866
+  }
+ }
+}

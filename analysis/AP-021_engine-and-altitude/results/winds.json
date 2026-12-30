@@ -1,0 +1,54 @@
+{
+ "years": [
+  1967,
+  2018
+ ],
+ "unit": "knots against the flight home (minus = helping)",
+ "700 hPa": {
+  "standard_height_m": 3012,
+  "balloons": 3636,
+  "mean": 8.2,
+  "median": 8.5,
+  "one_day_in_ten_below": -0.8,
+  "one_day_in_ten_above": 17.0,
+  "temperature_c": 9.7,
+  "hotter_than_standard_c": 14.3
+ },
+ "500 hPa": {
+  "standard_height_m": 5574,
+  "balloons": 3613,
+  "mean": 6.5,
+  "median": 7.0,
+  "one_day_in_ten_below": -8.0,
+  "one_day_in_ten_above": 19.6,
+  "temperature_c": -5.2,
+  "hotter_than_standard_c": 16.1
+ },
+ "400 hPa": {
+  "standard_height_m": 7185,
+  "balloons": 3495,
+  "mean": 4.4,
+  "median": 5.9,
+  "one_day_in_ten_below": -14.4,
+  "one_day_in_ten_above": 20.8,
+  "temperature_c": -15.7,
+  "hotter_than_standard_c": 16.0
+ },
+ "oxygen": {
+  "4500 m": {
+   "litres_per_minute_each": 1.5,
+   "litres_total": 1618,
+   "gas_kg": 2.3
+  },
+  "5400 m": {
+   "litres_per_minute_each": 1.72,
+   "litres_total": 1862,
+   "gas_kg": 2.7
+  },
+  "6000 m": {
+   "litres_per_minute_each": 1.86,
+   "litres_total": 2012,
+   "gas_kg": 2.9
+  }
+ }
+}
