@@ -1,7 +1,7 @@
 # AP-012: can hydrogen tanks also keep the Sea Duck upright and afloat?
 
 **Class:** A explore &nbsp; **Status:** draft, not checked by a person
-**Date:** 2026-12-29, 20:02 to 20:20 CST &nbsp; **Prepared by:** AI agent (see [ai-use.md](ai-use.md)) &nbsp; **Checked by:** nobody yet
+**Date:** 2026-12-29, 20:02 to 20:14 CST &nbsp; **Prepared by:** AI agent (see [ai-use.md](ai-use.md)) &nbsp; **Checked by:** nobody yet
 
 ![Front views of six layouts to scale, with hydrogen tanks in orange. They sit above the wing, under the floor, in two side sponsons, in the wing-tip floats, spread through the hull, or split between the wing top and the hull.](../../docs/images/hydrogen-places.png)
 
