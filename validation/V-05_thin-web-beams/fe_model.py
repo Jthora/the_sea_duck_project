@@ -33,8 +33,8 @@ def beams():
         b["D"] = 77.5 if n[:2] == "IV" else 26.1 if n.startswith("I-25") else 25.5 if n[:2] in ("II",) else (41.1 if n[5] in "12" else 43.1)
         b["steel"] = "steel" in fl
         b["leg"], b["tf"] = (3., .3125) if "3x3" in fl else (2., .25 if "1/4" in fl else .1875)
-        if n[:2] == "IV":                                                     # flange not typed: depth from the upright length, thickness from the given stiffness number omega-d
-            b["leg"] = (b["D"] - b["hu"]) / 2; I = 2 * b["t"] / (4 * b["he"]) / (b["wd"] / (.7071 * b["d"]))**4; b["tf"] = round((I * 12 / b["leg"]**3 - b["t"]) / 2, 3); b["plain"] = True
+        if n[:2] == "IV":                                                     # flange not typed: depth from the upright length, thickness from the stiffness number omega-d, which counts steel as 29/10.6 times aluminium
+            b["leg"] = (b["D"] - b["hu"]) / 2; I = 2 * b["t"] / (4 * b["he"]) / (b["wd"] / (.7071 * b["d"]))**4 / (29 / 10.6); b["tf"] = round((I * 12 / b["leg"]**3 - b["t"]) / 2, 3); b["plain"] = True
         out[n] = b
     return out
 

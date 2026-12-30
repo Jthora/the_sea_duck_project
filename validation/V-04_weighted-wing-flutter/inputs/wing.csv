@@ -1,0 +1,10 @@
+item,value,unit,source
+chord,8,in,TN 1594 page 4
+length,48,in,TN 1594 page 4
+weight,3.48,lb,TN 1594 page 4
+moment of inertia about elastic axis (whole wing),0.0384,lb in s2,TN 1594 page 4
+bending stiffness EI,140700,lb in2,TN 1594 page 4
+twisting stiffness GJ,69200,lb in2,TN 1594 page 4
+elastic axis behind leading edge,43.7,% chord,TN 1594 figure 2
+centre of gravity behind leading edge,45.4,% chord,TN 1594 figure 2
+section,NACA 16-010,-,TN 1594 page 4

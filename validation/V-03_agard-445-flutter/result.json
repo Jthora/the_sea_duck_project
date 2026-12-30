@@ -1,0 +1,67 @@
+{
+ "rows": [
+  {
+   "model": "weakened 4",
+   "mach": 0.338,
+   "measured_fps": 383.4,
+   "speed_fps_damping_0.02": 368.4,
+   "speed_error_pct_damping_0.02": -3.9,
+   "frequency_error_pct_damping_0.02": 2.9,
+   "speed_fps_damping_0.0": 366.5,
+   "speed_error_pct_damping_0.0": -4.4,
+   "frequency_error_pct_damping_0.0": 5.0
+  },
+  {
+   "model": "weakened 3",
+   "mach": 0.499,
+   "measured_fps": 565.8,
+   "speed_fps_damping_0.02": 566.0,
+   "speed_error_pct_damping_0.02": 0.0,
+   "frequency_error_pct_damping_0.02": 2.3,
+   "speed_fps_damping_0.0": 566.3,
+   "speed_error_pct_damping_0.0": 0.1,
+   "frequency_error_pct_damping_0.0": 5.0
+  },
+  {
+   "model": "weakened 3",
+   "mach": 0.678,
+   "measured_fps": 759.1,
+   "speed_fps_damping_0.02": 765.1,
+   "speed_error_pct_damping_0.02": 0.8,
+   "frequency_error_pct_damping_0.02": 5.4,
+   "speed_fps_damping_0.0": 770.0,
+   "speed_error_pct_damping_0.0": 1.4,
+   "frequency_error_pct_damping_0.0": 8.3
+  },
+  {
+   "model": "weakened 3",
+   "mach": 0.901,
+   "measured_fps": 973.4,
+   "speed_fps_damping_0.02": 940.0,
+   "speed_error_pct_damping_0.02": -3.4,
+   "frequency_error_pct_damping_0.02": -4.4,
+   "speed_fps_damping_0.0": 943.8,
+   "speed_error_pct_damping_0.0": -3.0,
+   "frequency_error_pct_damping_0.0": -3.6
+  },
+  {
+   "model": "weakened 3",
+   "mach": 0.954,
+   "measured_fps": 1008.4,
+   "speed_fps_damping_0.02": 1031.9,
+   "speed_error_pct_damping_0.02": 2.3,
+   "frequency_error_pct_damping_0.02": -5.6,
+   "speed_fps_damping_0.0": 1016.6,
+   "speed_error_pct_damping_0.0": 0.8,
+   "frequency_error_pct_damping_0.0": -6.5
+  }
+ ],
+ "finer_mesh_mach_0499_fps": 575.0,
+ "generalised_mass_check": [
+  1.078,
+  1.079,
+  1.077,
+  1.084
+ ],
+ "seconds": 33
+}

@@ -1,0 +1,46 @@
+{
+ "review, lift slope per degree near zero lift": 0.1075,
+ "review, zero-lift drag, tripped": 0.00823,
+ "review, zero-lift drag, smooth": 0.00613,
+ "simulation, lift at 10 degrees": 1.0909,
+ "simulation, zero-lift drag, fully turbulent": 0.00819,
+ "simulation, drag at 10 degrees": 0.01231,
+ "XFOIL, tripped": {
+  "slope": 0.1162,
+  "slope_against_review_pct": 8.1,
+  "lift_at_10": 1.136,
+  "zero_lift_drag": 0.00794,
+  "drag_against_review_pct": -3.5,
+  "drag_at_10": 0.0116
+ },
+ "NeuralFoil, tripped": {
+  "slope": 0.116,
+  "slope_against_review_pct": 7.9,
+  "lift_at_10": 1.128,
+  "zero_lift_drag": 0.00796,
+  "drag_against_review_pct": -3.2,
+  "drag_at_10": 0.01133
+ },
+ "XFOIL, smooth": {
+  "slope": 0.1142,
+  "slope_against_review_pct": 6.2,
+  "lift_at_10": 1.142,
+  "zero_lift_drag": 0.00512,
+  "drag_against_review_pct": -16.5,
+  "drag_at_10": 0.01004
+ },
+ "NeuralFoil, smooth": {
+  "slope": 0.1138,
+  "slope_against_review_pct": 5.9,
+  "lift_at_10": 1.132,
+  "zero_lift_drag": 0.00514,
+  "drag_against_review_pct": -16.2,
+  "drag_at_10": 0.00975
+ },
+ "tunnel, ladson_tm4074.csv, slope against review, %": 1.0,
+ "tunnel, abbott_lift.csv, slope against review, %": 0.5,
+ "NeuralFoil smooth, zero-lift drag with turbulence setting 9": 0.00514,
+ "NeuralFoil smooth, zero-lift drag with turbulence setting 7": 0.00555,
+ "NeuralFoil smooth, zero-lift drag with turbulence setting 5": 0.00605,
+ "NeuralFoil smooth, zero-lift drag with turbulence setting 3": 0.00666
+}

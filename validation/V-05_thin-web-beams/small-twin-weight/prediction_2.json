@@ -1,0 +1,85 @@
+{
+ "saved": "2026-12-29 19:27:36 CST",
+ "pass_mark": "wing + tail + body within 4% of takeoff weight in total, and no single group off by more than 4%",
+ "honesty": "An AI wrote this. Group weights of the 414A appear in a well-known textbook that it may have met in training. Wing (544 lb) and wheel (268 lb) weights of the 340 were seen by accident in a NASA report before this run, so those two are NOT blind. The method was already frozen.",
+ "aircraft": {
+  "Cessna 414A": {
+   "groups_kg": {
+    "wing": 255.7,
+    "tail": 75.6,
+    "engines": 410.0,
+    "propellers": 57.9,
+    "propulsion_systems": 146.6,
+    "fuel_system": 20.7,
+    "controls": 61.5,
+    "instruments": 18.1,
+    "electrical": 146.0,
+    "avionics": 72.9,
+    "hydraulics": 36.1,
+    "furnishings": 198.2,
+    "air_and_ice": 118.0,
+    "body": 260.2,
+    "gear": 170.3,
+    "nacelles": 138.6
+   },
+   "wing_and_tail_by_AP001_formula_kg": {
+    "wing": 380.2,
+    "tail": 82.0
+   },
+   "limit_load_factor": 3.53,
+   "takeoff_kg": 3061.7
+  },
+  "Cessna 425": {
+   "groups_kg": {
+    "wing": 257.8,
+    "tail": 75.3,
+    "engines": 300.0,
+    "propellers": 90.4,
+    "propulsion_systems": 107.3,
+    "fuel_system": 30.2,
+    "controls": 70.0,
+    "instruments": 20.6,
+    "electrical": 166.2,
+    "avionics": 83.0,
+    "hydraulics": 41.1,
+    "furnishings": 219.3,
+    "air_and_ice": 123.7,
+    "body": 280.3,
+    "gear": 197.7,
+    "nacelles": 101.4
+   },
+   "wing_and_tail_by_AP001_formula_kg": {
+    "wing": 413.0,
+    "tail": 90.2
+   },
+   "limit_load_factor": 3.44,
+   "takeoff_kg": 3719.5
+  },
+  "Cessna 340": {
+   "groups_kg": {
+    "wing": 197.5,
+    "tail": 61.1,
+    "engines": 410.0,
+    "propellers": 57.9,
+    "propulsion_systems": 146.6,
+    "fuel_system": 20.1,
+    "controls": 56.8,
+    "instruments": 16.7,
+    "electrical": 134.8,
+    "avionics": 67.3,
+    "hydraulics": 33.4,
+    "furnishings": 167.6,
+    "air_and_ice": 110.6,
+    "body": 237.2,
+    "gear": 155.4,
+    "nacelles": 138.6
+   },
+   "wing_and_tail_by_AP001_formula_kg": {
+    "wing": 293.7,
+    "tail": 65.9
+   },
+   "limit_load_factor": 3.6,
+   "takeoff_kg": 2717.0
+  }
+ }
+}

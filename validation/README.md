@@ -7,12 +7,15 @@ A simulation can look convincing and still be wrong. Before we use a tool for de
 | Case | Tool | Published source | Pass | Status |
 |---|---|---|---|---|
 | V-01 S-40 hull drag and trim | OpenPlaning, later OpenFOAM | [NACA TN 512](https://ntrs.nasa.gov/citations/19930081307) | Trend right; differences explained | [Compared](V-01_s40-hull/README.md). Formulas average 2.5% low at the hump and 75% low near takeoff, so we use the tank data instead |
-| V-02 V-bottom planing plates | OpenPlaning | [NACA TN 2876](https://ntrs.nasa.gov/citations/19930083757) | Lift and pressure centre within 10-15% | Open |
-| V-03 AGARD 445.6 wing flutter | SDPM, PyPK | [NASA TM-100492](https://ntrs.nasa.gov/citations/19880001820) | Speed within 10% at low Mach number | Tools' own cases pass |
-| V-04 Wing with offset weight | SDPM, PyPK | [NACA TR 966](https://ntrs.nasa.gov/citations/19930092029) | Within 10-15% | Open |
-| V-05 Thin-web beams | CalculiX | [NACA TN 2662](https://ntrs.nasa.gov/citations/19930083352) | Stress within 10%; right failure mode | Open |
+| V-02 V-bottom planing plates | OpenPlaning | [NACA TN 2876](https://ntrs.nasa.gov/citations/19930083757) | Lift and pressure centre within 10-15% | [**Missed**](V-10_planing-plate/README.md), tested as V-10 |
+| V-03 AGARD 445.6 wing flutter | SDPM, PyPK | [NASA TM-100492](https://ntrs.nasa.gov/citations/19880001820) | Speed within 10% at low Mach number | [**Passed**](V-03_agard-445-flutter/README.md): five speeds within 4%. Not blind, because the answers were known |
+| V-04 Wing with offset weight | SDPM, PyPK | [NACA TN 1594](https://ntrs.nasa.gov/citations/19930082244) | Within 10-15% | [**Passed**](V-04_weighted-wing-flutter/README.md), predicted blind: 94% of 86 runs within 15%, on average 8% too high |
+| V-05 Thin-web beams | CalculiX | [NACA TN 2662](https://ntrs.nasa.gov/citations/19930083352) | Stress within 10%; right failure mode | Running. The [pass mark](V-05_thin-web-beams/pass-mark.md) was written before the results were opened |
 | V-06 Stiffened one-piece panel | CalculiX | [NASA/TP-2012-217584](https://ntrs.nasa.gov/citations/20120011954) | Buckling within 5%; failure within 10% | Open |
 | V-07 NACA 0012 airfoil | XFOIL, NeuralFoil | NASA TM-4074 | Lift slope within 5%; drag within 10% | [**Missed**](V-07_naca-0012/README.md): lift slope 6.4% high; smooth-surface drag 12.5% low |
 | V-08 Seaplane landing loads | Load script | [JRS-1 data](https://ntrs.nasa.gov/citations/20090026524) | Peak total load within 20% | Open |
+| V-09 Savoia S-55-X hull | Tank data plus corrections | NACA TN 635 | Drag within 10%, predicted blind | [**Missed**](V-09_savoia-hull/README.md): typical drag error 29% |
+| V-10 V-shaped planing plate | OpenPlaning | NACA TN 2876 | Drag within 10%, predicted blind | [**Missed**](V-10_planing-plate/README.md) |
+| V-11 Twin-boom wing and tail | AeroSandbox and our section corrections | NACA TN 1649 | Lift slope within 7%, drag within 15%, balance within 5% of the chord, predicted blind | [**Missed as a whole**](V-11_twin-boom-wing-tail/README.md): lift slope 1% low, drag 35% low without propellers, balance point 5.6 points off |
 
 Give each case its own folder with the inputs, script, comparison plot and result. Keep the result when it misses the target, and explain the gap.

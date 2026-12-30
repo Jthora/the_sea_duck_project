@@ -1,0 +1,15 @@
+aircraft,group,actual_lb,source,note
+Cessna 414A,wing,642,NASA CR-178163 table 4b airplane A (PDF 32),Airplanes are lettered in the table. A is matched to the 414A by gross weight 6850 lb and span 529 in and area 32400 sq in
+Cessna 414A,body,680,NASA CR-178163 table 4b airplane A,
+Cessna 414A,tail,161,NASA CR-178163 table 4b airplane A,83 lb horizontal and 78 lb vertical
+Cessna 340,wing,544,NASA CR-152303 vol. 5 GASP figure V.1.14 (PDF 44),Seen before the prediction
+Cessna 340,gear,268,NASA CR-152303 vol. 5 figure V.1.5 (PDF 32),Seen before the prediction
+Cessna 441,wing,885,NASA CR-178163 table 4b airplane B,Matched by 9850 lb and 588 in and 36395 sq in. Predicted after seeing the answer
+Cessna 441,body,935,NASA CR-178163 table 4b airplane B,
+Cessna 441,tail,237,NASA CR-178163 table 4b airplane B,
+Cessna T303,wing,500.4,NASA CR-178163 table 4b airplane J,Matched by 5150 lb and 468 in and 27240 sq in. Predicted after seeing the answer
+Cessna T303,body,368,NASA CR-178163 table 4b airplane J,
+Cessna T303,tail,122,NASA CR-178163 table 4b airplane J,
+DHC-6 Twin Otter,wing,1212,NASA CR-178163 table 4b airplane H,Matched by 12500 lb and 780 in and 60480 sq in. Predicted after seeing the answer. Strut may or may not be in the wing weight
+DHC-6 Twin Otter,body,1758,NASA CR-178163 table 4b airplane H,
+DHC-6 Twin Otter,tail,300,NASA CR-178163 table 4b airplane H,

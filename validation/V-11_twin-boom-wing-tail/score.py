@@ -62,16 +62,16 @@ for n, o in result.items():
 if "--plot" in sys.argv:
     import matplotlib; matplotlib.use("Agg"); import matplotlib.pyplot as plt
     rows = score("prediction.csv")[1]; fig, ax = plt.subplots(1, 3, figsize=(14, 5.2))
-    cols = ["#0B5563", "#E8593B", "#7A5CA8", "#B8860B", "#2E8B57", "#444444"]
+    N, C, V5, G, D = "#0B5563", "#E8593B", "#7A5CA8", "#B8860B", "#444444"
     def draw(a, c, sets, unit):
-        for (t, f, k, lab), col in zip(sets, cols):
+        for t, f, k, lab, col in sets:
             q = sorted((r for r in rows if r["c"] == c and r["t"] == t and r["f"] == f and r["k"] == k), key=lambda r: r["a"])
             if not q: continue
             A = np.array([r["a"] for r in q]); V = np.array([r["v"] for r in q]); B = np.array([r["b"] for r in q]); ok = np.array([not r["s"] for r in q]); n = len(ok) if ok.all() else int(np.argmin(ok))
             a.plot(A, [r["m"] for r in q], "o", ms=4, c=col); a.plot(A[:n], V[:n], "-", c=col, label=lab); a.plot(A[max(n - 1, 0):], V[max(n - 1, 0):], ":", lw=1, c=col); a.fill_between(A[:n], (V - B)[:n], (V + B)[:n], color=col, alpha=.12, lw=0)
         a.set(xlabel="Angle to the air, degrees", ylabel=unit, title=c.capitalize()); a.grid(alpha=.3); a.legend(fontsize=8)
     W, R = "windmilling", "removed"
-    draw(ax[0], "lift", [(0., 0., R, "no flap, tail 0"), (5.4, 15., W, "flap 15"), (5.4, 30., W, "flap 30"), (5.4, 40., W, "flap 40")], "Lift coefficient")
-    draw(ax[1], "drag", [(0., 0., R, "no flap, no propellers"), (5.4, 0., W, "no flap, windmilling"), (5.4, 15., W, "flap 15"), (5.4, 30., W, "flap 30"), (5.4, 40., W, "flap 40")], "Drag coefficient")
-    draw(ax[2], "pitching moment", [(-3.2, 0., R, "tail -3.2"), (0., 0., R, "tail 0"), (1.8, 0., R, "tail 1.8"), (5.8, 0., R, "tail 5.8")], "Pitching-moment coefficient (nose-up positive)")
+    draw(ax[0], "lift", [(0., 0., R, "no flap", N), (5.4, 15., W, "flap 15", C), (5.4, 30., W, "flap 30", V5), (5.4, 40., W, "flap 40", G)], "Lift coefficient")
+    draw(ax[1], "drag", [(0., 0., R, "no flap, no propellers", N), (5.4, 0., W, "no flap, windmilling", D), (5.4, 15., W, "flap 15", C), (5.4, 30., W, "flap 30", V5), (5.4, 40., W, "flap 40", G)], "Drag coefficient")
+    draw(ax[2], "pitching moment", [(-3.2, 0., R, "tail -3.2", N), (0., 0., R, "tail 0", C), (1.8, 0., R, "tail 1.8", V5), (5.8, 0., R, "tail 5.8", G)], "Pitching-moment coefficient (nose-up positive)")
     fig.suptitle("Lines: prediction saved first, with its error band (dotted after the first stall). Dots: wind tunnel, NACA TN 1649"); fig.tight_layout(); fig.savefig(HERE / "comparison.png", dpi=110)

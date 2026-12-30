@@ -1,0 +1,211 @@
+{
+ "sdpm": {
+  "all runs without end plate": {
+   "runs": 86,
+   "average_error_pct": 7.7,
+   "average_size_of_error_pct": 7.9,
+   "within_15pct": 94.2,
+   "too_high_by_over_15pct": [
+    "26",
+    "35",
+    "42",
+    "45",
+    "73"
+   ],
+   "too_low_by_over_15pct": [],
+   "worst_pct": 41.9,
+   "right_event": "77 of 86"
+  },
+  "runs that fluttered": {
+   "runs": 62,
+   "average_error_pct": 8.0,
+   "average_size_of_error_pct": 8.1,
+   "within_15pct": 93.5,
+   "too_high_by_over_15pct": [
+    "35",
+    "42",
+    "45",
+    "73"
+   ],
+   "too_low_by_over_15pct": [],
+   "worst_pct": 41.9,
+   "right_event": "53 of 62"
+  },
+  "runs that diverged": {
+   "runs": 24,
+   "average_error_pct": 7.2,
+   "average_size_of_error_pct": 7.4,
+   "within_15pct": 95.8,
+   "too_high_by_over_15pct": [
+    "26"
+   ],
+   "too_low_by_over_15pct": [],
+   "worst_pct": 20.7,
+   "right_event": "24 of 24"
+  },
+  "end-plate runs": {
+   "runs": 10,
+   "average_error_pct": 13.5,
+   "average_size_of_error_pct": 13.9,
+   "within_15pct": 70.0,
+   "too_high_by_over_15pct": [
+    "44",
+    "47",
+    "51"
+   ],
+   "too_low_by_over_15pct": [],
+   "worst_pct": 37.3,
+   "right_event": "8 of 10"
+  },
+  "flutter frequency": {
+   "runs": 52,
+   "average_error_pct": 8.7,
+   "average_size_of_error_pct": 10.1,
+   "worst_pct": -34.4
+  },
+  "speed_mark_met": true,
+  "frequency_mark_met": true
+ },
+ "strip": {
+  "all runs without end plate": {
+   "runs": 86,
+   "average_error_pct": 7.0,
+   "average_size_of_error_pct": 7.9,
+   "within_15pct": 90.7,
+   "too_high_by_over_15pct": [
+    "9",
+    "35",
+    "42",
+    "45",
+    "65",
+    "66",
+    "86",
+    "93"
+   ],
+   "too_low_by_over_15pct": [],
+   "worst_pct": 43.5,
+   "right_event": "72 of 86"
+  },
+  "runs that fluttered": {
+   "runs": 62,
+   "average_error_pct": 9.1,
+   "average_size_of_error_pct": 9.4,
+   "within_15pct": 87.1,
+   "too_high_by_over_15pct": [
+    "9",
+    "35",
+    "42",
+    "45",
+    "65",
+    "66",
+    "86",
+    "93"
+   ],
+   "too_low_by_over_15pct": [],
+   "worst_pct": 43.5,
+   "right_event": "48 of 62"
+  },
+  "runs that diverged": {
+   "runs": 24,
+   "average_error_pct": 1.5,
+   "average_size_of_error_pct": 3.9,
+   "within_15pct": 100.0,
+   "too_high_by_over_15pct": [],
+   "too_low_by_over_15pct": [],
+   "worst_pct": 14.2,
+   "right_event": "24 of 24"
+  },
+  "end-plate runs": {
+   "runs": 10,
+   "average_error_pct": 11.4,
+   "average_size_of_error_pct": 11.4,
+   "within_15pct": 90.0,
+   "too_high_by_over_15pct": [
+    "44"
+   ],
+   "too_low_by_over_15pct": [],
+   "worst_pct": 29.7,
+   "right_event": "8 of 10"
+  },
+  "flutter frequency": {
+   "runs": 47,
+   "average_error_pct": 3.5,
+   "average_size_of_error_pct": 7.2,
+   "worst_pct": 53.9
+  },
+  "speed_mark_met": true,
+  "frequency_mark_met": true
+ },
+ "endless": {
+  "all runs without end plate": {
+   "runs": 86,
+   "average_error_pct": -1.3,
+   "average_size_of_error_pct": 5.0,
+   "within_15pct": 97.7,
+   "too_high_by_over_15pct": [
+    "42",
+    "45"
+   ],
+   "too_low_by_over_15pct": [],
+   "worst_pct": 32.4,
+   "right_event": "70 of 86"
+  },
+  "runs that fluttered": {
+   "runs": 62,
+   "average_error_pct": 0.5,
+   "average_size_of_error_pct": 4.3,
+   "within_15pct": 96.8,
+   "too_high_by_over_15pct": [
+    "42",
+    "45"
+   ],
+   "too_low_by_over_15pct": [],
+   "worst_pct": 32.4,
+   "right_event": "46 of 62"
+  },
+  "runs that diverged": {
+   "runs": 24,
+   "average_error_pct": -6.1,
+   "average_size_of_error_pct": 6.6,
+   "within_15pct": 100.0,
+   "too_high_by_over_15pct": [],
+   "too_low_by_over_15pct": [],
+   "worst_pct": -14.5,
+   "right_event": "24 of 24"
+  },
+  "end-plate runs": {
+   "runs": 10,
+   "average_error_pct": 2.8,
+   "average_size_of_error_pct": 3.3,
+   "within_15pct": 90.0,
+   "too_high_by_over_15pct": [
+    "44"
+   ],
+   "too_low_by_over_15pct": [],
+   "worst_pct": 20.1,
+   "right_event": "8 of 10"
+  },
+  "flutter frequency": {
+   "runs": 45,
+   "average_error_pct": 6.2,
+   "average_size_of_error_pct": 8.5,
+   "worst_pct": 53.9
+  },
+  "speed_mark_met": true,
+  "frequency_mark_met": true
+ },
+ "still-air frequencies": {
+  "first bending": {
+   "runs": 91,
+   "average_error_pct": 4.5,
+   "average_size_of_error_pct": 4.7,
+   "worst_pct": 53.3
+  },
+  "first twisting": {
+   "runs": 89,
+   "average_error_pct": 1.1,
+   "average_size_of_error_pct": 7.5,
+   "worst_pct": -19.2
+  }
+ }
+}

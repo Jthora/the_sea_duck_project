@@ -1,0 +1,25 @@
+aircraft                            group   predicted  actual   miss  of takeoff weight
+Cessna 414A                         wing          256     291   -12%              -1.2%
+Cessna 414A                         body          260     308   -16%              -1.6%
+Cessna 414A                         tail           76      73    +4%              +0.1%
+                                    sum           592     673   -12%              -2.7%   (wing by AP-001 formula: +31%)
+Cessna 425                          no published part weights found
+Cessna 340                          wing          198     247   -20%              -1.8%
+Cessna 340                          gear          155     122   +28%              +1.2%
+                                    sum           353     368    -4%              -0.6%   (wing by AP-001 formula: +19%)
+Cessna 414A, shape from the table   wing          251     291   -14%              -1.3%
+Cessna 414A, shape from the table   body          262     308   -15%              -1.5%
+Cessna 414A, shape from the table   tail           86      73   +17%              +0.4%
+                                    sum           598     673   -11%              -2.4%   (wing by AP-001 formula: +21%)
+Cessna 441                          wing          299     401   -26%              -2.3%
+Cessna 441                          body          328     424   -23%              -2.1%
+Cessna 441                          tail           89     108   -17%              -0.4%
+                                    sum           716     933   -23%              -4.9%   (wing by AP-001 formula: +18%)
+Cessna T303                         wing          202     227   -11%              -1.1%
+Cessna T303                         body          156     167    -7%              -0.5%
+Cessna T303                         tail           61      55   +11%              +0.3%
+                                    sum           419     449    -7%              -1.3%   (wing by AP-001 formula: +25%)
+DHC-6 Twin Otter                    wing          609     550   +11%              +1.0%
+DHC-6 Twin Otter                    body          453     797   -43%              -6.1%
+DHC-6 Twin Otter                    tail          127     136    -7%              -0.2%
+                                    sum          1189    1483   -20%              -5.2%   (wing by AP-001 formula: +25%)
