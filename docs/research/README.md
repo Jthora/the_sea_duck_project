@@ -19,6 +19,7 @@ New here? Read the two marked "Start here", then follow what interests you.
 | Report | Main answer | Last edited (CST) |
 |---|---|---|
 | [Certification path](certification-path.md) | Fly prototypes as experimental, then certify under Part 23 at or below 19,000 lb, using certified engines | 2026-12-29 14:54 |
+| [Above 19,000 lb](above-19000-lb.md) | The transport rules ask for far more proof, above all on fatigue, birds and system failures. The show's Sea Duck would weigh about 10.5 to 11 tonnes, so it was always over the line | 2026-12-29 22:08 |
 | [Could we design our own open engine?](own-engine.md) | Yes as a long-term project, in six steps. The first test, predicting a real motor, missed. The first aircraft should use bought engines. A crew-and-cargo aircraft may qualify for a simpler engine approval | 2026-12-29 21:32 |
 | [Engineering software](engineering-tools.md) | Free tools are good enough to design, size and compare shapes | 2026-12-29 14:53 |
 | [Evidence packages](toolchain/1-evidence-packages.md) | What to hand over at each step so that someone else can check it | 2026-12-29 14:48 |

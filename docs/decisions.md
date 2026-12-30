@@ -33,7 +33,7 @@ What has been settled, what is still open, and what earlier reports got wrong. N
 
 | Question | Suggested answer | Why it matters |
 |---|---|---|
-| May the Sea Duck go above 19,000 lb (8,618 kg), to about 15 tonnes? | Yes. Aim for the benchmark trip without refuelling, with at least 2,200 kg of cargo and people. Keep the two booms, the rear door and the wheels | It is [the limit that costs us the most](../analysis/AP-017_what-limits-us/README.md). Above it, stricter and costlier rules apply. The fallback is a small aircraft that refuels on the islands, where [fuel is uncertain](../analysis/AP-016_galapagos-benchmark/README.md) |
+| May the Sea Duck go above 19,000 lb (8,618 kg), to about 15 tonnes? | Yes. Aim for the benchmark trip without refuelling, with at least 2,200 kg of cargo and people. Keep the two booms, the rear door and the wheels | It is [the limit that costs us the most](../analysis/AP-017_what-limits-us/README.md). Above it, [the transport rules](research/above-19000-lb.md) apply, which ask for far more proof. The fallback is a small aircraft that refuels on the islands, where [fuel is uncertain](../analysis/AP-016_galapagos-benchmark/README.md) |
 | Do we give up the wide military pallet, the heated hold and flight in ice? | Yes, for the first aircraft | The pallet alone costs about 370 kg of cargo over 200 nm |
 | Do we also draw a rival with one body and a side door? | Yes, as a fair comparison | It might carry 450 kg more, but looks less like the Sea Duck |
 | Do we adopt three products: the aircraft, the engineering tools, and the workshop and laboratory? | Yes, with the aircraft leading | It changes what we build first. See the [engineering capability plan](research/engineering-capability-plan.md) |
